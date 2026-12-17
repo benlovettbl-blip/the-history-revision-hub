@@ -18,6 +18,7 @@ import { resolveMuseumInstitution } from '../museum_institutions.js';
 import { isKs2UnitId } from '../../utils/ks2_mode.js';
 import { ALL_UNIT_CURATED } from './units/index.js';
 import { THE_SHOAH_COLLECTION_META, THE_SHOAH_CURATED } from './units/the_shoah.js';
+import { MUSEUM_V2_AUDIO_CLOSE_LOOKS } from './audio_close_looks.js';
 
 export const MUSEUM_V2_WINGS = [
   'Trade & Money',
@@ -859,6 +860,7 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks2Only = false } = {}) {
           tone: 'solemn',
           hideLabelPrompt: '',
           connected: [],
+          storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawShoah.id] || null,
         });
       }
       continue;
@@ -899,6 +901,7 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks2Only = false } = {}) {
         archiveUrl: inst?.url || '',
         lessons: filteredLessons,
         connected: filteredConnected,
+        storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawEx.id] || null,
       });
     }
   }

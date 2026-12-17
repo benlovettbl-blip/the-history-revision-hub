@@ -1,0 +1,212 @@
+{
+  "pilotVersion": 3,
+  "tours": [
+    {
+      "id": "ks2benin_02",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Brass Plaque of the Royal Palace Entrance",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_02_palace_entrance_plaque_bm.jpg",
+      "styleSuffix": "speaking warmly, clearly, and at a lively child-friendly pace for 7 to 11 year olds, like a friendly museum curator helping children imagine the real royal palace",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Pythons & Palace Pillars",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 16,
+          "text": "Imagine stepping into a grand West African palace five hundred years ago. Tall wooden pillars glitter with brass — and a bronze python slides head-first above this doorway."
+        },
+        {
+          "id": "b2",
+          "label": "The Oba’s Shining Wall",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 62,
+          "text": "Skilled metal-workers melted brass for the Oba — Benin’s king — turning palace walls into shining picture books."
+        },
+        {
+          "id": "b3",
+          "label": "The White Museum Number",
+          "scale": 2.6,
+          "originX": 10,
+          "originY": 91,
+          "spotlight": {
+            "xPct": 6.2,
+            "yPct": 91.2,
+            "rxPct": 4.0,
+            "ryPct": 2.6,
+            "delaySec": 1.1,
+            "holdSec": 3.6
+          },
+          "text": "Now spot that tiny white number on the bottom-left ankle. Museum staff in London painted it after British troops invaded Benin City in 1897 and took the brasses away."
+        },
+        {
+          "id": "b4",
+          "label": "Where Treasures Belong",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One small painted number, and one big question: where do royal treasures belong?"
+        }
+      ]
+    },
+    {
+      "id": "sbe_02",
+      "unitId": "second_british_empire",
+      "title": "East India Company Copper 20 Cash Coin",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
+      "styleSuffix": "speaking at a brisk, crisp, engaging British pace for 11 to 14 year olds — energetic historical detective intrigue, sharp contrast, never sluggish",
+      "defaultPauseAfterSec": 0.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Persian Script & XX.CASH.",
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 50,
+          "text": "Barely bigger than a two-pence piece, this scrap of copper helped a London business rule millions. On the left, flowing Persian — the language of India’s old Mughal emperors — meets neat English capitals: twenty cash."
+        },
+        {
+          "id": "b2",
+          "label": "Lions, Shield & 1803",
+          "scale": 2.05,
+          "originX": 75,
+          "originY": 52,
+          "text": "Flip to the other side, and power changes face. Two lions grip banners round a European shield, stamped eighteen-oh-three and ringed by East India Company."
+        },
+        {
+          "id": "b3",
+          "label": "Birmingham Steam Rim",
+          "scale": 2.55,
+          "originX": 75,
+          "originY": 18,
+          "text": "That razor-sharp beaded rim reveals a hidden journey. No local smith struck it by hand — steam presses in a Birmingham factory hammered thousands and shipped them in barrels to Madras."
+        },
+        {
+          "id": "b4",
+          "label": "A Company Acting Like a King",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One coin in a shopper’s palm — showing a private London company minting India’s money from an English factory floor."
+        }
+      ]
+    },
+    {
+      "id": "uscr_04",
+      "unitId": "us_civil_rights",
+      "title": "Official Programme: March on Washington",
+      "keyStage": "GCSE",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
+      "styleSuffix": "speaking with warm, incisive British historian authority and conversational momentum for GCSE students, letting real human stakes and quoted words breathe",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Pocket Crease & Item 7 Typo",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 54,
+          "spotlight": {
+            "xPct": 72.2,
+            "yPct": 55.0,
+            "rxPct": 4.2,
+            "ryPct": 1.15,
+            "delaySec": 6.8,
+            "holdSec": 4.8
+          },
+          "text": "Someone folded this cheap sheet square and tucked it into a pocket in the August heat of nineteen-sixty-three. That overnight rush still shows in Item seven: Agricultural Implement Wokers — missing the letter r. Printed hours before a quarter of a million marchers arrived, mistakes stayed on the page."
+        },
+        {
+          "id": "b2",
+          "label": "Item 5: Six Honoured, Zero Keynotes",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 44,
+          "text": "Item five exposes a sharper tension inside the coalition. Six women are named — including Rosa Parks, Little Rock activist Daisy Bates, and Myrlie Evers, whose husband Medgar had been murdered two months earlier. Yet across all eighteen slots, not one woman holds a keynote speech."
+        },
+        {
+          "id": "b3",
+          "label": "Items 14 & 16: “Remarks”",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 78,
+          "text": "Near the bottom, gospel singer Mahalia Jackson precedes Martin Luther King’s understated slot: just one word, Remarks. Nothing printed here predicts I Have a Dream — until Jackson called out behind him mid-speech, Tell them about the dream, Martin."
+        },
+        {
+          "id": "b4",
+          "label": "What Paper Remembers",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.6,
+          "text": "One folded handout holds both the careful compromises on the page — and the unscripted moment that broke past them."
+        }
+      ]
+    },
+    {
+      "id": "shoah_06",
+      "unitId": "the_shoah",
+      "title": "Japanese Transit Visa Issued by Chiune Sugihara",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/sugihara_visas_for_life_1940.jpg",
+      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, letting dates, names, and physical facts carry the weight",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Kaunas · 22 August 1940",
+          "scale": 1.95,
+          "originX": 12,
+          "originY": 38,
+          "pauseAfterSec": 1.8,
+          "text": "Twenty-second of August, nineteen-forty. Kaunas, Lithuania. Left of the stitched binding sits the purple seal of the Japanese Consulate."
+        },
+        {
+          "id": "b2",
+          "label": "The Curaçao Loophole",
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 22,
+          "pauseAfterSec": 2.2,
+          "text": "Above it, Dutch consul Jan Zwartendijk noted in black ink that Curaçao required no entry visa — a loophole letting trapped Jewish refugees cross Soviet territory. Defying three orders from Tokyo, Chiune Sugihara hand-wrote these Japanese transit columns."
+        },
+        {
+          "id": "b3",
+          "label": "Vladivostok & Japan · 1941",
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 54,
+          "pauseAfterSec": 0.6,
+          "text": "On page thirteen, a red Soviet exit stamp marks Vladivostok in February nineteen-forty-one, beside Japanese harbour seals from April."
+        },
+        {
+          "id": "b4",
+          "label": "Emil Jakubovič’s Passage",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "Ink, thread, and paper — carrying one man, Emil Jakubovič, nine thousand kilometres to safety."
+        }
+      ]
+    }
+  ]
+}

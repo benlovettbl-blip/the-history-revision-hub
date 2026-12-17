@@ -1,0 +1,296 @@
+{
+  "ks2benin_02": {
+    "hash": "e8a6f5f8af334bfc",
+    "engine": "gemini_studio",
+    "durationSec": 43.57,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "f201bc0c9e54",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "340e453b4643",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "0090be3965e0",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "3afccd9f0e9c",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Pythons & Palace Pillars",
+        "startSec": 0,
+        "endSec": 13.25,
+        "scale": 2.15,
+        "originX": 62,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Imagine stepping into a grand West African palace five hundred years ago. Tall wooden pillars glitter with brass — and a bronze python slides head-first above this doorway."
+      },
+      {
+        "id": "b2",
+        "label": "The Oba’s Shining Wall",
+        "startSec": 13.6,
+        "endSec": 22.27,
+        "scale": 1.55,
+        "originX": 50,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Skilled metal-workers melted brass for the Oba — Benin’s king — turning palace walls into shining picture books."
+      },
+      {
+        "id": "b3",
+        "label": "The White Museum Number",
+        "startSec": 22.62,
+        "endSec": 35.2,
+        "scale": 2.6,
+        "originX": 10,
+        "originY": 91,
+        "spotlight": {
+          "xPct": 6.2,
+          "yPct": 91.2,
+          "rxPct": 4,
+          "ryPct": 2.6,
+          "delaySec": 1.1,
+          "holdSec": 3.6
+        },
+        "text": "Now spot that tiny white number on the bottom-left ankle. Museum staff in London painted it after British troops invaded Benin City in 1897 and took the brasses away."
+      },
+      {
+        "id": "b4",
+        "label": "Where Treasures Belong",
+        "startSec": 35.55,
+        "endSec": 43.07,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "One small painted number, and one big question: where do royal treasures belong?"
+      }
+    ]
+  },
+  "sbe_02": {
+    "hash": "9a3af483d7c48619",
+    "engine": "gemini_studio",
+    "durationSec": 50.22,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "c6b816dff4d6",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6b628c26f8ae",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "9468eb512b0b",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "5a8aae5af293",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Persian Script & XX.CASH.",
+        "startSec": 0,
+        "endSec": 14.81,
+        "scale": 2.05,
+        "originX": 25,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Barely bigger than a two-pence piece, this scrap of copper helped a London business rule millions. On the left, flowing Persian — the language of India’s old Mughal emperors — meets neat English capitals: twenty cash."
+      },
+      {
+        "id": "b2",
+        "label": "Lions, Shield & 1803",
+        "startSec": 15.11,
+        "endSec": 27.04,
+        "scale": 2.05,
+        "originX": 75,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Flip to the other side, and power changes face. Two lions grip banners round a European shield, stamped eighteen-oh-three and ringed by East India Company."
+      },
+      {
+        "id": "b3",
+        "label": "Birmingham Steam Rim",
+        "startSec": 27.34,
+        "endSec": 40.65,
+        "scale": 2.55,
+        "originX": 75,
+        "originY": 18,
+        "spotlight": null,
+        "text": "That razor-sharp beaded rim reveals a hidden journey. No local smith struck it by hand — steam presses in a Birmingham factory hammered thousands and shipped them in barrels to Madras."
+      },
+      {
+        "id": "b4",
+        "label": "A Company Acting Like a King",
+        "startSec": 40.95,
+        "endSec": 49.72,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "One coin in a shopper’s palm — showing a private London company minting India’s money from an English factory floor."
+      }
+    ]
+  },
+  "uscr_04": {
+    "hash": "85bf699d458cfc30",
+    "engine": "gemini_studio",
+    "durationSec": 71.01,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "514d66759ea5",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "62710213b8d3",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "78047dd67651",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "2a7769326346",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Pocket Crease & Item 7 Typo",
+        "startSec": 0,
+        "endSec": 22.86,
+        "scale": 2.15,
+        "originX": 52,
+        "originY": 54,
+        "spotlight": {
+          "xPct": 72.2,
+          "yPct": 55,
+          "rxPct": 4.2,
+          "ryPct": 1.15,
+          "delaySec": 6.8,
+          "holdSec": 4.8
+        },
+        "text": "Someone folded this cheap sheet square and tucked it into a pocket in the August heat of nineteen-sixty-three. That overnight rush still shows in Item seven: Agricultural Implement Wokers — missing the letter r. Printed hours before a quarter of a million marchers arrived, mistakes stayed on the page."
+      },
+      {
+        "id": "b2",
+        "label": "Item 5: Six Honoured, Zero Keynotes",
+        "startSec": 23.21,
+        "endSec": 44.01,
+        "scale": 2.2,
+        "originX": 46,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Item five exposes a sharper tension inside the coalition. Six women are named — including Rosa Parks, Little Rock activist Daisy Bates, and Myrlie Evers, whose husband Medgar had been murdered two months earlier. Yet across all eighteen slots, not one woman holds a keynote speech."
+      },
+      {
+        "id": "b3",
+        "label": "Items 14 & 16: “Remarks”",
+        "startSec": 44.36,
+        "endSec": 62.12,
+        "scale": 2.2,
+        "originX": 52,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Near the bottom, gospel singer Mahalia Jackson precedes Martin Luther King’s understated slot: just one word, Remarks. Nothing printed here predicts I Have a Dream — until Jackson called out behind him mid-speech, Tell them about the dream, Martin."
+      },
+      {
+        "id": "b4",
+        "label": "What Paper Remembers",
+        "startSec": 62.47,
+        "endSec": 70.41,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "One folded handout holds both the careful compromises on the page — and the unscripted moment that broke past them."
+      }
+    ]
+  },
+  "shoah_06": {
+    "hash": "52b1a3eead19d4f3",
+    "engine": "gemini_studio",
+    "durationSec": 60.17,
+    "backdropStyle": "solemn_dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "93941f8afa4e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "86ae0fad3cca",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "c312ceb78c9d",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "225505c7407a",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Kaunas · 22 August 1940",
+        "startSec": 0,
+        "endSec": 12.47,
+        "scale": 1.95,
+        "originX": 12,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Twenty-second of August, nineteen-forty. Kaunas, Lithuania. Left of the stitched binding sits the purple seal of the Japanese Consulate."
+      },
+      {
+        "id": "b2",
+        "label": "The Curaçao Loophole",
+        "startSec": 14.27,
+        "endSec": 35.47,
+        "scale": 2.15,
+        "originX": 28,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Above it, Dutch consul Jan Zwartendijk noted in black ink that Curaçao required no entry visa — a loophole letting trapped Jewish refugees cross Soviet territory. Defying three orders from Tokyo, Chiune Sugihara hand-wrote these Japanese transit columns."
+      },
+      {
+        "id": "b3",
+        "label": "Vladivostok & Japan · 1941",
+        "startSec": 37.67,
+        "endSec": 49.12,
+        "scale": 2.05,
+        "originX": 72,
+        "originY": 54,
+        "spotlight": null,
+        "text": "On page thirteen, a red Soviet exit stamp marks Vladivostok in February nineteen-forty-one, beside Japanese harbour seals from April."
+      },
+      {
+        "id": "b4",
+        "label": "Emil Jakubovič’s Passage",
+        "startSec": 49.72,
+        "endSec": 58.67,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Ink, thread, and paper — carrying one man, Emil Jakubovič, nine thousand kilometres to safety."
+      }
+    ]
+  }
+}

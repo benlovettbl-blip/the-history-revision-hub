@@ -8,7 +8,7 @@
  */
 
 import './museum_v2.css';
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, resolveAudioUrl } from './assets.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
 import {
   MUSEUM_V2_ERAS,
@@ -30,7 +30,45 @@ const state = {
   leftTab: 'photo', // 'photo' | 'story'
   hideLabelMode: false,
   loupeActive: false,
+  tourAudio: null,
+  tourBeatIdx: 0,
+  tourPlaying: false,
+  tourPauseBetweenBeats: false,
+  tourAwaitContinue: false,
+  tourTranscriptOpen: false,
 };
+
+function formatTimeSec(sec) {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${m}:${String(rem).padStart(2, '0')}`;
+}
+
+function stopTourAudio() {
+  if (state.tourAudio) {
+    try {
+      state.tourAudio.pause();
+      state.tourAudio.onended = null;
+      state.tourAudio.ontimeupdate = null;
+      state.tourAudio.src = '';
+    } catch (_) {}
+    state.tourAudio = null;
+  }
+  state.tourPlaying = false;
+  state.tourAwaitContinue = false;
+}
+
+function pauseAllOtherPageAudio() {
+  if (typeof document === 'undefined') return;
+  document.querySelectorAll('audio').forEach((a) => {
+    if (a !== state.tourAudio && !a.paused) {
+      try {
+        a.pause();
+      } catch (_) {}
+    }
+  });
+}
 
 function escapeHtml(val) {
   return String(val ?? '')
@@ -116,6 +154,7 @@ function ensureLightboxDialog() {
     document.body.appendChild(dlg);
 
     dlg.addEventListener('close', () => {
+      stopTourAudio();
       const lens = document.getElementById('mv2-loupe-lens');
       if (lens) lens.style.display = 'none';
       dlg.returnValue = '';
@@ -148,6 +187,7 @@ function ensureLightboxDialog() {
     });
 
     dlg.querySelector('#mv2-btn-hidelabel')?.addEventListener('click', () => {
+      stopTourAudio();
       state.hideLabelMode = !state.hideLabelMode;
       const ex = getMuseumV2ExhibitById(state.activeExhibitId, { ks2Only: isKs2Scope(state.unitScope) });
       if (ex) renderLightboxContent(ex);
@@ -155,6 +195,7 @@ function ensureLightboxDialog() {
 
     dlg.querySelector('#mv2-btn-loupe')?.addEventListener('click', () => {
       if (state.leftTab !== 'photo') {
+        stopTourAudio();
         state.leftTab = 'photo';
         const ex = getMuseumV2ExhibitById(state.activeExhibitId, { ks2Only: isKs2Scope(state.unitScope) });
         if (ex) renderLeftStage(ex);
@@ -205,6 +246,73 @@ function ensureLightboxDialog() {
   return dlg;
 }
 
+function applyTourBeatVisual(ex, beatIdx) {
+  const tour = ex?.storyTour;
+  if (!tour?.beats?.length) return;
+  const clamped = Math.max(0, Math.min(beatIdx, tour.beats.length - 1));
+  state.tourBeatIdx = clamped;
+  const beat = tour.beats[clamped];
+  const isSolemn = tour.tone === 'solemn' || ex.tone === 'solemn';
+
+  const imgWrap = document.getElementById('mv2-tour-zoom-target');
+  if (imgWrap) {
+    imgWrap.style.transformOrigin = `${Number(beat.originX ?? 50)}% ${Number(beat.originY ?? 50)}%`;
+    imgWrap.style.transform = `scale(${Number(beat.scale ?? 1)})`;
+  }
+
+  const spotEl = document.getElementById('mv2-tour-spotlight');
+  if (spotEl) {
+    spotEl.classList.remove('is-visible');
+    if (!isSolemn && beat.spotlight) {
+      const sp = beat.spotlight;
+      spotEl.style.left = `${Number(sp.xPct ?? 50)}%`;
+      spotEl.style.top = `${Number(sp.yPct ?? 50)}%`;
+      spotEl.style.width = `${Number(sp.rxPct ?? 6) * 2}%`;
+      spotEl.style.height = `${Number(sp.ryPct ?? 4) * 2}%`;
+      spotEl.style.animationDelay = `${Math.max(0, Number(sp.delaySec ?? 0.9))}s`;
+      // Force clean animation restart on beat change
+      void spotEl.offsetWidth;
+      spotEl.classList.add('is-visible');
+    }
+  }
+
+  const labelEl = document.getElementById('mv2-tour-beat-label');
+  if (labelEl) {
+    labelEl.textContent = `${clamped + 1} / ${tour.beats.length} · ${beat.label}`;
+  }
+
+  document.querySelectorAll('[data-tour-beat]').forEach((btn) => {
+    const idx = Number(btn.getAttribute('data-tour-beat'));
+    btn.setAttribute('aria-current', idx === clamped ? 'step' : 'false');
+    btn.classList.toggle('is-active', idx === clamped);
+  });
+
+  const transcriptBody = document.getElementById('mv2-tour-transcript-text');
+  if (transcriptBody) transcriptBody.textContent = beat.text || '';
+}
+
+function updateTourPlayUi(ex) {
+  const playBtn = document.getElementById('mv2-tour-play');
+  const timeEl = document.getElementById('mv2-tour-time');
+  const tour = ex?.storyTour;
+  if (playBtn) {
+    if (state.tourAwaitContinue) {
+      playBtn.innerHTML = 'Continue &rarr;';
+      playBtn.setAttribute('aria-label', 'Continue to next beat');
+    } else if (state.tourPlaying) {
+      playBtn.innerHTML = '&#10074;&#10074; Pause';
+      playBtn.setAttribute('aria-label', 'Pause audio close-look');
+    } else {
+      playBtn.innerHTML = '&#9654; Play';
+      playBtn.setAttribute('aria-label', 'Play audio close-look');
+    }
+  }
+  if (timeEl && tour) {
+    const cur = state.tourAudio ? state.tourAudio.currentTime : tour.beats[state.tourBeatIdx]?.startSec || 0;
+    timeEl.textContent = `${formatTimeSec(cur)} / ${formatTimeSec(tour.durationSec)}`;
+  }
+}
+
 async function renderLeftStage(ex) {
   const leftContent = document.getElementById('mv2-dlg-left-content');
   const switcher = document.getElementById('mv2-dlg-left-switcher');
@@ -213,11 +321,12 @@ async function renderLeftStage(ex) {
   const hasStoryTour = Boolean(ex.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0);
   if (state.leftTab !== 'story' || !hasStoryTour) state.leftTab = 'photo';
 
+  leftContent.classList.toggle('has-switcher', hasStoryTour);
   switcher.style.display = hasStoryTour ? '' : 'none';
   switcher.innerHTML = hasStoryTour
     ? `
       <button type="button" class="mv2-stage-tab" data-mv2-left-tab="photo" aria-pressed="${state.leftTab === 'photo'}">Object Photo</button>
-      <button type="button" class="mv2-stage-tab" data-mv2-left-tab="story" aria-pressed="${state.leftTab === 'story'}">&#9654; Audio Close-Look</button>
+      <button type="button" class="mv2-stage-tab" data-mv2-left-tab="story" aria-pressed="${state.leftTab === 'story'}">&#9654; Audio Close-Look (${formatTimeSec(ex.storyTour.durationSec)})</button>
     `
     : '';
 
@@ -225,6 +334,7 @@ async function renderLeftStage(ex) {
     btn.addEventListener('click', () => {
       const nextTab = btn.getAttribute('data-mv2-left-tab');
       if (nextTab === state.leftTab) return;
+      stopTourAudio();
       state.leftTab = nextTab;
       if (state.leftTab !== 'photo') {
         state.loupeActive = false;
@@ -237,12 +347,160 @@ async function renderLeftStage(ex) {
   });
 
   if (state.leftTab === 'story' && hasStoryTour) {
+    const tour = ex.storyTour;
+    const isSolemn = tour.tone === 'solemn' || ex.tone === 'solemn';
+    const beat0 = tour.beats[state.tourBeatIdx] || tour.beats[0];
+    const backdropStyle = isSolemn
+      ? 'solemn_dark'
+      : tour.backdropStyle || (ex.lightBackdrop ? 'parchment_paper' : 'dark');
+    const isParchment = backdropStyle.startsWith('parchment');
+    const targetClasses = ['mv2-tour-zoom-target'];
+    if (backdropStyle === 'parchment_blend') targetClasses.push('is-cutout-blend');
+    else if (backdropStyle === 'parchment_paper') targetClasses.push('is-paper-shadow');
+    else if (ex.lightBackdrop) targetClasses.push('mv2-archival-mat');
+
     leftContent.innerHTML = `
-      <div class="mv2-story-card">
-        <div class="mv2-dlg-eyebrow">Audio Close-Look</div>
-        <h2>${escapeHtml(ex.title)}</h2>
-        <p>${escapeHtml(ex.storyTour.summary || '')}</p>
+      <div class="mv2-tour-shell ${isSolemn ? 'is-solemn' : ''}">
+        <div class="mv2-tour-viewport ${isParchment ? 'is-parchment-mat' : ''}">
+          <div id="mv2-tour-zoom-target" class="${targetClasses.join(' ')}">
+            <img src="${escapeHtml(getAssetUrl(ex.image))}" alt="${escapeHtml(ex.alt || ex.title)}" />
+            ${isSolemn ? '' : '<span id="mv2-tour-spotlight" class="mv2-tour-spotlight" aria-hidden="true"></span>'}
+          </div>
+          <div class="mv2-tour-caption-bar">
+            <span id="mv2-tour-beat-label">${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}</span>
+            <span class="mv2-tour-voice">${escapeHtml(tour.voiceLabel || 'British Historian')}</span>
+          </div>
+        </div>
+
+        <div class="mv2-tour-controls">
+          <button type="button" class="mv2-btn-gold" id="mv2-tour-play">&#9654; Play</button>
+          <div class="mv2-tour-beats" role="group" aria-label="Close-look beats">
+            ${tour.beats
+              .map(
+                (b, i) =>
+                  `<button type="button" class="mv2-tour-beat-pill ${i === state.tourBeatIdx ? 'is-active' : ''}" data-tour-beat="${i}" title="${escapeHtml(b.label)}" aria-current="${i === state.tourBeatIdx ? 'step' : 'false'}">${i + 1}</button>`,
+              )
+              .join('')}
+          </div>
+          <span class="mv2-tour-time" id="mv2-tour-time">0:00 / ${formatTimeSec(tour.durationSec)}</span>
+          <label class="mv2-tour-pause-toggle" title="Pause automatically after each beat for class discussion">
+            <input type="checkbox" id="mv2-tour-pause-chk" ${state.tourPauseBetweenBeats ? 'checked' : ''} />
+            <span>Pause at beats</span>
+          </label>
+          <button type="button" class="mv2-ctrl-btn mv2-tour-tr-btn" id="mv2-tour-tr-btn" aria-expanded="${state.tourTranscriptOpen}">Transcript</button>
+        </div>
+
+        <div class="mv2-tour-transcript" id="mv2-tour-transcript" style="${state.tourTranscriptOpen ? '' : 'display:none;'}">
+          <p id="mv2-tour-transcript-text">${escapeHtml(beat0.text)}</p>
+        </div>
       </div>`;
+
+    applyTourBeatVisual(ex, state.tourBeatIdx);
+
+    const ensureAudio = () => {
+      if (state.tourAudio) return state.tourAudio;
+      const audio = new Audio(resolveAudioUrl(tour.audio));
+      audio.preload = 'metadata';
+      audio.ontimeupdate = () => {
+        const cur = audio.currentTime || 0;
+        const activeBeat = tour.beats[state.tourBeatIdx];
+        if (state.tourPauseBetweenBeats && state.tourPlaying && activeBeat && cur >= activeBeat.endSec && state.tourBeatIdx < tour.beats.length - 1) {
+          audio.pause();
+          state.tourPlaying = false;
+          state.tourAwaitContinue = true;
+          updateTourPlayUi(ex);
+          return;
+        }
+        let matchedIdx = state.tourBeatIdx;
+        for (let idx = tour.beats.length - 1; idx >= 0; idx--) {
+          if (cur >= tour.beats[idx].startSec - 0.15) {
+            matchedIdx = idx;
+            break;
+          }
+        }
+        if (matchedIdx !== state.tourBeatIdx) {
+          applyTourBeatVisual(ex, matchedIdx);
+        }
+        updateTourPlayUi(ex);
+      };
+      audio.onended = () => {
+        state.tourPlaying = false;
+        state.tourAwaitContinue = false;
+        updateTourPlayUi(ex);
+      };
+      state.tourAudio = audio;
+      return audio;
+    };
+
+    const jumpToBeat = (idx, autoPlay = false) => {
+      const clamped = Math.max(0, Math.min(idx, tour.beats.length - 1));
+      state.tourAwaitContinue = false;
+      applyTourBeatVisual(ex, clamped);
+      const audio = ensureAudio();
+      const targetSec = tour.beats[clamped].startSec || 0;
+      const seek = () => {
+        try {
+          audio.currentTime = targetSec;
+        } catch (_) {}
+      };
+      if (audio.readyState >= 1) seek();
+      else audio.addEventListener('loadedmetadata', seek, { once: true });
+      if (autoPlay) {
+        pauseAllOtherPageAudio();
+        audio.play().then(() => {
+          state.tourPlaying = true;
+          updateTourPlayUi(ex);
+        }).catch(() => {});
+      } else {
+        updateTourPlayUi(ex);
+      }
+    };
+
+    document.getElementById('mv2-tour-play')?.addEventListener('click', () => {
+      const audio = ensureAudio();
+      if (state.tourAwaitContinue) {
+        jumpToBeat(Math.min(tour.beats.length - 1, state.tourBeatIdx + 1), true);
+        return;
+      }
+      if (state.tourPlaying && !audio.paused) {
+        audio.pause();
+        state.tourPlaying = false;
+        updateTourPlayUi(ex);
+        return;
+      }
+      pauseAllOtherPageAudio();
+      if (audio.ended || (audio.currentTime === 0 && state.tourBeatIdx > 0)) {
+        const t = tour.beats[state.tourBeatIdx]?.startSec || 0;
+        try {
+          audio.currentTime = t;
+        } catch (_) {}
+      }
+      audio.play().then(() => {
+        state.tourPlaying = true;
+        updateTourPlayUi(ex);
+      }).catch(() => {});
+    });
+
+    leftContent.querySelectorAll('[data-tour-beat]').forEach((btn) => {
+      btn.addEventListener('click', () => jumpToBeat(Number(btn.getAttribute('data-tour-beat')), state.tourPlaying));
+    });
+
+    document.getElementById('mv2-tour-pause-chk')?.addEventListener('change', (e) => {
+      state.tourPauseBetweenBeats = Boolean(e.target.checked);
+      if (!state.tourPauseBetweenBeats && state.tourAwaitContinue) {
+        state.tourAwaitContinue = false;
+        updateTourPlayUi(ex);
+      }
+    });
+
+    document.getElementById('mv2-tour-tr-btn')?.addEventListener('click', (e) => {
+      state.tourTranscriptOpen = !state.tourTranscriptOpen;
+      const box = document.getElementById('mv2-tour-transcript');
+      if (box) box.style.display = state.tourTranscriptOpen ? '' : 'none';
+      e.currentTarget.setAttribute('aria-expanded', String(state.tourTranscriptOpen));
+    });
+
+    updateTourPlayUi(ex);
     return;
   }
 
@@ -440,6 +698,7 @@ function renderLightboxContent(ex) {
 }
 
 export function openMuseumV2Exhibit(exhibitId) {
+  stopTourAudio();
   const ks2Only = isKs2Scope(state.unitScope === 'ALL' ? '' : state.unitScope);
   const ex = getMuseumV2ExhibitById(exhibitId, { ks2Only });
   if (!ex) return;
@@ -448,6 +707,8 @@ export function openMuseumV2Exhibit(exhibitId) {
 
   state.activeExhibitId = ex.id;
   state.leftTab = 'photo';
+  state.tourBeatIdx = 0;
+  state.tourTranscriptOpen = false;
   renderLightboxContent(ex);
   if (!dlg.open) dlg.showModal();
 }
@@ -492,7 +753,7 @@ async function renderStageBody() {
                 <p class="mv2-card-hook">${escapeHtml(ex.hook)}</p>
                 <div class="mv2-card-meta">
                   <span>${escapeHtml(ex.archiveName)}</span>
-                  <span class="mv2-card-cta">Inspect &rarr;</span>
+                  <span class="mv2-card-cta">${ex.storyTour ? '&#127911; Audio Close-Look &rarr;' : 'Inspect &rarr;'}</span>
                 </div>
               </div>
             </button>`,

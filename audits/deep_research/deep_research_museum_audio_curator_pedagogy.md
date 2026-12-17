@@ -96,3 +96,29 @@ Rather than attempting 192 rushed audio renders at once:
 2. Enforce **age-tiered budgets** (`30–45s` KS2, `45–65s` KS3, `60–85s` GCSE, `40–60s` Solemn with pauses).
 3. **Zero Wall-Label Redundancy** — script speaks *around and through* visual details visible under the loupe/pan rather than reading card copy.
 4. Preserve **Zero-Spoiler Mystery & Multi-Perspective Voice** where appropriate, switching seamlessly to **quiet solemn mediation** for `tone: 'solemn'`.
+
+---
+
+## 6. Pilot V2 Addendum: Object-Type Variation & Developmental Context Scaffolding
+
+Following critical audit of the initial 4 Pilot V1 recordings alongside **Smarthistory** object-interpretation patterns, **Neil MacGregor’s** *A History of the World in 100 Objects* ("micro-to-macro" craft), **Falk & Dierking’s *Contextual Model of Learning***, and **Sweller’s *Cognitive Load Theory***, three structural upgrades govern Pilot V2 and all future Museum V2 tours:
+
+1. **Object-Type Pace & Entry-Move Variation (Eliminating Template Sameness):**
+   Never open every tour with an identical *"Look at..."* command or repeat one fixed four-beat essay cadence across a gallery:
+   - **Sculptures & Reliefs (`ks2benin_02` · Tactile Scale & Wonder):** Moderate, sensory pace — open inside the physical room and scale (*"Imagine stepping into a grand West African palace..."*) before zooming into the craft and modern museum trace.
+   - **Coins & Miniature Objects (`sbe_02` · Fast Paradox Detective):** Brisk, snappy Smarthistory pace — open on the contradiction between palm-sized scrap copper and continental power, contrasting both faces before tracing Birmingham’s steam-minted rim.
+   - **Printed Ephemera & Documents (`uscr_04` · Human-Voice Micro-Drama):** Conversational, unhurried momentum — open on human handling and haste (pocket crease, overnight typo), anchor the named individuals accurately, and let quoted spoken words break the printed page.
+   - **Solemn Personal Relics (`shoah_06` · Quiet Archival Witness):** Sparse, unhurried cadence opening on documented date and place with intentional pauses (`1.5s–2.2s`), letting ink, thread, and a real person’s name carry the weight.
+
+2. **Empirical Studio TTS Pacing Calibration:**
+   Gemini Studio Historian voices deliver naturally at ~105–120 wpm rather than 135–145 wpm. To hit researched age ceilings, Pilot V2 tightens spoken budgets:
+   - **KS2 (`ks2benin_02`):** ~75w -> ~35–46s (down from V1 `60.77s`).
+   - **KS3 Coin (`sbe_02`):** ~95w with brisker `styleSuffix` -> ~45–58s (down from V1 `67.71s`).
+   - **GCSE Document (`uscr_04`):** ~145w -> ~68–84s (holding V1’s effective `82.41s` GCSE window while fixing the "six women" factual slip).
+   - **Solemn Witness (`shoah_06`):** ~78w + solemn holds -> ~50–64s (tightened from V1 `75.12s`).
+
+3. **The 70/30 Developmental Scaffolding Balance (Falk & Dierking + Sweller):**
+   Keep roughly 70% anchored to visible surface clues and 30% ultra-concise 5-to-10-word "invisible bridges" calibrated to UK pupils:
+   - Gloss unfamiliar period terms directly inside flow (*"the Oba — Benin’s king"*, *"Persian — the language of India’s old Mughal emperors"*).
+   - Anchor lesser-known historical figures with concrete human stake (*"Myrlie Evers, whose husband Medgar had been murdered two months earlier"*).
+   - Clarify non-obvious bureaucratic mechanisms plainly (*"Curaçao required no entry visa — a loophole letting trapped Jewish refugees cross Soviet territory"*).
