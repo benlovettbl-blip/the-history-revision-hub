@@ -46,7 +46,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_ww2_l1_src_b"
+        "ks2_ww2_l1_src_a"
       ],
       "matchImageSubstrings": [
         "gas_mask_box_1939"
@@ -989,7 +989,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_ww2_l11_src_a"
+        "ks2_ww2_l11_src_c"
       ],
       "matchImageSubstrings": [
         "windermere_raf_orphans_arrival_ch15903"

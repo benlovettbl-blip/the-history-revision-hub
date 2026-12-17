@@ -287,7 +287,7 @@
         "question": "Even though poison gas bombs were never dropped on British towns, why did the government make every child practise wearing masks?"
       },
       "matchSourceIds": [
-        "ks2_ww2_l1_src_b"
+        "ks2_ww2_l1_src_a"
       ],
       "matchImageSubstrings": [
         "gas_mask_box_1939"
@@ -946,7 +946,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "watchQuestion": {
-        "watchCue": "Look at the child’s bright smile, garden tools, and bold lettering.",
+        "watchCue": "Look at the young gardener from behind, their garden tools, and bold lettering.",
         "question": "Why did wartime posters paint gardening as a cheerful march for children instead of simply printing a boring government food notice?"
       },
       "matchSourceIds": [
@@ -1375,7 +1375,7 @@
         "question": "After six years of war, why does seeing military bombers carry young survivors to safety feel like a turning point in 1945?"
       },
       "matchSourceIds": [
-        "ks2_ww2_l11_src_a"
+        "ks2_ww2_l11_src_c"
       ],
       "matchImageSubstrings": [
         "windermere_raf_orphans_arrival_ch15903"

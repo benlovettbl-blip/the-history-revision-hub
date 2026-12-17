@@ -39,7 +39,7 @@ window.UNIT_DATA = {
           },
           {
             "objective": "Explain why every civilian, including school pupils and babies, was required to carry a gas mask in a cardboard box.",
-            "primer": "Examine Source A and the memory of deadly poison gas used in the trenches of the First World War.",
+            "primer": "Examine Source B and the memory of deadly poison gas used in the trenches of the First World War.",
             "question": "Why did the British government insist on issuing gas masks before a single bomb had fallen?"
           },
           {
@@ -49,8 +49,8 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
-          "Source B": "Every man, woman, and schoolchild was issued a rubber civilian gas mask free of charge before war broke out. Inside the green metal canister at the snout, layers of charcoal and filter pads cleaned the air if poison gas was ever dropped, while families carried the mask everywhere on string inside a small square cardboard carton. **Hinge Question:** Why did British people continue carrying their bulky gas mask boxes everywhere for years after the Blitz subsided?",
+          "Source A": "Every man, woman, and schoolchild was issued a rubber civilian gas mask free of charge before war broke out. Inside the green metal canister at the snout, layers of charcoal and filter pads cleaned the air if poison gas was ever dropped, while families carried the mask everywhere on string inside a small square cardboard carton. **Hinge Question:** Why did British people continue carrying their bulky gas mask boxes everywhere for years after the Blitz subsided?",
+          "Source B": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
           "Source C": "Over 1.4 million volunteer ARP wardens patrolled British streets during air raids. They guided citizens to shelters, checked that blackout curtains did not leak light, helped rescue trapped families from bombed rubble, and sounded warning sirens. **Hinge Question:** Why was strict enforcement of the blackout rules by ARP wardens critical to saving civilian lives during German night raids?"
         },
         "delivery_plan": {
@@ -71,7 +71,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Archival Detective Work",
-                "instruction": "Inspect Source A (Schoolchildren in a Playground Gas Mask Drill (1941)) and Source B (British Civilian Rubber Gas Mask and Filter Tin (1939)) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
+                "instruction": "Inspect Source B (Schoolchildren in a Playground Gas Mask Drill (1941)) and Source A (British Civilian Rubber Gas Mask and Filter Tin (1939)) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
               },
               {
                 "time": "42–50m",
@@ -620,31 +620,11 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ww2_l1_src_a",
           "letter": "A",
-          "source_letter": "A",
-          "type": "visual",
-          "src": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
-          "image": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
-          "title": "Source A: Schoolchildren in a Playground Gas Mask Drill (1941)",
-          "caption": "Schoolchildren in a London playground wearing rubber civilian respirators during a regular emergency drill.",
-          "author": "Ministry of Information Official Photographer",
-          "date": "1941",
-          "context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
-          "question_badge": "Source Inference",
-          "question": "Look closely at the children, their teacher, and the brick school building. What clues show how air raids changed school life?",
-          "model_answer": "The teacher and pupils wear rubber gas masks as they march past shattered school windows and a brick blast wall. This shows air raids forced schools to practise emergency drills every day.",
-          "source_context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
-          "text": "Artefact note: Look closely at the brick school behind this line of pupils wearing rubber gas masks. Shattered upper panes and a brick blast wall across the ground-floor windows show how air-raid precautions changed everyday school life.",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
-        },
-        {
-          "id": "ks2_ww2_l1_src_b",
-          "letter": "B",
           "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
           "image": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
-          "title": "Source B: British Civilian Rubber Gas Mask and Filter Tin (1939)",
+          "title": "Source A: British Civilian Rubber Gas Mask and Filter Tin (1939)",
           "caption": "Original British civilian rubber gas mask showing its clear oval eyepiece, olive-brown filter canister, and detached green perforated end cap (1939).",
           "author": "Ministry of Home Security",
           "date": "1939",
@@ -655,8 +635,28 @@ window.UNIT_DATA = {
           "source_context": "Every man, woman, and schoolchild was issued a rubber civilian gas mask free of charge before war broke out. Inside the green metal canister at the snout, layers of charcoal and filter pads cleaned the air if poison gas was ever dropped, while families carried the mask everywhere on string inside a small square cardboard carton. **Hinge Question:** Why did British people continue carrying their bulky gas mask boxes everywhere for years after the Blitz subsided?",
           "text": "Home Office Air Raid Precautions Leaflet No. 2 (July 1939): \"Take care of your gas mask and know how to put it on quickly. Carry it with you wherever you go. Never carry anything else inside the cardboard box, for sharp edges might pierce the rubber or scratch the window. Hold the mask in front of your face with your thumbs inside the straps, thrust your chin well forward into the mask, and pull the straps right over your head.\"",
           "provenance": "Home Office Air Raid Precautions Department, Public Information Leaflet No. 2: Your Gas Mask — How to Keep It and How to Use It (HMSO, July 1939, The National Archives HO 186).",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sB.mp3",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sA.mp3",
           "studio_voice_label": "Home Office Leaflet (July 1939)"
+        },
+        {
+          "id": "ks2_ww2_l1_src_b",
+          "letter": "B",
+          "source_letter": "A",
+          "type": "visual",
+          "src": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
+          "image": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
+          "title": "Source B: Schoolchildren in a Playground Gas Mask Drill (1941)",
+          "caption": "Schoolchildren in a London playground wearing rubber civilian respirators during a regular emergency drill.",
+          "author": "Ministry of Information Official Photographer",
+          "date": "1941",
+          "context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the children, their teacher, and the brick school building. What clues show how air raids changed school life?",
+          "model_answer": "The teacher and pupils wear rubber gas masks as they march past shattered school windows and a brick blast wall. This shows air raids forced schools to practise emergency drills every day.",
+          "source_context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
+          "text": "Artefact note: Look closely at the brick school behind this line of pupils wearing rubber gas masks. Shattered upper panes and a brick blast wall across the ground-floor windows show how air-raid precautions changed everyday school life.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sB.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l1_src_c",
@@ -3612,7 +3612,7 @@ window.UNIT_DATA = {
           },
           {
             "objective": "Understand the complex practical chain of rescue: visas, £50 guarantees, foster homes, and train permits.",
-            "primer": "Inspect Source A and Source B to understand Nicky's scrapbook and record cards.",
+            "primer": "Inspect Source B and Source A to understand Nicky's scrapbook and record cards.",
             "question": "Why was rescuing 669 children an immense administrative and logistical challenge?"
           },
           {
@@ -3622,8 +3622,8 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
-          "Source B": "The British Home Office refused to issue an entry permit for a child unless a British family or charity promised a safe home and a £50 guarantee. To save children before war broke out, Nicholas Winton and his mother sent children's photo cards and appeals to local newspapers, churches, and women's groups across Britain — like this 1939 Stoke-on-Trent newspaper report preserved in his scrapbook. **Hinge Question:** Why were ordinary British foster families in towns like Stoke-on-Trent an essential link in the rescue chain?",
+          "Source A": "The British Home Office refused to issue an entry permit for a child unless a British family or charity promised a safe home and a £50 guarantee. To save children before war broke out, Nicholas Winton and his mother sent children's photo cards and appeals to local newspapers, churches, and women's groups across Britain — like this 1939 Stoke-on-Trent newspaper report preserved in his scrapbook. **Hinge Question:** Why were ordinary British foster families in towns like Stoke-on-Trent an essential link in the rescue chain?",
+          "Source B": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
           "Source C": "In December 1938, Nicholas Winton visited refugee camps in the Sudetenland where families lived in freezing conditions after fleeing the Nazis. Realising children were in mortal danger, Winton set up a desk in a Prague hotel dining room, taking down names of children whose parents were begging him to save them. **Hinge Question:** What motivated a young 29-year-old stockbroker to risk his job and reputation to save children he had never met?"
         },
         "delivery_plan": {
@@ -3644,7 +3644,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Archival Detective Work",
-                "instruction": "Inspect Source A (Nicholas Winton Holding a Young Refugee Child in…) and Source B (Volunteer Rescuer Trevor Chadwick Holding an Infant…) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
+                "instruction": "Inspect Source B (Prague Hotel Alcron Memorial Plaque & Nicholas Winton’s Testimony) and Source A (Kindertransport Refugee Children & 1939 Foster Home Appeal) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
               },
               {
                 "time": "42–50m",
@@ -4182,32 +4182,11 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ww2_l5_src_a",
           "letter": "A",
-          "source_letter": "C",
-          "type": "artefact",
-          "src": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
-          "image": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
-          "title": "Source A: Prague Hotel Alcron Memorial Plaque to Doreen Warriner & Sir Nicholas Winton’s Rescue Testimony",
-          "caption": "Public memorial plaque on the exterior wall of the former Hotel Alcron on Štěpánská Street in Prague honouring British humanitarian Doreen Warriner OBE (1904–1972), who invited Nicholas Winton to Prague in December 1938 and co-led the refugee rescue office.",
-          "author": "Prague Municipal Memorial / Photograph: Mojmir Churavy (CC BY-SA 4.0)",
-          "date": "1938–1939 (Testimony & Prague Memorial)",
-          "context": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
-          "question_badge": "Cause & Consequence",
-          "question": "Look at Doreen Warriner's Prague plaque and read Nicholas Winton's words. What two things did British officials demand before letting a child enter?",
-          "model_answer": "The Prague plaque honours Doreen Warriner, who helped lead the rescue office with Nicholas Winton. Winton explains that every child needed a British foster family and a fifty-pound guarantee.",
-          "source_context": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
-          "text": "Sir Nicholas Winton (recalling the Prague Kindertransport rescue of 1939): \"There was nobody in Prague dealing with the unaccompanied children at all, and parents were desperate to get their sons and daughters out to safety even if they could not escape themselves. The British Home Office agreed to issue an entry permit for every child under seventeen on two strict conditions: we had to find a British foster family willing to care for the child, and deposit a fifty-pound guarantee for their eventual return home.\"",
-          "provenance": "Sir Nicholas Winton MBE (1909–2015), Prague Rescue Oral History Recording (Imperial War Museum Sound Archive) & Hotel Alcron Memorial Plaque, Prague (CC BY-SA 4.0).",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sC.mp3",
-          "studio_voice_label": "Sir Nicholas Winton · Testimony"
-        },
-        {
-          "id": "ks2_ww2_l5_src_b",
-          "letter": "B",
           "source_letter": "D",
           "type": "manuscript",
           "src": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
           "image": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
-          "title": "Source B: Kindertransport Refugee Children & 1939 Foster Home Appeal",
+          "title": "Source A: Kindertransport Refugee Children & 1939 Foster Home Appeal",
           "caption": "Three young Jewish refugee girls shortly after arriving in England in December 1938 (Bundesarchiv, Bild 183-1987-0928-501, CC BY-SA 3.0 DE), paired with a 1939 Stoke-on-Trent newspaper report from Nicholas Winton's scrapbook appealing for British foster families and £50 sponsors.",
           "author": "Bundesarchiv / Helene Rylands (1939 newspaper extract)",
           "date": "1938–1939",
@@ -4218,9 +4197,30 @@ window.UNIT_DATA = {
           "source_context": "The British Home Office refused to issue an entry permit for a child unless a British family or charity promised a safe home and a £50 guarantee. To save children before war broke out, Nicholas Winton and his mother sent children's photo cards and appeals to local newspapers, churches, and women's groups across Britain — like this 1939 Stoke-on-Trent newspaper report preserved in his scrapbook. **Hinge Question:** Why were ordinary British foster families in towns like Stoke-on-Trent an essential link in the rescue chain?",
           "text": "Stoke-on-Trent Newspaper Clipping in Winton's 1939 Scrapbook ('Among The Ladies' by Helene Rylands): \"'We took the train from Euston to Stoke,' Mrs. Hanna Strasser writes, 'and on the journey the children sang songs they could not sing in their own country, and greatly enjoyed their new-found freedom.' One mother wrote from Prague: 'I have a good feeling that my children are out of this hell and are being well cared for. It is like a stone lifted from my heart.' Ten-year-old Michal wrote pleading for a home: 'I can make coffee, wash up, clean shoes and wash floors... and English I would very busy learn.'\"",
           "provenance": "Verbatim extract from 'Among The Ladies: Refugee Children And Heart Rending Tragedies Of Broken Homes' by Helene Rylands (Staffordshire Sentinel / City Times, 1939), preserved in Sir Nicholas Winton's Scrapbook (Yad Vashem / Winton Family Archive).",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sD.mp3",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sA.mp3",
           "studio_voice_label": "1939 Newspaper Clipping · Scrapbook",
           "image_alt": "Three young Jewish refugee girls sitting closely together in warm coats after arriving safely in England in December 1938"
+        },
+        {
+          "id": "ks2_ww2_l5_src_b",
+          "letter": "B",
+          "source_letter": "C",
+          "type": "artefact",
+          "src": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
+          "image": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
+          "title": "Source B: Prague Hotel Alcron Memorial Plaque to Doreen Warriner & Sir Nicholas Winton’s Rescue Testimony",
+          "caption": "Public memorial plaque on the exterior wall of the former Hotel Alcron on Štěpánská Street in Prague honouring British humanitarian Doreen Warriner OBE (1904–1972), who invited Nicholas Winton to Prague in December 1938 and co-led the refugee rescue office.",
+          "author": "Prague Municipal Memorial / Photograph: Mojmir Churavy (CC BY-SA 4.0)",
+          "date": "1938–1939 (Testimony & Prague Memorial)",
+          "context": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at Doreen Warriner's Prague plaque and read Nicholas Winton's words. What two things did British officials demand before letting a child enter?",
+          "model_answer": "The Prague plaque honours Doreen Warriner, who helped lead the rescue office with Nicholas Winton. Winton explains that every child needed a British foster family and a fifty-pound guarantee.",
+          "source_context": "To find foster families in Britain, Winton kept large scrapbooks filled with photographs and details of the children. He showed these books to churches, synagogues, and families who agreed to take children into their homes. For fifty years, Winton never told anyone about the books until his wife found them in the attic in 1988. **Hinge Question:** Why did Nicholas Winton never brag about saving 669 children, keeping his scrapbooks locked in an attic for fifty years?",
+          "text": "Sir Nicholas Winton (recalling the Prague Kindertransport rescue of 1939): \"There was nobody in Prague dealing with the unaccompanied children at all, and parents were desperate to get their sons and daughters out to safety even if they could not escape themselves. The British Home Office agreed to issue an entry permit for every child under seventeen on two strict conditions: we had to find a British foster family willing to care for the child, and deposit a fifty-pound guarantee for their eventual return home.\"",
+          "provenance": "Sir Nicholas Winton MBE (1909–2015), Prague Rescue Oral History Recording (Imperial War Museum Sound Archive) & Hotel Alcron Memorial Plaque, Prague (CC BY-SA 4.0).",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sB.mp3",
+          "studio_voice_label": "Sir Nicholas Winton · Testimony"
         },
         {
           "id": "ks2_ww2_l5_src_c",
@@ -4239,7 +4239,7 @@ window.UNIT_DATA = {
           "model_answer": "Kindertransport trains arrived at Liverpool Street Station to meet British foster families. Carving 'For the Child' in German and Czech honours both the rescuers and the parents left behind.",
           "source_context": "In December 1938, Nicholas Winton visited refugee camps in the Sudetenland where families lived in freezing conditions after fleeing the Nazis. Realising children were in mortal danger, Winton set up a desk in a Prague hotel dining room, taking down names of children whose parents were begging him to save them. **Hinge Question:** What motivated a young 29-year-old stockbroker to risk his job and reputation to save children he had never met?",
           "text": "Artefact note: Bronze statues of a girl standing and a boy sitting beside a strapped suitcase rest on a pale stone plinth at Liverpool Street Station. The words 'Für Das Kind' and 'Pro Dítě' carve 'For the Child' in German and Czech.",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sA.mp3",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sC.mp3",
           "studio_voice_label": "Living Archive Voice"
         }
       ],
@@ -9062,9 +9062,9 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source A capture the transition from wartime terror to peacetime care?",
+          "Source A": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
           "Source B": "At Calgarth, child psychologists, doctors, and volunteer teachers provided care, fresh food, and English lessons. The children had spent years in camps where education was forbidden; learning English helped them rebuild their confidence and prepare for new lives in Britain. **Hinge Question:** How did friendship and solidarity among the 'Windermere Children' help them heal from unimaginable trauma?",
-          "Source C": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?"
+          "Source C": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?"
         },
         "literacy_and_archive_links": [
           "Literacy Link: Tom Palmer's novel 'After the War: From Auschwitz to Ambleside' (Barrington Stoke) — free classroom chapters, maps, and survivor interviews at tompalmer.co.uk/after-the-war/",
@@ -9088,7 +9088,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Archival Detective Work",
-                "instruction": "Inspect Source A (Child Survivors Arriving with Chalk-Numbered…) and Source B (English Language & Rehabilitation Lesson at Calgarth…) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
+                "instruction": "Inspect Source C (Child Survivors Smiling from the Doorway of an RAF Short Stirling…) and Source B (Post-War Refugee Care & Calgarth Estate Report…) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
               },
               {
                 "time": "42–50m",
@@ -9108,7 +9108,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Stage 3 Reading & Remaining Sources",
-                "instruction": "Read Stage 3 (\"The '45 Aid Society & Keeping Real Voices Alive\") and explore Source C (Child Survivors Arriving with Chalk-Numbered Suit…) to complete the historical picture."
+                "instruction": "Read Stage 3 (\"The '45 Aid Society & Keeping Real Voices Alive\") and explore Source A (Child Survivors Arriving with Chalk-Numbered Suit…) to complete the historical picture."
               },
               {
                 "time": "22–42m",
@@ -9650,22 +9650,23 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ww2_l11_src_a",
           "letter": "A",
-          "source_letter": "C",
+          "source_letter": "A",
           "type": "visual",
-          "src": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
-          "image": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
-          "title": "Source A: Child Survivors Smiling from the Doorway of an RAF Short Stirling on Arrival in Britain (August 1945)",
-          "caption": "Official Royal Air Force photograph showing smiling orphaned child survivors peering from the fuselage doorway of a converted RAF Short Stirling heavy bomber with their small suitcase as a British helper lifts the youngest child down the ladder onto British soil.",
-          "author": "Flight Lieutenant Miller, Royal Air Force Official Photographer (Imperial War Museum CH 15903)",
+          "src": "/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg",
+          "image": "/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg",
+          "title": "Source A: Child Survivors Arriving with Chalk-Numbered Suitcases at Carlisle RAF Airfield (August 1945)",
+          "caption": "Archival photograph showing newly arrived child Holocaust survivors having their small chalk-numbered suitcases ('W 160') checked by welcoming British officials at Crosby-on-Eden RAF airfield near Carlisle before boarding coaches to Lake Windermere (August 1945).",
+          "author": "Official Press / Imperial War Museum Archive",
           "date": "August 1945",
-          "context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source A capture the transition from wartime terror to peacetime care?",
-          "question_badge": "Historical Significance",
-          "question": "Why did the Royal Air Force fly orphaned children to Britain inside converted bomber planes like this Short Stirling?",
-          "model_answer": "In August 1945, peacetime passenger planes were scarce, so RAF bombers carried 300 child survivors to safety. Using bombers to rescue children turned machines of war into lifelines of peace.",
-          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source A capture the transition from wartime terror to peacetime care?",
-          "text": "Artefact note: Smiling from the oval doorway of a converted RAF Short Stirling bomber in August 1945, four young camp survivors hold a small suitcase as a British helper lifts the youngest child onto the boarding ladder.",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "context": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
+          "question_badge": "Source Inference",
+          "question": "Look at the chalk-marked suitcase 'W 160' and the officers checking bags beside the huts. What do these details and Ben Helfgott's words tell you about arriving in Cumbria?",
+          "model_answer": "The battered suitcases marked in chalk held all the children owned after surviving the camps. Kind helpers welcomed them calmly without guns or shouting, making Lake Windermere feel like 'Paradise'.",
+          "source_context": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
+          "provenance": "Oral history testimony of Sir Ben Helfgott MBE (1929–2023), Chairman of The '45 Aid Society, recorded in the Lake District Holocaust Project (LDHP) & Imperial War Museum Sound Archive.",
+          "text": "Sir Ben Helfgott MBE (Child Holocaust Survivor, recalling arriving at Lake Windermere in August 1945): \"When our Royal Air Force Stirling bombers landed near Carlisle and the coaches drove us through the green hills to Lake Windermere, we could hardly believe our eyes. For five years we had known only starvation, terror, and barbed wire. Here were clean white sheets on every bed, hot soup and white bread on the tables, and nobody shouting at us or carrying a gun. One of the boys looked out across the water and cried out: 'Boys, we have arrived in Paradise!'\"",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sA.mp3",
+          "studio_voice_label": "Sir Ben Helfgott MBE · Windermere"
         },
         {
           "id": "ks2_ww2_l11_src_b",
@@ -9692,23 +9693,22 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ww2_l11_src_c",
           "letter": "C",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "visual",
-          "src": "/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg",
-          "image": "/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg",
-          "title": "Source C: Child Survivors Arriving with Chalk-Numbered Suitcases at Carlisle RAF Airfield (August 1945)",
-          "caption": "Archival photograph showing newly arrived child Holocaust survivors having their small chalk-numbered suitcases ('W 160') checked by welcoming British officials at Crosby-on-Eden RAF airfield near Carlisle before boarding coaches to Lake Windermere (August 1945).",
-          "author": "Official Press / Imperial War Museum Archive",
+          "src": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+          "image": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+          "title": "Source C: Child Survivors Smiling from the Doorway of an RAF Short Stirling on Arrival in Britain (August 1945)",
+          "caption": "Official Royal Air Force photograph showing smiling orphaned child survivors peering from the fuselage doorway of a converted RAF Short Stirling heavy bomber with their small suitcase as a British helper lifts the youngest child down the ladder onto British soil.",
+          "author": "Flight Lieutenant Miller, Royal Air Force Official Photographer (Imperial War Museum CH 15903)",
           "date": "August 1945",
-          "context": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
-          "question_badge": "Source Inference",
-          "question": "Look at the chalk-marked suitcase 'W 160' and the officers checking bags beside the huts. What do these details and Ben Helfgott's words tell you about arriving in Cumbria?",
-          "model_answer": "The battered suitcases marked in chalk held all the children owned after surviving the camps. Kind helpers welcomed them calmly without guns or shouting, making Lake Windermere feel like 'Paradise'.",
-          "source_context": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
-          "provenance": "Oral history testimony of Sir Ben Helfgott MBE (1929–2023), Chairman of The '45 Aid Society, recorded in the Lake District Holocaust Project (LDHP) & Imperial War Museum Sound Archive.",
-          "text": "Sir Ben Helfgott MBE (Child Holocaust Survivor, recalling arriving at Lake Windermere in August 1945): \"When our Royal Air Force Stirling bombers landed near Carlisle and the coaches drove us through the green hills to Lake Windermere, we could hardly believe our eyes. For five years we had known only starvation, terror, and barbed wire. Here were clean white sheets on every bed, hot soup and white bread on the tables, and nobody shouting at us or carrying a gun. One of the boys looked out across the water and cried out: 'Boys, we have arrived in Paradise!'\"",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sA.mp3",
-          "studio_voice_label": "Sir Ben Helfgott MBE · Windermere"
+          "context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?",
+          "question_badge": "Historical Significance",
+          "question": "Why did the Royal Air Force fly orphaned children to Britain inside converted bomber planes like this Short Stirling?",
+          "model_answer": "In August 1945, peacetime passenger planes were scarce, so RAF bombers carried 300 child survivors to safety. Using bombers to rescue children turned machines of war into lifelines of peace.",
+          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?",
+          "text": "Artefact note: Smiling from the oval doorway of a converted RAF Short Stirling bomber in August 1945, four young camp survivors hold a small suitcase as a British helper lifts the youngest child onto the boarding ladder.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         }
       ],
       "workbook_stages": [

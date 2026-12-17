@@ -1,33 +1,12 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_sB": {
-      "hash": "c25561fab9e2a5b9",
-      "bytes": 120620,
-      "voiceKey": "male_historian",
-      "badge": "Home Office Leaflet (July 1939)",
-      "updatedAt": "2026-11-20T17:02:02.818Z"
-    },
     "lesson_10_sC": {
       "hash": "621859a271fee839",
       "bytes": 111692,
       "voiceKey": "male_historian",
       "badge": "For the Fallen · Remembrance Ode",
       "updatedAt": "2026-11-20T17:02:05.759Z"
-    },
-    "lesson_11_sA": {
-      "hash": "92ee9a28423d0c61",
-      "bytes": 179948,
-      "voiceKey": "male_historian",
-      "badge": "Sir Ben Helfgott MBE · Windermere",
-      "updatedAt": "2026-11-20T17:02:06.271Z"
-    },
-    "lesson_1_sC": {
-      "hash": "3c3e61f72394ebce",
-      "bytes": 125900,
-      "voiceKey": "ww1_british_officer",
-      "badge": "ARP Blackout Order (Sept 1939)",
-      "updatedAt": "2026-11-20T17:02:12.354Z"
     },
     "lesson_2_sB": {
       "hash": "f05ca6dae7c12dfd",
@@ -57,26 +36,12 @@
       "badge": "Lettice Curtis · ATA Pilot Memoir",
       "updatedAt": "2026-11-20T17:02:25.980Z"
     },
-    "lesson_11_sB": {
-      "hash": "74afe7fdb47a2fa6",
-      "bytes": 164780,
-      "voiceKey": "female_historian",
-      "badge": "Alice Goldberger · Calgarth (1945)",
-      "updatedAt": "2026-11-20T17:02:26.469Z"
-    },
     "lesson_4_sC": {
       "hash": "6d3b2cb9d9d7f4cd",
       "bytes": 169580,
       "voiceKey": "male_historian",
       "badge": "Reisepass Nr. 3870 (\"J\" Stamp, 1939)",
       "updatedAt": "2026-11-21T11:34:11.425Z"
-    },
-    "lesson_5_sC": {
-      "hash": "6753189adfafa80d",
-      "bytes": 143372,
-      "voiceKey": "male_historian",
-      "badge": "Sir Nicholas Winton · Testimony",
-      "updatedAt": "2026-11-20T17:02:42.396Z"
     },
     "lesson_6_sB": {
       "hash": "f872bf161188cd0e",
@@ -105,13 +70,6 @@
       "voiceKey": "ww1_british_woman",
       "badge": "Ministry of Health Appeal (1939)",
       "updatedAt": "2026-11-20T17:04:50.247Z"
-    },
-    "lesson_5_sD": {
-      "hash": "e0fb62d3ba6453ac",
-      "bytes": 210188,
-      "voiceKey": "ww1_british_woman",
-      "badge": "1939 Newspaper Clipping · Scrapbook",
-      "updatedAt": "2026-11-20T17:04:50.764Z"
     },
     "lesson_8_sB": {
       "hash": "9e8706badcee4982",
@@ -162,20 +120,6 @@
       "badge": "Living Archive Voice",
       "updatedAt": "2026-12-12T21:23:49.140Z"
     },
-    "lesson_11_sC": {
-      "hash": "3d0f4249921608fa",
-      "bytes": 68588,
-      "voiceKey": "male_historian",
-      "badge": "Living Archive Voice",
-      "updatedAt": "2026-12-12T21:23:49.502Z"
-    },
-    "lesson_1_sA": {
-      "hash": "0270ccfc7a76a4c8",
-      "bytes": 72428,
-      "voiceKey": "male_historian",
-      "badge": "Living Archive Voice",
-      "updatedAt": "2026-12-12T21:23:55.993Z"
-    },
     "lesson_2_sC": {
       "hash": "5d4faecbb8dafbe1",
       "bytes": 73484,
@@ -204,13 +148,6 @@
       "badge": "Living Archive Voice",
       "updatedAt": "2026-12-12T21:23:58.039Z"
     },
-    "lesson_5_sA": {
-      "hash": "276e557695ac4ed4",
-      "bytes": 77036,
-      "voiceKey": "male_historian",
-      "badge": "Living Archive Voice",
-      "updatedAt": "2026-12-12T21:23:58.458Z"
-    },
     "lesson_6_sA": {
       "hash": "a50a6349297c1b49",
       "bytes": 82796,
@@ -231,6 +168,69 @@
       "voiceKey": "male_historian",
       "badge": "Living Archive Voice",
       "updatedAt": "2026-12-12T21:23:59.668Z"
+    },
+    "lesson_1_sA": {
+      "hash": "c25561fab9e2a5b9",
+      "bytes": 120620,
+      "voiceKey": "male_historian",
+      "badge": "Home Office Leaflet (July 1939)",
+      "updatedAt": "2026-11-20T17:02:02.818Z"
+    },
+    "lesson_1_sB": {
+      "hash": "0270ccfc7a76a4c8",
+      "bytes": 72428,
+      "voiceKey": "male_historian",
+      "badge": "Living Archive Voice",
+      "updatedAt": "2026-12-12T21:23:55.993Z"
+    },
+    "lesson_1_sC": {
+      "hash": "3c3e61f72394ebce",
+      "bytes": 125900,
+      "voiceKey": "ww1_british_officer",
+      "badge": "ARP Blackout Order (Sept 1939)",
+      "updatedAt": "2026-11-20T17:02:12.354Z"
+    },
+    "lesson_5_sA": {
+      "hash": "e0fb62d3ba6453ac",
+      "bytes": 210188,
+      "voiceKey": "ww1_british_woman",
+      "badge": "1939 Newspaper Clipping · Scrapbook",
+      "updatedAt": "2026-11-20T17:04:50.764Z"
+    },
+    "lesson_5_sB": {
+      "hash": "6753189adfafa80d",
+      "bytes": 143372,
+      "voiceKey": "male_historian",
+      "badge": "Sir Nicholas Winton · Testimony",
+      "updatedAt": "2026-11-20T17:02:42.396Z"
+    },
+    "lesson_5_sC": {
+      "hash": "276e557695ac4ed4",
+      "bytes": 77036,
+      "voiceKey": "male_historian",
+      "badge": "Living Archive Voice",
+      "updatedAt": "2026-12-12T21:23:58.458Z"
+    },
+    "lesson_11_sA": {
+      "hash": "92ee9a28423d0c61",
+      "bytes": 179948,
+      "voiceKey": "male_historian",
+      "badge": "Sir Ben Helfgott MBE · Windermere",
+      "updatedAt": "2026-11-20T17:02:06.271Z"
+    },
+    "lesson_11_sB": {
+      "hash": "74afe7fdb47a2fa6",
+      "bytes": 164780,
+      "voiceKey": "female_historian",
+      "badge": "Alice Goldberger · Calgarth (1945)",
+      "updatedAt": "2026-11-20T17:02:26.469Z"
+    },
+    "lesson_11_sC": {
+      "hash": "3d0f4249921608fa",
+      "bytes": 68588,
+      "voiceKey": "male_historian",
+      "badge": "Living Archive Voice",
+      "updatedAt": "2026-12-12T21:23:49.502Z"
     }
   }
 }

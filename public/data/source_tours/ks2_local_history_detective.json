@@ -344,7 +344,7 @@
       },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
-        "ks2_local_history_detective_l1_src_a"
+        "ks2_local_history_detective_l1_src_b"
       ],
       "matchImageSubstrings": [
         "l1_src_a_ordnance_survey_19th_century_map"
@@ -908,7 +908,7 @@
       },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
-        "ks2_local_history_detective_l5_src_b"
+        "ks2_local_history_detective_l5_src_c"
       ],
       "matchImageSubstrings": [
         "l5_src_b_ww1_bronze_memorial_plaque_penny"
@@ -1049,7 +1049,7 @@
       },
       "ctaLabel": "Audio Tour (0:28)",
       "matchSourceIds": [
-        "ks2_local_history_detective_l6_src_b"
+        "ks2_local_history_detective_l6_src_a"
       ],
       "matchImageSubstrings": [
         "l6_src_b_vintage_sepia_british_street_photo"

@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_sA": {
-      "hash": "a4de51d6af3122c1",
-      "bytes": 99500,
-      "voiceKey": "male_historian",
-      "badge": "Large-Scale 1880s Ordnance Surve…",
-      "updatedAt": "2026-11-27T14:33:16.936Z"
-    },
-    "lesson_1_sC": {
-      "hash": "339f16129e39ea93",
-      "bytes": 53804,
-      "voiceKey": "male_historian",
-      "badge": "Great and Little Domesday Books…",
-      "updatedAt": "2026-11-27T14:33:17.270Z"
-    },
     "lesson_2_sA": {
       "hash": "c4c00c0b13fc4e97",
       "bytes": 75980,
@@ -35,20 +21,6 @@
       "voiceKey": "male_historian",
       "badge": "Handwritten 1881 Census Enumerat…",
       "updatedAt": "2026-11-27T14:33:19.259Z"
-    },
-    "lesson_6_sA": {
-      "hash": "511c6e8ce64c6905",
-      "bytes": 95468,
-      "voiceKey": "male_historian",
-      "badge": "English Heritage Ceramic Blue Pl…",
-      "updatedAt": "2026-11-27T14:33:19.954Z"
-    },
-    "lesson_6_sC": {
-      "hash": "a7366aef6836781b",
-      "bytes": 58412,
-      "voiceKey": "male_historian",
-      "badge": "Portable Field Tape Recorder Use…",
-      "updatedAt": "2026-11-27T14:33:20.399Z"
     },
     "lesson_3_sC": {
       "hash": "c960947d761b9ede",
@@ -71,27 +43,6 @@
       "badge": "Historic Cast-Iron British Stree…",
       "updatedAt": "2026-11-27T14:33:22.838Z"
     },
-    "lesson_5_sA": {
-      "hash": "dee1ef78032bac63",
-      "bytes": 94796,
-      "voiceKey": "male_historian",
-      "badge": "Parish Church 1914",
-      "updatedAt": "2026-11-27T14:33:24.012Z"
-    },
-    "lesson_5_sC": {
-      "hash": "82131463da233436",
-      "bytes": 74636,
-      "voiceKey": "male_historian",
-      "badge": "Commonwealth War Graves Headston…",
-      "updatedAt": "2026-11-27T14:33:24.470Z"
-    },
-    "lesson_1_sB": {
-      "hash": "9f32508dce64c2ab",
-      "bytes": 71468,
-      "voiceKey": "female_historian",
-      "badge": "Carved Ordnance Survey Benchmark…",
-      "updatedAt": "2026-11-27T14:33:26.001Z"
-    },
     "lesson_2_sB": {
       "hash": "464ac0d18b11b6b0",
       "bytes": 72620,
@@ -113,19 +64,68 @@
       "badge": "Narrowboat Passing Through Woode…",
       "updatedAt": "2026-11-27T14:33:27.634Z"
     },
+    "lesson_1_sA": {
+      "hash": "339f16129e39ea93",
+      "bytes": 53804,
+      "voiceKey": "male_historian",
+      "badge": "Great and Little Domesday Books…",
+      "updatedAt": "2026-11-27T14:33:17.270Z"
+    },
+    "lesson_1_sB": {
+      "hash": "a4de51d6af3122c1",
+      "bytes": 99500,
+      "voiceKey": "male_historian",
+      "badge": "Large-Scale 1880s Ordnance Surve…",
+      "updatedAt": "2026-11-27T14:33:16.936Z"
+    },
+    "lesson_1_sC": {
+      "hash": "9f32508dce64c2ab",
+      "bytes": 71468,
+      "voiceKey": "female_historian",
+      "badge": "Carved Ordnance Survey Benchmark…",
+      "updatedAt": "2026-11-27T14:33:26.001Z"
+    },
+    "lesson_5_sA": {
+      "hash": "dee1ef78032bac63",
+      "bytes": 94796,
+      "voiceKey": "male_historian",
+      "badge": "Parish Church 1914",
+      "updatedAt": "2026-11-27T14:33:24.012Z"
+    },
     "lesson_5_sB": {
+      "hash": "82131463da233436",
+      "bytes": 74636,
+      "voiceKey": "male_historian",
+      "badge": "Commonwealth War Graves Headston…",
+      "updatedAt": "2026-11-27T14:33:24.470Z"
+    },
+    "lesson_5_sC": {
       "hash": "08cba80fd67821b9",
       "bytes": 78764,
       "voiceKey": "female_historian",
       "badge": "First World War Bronze Memorial…",
       "updatedAt": "2026-11-27T14:33:28.150Z"
     },
-    "lesson_6_sB": {
+    "lesson_6_sA": {
       "hash": "b6b8f96642fe26da",
       "bytes": 70892,
       "voiceKey": "female_historian",
       "badge": "Archival c. 1900 Street Photogra…",
       "updatedAt": "2026-11-27T14:33:28.740Z"
+    },
+    "lesson_6_sB": {
+      "hash": "511c6e8ce64c6905",
+      "bytes": 95468,
+      "voiceKey": "male_historian",
+      "badge": "English Heritage Ceramic Blue Pl…",
+      "updatedAt": "2026-11-27T14:33:19.954Z"
+    },
+    "lesson_6_sC": {
+      "hash": "a7366aef6836781b",
+      "bytes": 58412,
+      "voiceKey": "male_historian",
+      "badge": "Portable Field Tape Recorder Use…",
+      "updatedAt": "2026-11-27T14:33:20.399Z"
     }
   }
 }

@@ -173,7 +173,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_6: {
       cardImage: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
       heroCameo: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
-      cameoAlt: "St Paul's Cathedral standing amidst Blitz smoke (December 1940)",
+      cameoAlt: "St Paul's Cathedral standing above bomb-damaged London rubble (1944)",
     },
     lesson_8: {
       cardImage: '/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg',

@@ -342,7 +342,7 @@
         "question": "Before 1840, the person receiving a letter paid high delivery fees. How might a cheap penny stamp change ordinary families’ lives?"
       },
       "matchSourceIds": [
-        "ks2_victorian_britain_l1_src_b"
+        "ks2_victorian_britain_l1_src_c"
       ],
       "matchImageSubstrings": [
         "src_l1_b_penny_black_postage_stamp_1840"
@@ -482,7 +482,7 @@
         "question": "Mine owners could afford grown men, so why did they hire tiny children to crawl through narrow dark tunnels pulling heavy coal?"
       },
       "matchSourceIds": [
-        "ks2_victorian_britain_l2_src_b"
+        "ks2_victorian_britain_l2_src_c"
       ],
       "matchImageSubstrings": [
         "src_l2_b_1842_mines_commission_hurrier_woodcut"
@@ -762,7 +762,7 @@
         "question": "Why might parents have dressed their children in spotless pinafores and sturdy boots on the day a photographer visited Southwark?"
       },
       "matchSourceIds": [
-        "ks2_victorian_britain_l4_src_b"
+        "ks2_victorian_britain_l4_src_a"
       ],
       "matchImageSubstrings": [
         "src_l4_b_victorian_classroom_children_photo"
@@ -1042,7 +1042,7 @@
         "question": "Why did organised football clubs suddenly spread across British towns in the 1870s when earlier factory workers barely had time to rest?"
       },
       "matchSourceIds": [
-        "ks2_victorian_britain_l6_src_b"
+        "ks2_victorian_britain_l6_src_a"
       ],
       "matchImageSubstrings": [
         "src_l6_b_early_victorian_fa_cup_football_team"

@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_victorian_britain_l1_src_b"
+        "ks2_victorian_britain_l1_src_c"
       ],
       "matchImageSubstrings": [
         "src_l1_b_penny_black_postage_stamp_1840"
@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_victorian_britain_l2_src_b"
+        "ks2_victorian_britain_l2_src_c"
       ],
       "matchImageSubstrings": [
         "src_l2_b_1842_mines_commission_hurrier_woodcut"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_victorian_britain_l4_src_b"
+        "ks2_victorian_britain_l4_src_a"
       ],
       "matchImageSubstrings": [
         "src_l4_b_victorian_classroom_children_photo"
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_victorian_britain_l6_src_b"
+        "ks2_victorian_britain_l6_src_a"
       ],
       "matchImageSubstrings": [
         "src_l6_b_early_victorian_fa_cup_football_team"
