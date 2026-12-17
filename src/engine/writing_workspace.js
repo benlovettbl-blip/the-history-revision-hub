@@ -136,7 +136,7 @@ function stripTrailingPeriodParens(raw) {
   return clean;
 }
 
-function buildQuestionGroundedStarters(questionText = '', hints = [], isKs2 = false) {
+export function buildQuestionGroundedStarters(questionText = '', hints = [], isKs2 = false) {
   const q = stripTags(questionText || '').replace(/[?.!]+$/, '').trim();
   const primary = [];
   let pairSecond = null;
@@ -525,7 +525,8 @@ async function buildStageScaffoldData(qMeta, ctx, isKs2) {
   };
 
   const liveQuestionText = String(
-    qMeta?.anchorEl?.querySelector?.('.stage-banner-question, .wb-stem-preview')?.textContent ||
+    qMeta?.anchorEl?.getAttribute?.('data-stage-question') ||
+      qMeta?.anchorEl?.querySelector?.('.stage-question-prompt, .stage-banner-question, .wb-stem-preview')?.textContent ||
       qMeta?.questionText ||
       '',
   )
@@ -553,13 +554,13 @@ async function buildStageScaffoldData(qMeta, ctx, isKs2) {
     if (Array.isArray(saEntry?.passage)) {
       saEntry.passage.slice(0, 3).forEach((p) => {
         const h = stripTags(p?.hint || '');
-        if (h) hints.push(h);
+        if (h && !/^Key point \d+$/i.test(h)) hints.push(h);
       });
     }
     if (hints.length < 2 && Array.isArray(saEntry?.context)) {
       saEntry.context.slice(0, 3 - hints.length).forEach((c) => {
         const h = stripTags(c?.hint || '');
-        if (h) hints.push(h);
+        if (h && !/^Key point \d+$/i.test(h)) hints.push(h);
       });
     }
     if (hints.length === 0) {
@@ -585,7 +586,11 @@ async function buildStageScaffoldData(qMeta, ctx, isKs2) {
     if (Array.isArray(saEntry?.stems)) {
       saEntry.stems.slice(0, 3).forEach((s) => collectLegacy(s?.stem || s, s?.badge || ''));
     }
-    watchOut = stripTags(saEntry?.watch_out || '');
+    const rawWatchOut = stripTags(saEntry?.watch_out || '');
+    watchOut =
+      rawWatchOut.length >= 20 && !/^Link facts directly to the question:/i.test(rawWatchOut)
+        ? rawWatchOut
+        : '';
   } else {
     const matched = findMatchingExamQuestion({
       ...qMeta,
@@ -738,7 +743,7 @@ export function createWritingWorkspaceController({
     clearLeftHighlight();
     if (anchorEl) {
       const host =
-        anchorEl.closest('.unified-stage-header-card, article.ocr-beat-station, details.wb-question-strip, .extended-writing-box, .extended-writing-task-card, .essay-planning-card') ||
+        anchorEl.closest('.hh-stage-question-bar, .unified-stage-header-card, article.ocr-beat-station, details.wb-question-strip, .extended-writing-box, .extended-writing-task-card, .essay-planning-card') ||
         anchorEl;
       if (host) {
         host.classList.add('hh-writing-active-target');

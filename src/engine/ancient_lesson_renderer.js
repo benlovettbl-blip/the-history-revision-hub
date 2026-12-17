@@ -18,10 +18,7 @@
 import { getAssetUrl } from './assets.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import { renderColdOpenLede } from './cold_open_engine.js';
-import {
-  renderStageSpotlightBtnHTML,
-  registerActiveLessonStages,
-} from './classroom_spotlight_and_locator.js';
+// Classroom Spotlight modal removed; Desk-Locator remains in Hero/Resources.
 import { renderGcseDoNowPanelHTML, initGcseDoNowEngine } from './gcse_donow_engine.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
@@ -228,19 +225,6 @@ function ensureAncientLessonStyles() {
     }
     .ocr-beat-grid.is-full-width {
       grid-template-columns: minmax(0, 1fr);
-    }
-    .ocr-beat-station .btn-stage-spotlight,
-    .ocr-beat-station [data-action="open-stage-spotlight"] {
-      color: #334155 !important;
-      border-color: #94a3b8 !important;
-      background: #f8fafc !important;
-      opacity: 1 !important;
-    }
-    .ocr-beat-station .btn-stage-spotlight:hover,
-    .ocr-beat-station [data-action="open-stage-spotlight"]:hover {
-      background: #0f172a !important;
-      color: #ffffff !important;
-      border-color: #0f172a !important;
     }
     .ocr-beat-para {
       font-family: 'Lora', Georgia, serif;
@@ -855,51 +839,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
   const vocab = Array.isArray(lesson.vocab) ? lesson.vocab : [];
 
-  // Register stages for Classroom Spotlight 1-to-1 compatibility
-  try {
-    const lessonIdx = Array.isArray(unitData?.lessons)
-      ? Math.max(
-          0,
-          unitData.lessons.findIndex((l) => l === lesson || (l && lesson.id && l.id === lesson.id)),
-        )
-      : Number(window.currentLessonIndex || 0);
-    const ocrSpotlightStages = blocks.map((block, bIdx) => {
-      const stg = stages[bIdx] || {};
-      const spStg = spineStages[bIdx] || {};
-      const beatTheme = isThematic
-        ? stg.theme || spStg.theme || stg.date || spStg.date || ''
-        : '';
-      const beatDate = isThematic ? '' : stg.date || spStg.date || '';
-      const rawQ = stg.question || stg.questionHeading || spStg.question || '';
-      return {
-        index: bIdx,
-        stageNum: stg.step || spStg.step || bIdx + 1,
-        spineMode: isThematic ? 'thematic' : 'chronological',
-        theme: beatTheme,
-        date: beatDate,
-        title: block.title || stg.title || `Stage ${bIdx + 1}`,
-        question: String(rawQ).replace(/^[“"']+|[”"']+$/g, '').trim(),
-        rawText: String(block.text || block.content || ''),
-        htmlProse: formatNarrativeProseHtml(block.text || block.content || '', vocab),
-        imageUrl: block.image ? getAssetUrl(block.image) : '',
-        imageCaption: block.caption || '',
-        studioAudioUrl:
-          block.studio_audio || `/audio/lessons/${unitId}/${lesson.id}_b${bIdx + 1}.mp3`,
-        studioVoiceLabel: block.studio_voice_label || 'Studio Historian',
-        turningPoint: spStg.trigger || spStg.title || stg.title || '',
-        consequence: spStg.therefore || spStg.connective || stg.model_sentence || stg.summary || '',
-        priorContext: '',
-      };
-    });
-    registerActiveLessonStages(ocrSpotlightStages, {
-      unitId,
-      lessonId: lesson.id || '',
-      lessonIndex: lessonIdx,
-      lessonTitle: lesson.title || '',
-    });
-  } catch (_) {}
-
-  // Group sources by which story beat they dock beneath (via inlineSourceIds OR docked_at_stage)
   const sourcesByBeat = new Map();
   const explicitlyPlacedIdx = new Set();
   blocks.forEach((b, bIdx) => {
@@ -1061,9 +1000,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             </button>`
               : ''
           }
-          <button type="button" class="ocr-dock-btn ocr-dock-btn-primary" onclick="window.openClassroomSpotlight && window.openClassroomSpotlight(0)">
-            <i class="fa-solid fa-chalkboard-user"></i> <span>Spotlight</span>
-          </button>
           <button type="button" class="ocr-dock-btn" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', 'KT1')" style="border-color:#0284c7;color:#0369a1;background:#f0f9ff;">
             <i class="fa-solid fa-map-location-dot"></i> <span>Atlas Map</span>
           </button>
@@ -1195,9 +1131,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
                     ${esc(block.title || stg.title || `Stage ${beatNum}`)}
                   </h2>
                 </div>
-                <div style="display:flex;align-items:center;gap:6px;">
-                  ${renderStageSpotlightBtnHTML(bIdx)}
-                </div>
+                <div class="ocr-beat-actions" style="display:flex;align-items:center;gap:6px;"></div>
               </div>
 
               <div class="ocr-beat-grid ${!visualHtml ? 'is-full-width' : isReversed ? 'is-reversed' : ''}">

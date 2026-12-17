@@ -144,13 +144,13 @@ function wireStageRailLinks(navEls, items) {
     const firstStageTopDoc = firstStageEl
       ? firstStageEl.getBoundingClientRect().top + scrollY
       : Infinity;
-    if (scrollY < firstStageTopDoc - 140) {
+    if (scrollY < firstStageTopDoc - 260) {
       setActiveTarget(items[0].id);
       return;
     }
     let activeId = items[0].id;
     for (const entry of stageTargets) {
-      if (entry.el.getBoundingClientRect().top <= 115) {
+      if (entry.el.getBoundingClientRect().top <= 240) {
         activeId = entry.id;
       }
     }

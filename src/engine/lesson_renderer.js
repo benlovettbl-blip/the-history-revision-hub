@@ -19,9 +19,11 @@ import { resolveLessonPdfSliceInfo, openSlicedLessonPdf } from './lesson_pdf_sli
 import {
   renderClassroomDeskLocatorHTML,
   renderClassroomDeskResourcesMenuItemsHTML,
-  renderStageSpotlightBtnHTML,
-  registerActiveLessonStages,
 } from './classroom_spotlight_and_locator.js';
+import {
+  renderStageQuestionBarHTML,
+  hydrateStageQuestionBars,
+} from './stage_check_panel.js';
 import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import { renderColdOpenLede } from './cold_open_engine.js';
@@ -975,16 +977,13 @@ export function renderLesson(lesson) {
 
   const staffMenuHtml = isTrip
     ? ''
-    : `<button type="button" class="hh-bar-btn hh-bar-btn-staff hh-staff-only-sticky-btn no-print" popovertarget="hh-lesson-staff-popover" style="display: ${staffNow ? 'inline-flex' : 'none'};" title="Teacher Guidance, Classroom Spotlight &amp; Plenary Projector">
+    : `<button type="button" class="hh-bar-btn hh-bar-btn-staff hh-staff-only-sticky-btn no-print" popovertarget="hh-lesson-staff-popover" style="display: ${staffNow ? 'inline-flex' : 'none'};" title="Teacher Guidance &amp; Plenary Projector">
         <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span class="hh-bar-lbl-desktop">Staff</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
       </button>
       <div id="hh-lesson-staff-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
         <div class="hh-menu-group-label">Classroom Teaching</div>
         <button type="button" class="hh-menu-item btn-teacher-guidance-launcher" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')">
           <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span>
-        </button>
-        <button type="button" class="hh-menu-item" onclick="window.openStageReadingSpotlight && window.openStageReadingSpotlight(0)">
-          <i class="fa-solid fa-expand" style="color: #0284c7;"></i> <span>Classroom Spotlight</span>
         </button>
         <button type="button" class="hh-menu-item teacher-only-plenary-btn" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openTeacherPlenaryProjector && window.openTeacherPlenaryProjector('${lesson.id}')">
           <i class="fa-solid fa-tv" style="color: #ea580c;"></i> <span>Plenary Projector</span>
@@ -4414,44 +4413,6 @@ export function renderLesson(lesson) {
       return keys;
     };
 
-    const spotlightStagesCollector = [];
-    const prevLessonObj =
-      currentIndex > 0 && Array.isArray(allUnitLessons) ? allUnitLessons[currentIndex - 1] : null;
-    const prevLessonPriorSummary = (() => {
-      if (!prevLessonObj) return '';
-      const pTitle = String(prevLessonObj.title || '')
-        .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
-        .trim();
-      const objDetails =
-        prevLessonObj.teacher_notes && Array.isArray(prevLessonObj.teacher_notes.objectives)
-          ? prevLessonObj.teacher_notes.objectives
-              .map((o) => {
-                const raw = String(o.objective || '');
-                const colonIdx = raw.indexOf(':');
-                return colonIdx !== -1
-                  ? raw
-                      .slice(colonIdx + 1)
-                      .replace(/\.$/, '')
-                      .trim()
-                  : '';
-              })
-              .filter(Boolean)
-              .slice(0, 3)
-          : [];
-      if (objDetails.length > 0) {
-        return `From ${pTitle}: ${objDetails.join(' • ')}`;
-      }
-      const spineItems =
-        (prevLessonObj.causal_domino_spine && prevLessonObj.causal_domino_spine.stages) ||
-        prevLessonObj.workbook_stages ||
-        [];
-      const keyAnchors = spineItems
-        .map((s) => s.consequence || s.model_sentence || s.title || s.event || '')
-        .filter(Boolean)
-        .slice(0, 2);
-      return keyAnchors.length > 0 ? `From ${pTitle}: ${keyAnchors.join(' • ')}` : pTitle;
-    })();
-
     let cameoTargetBlockIdx = -1;
     if (useSplitHero && hasHeroCameo && cameoTour && Array.isArray(lesson.narrative_blocks)) {
       const NON_PROSE_TYPES = new Set([
@@ -6020,97 +5981,45 @@ export function renderLesson(lesson) {
         'edexcel_medicine',
       ].includes(window.currentUnitId || unitId) || String(window.currentUnitId || unitId || '').startsWith('aqa_');
 
-      // Uniform App-Wide Standard: Slim 1-Row Dark Stage Question Bar + Compact White-Box Section Eyebrow
+      // Option B2 Editorial Stage Card: Light Title-Top Header + Docked Bottom Stage Question Bar
       const isHeaderUnified = Boolean(stageQ);
       const cleanStageQForSpotlight = stageQ
         ? String(stageQ).replace(/^[“"']+|[”"']+$/g, '').trim()
         : '';
-
-      spotlightStagesCollector.push({
-        index,
-        stageNum,
-        spineMode: isThematicStage ? 'thematic' : 'chronological',
-        theme: stageThemeVal || '',
-        date: isThematicStage ? '' : stageDateVal || '',
-        title: cleanHeadingTitle || '',
-        question: cleanStageQForSpotlight,
-        rawText: String(block.text || block.content || ''),
-        htmlProse: styledContent || '',
-        imageUrl: effectiveImage
-          ? getAssetUrl(effectiveImage)
-          : block.stage_hook_map && (block.stage_hook_map.image || block.stage_hook_map.src)
-            ? getAssetUrl(block.stage_hook_map.image || block.stage_hook_map.src)
-            : block.slide_compare &&
-                block.slide_compare.after &&
-                (block.slide_compare.after.image || block.slide_compare.after.src)
-              ? getAssetUrl(block.slide_compare.after.image || block.slide_compare.after.src)
-              : '',
-        imageCaption:
-          effectiveCaption ||
-          (block.stage_hook_map && block.stage_hook_map.title) ||
-          (block.slide_compare && block.slide_compare.title) ||
-          '',
-        studioAudioUrl:
-          isNarrativeAudioPending || block.audio_pending
-            ? ''
-            : block.studio_audio || `/audio/lessons/${unitId}/${lesson.id}_b${index + 1}.mp3`,
-        studioVoiceLabel: block.studio_voice_label || 'Studio Historian',
-        turningPoint:
-          (matchedStage && (matchedStage.catalyst || matchedStage.event || matchedStage.title)) ||
-          (matchedWbStage && matchedWbStage.title) ||
-          '',
-        consequence:
-          (matchedStage &&
-            (matchedStage.consequence ||
-              matchedStage.connective ||
-              matchedStage.significance ||
-              matchedStage.impact ||
-              matchedStage.summary)) ||
-          (matchedWbStage &&
-            (matchedWbStage.model_sentence || matchedWbStage.answer || matchedWbStage.summary)) ||
-          '',
-        priorContext:
-          prevLessonPriorSummary ||
-          (index > 0 && spotlightStagesCollector[index - 1]
-            ? `Earlier in This Lesson (Stage ${index}): ${spotlightStagesCollector[index - 1].title}`
-            : ''),
-      });
+      const stageVideoPillHtml = renderBlockVideoMicroPillHTML(lesson, index + 1);
 
       let headerBlockHtml = '';
       if (isHeaderUnified) {
         const cleanStageQ = cleanStageQForSpotlight;
-        const topBannerHeadline =
-          isAncientPolishPrototype && cleanHeadingTitle ? cleanHeadingTitle : cleanStageQ;
+        const topBannerHeadline = cleanHeadingTitle || cleanStageQ;
         headerBlockHtml = `
-          <div class="workbook-stage-question-banner unified-stage-header-card slim-stage-banner${isAncientPolishPrototype ? ' proto-title-top-banner' : ''}" id="stage-banner-${stageNum}">
-            <div class="stage-header-single-row" style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-              <div class="stage-header-meta"${headingAnchorId && isAncientPolishPrototype ? ` id="${headingAnchorId}"` : ''} onclick="if(window.jumpToSpineCard){window.jumpToSpineCard(${stageNum});}" style="flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; cursor: pointer;">
-                <span class="stage-decimal-pill" style="background: #0284c7; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 900; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.3px; flex-shrink: 0; white-space: nowrap;">
-                  Stage ${stageNum}
-                </span>
+          <div class="workbook-stage-question-banner unified-stage-header-card slim-stage-banner" id="stage-banner-${stageNum}">
+            <div class="stage-header-top-row">
+              <div class="stage-header-meta" onclick="if(window.jumpToSpineCard){window.jumpToSpineCard(${stageNum});}" title="Jump to Stage ${stageNum} in Story Spine">
+                <span class="stage-decimal-pill">Stage ${stageNum}</span>
                 ${
                   isThematicStage && stageThemeVal
-                    ? `<span class="stage-theme-badge" style="font-family: 'Inter', sans-serif; font-size: 0.70rem; font-weight: 800; color: #5eead4; background: rgba(20,184,166,0.20); border: 1px solid rgba(45,212,191,0.42); padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; white-space: nowrap;"><i class="fa-solid fa-layer-group" style="font-size: 0.65rem;"></i> ${escSpineHtml(stageThemeVal)}</span>`
+                    ? `<span class="stage-theme-badge"><i class="fa-solid fa-layer-group"></i> ${escSpineHtml(stageThemeVal)}</span>`
                     : stageDateVal
-                      ? `<span class="stage-date-badge" style="font-family: 'Inter', sans-serif; font-size: 0.70rem; font-weight: 800; color: #fbbf24; background: rgba(245,158,11,0.18); border: 1px solid rgba(245,158,11,0.35); padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; white-space: nowrap;"><i class="fa-regular fa-clock" style="font-size: 0.65rem;"></i> ${escSpineHtml(stageDateVal)}</span>`
+                      ? `<span class="stage-date-badge"><i class="fa-regular fa-clock"></i> ${escSpineHtml(stageDateVal)}</span>`
                       : ''
                 }
-                <span class="stage-banner-question" style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.02rem; font-weight: 700; color: #f8fafc; line-height: 1.32; flex: 1 1 260px; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word;">${topBannerHeadline}</span>
+                ${stageVideoPillHtml}
               </div>
-              <div class="narrative-chunk-audio" style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px;">
-                ${renderStageSpotlightBtnHTML(index)}
+              <div class="narrative-chunk-audio">
                 ${
                   matchingLetter && isFiveBlockUnit && !blockSourceHtml.trim()
                     ? `
-                  <button type="button" class="stage-source-jump-btn" onclick="event.stopPropagation(); if(window.jumpToSourceDrawer){window.jumpToSourceDrawer('${matchingLetter}');}" style="background: rgba(2, 132, 199, 0.22); border: 1px solid rgba(56, 189, 248, 0.45); color: #7dd3fc; font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s ease; white-space: nowrap;" title="Jump directly to Source ${matchingLetter} Evidence Drawer below">
-                    <i class="fa-solid fa-scroll" style="color: #38bdf8;"></i> Source ${matchingLetter}
+                  <button type="button" class="stage-source-jump-btn" onclick="event.stopPropagation(); if(window.jumpToSourceDrawer){window.jumpToSourceDrawer('${matchingLetter}');}" title="Jump directly to Source ${matchingLetter} Evidence Drawer below">
+                    <i class="fa-solid fa-scroll"></i> Source ${matchingLetter}
                   </button>
                 `
                     : ''
                 }
-                ${renderAudioPlaybackBar('Read Aloud Paragraph')}
+                ${renderAudioPlaybackBar('Listen to Stage Narrative', 'stage-header-listen-bar')}
               </div>
             </div>
+            <h3 class="stage-banner-title"${headingAnchorId ? ` id="${headingAnchorId}"` : ''} data-stage-title="${escAttrSafe(topBannerHeadline)}">${escSpineHtml(topBannerHeadline)}</h3>
           </div>
         `;
       } else {
@@ -6130,24 +6039,13 @@ export function renderLesson(lesson) {
               }
             </div>
             <div class="narrative-chunk-audio" style="flex-shrink: 0; margin-left: 6px; margin-top: 1px; display: inline-flex; align-items: center; gap: 6px;">
-              ${renderStageSpotlightBtnHTML(index)}
               ${renderAudioPlaybackBar('Read Aloud Paragraph')}
             </div>
           </div>
         `;
       }
 
-      const stageVideoPillHtml = renderBlockVideoMicroPillHTML(lesson, index + 1);
-      const stageEyebrowHtml =
-        isAncientPolishPrototype
-          ? stageVideoPillHtml
-            ? `<div class="narrative-stage-eyebrow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">${stageVideoPillHtml}</div>`
-            : ''
-          : isHeaderUnified && cleanHeadingTitle
-            ? `<div class="narrative-stage-eyebrow"${headingAnchorId ? ` id="${headingAnchorId}"` : ''} style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;"><span>${cleanHeadingTitle}</span>${stageVideoPillHtml}</div>`
-            : isHeaderUnified && stageVideoPillHtml
-              ? `<div class="narrative-stage-eyebrow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">${stageVideoPillHtml}</div>`
-              : '';
+      const stageEyebrowHtml = '';
 
       const hasHookOrSlideCol = hasStageHookMap || hasSlideCompare;
       const chunkFrameStyle = isHeaderUnified
@@ -6179,7 +6077,7 @@ export function renderLesson(lesson) {
       const narrativeChunkHtml = `
               <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="${chunkFrameStyle} transition: background-color 0.25s ease, box-shadow 0.25s ease;">
                 ${isHeaderUnified ? stageEyebrowHtml : headerBlockHtml}
-                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 70ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
+                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 60ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
                 ${cameoBlockCalloutHtml}
                 ${inlineExtCalloutHtml}
               </div>
@@ -6257,13 +6155,16 @@ export function renderLesson(lesson) {
         const hasDistinctPlate = Boolean(effectiveImage && effectiveImage !== hookMapImg);
         if (hasDistinctPlate) {
           const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
-          const plateMaxImgHeight = isSvgPlate ? '360px' : '265px';
+          const plateMaxImgHeight = isSvgPlate ? '360px' : '305px';
           const dualHookId = `dual-map-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
           const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
           const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
           const defaultToPlate = block.default_visual_mode === 'plate';
+          const dualPlateStyle = isHeaderUnified
+            ? 'width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0; text-align: center;'
+            : 'width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;';
           const visualPlatePaneHtml = `
-            <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
+            <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="${dualPlateStyle}">
               <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
               ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
               ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
@@ -6344,10 +6245,10 @@ export function renderLesson(lesson) {
         const hasMultipleParagraphs = /<br\s*\/?>\s*<br\s*\/?>|<\/p>\s*<p>/i.test(block.content || block.text || '');
         const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
         const isCompactNarrative = !isSvgPlate && (!hasMultipleParagraphs || rawWordCount < 165);
-        const plateMaxImgHeight = isSvgPlate ? '360px' : isCompactNarrative ? '255px' : '285px';
+        const plateMaxImgHeight = isSvgPlate ? '360px' : isCompactNarrative ? '295px' : '310px';
         const plateFlexBasis = isSvgPlate ? '380px' : isCompactNarrative ? '320px' : '360px';
         const plateMaxWidth = isSvgPlate ? '420px' : isCompactNarrative ? '355px' : '400px';
-        const platePadding = isCompactNarrative ? '14px 16px' : '16px 18px';
+        const platePadding = isHeaderUnified ? '0' : isCompactNarrative ? '14px 16px' : '16px 18px';
         const plateClass = `${isCompactNarrative ? 'narrative-visual-plate plate-compact' : 'narrative-visual-plate plate-standard'}${isSvgPlate ? ' plate-svg-map' : ''}`;
         const legacyPlateInlineStyle = isHeaderUnified
           ? `display: flex; flex-direction: column; justify-content: center; align-items: center; padding: ${platePadding}; text-align: center;`
@@ -6391,28 +6292,18 @@ export function renderLesson(lesson) {
         (matchedWbStage && (matchedWbStage.model_sentence || matchedWbStage.answer || matchedWbStage.summary)) ||
         (matchedStage && (matchedStage.summary || matchedStage.consequence)) ||
         '';
-      const bottomStageConseq =
-        matchedStage && matchedStage.consequence && matchedStage.consequence !== bottomStageAnswer
-          ? matchedStage.consequence
-          : '';
       const bottomStageCheckHtml =
-        isAncientPolishPrototype && cleanStageQForSpotlight
-          ? `
-            <details class="proto-stage-check-drawer no-print" style="margin: 8px 0 4px 0; background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 4px solid #0284c7; border-radius: 8px; overflow: hidden;">
-              <summary style="padding: 8px 14px; cursor: pointer; font-size: 0.92rem; font-weight: 700; color: #0f172a; display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none; user-select: none;">
-                <span style="min-width: 0; line-height: 1.4;"><strong style="color: #0369a1; margin-right: 6px;">Check Stage ${stageNum}:</strong>${cleanStageQForSpotlight}</span>
-                <span style="font-size: 0.75rem; font-weight: 800; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; padding: 2px 9px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;">Check Answer &#9662;</span>
-              </summary>
-              ${
-                bottomStageAnswer
-                  ? `<div style="padding: 10px 14px; border-top: 1px solid #e2e8f0; background: #ffffff; font-size: 0.9rem; line-height: 1.55; color: #1e293b;">
-                      <div>${bottomStageAnswer}</div>
-                      ${bottomStageConseq ? `<div style="margin-top: 6px; padding: 6px 10px; background: #f0f9ff; border-left: 3px solid #0284c7; border-radius: 4px; color: #0c4a6e; font-size: 0.85rem;"><strong>&#10132; Consequence:</strong> ${bottomStageConseq}</div>` : ''}
-                    </div>`
-                  : ''
-              }
-            </details>
-          `
+        isHeaderUnified && cleanStageQForSpotlight
+          ? renderStageQuestionBarHTML({
+              stageNum,
+              questionText: cleanStageQForSpotlight,
+              unitId: resolvedStudioUnit || unitId,
+              lessonId: resolvedStudioLesson || (lesson && lesson.id) || '',
+              lessonIndex: Math.max(0, Number(currentIndex) || 0),
+              rawText: String(block.text || block.content || ''),
+              fallbackAnswer: bottomStageAnswer,
+              isKs2,
+            })
           : '';
 
       const stageContainerClasses = [
@@ -7380,18 +7271,13 @@ export function renderLesson(lesson) {
         }
       }
     });
-    const tbLocatorForSpotlight = getLessonTextbookLocator(
-      unitId,
-      Math.max(0, currentIndex),
-      lesson,
-    );
-    registerActiveLessonStages(spotlightStagesCollector, {
-      unitId,
-      lessonId: lesson.id || '',
-      lessonIndex: Math.max(0, currentIndex),
-      lessonTitle: cleanLessonHeading,
-      textbookLabel: tbLocatorForSpotlight ? tbLocatorForSpotlight.fullLabel : '',
-      tbLocator: tbLocatorForSpotlight || null,
+    window.postRenderHooks.push(() => {
+      const rootEl = document.getElementById('lesson-content-area') || document;
+      hydrateStageQuestionBars(rootEl, {
+        unitId,
+        lessonId: (lesson && lesson.id) || '',
+        lessonIndex: Math.max(0, Number(currentIndex) || 0),
+      });
     });
     const allBigPictureOrganisers = [
       ...postStage5Organisers.map((entry, i) => ({ cw: entry.cw, suffix: `s${entry.stageIdx}-${i}` })),

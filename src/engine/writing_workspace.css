@@ -14,15 +14,6 @@ body.hh-laptop-mode-active #hh-bar-typing-pill {
   display: inline-flex !important;
 }
 
-/* Suppress Spotlight modal triggers when a pupil is actively typing in Laptop Mode
-   (Teachers in Staff Mode retain full Spotlight projection access). */
-body.hh-laptop-mode-active:not(.staff-mode-active) .stage-spotlight-btn,
-body.hh-laptop-mode-active:not(.staff-mode-active) .btn-stage-spotlight,
-body.hh-laptop-mode-active:not(.staff-mode-active) [data-action='open-stage-spotlight'],
-body.hh-laptop-mode-active:not(.staff-mode-active) .ocr-dock-btn[onclick*='openClassroomSpotlight'] {
-  display: none !important;
-}
-
 /* Suppress all legacy auto-expanded inline <textarea> boxes when Wave 2 Workspace is active */
 body.hh-laptop-mode-active.hh-wave2-workspace-ready .student-answer-input,
 body.hh-laptop-mode-active.hh-wave2-workspace-ready .hh-laptop-exam-sync-bar,
@@ -220,6 +211,12 @@ body.hh-lesson-route-active.hh-wave2-workspace-ready #btn-laptop-export-jump {
   border-color: #a5b4fc;
 }
 
+.hh-sq-actions .hh-write-trigger-pill {
+  min-height: 30px;
+  padding: 4px 11px;
+  font-size: 0.74rem;
+}
+
 /* --------------------------------------------------------------------------
    2. Docked Writing Workspace Container & Non-Occluding Split-Pane
    -------------------------------------------------------------------------- */
@@ -255,6 +252,34 @@ body.hh-lesson-route-active.hh-wave2-workspace-ready #btn-laptop-export-jump {
   }
 
   /* Stack Layer 2 visual plates beneath prose while split-pane is active so line width holds 60–65ch */
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row.row-reversed,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row.has-svg-plate,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row.row-reversed.has-svg-plate,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row.row-reversed {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row > .narrative-chunk,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row.row-reversed > .narrative-chunk,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row > .narrative-chunk,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row.row-reversed > .narrative-chunk {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row > .narrative-visual-plate,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .narrative-visual-row.row-reversed > .narrative-visual-plate,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row > .stage-hook-map-col,
+  body.hh-writing-dock-open .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row.row-reversed > .stage-hook-map-col {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+    border-top: 1px solid #e2e8f0 !important;
+  }
+
   body.hh-writing-dock-open .narrative-visual-row,
   body.hh-writing-dock-open .stage-hook-map-row {
     flex-direction: column !important;

@@ -2059,19 +2059,35 @@ function injectTypingBoxes(container, ctx) {
       registerQ(qMeta);
       const pill = createWriteTriggerPill(qMeta);
       const headerActions =
-        station.querySelector('.stage-spotlight-btn, [data-action="open-stage-spotlight"], .btn-stage-spotlight')?.parentElement ||
+        station.querySelector('.ocr-beat-actions') ||
         station.firstElementChild;
       if (headerActions) headerActions.appendChild(pill);
     });
   }
 
-  // B. Standard GCSE / KS3 / KS2 Narrative Check Questions (.workbook-stage-question-banner)
-  const stageBanners = ocrStations.length > 0 ? [] : container.querySelectorAll('.workbook-stage-question-banner');
-  stageBanners.forEach((banner, idx) => {
-    const idMatch = String(banner.id || '').match(/(\d+)/);
+  // B. Standard GCSE / KS3 / KS2 Narrative Check Questions (.hh-stage-question-bar or .workbook-stage-question-banner)
+  const stageContainers =
+    ocrStations.length > 0
+      ? []
+      : Array.from(container.querySelectorAll('.standard-narrative-container.is-unified-stage-card'));
+  const stageTargets =
+    stageContainers.length > 0
+      ? stageContainers
+      : Array.from(container.querySelectorAll('.workbook-stage-question-banner'));
+
+  stageTargets.forEach((node, idx) => {
+    const qBar = node.matches('.hh-stage-question-bar')
+      ? node
+      : node.querySelector('.hh-stage-question-bar');
+    const banner = node.matches('.workbook-stage-question-banner')
+      ? node
+      : node.querySelector('.workbook-stage-question-banner');
+    const idMatch = String((qBar?.getAttribute('data-stage-num') || banner?.id || '')).match(/(\d+)/);
     const stageNum = idMatch ? Number(idMatch[1]) : idx + 1;
     const qText =
-      banner.querySelector('.stage-banner-question')?.textContent?.trim() ||
+      qBar?.getAttribute('data-stage-question')?.trim() ||
+      qBar?.querySelector('.stage-question-prompt')?.textContent?.trim() ||
+      banner?.querySelector('.stage-banner-question')?.textContent?.trim() ||
       stages[stageNum - 1]?.question ||
       `Stage ${stageNum} Question`;
 
@@ -2084,11 +2100,17 @@ function injectTypingBoxes(container, ctx) {
       stageNum,
       unitData: ctx.unitData,
       required: true,
-      anchorEl: banner,
+      anchorEl: qBar || banner || node,
     };
     registerQ(qMeta);
     const pill = createWriteTriggerPill(qMeta);
-    const actionsSlot = banner.querySelector('.narrative-chunk-audio') || banner.querySelector('.stage-header-single-row') || banner;
+    const actionsSlot =
+      qBar?.querySelector('.hh-sq-actions') ||
+      banner?.querySelector('.narrative-chunk-audio') ||
+      banner?.querySelector('.stage-header-single-row') ||
+      qBar ||
+      banner ||
+      node;
     actionsSlot.appendChild(pill);
   });
 
