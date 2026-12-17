@@ -445,7 +445,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l1_source_c"
+        "aqa_conflict_ww1_l1_source_a"
       ],
       "matchImageSubstrings": [
         "l01_src_c_alsace_1871.jpg"
@@ -498,7 +498,7 @@
       "eyebrow": "LESSON SCENE SETTER • NORTH SEA FLEET, 1910",
       "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
       "audio": "/audio/source_tours/aqaww1_l02_banner.mp3",
-      "credit": "Charles Dixon / Maritime Painting of First Battle Squadron (1910) • Wikimedia Commons (Public Domain)",
+      "credit": "Alma Claude Burlton Cull, The First Battle Squadron of Dreadnoughts (1910) • Wikimedia Commons (Public Domain)",
       "durationSec": 37.4,
       "beats": [
         {
@@ -616,7 +616,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l2_source_c"
+        "aqa_conflict_ww1_l2_source_e"
       ],
       "matchImageSubstrings": [
         "l02_src_c_naval_race_cartoon_1909.jpg"
@@ -741,7 +741,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l3_source_b"
+        "aqa_conflict_ww1_l3_source_d"
       ],
       "matchImageSubstrings": [
         "l03_src_b_punch_boiling_point_1912.jpg"
@@ -866,7 +866,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l4_source_b"
+        "aqa_conflict_ww1_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_b_punch_bravo_belgium_1914.jpg"
@@ -876,7 +876,7 @@
       "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
       "audio": "/audio/source_tours/aqaww1_l04_src_b.mp3",
       "credit": "F. H. Townsend, Bravo, Belgium!, Punch (12 August 1914) • Public Domain",
-      "durationSec": 34.5,
+      "durationSec": 29.8,
       "beats": [
         {
           "id": "b1",
@@ -890,23 +890,23 @@
         {
           "id": "b2",
           "label": "2. Armed Giant Bullying",
-          "startSec": 9.9,
+          "startSec": 8.33,
           "scale": 2,
           "originX": 66,
           "originY": 44,
-          "subtitle": "Looming over him with club raised and sausages bulging behind his cap tagged GERMANY is a hulking aggressor pushing straight past neutral borders."
+          "subtitle": "Looming over him with club raised and sausages bulging from his pocket and his cap tagged GERMANY stands a hulking aggressor pushing straight past neutral borders."
         },
         {
           "id": "b3",
           "label": "3. How Schlieffen Forced Britain In",
-          "startSec": 21.4,
+          "startSec": 17.81,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
           "subtitle": "Published days after 4 August 1914, this Punch icon rallied hesitant British voters behind the 1839 Belgian Treaty Germany mocked as a scrap of paper."
         }
       ],
-      "audioHash": "e8c838637b1c"
+      "audioHash": "d116862ee33e"
     },
     "aqaww1_l05_banner": {
       "mode": "banner_intro",
@@ -1038,7 +1038,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l5_source_d"
+        "aqa_conflict_ww1_l5_source_c"
       ],
       "matchImageSubstrings": [
         "l05_src_d_recruits_1914.jpg"
@@ -1165,7 +1165,7 @@
       "voice": "British Male Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l6_source_c"
+        "aqa_conflict_ww1_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_src_c_vickers_machine_gun_1916.jpg"
@@ -1292,7 +1292,7 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l7_source_b"
+        "aqa_conflict_ww1_l7_source_d"
       ],
       "matchImageSubstrings": [
         "l07_src_b_passchendaele_chateau_wood_1917.jpg"
@@ -1339,7 +1339,7 @@
       "voice": "British Male Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l7_source_d"
+        "aqa_conflict_ww1_l7_source_b"
       ],
       "matchImageSubstrings": [
         "l07_src_d_thiepval_somme.jpg"
@@ -1440,7 +1440,7 @@
       "image": "/images/aqa_conflict_ww1/l08_src_b_indian_mg_crew.jpg",
       "audio": "/audio/source_tours/aqaww1_l08_src_b.mp3",
       "credit": "Indian Expeditionary Force Machine-Gun Crew in Flanders (Winter 1914–15) • IWM (Public Domain)",
-      "durationSec": 37.6,
+      "durationSec": 31.3,
       "beats": [
         {
           "id": "b1",
@@ -1449,12 +1449,12 @@
           "scale": 2,
           "originX": 38,
           "originY": 58,
-          "subtitle": "Pressed behind earth-filled sandbags in heavy wool winter tunics, three Indian soldiers steady a tripod machine gun facing frozen Flanders mud."
+          "subtitle": "Pressed behind earth-filled sandbags in heavy wool winter tunics, three Indian soldiers steady a bipod machine gun facing frozen Flanders mud."
         },
         {
           "id": "b2",
           "label": "2. Brass Strip & Ribbed Barrel",
-          "startSec": 11.7,
+          "startSec": 9.03,
           "scale": 2.05,
           "originX": 62,
           "originY": 54,
@@ -1463,14 +1463,14 @@
         {
           "id": "b3",
           "label": "3. Worldwide Manpower Behind Britain",
-          "startSec": 24,
+          "startSec": 18.53,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
           "subtitle": "Over one million Indian volunteers—alongside ANZAC, Canadian, and African forces—held vital Western Front, Middle East, and Gallipoli trenches while Britain rebuilt its armies."
         }
       ],
-      "audioHash": "7c284149b9f2"
+      "audioHash": "718dd7269f1f"
     },
     "aqaww1_l08_src_d": {
       "mode": "source_tour",
@@ -1601,7 +1601,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l9_source_c"
+        "aqa_conflict_ww1_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_c_wilson_congress_war_1917.jpg"
@@ -1736,7 +1736,7 @@
     "aqaww1_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:40)",
+      "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "aqa_conflict_ww1_lesson_11_banner"
       ],
@@ -1745,7 +1745,7 @@
       "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
       "audio": "/audio/source_tours/aqaww1_l11_banner.mp3",
       "credit": "Carrier Pigeon Released From Mark V Tank near Amiens (9 August 1918) • IWM Q 9247 (Public Domain)",
-      "durationSec": 40,
+      "durationSec": 33.3,
       "beats": [
         {
           "id": "b1",
@@ -1754,12 +1754,12 @@
           "scale": 2.05,
           "originX": 38,
           "originY": 38,
-          "subtitle": "Freeze on that extraordinary junction of centuries: one gloved human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
+          "subtitle": "Freeze on that extraordinary junction of centuries: one bare human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
         },
         {
           "id": "b2",
           "label": "2. Machine-Gun Sponson Beyond",
-          "startSec": 13.6,
+          "startSec": 10.26,
           "scale": 2,
           "originX": 64,
           "originY": 32,
@@ -1768,20 +1768,20 @@
         {
           "id": "b3",
           "label": "3. How Combined Arms Broke Deadlock",
-          "startSec": 25.7,
+          "startSec": 19.68,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "On 8 August 1918—Ludendorff’s Black Day—over five hundred tanks teamed cleanly with spotter aircraft and rolling artillery. How did Allies shatter Germany inside three months?"
         }
       ],
-      "audioHash": "2c86575ecc32"
+      "audioHash": "870b310f409e"
     },
     "aqaww1_l11_src_b": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l11_source_b"
+        "aqa_conflict_ww1_l11_source_e"
       ],
       "matchImageSubstrings": [
         "l11_src_b_sopwith_camel_1918.jpg"
@@ -1906,7 +1906,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l12_source_b"
+        "aqa_conflict_ww1_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_src_b_abdication_decree_1918.jpg"
@@ -1952,7 +1952,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l12_source_c"
+        "aqa_conflict_ww1_l12_source_e"
       ],
       "matchImageSubstrings": [
         "l12_src_c_food_queue_1918.jpg"
@@ -1962,7 +1962,7 @@
       "image": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
       "audio": "/audio/source_tours/aqaww1_l12_src_c.mp3",
       "credit": "C. R. W. Nevinson, The Food Queue (1918) • Imperial War Museum ART 840 (Public Domain)",
-      "durationSec": 37.5,
+      "durationSec": 34.7,
       "beats": [
         {
           "id": "b1",
@@ -1975,24 +1975,24 @@
         },
         {
           "id": "b2",
-          "label": "2. Child Clutching Basket",
-          "startSec": 12.1,
+          "label": "2. Child Beside Shopping Bag",
+          "startSec": 10.87,
           "scale": 2,
           "originX": 38,
           "originY": 72,
-          "subtitle": "Lower left beside heavy wool skirts waits a small flat-capped boy nursing an empty basket—reminder that food fear touched British streets too."
+          "subtitle": "Lower left beside heavy wool skirts waits a small flat-capped boy beside a woven shopping bag—reminder that food fear touched British streets too."
         },
         {
           "id": "b3",
           "label": "3. Why Britain Coped—Germany Starved",
-          "startSec": 24.2,
+          "startSec": 21.02,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
           "subtitle": "Unlike Germany’s deadly Turnip Winter famine, Britain conquered queues with mandatory 1918 ration cards and escorted Atlantic food convoys—proving home-front stamina held decisive."
         }
       ],
-      "audioHash": "1f3f49ddc2c0"
+      "audioHash": "cd65d5be03da"
     },
     "aqaww1_l08_cameo": {
       "mode": "cameo_intro",
@@ -2102,7 +2102,7 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • TOTAL WAR & UNIFIED COMMAND",
       "image": "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
       "audio": "/audio/source_tours/aqaww1_l11_cameo.mp3",
-      "credit": "Philip de László, Unfinished oil portrait of David Lloyd George, c. 1924 (National Portrait Gallery / Public Domain).",
+      "credit": "Sir James Guthrie, Oil Study Portrait of David Lloyd George (c. 1918–1930) • National Galleries of Scotland PG 1126 / Wikimedia Commons (Public Domain)",
       "durationSec": 39,
       "beats": [
         {

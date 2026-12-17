@@ -729,25 +729,24 @@ export default {
         {
           "id": "aqa_conflict_ww1_l1_source_a",
           "letter": "A",
-          "title": "Terms of the Franco-Russian Military Convention (August 1892, ratified 1894)",
-          "type": "text",
-          "provenance": "Adapted from the Franco-Russian Military Convention, drafted 1892 and ratified 1894.",
-          "citation": "Adapted from the Franco-Russian Military Convention, drafted 1892 and ratified 1894.",
-          "question_badge": "Cause & Consequence",
-          "question_type": "Cause & Consequence",
-          "question": "Why did the mutual pledge in Source A—binding France and Russia to act together if Germany supported Austria or Italy—lock Europe into a two-front crisis?",
-          "model_answer": "By guaranteeing that an attack involving Germany or its allies on either France or Russia would trigger simultaneous mobilisation by both, the convention turned local European disputes into an automatic two-front war against Germany.",
-          "context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies.",
-          "source_context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies.",
+          "title": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871)",
+          "type": "image",
+          "provenance": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
+          "citation": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "How do the tiny tricolour cockade, mourning dress, and top inscription '1871 ... ELLE ATTEND' work together in Source A to express French feelings after the Franco-Prussian War?",
+          "model_answer": "Dressing Alsace as a grieving woman in black while pinning a tiny French tricolour to her traditional headdress beneath '1871' and 'Elle attend' ('She waits') implies that loss to Germany was an ongoing wound and kept French hopes of revanche alive.",
+          "context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
+          "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
           "teacher_notes": {
-            "source_context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. **Class Discussion:** Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
-            "class_discussion": "Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?"
+            "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. **Class Discussion:** How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?",
+            "class_discussion": "How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?"
           },
-          "quote": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
-          "text": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
-          "content": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_1_sA.mp3",
-          "studio_voice_label": "Terms of the Franco-Russian Mili…"
+          "image": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
+          "src": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
+          "image_alt": "1871 oil painting by Jean-Jacques Henner depicting an Alsatian woman dressed in black mourning garments wearing a traditional black Alsatian bow headdress with a tiny French tricolour cockade, inscribed 1871 and ELLE ATTEND",
+          "caption": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871), depicting Alsace in black mourning with a tiny French tricolour cockade under the words \"Elle attend\" (Public Domain)."
         },
         {
           "id": "aqa_conflict_ww1_l1_source_b",
@@ -775,24 +774,25 @@ export default {
         {
           "id": "aqa_conflict_ww1_l1_source_c",
           "letter": "C",
-          "title": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871)",
-          "type": "image",
-          "provenance": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
-          "citation": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "How do the tiny tricolour cockade, mourning dress, and top inscription '1871 ... ELLE ATTEND' work together in Source C to express French feelings after the Franco-Prussian War?",
-          "model_answer": "Dressing Alsace as a grieving woman in black while pinning a tiny French tricolour to her traditional headdress beneath '1871' and 'Elle attend' ('She waits') implies that loss to Germany was an ongoing wound and kept French hopes of revanche alive.",
-          "context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
-          "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
+          "title": "Terms of the Franco-Russian Military Convention (August 1892, ratified 1894)",
+          "type": "text",
+          "provenance": "Adapted from the Franco-Russian Military Convention, drafted 1892 and ratified 1894.",
+          "citation": "Adapted from the Franco-Russian Military Convention, drafted 1892 and ratified 1894.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why did the mutual pledge in Source C—binding France and Russia to act together if Germany supported Austria or Italy—lock Europe into a two-front crisis?",
+          "model_answer": "By guaranteeing that an attack involving Germany or its allies on either France or Russia would trigger simultaneous mobilisation by both, the convention turned local European disputes into an automatic two-front war against Germany.",
+          "context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies.",
+          "source_context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies.",
           "teacher_notes": {
-            "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. **Class Discussion:** How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?",
-            "class_discussion": "How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?"
+            "source_context": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. **Class Discussion:** Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
+            "class_discussion": "Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?"
           },
-          "image": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
-          "src": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
-          "image_alt": "1871 oil painting by Jean-Jacques Henner depicting an Alsatian woman dressed in black mourning garments wearing a traditional black Alsatian bow headdress with a tiny French tricolour cockade, inscribed 1871 and ELLE ATTEND",
-          "caption": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871), depicting Alsace in black mourning with a tiny French tricolour cockade under the words \"Elle attend\" (Public Domain)."
+          "quote": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
+          "text": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
+          "content": "If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to fight Germany.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_1_sC.mp3",
+          "studio_voice_label": "Terms of the Franco-Russian Mili…"
         },
         {
           "id": "aqa_conflict_ww1_l1_source_d",
@@ -1680,9 +1680,9 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the Alliance System divide Europe into two armed camps between 1894 and 1914?",
         "source_context": {
-          "Source A": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. Class Discussion: Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
+          "Source A": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. Class Discussion: How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?",
           "Source B": "Written eight months before the Anglo-Russian Agreement, Eyre Crowe’s memorandum shaped British Foreign Office thinking under Sir Edward Grey. Class Discussion: Why might a confidential government memorandum give a sharper view of British motives than a public speech?",
-          "Source C": "After losing Alsace-Lorraine to the new German Empire in 1871, French schoolchildren were taught never to forget the lost eastern provinces. Class Discussion: How does looking at a classroom painting add something different from reading a diplomatic treaty?",
+          "Source C": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. Class Discussion: Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
           "Source D": "Wilhelm II’s impulsive margin notes often exaggerated personal slights, yet German ministers and generals shared his anxiety over encirclement. Class Discussion: Does Source D suggest Germany was planning war out of ambition or reacting out of fear—or both?",
           "Source E": "Grey’s 1912 naval arrangement left the Royal Navy guarding the English Channel while the French fleet moved to the Mediterranean. Class Discussion: Were secret naval talks just as binding in practice as a signed military alliance?"
         }
@@ -2295,24 +2295,25 @@ export default {
         {
           "id": "aqa_conflict_ww1_l2_source_c",
           "letter": "C",
-          "title": "Louis M. Glackens, \"No Limit\" (Puck Magazine, 22 September 1909)",
-          "type": "image",
-          "provenance": "Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.",
-          "citation": "Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "What point is cartoonist Louis Glackens making in Source C by turning warships, airships, and a dreadnought into poker stakes under the title 'NO LIMIT'?",
-          "model_answer": "By showing Kaiser Wilhelm II, Uncle Sam, European rivals, and Japan betting ever-larger cruisers and dreadnoughts at a 'No Limit' poker table—with submarines and airships stacked beneath their chairs—Glackens mocks the arms race as reckless, endless gambling.",
-          "context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control.",
-          "source_context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control.",
+          "title": "Admiral Tirpitz Defends the German Naval Laws (Memoirs, 1919)",
+          "type": "text",
+          "provenance": "Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.",
+          "citation": "Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why might a historian question the reliability of Source C regarding Germany’s naval aims?",
+          "model_answer": "Although Tirpitz accurately describes his \"Risk Theory\", he wrote these memoirs in 1919 after Germany’s defeat and blamed Britain to defend his own reputation and shift war guilt away from his Naval Laws.",
+          "context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes.",
+          "source_context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes.",
           "teacher_notes": {
-            "source_context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. **Class Discussion:** Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?",
-            "class_discussion": "Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?"
+            "source_context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. **Class Discussion:** Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?",
+            "class_discussion": "Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?"
           },
-          "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
-          "src": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
-          "image_alt": "1909 American Puck cartoon showing Britain, Germany, USA, France, and Japan gambling at a table piled with toy dreadnought battleships",
-          "caption": "Louis M. Glackens, \"No Limit\" (Puck, 22 September 1909), depicting world powers gambling with dreadnought battleships (Public Domain)."
+          "quote": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
+          "text": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
+          "content": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_2_sC.mp3",
+          "studio_voice_label": "Admiral Tirpitz Defends the Germ…"
         },
         {
           "id": "aqa_conflict_ww1_l2_source_d",
@@ -2340,25 +2341,24 @@ export default {
         {
           "id": "aqa_conflict_ww1_l2_source_e",
           "letter": "E",
-          "title": "Admiral Tirpitz Defends the German Naval Laws (Memoirs, 1919)",
-          "type": "text",
-          "provenance": "Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.",
-          "citation": "Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why might a historian question the reliability of Source E regarding Germany’s naval aims?",
-          "model_answer": "Although Tirpitz accurately describes his \"Risk Theory\", he wrote these memoirs in 1919 after Germany’s defeat and blamed Britain to defend his own reputation and shift war guilt away from his Naval Laws.",
-          "context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes.",
-          "source_context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes.",
+          "title": "Louis M. Glackens, \"No Limit\" (Puck Magazine, 22 September 1909)",
+          "type": "image",
+          "provenance": "Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.",
+          "citation": "Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "What point is cartoonist Louis Glackens making in Source E by turning warships, airships, and a dreadnought into poker stakes under the title 'NO LIMIT'?",
+          "model_answer": "By showing Kaiser Wilhelm II, Uncle Sam, European rivals, and Japan betting ever-larger cruisers and dreadnoughts at a 'No Limit' poker table—with submarines and airships stacked beneath their chairs—Glackens mocks the arms race as reckless, endless gambling.",
+          "context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control.",
+          "source_context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control.",
           "teacher_notes": {
-            "source_context": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. **Class Discussion:** Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?",
-            "class_discussion": "Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?"
+            "source_context": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. **Class Discussion:** Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?",
+            "class_discussion": "Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?"
           },
-          "quote": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
-          "text": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
-          "content": "Our fleet was never built to attack England. We sought only a defensive Risk Fleet so powerful that even the Royal Navy would hesitate before blockading German trade, forcing Britain to treat Germany as an equal partner.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_2_sE.mp3",
-          "studio_voice_label": "Admiral Tirpitz Defends the Germ…"
+          "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
+          "src": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
+          "image_alt": "1909 American Puck cartoon showing Britain, Germany, USA, France, and Japan gambling at a table piled with toy dreadnought battleships",
+          "caption": "Louis M. Glackens, \"No Limit\" (Puck, 22 September 1909), depicting world powers gambling with dreadnought battleships (Public Domain)."
         }
       ],
       "vocab": [
@@ -3220,9 +3220,9 @@ export default {
         "source_context": {
           "Source A": "Delivered a year after the 1900 German Naval Law, speeches like this convinced British politicians that Germany wanted to rival Britain’s global empire. Class Discussion: Why did a speech claiming \"a place in the sun\" sound reasonable to Germans yet threatening to British readers?",
           "Source B": "Colonial disputes rarely caused war between European powers directly, yet they created recurring diplomatic friction between London, Paris, and Berlin. Class Discussion: Who is completely missing from the negotiating table in Source B, and what does that reveal about European attitudes in the Scramble for Africa?",
-          "Source C": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. Class Discussion: Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?",
+          "Source C": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. Class Discussion: Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?",
           "Source D": "Britain abandoned its costly Two-Power Standard in favour of maintaining at least a 60% dreadnought lead over Germany. Class Discussion: How might Admiral Tirpitz have replied to the question asked in Source D?",
-          "Source E": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. Class Discussion: Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?"
+          "Source E": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. Class Discussion: Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?"
         }
       },
       "visual_story_sheet": {
@@ -3782,13 +3782,59 @@ export default {
         {
           "id": "aqa_conflict_ww1_l3_source_b",
           "letter": "B",
+          "title": "David Lloyd George’s Mansion House Speech (21 July 1911)",
+          "type": "text",
+          "provenance": "Adapted from Chancellor David Lloyd George’s Mansion House speech in London during the Agadir Crisis, 21 July 1911.",
+          "citation": "Adapted from Chancellor David Lloyd George’s Mansion House speech in London during the Agadir Crisis, 21 July 1911.",
+          "question_badge": "Warning & Deterrence",
+          "question_type": "Warning & Deterrence",
+          "question": "How does Source B show Britain’s reaction to the Agadir Crisis of 1911?",
+          "model_answer": "Source B shows a senior British minister publicly warning Germany that Britain would rather go to war than be bullied or ignored after Berlin sent SMS Panther to Agadir.",
+          "context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land.",
+          "source_context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land.",
+          "teacher_notes": {
+            "source_context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. **Class Discussion:** Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?",
+            "class_discussion": "Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?"
+          },
+          "quote": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
+          "text": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
+          "content": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_3_sB.mp3",
+          "studio_voice_label": "David Lloyd George’s Mansion Hou…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l3_source_c",
+          "letter": "C",
+          "title": "Serbian Prime Minister Nikola Pašić After the Balkan Wars (1913)",
+          "type": "text",
+          "provenance": "Adapted from remarks attributed to Serbian Prime Minister Nikola Pašić following the Second Balkan War, 1913.",
+          "citation": "Adapted from remarks attributed to Serbian Prime Minister Nikola Pašić following the Second Balkan War, 1913.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "What does the phrase 'prepare for the second round against Austria' in Source C imply about Serbian ambitions in 1913, and why must historians weigh the context of victory when reading remarks attributed to Pašić?",
+          "model_answer": "The remark implies Serbian leaders viewed their Balkan Wars victories as only a rehearsal for challenging Austria-Hungary over Bosnia; however, nationalist rhetoric spoken after a triumphant 1913 campaign may overstate Serbia's readiness for immediate war.",
+          "context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud.",
+          "source_context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud.",
+          "teacher_notes": {
+            "source_context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. **Class Discussion:** How does Source C help explain why Austrian generals feared Serbia so deeply by 1914?",
+            "class_discussion": "How does Source C help explain why Austrian generals feared Serbia so deeply by 1914?"
+          },
+          "quote": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
+          "text": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
+          "content": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_3_sC.mp3",
+          "studio_voice_label": "Serbian Prime Minister Nikola Pa…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l3_source_d",
+          "letter": "D",
           "title": "Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912)",
           "type": "image",
           "provenance": "Political cartoon by Leonard Raven-Hill in Punch, 2 October 1912, on the eve of the First Balkan War.",
           "citation": "Political cartoon by Leonard Raven-Hill in Punch, 2 October 1912, on the eve of the First Balkan War.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What can you infer from the expressions, body language, and rising steam in Source B about how fragile European peace felt in October 1912?",
+          "question": "What can you infer from the expressions, body language, and rising steam in Source D about how fragile European peace felt in October 1912?",
           "model_answer": "The five Great Power leaders strain nervously atop a violently steaming cauldron marked 'Balkan Troubles', implying that their collective lid-holding was precarious and that any eruption in the Balkans could blow the concert of Europe apart.",
           "context": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict.",
           "source_context": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict.",
@@ -3800,52 +3846,6 @@ export default {
           "src": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
           "image_alt": "October 1912 Punch cartoon showing the Great Powers sitting desperately on the lid of a steaming cauldron labelled Balkan Troubles",
           "caption": "Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912), depicting Britain, Germany, Russia, France, and Austria trying to hold down the Balkan cauldron (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l3_source_c",
-          "letter": "C",
-          "title": "David Lloyd George’s Mansion House Speech (21 July 1911)",
-          "type": "text",
-          "provenance": "Adapted from Chancellor David Lloyd George’s Mansion House speech in London during the Agadir Crisis, 21 July 1911.",
-          "citation": "Adapted from Chancellor David Lloyd George’s Mansion House speech in London during the Agadir Crisis, 21 July 1911.",
-          "question_badge": "Warning & Deterrence",
-          "question_type": "Warning & Deterrence",
-          "question": "How does Source C show Britain’s reaction to the Agadir Crisis of 1911?",
-          "model_answer": "Source C shows a senior British minister publicly warning Germany that Britain would rather go to war than be bullied or ignored after Berlin sent SMS Panther to Agadir.",
-          "context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land.",
-          "source_context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land.",
-          "teacher_notes": {
-            "source_context": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. **Class Discussion:** Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?",
-            "class_discussion": "Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?"
-          },
-          "quote": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
-          "text": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
-          "content": "I would make great sacrifices to preserve peace. But if a situation were forced upon us in which peace could only be preserved by allowing Britain to be treated where her interests are vitally affected as if she were of no account, peace at that price would be a humiliation intolerable for a great country to endure.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_3_sC.mp3",
-          "studio_voice_label": "David Lloyd George’s Mansion Hou…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l3_source_d",
-          "letter": "D",
-          "title": "Serbian Prime Minister Nikola Pašić After the Balkan Wars (1913)",
-          "type": "text",
-          "provenance": "Adapted from remarks attributed to Serbian Prime Minister Nikola Pašić following the Second Balkan War, 1913.",
-          "citation": "Adapted from remarks attributed to Serbian Prime Minister Nikola Pašić following the Second Balkan War, 1913.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "What does the phrase 'prepare for the second round against Austria' in Source D imply about Serbian ambitions in 1913, and why must historians weigh the context of victory when reading remarks attributed to Pašić?",
-          "model_answer": "The remark implies Serbian leaders viewed their Balkan Wars victories as only a rehearsal for challenging Austria-Hungary over Bosnia; however, nationalist rhetoric spoken after a triumphant 1913 campaign may overstate Serbia's readiness for immediate war.",
-          "context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud.",
-          "source_context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud.",
-          "teacher_notes": {
-            "source_context": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. **Class Discussion:** How does Source D help explain why Austrian generals feared Serbia so deeply by 1914?",
-            "class_discussion": "How does Source D help explain why Austrian generals feared Serbia so deeply by 1914?"
-          },
-          "quote": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
-          "text": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
-          "content": "The first round is won; now we must prepare for the second round against Austria. Bosnia cannot remain forever under Vienna’s rule while millions of Serbs look to Belgrade for their freedom.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_3_sD.mp3",
-          "studio_voice_label": "Serbian Prime Minister Nikola Pa…"
         },
         {
           "id": "aqa_conflict_ww1_l3_source_e",
@@ -3861,8 +3861,8 @@ export default {
           "context": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all.",
           "source_context": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all.",
           "teacher_notes": {
-            "source_context": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. **Class Discussion:** When both Serbia (Source D) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?",
-            "class_discussion": "When both Serbia (Source D) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?"
+            "source_context": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. **Class Discussion:** When both Serbia (Source C) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?",
+            "class_discussion": "When both Serbia (Source C) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?"
           },
           "quote": "Every month that passes strengthens Serbia and weakens our Empire’s hold over its southern Slav subjects. Unless Vienna speaks with steel and finality next time Belgrade challenges us, Austria-Hungary will break apart.",
           "text": "Every month that passes strengthens Serbia and weakens our Empire’s hold over its southern Slav subjects. Unless Vienna speaks with steel and finality next time Belgrade challenges us, Austria-Hungary will break apart.",
@@ -4703,10 +4703,10 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
         "source_context": {
           "Source A": "Germany received only Austria-Hungary’s and Morocco’s support in key Algeciras votes, deepening Berlin’s fear of encirclement. Class Discussion: Why did Italy’s vote at Algeciras worry German military planners so much?",
-          "Source B": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict. Class Discussion: Notice how the great powers are shown working together to hold the lid down in 1912—why had that cooperation vanished by July 1914?",
-          "Source C": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. Class Discussion: Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?",
-          "Source D": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. Class Discussion: How does Source D help explain why Austrian generals feared Serbia so deeply by 1914?",
-          "Source E": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. Class Discussion: When both Serbia (Source D) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?"
+          "Source B": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. Class Discussion: Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?",
+          "Source C": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. Class Discussion: How does Source C help explain why Austrian generals feared Serbia so deeply by 1914?",
+          "Source D": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict. Class Discussion: Notice how the great powers are shown working together to hold the lid down in 1912—why had that cooperation vanished by July 1914?",
+          "Source E": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. Class Discussion: When both Serbia (Source C) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?"
         }
       },
       "visual_story_sheet": {
@@ -5269,35 +5269,13 @@ export default {
         {
           "id": "aqa_conflict_ww1_l4_source_b",
           "letter": "B",
-          "title": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914)",
-          "type": "image",
-          "provenance": "Political cartoon by F. H. Townsend published in Punch magazine, 12 August 1914.",
-          "citation": "Political cartoon by F. H. Townsend published in Punch magazine, 12 August 1914.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did F. H. Townsend depict Germany in Source B as a huge, pipe-smoking figure with sausages and a heavy club confronting a boy in clogs at a 'No Thoroughfare' gate?",
-          "model_answer": "By contrasting a small, steadfast Belgian child guarding his border gate with a hulking German bully armed with a thick cudgel, Townsend invited British readers in August 1914 to see Britain's war entry as chivalrous defence of the weak against brute aggression.",
-          "context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor.",
-          "source_context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor.",
-          "teacher_notes": {
-            "source_context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. **Class Discussion:** How does Source B use emotion and age difference to persuade British readers that entering the war was a moral duty?",
-            "class_discussion": "How does Source B use emotion and age difference to persuade British readers that entering the war was a moral duty?"
-          },
-          "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
-          "src": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
-          "image_alt": "August 1914 Punch cartoon by F. H. Townsend showing a young Belgian boy in clogs holding a thin stick before a gate marked 'No Thoroughfare', confronted by a large pipe-smoking German figure raising a wooden club with sausages in his pocket",
-          "caption": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914), depicting tiny Belgium blocking giant Germany at the border gate (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l4_source_c",
-          "letter": "C",
           "title": "Serbia’s Official Reply to the Austrian Ultimatum (25 July 1914)",
           "type": "text",
           "provenance": "Adapted from Serbia’s official written response to Austria-Hungary’s July Ultimatum, 25 July 1914.",
           "citation": "Adapted from Serbia’s official written response to Austria-Hungary’s July Ultimatum, 25 July 1914.",
           "question_badge": "Crisis Diplomacy",
           "question_type": "Crisis Diplomacy",
-          "question": "Looking closely at where Serbia said 'yes' and where it drew the line in Source C, what does its reply indicate about Vienna’s real intentions in July 1914?",
+          "question": "Looking closely at where Serbia said 'yes' and where it drew the line in Source B, what does its reply indicate about Vienna’s real intentions in July 1914?",
           "model_answer": "Because Serbia agreed to suppress anti-Austrian propaganda and arrest plotters, refusing only foreign Austrian judges inside Serbian courts on constitutional grounds, its near-total compliance indicates Austria-Hungary framed the ultimatum to be rejected and justify war.",
           "context": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later.",
           "source_context": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later.",
@@ -5308,8 +5286,30 @@ export default {
           "quote": "The Royal Serbian Government condemns all propaganda directed against Austria-Hungary and will arrest any accomplice on Serbian soil. However, we cannot allow Austro-Hungarian officials to sit inside Serbian courts, as this violates Serbia’s constitution and sovereignty.",
           "text": "The Royal Serbian Government condemns all propaganda directed against Austria-Hungary and will arrest any accomplice on Serbian soil. However, we cannot allow Austro-Hungarian officials to sit inside Serbian courts, as this violates Serbia’s constitution and sovereignty.",
           "content": "The Royal Serbian Government condemns all propaganda directed against Austria-Hungary and will arrest any accomplice on Serbian soil. However, we cannot allow Austro-Hungarian officials to sit inside Serbian courts, as this violates Serbia’s constitution and sovereignty.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_4_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_4_sB.mp3",
           "studio_voice_label": "Serbia’s Official Reply to the A…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l4_source_c",
+          "letter": "C",
+          "title": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914)",
+          "type": "image",
+          "provenance": "Political cartoon by F. H. Townsend published in Punch magazine, 12 August 1914.",
+          "citation": "Political cartoon by F. H. Townsend published in Punch magazine, 12 August 1914.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did F. H. Townsend depict Germany in Source C as a huge, pipe-smoking figure with sausages and a heavy club confronting a boy in clogs at a 'No Thoroughfare' gate?",
+          "model_answer": "By contrasting a small, steadfast Belgian child guarding his border gate with a hulking German bully armed with a thick cudgel, Townsend invited British readers in August 1914 to see Britain's war entry as chivalrous defence of the weak against brute aggression.",
+          "context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor.",
+          "source_context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor.",
+          "teacher_notes": {
+            "source_context": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. **Class Discussion:** How does Source C use emotion and age difference to persuade British readers that entering the war was a moral duty?",
+            "class_discussion": "How does Source C use emotion and age difference to persuade British readers that entering the war was a moral duty?"
+          },
+          "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
+          "src": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
+          "image_alt": "August 1914 Punch cartoon by F. H. Townsend showing a young Belgian boy in clogs holding a thin stick before a gate marked 'No Thoroughfare', confronted by a large pipe-smoking German figure raising a wooden club with sausages in his pocket",
+          "caption": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914), depicting tiny Belgium blocking giant Germany at the border gate (Public Domain)."
         },
         {
           "id": "aqa_conflict_ww1_l4_source_d",
@@ -6217,8 +6217,8 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
         "source_context": {
           "Source A": "Headed by Serbian military intelligence chief Dragutin Dimitrijević (\"Apis\"), the Black Hand armed young Bosnian Serbs for the 28 June 1914 Sarajevo plot. Class Discussion: Why did Source A’s goal of uniting \"all Serbs\" make peaceful compromise with Austria-Hungary almost impossible?",
-          "Source B": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. Class Discussion: How does Source B use emotion and age difference to persuade British readers that entering the war was a moral duty?",
-          "Source C": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later. Class Discussion: If even Kaiser Wilhelm thought Serbia’s reply removed the reason for war, why did Germany not stop Austria on 28 July?",
+          "Source B": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later. Class Discussion: If even Kaiser Wilhelm thought Serbia’s reply removed the reason for war, why did Germany not stop Austria on 28 July?",
+          "Source C": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. Class Discussion: How does Source C use emotion and age difference to persuade British readers that entering the war was a moral duty?",
           "Source D": "Bethmann-Hollweg’s \"scrap of paper\" phrase became Britain’s most famous wartime recruiting slogan. Class Discussion: Why did Germany genuinely gamble that Britain would stay neutral despite the 1839 Treaty of London?",
           "Source E": "Similar cheering crowds gathered outside Buckingham Palace and in Paris—governments on every side convinced citizens they were fighting a defensive war. Class Discussion: How did the universal belief in a short \"home by Christmas\" war make leaders less afraid of mobilisation in July 1914?"
         }
@@ -6767,25 +6767,25 @@ export default {
         {
           "id": "aqa_conflict_ww1_l5_source_a",
           "letter": "A",
-          "title": "Private Letter of a German Soldier Marching Toward the Marne (September 1914)",
+          "title": "General Helmuth von Moltke’s Despair at the Battle of the Marne (9 September 1914)",
           "type": "text",
-          "provenance": "Adapted from surviving field diaries of German First Army infantrymen during the advance into northern France, early September 1914.",
-          "citation": "Adapted from surviving field diaries of German First Army infantrymen during the advance into northern France, early September 1914.",
-          "question_badge": "Supply & Exhaustion",
-          "question_type": "Supply & Exhaustion",
-          "question": "What physical realities on the ground in Source A explain why the German advance lost momentum before reaching Paris in September 1914?",
-          "model_answer": "Twenty days of forced marches that split boots and left men collapsing in ditches, combined with supply carts stranded behind 'ruined Belgian roads', wore down German infantry faster than Allied resistance alone.",
-          "context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat.",
-          "source_context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat.",
+          "provenance": "Adapted from remarks attributed to German Chief of Staff Helmuth von Moltke as German forces retreated from the Marne, September 1914.",
+          "citation": "Adapted from remarks attributed to German Chief of Staff Helmuth von Moltke as German forces retreated from the Marne, September 1914.",
+          "question_badge": "Command Assessment",
+          "question_type": "Command Assessment",
+          "question": "Why did Moltke view the retreat at the Battle of the Marne as such a catastrophic defeat in Source A?",
+          "model_answer": "Source A shows Moltke recognised that failing to knock out France in six weeks ruined Germany’s entire strategy, leaving Germany trapped in the very two-front war of attrition it could not easily win.",
+          "context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914.",
+          "source_context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914.",
           "teacher_notes": {
-            "source_context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. **Class Discussion:** How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
-            "class_discussion": "How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?"
+            "source_context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914. **Class Discussion:** Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?",
+            "class_discussion": "Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?"
           },
-          "quote": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
-          "text": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
-          "content": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
+          "quote": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
+          "text": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
+          "content": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
           "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_5_sA.mp3",
-          "studio_voice_label": "Private Letter of a German Soldi…"
+          "studio_voice_label": "General Helmuth von Moltke’s Des…"
         },
         {
           "id": "aqa_conflict_ww1_l5_source_b",
@@ -6812,37 +6812,14 @@ export default {
         {
           "id": "aqa_conflict_ww1_l5_source_c",
           "letter": "C",
-          "title": "General Helmuth von Moltke’s Despair at the Battle of the Marne (9 September 1914)",
-          "type": "text",
-          "provenance": "Adapted from remarks attributed to German Chief of Staff Helmuth von Moltke as German forces retreated from the Marne, September 1914.",
-          "citation": "Adapted from remarks attributed to German Chief of Staff Helmuth von Moltke as German forces retreated from the Marne, September 1914.",
-          "question_badge": "Command Assessment",
-          "question_type": "Command Assessment",
-          "question": "Why did Moltke view the retreat at the Battle of the Marne as such a catastrophic defeat in Source C?",
-          "model_answer": "Source C shows Moltke recognised that failing to knock out France in six weeks ruined Germany’s entire strategy, leaving Germany trapped in the very two-front war of attrition it could not easily win.",
-          "context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914.",
-          "source_context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914.",
-          "teacher_notes": {
-            "source_context": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914. **Class Discussion:** Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?",
-            "class_discussion": "Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?"
-          },
-          "quote": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
-          "text": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
-          "content": "Your Majesty, we have lost the war! Our armies are forced back from the Marne, the English and French press into our gap, and our eastern troops still fight in Prussia. The quick victory is gone.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_5_sC.mp3",
-          "studio_voice_label": "General Helmuth von Moltke’s Des…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l5_source_d",
-          "letter": "D",
           "title": "Recruits of the Lincolnshire Regiment Parading in August 1914",
           "type": "image",
           "provenance": "Imperial War Museum archival photograph Q 53285, August 1914.",
           "citation": "Imperial War Museum archival photograph Q 53285, August 1914.",
           "question_badge": "Britain’s Mobilisation",
           "question_type": "Britain’s Mobilisation",
-          "question": "Source D shows high British enthusiasm for war in August 1914. How do you know?",
-          "model_answer": "Source D shows large numbers of young men marching eagerly in everyday suits and caps before uniforms could even be issued, reflecting the surge of patriotic volunteers who joined Lord Kitchener’s New Armies after Germany invaded Belgium.",
+          "question": "Source C shows high British enthusiasm for war in August 1914. How do you know?",
+          "model_answer": "Source C shows large numbers of young men parading in everyday suits and caps before uniforms could even be issued, reflecting the surge of patriotic volunteers who joined Lord Kitchener’s New Armies after Germany invaded Belgium.",
           "context": "Unlike Germany and France, Britain began 1914 with only a small professional BEF, relying on over two million volunteers before conscription arrived in 1916.",
           "source_context": "Unlike Germany and France, Britain began 1914 with only a small professional BEF, relying on over two million volunteers before conscription arrived in 1916.",
           "teacher_notes": {
@@ -6851,8 +6828,31 @@ export default {
           },
           "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
           "src": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
-          "image_alt": "August 1914 photograph of cheerful civilian volunteers for the Lincolnshire Regiment marching before receiving uniforms",
-          "caption": "Volunteer recruits of the Lincolnshire Regiment marching in civilian clothes in August 1914 after Lord Kitchener’s call to arms (Public Domain)."
+          "image_alt": "August 1914 photograph of civilian volunteers for the Lincolnshire Regiment parading before receiving uniforms",
+          "caption": "Volunteer recruits of the Lincolnshire Regiment parading in civilian clothes in August 1914 after Lord Kitchener’s call to arms (Public Domain)."
+        },
+        {
+          "id": "aqa_conflict_ww1_l5_source_d",
+          "letter": "D",
+          "title": "Private Letter of a German Soldier Marching Toward the Marne (September 1914)",
+          "type": "text",
+          "provenance": "Adapted from surviving field diaries of German First Army infantrymen during the advance into northern France, early September 1914.",
+          "citation": "Adapted from surviving field diaries of German First Army infantrymen during the advance into northern France, early September 1914.",
+          "question_badge": "Supply & Exhaustion",
+          "question_type": "Supply & Exhaustion",
+          "question": "What physical realities on the ground in Source D explain why the German advance lost momentum before reaching Paris in September 1914?",
+          "model_answer": "Twenty days of forced marches that split boots and left men collapsing in ditches, combined with supply carts stranded behind 'ruined Belgian roads', wore down German infantry faster than Allied resistance alone.",
+          "context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat.",
+          "source_context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat.",
+          "teacher_notes": {
+            "source_context": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. **Class Discussion:** How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
+            "class_discussion": "How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?"
+          },
+          "quote": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
+          "text": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
+          "content": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_5_sD.mp3",
+          "studio_voice_label": "Private Letter of a German Soldi…"
         },
         {
           "id": "aqa_conflict_ww1_l5_source_e",
@@ -7709,10 +7709,10 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
         "source_context": {
-          "Source A": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. Class Discussion: How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
+          "Source A": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914. Class Discussion: Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?",
           "Source B": "Infuriated by Belgian delays at Liège and suspected civilian snipers, German troops executed civilians and burned Louvain’s famous medieval library. Class Discussion: Why did atrocities in Belgium damage Germany’s global reputation far more than German generals expected?",
-          "Source C": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914. Class Discussion: Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?",
-          "Source D": "Unlike Germany and France, Britain began 1914 with only a small professional BEF, relying on over two million volunteers before conscription arrived in 1916. Class Discussion: Why was Britain’s need to train millions of civilian volunteers a major reason stalemate lasted through 1915?",
+          "Source C": "Unlike Germany and France, Britain began 1914 with only a small professional BEF, relying on over two million volunteers before conscription arrived in 1916. Class Discussion: Why was Britain’s need to train millions of civilian volunteers a major reason stalemate lasted through 1915?",
+          "Source D": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. Class Discussion: How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
           "Source E": "Over 130,000 Indian Expeditionary Force troops reached France in autumn 1914, plugging desperate gaps in the British line while Kitchener’s volunteers trained. Class Discussion: Why is it important for historians of the Western Front to include Indian and colonial testimonies alongside British and German sources?"
         }
       },
@@ -8269,42 +8269,19 @@ export default {
         {
           "id": "aqa_conflict_ww1_l6_source_b",
           "letter": "B",
-          "title": "German Gas Attack Report at Second Ypres (22 April 1915)",
-          "type": "text",
-          "provenance": "Adapted from contemporary medical and eyewitness reports of Germany’s first chlorine gas release at Ypres, 22 April 1915.",
-          "citation": "Adapted from contemporary medical and eyewitness reports of Germany’s first chlorine gas release at Ypres, 22 April 1915.",
-          "question_badge": "Chemical Warfare",
-          "question_type": "Chemical Warfare",
-          "question": "What limitation of poison gas as a breakthrough weapon is revealed in Source B?",
-          "model_answer": "While Source B shows chlorine gas caused panic and terrible suffocation, it depended on wind direction and slowed attacking troops who feared walking into their own drifting gas cloud.",
-          "context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate.",
-          "source_context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate.",
-          "teacher_notes": {
-            "source_context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate. **Class Discussion:** Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?",
-            "class_discussion": "Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?"
-          },
-          "quote": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
-          "text": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
-          "content": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_6_sB.mp3",
-          "studio_voice_label": "German Gas Attack Report at Seco…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l6_source_c",
-          "letter": "C",
           "title": "British Vickers Machine-Gun Crew Wearing Anti-Gas Helmets (Somme, 1916)",
           "type": "image",
           "provenance": "Official British War Photograph (IWM Q 3995), taken during the Battle of the Somme, July 1916.",
           "citation": "Official British War Photograph (IWM Q 3995), taken during the Battle of the Somme, July 1916.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "Look at the two gunners in Source C alongside the soldier standing in the upper-right background: what does that contrast imply about both new trench equipment and the limits of official war photography?",
+          "question": "Look at the two gunners in Source B alongside the soldier standing in the upper-right background: what does that contrast imply about both new trench equipment and the limits of official war photography?",
           "model_answer": "The foreground confirms the pairing of rapid-fire Vickers machine guns with early cloth PH anti-gas hoods by July 1916, yet the third soldier standing casually unmasked upright in the background indicates the photograph was staged in relative safety rather than during a real gas attack.",
           "context": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived.",
           "source_context": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived.",
           "teacher_notes": {
-            "source_context": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived. **Class Discussion:** Look closely at the crew’s visors and surroundings in Source C—why might an official 1916 photographer pose this crew safely away from live German fire?",
-            "class_discussion": "Look closely at the crew’s visors and surroundings in Source C—why might an official 1916 photographer pose this crew safely away from live German fire?"
+            "source_context": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived. **Class Discussion:** Look closely at the crew’s visors and surroundings in Source B—why might an official 1916 photographer pose this crew safely away from live German fire?",
+            "class_discussion": "Look closely at the crew’s visors and surroundings in Source B—why might an official 1916 photographer pose this crew safely away from live German fire?"
           },
           "image": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
           "src": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
@@ -8312,16 +8289,16 @@ export default {
           "caption": "Two British machine-gunners wearing early cloth PH anti-gas helmets while firing a water-cooled Vickers gun near Ovillers, July 1916 (Public Domain)."
         },
         {
-          "id": "aqa_conflict_ww1_l6_source_d",
-          "letter": "D",
+          "id": "aqa_conflict_ww1_l6_source_c",
+          "letter": "C",
           "title": "Captain Albert Ball on Air Reconnaissance & Dogfights (1916)",
           "type": "text",
           "provenance": "Adapted from Royal Flying Corps squadron logs and letters reflecting British air reconnaissance on the Western Front, 1916–1917.",
           "citation": "Adapted from Royal Flying Corps squadron logs and letters reflecting British air reconnaissance on the Western Front, 1916–1917.",
           "question_badge": "Aircraft Role",
           "question_type": "Aircraft Role",
-          "question": "How does Source D show that aircraft changed land battles even before bombers grew large?",
-          "model_answer": "Source D shows that reconnaissance aircraft acted as the eyes of the army, photographing barbed wire and guiding heavy artillery accurately onto hidden enemy guns.",
+          "question": "How does Source C show that aircraft changed land battles even before bombers grew large?",
+          "model_answer": "Source C shows that reconnaissance aircraft acted as the eyes of the army, photographing barbed wire and guiding heavy artillery accurately onto hidden enemy guns.",
           "context": "By 1917, both sides fought fierce air battles because whoever controlled the sky denied the enemy artillery spotting and trench photography.",
           "source_context": "By 1917, both sides fought fierce air battles because whoever controlled the sky denied the enemy artillery spotting and trench photography.",
           "teacher_notes": {
@@ -8331,8 +8308,31 @@ export default {
           "quote": "Our squadron flew three patrols over Arras today photographing new German wire belts and spotting two heavy howitzers hidden in an orchard. Our gunners silenced both before tea, though Archie anti-aircraft fire tore holes in my wings.",
           "text": "Our squadron flew three patrols over Arras today photographing new German wire belts and spotting two heavy howitzers hidden in an orchard. Our gunners silenced both before tea, though Archie anti-aircraft fire tore holes in my wings.",
           "content": "Our squadron flew three patrols over Arras today photographing new German wire belts and spotting two heavy howitzers hidden in an orchard. Our gunners silenced both before tea, though Archie anti-aircraft fire tore holes in my wings.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_6_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_6_sC.mp3",
           "studio_voice_label": "Captain Albert Ball on Air Recon…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l6_source_d",
+          "letter": "D",
+          "title": "German Gas Attack Report at Second Ypres (22 April 1915)",
+          "type": "text",
+          "provenance": "Adapted from contemporary medical and eyewitness reports of Germany’s first chlorine gas release at Ypres, 22 April 1915.",
+          "citation": "Adapted from contemporary medical and eyewitness reports of Germany’s first chlorine gas release at Ypres, 22 April 1915.",
+          "question_badge": "Chemical Warfare",
+          "question_type": "Chemical Warfare",
+          "question": "What limitation of poison gas as a breakthrough weapon is revealed in Source D?",
+          "model_answer": "While Source D shows chlorine gas caused panic and terrible suffocation, it depended on wind direction and slowed attacking troops who feared walking into their own drifting gas cloud.",
+          "context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate.",
+          "source_context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate.",
+          "teacher_notes": {
+            "source_context": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate. **Class Discussion:** Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?",
+            "class_discussion": "Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?"
+          },
+          "quote": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
+          "text": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
+          "content": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man’s land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid—yet our own infantry dared not advance fast without masks.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_6_sD.mp3",
+          "studio_voice_label": "German Gas Attack Report at Seco…"
         },
         {
           "id": "aqa_conflict_ww1_l6_source_e",
@@ -9216,9 +9216,9 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
         "source_context": {
           "Source A": "Infantry rotated through front, support, and reserve positions, spending far more days fighting wet mud, lice, and fatigue than charging across no man’s land. Class Discussion: Why do eyewitness trench diaries like Source A capture hardships that official army maps leave out?",
-          "Source B": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate. Class Discussion: Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?",
-          "Source C": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived. Class Discussion: Look closely at the crew’s visors and surroundings in Source C—why might an official 1916 photographer pose this crew safely away from live German fire?",
-          "Source D": "By 1917, both sides fought fierce air battles because whoever controlled the sky denied the enemy artillery spotting and trench photography. Class Discussion: Why were slow two-seater observation planes arguably more valuable to generals than glamorous fighter aces?",
+          "Source B": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived. Class Discussion: Look closely at the crew’s visors and surroundings in Source B—why might an official 1916 photographer pose this crew safely away from live German fire?",
+          "Source C": "By 1917, both sides fought fierce air battles because whoever controlled the sky denied the enemy artillery spotting and trench photography. Class Discussion: Why were slow two-seater observation planes arguably more valuable to generals than glamorous fighter aces?",
+          "Source D": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate. Class Discussion: Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?",
           "Source E": "Out of 49 Mark I tanks sent forward on 15 September 1916, only a handful reached German trenches—yet they proved armoured warfare’s future. Class Discussion: Why did British commanders keep investing in tanks despite so many breaking down at Flers in 1916?"
         }
       },
@@ -9788,24 +9788,24 @@ export default {
         {
           "id": "aqa_conflict_ww1_l7_source_b",
           "letter": "B",
-          "title": "18-Pounder Field Gun Mired in Mud at Langemarck, Third Ypres (16 October 1917)",
+          "title": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme",
           "type": "image",
-          "provenance": "Official British War Photograph (IWM Q 6087) taken at Langemarck during Third Ypres, 16 October 1917.",
-          "citation": "Official British War Photograph (IWM Q 6087) taken at Langemarck during Third Ypres, 16 October 1917.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Looking at the number of men, the shattered duckboards, and the wheels of the 18-pounder in Source B, what tactical problem did Passchendaele’s battlefield create for the British army in October 1917?",
-          "model_answer": "Because it took around twenty gunners just to drag a single light field gun past splintered duckboards through hub-deep mud, British artillery could not move forward to support advancing infantry, leaving attackers exposed to German machine guns.",
-          "context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely.",
-          "source_context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely.",
+          "provenance": "Architectural war memorial designed by Sir Edwin Lutyens in Picardy, France, commemorating the Somme missing (1915–1918).",
+          "citation": "Architectural war memorial designed by Sir Edwin Lutyens in Picardy, France, commemorating the Somme missing (1915–1918).",
+          "question_badge": "Human Cost & Memory",
+          "question_type": "Human Cost & Memory",
+          "question": "Why does the contrast between the peaceful Somme landscape and the monumental scale of the Thiepval Memorial in Source B help explain how the battle is remembered today?",
+          "model_answer": "Rising high above quiet Picardy woods and farmland to carry over 72,000 names of British and South African soldiers with no known grave, the monument turns an invisible toll of shattered bodies into a permanent reminder of mass loss.",
+          "context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit.",
+          "source_context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit.",
           "teacher_notes": {
-            "source_context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely. **Class Discussion:** Seeing Source B from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?",
-            "class_discussion": "Seeing Source B from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?"
+            "source_context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit. **Class Discussion:** Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?",
+            "class_discussion": "Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?"
           },
-          "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
-          "src": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
-          "image_alt": "16 October 1917 Imperial War Museum photograph of twenty British gunners struggling to haul an 18-pounder field gun out of deep Passchendaele mud beside broken duckboards",
-          "caption": "British artillerymen straining to haul an 18-pounder field gun across shattered duckboards and deep mud near Langemarck during Passchendaele, October 1917 (Public Domain)."
+          "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
+          "src": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
+          "image_alt": "Monumental brick and stone arches of the Thiepval Memorial overlooking Somme battlefield graves in northern France",
+          "caption": "The Thiepval Memorial to the Missing of the Somme, bearing the carved names of over 72,000 British and South African soldiers with no known grave (CC BY-SA 4.0)."
         },
         {
           "id": "aqa_conflict_ww1_l7_source_c",
@@ -9833,24 +9833,24 @@ export default {
         {
           "id": "aqa_conflict_ww1_l7_source_d",
           "letter": "D",
-          "title": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme",
+          "title": "18-Pounder Field Gun Mired in Mud at Langemarck, Third Ypres (16 October 1917)",
           "type": "image",
-          "provenance": "Architectural war memorial designed by Sir Edwin Lutyens in Picardy, France, commemorating the Somme missing (1915–1918).",
-          "citation": "Architectural war memorial designed by Sir Edwin Lutyens in Picardy, France, commemorating the Somme missing (1915–1918).",
-          "question_badge": "Human Cost & Memory",
-          "question_type": "Human Cost & Memory",
-          "question": "Why does the contrast between the peaceful Somme landscape and the monumental scale of the Thiepval Memorial in Source D help explain how the battle is remembered today?",
-          "model_answer": "Rising high above quiet Picardy woods and farmland to carry over 72,000 names of British and South African soldiers with no known grave, the monument turns an invisible toll of shattered bodies into a permanent reminder of mass loss.",
-          "context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit.",
-          "source_context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit.",
+          "provenance": "Official British War Photograph (IWM Q 6087) taken at Langemarck during Third Ypres, 16 October 1917.",
+          "citation": "Official British War Photograph (IWM Q 6087) taken at Langemarck during Third Ypres, 16 October 1917.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Looking at the number of men, the shattered duckboards, and the wheels of the 18-pounder in Source D, what tactical problem did Passchendaele’s battlefield create for the British army in October 1917?",
+          "model_answer": "Because it took around twenty gunners just to drag a single light field gun past splintered duckboards through hub-deep mud, British artillery could not move forward to support advancing infantry, leaving attackers exposed to German machine guns.",
+          "context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely.",
+          "source_context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely.",
           "teacher_notes": {
-            "source_context": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit. **Class Discussion:** Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?",
-            "class_discussion": "Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?"
+            "source_context": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely. **Class Discussion:** Seeing Source D from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?",
+            "class_discussion": "Seeing Source D from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?"
           },
-          "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
-          "src": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
-          "image_alt": "Monumental brick and stone arches of the Thiepval Memorial overlooking Somme battlefield graves in northern France",
-          "caption": "The Thiepval Memorial to the Missing of the Somme, bearing the carved names of over 72,000 British and South African soldiers with no known grave (CC BY-SA 4.0)."
+          "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
+          "src": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
+          "image_alt": "16 October 1917 Imperial War Museum photograph of twenty British gunners struggling to haul an 18-pounder field gun out of deep Passchendaele mud beside broken duckboards",
+          "caption": "British artillerymen straining to haul an 18-pounder field gun across shattered duckboards and deep mud near Langemarck during Passchendaele, October 1917 (Public Domain)."
         },
         {
           "id": "aqa_conflict_ww1_l7_source_e",
@@ -9866,8 +9866,8 @@ export default {
           "context": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in.",
           "source_context": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in.",
           "teacher_notes": {
-            "source_context": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in. **Class Discussion:** Compare Source B (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?",
-            "class_discussion": "Compare Source B (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?"
+            "source_context": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in. **Class Discussion:** Compare Source D (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?",
+            "class_discussion": "Compare Source D (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?"
           },
           "quote": "Had our offensive in Flanders halted in August, Germany could have thrown all her strength against the exhausted French army or crushed Italy. Even in terrible mud, our relentless pressure wore down German divisions until their 1918 collapse.",
           "text": "Had our offensive in Flanders halted in August, Germany could have thrown all her strength against the exhausted French army or crushed Italy. Even in terrible mud, our relentless pressure wore down German divisions until their 1918 collapse.",
@@ -10708,10 +10708,10 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?",
         "source_context": {
           "Source A": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916. Class Discussion: Why did a strategy meant to \"bleed France white\" end up bleeding Germany nearly as badly?",
-          "Source B": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely. Class Discussion: Seeing Source B from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?",
+          "Source B": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit. Class Discussion: Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?",
           "Source C": "Over 19,240 British soldiers were killed on 1 July 1916, though units that crept close behind a moving barrage in the south made better progress. Class Discussion: Did all British sectors fail equally on 1 July 1916, or did artillery and creeping tactics make a difference in the south?",
-          "Source D": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit. Class Discussion: Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?",
-          "Source E": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in. Class Discussion: Compare Source B (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?"
+          "Source D": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely. Class Discussion: Seeing Source D from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?",
+          "Source E": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in. Class Discussion: Compare Source D (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?"
         }
       },
       "visual_story_sheet": {
@@ -12782,36 +12782,59 @@ export default {
         {
           "id": "aqa_conflict_ww1_l9_source_b",
           "letter": "B",
+          "title": "British War Cabinet Memo on US Financial Aid (Spring 1917)",
+          "type": "text",
+          "provenance": "Adapted from British Treasury and War Cabinet assessments of Allied finances in early 1917.",
+          "citation": "Adapted from British Treasury and War Cabinet assessments of Allied finances in early 1917.",
+          "question_badge": "Economic Lifeline",
+          "question_type": "Economic Lifeline",
+          "question": "In Source B, what specific crisis did British officials admit they faced by spring 1917, and why did US war entry resolve it immediately?",
+          "model_answer": "Britain's gold reserves could no longer pay next month's New York contracts for shells and wheat; entering the war allowed the US Treasury to extend massive government loans straight away, rescuing Allied war production long before US soldiers fought.",
+          "context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit.",
+          "source_context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit.",
+          "teacher_notes": {
+            "source_context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. **Class Discussion:** Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source B calls it a lifeline at \"the twelfth hour\"?",
+            "class_discussion": "Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source B calls it a lifeline at \"the twelfth hour\"?"
+          },
+          "quote": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
+          "text": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
+          "content": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_9_sB.mp3",
+          "studio_voice_label": "British War Cabinet Memo on US F…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l9_source_c",
+          "letter": "C",
           "title": "Text of the Zimmermann Telegram (16 January 1917)",
           "type": "text",
           "provenance": "Decoded telegram from German Foreign Secretary Arthur Zimmermann to the German Minister in Mexico, 16 January 1917.",
           "citation": "Decoded telegram from German Foreign Secretary Arthur Zimmermann to the German Minister in Mexico, 16 January 1917.",
           "question_badge": "US Entry Trigger",
           "question_type": "US Entry Trigger",
-          "question": "How does Source B explain why American anger exploded in spring 1917?",
-          "model_answer": "Source B proves Germany planned to launch unrestricted U-boat warfare while simultaneously plotting with Mexico to invade US states (Texas, New Mexico, and Arizona), leaving American neutrality impossible.",
+          "question": "How does Source C explain why American anger exploded in spring 1917?",
+          "model_answer": "Source C proves Germany planned to launch unrestricted U-boat warfare while simultaneously plotting with Mexico to invade US states (Texas, New Mexico, and Arizona), leaving American neutrality impossible.",
           "context": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war.",
           "source_context": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war.",
           "teacher_notes": {
-            "source_context": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. **Class Discussion:** Why did British codebreakers share Source B with President Wilson at that exact moment in February 1917?",
-            "class_discussion": "Why did British codebreakers share Source B with President Wilson at that exact moment in February 1917?"
+            "source_context": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. **Class Discussion:** Why did British codebreakers share Source C with President Wilson at that exact moment in February 1917?",
+            "class_discussion": "Why did British codebreakers share Source C with President Wilson at that exact moment in February 1917?"
           },
           "quote": "We intend to begin unrestricted submarine warfare on the first of February. We shall endeavour in spite of this to keep the United States neutral. In the event of this not succeeding, we make Mexico a proposal of alliance: generous financial support and an understanding that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.",
           "text": "We intend to begin unrestricted submarine warfare on the first of February. We shall endeavour in spite of this to keep the United States neutral. In the event of this not succeeding, we make Mexico a proposal of alliance: generous financial support and an understanding that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.",
           "content": "We intend to begin unrestricted submarine warfare on the first of February. We shall endeavour in spite of this to keep the United States neutral. In the event of this not succeeding, we make Mexico a proposal of alliance: generous financial support and an understanding that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_9_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_9_sC.mp3",
           "studio_voice_label": "Text of the Zimmermann Telegram…"
         },
         {
-          "id": "aqa_conflict_ww1_l9_source_c",
-          "letter": "C",
+          "id": "aqa_conflict_ww1_l9_source_d",
+          "letter": "D",
           "title": "President Woodrow Wilson Asking Congress to Declare War (2 April 1917)",
           "type": "image",
           "provenance": "Contemporary archival print depicting President Woodrow Wilson addressing a Joint Session of Congress, 2 April 1917.",
           "citation": "Contemporary archival print depicting President Woodrow Wilson addressing a Joint Session of Congress, 2 April 1917.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "What impression of American unity does the packed Congressional scene in Source C create, and why would relying on this image alone mislead a historian about how quickly the USA affected the battlefield?",
+          "question": "What impression of American unity does the packed Congressional scene in Source D create, and why would relying on this image alone mislead a historian about how quickly the USA affected the battlefield?",
           "model_answer": "The crowded floor and attentive galleries give an impression of united national resolve behind Wilson's 2 April 1917 call to arms; however, a ceremonial Washington scene hides both lingering American isolationism and the fact that raising and shipping a large US army took another year.",
           "context": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately.",
           "source_context": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately.",
@@ -12823,29 +12846,6 @@ export default {
           "src": "/images/aqa_conflict_ww1/l09_src_c_wilson_congress_war_1917.jpg",
           "image_alt": "1917 colour-tinted historical illustration showing President Woodrow Wilson addressing a crowded US Congress to request war against Germany",
           "caption": "President Woodrow Wilson addressing Congress on 2 April 1917 to request a declaration of war on Germany (\"The world must be made safe for democracy\") (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l9_source_d",
-          "letter": "D",
-          "title": "British War Cabinet Memo on US Financial Aid (Spring 1917)",
-          "type": "text",
-          "provenance": "Adapted from British Treasury and War Cabinet assessments of Allied finances in early 1917.",
-          "citation": "Adapted from British Treasury and War Cabinet assessments of Allied finances in early 1917.",
-          "question_badge": "Economic Lifeline",
-          "question_type": "Economic Lifeline",
-          "question": "In Source D, what specific crisis did British officials admit they faced by spring 1917, and why did US war entry resolve it immediately?",
-          "model_answer": "Britain's gold reserves could no longer pay next month's New York contracts for shells and wheat; entering the war allowed the US Treasury to extend massive government loans straight away, rescuing Allied war production long before US soldiers fought.",
-          "context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit.",
-          "source_context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit.",
-          "teacher_notes": {
-            "source_context": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. **Class Discussion:** Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source D calls it a lifeline at \"the twelfth hour\"?",
-            "class_discussion": "Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source D calls it a lifeline at \"the twelfth hour\"?"
-          },
-          "quote": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
-          "text": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
-          "content": "Without immediate American Treasury loans our gold reserves cannot pay next month’s shell and wheat contracts in New York. America’s declaration of war saves the Allied purse at the twelfth hour.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_9_sD.mp3",
-          "studio_voice_label": "British War Cabinet Memo on US F…"
         },
         {
           "id": "aqa_conflict_ww1_l9_source_e",
@@ -13703,9 +13703,9 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
         "source_context": {
           "Source A": "Exhausted Russian peasants and mutinous soldiers backed the Bolsheviks largely because Lenin promised an instant exit from a devastating war. Class Discussion: Compare Lenin’s demand in Source A (\"without annexations\") with what Germany actually forced Russia to sign at Brest-Litovsk in March 1918.",
-          "Source B": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. Class Discussion: Why did British codebreakers share Source B with President Wilson at that exact moment in February 1917?",
-          "Source C": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately. Class Discussion: Why did Wilson frame US entry as making \"the world safe for democracy\" rather than simply defending US merchant shipping?",
-          "Source D": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. Class Discussion: Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source D calls it a lifeline at \"the twelfth hour\"?",
+          "Source B": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. Class Discussion: Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source B calls it a lifeline at \"the twelfth hour\"?",
+          "Source C": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. Class Discussion: Why did British codebreakers share Source C with President Wilson at that exact moment in February 1917?",
+          "Source D": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately. Class Discussion: Why did Wilson frame US entry as making \"the world safe for democracy\" rather than simply defending US merchant shipping?",
           "Source E": "Even before all US divisions were battle-hardened, their visible arrival—10,000 fresh men per day—proved Germany could never outlast the Allies. Class Discussion: What are the limitations of relying on an upbeat young American soldier’s letter like Source E to judge Allied fighting effectiveness in 1918?"
         }
       },
@@ -14242,82 +14242,13 @@ export default {
         {
           "id": "aqa_conflict_ww1_l10_source_a",
           "letter": "A",
-          "title": "General Sir Douglas Haig’s \"Backs to the Wall\" Special Order (11 April 1918)",
-          "type": "text",
-          "provenance": "Special Order of the Day issued by Field Marshal Sir Douglas Haig to all British troops in Flanders, 11 April 1918.",
-          "citation": "Special Order of the Day issued by Field Marshal Sir Douglas Haig to all British troops in Flanders, 11 April 1918.",
-          "question_badge": "Allied Emergency",
-          "question_type": "Allied Emergency",
-          "question": "Which words in Haig’s Special Order of 11 April 1918 (Source A) let us infer how close the British army stood to strategic collapse during Germany’s Spring Offensive?",
-          "model_answer": "Ordering that 'every position must be held to the last man' with 'no retirement'—and admitting 'there is no other course open'—signals extreme alarm at headquarters as German forces threatened the Channel supply ports.",
-          "context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived.",
-          "source_context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived.",
-          "teacher_notes": {
-            "source_context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. **Class Discussion:** Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
-            "class_discussion": "Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?"
-          },
-          "quote": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
-          "text": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
-          "content": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sA.mp3",
-          "studio_voice_label": "General Sir Douglas Haig’s \"Back…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l10_source_b",
-          "letter": "B",
-          "title": "German Soldier Herbert Sulzbach Describes Captured British Stores (Spring 1918)",
-          "type": "text",
-          "provenance": "Adapted from diaries of German front-line soldiers advancing across the Somme sector during Operation Michael, March–April 1918.",
-          "citation": "Adapted from diaries of German front-line soldiers advancing across the Somme sector during Operation Michael, March–April 1918.",
-          "question_badge": "Morale & Supply Shock",
-          "question_type": "Morale & Supply Shock",
-          "question": "How does Source B help explain why the German Spring Offensive lost momentum?",
-          "model_answer": "Source B shows two fatal blows to Germany’s attack: starving soldiers stopped advancing to raid rich British food dumps, and seeing Allied abundance shattered German belief in wartime propaganda that Britain was collapsing.",
-          "context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front.",
-          "source_context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front.",
-          "teacher_notes": {
-            "source_context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front. **Class Discussion:** Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?",
-            "class_discussion": "Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?"
-          },
-          "quote": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
-          "text": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
-          "content": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sB.mp3",
-          "studio_voice_label": "German Soldier Herbert Sulzbach…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l10_source_c",
-          "letter": "C",
-          "title": "British Officer Recalls Stormtrooper Fog Tactics on 21 March 1918",
-          "type": "text",
-          "provenance": "Adapted from British Fifth Army eyewitness accounts of the opening day of Operation Michael, 21 March 1918.",
-          "citation": "Adapted from British Fifth Army eyewitness accounts of the opening day of Operation Michael, 21 March 1918.",
-          "question_badge": "Stormtrooper Tactics",
-          "question_type": "Stormtrooper Tactics",
-          "question": "How does Source C explain why German stormtroopers broke British defences so rapidly in March 1918?",
-          "model_answer": "Source C explains that stormtroopers used dense morning fog and light portable weapons to bypass tough front-line pillboxes and strike gunners and headquarters from behind rather than charging in slow lines.",
-          "context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground.",
-          "source_context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground.",
-          "teacher_notes": {
-            "source_context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground. **Class Discussion:** Compare stormtrooper infiltration in Source C with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?",
-            "class_discussion": "Compare stormtrooper infiltration in Source C with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?"
-          },
-          "quote": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
-          "text": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
-          "content": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sC.mp3",
-          "studio_voice_label": "British Officer Recalls Stormtro…"
-        },
-        {
-          "id": "aqa_conflict_ww1_l10_source_d",
-          "letter": "D",
           "title": "German General Staff Assessment After the Second Battle of the Marne (July 1918)",
           "type": "text",
           "provenance": "Adapted from senior German High Command situation assessments following the defeat at the Second Battle of the Marne, late July 1918.",
           "citation": "Adapted from senior German High Command situation assessments following the defeat at the Second Battle of the Marne, late July 1918.",
           "question_badge": "Turning Point 1918",
           "question_type": "Turning Point 1918",
-          "question": "How does the German High Command assessment in Source D link Germany’s own Spring Offensive losses to its defeat at the Second Battle of the Marne?",
+          "question": "How does the German High Command assessment in Source A link Germany’s own Spring Offensive losses to its defeat at the Second Battle of the Marne?",
           "model_answer": "It acknowledges that 800,000 casualties and influenza since March had 'burned out' Germany's elite assault divisions, leaving an exposed Marne salient unable to resist fresh American troops and agile French tanks.",
           "context": "Even before Britain struck at Amiens in August 1918, the Second Battle of the Marne ended Germany’s last capacity to attack on the Western Front.",
           "source_context": "Even before Britain struck at Amiens in August 1918, the Second Battle of the Marne ended Germany’s last capacity to attack on the Western Front.",
@@ -14328,8 +14259,77 @@ export default {
           "quote": "Our assault divisions are burned out, depleted by influenza and eight hundred thousand casualties since March. Fresh American divisions strike our exposed Marne salient alongside French tanks. Hope of winning the war by arms has vanished.",
           "text": "Our assault divisions are burned out, depleted by influenza and eight hundred thousand casualties since March. Fresh American divisions strike our exposed Marne salient alongside French tanks. Hope of winning the war by arms has vanished.",
           "content": "Our assault divisions are burned out, depleted by influenza and eight hundred thousand casualties since March. Fresh American divisions strike our exposed Marne salient alongside French tanks. Hope of winning the war by arms has vanished.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sA.mp3",
           "studio_voice_label": "German General Staff Assessment…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l10_source_b",
+          "letter": "B",
+          "title": "British Officer Recalls Stormtrooper Fog Tactics on 21 March 1918",
+          "type": "text",
+          "provenance": "Adapted from British Fifth Army eyewitness accounts of the opening day of Operation Michael, 21 March 1918.",
+          "citation": "Adapted from British Fifth Army eyewitness accounts of the opening day of Operation Michael, 21 March 1918.",
+          "question_badge": "Stormtrooper Tactics",
+          "question_type": "Stormtrooper Tactics",
+          "question": "How does Source B explain why German stormtroopers broke British defences so rapidly in March 1918?",
+          "model_answer": "Source B explains that stormtroopers used dense morning fog and light portable weapons to bypass tough front-line pillboxes and strike gunners and headquarters from behind rather than charging in slow lines.",
+          "context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground.",
+          "source_context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground.",
+          "teacher_notes": {
+            "source_context": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground. **Class Discussion:** Compare stormtrooper infiltration in Source B with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?",
+            "class_discussion": "Compare stormtrooper infiltration in Source B with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?"
+          },
+          "quote": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
+          "text": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
+          "content": "Thick mist hid everything beyond twenty yards. Suddenly out of the grey fog came small knots of German stormtroopers carrying light machine guns, slipping straight past our isolated pillboxes without stopping—until firing erupted behind our gun pits.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sB.mp3",
+          "studio_voice_label": "British Officer Recalls Stormtro…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l10_source_c",
+          "letter": "C",
+          "title": "German Soldier Herbert Sulzbach Describes Captured British Stores (Spring 1918)",
+          "type": "text",
+          "provenance": "Adapted from diaries of German front-line soldiers advancing across the Somme sector during Operation Michael, March–April 1918.",
+          "citation": "Adapted from diaries of German front-line soldiers advancing across the Somme sector during Operation Michael, March–April 1918.",
+          "question_badge": "Morale & Supply Shock",
+          "question_type": "Morale & Supply Shock",
+          "question": "How does Source C help explain why the German Spring Offensive lost momentum?",
+          "model_answer": "Source C shows two fatal blows to Germany’s attack: starving soldiers stopped advancing to raid rich British food dumps, and seeing Allied abundance shattered German belief in wartime propaganda that Britain was collapsing.",
+          "context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front.",
+          "source_context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front.",
+          "teacher_notes": {
+            "source_context": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front. **Class Discussion:** Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?",
+            "class_discussion": "Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?"
+          },
+          "quote": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
+          "text": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
+          "content": "We broke into British canteens and stared in disbelief. Case upon case of white flour, corned beef, tinned butter, jam, and fine woollen boots lay stacked to the roof! At home our wives queue for rotten turnips while we were told England is starving!",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sC.mp3",
+          "studio_voice_label": "German Soldier Herbert Sulzbach…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l10_source_d",
+          "letter": "D",
+          "title": "General Sir Douglas Haig’s \"Backs to the Wall\" Special Order (11 April 1918)",
+          "type": "text",
+          "provenance": "Special Order of the Day issued by Field Marshal Sir Douglas Haig to all British troops in Flanders, 11 April 1918.",
+          "citation": "Special Order of the Day issued by Field Marshal Sir Douglas Haig to all British troops in Flanders, 11 April 1918.",
+          "question_badge": "Allied Emergency",
+          "question_type": "Allied Emergency",
+          "question": "Which words in Haig’s Special Order of 11 April 1918 (Source D) let us infer how close the British army stood to strategic collapse during Germany’s Spring Offensive?",
+          "model_answer": "Ordering that 'every position must be held to the last man' with 'no retirement'—and admitting 'there is no other course open'—signals extreme alarm at headquarters as German forces threatened the Channel supply ports.",
+          "context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived.",
+          "source_context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived.",
+          "teacher_notes": {
+            "source_context": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. **Class Discussion:** Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
+            "class_discussion": "Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?"
+          },
+          "quote": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
+          "text": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
+          "content": "There is no other course open to us but to fight it out! Every position must be held to the last man: there must be no retirement. With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_10_sD.mp3",
+          "studio_voice_label": "General Sir Douglas Haig’s \"Back…"
         },
         {
           "id": "aqa_conflict_ww1_l10_source_e",
@@ -15212,10 +15212,10 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?",
         "source_context": {
-          "Source A": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. Class Discussion: Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
-          "Source B": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front. Class Discussion: Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?",
-          "Source C": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground. Class Discussion: Compare stormtrooper infiltration in Source C with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?",
-          "Source D": "Even before Britain struck at Amiens in August 1918, the Second Battle of the Marne ended Germany’s last capacity to attack on the Western Front. Class Discussion: If German generals already suspected victory had vanished in late July 1918, why did fighting continue for nearly four more bloody months until November?",
+          "Source A": "Even before Britain struck at Amiens in August 1918, the Second Battle of the Marne ended Germany’s last capacity to attack on the Western Front. Class Discussion: If German generals already suspected victory had vanished in late July 1918, why did fighting continue for nearly four more bloody months until November?",
+          "Source B": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground. Class Discussion: Compare stormtrooper infiltration in Source B with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?",
+          "Source C": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front. Class Discussion: Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?",
+          "Source D": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. Class Discussion: Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
           "Source E": "Under Marshal Foch’s coordination, nine US divisions fought alongside French and British corps at the Second Battle of the Marne, proving America’s decisive combat weight. Class Discussion: Why did Marshal Foch’s appointment as Supreme Commander matter so much when coordinating French, British, and newly arrived US divisions?"
         }
       },
@@ -15772,47 +15772,48 @@ export default {
         {
           "id": "aqa_conflict_ww1_l11_source_b",
           "letter": "B",
-          "title": "Sopwith Camel Fighting Aircraft Over Mountain Ridges (1918)",
-          "type": "image",
-          "provenance": "Official British War Art drawing by Lieutenant Sydney Carline (RAF), 1918 (IWM Art.IWM ART 4495).",
-          "citation": "Official British War Art drawing by Lieutenant Sydney Carline (RAF), 1918 (IWM Art.IWM ART 4495).",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "As an official 1918 RAF war-art drawing, what does Sydney Carline’s sketch in Source B accurately record about Allied air reach, and what realities of 1918 combat does a lone plane over empty peaks omit?",
-          "model_answer": "Carline's sketch documents the agile Sopwith Camel and the breadth of RAF operations supporting allies on the Italian Front as well as France; however, depicting a solitary plane in calm mountain skies omits ground-strafe combat, anti-aircraft fire, and combined-arms coordination on the Western Front.",
-          "context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto.",
-          "source_context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto.",
-          "teacher_notes": {
-            "source_context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto. **Class Discussion:** Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?",
-            "class_discussion": "Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?"
-          },
-          "image": "/images/aqa_conflict_ww1/l11_src_b_sopwith_camel_1918.jpg",
-          "src": "/images/aqa_conflict_ww1/l11_src_b_sopwith_camel_1918.jpg",
-          "image_alt": "1918 official British war art pencil drawing of a Sopwith Camel biplane flying high above mountain peaks",
-          "caption": "Sydney Carline, \"Sopwith Camel Flying above the Italian Alps, 1918\" (Imperial War Museum ART 4495), showing RAF air support across Western and Italian fronts (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l11_source_c",
-          "letter": "C",
           "title": "Sir John Monash Describes Australian-British Combined Arms (August 1918)",
           "type": "text",
           "provenance": "Adapted from Australian Corps Commander Lieutenant-General Sir John Monash’s writings on 1918 Hundred Days tactics.",
           "citation": "Adapted from Australian Corps Commander Lieutenant-General Sir John Monash’s writings on 1918 Hundred Days tactics.",
           "question_badge": "Combined-Arms Doctrine",
           "question_type": "Combined-Arms Doctrine",
-          "question": "What tactical shift in Allied warfare does Sir John Monash’s metaphor of 'an orchestral composition' in Source C capture during the Hundred Days Offensive?",
+          "question": "What tactical shift in Allied warfare does Sir John Monash’s metaphor of 'an orchestral composition' in Source B capture during the Hundred Days Offensive?",
           "model_answer": "Instead of relying on separate preliminary bombardments followed by unsupported infantry waves, Monash's doctrine timed infantry, tanks, aircraft, and heavy artillery to act together simultaneously so positions fell without needless casualties.",
           "context": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch.",
           "source_context": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch.",
           "teacher_notes": {
-            "source_context": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch. **Class Discussion:** Compare Monash’s \"orchestral composition\" in Source C with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?",
-            "class_discussion": "Compare Monash’s \"orchestral composition\" in Source C with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?"
+            "source_context": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch. **Class Discussion:** Compare Monash’s \"orchestral composition\" in Source B with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?",
+            "class_discussion": "Compare Monash’s \"orchestral composition\" in Source B with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?"
           },
           "quote": "A perfected modern battle plan is like nothing so much as a score for an orchestral composition, where all arms—infantry, tanks, aeroplanes, and heavy guns—play in exact time to clear the enemy without wasting soldiers’ lives.",
           "text": "A perfected modern battle plan is like nothing so much as a score for an orchestral composition, where all arms—infantry, tanks, aeroplanes, and heavy guns—play in exact time to clear the enemy without wasting soldiers’ lives.",
           "content": "A perfected modern battle plan is like nothing so much as a score for an orchestral composition, where all arms—infantry, tanks, aeroplanes, and heavy guns—play in exact time to clear the enemy without wasting soldiers’ lives.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_11_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_11_sB.mp3",
           "studio_voice_label": "Sir John Monash Describes Austra…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l11_source_c",
+          "letter": "C",
+          "title": "French Marshal Ferdinand Foch’s Directive for the Hundred Days (September 1918)",
+          "type": "text",
+          "provenance": "Adapted from Marshal Ferdinand Foch’s operational directives to Allied commanders during the Hundred Days Offensive, September 1918.",
+          "citation": "Adapted from Marshal Ferdinand Foch’s operational directives to Allied commanders during the Hundred Days Offensive, September 1918.",
+          "question_badge": "Unified Command",
+          "question_type": "Unified Command",
+          "question": "How does Source C explain the success of Marshal Foch’s leadership in autumn 1918?",
+          "model_answer": "Source C shows Foch coordinating staggered, simultaneous attacks by British, French, and US armies across the whole front so depleted German reserves could never recover or rebuild defences.",
+          "context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance.",
+          "source_context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance.",
+          "teacher_notes": {
+            "source_context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance. **Class Discussion:** Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?",
+            "class_discussion": "Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?"
+          },
+          "quote": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
+          "text": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
+          "content": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_11_sC.mp3",
+          "studio_voice_label": "French Marshal Ferdinand Foch’s…"
         },
         {
           "id": "aqa_conflict_ww1_l11_source_d",
@@ -15840,25 +15841,24 @@ export default {
         {
           "id": "aqa_conflict_ww1_l11_source_e",
           "letter": "E",
-          "title": "French Marshal Ferdinand Foch’s Directive for the Hundred Days (September 1918)",
-          "type": "text",
-          "provenance": "Adapted from Marshal Ferdinand Foch’s operational directives to Allied commanders during the Hundred Days Offensive, September 1918.",
-          "citation": "Adapted from Marshal Ferdinand Foch’s operational directives to Allied commanders during the Hundred Days Offensive, September 1918.",
-          "question_badge": "Unified Command",
-          "question_type": "Unified Command",
-          "question": "How does Source E explain the success of Marshal Foch’s leadership in autumn 1918?",
-          "model_answer": "Source E shows Foch coordinating staggered, simultaneous attacks by British, French, and US armies across the whole front so depleted German reserves could never recover or rebuild defences.",
-          "context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance.",
-          "source_context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance.",
+          "title": "Sopwith Camel Fighting Aircraft Over Mountain Ridges (1918)",
+          "type": "image",
+          "provenance": "Official British War Art drawing by Lieutenant Sydney Carline (RAF), 1918 (IWM Art.IWM ART 4495).",
+          "citation": "Official British War Art drawing by Lieutenant Sydney Carline (RAF), 1918 (IWM Art.IWM ART 4495).",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "As an official 1918 RAF war-art drawing, what does Sydney Carline’s sketch in Source E accurately record about Allied air reach, and what realities of 1918 combat does a lone plane over empty peaks omit?",
+          "model_answer": "Carline's sketch documents the agile Sopwith Camel and the breadth of RAF operations supporting allies on the Italian Front as well as France; however, depicting a solitary plane in calm mountain skies omits ground-strafe combat, anti-aircraft fire, and combined-arms coordination on the Western Front.",
+          "context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto.",
+          "source_context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto.",
           "teacher_notes": {
-            "source_context": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance. **Class Discussion:** Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?",
-            "class_discussion": "Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?"
+            "source_context": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto. **Class Discussion:** Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?",
+            "class_discussion": "Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?"
           },
-          "quote": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
-          "text": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
-          "content": "Everything depends on speed and relentless pressure across the entire front. Strike in Flanders, strike in Champagne, strike on the Meuse—give the enemy no pause to dig a new line or rest a single reserve division.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_11_sE.mp3",
-          "studio_voice_label": "French Marshal Ferdinand Foch’s…"
+          "image": "/images/aqa_conflict_ww1/l11_src_b_sopwith_camel_1918.jpg",
+          "src": "/images/aqa_conflict_ww1/l11_src_b_sopwith_camel_1918.jpg",
+          "image_alt": "1918 official British war art pencil drawing of a Sopwith Camel biplane flying high above mountain peaks",
+          "caption": "Sydney Carline, \"Sopwith Camel Flying above the Italian Alps, 1918\" (Imperial War Museum ART 4495), showing RAF air support across Western and Italian fronts (Public Domain)."
         }
       ],
       "vocab": [
@@ -16693,10 +16693,10 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?",
         "source_context": {
           "Source A": "After Amiens, Ludendorff quietly informed Kaiser Wilhelm II that Germany could no longer win and must seek an armistice before total military collapse. Class Discussion: Why did hearing soldiers shout \"You’re prolonging the war!\" frighten Ludendorff even more than losing seven miles of territory?",
-          "Source B": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto. Class Discussion: Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?",
-          "Source C": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch. Class Discussion: Compare Monash’s \"orchestral composition\" in Source C with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?",
+          "Source B": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch. Class Discussion: Compare Monash’s \"orchestral composition\" in Source B with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?",
+          "Source C": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance. Class Discussion: Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?",
           "Source D": "Breaching the Hindenburg Line on 29 September convinced Ludendorff immediately that Germany’s Western Front could no longer hold. Class Discussion: Notice how Bulgaria surrendered on the exact same day (29 September 1918)—why did both events together break Berlin’s nerve?",
-          "Source E": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance. Class Discussion: Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?"
+          "Source E": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto. Class Discussion: Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?"
         }
       },
       "visual_story_sheet": {
@@ -17266,57 +17266,13 @@ export default {
         {
           "id": "aqa_conflict_ww1_l12_source_b",
           "letter": "B",
-          "title": "Deutscher Reichsanzeiger Official Decree Announcing the Kaiser’s Abdication (9 November 1918)",
-          "type": "image",
-          "provenance": "Official German Imperial Gazette (Deutscher Reichsanzeiger Nr. 267), published in Berlin on the evening of 9 November 1918.",
-          "citation": "Official German Imperial Gazette (Deutscher Reichsanzeiger Nr. 267), published in Berlin on the evening of 9 November 1918.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Read the official 'Amtliches' decree in Source B alongside its evening date of 9 November 1918: why did Chancellor Prince Max of Baden stress both the Kaiser’s abdication and plans for a 'German National Assembly'?",
-          "model_answer": "Announcing the Kaiser's abdication, the appointment of Social Democrat leader Friedrich Ebert, and swift democratic elections for a National Assembly was an urgent bid to satisfy protesting workers and sailors before a Bolshevik-style revolution could seize Berlin.",
-          "context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution.",
-          "source_context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution.",
-          "teacher_notes": {
-            "source_context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution. **Class Discussion:** Why did Max of Baden rush Source B into print before Kaiser Wilhelm II had even signed formal abdication papers?",
-            "class_discussion": "Why did Max of Baden rush Source B into print before Kaiser Wilhelm II had even signed formal abdication papers?"
-          },
-          "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
-          "src": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
-          "image_alt": "9 November 1918 evening issue of the official German government gazette Deutscher Reichsanzeiger announcing Kaiser Wilhelm II’s abdication",
-          "caption": "Evening edition of the official German gazette Deutscher Reichsanzeiger (9 November 1918), printing Prince Max of Baden’s formal announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l12_source_c",
-          "letter": "C",
-          "title": "British Wartime Food Queue Outside a London Shop (1918)",
-          "type": "image",
-          "provenance": "Pastel and chalk drawing (The Food Queue) by official British war artist C. R. W. Nevinson, 1918, Imperial War Museum (Public Domain).",
-          "citation": "Official British War Art painting (1918), Imperial War Museum (Public Domain).",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "How does C. R. W. Nevinson’s 1918 drawing in Source C show that Britain’s home front felt real wartime strain, while still reflecting the limits of an official war artist’s commission?",
-          "model_answer": "Nevinson captures the grim, weary faces and long queues caused by U-boat attacks and food shortages in London, yet the calm, orderly line of shoppers—supported by rationing and convoys—avoids the desperation of famine and unrest seen in Berlin.",
-          "context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing.",
-          "source_context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing.",
-          "teacher_notes": {
-            "source_context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing. **Class Discussion:** Comparing Source A (Berlin) and Source C (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?",
-            "class_discussion": "Comparing Source A (Berlin) and Source C (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?"
-          },
-          "image": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
-          "src": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
-          "image_alt": "1918 pastel and chalk drawing by C. R. W. Nevinson showing women, a child, and a man queuing calmly outside London provision shops",
-          "caption": "The Food Queue (1918 official British war art), depicting rationed Londoners queuing—showing Britain faced food pressure too before rationing and convoys succeeded (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_ww1_l12_source_d",
-          "letter": "D",
           "title": "German Sailor Explains the Kiel Mutiny (November 1918)",
           "type": "text",
           "provenance": "Adapted from High Seas Fleet sailors’ testimonies during the Wilhelmshaven and Kiel mutinies, late October–early November 1918.",
           "citation": "Adapted from High Seas Fleet sailors’ testimonies during the Wilhelmshaven and Kiel mutinies, late October–early November 1918.",
           "question_badge": "Kiel Mutiny Causes",
           "question_type": "Kiel Mutiny Causes",
-          "question": "In Source D, what immediate order turned four years of resentment over 'mouldy cabbage' into open armed mutiny at Kiel in late October 1918?",
+          "question": "In Source B, what immediate order turned four years of resentment over 'mouldy cabbage' into open armed mutiny at Kiel in late October 1918?",
           "model_answer": "When naval officers ordered the fleet to steam out for a suicidal 'death ride' against the British Grand Fleet even as politicians were negotiating peace, sailors quenched the boiler fires and raised the red flag to save their lives.",
           "context": "Mutinous sailors quickly carried revolutionary councils across railways to Munich, Frankfurt, and Berlin, toppling German princes within days.",
           "source_context": "Mutinous sailors quickly carried revolutionary councils across railways to Munich, Frankfurt, and Berlin, toppling German princes within days.",
@@ -17327,20 +17283,42 @@ export default {
           "quote": "After four years rusting in harbour on mouldy cabbage, our officers ordered steam up for a death ride against the entire British Grand Fleet while politicians begged Wilson for peace. We quenched the boiler fires and raised the red flag—we wanted peace, not suicide.",
           "text": "After four years rusting in harbour on mouldy cabbage, our officers ordered steam up for a death ride against the entire British Grand Fleet while politicians begged Wilson for peace. We quenched the boiler fires and raised the red flag—we wanted peace, not suicide.",
           "content": "After four years rusting in harbour on mouldy cabbage, our officers ordered steam up for a death ride against the entire British Grand Fleet while politicians begged Wilson for peace. We quenched the boiler fires and raised the red flag—we wanted peace, not suicide.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_12_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_12_sB.mp3",
           "studio_voice_label": "German Sailor Explains the Kiel…"
         },
         {
-          "id": "aqa_conflict_ww1_l12_source_e",
-          "letter": "E",
+          "id": "aqa_conflict_ww1_l12_source_c",
+          "letter": "C",
+          "title": "Deutscher Reichsanzeiger Official Decree Announcing the Kaiser’s Abdication (9 November 1918)",
+          "type": "image",
+          "provenance": "Official German Imperial Gazette (Deutscher Reichsanzeiger Nr. 267), published in Berlin on the evening of 9 November 1918.",
+          "citation": "Official German Imperial Gazette (Deutscher Reichsanzeiger Nr. 267), published in Berlin on the evening of 9 November 1918.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Read the official 'Amtliches' decree in Source C alongside its evening date of 9 November 1918: why did Chancellor Prince Max of Baden stress both the Kaiser’s abdication and plans for a 'German National Assembly'?",
+          "model_answer": "Announcing the Kaiser's abdication, the appointment of Social Democrat leader Friedrich Ebert, and swift democratic elections for a National Assembly was an urgent bid to satisfy protesting workers and sailors before a Bolshevik-style revolution could seize Berlin.",
+          "context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution.",
+          "source_context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution.",
+          "teacher_notes": {
+            "source_context": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution. **Class Discussion:** Why did Max of Baden rush Source C into print before Kaiser Wilhelm II had even signed formal abdication papers?",
+            "class_discussion": "Why did Max of Baden rush Source C into print before Kaiser Wilhelm II had even signed formal abdication papers?"
+          },
+          "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+          "src": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+          "image_alt": "9 November 1918 evening issue of the official German government gazette Deutscher Reichsanzeiger announcing Kaiser Wilhelm II’s abdication",
+          "caption": "Evening edition of the official German gazette Deutscher Reichsanzeiger (9 November 1918), printing Prince Max of Baden’s formal announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
+        },
+        {
+          "id": "aqa_conflict_ww1_l12_source_d",
+          "letter": "D",
           "title": "General Hindenburg Urges Civilian Politicians to Seek an Armistice (October 1918)",
           "type": "text",
           "provenance": "Adapted from Field Marshal Paul von Hindenburg’s letter to the new German civilian government urging an immediate armistice, 3 October 1918.",
           "citation": "Adapted from Field Marshal Paul von Hindenburg’s letter to the new German civilian government urging an immediate armistice, 3 October 1918.",
           "question_badge": "Debunking \"Stab in the Back\"",
           "question_type": "Debunking \"Stab in the Back\"",
-          "question": "How does Source E disprove later German claims that the army was unbeaten in 1918?",
-          "model_answer": "Source E proves Germany’s own military supreme commander admitted in early October 1918—a full month before the Kiel Mutiny and Berlin Revolution—that battlefield losses and Bulgaria’s collapse left Germany facing imminent military breakthrough.",
+          "question": "How does Source D disprove later German claims that the army was unbeaten in 1918?",
+          "model_answer": "Source D proves Germany’s own military supreme commander admitted in early October 1918—a full month before the Kiel Mutiny and Berlin Revolution—that battlefield losses and Bulgaria’s collapse left Germany facing imminent military breakthrough.",
           "context": "Generals Hindenburg and Ludendorff deliberately let democratic civilians sign the 11 November Armistice, later blaming those politicians as \"November Criminals\".",
           "source_context": "Generals Hindenburg and Ludendorff deliberately let democratic civilians sign the 11 November Armistice, later blaming those politicians as \"November Criminals\".",
           "teacher_notes": {
@@ -17350,8 +17328,30 @@ export default {
           "quote": "Because of the collapse of Macedonia and losses on the Western Front where reserves can no longer be replaced, there remains no prospect of forcing peace upon the enemy. Every twenty-four hours could worsen our position and break the front.",
           "text": "Because of the collapse of Macedonia and losses on the Western Front where reserves can no longer be replaced, there remains no prospect of forcing peace upon the enemy. Every twenty-four hours could worsen our position and break the front.",
           "content": "Because of the collapse of Macedonia and losses on the Western Front where reserves can no longer be replaced, there remains no prospect of forcing peace upon the enemy. Every twenty-four hours could worsen our position and break the front.",
-          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_12_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_12_sD.mp3",
           "studio_voice_label": "General Hindenburg Urges Civilia…"
+        },
+        {
+          "id": "aqa_conflict_ww1_l12_source_e",
+          "letter": "E",
+          "title": "British Wartime Food Queue Outside a London Shop (1918)",
+          "type": "image",
+          "provenance": "Pastel and chalk drawing (The Food Queue) by official British war artist C. R. W. Nevinson, 1918, Imperial War Museum (Public Domain).",
+          "citation": "Pastel and chalk drawing (The Food Queue) by C. R. W. Nevinson, 1918, Imperial War Museum (Public Domain).",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "How does C. R. W. Nevinson’s 1918 drawing in Source E show that Britain’s home front felt real wartime strain, while still reflecting the limits of an official war artist’s commission?",
+          "model_answer": "Nevinson captures the grim, weary faces and long queues caused by U-boat attacks and food shortages in London, yet the calm, orderly line of shoppers—supported by rationing and convoys—avoids the desperation of famine and unrest seen in Berlin.",
+          "context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing.",
+          "source_context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing.",
+          "teacher_notes": {
+            "source_context": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing. **Class Discussion:** Comparing Source A (Berlin) and Source E (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?",
+            "class_discussion": "Comparing Source A (Berlin) and Source E (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?"
+          },
+          "image": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
+          "src": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
+          "image_alt": "1918 pastel and chalk drawing by C. R. W. Nevinson showing women, a child, and a man queuing calmly outside London provision shops",
+          "caption": "The Food Queue (1918 official British war art), depicting rationed Londoners queuing—showing Britain faced food pressure too before rationing and convoys succeeded (Public Domain)."
         }
       ],
       "vocab": [
@@ -18212,10 +18212,10 @@ export default {
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany surrender in November 1918, and which factor proved decisive?",
         "source_context": {
           "Source A": "From the 1916–17 Turnip Winter onward, blockaded food and fuel shortages killed over 750,000 German civilians and sparked waves of factory strikes in 1918. Class Discussion: Why was it morally controversial—yet strategically devastating—for Britain’s Royal Navy to maintain its food blockade even after the Armistice until Versailles?",
-          "Source B": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution. Class Discussion: Why did Max of Baden rush Source B into print before Kaiser Wilhelm II had even signed formal abdication papers?",
-          "Source C": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing. Class Discussion: Comparing Source A (Berlin) and Source C (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?",
-          "Source D": "Mutinous sailors quickly carried revolutionary councils across railways to Munich, Frankfurt, and Berlin, toppling German princes within days. Class Discussion: Would the Kiel Mutiny have succeeded without four years of blockade hunger and Ludendorff’s battlefield defeats behind it?",
-          "Source E": "Generals Hindenburg and Ludendorff deliberately let democratic civilians sign the 11 November Armistice, later blaming those politicians as \"November Criminals\". Class Discussion: Why is a confidential letter written by Hindenburg in October 1918 such powerful evidence against post-war Nazi propaganda?"
+          "Source B": "Mutinous sailors quickly carried revolutionary councils across railways to Munich, Frankfurt, and Berlin, toppling German princes within days. Class Discussion: Would the Kiel Mutiny have succeeded without four years of blockade hunger and Ludendorff’s battlefield defeats behind it?",
+          "Source C": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution. Class Discussion: Why did Max of Baden rush Source C into print before Kaiser Wilhelm II had even signed formal abdication papers?",
+          "Source D": "Generals Hindenburg and Ludendorff deliberately let democratic civilians sign the 11 November Armistice, later blaming those politicians as \"November Criminals\". Class Discussion: Why is a confidential letter written by Hindenburg in October 1918 such powerful evidence against post-war Nazi propaganda?",
+          "Source E": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing. Class Discussion: Comparing Source A (Berlin) and Source E (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?"
         }
       },
       "visual_story_sheet": {

@@ -27,7 +27,7 @@
         {
           "id": "b2",
           "label": "2. Airships & Silhouetted Ranks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 70,
           "originY": 28,
           "text": "Behind burning orange clouds glide sleek rigid airships and tiny scout aircraft above dark silhouettes of marching bayonet armies."
@@ -59,7 +59,7 @@
         {
           "id": "b1",
           "label": "1. Sharp Gaze & Tunic",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 38,
           "text": "Look at the fierce upturned moustache, high military collar, and Prussian Pour le Mérite cross beneath a restless gaze."
@@ -79,7 +79,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l1_source_c"
+        "aqa_conflict_ww1_l1_source_a"
       ],
       "matchImageSubstrings": [
         "l01_src_c_alsace_1871.jpg"
@@ -93,7 +93,7 @@
         {
           "id": "b1",
           "label": "1. 1871 — She Waits",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 10,
           "text": "Read the faded words inscribed directly across the top canvas corner—1871 on the left, ELLE ATTEND meaning She Waits on the right."
@@ -127,13 +127,13 @@
       "title": "First Battle Squadron of British Dreadnoughts (1910)",
       "eyebrow": "LESSON SCENE SETTER • NORTH SEA FLEET, 1910",
       "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
-      "credit": "Charles Dixon / Maritime Painting of First Battle Squadron (1910) • Wikimedia Commons (Public Domain)",
+      "credit": "Alma Claude Burlton Cull, The First Battle Squadron of Dreadnoughts (1910) • Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with sweeping North Sea atmosphere",
       "beats": [
         {
           "id": "b1",
           "label": "1. Grey Iron Giants",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 44,
           "text": "Steaming line-ahead through smoky golden North Sea mist march towering tripod masts and twelve-inch gun turrets of Britain’s revolutionary all-big-gun Dreadnoughts."
@@ -141,7 +141,7 @@
         {
           "id": "b2",
           "label": "2. Tiny Sailboat Below",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 78,
           "originY": 72,
           "text": "In the sunlit foreground a tiny brown-sailed fishing boat bobs beneath smoke plumes—dwarfed instantly by industrial steel warships."
@@ -207,7 +207,7 @@
         {
           "id": "b1",
           "label": "1. Giant Map Behind Closed Doors",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 24,
           "text": "Look up behind frock-coated European diplomats at the towering wall map of Africa—sliced neatly into spheres without a single African delegate invited inside."
@@ -215,7 +215,7 @@
         {
           "id": "b2",
           "label": "2. Bismarck at Centre",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 54,
           "text": "Uniformed Chancellor Otto von Bismarck taps conference documents firmly, brokering colonial claims calmly before Wilhelm II later tore up cautious diplomacy."
@@ -235,7 +235,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l2_source_c"
+        "aqa_conflict_ww1_l2_source_e"
       ],
       "matchImageSubstrings": [
         "l02_src_c_naval_race_cartoon_1909.jpg"
@@ -249,7 +249,7 @@
         {
           "id": "b1",
           "label": "1. Raising the Stakes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 44,
           "text": "Around the green card table under Puck’s orange masthead, Japan lifts a black Dreadnought model declaring: I see your Cruisers and raise you a Dreadnought."
@@ -257,7 +257,7 @@
         {
           "id": "b2",
           "label": "2. Weapons Stacked Underneath",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 72,
           "text": "Beneath white-coated Kaiser Wilhelm II’s spiky eagle helmet and Uncle Sam’s feet pile toy battleships, U-boats, and airships—bankrupting taxpayers in endless naval bluffs."
@@ -289,7 +289,7 @@
         {
           "id": "b1",
           "label": "1. Isolated Across the Table",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 44,
           "text": "Look along the packed European table beneath electric lamps where German diplomats waited expecting Britain, Italy, and Russia to side against French claims."
@@ -349,7 +349,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l3_source_b"
+        "aqa_conflict_ww1_l3_source_d"
       ],
       "matchImageSubstrings": [
         "l03_src_b_punch_boiling_point_1912.jpg"
@@ -363,7 +363,7 @@
         {
           "id": "b1",
           "label": "1. Five Powers On the Lid",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 32,
           "text": "Straining desperately together atop a rattling iron lid sit Russia, Britain in top hat, spiky-helmeted Germany, France, and Austria-Hungary."
@@ -371,7 +371,7 @@
         {
           "id": "b2",
           "label": "2. Steam Under “Balkan Troubles”",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 68,
           "text": "Read the stark scratched chalk lettering along that bulging dark cauldron: BALKAN TROUBLES—already hissing scalding white steam from every seam."
@@ -463,7 +463,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l4_source_b"
+        "aqa_conflict_ww1_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_b_punch_bravo_belgium_1914.jpg"
@@ -477,7 +477,7 @@
         {
           "id": "b1",
           "label": "1. Small Defender at Gate",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 46,
           "text": "Standing defiantly beside wooden field rails marked NO THOROUGHFARE stands a small boy labelled BELGIUM gripping a light wooden stick."
@@ -485,10 +485,10 @@
         {
           "id": "b2",
           "label": "2. Armed Giant Bullying",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 44,
-          "text": "Looming over him with club raised and sausages bulging behind his cap tagged GERMANY is a hulking aggressor pushing straight past neutral borders."
+          "text": "Looming over him with club raised and sausages bulging from his pocket and his cap tagged GERMANY stands a hulking aggressor pushing straight past neutral borders."
         },
         {
           "id": "b3",
@@ -517,7 +517,7 @@
         {
           "id": "b1",
           "label": "1. Paris Edge Under Threat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 54,
           "text": "Trace the far left corner right beside PARIS—showing French Sixth Army (VI) and British troops (A) halting General von Kluck’s sweeping First Army wheel."
@@ -525,7 +525,7 @@
         {
           "id": "b2",
           "label": "2. Bold Retreat Dashed Arrow",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 40,
           "text": "Follow heavy broken retreat lines pushing northward across Epernay and Reims by 10 Septembre—forcing exhausted German divisions back onto high Aisne ridges."
@@ -557,7 +557,7 @@
         {
           "id": "b1",
           "label": "1. Newspaper Banner & Uniform",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 24,
           "text": "Read The Daily Mirror’s bold 26 January 1915 headline: THE FIRST INDIAN TO WIN THE VICTORIA CROSS above Sepoy Khudadad Khan’s solemn turbaned portrait."
@@ -592,7 +592,7 @@
         {
           "id": "b1",
           "label": "1. Scorched Arches & Rubble",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 44,
           "text": "Peer inside soot-blackened stone arches stripped bare to open sky—warped metal roof beams sagging awkwardly over jagged hills of ash and masonry."
@@ -620,7 +620,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l5_source_d"
+        "aqa_conflict_ww1_l5_source_c"
       ],
       "matchImageSubstrings": [
         "l05_src_d_recruits_1914.jpg"
@@ -634,7 +634,7 @@
         {
           "id": "b1",
           "label": "1. Flat Caps & Tweeds",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 62,
           "text": "Zoom right along the uneven front ranks—most volunteers still stand in working tweed coats, wool flat caps, and cloth kitbags awaiting khaki uniforms."
@@ -675,7 +675,7 @@
         {
           "id": "b1",
           "label": "1. Scarred Chalk Trenches",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 54,
           "text": "Look vertically straight down on pale chalk zigzag lines: crisp square-cut German firebays on the right facing shell-pocked no man’s land across the centre."
@@ -683,7 +683,7 @@
         {
           "id": "b2",
           "label": "2. Multi-Row Depth Lines",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 38,
           "text": "To the left criss-cross British communication veins threading rear support trenches toward front sap craters smeared white by constant mortar fire."
@@ -715,7 +715,7 @@
         {
           "id": "b1",
           "label": "1. Tartan Ribbon & Khaki",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 38,
           "text": "Meet Edinburgh surgeon Dr Elsie Inglis in her crisp tailored field uniform and tartan-banded slouch hat—calm after the War Office scoffed: Go home and sit still."
@@ -736,7 +736,7 @@
       "voiceKey": "male_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l6_source_c"
+        "aqa_conflict_ww1_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_src_c_vickers_machine_gun_1916.jpg"
@@ -750,7 +750,7 @@
         {
           "id": "b1",
           "label": "1. Water-Cooled Fluted Barrel",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 62,
           "text": "Notice the thick fluted water jacket cooling the Vickers barrel and the vertical brass-studded canvas ammunition belt feeding five hundred rounds every minute."
@@ -791,7 +791,7 @@
         {
           "id": "b1",
           "label": "1. Distant Tiny Silhouettes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 38,
           "text": "Along the bare ridge horizon moves a thin broken line of tiny soldier silhouettes stepping straight toward drifting white German shell smoke."
@@ -799,7 +799,7 @@
         {
           "id": "b2",
           "label": "2. Sheltering Inside Craters",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 80,
           "text": "Wait down inside the mud-rimmed crater in the foreground: one helmeted soldier in heavy pack crouches ready to climb up behind the next wave."
@@ -831,7 +831,7 @@
         {
           "id": "b1",
           "label": "1. Officer Tunic & Tie",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 44,
           "text": "Look closely at Walter Tull’s officer’s pips on sleeve and shoulder—first Black British infantry officer to lead white troops into battle."
@@ -852,7 +852,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l7_source_b"
+        "aqa_conflict_ww1_l7_source_d"
       ],
       "matchImageSubstrings": [
         "l07_src_b_passchendaele_chateau_wood_1917.jpg"
@@ -866,7 +866,7 @@
         {
           "id": "b1",
           "label": "1. Wheel Sunk Past Axle",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 52,
           "text": "Watch over twenty straining mud-caked gunners pushing wooden wheels and rope traces trying to drag one sunken eighteen-pounder inch by inch through liquid clay."
@@ -895,7 +895,7 @@
       "voiceKey": "male_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l7_source_d"
+        "aqa_conflict_ww1_l7_source_b"
       ],
       "matchImageSubstrings": [
         "l07_src_d_thiepval_somme.jpg"
@@ -917,7 +917,7 @@
         {
           "id": "b2",
           "label": "2. Silent White Cross & Stones",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 82,
           "originY": 54,
           "text": "Far down the right meadow stand white rows of headstones beside one tall Cross of Sacrifice overlooking gentle golden Picardy farmland."
@@ -950,7 +950,7 @@
         {
           "id": "b1",
           "label": "1. Open Boats Into Shallow Surf",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 44,
           "text": "Down in the bright surf scramble packed rowboats unloading khaki soldiers waist-deep toward a narrow sandy strip beneath steep scrub cliffs."
@@ -992,10 +992,10 @@
         {
           "id": "b1",
           "label": "1. Sandbag Parapet & Turban Crew",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 58,
-          "text": "Pressed behind earth-filled sandbags in heavy wool winter tunics, three Indian soldiers steady a tripod machine gun facing frozen Flanders mud."
+          "text": "Pressed behind earth-filled sandbags in heavy wool winter tunics, three Indian soldiers steady a bipod machine gun facing frozen Flanders mud."
         },
         {
           "id": "b2",
@@ -1074,7 +1074,7 @@
         {
           "id": "b1",
           "label": "1. Fresh Leather & Uniforms",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 44,
           "text": "Standing tall along brick steps in crisp Sam Browne leather belts and overseas caps pose American 30th Division officers just weeks before the Armistice."
@@ -1082,7 +1082,7 @@
         {
           "id": "b2",
           "label": "2. Signal Corps Stamp Left",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 80,
           "text": "Note the U.S. Signal Corps crossed-flags stamp and neatly printed roster naming Montbrehain—showing fresh American divisions punching straight into broken Hindenburg defences."
@@ -1134,7 +1134,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l9_source_c"
+        "aqa_conflict_ww1_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_c_wilson_congress_war_1917.jpg"
@@ -1188,7 +1188,7 @@
         {
           "id": "b1",
           "label": "1. Twin Canvas Grenade Bags",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 54,
           "text": "Look down the left soldier’s wool greatcoat chest—slung tightly with twin heavy canvas pouches stuffed with stick grenades ready for rapid trench assaults."
@@ -1196,7 +1196,7 @@
         {
           "id": "b2",
           "label": "2. Short Carbine & Steel Helm",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 54,
           "text": "Seen from behind under flared steel Stahlhelm rims, his teammate carries short Mauser rifle, spare stick grenades, water canteen, and canvas breadbag."
@@ -1230,7 +1230,7 @@
         {
           "id": "b1",
           "label": "1. Shattered Old Frontline",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 24,
           "text": "Trace the thick dashed eastern line south from Arras past Bapaume and Péronne—the quiet Allied trenches overrun during the opening fog of 21 March."
@@ -1238,7 +1238,7 @@
         {
           "id": "b2",
           "label": "2. Stalled Miles From Amiens",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 54,
           "text": "Follow the bulging solid advance line halting abruptly just east of vital rail junction AMIENS at Villers-Bretonneux and Montdidier without taking the city."
@@ -1273,12 +1273,12 @@
           "scale": 2.05,
           "originX": 38,
           "originY": 38,
-          "text": "Freeze on that extraordinary junction of centuries: one gloved human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
+          "text": "Freeze on that extraordinary junction of centuries: one bare human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
         },
         {
           "id": "b2",
           "label": "2. Machine-Gun Sponson Beyond",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 32,
           "text": "Thick bolted armour plates and an angled sponson barrel announce Britain’s improved Mark V fighting tank advancing across dry August Picardy farmland."
@@ -1298,7 +1298,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l11_source_b"
+        "aqa_conflict_ww1_l11_source_e"
       ],
       "matchImageSubstrings": [
         "l11_src_b_sopwith_camel_1918.jpg"
@@ -1412,7 +1412,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l12_source_b"
+        "aqa_conflict_ww1_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_src_b_abdication_decree_1918.jpg"
@@ -1426,7 +1426,7 @@
         {
           "id": "b1",
           "label": "1. Evening Emergency Masthead",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 16,
           "text": "Read the urgent Gothic black-letter dateline under Germany’s imperial eagle seal: Berlin, Saturday Evening, 9 November 1918—No. 267."
@@ -1454,7 +1454,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_ww1_l12_source_c"
+        "aqa_conflict_ww1_l12_source_e"
       ],
       "matchImageSubstrings": [
         "l12_src_c_food_queue_1918.jpg"
@@ -1468,18 +1468,18 @@
         {
           "id": "b1",
           "label": "1. Hollow Faces Under Shop Signs",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 44,
           "text": "Below muted tea and grocery shopfronts press packed London mothers in shawls and white aprons—pale, stone-faced after hours queuing in winter drizzle."
         },
         {
           "id": "b2",
-          "label": "2. Child Clutching Basket",
-          "scale": 2.0,
+          "label": "2. Child Beside Shopping Bag",
+          "scale": 2,
           "originX": 38,
           "originY": 72,
-          "text": "Lower left beside heavy wool skirts waits a small flat-capped boy nursing an empty basket—reminder that food fear touched British streets too."
+          "text": "Lower left beside heavy wool skirts waits a small flat-capped boy beside a woven shopping bag—reminder that food fear touched British streets too."
         },
         {
           "id": "b3",
@@ -1556,7 +1556,7 @@
         {
           "id": "b1",
           "label": "1. Oak-Leaf Collar & Cool Gaze",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 44,
           "text": "Look closely at Field Marshal Douglas Haig’s stiff oak-leaf embroidered collar and rigid profile—British commander through both the Somme and crisis-stricken 1918."
@@ -1594,7 +1594,7 @@
       "title": "Prime Minister David Lloyd George (1916–1922)",
       "eyebrow": "KEY INDIVIDUAL CLUE • TOTAL WAR & UNIFIED COMMAND",
       "image": "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
-      "credit": "Philip de László, Unfinished oil portrait of David Lloyd George, c. 1924 (National Portrait Gallery / Public Domain).",
+      "credit": "Sir James Guthrie, Oil Study Portrait of David Lloyd George (c. 1918–1930) • National Galleries of Scotland PG 1126 / Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with sharp insight into political leadership and industrial war",
       "beats": [
         {

@@ -723,36 +723,13 @@
         {
           "id": "aqa_conflict_interwar_l1_source_b",
           "letter": "B",
-          "title": "Georges Clemenceau Opens the Paris Peace Conference (January 1919)",
-          "type": "text",
-          "provenance": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
-          "citation": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
-          "question_badge": "Geography & Security",
-          "question_type": "Geography & Security",
-          "question": "Why does Clemenceau argue in Source B that France cannot accept a mild peace?",
-          "model_answer": "Clemenceau points out that Britain and the USA are shielded by seas while France shares a land border with Germany and suffered ruined towns and massive loss of life, justifying strict security guarantees.",
-          "context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again.",
-          "source_context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again.",
-          "teacher_notes": {
-            "source_context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again. **Class Discussion:** Was Clemenceau being vengeful in Source B, or simply realistic about France’s geography?",
-            "class_discussion": "Was Clemenceau being vengeful in Source B, or simply realistic about France’s geography?"
-          },
-          "quote": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
-          "text": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
-          "content": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sB.mp3",
-          "studio_voice_label": "Georges Clemenceau Opens the Par…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l1_source_c",
-          "letter": "C",
           "title": "Punch Cartoon: \"Overweighted\" (26 March 1919)",
           "type": "image",
           "provenance": "Political cartoon by Leonard Raven-Hill published in the British satirical magazine Punch, 26 March 1919.",
           "citation": "Political cartoon by Leonard Raven-Hill published in the British satirical magazine Punch, 26 March 1919.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "What visual contrast does Leonard Raven-Hill draw between Woodrow Wilson and the dove in Source C, and what message was he sending Punch readers in March 1919?",
+          "question": "What visual contrast does Leonard Raven-Hill draw between Woodrow Wilson and the dove in Source B, and what message was he sending Punch readers in March 1919?",
           "model_answer": "Raven-Hill contrasts a grinning, looming Woodrow Wilson forcing an oversized olive branch labelled 'LEAGUE OF NATIONS' onto a tiny, open-beaked dove perched on a stone plinth. He wanted British readers to see Wilson’s scheme as far too heavy and idealistic for the fragile post-war peace to bear.",
           "context": "Published in March 1919 while the Big Three argued in Paris, British commentators doubted whether Wilson’s untested League could keep peace without real armed power.",
           "source_context": "Published in March 1919 while the Big Three argued in Paris, British commentators doubted whether Wilson’s untested League could keep peace without real armed power.",
@@ -764,6 +741,29 @@
           "src": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
           "image_alt": "March 1919 Punch political cartoon showing smiling Woodrow Wilson handing a huge olive branch labelled League of Nations to a tiny worried dove of peace",
           "caption": "Leonard Raven-Hill, \"Overweighted\" (Punch, 26 March 1919), showing President Woodrow Wilson handing a huge \"League of Nations\" branch to a small dove of peace (Public Domain)."
+        },
+        {
+          "id": "aqa_conflict_interwar_l1_source_c",
+          "letter": "C",
+          "title": "Georges Clemenceau Opens the Paris Peace Conference (January 1919)",
+          "type": "text",
+          "provenance": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
+          "citation": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
+          "question_badge": "Geography & Security",
+          "question_type": "Geography & Security",
+          "question": "Why does Clemenceau argue in Source C that France cannot accept a mild peace?",
+          "model_answer": "Clemenceau points out that Britain and the USA are shielded by seas while France shares a land border with Germany and suffered ruined towns and massive loss of life, justifying strict security guarantees.",
+          "context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again.",
+          "source_context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again.",
+          "teacher_notes": {
+            "source_context": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again. **Class Discussion:** Was Clemenceau being vengeful in Source C, or simply realistic about France’s geography?",
+            "class_discussion": "Was Clemenceau being vengeful in Source C, or simply realistic about France’s geography?"
+          },
+          "quote": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
+          "text": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
+          "content": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sC.mp3",
+          "studio_voice_label": "Georges Clemenceau Opens the Par…"
         },
         {
           "id": "aqa_conflict_interwar_l1_source_d",
@@ -1658,8 +1658,8 @@
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Big Three clash so sharply when peacemaking began in Paris in 1919?",
         "source_context": {
           "Source A": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment. Class Discussion: Why did Wilson’s promise of protection for \"great and small states alike\" alarm European imperial powers like Britain and France?",
-          "Source B": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again. Class Discussion: Was Clemenceau being vengeful in Source B, or simply realistic about France’s geography?",
-          "Source C": "Published in March 1919 while the Big Three argued in Paris, British commentators doubted whether Wilson’s untested League could keep peace without real armed power. Class Discussion: Why is a British satirical magazine from March 1919 valuable to a historian studying European doubts about Wilson?",
+          "Source B": "Published in March 1919 while the Big Three argued in Paris, British commentators doubted whether Wilson’s untested League could keep peace without real armed power. Class Discussion: Why is a British satirical magazine from March 1919 valuable to a historian studying European doubts about Wilson?",
+          "Source C": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again. Class Discussion: Was Clemenceau being vengeful in Source C, or simply realistic about France’s geography?",
           "Source D": "Lloyd George retreated to Fontainebleau with close advisers in March 1919 to urge Clemenceau to soften territorial demands before Germany turned to revolution. Class Discussion: Why did Lloyd George share this warning in a confidential memorandum rather than a public newspaper interview?",
           "Source E": "Although commissions studied borders and economics, major deadlocks were settled behind closed doors by Wilson, Clemenceau, and Lloyd George—with defeated nations excluded altogether. Class Discussion: How did excluding defeated powers and side-lining smaller delegations shape reactions to the final treaties?"
         }
@@ -2207,6 +2207,29 @@
         {
           "id": "aqa_conflict_interwar_l2_source_a",
           "letter": "A",
+          "title": "British Newspaper Headline on the Signing of Peace (June 1919)",
+          "type": "text",
+          "provenance": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
+          "citation": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
+          "question_badge": "Allied Perspective",
+          "question_type": "Allied Perspective",
+          "question": "Why does Source A welcome the military terms of the Treaty of Versailles so warmly?",
+          "model_answer": "Source A celebrates cutting the German army to 100,000 men, removing submarines, and demilitarising the Rhineland as vital protection against future Prussian military aggression after four years of war.",
+          "context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany.",
+          "source_context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany.",
+          "teacher_notes": {
+            "source_context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany. **Class Discussion:** Compare Sources E and A: why did German and British audiences judge the exact same treaty so differently in June 1919?",
+            "class_discussion": "Compare Sources E and A: why did German and British audiences judge the exact same treaty so differently in June 1919?"
+          },
+          "quote": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
+          "text": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
+          "content": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sA.mp3",
+          "studio_voice_label": "British Newspaper Headline on th…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l2_source_b",
+          "letter": "B",
           "title": "Article 231 of the Treaty of Versailles (28 June 1919)",
           "type": "text",
           "provenance": "Official English text of Article 231, Part VIII (Reparations), Treaty of Versailles, 28 June 1919.",
@@ -2224,54 +2247,31 @@
           "quote": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
           "text": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
           "content": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sA.mp3",
-          "studio_voice_label": "Article 231 of the Treaty of Ver…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l2_source_b",
-          "letter": "B",
-          "title": "German Foreign Minister Ulrich von Brockdorff-Rantzau Protests at Versailles (May 1919)",
-          "type": "text",
-          "provenance": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
-          "citation": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
-          "question_badge": "German Eyewitness Protest",
-          "question_type": "German Eyewitness Protest",
-          "question": "How does Source B show why Germans rejected the moral authority of Versailles from the start?",
-          "model_answer": "Brockdorff-Rantzau refuses to accept sole war guilt as \"a lie\" and accuses the Allies of hypocrisy for keeping the deadly naval blockade in place after the November 1918 Armistice.",
-          "context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty.",
-          "source_context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty.",
-          "teacher_notes": {
-            "source_context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty. **Class Discussion:** How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?",
-            "class_discussion": "How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?"
-          },
-          "quote": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
-          "text": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
-          "content": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sB.mp3",
-          "studio_voice_label": "German Foreign Minister Ulrich v…"
+          "studio_voice_label": "Article 231 of the Treaty of Ver…"
         },
         {
           "id": "aqa_conflict_interwar_l2_source_c",
           "letter": "C",
-          "title": "British Newspaper Headline on the Signing of Peace (June 1919)",
+          "title": "A Resident of Danzig Writes About the Polish Corridor (1920)",
           "type": "text",
-          "provenance": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
-          "citation": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
-          "question_badge": "Allied Perspective",
-          "question_type": "Allied Perspective",
-          "question": "Why does Source C welcome the military terms of the Treaty of Versailles so warmly?",
-          "model_answer": "Source C celebrates cutting the German army to 100,000 men, removing submarines, and demilitarising the Rhineland as vital protection against future Prussian military aggression after four years of war.",
-          "context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany.",
-          "source_context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany.",
+          "provenance": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
+          "citation": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
+          "question_badge": "Local Human Impact",
+          "question_type": "Local Human Impact",
+          "question": "What grievance does Source C highlight about the territorial settlement in eastern Germany?",
+          "model_answer": "Source C highlights resentment that overwhelmingly German-speaking Danzig was separated from Germany without a plebiscite to give Poland Baltic Sea access via the Polish Corridor.",
+          "context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939.",
+          "source_context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939.",
           "teacher_notes": {
-            "source_context": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany. **Class Discussion:** Compare Sources B and C: why did German and British audiences judge the exact same treaty so differently in June 1919?",
-            "class_discussion": "Compare Sources B and C: why did German and British audiences judge the exact same treaty so differently in June 1919?"
+            "source_context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939. **Class Discussion:** Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?",
+            "class_discussion": "Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?"
           },
-          "quote": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
-          "text": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
-          "content": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
+          "quote": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
+          "text": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
+          "content": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sC.mp3",
-          "studio_voice_label": "British Newspaper Headline on th…"
+          "studio_voice_label": "A Resident of Danzig Writes Abou…"
         },
         {
           "id": "aqa_conflict_interwar_l2_source_d",
@@ -2299,25 +2299,25 @@
         {
           "id": "aqa_conflict_interwar_l2_source_e",
           "letter": "E",
-          "title": "A Resident of Danzig Writes About the Polish Corridor (1920)",
+          "title": "German Foreign Minister Ulrich von Brockdorff-Rantzau Protests at Versailles (May 1919)",
           "type": "text",
-          "provenance": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
-          "citation": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
-          "question_badge": "Local Human Impact",
-          "question_type": "Local Human Impact",
-          "question": "What grievance does Source E highlight about the territorial settlement in eastern Germany?",
-          "model_answer": "Source E highlights resentment that overwhelmingly German-speaking Danzig was separated from Germany without a plebiscite to give Poland Baltic Sea access via the Polish Corridor.",
-          "context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939.",
-          "source_context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939.",
+          "provenance": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
+          "citation": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
+          "question_badge": "German Eyewitness Protest",
+          "question_type": "German Eyewitness Protest",
+          "question": "How does Source E show why Germans rejected the moral authority of Versailles from the start?",
+          "model_answer": "Brockdorff-Rantzau refuses to accept sole war guilt as \"a lie\" and accuses the Allies of hypocrisy for keeping the deadly naval blockade in place after the November 1918 Armistice.",
+          "context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty.",
+          "source_context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty.",
           "teacher_notes": {
-            "source_context": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939. **Class Discussion:** Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?",
-            "class_discussion": "Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?"
+            "source_context": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty. **Class Discussion:** How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?",
+            "class_discussion": "How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?"
           },
-          "quote": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
-          "text": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
-          "content": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
+          "quote": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
+          "text": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
+          "content": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sE.mp3",
-          "studio_voice_label": "A Resident of Danzig Writes Abou…"
+          "studio_voice_label": "German Foreign Minister Ulrich v…"
         }
       ],
       "vocab": [
@@ -3182,11 +3182,11 @@
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?",
         "source_context": {
-          "Source A": "American legal advisers originally drafted Article 231 to establish financial liability, but Germans translated it bitterly as the Kriegsschuldfrage (War Guilt Clause). Class Discussion: Why did Article 231 hurt German national pride even more deeply than the loss of overseas colonies?",
-          "Source B": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty. Class Discussion: How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?",
-          "Source C": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany. Class Discussion: Compare Sources B and C: why did German and British audiences judge the exact same treaty so differently in June 1919?",
+          "Source A": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany. Class Discussion: Compare Sources E and A: why did German and British audiences judge the exact same treaty so differently in June 1919?",
+          "Source B": "American legal advisers originally drafted Article 231 to establish financial liability, but Germans translated it bitterly as the Kriegsschuldfrage (War Guilt Clause). Class Discussion: Why did Article 231 hurt German national pride even more deeply than the loss of overseas colonies?",
+          "Source C": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939. Class Discussion: Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?",
           "Source D": "German army commanders secretly evaded parts of these clauses during the 1920s by training pilots and tank crews inside Soviet Russia under the 1922 Treaty of Rapallo. Class Discussion: Why did restricting Germany to a 100,000-man army while neighbours kept large armies become a powerful propaganda weapon for German nationalists?",
-          "Source E": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939. Class Discussion: Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?"
+          "Source E": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty. Class Discussion: How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?"
         }
       },
       "visual_story_sheet": {
@@ -3763,36 +3763,13 @@
         {
           "id": "aqa_conflict_interwar_l3_source_b",
           "letter": "B",
-          "title": "French Marshal Ferdinand Foch’s Famous Warning (June 1919)",
-          "type": "text",
-          "provenance": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles, June 1919.",
-          "citation": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles, June 1919.",
-          "question_badge": "French Dissatisfaction",
-          "question_type": "French Dissatisfaction",
-          "question": "Why did Marshal Foch fear in Source B that Versailles was too soft rather than too harsh?",
-          "model_answer": "Foch argued that leaving the Rhineland part of Germany meant France remained vulnerable once Germany rebuilt, predicting with uncanny accuracy that the peace would last only twenty years.",
-          "context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920.",
-          "source_context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920.",
-          "teacher_notes": {
-            "source_context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920. **Class Discussion:** How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?",
-            "class_discussion": "How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?"
-          },
-          "quote": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
-          "text": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
-          "content": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sB.mp3",
-          "studio_voice_label": "French Marshal Ferdinand Foch’s…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l3_source_c",
-          "letter": "C",
           "title": "US Senator Henry Cabot Lodge Opposes the Treaty of Versailles (August 1919)",
           "type": "text",
           "provenance": "Adapted from a speech by Republican Senator Henry Cabot Lodge in the US Senate, 12 August 1919.",
           "citation": "Adapted from a speech by Republican Senator Henry Cabot Lodge in the US Senate, 12 August 1919.",
           "question_badge": "American Isolationism",
           "question_type": "American Isolationism",
-          "question": "Why did Senator Lodge urge the US Senate to reject the Treaty of Versailles in Source C?",
+          "question": "Why did Senator Lodge urge the US Senate to reject the Treaty of Versailles in Source B?",
           "model_answer": "Lodge feared that joining Wilson’s League of Nations would drag American troops into future European border wars without the US Congress’s consent.",
           "context": "Despite Woodrow Wilson’s exhausting nationwide speaking tour, the Republican-led Senate rejected the Treaty of Versailles in November 1919 and again in March 1920.",
           "source_context": "Despite Woodrow Wilson’s exhausting nationwide speaking tour, the Republican-led Senate rejected the Treaty of Versailles in November 1919 and again in March 1920.",
@@ -3803,8 +3780,31 @@
           "quote": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva.",
           "text": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva.",
           "content": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sB.mp3",
           "studio_voice_label": "US Senator Henry Cabot Lodge Opp…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l3_source_c",
+          "letter": "C",
+          "title": "French Marshal Ferdinand Foch’s Famous Warning (June 1919)",
+          "type": "text",
+          "provenance": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles, June 1919.",
+          "citation": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles, June 1919.",
+          "question_badge": "French Dissatisfaction",
+          "question_type": "French Dissatisfaction",
+          "question": "Why did Marshal Foch fear in Source C that Versailles was too soft rather than too harsh?",
+          "model_answer": "Foch argued that leaving the Rhineland part of Germany meant France remained vulnerable once Germany rebuilt, predicting with uncanny accuracy that the peace would last only twenty years.",
+          "context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920.",
+          "source_context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920.",
+          "teacher_notes": {
+            "source_context": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920. **Class Discussion:** How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?",
+            "class_discussion": "How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?"
+          },
+          "quote": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
+          "text": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
+          "content": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sC.mp3",
+          "studio_voice_label": "French Marshal Ferdinand Foch’s…"
         },
         {
           "id": "aqa_conflict_interwar_l3_source_d",
@@ -4691,8 +4691,8 @@
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?",
         "source_context": {
           "Source A": "Right-wing German newspapers and veteran groups immediately targeted Weimar democrats as traitors, creating fertile ground for extremist movements. Class Discussion: How does Source A help explain why Hitler’s later promise to smash Versailles appealed to many conservative Germans?",
-          "Source B": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920. Class Discussion: How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?",
-          "Source C": "Despite Woodrow Wilson’s exhausting nationwide speaking tour, the Republican-led Senate rejected the Treaty of Versailles in November 1919 and again in March 1920. Class Discussion: How did the US Senate’s rejection weaken BOTH French security and the newly created League of Nations?",
+          "Source B": "Despite Woodrow Wilson’s exhausting nationwide speaking tour, the Republican-led Senate rejected the Treaty of Versailles in November 1919 and again in March 1920. Class Discussion: How did the US Senate’s rejection weaken BOTH French security and the newly created League of Nations?",
+          "Source C": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920. Class Discussion: How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?",
           "Source D": "Revisionist anger over Trianon later pushed Hungary into alliance with Fascist Italy and Nazi Germany during the 1930s. Class Discussion: Why do historians warn students never to focus solely on Versailles when explaining inter-war European instability?",
           "Source E": "Czechoslovakia remained the only functioning parliamentary democracy in central Europe throughout the 1930s until its dismemberment at Munich in 1938. Class Discussion: How does reading Source E alongside Sources A and D complicate any simple judgement that the Paris treaties were a total failure?"
         }
@@ -5265,13 +5265,36 @@
         {
           "id": "aqa_conflict_interwar_l4_source_b",
           "letter": "B",
+          "title": "Terms of Germany’s Treaty of Brest-Litovsk Against Russia (March 1918)",
+          "type": "text",
+          "provenance": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
+          "citation": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
+          "question_badge": "Comparative Evidence",
+          "question_type": "Comparative Evidence",
+          "question": "How does Source B help historians evaluate whether Germany was treated unusually harshly at Versailles?",
+          "model_answer": "Source B shows Germany had stripped 34% of Russia’s population and 54% of its industry just fifteen months earlier, suggesting Versailles’s 13% land loss was far milder than Germany’s own peace terms.",
+          "context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles.",
+          "source_context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles.",
+          "teacher_notes": {
+            "source_context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles. **Class Discussion:** Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?",
+            "class_discussion": "Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?"
+          },
+          "quote": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
+          "text": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
+          "content": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sB.mp3",
+          "studio_voice_label": "Terms of Germany’s Treaty of Bre…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l4_source_c",
+          "letter": "C",
           "title": "Will Dyson Cartoon: \"Peace and Future Cannon Fodder\" (17 May 1919)",
           "type": "image",
           "provenance": "Political cartoon by Australian-born artist Will Dyson published in the British socialist newspaper Daily Herald, 17 May 1919.",
           "citation": "Political cartoon by Australian-born artist Will Dyson published in the British socialist newspaper Daily Herald, 17 May 1919.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "Why does Will Dyson depict Clemenceau saying 'Curious! I seem to hear a child weeping!' as the Allied leaders walk past the discarded 'PEACE TREATY' and the crying '1940 CLASS' child in Source B?",
+          "question": "Why does Will Dyson depict Clemenceau saying 'Curious! I seem to hear a child weeping!' as the Allied leaders walk past the discarded 'PEACE TREATY' and the crying '1940 CLASS' child in Source C?",
           "model_answer": "Dyson uses Clemenceau’s oblivious remark to accuse the Big Four of ignoring the human cost of their settlement, while the weeping child labelled '1940 CLASS' symbolises infants born in 1919 who would reach military age around 1940. Writing for the left-wing Daily Herald before the treaty was even signed, Dyson aimed to warn readers that a punitive peace would breed another world war.",
           "context": "Published in the left-wing Daily Herald six weeks before signing, Dyson’s prophetic cartoon predicted the outbreak of the Second World War almost to the exact year.",
           "source_context": "Published in the left-wing Daily Herald six weeks before signing, Dyson’s prophetic cartoon predicted the outbreak of the Second World War almost to the exact year.",
@@ -5285,50 +5308,27 @@
           "caption": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain)."
         },
         {
-          "id": "aqa_conflict_interwar_l4_source_c",
-          "letter": "C",
+          "id": "aqa_conflict_interwar_l4_source_d",
+          "letter": "D",
           "title": "French Prime Minister Georges Clemenceau Defends Versailles (1920)",
           "type": "text",
           "provenance": "Adapted from memoirs and speeches by Georges Clemenceau defending the Paris settlement against British critics, 1920.",
           "citation": "Adapted from memoirs and speeches by Georges Clemenceau defending the Paris settlement against British critics, 1920.",
           "question_badge": "French Defence",
           "question_type": "French Defence",
-          "question": "How does Source C challenge Keynes’s argument in Source A that Versailles was vindictive?",
+          "question": "How does Source D challenge Keynes’s argument in Source A that Versailles was vindictive?",
           "model_answer": "Clemenceau argues that reparations were fair justice rather than cruelty because German armies had invaded France and deliberately flooded mines and wrecked factories in 1918.",
           "context": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France.",
           "source_context": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France.",
           "teacher_notes": {
-            "source_context": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France. **Class Discussion:** Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source C?",
-            "class_discussion": "Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source C?"
+            "source_context": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France. **Class Discussion:** Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source D?",
+            "class_discussion": "Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source D?"
           },
           "quote": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty.",
           "text": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty.",
           "content": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sC.mp3",
-          "studio_voice_label": "French Prime Minister Georges Cl…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l4_source_d",
-          "letter": "D",
-          "title": "Terms of Germany’s Treaty of Brest-Litovsk Against Russia (March 1918)",
-          "type": "text",
-          "provenance": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
-          "citation": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
-          "question_badge": "Comparative Evidence",
-          "question_type": "Comparative Evidence",
-          "question": "How does Source D help historians evaluate whether Germany was treated unusually harshly at Versailles?",
-          "model_answer": "Source D shows Germany had stripped 34% of Russia’s population and 54% of its industry just fifteen months earlier, suggesting Versailles’s 13% land loss was far milder than Germany’s own peace terms.",
-          "context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles.",
-          "source_context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles.",
-          "teacher_notes": {
-            "source_context": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles. **Class Discussion:** Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?",
-            "class_discussion": "Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?"
-          },
-          "quote": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
-          "text": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
-          "content": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sD.mp3",
-          "studio_voice_label": "Terms of Germany’s Treaty of Bre…"
+          "studio_voice_label": "French Prime Minister Georges Cl…"
         },
         {
           "id": "aqa_conflict_interwar_l4_source_e",
@@ -6217,9 +6217,9 @@
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
         "source_context": {
           "Source A": "Keynes’s book became hugely influential in Britain and the USA, convincing many voters and politicians in the 1920s and 1930s that Germany had genuine grievances. Class Discussion: Why did Keynes’s economic critique carry far more weight in Britain than in France?",
-          "Source B": "Published in the left-wing Daily Herald six weeks before signing, Dyson’s prophetic cartoon predicted the outbreak of the Second World War almost to the exact year. Class Discussion: What makes Will Dyson’s May 1919 cartoon such a striking piece of evidence for evaluating contemporary reactions to Versailles?",
-          "Source C": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France. Class Discussion: Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source C?",
-          "Source D": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles. Class Discussion: Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?",
+          "Source B": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles. Class Discussion: Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?",
+          "Source C": "Published in the left-wing Daily Herald six weeks before signing, Dyson’s prophetic cartoon predicted the outbreak of the Second World War almost to the exact year. Class Discussion: What makes Will Dyson’s May 1919 cartoon such a striking piece of evidence for evaluating contemporary reactions to Versailles?",
+          "Source D": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France. Class Discussion: Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source D?",
           "Source E": "Modern scholarship has largely moved away from Keynes’s 1919 condemnation, noting that Europe recovered well in 1924–29 before the Wall Street Crash. Class Discussion: How does Source E show that historical judgements on Versailles have changed since 1919?"
         }
       },
@@ -6804,7 +6804,7 @@
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
           "question": "What does the contrast between the billboard on the left bank and Uncle Sam’s posture in Source B reveal about British attitudes towards the United States in December 1919, and what does a Punch cartoon leave out?",
-          "model_answer": "By setting the sign stating the League bridge was 'DESIGNED BY THE PRESIDENT OF THE U.S.A.' against Uncle Sam lounging lazily with his pipe beside the unused 'KEYSTONE USA', Raven-Hill expresses British anger that America abandoned its own creation. As a British satirical cartoon, however, it blames US selfishness while overlooking genuine American fears of being dragged into future European wars.",
+          "model_answer": "By setting the sign stating the League bridge was 'DESIGNED BY THE PRESIDENT OF THE U.S.A.' against Uncle Sam lounging lazily with his cigar beside the unused 'KEYSTONE USA', Raven-Hill expresses British anger that America abandoned its own creation. As a British satirical cartoon, however, it blames US selfishness while overlooking genuine American fears of being dragged into future European wars.",
           "context": "Published weeks after the US Senate first rejected the Treaty of Versailles in November 1919, this iconic cartoon captured European shock at American withdrawal.",
           "source_context": "Published weeks after the US Senate first rejected the Treaty of Versailles in November 1919, this iconic cartoon captured European shock at American withdrawal.",
           "teacher_notes": {
@@ -8319,37 +8319,60 @@
         {
           "id": "aqa_conflict_interwar_l6_source_c",
           "letter": "C",
+          "title": "Benito Mussolini Defies Geneva Over Corfu (September 1923)",
+          "type": "text",
+          "provenance": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
+          "citation": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
+          "question_badge": "Dictator Defiance",
+          "question_type": "Dictator Defiance",
+          "question": "How did Mussolini’s tactics in Source C expose the League’s vulnerability to great-power intimidation?",
+          "model_answer": "By threatening to quit the League and insisting the Paris Conference of Ambassadors handle Corfu, Mussolini intimidated Britain and France into sidelining Geneva completely.",
+          "context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935.",
+          "source_context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935.",
+          "teacher_notes": {
+            "source_context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935. **Class Discussion:** Looking at Source C, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?",
+            "class_discussion": "Looking at Source C, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?"
+          },
+          "quote": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
+          "text": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
+          "content": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sC.mp3",
+          "studio_voice_label": "Benito Mussolini Defies Geneva O…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l6_source_d",
+          "letter": "D",
           "title": "Greek Foreign Ministry Statement After the Bulgarian Crisis (November 1925)",
           "type": "text",
           "provenance": "Adapted from Greek diplomatic commentary published in Athens after the settlement of the Bulgarian border dispute, November 1925.",
           "citation": "Adapted from Greek diplomatic commentary published in Athens after the settlement of the Bulgarian border dispute, November 1925.",
           "question_badge": "Double Standards Evidence",
           "question_type": "Double Standards Evidence",
-          "question": "What sharp criticism of the League’s 1920s peacekeeping record does Source C make?",
-          "model_answer": "Source C exposes the League’s double standards: Geneva swiftly punished small Greece for invading Bulgaria in 1925, yet bowed to great-power dictator Mussolini when Italy bombarded Greek Corfu in 1923.",
+          "question": "What sharp criticism of the League’s 1920s peacekeeping record does Source D make?",
+          "model_answer": "Source D exposes the League’s double standards: Geneva swiftly punished small Greece for invading Bulgaria in 1925, yet bowed to great-power dictator Mussolini when Italy bombarded Greek Corfu in 1923.",
           "context": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council.",
           "source_context": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council.",
           "teacher_notes": {
-            "source_context": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council. **Class Discussion:** Does Source C prove the League’s 1925 intervention in Bulgaria was not a true triumph?",
-            "class_discussion": "Does Source C prove the League’s 1925 intervention in Bulgaria was not a true triumph?"
+            "source_context": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council. **Class Discussion:** Does Source D prove the League’s 1925 intervention in Bulgaria was not a true triumph?",
+            "class_discussion": "Does Source D prove the League’s 1925 intervention in Bulgaria was not a true triumph?"
           },
           "quote": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to Mussolini’s Italy after Corfu was shelled?",
           "text": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to Mussolini’s Italy after Corfu was shelled?",
           "content": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to Mussolini’s Italy after Corfu was shelled?",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sD.mp3",
           "studio_voice_label": "Greek Foreign Ministry Statement…"
         },
         {
-          "id": "aqa_conflict_interwar_l6_source_d",
-          "letter": "D",
+          "id": "aqa_conflict_interwar_l6_source_e",
+          "letter": "E",
           "title": "Dame Rachel Crowdy Reports on the League’s Social Work (1928)",
           "type": "text",
           "provenance": "Adapted from a report by Dame Rachel Crowdy, Chief of the League’s Social Questions and Opium Traffic Section (1919–1931).",
           "citation": "Adapted from a report by Dame Rachel Crowdy, Chief of the League’s Social Questions and Opium Traffic Section (1919–1931).",
           "question_badge": "Female Leadership Voice",
           "question_type": "Female Leadership Voice",
-          "question": "How does Source D illustrate the quieter achievements of the League’s Secretariat and commissions?",
-          "model_answer": "Source D shows Dame Rachel Crowdy—the League’s highest-ranking female official—using international investigation and cross-border cooperation among forty governments to tackle trafficking and illegal drug networks.",
+          "question": "How does Source E illustrate the quieter achievements of the League’s Secretariat and commissions?",
+          "model_answer": "Source E shows Dame Rachel Crowdy—the League’s highest-ranking female official—using international investigation and cross-border cooperation among forty governments to tackle trafficking and illegal drug networks.",
           "context": "Dame Rachel Crowdy was the only woman to head a section of the League Secretariat, pioneering modern international public-health and anti-trafficking standards.",
           "source_context": "Dame Rachel Crowdy was the only woman to head a section of the League Secretariat, pioneering modern international public-health and anti-trafficking standards.",
           "teacher_notes": {
@@ -8359,31 +8382,8 @@
           "quote": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames traffickers.",
           "text": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames traffickers.",
           "content": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames traffickers.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sD.mp3",
-          "studio_voice_label": "Dame Rachel Crowdy Reports on th…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l6_source_e",
-          "letter": "E",
-          "title": "Benito Mussolini Defies Geneva Over Corfu (September 1923)",
-          "type": "text",
-          "provenance": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
-          "citation": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
-          "question_badge": "Dictator Defiance",
-          "question_type": "Dictator Defiance",
-          "question": "How did Mussolini’s tactics in Source E expose the League’s vulnerability to great-power intimidation?",
-          "model_answer": "By threatening to quit the League and insisting the Paris Conference of Ambassadors handle Corfu, Mussolini intimidated Britain and France into sidelining Geneva completely.",
-          "context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935.",
-          "source_context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935.",
-          "teacher_notes": {
-            "source_context": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935. **Class Discussion:** Looking at Source E, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?",
-            "class_discussion": "Looking at Source E, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?"
-          },
-          "quote": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
-          "text": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
-          "content": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sE.mp3",
-          "studio_voice_label": "Benito Mussolini Defies Geneva O…"
+          "studio_voice_label": "Dame Rachel Crowdy Reports on th…"
         }
       ],
       "vocab": [
@@ -9251,9 +9251,9 @@
         "source_context": {
           "Source A": "Fridtjof Nansen won the 1922 Nobel Peace Prize for repatriating 400,000 prisoners of war and assisting stateless Russian, Armenian, and Greek refugees. Class Discussion: Why do historians argue that the League’s humanitarian commissions were far more successful than its political peacekeeping?",
           "Source B": "With domestic strikes and rising living costs (\"H.C.L.\") gripping America in autumn 1919, most US voters preferred returning to \"normalcy\" rather than policing European borders like Vilna or Corfu. Class Discussion: How does Source B help explain why Britain and France were left handling 1920s crises like Vilna and Corfu without American support?",
-          "Source C": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council. Class Discussion: Does Source C prove the League’s 1925 intervention in Bulgaria was not a true triumph?",
-          "Source D": "Dame Rachel Crowdy was the only woman to head a section of the League Secretariat, pioneering modern international public-health and anti-trafficking standards. Class Discussion: Why were governments far more willing to cooperate with the League on health, slavery, and trafficking than on disarmament?",
-          "Source E": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935. Class Discussion: Looking at Source E, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?"
+          "Source C": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935. Class Discussion: Looking at Source C, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?",
+          "Source D": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council. Class Discussion: Does Source D prove the League’s 1925 intervention in Bulgaria was not a true triumph?",
+          "Source E": "Dame Rachel Crowdy was the only woman to head a section of the League Secretariat, pioneering modern international public-health and anti-trafficking standards. Class Discussion: Why were governments far more willing to cooperate with the League on health, slavery, and trafficking than on disarmament?"
         }
       },
       "visual_story_sheet": {
@@ -9509,7 +9509,7 @@
       "card_position": "center center",
       "banner": {
         "image": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
-        "caption": "Gustav Stresemann, Austen Chamberlain, and Aristide Briand negotiating the Locarno Treaties in October 1925—the high point of late-1920s European diplomacy (Public Domain)."
+        "caption": "German delegation leaders including Chancellor Hans Luther and Foreign Minister Gustav Stresemann at the Locarno Conference in October 1925—the high point of late-1920s European diplomacy (Public Domain)."
       },
       "banner_image": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
       "hero_image": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
@@ -9870,14 +9870,37 @@
         {
           "id": "aqa_conflict_interwar_l7_source_d",
           "letter": "D",
+          "title": "German Foreign Ministry Statement Leaving the League (October 1933)",
+          "type": "text",
+          "provenance": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of Nations, 14 October 1933.",
+          "citation": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of Nations, 14 October 1933.",
+          "question_badge": "Propaganda & Pretext",
+          "question_type": "Propaganda & Pretext",
+          "question": "How did Hitler exploit genuine Allied disarmament failures in Source D to justify rearmament?",
+          "model_answer": "Hitler cleverly cited the Allies’ real failure to disarm to portray Germany’s exit from Geneva as a fair protest against \"second-class\" treatment, masking his secret plans for massive rearmament.",
+          "context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League.",
+          "source_context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League.",
+          "teacher_notes": {
+            "source_context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League. **Class Discussion:** Why did British public opinion initially feel some sympathy for the argument Hitler used in Source D?",
+            "class_discussion": "Why did British public opinion initially feel some sympathy for the argument Hitler used in Source D?"
+          },
+          "quote": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
+          "text": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
+          "content": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sD.mp3",
+          "studio_voice_label": "German Foreign Ministry Statemen…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l7_source_e",
+          "letter": "E",
           "title": "Photograph of the World Disarmament Conference in Geneva (February 1932)",
           "type": "image",
           "provenance": "Official archival photograph of the opening session of the World Disarmament Conference, Geneva, February 1932.",
           "citation": "Official archival photograph of the opening session of the World Disarmament Conference, Geneva, February 1932.",
           "question_badge": "Visual Evidence",
           "question_type": "Visual Evidence",
-          "question": "What impression of international cooperation does Source D give, and why did reality soon contradict it?",
-          "model_answer": "Source D displays an impressive assembly of sixty nations seeking disarmament, yet in reality Depression suspicion, French security fears, and Hitler’s October 1933 walkout doomed the talks to complete failure.",
+          "question": "What impression of international cooperation does Source E give, and why did reality soon contradict it?",
+          "model_answer": "Source E displays an impressive assembly of sixty nations seeking disarmament, yet in reality Depression suspicion, French security fears, and Hitler’s October 1933 walkout doomed the talks to complete failure.",
           "context": "Millions of ordinary citizens worldwide sent peace petitions with over eight million signatures to Geneva in February 1932, only to watch governments deadlock.",
           "source_context": "Millions of ordinary citizens worldwide sent peace petitions with over eight million signatures to Geneva in February 1932, only to watch governments deadlock.",
           "teacher_notes": {
@@ -9888,29 +9911,6 @@
           "src": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
           "image_alt": "February 1932 archival photograph showing hundreds of international delegates seated inside the vast hall of the World Disarmament Conference in Geneva",
           "caption": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_interwar_l7_source_e",
-          "letter": "E",
-          "title": "German Foreign Ministry Statement Leaving the League (October 1933)",
-          "type": "text",
-          "provenance": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of Nations, 14 October 1933.",
-          "citation": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of Nations, 14 October 1933.",
-          "question_badge": "Propaganda & Pretext",
-          "question_type": "Propaganda & Pretext",
-          "question": "How did Hitler exploit genuine Allied disarmament failures in Source E to justify rearmament?",
-          "model_answer": "Hitler cleverly cited the Allies’ real failure to disarm to portray Germany’s exit from Geneva as a fair protest against \"second-class\" treatment, masking his secret plans for massive rearmament.",
-          "context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League.",
-          "source_context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League.",
-          "teacher_notes": {
-            "source_context": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League. **Class Discussion:** Why did British public opinion initially feel some sympathy for the argument Hitler used in Source E?",
-            "class_discussion": "Why did British public opinion initially feel some sympathy for the argument Hitler used in Source E?"
-          },
-          "quote": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
-          "text": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
-          "content": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sE.mp3",
-          "studio_voice_label": "German Foreign Ministry Statemen…"
         }
       ],
       "vocab": [
@@ -10752,8 +10752,8 @@
           "Source A": "Stresemann’s warm partnership with French Foreign Minister Aristide Briand won both statesmen the 1926 Nobel Peace Prize. Class Discussion: Why did Stresemann’s private letters admit he still hoped to revise Germany’s eastern borders with Poland even while making this peaceful speech?",
           "Source B": "One US Senator sarcastically dismissed the Kellogg-Briand Pact in 1928 as \"an international kiss\" because nothing forced countries to keep their promise. Class Discussion: Why did signing major treaties like Locarno and Kellogg-Briand outside Geneva weaken the League’s long-term authority?",
           "Source C": "British unemployment peaked near three million in 1932, pushing the National Government to cut defence spending and avoid foreign entanglements. Class Discussion: How did economic suffering inside democratic Britain indirectly help aggressive dictatorships abroad?",
-          "Source D": "Millions of ordinary citizens worldwide sent peace petitions with over eight million signatures to Geneva in February 1932, only to watch governments deadlock. Class Discussion: Why was 1932 the worst possible year to finally attempt global disarmament?",
-          "Source E": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League. Class Discussion: Why did British public opinion initially feel some sympathy for the argument Hitler used in Source E?"
+          "Source D": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League. Class Discussion: Why did British public opinion initially feel some sympathy for the argument Hitler used in Source D?",
+          "Source E": "Millions of ordinary citizens worldwide sent peace petitions with over eight million signatures to Geneva in February 1932, only to watch governments deadlock. Class Discussion: Why was 1932 the worst possible year to finally attempt global disarmament?"
         }
       },
       "visual_story_sheet": {
@@ -11282,36 +11282,58 @@
         {
           "id": "aqa_conflict_interwar_l8_source_a",
           "letter": "A",
+          "title": "Mounted Ethiopian Defenders During the Italo-Ethiopian War (1936)",
+          "type": "image",
+          "provenance": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+          "citation": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+          "question_badge": "Multi-Perspective Evidence",
+          "question_type": "Multi-Perspective Evidence",
+          "question": "How does Source A counter the stereotype that Abyssinia fell passively without resistance?",
+          "model_answer": "Source A shows organised, uniformed Ethiopian cavalry rallying to defend their sovereignty, proving Ethiopia fell not from lack of courage but because League members refused to ban Italian oil or close the Suez Canal while Mussolini used bombers and mustard gas.",
+          "context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa.",
+          "source_context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa.",
+          "teacher_notes": {
+            "source_context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa. **Class Discussion:** Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?",
+            "class_discussion": "Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?"
+          },
+          "image": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
+          "src": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
+          "image_alt": "1936 archival photograph showing ranks of mounted Ethiopian cavalry soldiers in uniform preparing to defend their country against Fascist Italy",
+          "caption": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain)."
+        },
+        {
+          "id": "aqa_conflict_interwar_l8_source_b",
+          "letter": "B",
           "title": "Summary of the Lytton Report on Manchuria (October 1932)",
           "type": "text",
           "provenance": "Adapted from the official findings of the League of Nations Lytton Commission published in Geneva, October 1932.",
           "citation": "Adapted from the official findings of the League of Nations Lytton Commission published in Geneva, October 1932.",
           "question_badge": "Official Inquiry",
           "question_type": "Official Inquiry",
-          "question": "How does Source A show both the fairness and the limitation of the League’s response to Manchuria?",
-          "model_answer": "Source A proves the Lytton Commission reached an honest, clear verdict exposing Japan’s invasion as illegal, yet it took twelve months to publish and carried zero sanctions or troops to force Japan out.",
+          "question": "How does Source B show both the fairness and the limitation of the League’s response to Manchuria?",
+          "model_answer": "Source B proves the Lytton Commission reached an honest, clear verdict exposing Japan’s invasion as illegal, yet it took twelve months to publish and carried zero sanctions or troops to force Japan out.",
           "context": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945.",
           "source_context": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945.",
           "teacher_notes": {
-            "source_context": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945. **Class Discussion:** Why did taking a whole year to publish Source A practically guarantee that Japan would keep Manchuria?",
-            "class_discussion": "Why did taking a whole year to publish Source A practically guarantee that Japan would keep Manchuria?"
+            "source_context": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945. **Class Discussion:** Why did taking a whole year to publish Source B practically guarantee that Japan would keep Manchuria?",
+            "class_discussion": "Why did taking a whole year to publish Source B practically guarantee that Japan would keep Manchuria?"
           },
           "quote": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw.",
           "text": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw.",
           "content": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sA.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sB.mp3",
           "studio_voice_label": "Summary of the Lytton Report on…"
         },
         {
-          "id": "aqa_conflict_interwar_l8_source_b",
-          "letter": "B",
+          "id": "aqa_conflict_interwar_l8_source_c",
+          "letter": "C",
           "title": "Photograph of Emperor Haile Selassie Addressing the League Assembly (30 June 1936)",
           "type": "image",
           "provenance": "Archival press photograph of Emperor Haile Selassie I speaking to the League Assembly, Geneva, 30 June 1936.",
           "citation": "Archival press photograph of Emperor Haile Selassie I speaking to the League Assembly, Geneva, 30 June 1936.",
           "question_badge": "African Eyewitness Voice",
           "question_type": "African Eyewitness Voice",
-          "question": "Why did Emperor Haile Selassie’s personal appearance in Source B become the defining symbol of the League’s moral collapse?",
+          "question": "Why did Emperor Haile Selassie’s personal appearance in Source C become the defining symbol of the League’s moral collapse?",
           "model_answer": "Standing with dignity before European delegates in Geneva after his country was bombed with poison gas, Haile Selassie exposed the League’s betrayal of collective security when Britain and France lifted sanctions days later.",
           "context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\"",
           "source_context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\"",
@@ -11325,15 +11347,38 @@
           "caption": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain)."
         },
         {
-          "id": "aqa_conflict_interwar_l8_source_c",
-          "letter": "C",
+          "id": "aqa_conflict_interwar_l8_source_d",
+          "letter": "D",
+          "title": "British Foreign Secretary Sir Samuel Hoare Defends the Hoare-Laval Pact (December 1935)",
+          "type": "text",
+          "provenance": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre Laval, 19 December 1935.",
+          "citation": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre Laval, 19 December 1935.",
+          "question_badge": "Realpolitik vs Idealism",
+          "question_type": "Realpolitik vs Idealism",
+          "question": "How does Source D explain why British ministers felt trapped into making the Hoare-Laval Pact?",
+          "model_answer": "Hoare argues no other League country was prepared to fight Italy, so enforcing an oil ban or closing Suez risked dragging Britain into a solo Mediterranean war just as Hitler’s rearmament threatened Europe.",
+          "context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa.",
+          "source_context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa.",
+          "teacher_notes": {
+            "source_context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa. **Class Discussion:** Compare Sources E and D: was British policy over Abyssinia cowardly betrayal or realistic crisis management?",
+            "class_discussion": "Compare Sources E and D: was British policy over Abyssinia cowardly betrayal or realistic crisis management?"
+          },
+          "quote": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
+          "text": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
+          "content": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sD.mp3",
+          "studio_voice_label": "British Foreign Secretary Sir Sa…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l8_source_e",
+          "letter": "E",
           "title": "Emperor Haile Selassie’s Speech to the League Assembly (30 June 1936)",
           "type": "text",
           "provenance": "Extract from Emperor Haile Selassie I’s address to the League of Nations Assembly in Geneva, 30 June 1936.",
           "citation": "Extract from Emperor Haile Selassie I’s address to the League of Nations Assembly in Geneva, 30 June 1936.",
           "question_badge": "Moral & Political Appeal",
           "question_type": "Moral & Political Appeal",
-          "question": "What principle of international equality does Haile Selassie challenge the League to uphold in Source C?",
+          "question": "What principle of international equality does Haile Selassie challenge the League to uphold in Source E?",
           "model_answer": "Haile Selassie challenges European double standards by insisting no nation is superior to another and reminding 52 League members of their Covenant promise to stop aggression—warning that betraying Ethiopia puts Europe next.",
           "context": "Despite loud applause in Geneva, Britain and France voted in July 1936 to abandon all sanctions against Italy.",
           "source_context": "Despite loud applause in Geneva, Britain and France voted in July 1936 to abandon all sanctions against Italy.",
@@ -11344,53 +11389,8 @@
           "quote": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us today. It will be you tomorrow.",
           "text": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us today. It will be you tomorrow.",
           "content": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us today. It will be you tomorrow.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sC.mp3",
-          "studio_voice_label": "Emperor Haile Selassie’s Speech…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l8_source_d",
-          "letter": "D",
-          "title": "Mounted Ethiopian Defenders During the Italo-Ethiopian War (1936)",
-          "type": "image",
-          "provenance": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
-          "citation": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
-          "question_badge": "Multi-Perspective Evidence",
-          "question_type": "Multi-Perspective Evidence",
-          "question": "How does Source D counter the stereotype that Abyssinia fell passively without resistance?",
-          "model_answer": "Source D shows organised, uniformed Ethiopian cavalry rallying to defend their sovereignty, proving Ethiopia fell not from lack of courage but because League members refused to ban Italian oil or close the Suez Canal while Mussolini used bombers and mustard gas.",
-          "context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa.",
-          "source_context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa.",
-          "teacher_notes": {
-            "source_context": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa. **Class Discussion:** Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?",
-            "class_discussion": "Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?"
-          },
-          "image": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
-          "src": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
-          "image_alt": "1936 archival photograph showing ranks of mounted Ethiopian cavalry soldiers in uniform preparing to defend their country against Fascist Italy",
-          "caption": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain)."
-        },
-        {
-          "id": "aqa_conflict_interwar_l8_source_e",
-          "letter": "E",
-          "title": "British Foreign Secretary Sir Samuel Hoare Defends the Hoare-Laval Pact (December 1935)",
-          "type": "text",
-          "provenance": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre Laval, 19 December 1935.",
-          "citation": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre Laval, 19 December 1935.",
-          "question_badge": "Realpolitik vs Idealism",
-          "question_type": "Realpolitik vs Idealism",
-          "question": "How does Source E explain why British ministers felt trapped into making the Hoare-Laval Pact?",
-          "model_answer": "Hoare argues no other League country was prepared to fight Italy, so enforcing an oil ban or closing Suez risked dragging Britain into a solo Mediterranean war just as Hitler’s rearmament threatened Europe.",
-          "context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa.",
-          "source_context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa.",
-          "teacher_notes": {
-            "source_context": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa. **Class Discussion:** Compare Sources C and E: was British policy over Abyssinia cowardly betrayal or realistic crisis management?",
-            "class_discussion": "Compare Sources C and E: was British policy over Abyssinia cowardly betrayal or realistic crisis management?"
-          },
-          "quote": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
-          "text": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
-          "content": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sE.mp3",
-          "studio_voice_label": "British Foreign Secretary Sir Sa…"
+          "studio_voice_label": "Emperor Haile Selassie’s Speech…"
         }
       ],
       "vocab": [
@@ -12255,11 +12255,11 @@
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?",
         "source_context": {
-          "Source A": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945. Class Discussion: Why did taking a whole year to publish Source A practically guarantee that Japan would keep Manchuria?",
-          "Source B": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\" Class Discussion: How did Haile Selassie’s prophecy—\"It is us today. It will be you tomorrow\"—prove devastatingly accurate between 1936 and 1939?",
-          "Source C": "Despite loud applause in Geneva, Britain and France voted in July 1936 to abandon all sanctions against Italy. Class Discussion: Why did British and French leaders treat an African member state of the League so differently from how they spoke about European security?",
-          "Source D": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa. Class Discussion: Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?",
-          "Source E": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa. Class Discussion: Compare Sources C and E: was British policy over Abyssinia cowardly betrayal or realistic crisis management?"
+          "Source A": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa. Class Discussion: Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?",
+          "Source B": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945. Class Discussion: Why did taking a whole year to publish Source B practically guarantee that Japan would keep Manchuria?",
+          "Source C": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\" Class Discussion: How did Haile Selassie’s prophecy—\"It is us today. It will be you tomorrow\"—prove devastatingly accurate between 1936 and 1939?",
+          "Source D": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa. Class Discussion: Compare Sources E and D: was British policy over Abyssinia cowardly betrayal or realistic crisis management?",
+          "Source E": "Despite loud applause in Geneva, Britain and France voted in July 1936 to abandon all sanctions against Italy. Class Discussion: Why did British and French leaders treat an African member state of the League so differently from how they spoke about European security?"
         }
       },
       "visual_story_sheet": {
@@ -12507,7 +12507,7 @@
       "card_position": "center center",
       "banner": {
         "image": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
-        "caption": "Nazi military leadership and displays of German rearmament in the mid-1930s as Hitler tore up the disarmament clauses of the Treaty of Versailles (CC BY-SA 3.0 DE)."
+        "caption": "Propaganda Minister Joseph Goebbels (left) and Luftwaffe Commander-in-Chief Hermann Göring (wearing his winged pilot badge) conversing at Nuremberg in September 1937 as Germany openly rebuilt its banned air force (Public Domain)."
       },
       "banner_image": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
       "hero_image": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
@@ -13997,7 +13997,7 @@
       "card_position": "center center",
       "banner": {
         "image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
-        "caption": "Vienna crowds under swastika banners during the April 1938 plebiscite campaign following Hitler’s March 1938 Anschluss with Austria (CC BY-SA 3.0 DE)."
+        "caption": "Viennese voters queuing quietly outside a polling station guarded by uniformed Nazi personnel beside a Hitler portrait poster during the 10 April 1938 Anschluss plebiscite (CC BY-SA 3.0 DE)."
       },
       "banner_image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
       "hero_image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
@@ -15807,25 +15807,25 @@
         {
           "id": "aqa_conflict_interwar_l11_source_b",
           "letter": "B",
-          "title": "Winston Churchill Condemns the Munich Agreement in Parliament (5 October 1938)",
+          "title": "Independent MP Eleanor Rathbone Speaks for Czechoslovakia (October 1938)",
           "type": "text",
-          "provenance": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October 1938.",
-          "citation": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October 1938.",
-          "question_badge": "Anti-Appeasement Critic",
-          "question_type": "Anti-Appeasement Critic",
-          "question": "How does Source B challenge Chamberlain’s claim of \"peace for our time\"?",
-          "model_answer": "Churchill rejects Munich as a \"total and unmitigated defeat\" that abandoned democratic Czechoslovakia and prophetically warns it is \"only the beginning of the reckoning\" rather than lasting peace.",
-          "context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right.",
-          "source_context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right.",
+          "provenance": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement, October 1938.",
+          "citation": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement, October 1938.",
+          "question_badge": "Moral & Humanitarian Voice",
+          "question_type": "Moral & Humanitarian Voice",
+          "question": "What humanitarian consequences of Munich does Eleanor Rathbone highlight in Source B?",
+          "model_answer": "Rathbone exposes the moral cost of locking Czechoslovakia out of Munich—leaving democratic citizens, anti-Nazi activists, and Jewish refugees exposed to Gestapo persecution as German forces took over.",
+          "context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule.",
+          "source_context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule.",
           "teacher_notes": {
-            "source_context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right. **Class Discussion:** Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?",
-            "class_discussion": "Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?"
+            "source_context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule. **Class Discussion:** Why does Source B add an essential human dimension beyond military maps when judging Appeasement?",
+            "class_discussion": "Why does Source B add an essential human dimension beyond military maps when judging Appeasement?"
           },
-          "quote": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
-          "text": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
-          "content": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
+          "quote": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
+          "text": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
+          "content": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sB.mp3",
-          "studio_voice_label": "Winston Churchill Condemns the M…"
+          "studio_voice_label": "Independent MP Eleanor Rathbone…"
         },
         {
           "id": "aqa_conflict_interwar_l11_source_c",
@@ -15852,37 +15852,14 @@
         {
           "id": "aqa_conflict_interwar_l11_source_d",
           "letter": "D",
-          "title": "Independent MP Eleanor Rathbone Speaks for Czechoslovakia (October 1938)",
-          "type": "text",
-          "provenance": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement, October 1938.",
-          "citation": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement, October 1938.",
-          "question_badge": "Moral & Humanitarian Voice",
-          "question_type": "Moral & Humanitarian Voice",
-          "question": "What humanitarian consequences of Munich does Eleanor Rathbone highlight in Source D?",
-          "model_answer": "Rathbone exposes the moral cost of locking Czechoslovakia out of Munich—leaving democratic citizens, anti-Nazi activists, and Jewish refugees exposed to Gestapo persecution as German forces took over.",
-          "context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule.",
-          "source_context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule.",
-          "teacher_notes": {
-            "source_context": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule. **Class Discussion:** Why does Source D add an essential human dimension beyond military maps when judging Appeasement?",
-            "class_discussion": "Why does Source D add an essential human dimension beyond military maps when judging Appeasement?"
-          },
-          "quote": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
-          "text": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
-          "content": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sD.mp3",
-          "studio_voice_label": "Independent MP Eleanor Rathbone…"
-        },
-        {
-          "id": "aqa_conflict_interwar_l11_source_e",
-          "letter": "E",
           "title": "Soviet Foreign Minister Maxim Litvinov Reacts to Munich (Autumn 1938)",
           "type": "text",
           "provenance": "Adapted from remarks by Soviet Foreign Commissar Maxim Litvinov following the September 1938 Munich Conference.",
           "citation": "Adapted from remarks by Soviet Foreign Commissar Maxim Litvinov following the September 1938 Munich Conference.",
           "question_badge": "Soviet Perspective",
           "question_type": "Soviet Perspective",
-          "question": "How does Source E help explain why Stalin later lost all faith in Britain and France?",
-          "model_answer": "Source E shows that excluding the USSR from Munich despite its Czech defence pact convinced Moscow that Britain and France had abandoned collective security and could never be trusted as anti-Nazi allies.",
+          "question": "How does Source D help explain why Stalin later lost all faith in Britain and France?",
+          "model_answer": "Source D shows that excluding the USSR from Munich despite its Czech defence pact convinced Moscow that Britain and France had abandoned collective security and could never be trusted as anti-Nazi allies.",
           "context": "In May 1939, Stalin dismissed pro-Western Jewish Foreign Minister Maxim Litvinov and replaced him with Vyacheslav Molotov—signalling Moscow’s readiness to deal directly with Hitler.",
           "source_context": "In May 1939, Stalin dismissed pro-Western Jewish Foreign Minister Maxim Litvinov and replaced him with Vyacheslav Molotov—signalling Moscow’s readiness to deal directly with Hitler.",
           "teacher_notes": {
@@ -15892,8 +15869,31 @@
           "quote": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever.",
           "text": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever.",
           "content": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever.",
-          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sD.mp3",
           "studio_voice_label": "Soviet Foreign Minister Maxim Li…"
+        },
+        {
+          "id": "aqa_conflict_interwar_l11_source_e",
+          "letter": "E",
+          "title": "Winston Churchill Condemns the Munich Agreement in Parliament (5 October 1938)",
+          "type": "text",
+          "provenance": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October 1938.",
+          "citation": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October 1938.",
+          "question_badge": "Anti-Appeasement Critic",
+          "question_type": "Anti-Appeasement Critic",
+          "question": "How does Source E challenge Chamberlain’s claim of \"peace for our time\"?",
+          "model_answer": "Churchill rejects Munich as a \"total and unmitigated defeat\" that abandoned democratic Czechoslovakia and prophetically warns it is \"only the beginning of the reckoning\" rather than lasting peace.",
+          "context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right.",
+          "source_context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right.",
+          "teacher_notes": {
+            "source_context": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right. **Class Discussion:** Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?",
+            "class_discussion": "Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?"
+          },
+          "quote": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
+          "text": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
+          "content": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
+          "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sE.mp3",
+          "studio_voice_label": "Winston Churchill Condemns the M…"
         }
       ],
       "vocab": [
@@ -16733,10 +16733,10 @@
         "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?",
         "source_context": {
           "Source A": "Millions of relieved British listeners wrote thousands of thank-you letters and sent gifts to Downing Street after Chamberlain returned from Munich. Class Discussion: Why did describing Czechoslovakia as a \"far-away country\" haunt Chamberlain’s reputation after March 1939?",
-          "Source B": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right. Class Discussion: Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?",
+          "Source B": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule. Class Discussion: Why does Source B add an essential human dimension beyond military maps when judging Appeasement?",
           "Source C": "Privately, Hitler mocked Chamberlain and Daladier after Munich as \"little worms\" who lacked the courage to fight. Class Discussion: How does knowing what Hitler said privately after Munich change how a historian reads Source C?",
-          "Source D": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule. Class Discussion: Why does Source D add an essential human dimension beyond military maps when judging Appeasement?",
-          "Source E": "In May 1939, Stalin dismissed pro-Western Jewish Foreign Minister Maxim Litvinov and replaced him with Vyacheslav Molotov—signalling Moscow’s readiness to deal directly with Hitler. Class Discussion: How directly did the Munich Conference in September 1938 cause the Nazi-Soviet Pact eleven months later?"
+          "Source D": "In May 1939, Stalin dismissed pro-Western Jewish Foreign Minister Maxim Litvinov and replaced him with Vyacheslav Molotov—signalling Moscow’s readiness to deal directly with Hitler. Class Discussion: How directly did the Munich Conference in September 1938 cause the Nazi-Soviet Pact eleven months later?",
+          "Source E": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right. Class Discussion: Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?"
         }
       },
       "visual_story_sheet": {

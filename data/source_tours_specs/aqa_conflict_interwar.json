@@ -46,7 +46,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l1_source_c"
+        "aqa_conflict_interwar_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_src_c_wilson_overweighted_punch_1919.jpg"
@@ -292,7 +292,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l4_source_b"
+        "aqa_conflict_interwar_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_b_dyson_cannon_fodder_1919.jpg"
@@ -538,7 +538,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l7_source_d"
+        "aqa_conflict_interwar_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_src_d_disarmament_conference_1932.jpg"
@@ -620,7 +620,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l8_source_b"
+        "aqa_conflict_interwar_l8_source_c"
       ],
       "matchImageSubstrings": [
         "l08_src_b_haile_selassie_geneva_1936.jpg"
@@ -1116,7 +1116,7 @@
       "title": "Allied Supreme Commander Marshal Ferdinand Foch (1919)",
       "eyebrow": "WIDER PEACE SETTLEMENT CLUE • 1919–23 TREATIES",
       "image": "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
-      "credit": "Marshal Ferdinand Foch • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Marcel Baschet, Pastel Portrait of Marshal Ferdinand Foch (1925) • Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with prophetic military gravity and geopolitical sweep",
       "beats": [
         {
@@ -1196,7 +1196,7 @@
       "title": "Dame Rachel Crowdy — Head of the League Social Questions Section (1919–31)",
       "eyebrow": "1920s LEAGUE RECORD CLUE • COMMISSIONS & BORDER DISPUTES",
       "image": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
-      "credit": "Dame Rachel Crowdy • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Austin Osman Spare, Portrait of Dame Rachel Crowdy (c. 1918) • Imperial War Museum / Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with crisp administrative respect and comparative balance",
       "beats": [
         {
@@ -1276,7 +1276,7 @@
       "title": "Emperor Haile Selassie I of Ethiopia — Appeal to Geneva (June 1936)",
       "eyebrow": "COLLECTIVE SECURITY COLLAPSE CLUE • MANCHURIA & ABYSSINIA",
       "image": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
-      "credit": "Emperor Haile Selassie I of Ethiopia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Emperor Haile Selassie I on TIME Magazine Cover (3 November 1930, photo by Bassano Ltd) • Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with dignified moral weight and diplomatic clarity",
       "beats": [
         {
@@ -1396,7 +1396,7 @@
       "title": "Czechoslovak President Edvard Beneš — Excluded at Munich (September 1938)",
       "eyebrow": "SUDETEN CRISIS CLUE • APPEASEMENT & MUNICH, 1938",
       "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
-      "credit": "President Edvard Beneš of Czechoslovakia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Pencil Portrait of President Edvard Beneš by Edward Knapczyk (2025) • Wikimedia Commons (CC BY 4.0)",
       "styleSuffix": "speaking with poignant diplomatic gravity and balanced historical debate",
       "beats": [
         {

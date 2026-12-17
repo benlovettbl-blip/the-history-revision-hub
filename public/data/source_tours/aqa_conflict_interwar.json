@@ -408,7 +408,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l1_source_c"
+        "aqa_conflict_interwar_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_src_c_wilson_overweighted_punch_1919.jpg"
@@ -693,7 +693,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l4_source_b"
+        "aqa_conflict_interwar_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_b_dyson_cannon_fodder_1919.jpg"
@@ -978,7 +978,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l7_source_d"
+        "aqa_conflict_interwar_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_src_d_disarmament_conference_1932.jpg"
@@ -1073,7 +1073,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_interwar_l8_source_b"
+        "aqa_conflict_interwar_l8_source_c"
       ],
       "matchImageSubstrings": [
         "l08_src_b_haile_selassie_geneva_1936.jpg"
@@ -1645,7 +1645,7 @@
       "eyebrow": "WIDER PEACE SETTLEMENT CLUE • 1919–23 TREATIES",
       "image": "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
       "audio": "/audio/source_tours/aqaci_l04_cameo.mp3",
-      "credit": "Marshal Ferdinand Foch • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Marcel Baschet, Pastel Portrait of Marshal Ferdinand Foch (1925) • Wikimedia Commons (Public Domain)",
       "durationSec": 38.7,
       "beats": [
         {
@@ -1735,7 +1735,7 @@
       "eyebrow": "1920s LEAGUE RECORD CLUE • COMMISSIONS & BORDER DISPUTES",
       "image": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
       "audio": "/audio/source_tours/aqaci_l06_cameo.mp3",
-      "credit": "Dame Rachel Crowdy • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Austin Osman Spare, Portrait of Dame Rachel Crowdy (c. 1918) • Imperial War Museum / Wikimedia Commons (Public Domain)",
       "durationSec": 34.9,
       "beats": [
         {
@@ -1825,7 +1825,7 @@
       "eyebrow": "COLLECTIVE SECURITY COLLAPSE CLUE • MANCHURIA & ABYSSINIA",
       "image": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
       "audio": "/audio/source_tours/aqaci_l08_cameo.mp3",
-      "credit": "Emperor Haile Selassie I of Ethiopia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Emperor Haile Selassie I on TIME Magazine Cover (3 November 1930, photo by Bassano Ltd) • Wikimedia Commons (Public Domain)",
       "durationSec": 39.8,
       "beats": [
         {
@@ -1960,7 +1960,7 @@
       "eyebrow": "SUDETEN CRISIS CLUE • APPEASEMENT & MUNICH, 1938",
       "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
       "audio": "/audio/source_tours/aqaci_l11_cameo.mp3",
-      "credit": "President Edvard Beneš of Czechoslovakia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "credit": "Pencil Portrait of President Edvard Beneš by Edward Knapczyk (2025) • Wikimedia Commons (CC BY 4.0)",
       "durationSec": 41.3,
       "beats": [
         {
