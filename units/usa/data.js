@@ -2997,13 +2997,14 @@ window.UNIT_DATA = {
               "question": "Examine the military jeep ('101AB-327-1'), official Army station wagon, and helmeted soldiers flanking the students in Source D. What does this armed escort imply about the scale of resistance to school integration in Little Rock in September 1957?",
               "model_answer": "Deploying helmeted 101st Airborne paratroopers, a military jeep, and an official Army station wagon simply to escort teenagers to class implies that local opposition was too violent for civilian police to contain. After Governor Orval Faubus and segregationist crowds defied Brown v. Board, President Eisenhower had to use federal troops to enforce the Supreme Court's ruling and protect the Little Rock Nine.",
               "teacher_notes": {
-                "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees.",
+                "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, September 1957). Military photographers documented the 101st Airborne Division deploying alongside a U.S. Army jeep and station wagon to protect the nine African American students integrating Central High School. Class Discussion: Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
                 "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
               },
-              "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees.",
+              "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, September 1957). Military photographers documented the 101st Airborne Division deploying alongside a U.S. Army jeep and station wagon to protect the nine African American students integrating Central High School. Class Discussion: Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
               "src": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
               "source": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-              "image_alt": "Soldiers of the 101st Airborne Division beside a military jeep and US Army station wagon escorting Little Rock Nine students to Central High School in September 1957"
+              "image_alt": "Soldiers of the 101st Airborne Division beside a military jeep and US Army station wagon escorting Little Rock Nine students to Central High School in September 1957",
+              "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
             }
           ],
           "isReversed": true,
@@ -3027,22 +3028,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_1_2_b",
               "letter": "E",
               "type": "photograph",
-              "title": "Source E: Armed Soldiers of the 101st Airborne Division Escorting the 'Little Rock Nine' into Central High School (25 September 1957)",
-              "date": "25 September 1957",
-              "caption": "Armed federal paratroopers of the 101st Airborne Division escorting the 'Little Rock Nine' into Central High School (25 September 1957) following President Eisenhower's federal intervention.",
-              "image": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-              "image_url": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-              "attribution": "Associated Press Wirephoto Archive, Washington D.C.",
+              "title": "Source E: President Dwight D. Eisenhower Delivering His Nationally Broadcast Address on Little Rock (24 September 1957)",
+              "date": "24 September 1957",
+              "caption": "President Dwight D. Eisenhower speaking from the White House on 24 September 1957 to explain Executive Order 10730—federalising the Arkansas National Guard and dispatching 1,000 paratroopers of the 101st Airborne Division to Little Rock (National Archives, Public Domain).",
+              "image": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+              "image_url": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+              "attribution": "Dwight D. Eisenhower Presidential Library / National Archives (NARA, Public Domain)",
               "question_badge": "Historical Context",
               "question": "Explain why President Eisenhower found it constitutionally necessary to deploy federal combat troops to Little Rock in Source E.",
               "model_answer": "Eisenhower acted because Arkansas Governor Orval Faubus had directly defied a federal court order by using the state National Guard to block Black students, creating a direct constitutional crisis. Deploying the 101st Airborne was necessary to uphold federal judicial authority against state nullification and to protect the lives of the students from mob violence.",
               "teacher_notes": {
-                "source_context": "Associated Press Wirephoto Archive, Washington D.C. Associated Press military press corps photographer for National and global news agencies with the objective: To document the historic reassertion of federal military authority over state defiance in the former Confederacy. **Hinge Question:** Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
+                "source_context": "Dwight D. Eisenhower Presidential Library / National Archives (24 September 1957). Addressing the nation on television and radio after issuing Executive Order 10730, Eisenhower explained that mob rule blocking court orders left him no constitutional choice but to deploy 101st Airborne paratroopers to enforce Brown v. Board at Central High School. Class Discussion: Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
                 "hinge_question": "Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?"
               },
-              "source_context": "Associated Press Wirephoto Archive, Washington D.C. Associated Press military press corps photographer for National and global news agencies with the objective: To document the historic reassertion of federal military authority over state defiance in the former Confederacy.",
-              "src": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-              "source": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg"
+              "source_context": "Dwight D. Eisenhower Presidential Library / National Archives (24 September 1957). Addressing the nation on television and radio after issuing Executive Order 10730, Eisenhower explained that mob rule blocking court orders left him no constitutional choice but to deploy 101st Airborne paratroopers to enforce Brown v. Board at Central High School. Class Discussion: Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
+              "src": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+              "source": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+              "image_alt": "Black-and-white photograph of President Dwight D. Eisenhower seated at his White House desk between two microphones holding his glasses during his 24 September 1957 broadcast on the Little Rock crisis.",
+              "hinge_question": "Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?"
             }
           ],
           "isReversed": false,
@@ -3858,34 +3861,37 @@ window.UNIT_DATA = {
           "question": "Examine the military jeep ('101AB-327-1'), official Army station wagon, and helmeted soldiers flanking the students in Source D. What does this armed escort imply about the scale of resistance to school integration in Little Rock in September 1957?",
           "model_answer": "Deploying helmeted 101st Airborne paratroopers, a military jeep, and an official Army station wagon simply to escort teenagers to class implies that local opposition was too violent for civilian police to contain. After Governor Orval Faubus and segregationist crowds defied Brown v. Board, President Eisenhower had to use federal troops to enforce the Supreme Court's ruling and protect the Little Rock Nine.",
           "teacher_notes": {
-            "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees. **Hinge Question:** Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
+            "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, September 1957). Military photographers documented the 101st Airborne Division deploying alongside a U.S. Army jeep and station wagon to protect the nine African American students integrating Central High School. Class Discussion: Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
             "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
           },
-          "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees.",
+          "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, September 1957). Military photographers documented the 101st Airborne Division deploying alongside a U.S. Army jeep and station wagon to protect the nine African American students integrating Central High School. Class Discussion: Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
           "src": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
           "source": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-          "image_alt": "Soldiers of the 101st Airborne Division beside a military jeep and US Army station wagon escorting Little Rock Nine students to Central High School in September 1957"
+          "image_alt": "Soldiers of the 101st Airborne Division beside a military jeep and US Army station wagon escorting Little Rock Nine students to Central High School in September 1957",
+          "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
         },
         {
           "id": "usa_lesson_1_2_b",
           "letter": "E",
           "type": "photograph",
-          "title": "Source E: Armed Soldiers of the 101st Airborne Division Escorting the 'Little Rock Nine' into Central High School (25 September 1957)",
-          "date": "25 September 1957",
-          "caption": "Armed federal paratroopers of the 101st Airborne Division escorting the 'Little Rock Nine' into Central High School (25 September 1957) following President Eisenhower's federal intervention.",
-          "image": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-          "image_url": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-          "attribution": "Associated Press Wirephoto Archive, Washington D.C.",
+          "title": "Source E: President Dwight D. Eisenhower Delivering His Nationally Broadcast Address on Little Rock (24 September 1957)",
+          "date": "24 September 1957",
+          "caption": "President Dwight D. Eisenhower speaking from the White House on 24 September 1957 to explain Executive Order 10730—federalising the Arkansas National Guard and dispatching 1,000 paratroopers of the 101st Airborne Division to Little Rock (National Archives, Public Domain).",
+          "image": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+          "image_url": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+          "attribution": "Dwight D. Eisenhower Presidential Library / National Archives (NARA, Public Domain)",
           "question_badge": "Historical Context",
           "question": "Explain why President Eisenhower found it constitutionally necessary to deploy federal combat troops to Little Rock in Source E.",
           "model_answer": "Eisenhower acted because Arkansas Governor Orval Faubus had directly defied a federal court order by using the state National Guard to block Black students, creating a direct constitutional crisis. Deploying the 101st Airborne was necessary to uphold federal judicial authority against state nullification and to protect the lives of the students from mob violence.",
           "teacher_notes": {
-            "source_context": "Associated Press Wirephoto Archive, Washington D.C. Associated Press military press corps photographer for National and global news agencies with the objective: To document the historic reassertion of federal military authority over state defiance in the former Confederacy. **Hinge Question:** Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
+            "source_context": "Dwight D. Eisenhower Presidential Library / National Archives (24 September 1957). Addressing the nation on television and radio after issuing Executive Order 10730, Eisenhower explained that mob rule blocking court orders left him no constitutional choice but to deploy 101st Airborne paratroopers to enforce Brown v. Board at Central High School. Class Discussion: Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
             "hinge_question": "Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?"
           },
-          "source_context": "Associated Press Wirephoto Archive, Washington D.C. Associated Press military press corps photographer for National and global news agencies with the objective: To document the historic reassertion of federal military authority over state defiance in the former Confederacy.",
-          "src": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg",
-          "source": "/units/usa/assets/sources/airborne-little-rock-patrol.jpg"
+          "source_context": "Dwight D. Eisenhower Presidential Library / National Archives (24 September 1957). Addressing the nation on television and radio after issuing Executive Order 10730, Eisenhower explained that mob rule blocking court orders left him no constitutional choice but to deploy 101st Airborne paratroopers to enforce Brown v. Board at Central High School. Class Discussion: Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?",
+          "src": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+          "source": "/images/usa/kt1/usa_l02_eisenhower_little_rock_broadcast_1957_nara.jpg",
+          "image_alt": "Black-and-white photograph of President Dwight D. Eisenhower seated at his White House desk between two microphones holding his glasses during his 24 September 1957 broadcast on the Little Rock crisis.",
+          "hinge_question": "Did Eisenhower intervene at Little Rock primarily out of moral support for civil rights, or to protect federal judicial supremacy?"
         }
       ],
       "video": [
@@ -4587,22 +4593,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_1_3_b",
               "letter": "A",
               "type": "official_record",
-              "title": "Source A: Montgomery Police Department Arrest Docket Sheet for Rosa Parks (1 December 1955)",
+              "title": "Source A: Montgomery Police Department Arrest Report for Rosa Parks (1 December 1955)",
               "date": "1 December 1955",
-              "caption": "Official arrest docket sheet from the Montgomery Police Department recording the arrest of Rosa Parks (1 December 1955) for refusing to surrender her seat on a municipal bus to a white passenger.",
-              "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-              "image_url": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-              "attribution": "Montgomery Municipal Court Archives, Alabama Department of Archives and History",
+              "caption": "Official Montgomery Police Department report (Warrant #14254, 1 December 1955) filed by Officers F. B. Day and D. W. Mixon after driver J. F. Blake reported Rosa Parks for refusing to vacate her bus seat in violation of Chapter 6, Section 11 of the Montgomery City Code (NARA RG 21).",
+              "image": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+              "image_url": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+              "attribution": "City of Montgomery Police Department Report, RG 21, National Archives (Public Domain)",
               "question_badge": "Author's Purpose",
               "question": "What was the purpose of the municipal authorities in arresting Rosa Parks under city segregation ordinances in Source A?",
               "model_answer": "The purpose was to enforce strict racial subordination and deter Black riders from defying bus drivers, who possessed police authority under municipal code to assign seating. By arresting Parks, the authorities intended to reassert total compliance with racial etiquette on public transport.",
               "teacher_notes": {
-                "source_context": "Montgomery Municipal Court Archives, Alabama Department of Archives and History. Officers F.B. Day and D.W. Mixon of the Montgomery Police Department for Montgomery Municipal Court magistrate and city prosecutor with the objective: To charge an African American passenger with violating Section 11, Chapter 6 of the Montgomery City Code governing racial seating.. **Hinge Question:** Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
+                "source_context": "City of Montgomery Police Department Report (1 December 1955, Browder v. Gayle Case File, RG 21, U.S. National Archives). Signed by patrol officers F. B. Day and D. W. Mixon at 7:00 pm under Warrant #14254, this official police docket records Rosa Parks’s arrest in front of the Empire Theatre for violating Chapter 6, Section 11 of the Montgomery City Code. Class Discussion: Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
                 "hinge_question": "Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?"
               },
-              "source_context": "Montgomery Municipal Court Archives, Alabama Department of Archives and History. Officers F.B. Day and D.W. Mixon of the Montgomery Police Department for Montgomery Municipal Court magistrate and city prosecutor with the objective: To charge an African American passenger with violating Section 11, Chapter 6 of the Montgomery City Code governing racial seating..",
-              "src": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-              "source": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg"
+              "source_context": "City of Montgomery Police Department Report (1 December 1955, Browder v. Gayle Case File, RG 21, U.S. National Archives). Signed by patrol officers F. B. Day and D. W. Mixon at 7:00 pm under Warrant #14254, this official police docket records Rosa Parks’s arrest in front of the Empire Theatre for violating Chapter 6, Section 11 of the Montgomery City Code. Class Discussion: Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
+              "src": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+              "source": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+              "image_alt": "Typed 1 December 1955 Montgomery Police Department complaint form recording complainant J. F. Blake and officers F. B. Day and D. W. Mixon arresting Rosa Parks under Warrant #14254.",
+              "hinge_question": "Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?"
             }
           ],
           "isReversed": false,
@@ -4629,23 +4637,19 @@ window.UNIT_DATA = {
               "type": "protest_flyer",
               "title": "Source B: Mimeographed Boycott Leaflet Authored by Jo Ann Robinson and the Women's Political Council (2 December 1955)",
               "date": "2 December 1955",
-              "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
-              "image_url": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
               "attribution": "Women's Political Council (WPC) Mimeographed Flyer, Montgomery, Alabama (2 December 1955)",
               "question_badge": "Reliability & Provenance",
               "question": "How does Source B demonstrate the grassroots organizational planning that preceded Martin Luther King’s leadership in Montgomery?",
               "model_answer": "Source B proves that the boycott was planned and mobilised by grassroots Black women before King was elected leader of the MIA. Robinson and the Women's Political Council mimeographed 35,000 leaflets within hours of Parks's arrest, showing that a sophisticated activist network was already prepared for coordinated mass action.",
               "teacher_notes": {
-                "source_context": "Women's Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women's Political Council for The 45,000 Black citizens and transit riders of Montgomery with the objective: To call for an immediate, total one-day economic boycott of city buses on the Monday of Rosa Parks's trial.. **Hinge Question:** To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women's Political Council?",
-                "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women's Political Council?"
+                "source_context": "Women’s Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women’s Political Council, drafted and mimeographed 35,000 leaflets calling on the 45,000 Black citizens and transit riders of Montgomery to launch an immediate economic bus boycott on Monday, 5 December 1955. Class Discussion: To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?",
+                "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?"
               },
-              "source_context": "Women's Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women's Political Council for The 45,000 Black citizens and transit riders of Montgomery with the objective: To call for an immediate, total one-day economic boycott of city buses on the Monday of Rosa Parks's trial..",
-              "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
-              "source": "/units/usa/assets/sources/portraits/jo_ann_robinson.jpg",
-              "caption": "Original printed leaflet distributed in Montgomery, Alabama by the Montgomery Improvement Association (1956, Schomburg Centre / NYPL), exemplifying the grassroots duplicating and church distribution networks initiated on the night of 1–2 December 1955 by Jo Ann Robinson and the Women’s Political Council.",
+              "source_context": "Women’s Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women’s Political Council, drafted and mimeographed 35,000 leaflets calling on the 45,000 Black citizens and transit riders of Montgomery to launch an immediate economic bus boycott on Monday, 5 December 1955. Class Discussion: To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?",
               "text": "Another woman has been arrested and thrown into jail because she refused to get up out of her seat on the bus for a white person to sit down. It is the second time since the Claudette Colvin case that a Negro woman has been arrested for the same thing. This has to be stopped. Negroes have rights too, for if Negroes did not ride the buses, they could not operate. Three-fourths of the riders are Negroes, yet we are arrested, or have to stand over empty seats. If we do not do something to stop these arrests, they will continue. The next time it may be you, or your daughter, or mother. We are, therefore, asking every Negro to stay off the buses Monday in protest of the arrest and trial. Don't ride the buses to work, to town, to school, or anywhere on Monday.",
               "studio_audio": "/audio/sources/usa/lesson_1_3_sB.mp3",
-              "studio_voice_label": "Mimeographed Boycott Leaflet Aut…"
+              "studio_voice_label": "Mimeographed Boycott Leaflet Aut…",
+              "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?"
             }
           ],
           "isReversed": true,
@@ -4676,7 +4680,7 @@ window.UNIT_DATA = {
               "question": "In Source C, why does Martin Luther King Jr. appeal to 'citizenship' and 'democracy' alongside vivid phrases like 'the iron feet of oppression' and 'the abyss of humiliation' when addressing boycott supporters?",
               "model_answer": "By grounding the boycott in 'citizenship' and 'democracy', King presented the protest as a patriotic constitutional right rather than unlawful disruption. Combining those ideals with emotional imagery of 'oppression' and 'humiliation' rallied the Holt Street Baptist Church crowd to sustain a disciplined, united refusal to ride segregated buses.",
               "teacher_notes": {
-                "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement..",
+                "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement.. **Hinge Question:** Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?",
                 "hinge_question": "Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?"
               },
               "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement..",
@@ -4750,15 +4754,20 @@ window.UNIT_DATA = {
               "question": "Explain the significance of the federal judicial decision in Source E in bringing about the final victory of the boycott.",
               "model_answer": "Source E is historically decisive because economic pressure alone could not legally desegregate the buses; municipal authorities and white taxi operators continued to arrest carpool drivers and firebomb Black churches. The federal court's ruling, affirmed by the Supreme Court in December 1956, struck down Alabama's bus segregation laws under the Fourteenth Amendment, delivering a binding legal mandate.",
               "teacher_notes": {
-                "source_context": "United States District Court for the Middle District of Alabama, 142 F. Supp. 707. Federal Judges Richard Rives and Frank Johnson Jr. for The City of Montgomery, the State of Alabama, and the federal judiciary with the objective: To apply the constitutional precedent of Brown v. Board to municipal public transportation systems.. **Hinge Question:** Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
+                "source_context": "United States District Court for the Middle District of Alabama, Browder v. Gayle (142 F. Supp. 707, 5 June 1956), paired with the MIA’s December 1956 desegregation victory handbill (Schomburg Center, NYPL) distributing the court’s exact words to bus riders. Class Discussion: Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
                 "hinge_question": "Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?"
               },
-              "source_context": "United States District Court for the Middle District of Alabama, 142 F. Supp. 707. Federal Judges Richard Rives and Frank Johnson Jr. for The City of Montgomery, the State of Alabama, and the federal judiciary with the objective: To apply the constitutional precedent of Brown v. Board to municipal public transportation systems..",
-              "source": "/units/usa/assets/sources/rosa-parks-bus-1956.jpg",
-              "caption": "Rosa Parks seated near the front of a Montgomery city bus on 21 December 1956, the morning the Supreme Court mandate in Browder v. Gayle took effect, ending 381 days of boycott.",
+              "source_context": "United States District Court for the Middle District of Alabama, Browder v. Gayle (142 F. Supp. 707, 5 June 1956), paired with the MIA’s December 1956 desegregation victory handbill (Schomburg Center, NYPL) distributing the court’s exact words to bus riders. Class Discussion: Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
+              "source": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+              "caption": "Original December 1956 MIA boycott-victory handbill (\"Negroes Can Now Sit Anywhere on Buses!\") quoting exact excerpts from the federal Browder v. Gayle ruling alongside Dr King’s appeal for calm, paired with the June 1956 Federal District Court judgment (Schomburg Center, NYPL, Public Domain).",
               "text": "We hold that the statutes and ordinances requiring segregation of the white and colored races on the motor buses of a common carrier of passengers in the City of Montgomery and the State of Alabama violate the due process and equal protection clauses of the Fourteenth Amendment to the Constitution of the United States. In the light of Brown v. Board of Education, the separate but equal doctrine can no longer be safely followed as a correct statement of the law. There is no rational basis for the segregation of races in public transportation.",
               "studio_audio": "/audio/sources/usa/lesson_1_3_sE.mp3",
-              "studio_voice_label": "From the Federal District Court…"
+              "studio_voice_label": "From the Federal District Court…",
+              "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+              "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+              "image_url": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+              "image_alt": "Original December 1956 brown card handbill titled \"Negroes Can Now Sit Anywhere on Buses!\" quoting the Browder v. Gayle ruling and concluding \"Be calm, be quiet, be friendly, be prayerful—but be FREE!\"",
+              "hinge_question": "Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?"
             }
           ],
           "isReversed": false,
@@ -6074,22 +6083,24 @@ window.UNIT_DATA = {
           "id": "usa_lesson_1_3_b",
           "letter": "A",
           "type": "official_record",
-          "title": "Source A: Montgomery Police Department Arrest Docket Sheet for Rosa Parks (1 December 1955)",
+          "title": "Source A: Montgomery Police Department Arrest Report for Rosa Parks (1 December 1955)",
           "date": "1 December 1955",
-          "caption": "Official arrest docket sheet from the Montgomery Police Department recording the arrest of Rosa Parks (1 December 1955) for refusing to surrender her seat on a municipal bus to a white passenger.",
-          "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-          "image_url": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-          "attribution": "Montgomery Municipal Court Archives, Alabama Department of Archives and History",
+          "caption": "Official Montgomery Police Department report (Warrant #14254, 1 December 1955) filed by Officers F. B. Day and D. W. Mixon after driver J. F. Blake reported Rosa Parks for refusing to vacate her bus seat in violation of Chapter 6, Section 11 of the Montgomery City Code (NARA RG 21).",
+          "image": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+          "image_url": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+          "attribution": "City of Montgomery Police Department Report, RG 21, National Archives (Public Domain)",
           "question_badge": "Author's Purpose",
           "question": "What was the purpose of the municipal authorities in arresting Rosa Parks under city segregation ordinances in Source A?",
           "model_answer": "The purpose was to enforce strict racial subordination and deter Black riders from defying bus drivers, who possessed police authority under municipal code to assign seating. By arresting Parks, the authorities intended to reassert total compliance with racial etiquette on public transport.",
           "teacher_notes": {
-            "source_context": "Montgomery Municipal Court Archives, Alabama Department of Archives and History. Officers F.B. Day and D.W. Mixon of the Montgomery Police Department for Montgomery Municipal Court magistrate and city prosecutor with the objective: To charge an African American passenger with violating Section 11, Chapter 6 of the Montgomery City Code governing racial seating.. **Hinge Question:** Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
+            "source_context": "City of Montgomery Police Department Report (1 December 1955, Browder v. Gayle Case File, RG 21, U.S. National Archives). Signed by patrol officers F. B. Day and D. W. Mixon at 7:00 pm under Warrant #14254, this official police docket records Rosa Parks’s arrest in front of the Empire Theatre for violating Chapter 6, Section 11 of the Montgomery City Code. Class Discussion: Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
             "hinge_question": "Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?"
           },
-          "source_context": "Montgomery Municipal Court Archives, Alabama Department of Archives and History. Officers F.B. Day and D.W. Mixon of the Montgomery Police Department for Montgomery Municipal Court magistrate and city prosecutor with the objective: To charge an African American passenger with violating Section 11, Chapter 6 of the Montgomery City Code governing racial seating..",
-          "src": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-          "source": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg"
+          "source_context": "City of Montgomery Police Department Report (1 December 1955, Browder v. Gayle Case File, RG 21, U.S. National Archives). Signed by patrol officers F. B. Day and D. W. Mixon at 7:00 pm under Warrant #14254, this official police docket records Rosa Parks’s arrest in front of the Empire Theatre for violating Chapter 6, Section 11 of the Montgomery City Code. Class Discussion: Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?",
+          "src": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+          "source": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+          "image_alt": "Typed 1 December 1955 Montgomery Police Department complaint form recording complainant J. F. Blake and officers F. B. Day and D. W. Mixon arresting Rosa Parks under Warrant #14254.",
+          "hinge_question": "Why did the NAACP choose Rosa Parks rather than earlier arrested women, such as Claudette Colvin, as the basis for their test case?"
         },
         {
           "id": "usa_lesson_1_3_c",
@@ -6097,23 +6108,19 @@ window.UNIT_DATA = {
           "type": "protest_flyer",
           "title": "Source B: Mimeographed Boycott Leaflet Authored by Jo Ann Robinson and the Women's Political Council (2 December 1955)",
           "date": "2 December 1955",
-          "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
-          "image_url": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
           "attribution": "Women's Political Council (WPC) Mimeographed Flyer, Montgomery, Alabama (2 December 1955)",
           "question_badge": "Reliability & Provenance",
           "question": "How does Source B demonstrate the grassroots organizational planning that preceded Martin Luther King’s leadership in Montgomery?",
           "model_answer": "Source B proves that the boycott was planned and mobilised by grassroots Black women before King was elected leader of the MIA. Robinson and the Women's Political Council mimeographed 35,000 leaflets within hours of Parks's arrest, showing that a sophisticated activist network was already prepared for coordinated mass action.",
           "teacher_notes": {
-            "source_context": "Women's Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women's Political Council for The 45,000 Black citizens and transit riders of Montgomery with the objective: To call for an immediate, total one-day economic boycott of city buses on the Monday of Rosa Parks's trial.. **Hinge Question:** To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women's Political Council?",
-            "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women's Political Council?"
+            "source_context": "Women’s Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women’s Political Council, drafted and mimeographed 35,000 leaflets calling on the 45,000 Black citizens and transit riders of Montgomery to launch an immediate economic bus boycott on Monday, 5 December 1955. Class Discussion: To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?",
+            "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?"
           },
-          "source_context": "Women's Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women's Political Council for The 45,000 Black citizens and transit riders of Montgomery with the objective: To call for an immediate, total one-day economic boycott of city buses on the Monday of Rosa Parks's trial..",
-          "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
-          "source": "/units/usa/assets/sources/portraits/jo_ann_robinson.jpg",
-          "caption": "Original printed leaflet distributed in Montgomery, Alabama by the Montgomery Improvement Association (1956, Schomburg Centre / NYPL), exemplifying the grassroots duplicating and church distribution networks initiated on the night of 1–2 December 1955 by Jo Ann Robinson and the Women’s Political Council.",
+          "source_context": "Women’s Political Council Papers, Alabama State University Special Collections. Jo Ann Robinson, English professor and president of the Women’s Political Council, drafted and mimeographed 35,000 leaflets calling on the 45,000 Black citizens and transit riders of Montgomery to launch an immediate economic bus boycott on Monday, 5 December 1955. Class Discussion: To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?",
           "text": "Another woman has been arrested and thrown into jail because she refused to get up out of her seat on the bus for a white person to sit down. It is the second time since the Claudette Colvin case that a Negro woman has been arrested for the same thing. This has to be stopped. Negroes have rights too, for if Negroes did not ride the buses, they could not operate. Three-fourths of the riders are Negroes, yet we are arrested, or have to stand over empty seats. If we do not do something to stop these arrests, they will continue. The next time it may be you, or your daughter, or mother. We are, therefore, asking every Negro to stay off the buses Monday in protest of the arrest and trial. Don't ride the buses to work, to town, to school, or anywhere on Monday.",
           "studio_audio": "/audio/sources/usa/lesson_1_3_sB.mp3",
-          "studio_voice_label": "Mimeographed Boycott Leaflet Aut…"
+          "studio_voice_label": "Mimeographed Boycott Leaflet Aut…",
+          "hinge_question": "To what extent has popular historical memory overemphasized King while obscuring the foundational role of the Women’s Political Council?"
         },
         {
           "id": "usa_lesson_1_3_a",
@@ -6164,15 +6171,20 @@ window.UNIT_DATA = {
           "question": "Explain the significance of the federal judicial decision in Source E in bringing about the final victory of the boycott.",
           "model_answer": "Source E is historically decisive because economic pressure alone could not legally desegregate the buses; municipal authorities and white taxi operators continued to arrest carpool drivers and firebomb Black churches. The federal court's ruling, affirmed by the Supreme Court in December 1956, struck down Alabama's bus segregation laws under the Fourteenth Amendment, delivering a binding legal mandate.",
           "teacher_notes": {
-            "source_context": "United States District Court for the Middle District of Alabama, 142 F. Supp. 707. Federal Judges Richard Rives and Frank Johnson Jr. for The City of Montgomery, the State of Alabama, and the federal judiciary with the objective: To apply the constitutional precedent of Brown v. Board to municipal public transportation systems.. **Hinge Question:** Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
+            "source_context": "United States District Court for the Middle District of Alabama, Browder v. Gayle (142 F. Supp. 707, 5 June 1956), paired with the MIA’s December 1956 desegregation victory handbill (Schomburg Center, NYPL) distributing the court’s exact words to bus riders. Class Discussion: Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
             "hinge_question": "Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?"
           },
-          "source_context": "United States District Court for the Middle District of Alabama, 142 F. Supp. 707. Federal Judges Richard Rives and Frank Johnson Jr. for The City of Montgomery, the State of Alabama, and the federal judiciary with the objective: To apply the constitutional precedent of Brown v. Board to municipal public transportation systems..",
-          "source": "/units/usa/assets/sources/rosa-parks-bus-1956.jpg",
-          "caption": "Federal District Court opinion in Browder v. Gayle (5 June 1956), striking down Alabama state and Montgomery city bus segregation laws under the Fourteenth Amendment and ending the 381-day boycott once upheld by the US Supreme Court.",
+          "source_context": "United States District Court for the Middle District of Alabama, Browder v. Gayle (142 F. Supp. 707, 5 June 1956), paired with the MIA’s December 1956 desegregation victory handbill (Schomburg Center, NYPL) distributing the court’s exact words to bus riders. Class Discussion: Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?",
+          "source": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+          "caption": "Original December 1956 MIA boycott-victory handbill (\"Negroes Can Now Sit Anywhere on Buses!\") quoting exact excerpts from the federal Browder v. Gayle ruling alongside Dr King’s appeal for calm, paired with the June 1956 Federal District Court judgment (Schomburg Center, NYPL, Public Domain).",
           "text": "We hold that the statutes and ordinances requiring segregation of the white and colored races on the motor buses of a common carrier of passengers in the City of Montgomery and the State of Alabama violate the due process and equal protection clauses of the Fourteenth Amendment to the Constitution of the United States. In the light of Brown v. Board of Education, the separate but equal doctrine can no longer be safely followed as a correct statement of the law. There is no rational basis for the segregation of races in public transportation.",
           "studio_audio": "/audio/sources/usa/lesson_1_3_sE.mp3",
-          "studio_voice_label": "From the Federal District Court…"
+          "studio_voice_label": "From the Federal District Court…",
+          "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+          "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+          "image_url": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+          "image_alt": "Original December 1956 brown card handbill titled \"Negroes Can Now Sit Anywhere on Buses!\" quoting the Browder v. Gayle ruling and concluding \"Be calm, be quiet, be friendly, be prayerful—but be FREE!\"",
+          "hinge_question": "Could the Montgomery Bus Boycott have succeeded through economic pressure alone without the federal court victory in Browder v. Gayle?"
         }
       ],
       "video": [
@@ -6870,23 +6882,24 @@ window.UNIT_DATA = {
             {
               "id": "usa_lesson_1_4_b",
               "letter": "A",
-              "type": "pamphlet",
+              "type": "photograph",
               "title": "Source A: Archival Photograph of Segregationist Protesters Rallying at the Arkansas State Capitol in Little Rock (1959)",
-              "date": "August 1955",
-              "caption": "Segregationist demonstrators holding American flags and placards declaring 'Race Mixing is Communism' and 'Stop the Race Mixing March of the Antichrist' on the steps of the Arkansas State Capitol in Little Rock (1959).",
+              "date": "20 August 1959",
+              "caption": "Segregationist demonstrators holding American flags and placards declaring \"Race Mixing is Communism\" and \"Stop the Race Mixing March of the Antichrist\" on the steps of the Arkansas State Capitol in Little Rock (20 August 1959, Library of Congress).",
               "image": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
               "image_url": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
-              "attribution": "Special Collections, Mitchell Memorial Library, Mississippi State University",
+              "attribution": "John T. Bledsoe photograph, Library of Congress (LC-U9-2908-15, Public Domain)",
               "question_badge": "Source Inference",
               "question": "What can you infer from the placards and slogans in Source A about how southern segregationists attempted to resist integration during the Cold War?",
               "model_answer": "Source A reveals that segregationists framed their opposition to racial integration not merely as local custom, but as an existential Cold War struggle against global communism and a religious defence against 'the Antichrist'. By branding integration as 'communism' and brandishing American flags, protesters sought to portray civil rights activists as unpatriotic subversives.",
               "teacher_notes": {
-                "source_context": "Special Collections, Mitchell Memorial Library, Mississippi State University. Robert 'Tut' Patterson and executive leadership of the Mississippi Citizens' Councils for White business owners, civic leaders, bankers, and middle-class southern professionals with the objective: To coordinate ruthless economic sanctions against any Black citizen advocating civil rights or school integration.. **Hinge Question:** Why was economic coercion through the Citizens' Councils often more destructive to civil rights activists than physical Klan intimidation?",
-                "hinge_question": "Why was economic coercion through the Citizens' Councils often more destructive to civil rights activists than physical Klan intimidation?"
+                "source_context": "John T. Bledsoe photograph for U.S. News & World Report, Library of Congress Prints and Photographs Division (LC-U9-2908-15, 20 August 1959). Captured outside the Arkansas State Capitol in Little Rock where segregationists rallied behind Governor Orval Faubus, the placards show how White Citizens’ Councils and Massive Resistance campaigners linked desegregation to Cold War anti-communism and religious fear. Class Discussion: Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?",
+                "hinge_question": "Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?"
               },
-              "source_context": "Special Collections, Mitchell Memorial Library, Mississippi State University. Robert 'Tut' Patterson and executive leadership of the Mississippi Citizens' Councils for White business owners, civic leaders, bankers, and middle-class southern professionals with the objective: To coordinate ruthless economic sanctions against any Black citizen advocating civil rights or school integration..",
+              "source_context": "John T. Bledsoe photograph for U.S. News & World Report, Library of Congress Prints and Photographs Division (LC-U9-2908-15, 20 August 1959). Captured outside the Arkansas State Capitol in Little Rock where segregationists rallied behind Governor Orval Faubus, the placards show how White Citizens’ Councils and Massive Resistance campaigners linked desegregation to Cold War anti-communism and religious fear. Class Discussion: Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?",
               "src": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
-              "source": "/units/usa/assets/sources/little-rock-protest-1957.jpg"
+              "source": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
+              "hinge_question": "Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?"
             }
           ],
           "image": "/images/usa/kt1/usa_l04_b0_senator_richard_russell_1952.jpg",
@@ -7056,22 +7069,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_1_4_e",
               "letter": "E",
               "type": "cartographic_map",
-              "title": "Source E: Map Documenting African American Voter Registration Percentages by County Across the Deep South (1958)",
-              "date": "1958",
-              "caption": "Research map published by the Southern Regional Council (1958) documenting county-by-county African American voter registration percentages across the Deep South, highlighting widespread disenfranchisement.",
-              "image": "/images/usa_civil_rights_deep_south_map.jpg",
-              "image_url": "/images/usa_civil_rights_deep_south_map.jpg",
-              "attribution": "Southern Regional Council Research Series, Atlanta, Georgia",
+              "title": "Source E: GIS Map of African American Voter Registration Across the 11 Former Confederate States (1956–58 SRC Data)",
+              "date": "1956–1958",
+              "caption": "Deterministic d3-geo historical choropleth built from 1956–58 Southern Regional Council and 1959 U.S. Commission on Civil Rights surveys showing Black voter registration stalled at ~25% region-wide (~4–5% in Mississippi; ~10–14% in Alabama) despite ~60% white registration.",
+              "image": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+              "image_url": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+              "attribution": "Southern Regional Council (1956–58) & 1959 U.S. Commission on Civil Rights Data; GIS Cartography by HistoryStep",
               "question_badge": "Cross-Referencing",
               "question": "How does the cartographic evidence in Source E corroborate the claims of institutional disenfranchisement made in Source B and Source C?",
-              "model_answer": "Source E provides conclusive quantitative corroboration by showing that in heavily Black counties across Mississippi, Alabama, and Louisiana, Black voter registration remained below 5%—and in several counties was literally zero. This proves that white resistance through legal trickery, economic reprisal, and violence completely neutralised constitutional voting rights.",
+              "model_answer": "Source E provides quantitative corroboration by showing that across the 11 former Confederate states, Black voter registration stalled at roughly 25% (around 1.24–1.27 million of ~5 million eligible Black adults) compared with ~60% for white citizens. In Deep South states like Mississippi (~20,000, or 4–5%, with zero Black voters registered in several Black-majority Delta counties) and Alabama (~53,366, or 10–14%), literacy tests, poll taxes, purges, and intimidation effectively nullified the Fifteenth Amendment.",
               "teacher_notes": {
-                "source_context": "Southern Regional Council Research Series, Atlanta, Georgia. Demographic researchers of the Southern Regional Council for Federal civil rights attorneys, journalists, and philanthropic foundations with the objective: To systematically measure the catastrophic statistical reality of Black disenfranchisement across the southern Black Belt.. **Hinge Question:** How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth Amendment?",
-                "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth Amendment?"
+                "source_context": "Southern Regional Council (Margaret Price, 1957/1959) and 1959 U.S. Commission on Civil Rights Report surveys. Measuring Black voting-age registration across all 11 former Confederate states, the surveys proved the Civil Rights Act of 1957 failed to halt Citizens’ Council purges, Virginia \"blank-paper\" tests, or near-total rural exclusion in the Mississippi Delta and Alabama Black Belt. Class Discussion: How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?",
+                "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?"
               },
-              "source_context": "Southern Regional Council Research Series, Atlanta, Georgia. Demographic researchers of the Southern Regional Council for Federal civil rights attorneys, journalists, and philanthropic foundations with the objective: To systematically measure the catastrophic statistical reality of Black disenfranchisement across the southern Black Belt..",
-              "src": "/images/usa_civil_rights_deep_south_map.jpg",
-              "source": "/images/usa_civil_rights_deep_south_map.jpg"
+              "source_context": "Southern Regional Council (Margaret Price, 1957/1959) and 1959 U.S. Commission on Civil Rights Report surveys. Measuring Black voting-age registration across all 11 former Confederate states, the surveys proved the Civil Rights Act of 1957 failed to halt Citizens’ Council purges, Virginia \"blank-paper\" tests, or near-total rural exclusion in the Mississippi Delta and Alabama Black Belt. Class Discussion: How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?",
+              "src": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+              "source": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+              "image_alt": "Deterministic d3-geo choropleth map of the 11 former Confederate states plotting 1956–58 Southern Regional Council Black voter registration totals and percentages: MS ~20,000 (4–5%), AL ~53,366 (10–14%), SC ~99,890 (15–20%), GA ~163,389 (15–20%), LA ~161,410 (~31%), VA ~82,603, TN ~90,000, AR ~69,677, NC ~135,000, FL ~148,703, and TX ~214,000.",
+              "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?"
             }
           ],
           "isReversed": false,
@@ -8422,23 +8437,24 @@ window.UNIT_DATA = {
         {
           "id": "usa_lesson_1_4_b",
           "letter": "A",
-          "type": "pamphlet",
+          "type": "photograph",
           "title": "Source A: Archival Photograph of Segregationist Protesters Rallying at the Arkansas State Capitol in Little Rock (1959)",
-          "date": "August 1955",
-          "caption": "Segregationist demonstrators holding American flags and placards declaring 'Race Mixing is Communism' and 'Stop the Race Mixing March of the Antichrist' on the steps of the Arkansas State Capitol in Little Rock (1959).",
+          "date": "20 August 1959",
+          "caption": "Segregationist demonstrators holding American flags and placards declaring \"Race Mixing is Communism\" and \"Stop the Race Mixing March of the Antichrist\" on the steps of the Arkansas State Capitol in Little Rock (20 August 1959, Library of Congress).",
           "image": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
           "image_url": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
-          "attribution": "Special Collections, Mitchell Memorial Library, Mississippi State University",
+          "attribution": "John T. Bledsoe photograph, Library of Congress (LC-U9-2908-15, Public Domain)",
           "question_badge": "Source Inference",
           "question": "What can you infer from the placards and slogans in Source A about how southern segregationists attempted to resist integration during the Cold War?",
           "model_answer": "Source A reveals that segregationists framed their opposition to racial integration not merely as local custom, but as an existential Cold War struggle against global communism and a religious defence against 'the Antichrist'. By branding integration as 'communism' and brandishing American flags, protesters sought to portray civil rights activists as unpatriotic subversives.",
           "teacher_notes": {
-            "source_context": "Special Collections, Mitchell Memorial Library, Mississippi State University. Robert 'Tut' Patterson and executive leadership of the Mississippi Citizens' Councils for White business owners, civic leaders, bankers, and middle-class southern professionals with the objective: To coordinate ruthless economic sanctions against any Black citizen advocating civil rights or school integration.. **Hinge Question:** Why was economic coercion through the Citizens' Councils often more destructive to civil rights activists than physical Klan intimidation?",
-            "hinge_question": "Why was economic coercion through the Citizens' Councils often more destructive to civil rights activists than physical Klan intimidation?"
+            "source_context": "John T. Bledsoe photograph for U.S. News & World Report, Library of Congress Prints and Photographs Division (LC-U9-2908-15, 20 August 1959). Captured outside the Arkansas State Capitol in Little Rock where segregationists rallied behind Governor Orval Faubus, the placards show how White Citizens’ Councils and Massive Resistance campaigners linked desegregation to Cold War anti-communism and religious fear. Class Discussion: Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?",
+            "hinge_question": "Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?"
           },
-          "source_context": "Special Collections, Mitchell Memorial Library, Mississippi State University. Robert 'Tut' Patterson and executive leadership of the Mississippi Citizens' Councils for White business owners, civic leaders, bankers, and middle-class southern professionals with the objective: To coordinate ruthless economic sanctions against any Black citizen advocating civil rights or school integration..",
+          "source_context": "John T. Bledsoe photograph for U.S. News & World Report, Library of Congress Prints and Photographs Division (LC-U9-2908-15, 20 August 1959). Captured outside the Arkansas State Capitol in Little Rock where segregationists rallied behind Governor Orval Faubus, the placards show how White Citizens’ Councils and Massive Resistance campaigners linked desegregation to Cold War anti-communism and religious fear. Class Discussion: Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?",
           "src": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
-          "source": "/units/usa/assets/sources/little-rock-protest-1957.jpg"
+          "source": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
+          "hinge_question": "Why did linking civil rights integration to communism and religious conspiracy resonate with white southern voters during the late 1950s?"
         },
         {
           "id": "usa_lesson_1_4_a",
@@ -8509,22 +8525,24 @@ window.UNIT_DATA = {
           "id": "usa_lesson_1_4_e",
           "letter": "E",
           "type": "cartographic_map",
-          "title": "Source E: Map Documenting African American Voter Registration Percentages by County Across the Deep South (1958)",
-          "date": "1958",
-          "caption": "Research map published by the Southern Regional Council (1958) documenting county-by-county African American voter registration percentages across the Deep South, highlighting widespread disenfranchisement.",
-          "image": "/images/usa_civil_rights_deep_south_map.jpg",
-          "image_url": "/images/usa_civil_rights_deep_south_map.jpg",
-          "attribution": "Southern Regional Council Research Series, Atlanta, Georgia",
+          "title": "Source E: GIS Map of African American Voter Registration Across the 11 Former Confederate States (1956–58 SRC Data)",
+          "date": "1956–1958",
+          "caption": "Deterministic d3-geo historical choropleth built from 1956–58 Southern Regional Council and 1959 U.S. Commission on Civil Rights surveys showing Black voter registration stalled at ~25% region-wide (~4–5% in Mississippi; ~10–14% in Alabama) despite ~60% white registration.",
+          "image": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+          "image_url": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+          "attribution": "Southern Regional Council (1956–58) & 1959 U.S. Commission on Civil Rights Data; GIS Cartography by HistoryStep",
           "question_badge": "Cross-Referencing",
           "question": "How does the cartographic evidence in Source E corroborate the claims of institutional disenfranchisement made in Source B and Source C?",
-          "model_answer": "Source E provides conclusive quantitative corroboration by showing that in heavily Black counties across Mississippi, Alabama, and Louisiana, Black voter registration remained below 5%—and in several counties was literally zero. This proves that white resistance through legal trickery, economic reprisal, and violence completely neutralised constitutional voting rights.",
+          "model_answer": "Source E provides quantitative corroboration by showing that across the 11 former Confederate states, Black voter registration stalled at roughly 25% (around 1.24–1.27 million of ~5 million eligible Black adults) compared with ~60% for white citizens. In Deep South states like Mississippi (~20,000, or 4–5%, with zero Black voters registered in several Black-majority Delta counties) and Alabama (~53,366, or 10–14%), literacy tests, poll taxes, purges, and intimidation effectively nullified the Fifteenth Amendment.",
           "teacher_notes": {
-            "source_context": "Southern Regional Council Research Series, Atlanta, Georgia. Demographic researchers of the Southern Regional Council for Federal civil rights attorneys, journalists, and philanthropic foundations with the objective: To systematically measure the catastrophic statistical reality of Black disenfranchisement across the southern Black Belt.. **Hinge Question:** How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth Amendment?",
-            "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth Amendment?"
+            "source_context": "Southern Regional Council (Margaret Price, 1957/1959) and 1959 U.S. Commission on Civil Rights Report surveys. Measuring Black voting-age registration across all 11 former Confederate states, the surveys proved the Civil Rights Act of 1957 failed to halt Citizens’ Council purges, Virginia \"blank-paper\" tests, or near-total rural exclusion in the Mississippi Delta and Alabama Black Belt. Class Discussion: How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?",
+            "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?"
           },
-          "source_context": "Southern Regional Council Research Series, Atlanta, Georgia. Demographic researchers of the Southern Regional Council for Federal civil rights attorneys, journalists, and philanthropic foundations with the objective: To systematically measure the catastrophic statistical reality of Black disenfranchisement across the southern Black Belt..",
-          "src": "/images/usa_civil_rights_deep_south_map.jpg",
-          "source": "/images/usa_civil_rights_deep_south_map.jpg"
+          "source_context": "Southern Regional Council (Margaret Price, 1957/1959) and 1959 U.S. Commission on Civil Rights Report surveys. Measuring Black voting-age registration across all 11 former Confederate states, the surveys proved the Civil Rights Act of 1957 failed to halt Citizens’ Council purges, Virginia \"blank-paper\" tests, or near-total rural exclusion in the Mississippi Delta and Alabama Black Belt. Class Discussion: How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?",
+          "src": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+          "source": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+          "image_alt": "Deterministic d3-geo choropleth map of the 11 former Confederate states plotting 1956–58 Southern Regional Council Black voter registration totals and percentages: MS ~20,000 (4–5%), AL ~53,366 (10–14%), SC ~99,890 (15–20%), GA ~163,389 (15–20%), LA ~161,410 (~31%), VA ~82,603, TN ~90,000, AR ~69,677, NC ~135,000, FL ~148,703, and TX ~214,000.",
+          "hinge_question": "How did statistical mapping empower federal civil rights lawyers to prove systemic discrimination under the Fourteenth and Fifteenth Amendments?"
         }
       ],
       "video": [
@@ -9223,23 +9241,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_2_1_a",
               "letter": "A",
               "type": "photograph",
-              "title": "Source A: Students Enduring Food, Drink, and Physical Abuse During a Non-Violent Lunch Counter Sit-In (1960)",
-              "date": "1960",
+              "title": "Source A: Three Black College Students Sitting Calmly at a Segregated Woolworth Lunch Counter in Durham, North Carolina (10 February 1960)",
+              "date": "10 February 1960",
               "caption": "Student demonstrators seated calmly with study books at a segregated F. W. Woolworth lunch counter in Durham, North Carolina on 10 February 1960—nine days after the Greensboro Four sparked the southern sit-in wave (State Archives of North Carolina).",
               "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
-              "image_url": "/units/usa/assets/sources/greensboro-sit-in-counter.jpg",
-              "attribution": "Associated Press Archive, Newsfilm and Still Photography Collection",
+              "image_url": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+              "attribution": "News & Observer / State Archives of North Carolina (Public Domain / CC0)",
               "question_badge": "Source Inference",
-              "question": "What can you infer from Source A about the moral discipline and physical risks required of students participating in non-violent direct action?",
-              "model_answer": "Source A demonstrates the extraordinary discipline required by non-violent philosophy. Black and white students remained seated upright without retaliation while white youths poured sugar, mustard, and coffee over their heads and struck them, creating an undeniable moral contrast between non-violent dignity and racist brutality.",
+              "question": "What can you infer from Source A about the discipline, preparation, and youth-led character of the 1960 lunch counter sit-in movement?",
+              "model_answer": "Source A demonstrates the calm, disciplined character of student-led non-violent direct action. Dressed neatly and reading textbooks while seated at an empty counter flanked by white onlookers, the three Black male students signalled peaceful respectability and long-term endurance rather than disorder, making segregation harder to defend in northern newspapers.",
               "teacher_notes": {
-                "source_context": "Associated Press Archive, Newsfilm and Still Photography Collection. Associated Press photographer for National newspaper readers across the United States with the objective: To capture the dramatic, escalating confrontation at segregated commercial counters.. **Hinge Question:** Why did non-violent direct action intentionally provoke violent white reactions in front of television cameras?",
-                "hinge_question": "Why did non-violent direct action intentionally provoke violent white reactions in front of television cameras?"
+                "source_context": "News & Observer / State Archives of North Carolina (10 February 1960). Captured nine days after four Greensboro college freshmen sparked the southern sit-in wave, three North Carolina College students sat silently with textbooks at Durham’s segregated F. W. Woolworth counter until service was closed or granted. Class Discussion: Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?",
+                "hinge_question": "Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?"
               },
-              "source_context": "Associated Press Archive, Newsfilm and Still Photography Collection. Associated Press photographer for National newspaper readers across the United States with the objective: To capture the dramatic, escalating confrontation at segregated commercial counters..",
+              "source_context": "News & Observer / State Archives of North Carolina (10 February 1960). Captured nine days after four Greensboro college freshmen sparked the southern sit-in wave, three North Carolina College students sat silently with textbooks at Durham’s segregated F. W. Woolworth counter until service was closed or granted. Class Discussion: Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?",
               "src": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
-              "source": "/units/usa/assets/sources/greensboro-sit-in-counter.jpg",
-              "image_alt": "Archival 10 February 1960 News & Observer photograph showing three African American college students seated calmly reading at a segregated F. W. Woolworth lunch counter in Durham, North Carolina while white onlookers watch behind them"
+              "source": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+              "image_alt": "Archival 10 February 1960 News & Observer photograph showing three African American college students seated calmly reading at a segregated F. W. Woolworth lunch counter in Durham, North Carolina while white onlookers watch behind them",
+              "hinge_question": "Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?"
             }
           ],
           "isReversed": false,
@@ -10208,23 +10227,24 @@ window.UNIT_DATA = {
           "id": "usa_lesson_2_1_a",
           "letter": "A",
           "type": "photograph",
-          "title": "Source A: Students Enduring Food, Drink, and Physical Abuse During a Non-Violent Lunch Counter Sit-In (1960)",
-          "date": "1960",
+          "title": "Source A: Three Black College Students Sitting Calmly at a Segregated Woolworth Lunch Counter in Durham, North Carolina (10 February 1960)",
+          "date": "10 February 1960",
           "caption": "Student demonstrators seated calmly with study books at a segregated F. W. Woolworth lunch counter in Durham, North Carolina on 10 February 1960—nine days after the Greensboro Four sparked the southern sit-in wave (State Archives of North Carolina).",
           "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
-          "image_url": "/units/usa/assets/sources/greensboro-sit-in-counter.jpg",
-          "attribution": "Associated Press Archive, Newsfilm and Still Photography Collection",
+          "image_url": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+          "attribution": "News & Observer / State Archives of North Carolina (Public Domain / CC0)",
           "question_badge": "Source Inference",
-          "question": "What can you infer from Source A about the moral discipline and physical risks required of students participating in non-violent direct action?",
-          "model_answer": "Source A demonstrates the extraordinary discipline required by non-violent philosophy. Black and white students remained seated upright without retaliation while white youths poured sugar, mustard, and coffee over their heads and struck them, creating an undeniable moral contrast between non-violent dignity and racist brutality.",
+          "question": "What can you infer from Source A about the discipline, preparation, and youth-led character of the 1960 lunch counter sit-in movement?",
+          "model_answer": "Source A demonstrates the calm, disciplined character of student-led non-violent direct action. Dressed neatly and reading textbooks while seated at an empty counter flanked by white onlookers, the three Black male students signalled peaceful respectability and long-term endurance rather than disorder, making segregation harder to defend in northern newspapers.",
           "teacher_notes": {
-            "source_context": "Associated Press Archive, Newsfilm and Still Photography Collection. Associated Press photographer for National newspaper readers across the United States with the objective: To capture the dramatic, escalating confrontation at segregated commercial counters.. **Hinge Question:** Why did non-violent direct action intentionally provoke violent white reactions in front of television cameras?",
-            "hinge_question": "Why did non-violent direct action intentionally provoke violent white reactions in front of television cameras?"
+            "source_context": "News & Observer / State Archives of North Carolina (10 February 1960). Captured nine days after four Greensboro college freshmen sparked the southern sit-in wave, three North Carolina College students sat silently with textbooks at Durham’s segregated F. W. Woolworth counter until service was closed or granted. Class Discussion: Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?",
+            "hinge_question": "Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?"
           },
-          "source_context": "Associated Press Archive, Newsfilm and Still Photography Collection. Associated Press photographer for National newspaper readers across the United States with the objective: To capture the dramatic, escalating confrontation at segregated commercial counters..",
+          "source_context": "News & Observer / State Archives of North Carolina (10 February 1960). Captured nine days after four Greensboro college freshmen sparked the southern sit-in wave, three North Carolina College students sat silently with textbooks at Durham’s segregated F. W. Woolworth counter until service was closed or granted. Class Discussion: Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?",
           "src": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
-          "source": "/units/usa/assets/sources/greensboro-sit-in-counter.jpg",
-          "image_alt": "Archival 10 February 1960 News & Observer photograph showing three African American college students seated calmly reading at a segregated F. W. Woolworth lunch counter in Durham, North Carolina while white onlookers watch behind them"
+          "source": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+          "image_alt": "Archival 10 February 1960 News & Observer photograph showing three African American college students seated calmly reading at a segregated F. W. Woolworth lunch counter in Durham, North Carolina while white onlookers watch behind them",
+          "hinge_question": "Why did student protesters dress smartly, bring textbooks, and refuse to retaliate when surrounded at segregated commercial counters?"
         },
         {
           "id": "usa_lesson_2_1_c",
@@ -11112,8 +11132,8 @@ window.UNIT_DATA = {
               "image_url": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
               "attribution": "President Lyndon B. Johnson, Remarks upon Signing the Civil Rights Bill, East Room of the White House (2 July 1964)",
               "question_badge": "Author's Purpose",
-              "question": "What was the purpose of President Johnson in handing commemorative signing pens directly to Dr Martin Luther King Jr. in Source C?",
-              "model_answer": "Johnson's purpose was to publicly symbolise the partnership between grassroots moral protest and federal legislative power. Handing the pen to King signaled the decisive defeat of the southern filibuster and certified the Civil Rights Act of 1964 as the law of the land.",
+              "question": "What was the purpose of President Johnson in conducting this televised East Room signing ceremony with ceremonial pens before Dr Martin Luther King Jr. and bipartisan leaders in Source C?",
+              "model_answer": "Johnson’s purpose was to publicly symbolise the partnership between grassroots moral protest and federal legislative power. Inviting Dr Martin Luther King Jr. and bipartisan leaders to the East Room while preparing dozens of commemorative pens signalled the decisive defeat of the southern filibuster and certified the Civil Rights Act of 1964 as the law of the land.",
               "teacher_notes": {
                 "source_context": "Cecil Stoughton / White House Press Office / LBJ Presidential Library. Cecil Stoughton, official White House photographer for The national press corps and American public with the objective: To immortalise the landmark signing that outlawed discrimination in public accommodations and employment.. **Hinge Question:** Why did President Johnson famously remark after signing the Act: 'I think we just delivered the South to the Republican Party for a long time to come'?",
                 "hinge_question": "Why did President Johnson famously remark after signing the Act: 'I think we just delivered the South to the Republican Party for a long time to come'?"
@@ -11121,7 +11141,7 @@ window.UNIT_DATA = {
               "source_context": "Cecil Stoughton / White House Press Office / LBJ Presidential Library. Cecil Stoughton, official White House photographer for The national press corps and American public with the objective: To immortalise the landmark signing that outlawed discrimination in public accommodations and employment..",
               "src": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
               "source": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
-              "caption": "President Lyndon B. Johnson signs the historic Civil Rights Act of 1964 in the East Room of the White House, handing a ceremonial pen to Dr. Martin Luther King Jr. standing behind him (White House Photo Office, 2 July 1964).",
+              "caption": "President Lyndon B. Johnson signs the historic Civil Rights Act of 1964 in the East Room of the White House with dozens of ceremonial signing pens arrayed on his desk while Dr Martin Luther King Jr. and congressional leaders look on (Cecil Stoughton, White House Photo Office, 2 July 1964).",
               "text": "We believe that all men are created equal. Yet many are denied equal treatment. We believe that all men have certain unalienable rights. Yet many Americans do not enjoy those rights. We believe that all men are entitled to the blessings of liberty. Yet millions are being deprived of those blessings—not because of their own failures, but because of the color of their skin... Its purpose is to promote a more abiding commitment to freedom, a more pursuit of justice, and a deeper respect for human dignity. We have come now to a time of testing. We must not fail. Let us close the springs of racial poison.",
               "studio_audio": "/audio/sources/usa/lesson_2_2_sC.mp3",
               "studio_voice_label": "Archival Photograph of President…"
@@ -11172,7 +11192,7 @@ window.UNIT_DATA = {
               "id": "usa_lesson_2_2_b",
               "letter": "D",
               "type": "photograph",
-              "title": "Source D: Alabama State Troopers Attacking Peaceful Marchers with Tear Gas and Nightsticks on the Edmund Pettus Bridge (7 March 1965)",
+              "title": "Source D: Alabama State Troopers Confronting Peaceful Marchers at the Edmund Pettus Bridge Moments Before \"Bloody Sunday\" (7 March 1965)",
               "date": "7 March 1965",
               "caption": "Helmeted Alabama State Troopers blocking U.S. Highway 80 as peaceful voting-rights marchers cross the Edmund Pettus Bridge in Selma moments before the \"Bloody Sunday\" tear-gas and nightstick assault (7 March 1965, U.S. Department of Justice).",
               "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
@@ -11180,7 +11200,7 @@ window.UNIT_DATA = {
               "attribution": "U.S. Department of Justice / Federal Bureau of Investigation (7 March 1965, PD-USGov).",
               "question_badge": "Historical Context",
               "question": "Explain how the events depicted in Source D ('Bloody Sunday') directly influenced President Johnson’s legislative agenda.",
-              "model_answer": "The televised footage of state troopers violently beating unarmed, praying marchers shocked the moral conscience of the nation. President Johnson immediately seized the national momentum, addressing a joint session of Congress to demand the Voting Rights Act of 1965, declaring 'their cause must be our cause too; and we shall overcome.'",
+              "model_answer": "Source D captures the tense stand-off at the foot of the Edmund Pettus Bridge moments before troopers charged unarmed marchers with tear gas and nightsticks. Television broadcast of that unprovoked \"Bloody Sunday\" assault horrified Americans nationwide, giving President Johnson the political urgency to demand the Voting Rights Act of 1965 from Congress.",
               "teacher_notes": {
                 "source_context": "Spider Martin photograph / Birmingham Civil Rights Institute Archive. Spider Martin, photojournalist documenting the Selma campaign for Television networks and international news publications with the objective: To record the unprovoked state-sponsored assault on citizens marching for the constitutional right to vote.. **Hinge Question:** How did television news coverage of 'Bloody Sunday' fundamentally alter the legislative timetable in Congress?",
                 "hinge_question": "How did television news coverage of 'Bloody Sunday' fundamentally alter the legislative timetable in Congress?"
@@ -11987,8 +12007,8 @@ window.UNIT_DATA = {
           "image_url": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
           "attribution": "President Lyndon B. Johnson, Remarks upon Signing the Civil Rights Bill, East Room of the White House (2 July 1964)",
           "question_badge": "Author's Purpose",
-          "question": "What was the purpose of President Johnson in handing commemorative signing pens directly to Dr Martin Luther King Jr. in Source C?",
-          "model_answer": "Johnson's purpose was to publicly symbolise the partnership between grassroots moral protest and federal legislative power. Handing the pen to King signaled the decisive defeat of the southern filibuster and certified the Civil Rights Act of 1964 as the law of the land.",
+          "question": "What was the purpose of President Johnson in conducting this televised East Room signing ceremony with ceremonial pens before Dr Martin Luther King Jr. and bipartisan leaders in Source C?",
+          "model_answer": "Johnson’s purpose was to publicly symbolise the partnership between grassroots moral protest and federal legislative power. Inviting Dr Martin Luther King Jr. and bipartisan leaders to the East Room while preparing dozens of commemorative pens signalled the decisive defeat of the southern filibuster and certified the Civil Rights Act of 1964 as the law of the land.",
           "teacher_notes": {
             "source_context": "Cecil Stoughton / White House Press Office / LBJ Presidential Library. Cecil Stoughton, official White House photographer for The national press corps and American public with the objective: To immortalise the landmark signing that outlawed discrimination in public accommodations and employment.. **Hinge Question:** Why did President Johnson famously remark after signing the Act: 'I think we just delivered the South to the Republican Party for a long time to come'?",
             "hinge_question": "Why did President Johnson famously remark after signing the Act: 'I think we just delivered the South to the Republican Party for a long time to come'?"
@@ -11996,7 +12016,7 @@ window.UNIT_DATA = {
           "source_context": "Cecil Stoughton / White House Press Office / LBJ Presidential Library. Cecil Stoughton, official White House photographer for The national press corps and American public with the objective: To immortalise the landmark signing that outlawed discrimination in public accommodations and employment..",
           "src": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
           "source": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
-          "caption": "President Lyndon B. Johnson signs the historic Civil Rights Act of 1964 in the East Room of the White House, handing a ceremonial pen to Dr. Martin Luther King Jr. standing behind him (White House Photo Office, 2 July 1964).",
+          "caption": "President Lyndon B. Johnson signs the historic Civil Rights Act of 1964 in the East Room of the White House with dozens of ceremonial signing pens arrayed on his desk while Dr Martin Luther King Jr. and congressional leaders look on (Cecil Stoughton, White House Photo Office, 2 July 1964).",
           "text": "We believe that all men are created equal. Yet many are denied equal treatment. We believe that all men have certain unalienable rights. Yet many Americans do not enjoy those rights. We believe that all men are entitled to the blessings of liberty. Yet millions are being deprived of those blessings—not because of their own failures, but because of the color of their skin... Its purpose is to promote a more abiding commitment to freedom, a more pursuit of justice, and a deeper respect for human dignity. We have come now to a time of testing. We must not fail. Let us close the springs of racial poison.",
           "studio_audio": "/audio/sources/usa/lesson_2_2_sC.mp3",
           "studio_voice_label": "Archival Photograph of President…"
@@ -12005,7 +12025,7 @@ window.UNIT_DATA = {
           "id": "usa_lesson_2_2_b",
           "letter": "D",
           "type": "photograph",
-          "title": "Source D: Alabama State Troopers Attacking Peaceful Marchers with Tear Gas and Nightsticks on the Edmund Pettus Bridge (7 March 1965)",
+          "title": "Source D: Alabama State Troopers Confronting Peaceful Marchers at the Edmund Pettus Bridge Moments Before \"Bloody Sunday\" (7 March 1965)",
           "date": "7 March 1965",
           "caption": "Helmeted Alabama State Troopers blocking U.S. Highway 80 as peaceful voting-rights marchers cross the Edmund Pettus Bridge in Selma moments before the \"Bloody Sunday\" tear-gas and nightstick assault (7 March 1965, U.S. Department of Justice).",
           "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
@@ -12013,7 +12033,7 @@ window.UNIT_DATA = {
           "attribution": "U.S. Department of Justice / Federal Bureau of Investigation (7 March 1965, PD-USGov).",
           "question_badge": "Historical Context",
           "question": "Explain how the events depicted in Source D ('Bloody Sunday') directly influenced President Johnson’s legislative agenda.",
-          "model_answer": "The televised footage of state troopers violently beating unarmed, praying marchers shocked the moral conscience of the nation. President Johnson immediately seized the national momentum, addressing a joint session of Congress to demand the Voting Rights Act of 1965, declaring 'their cause must be our cause too; and we shall overcome.'",
+          "model_answer": "Source D captures the tense stand-off at the foot of the Edmund Pettus Bridge moments before troopers charged unarmed marchers with tear gas and nightsticks. Television broadcast of that unprovoked \"Bloody Sunday\" assault horrified Americans nationwide, giving President Johnson the political urgency to demand the Voting Rights Act of 1965 from Congress.",
           "teacher_notes": {
             "source_context": "Spider Martin photograph / Birmingham Civil Rights Institute Archive. Spider Martin, photojournalist documenting the Selma campaign for Television networks and international news publications with the objective: To record the unprovoked state-sponsored assault on citizens marching for the constitutional right to vote.. **Hinge Question:** How did television news coverage of 'Bloody Sunday' fundamentally alter the legislative timetable in Congress?",
             "hinge_question": "How did television news coverage of 'Bloody Sunday' fundamentally alter the legislative timetable in Congress?"
@@ -12827,7 +12847,7 @@ window.UNIT_DATA = {
               },
               "source_context": "Malcolm X Memorial Foundation / Library of Congress Sound Recording Collection. Malcolm X (el-Hajj Malik el-Shabazz) for 3,000 community members at Cory Methodist Church and national broadcast audiences with the objective: To warn the federal government that African Americans would no longer tolerate non-violent passivity if their political rights were obstructed..",
               "source": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
-              "caption": "Malcolm X speaking at a press conference in 1964, articulating the philosophy of Black nationalism, self-defence, and political accountability.",
+              "caption": "Excerpt from Malcolm X’s 3 April 1964 Cleveland address \"The Ballot or the Bullet,\" articulating Black nationalism, economic self-reliance, and armed self-defence.",
               "text": "It's got to be the ballot or the bullet. The ballot or the bullet. If you're afraid to use an expression like that, you should get on out of the country, you should get back in the cotton patch... In 1964, it's the ballot or the bullet. Don't be throwing out any ballots. A ballot is like a bullet. You don't throw your ballots until you see a target, and if that target is not within your reach, keep your ballot in your pocket... It's time for us to see that every time we look at our community, we see our people suffering from exploitation, poverty, and brutality. If the government is unwilling or unable to defend the lives and properties of Negroes, it's time for Negroes to defend themselves.",
               "studio_audio": "/audio/sources/usa/lesson_2_3_sB.mp3",
               "studio_voice_label": "From Malcolm X's Landmark Addres…"
@@ -12907,13 +12927,14 @@ window.UNIT_DATA = {
               "question": "Why did Tommie Smith and John Carlos’s 1968 Olympic podium protest, commemorated in Source D, have such a powerful global impact?",
               "model_answer": "Broadcast live to 400 million viewers during the 1968 Mexico City Games, Smith and Carlos raised black-gloved fists and stood shoeless in black socks during the national anthem to protest Black poverty and racial injustice. Although the IOC immediately expelled both athletes, their silent protest made Black Power a worldwide symbol of human rights—later honoured permanently on this university memorial plaque.",
               "teacher_notes": {
-                "source_context": "John Dominis photograph for Life Magazine / International Olympic Committee Archive. John Dominis, photojournalist for Life Magazine for Millions of global viewers watching the 1968 Summer Olympic broadcast with the objective: To use the international Olympic stage to protest racial injustice, poverty, and police violence in the United States.. **Hinge Question:** Why did the US Olympic Committee immediately expel Smith and Carlos while stripping them of their credentials?",
-                "hinge_question": "Why did the US Olympic Committee immediately expel Smith and Carlos while stripping them of their credentials?"
+                "source_context": "San José State University Victory Salute Commemorative Bronze Plaque (dedicated 16 October 2005; photograph CC0 1.0 Public Domain). Installed alongside the university’s 22-foot statue of alumni Tommie Smith and John Carlos, the plaque commemorates their silent 1968 Mexico City Olympic podium salute for \"Justice, Dignity, Equality and Peace\", a moment once condemned by the IOC. Class Discussion: Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?",
+                "hinge_question": "Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?"
               },
-              "source_context": "John Dominis photograph for Life Magazine / International Olympic Committee Archive. John Dominis, photojournalist for Life Magazine for Millions of global viewers watching the 1968 Summer Olympic broadcast with the objective: To use the international Olympic stage to protest racial injustice, poverty, and police violence in the United States..",
+              "source_context": "San José State University Victory Salute Commemorative Bronze Plaque (dedicated 16 October 2005; photograph CC0 1.0 Public Domain). Installed alongside the university’s 22-foot statue of alumni Tommie Smith and John Carlos, the plaque commemorates their silent 1968 Mexico City Olympic podium salute for \"Justice, Dignity, Equality and Peace\", a moment once condemned by the IOC. Class Discussion: Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?",
               "src": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
               "source": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
-              "image_alt": "Bronze commemorative plaque at San José State University reading \"At the Mexico City 1968 Olympic Games, San José State University Student-Athletes Tommie Smith and John Carlos Stood for Justice, Dignity, Equality and Peace\""
+              "image_alt": "Bronze commemorative plaque at San José State University reading \"At the Mexico City 1968 Olympic Games, San José State University Student-Athletes Tommie Smith and John Carlos Stood for Justice, Dignity, Equality and Peace\"",
+              "hinge_question": "Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?"
             }
           ],
           "isReversed": true,
@@ -12949,7 +12970,7 @@ window.UNIT_DATA = {
               },
               "source_context": "BPP National Headquarters, Oakland, California / Stanford University Special Collections. Huey P. Newton and Bobby Seale, co-founders of the Black Panther Party for Urban Black youth, working-class communities, and radical activist groups with the objective: To set forth the core ideological objectives and practical socialist demands of the revolutionary Black Panther Party..",
               "source": "/units/usa/assets/sources/portraits/huey_newton.jpg",
-              "caption": "Black Panther Party members drilling and standing in uniform with black leather jackets and berets in Oakland, California.",
+              "caption": "Excerpt from the Black Panther Party for Self-Defense Ten-Point Platform and Programme (15 October 1966, Oakland, California), demanding freedom, full employment, decent housing, and an end to police brutality.",
               "text": "1. We want freedom. We want power to determine the destiny of our Black Community.<br>2. We want full employment for our people.<br>3. We want an end to the robbery by the white man of our Black Community.<br>4. We want decent housing, fit for the shelter of human beings.<br>7. We want an immediate end to POLICE BRUTALITY and MURDER of Black people.<br>8. We want freedom for all Black men held in federal, state, county and city prisons and jails.<br>10. We want land, bread, housing, education, clothing, justice and peace.",
               "studio_audio": "/audio/sources/usa/lesson_2_3_sE.mp3",
               "studio_voice_label": "Excerpt from the Black Panther P…"
@@ -13768,13 +13789,14 @@ window.UNIT_DATA = {
           "question": "Why did Tommie Smith and John Carlos’s 1968 Olympic podium protest, commemorated in Source D, have such a powerful global impact?",
           "model_answer": "Broadcast live to 400 million viewers during the 1968 Mexico City Games, Smith and Carlos raised black-gloved fists and stood shoeless in black socks during the national anthem to protest Black poverty and racial injustice. Although the IOC immediately expelled both athletes, their silent protest made Black Power a worldwide symbol of human rights—later honoured permanently on this university memorial plaque.",
           "teacher_notes": {
-            "source_context": "John Dominis photograph for Life Magazine / International Olympic Committee Archive. John Dominis, photojournalist for Life Magazine for Millions of global viewers watching the 1968 Summer Olympic broadcast with the objective: To use the international Olympic stage to protest racial injustice, poverty, and police violence in the United States.. **Hinge Question:** Why did the US Olympic Committee immediately expel Smith and Carlos while stripping them of their credentials?",
-            "hinge_question": "Why did the US Olympic Committee immediately expel Smith and Carlos while stripping them of their credentials?"
+            "source_context": "San José State University Victory Salute Commemorative Bronze Plaque (dedicated 16 October 2005; photograph CC0 1.0 Public Domain). Installed alongside the university’s 22-foot statue of alumni Tommie Smith and John Carlos, the plaque commemorates their silent 1968 Mexico City Olympic podium salute for \"Justice, Dignity, Equality and Peace\", a moment once condemned by the IOC. Class Discussion: Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?",
+            "hinge_question": "Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?"
           },
-          "source_context": "John Dominis photograph for Life Magazine / International Olympic Committee Archive. John Dominis, photojournalist for Life Magazine for Millions of global viewers watching the 1968 Summer Olympic broadcast with the objective: To use the international Olympic stage to protest racial injustice, poverty, and police violence in the United States..",
+          "source_context": "San José State University Victory Salute Commemorative Bronze Plaque (dedicated 16 October 2005; photograph CC0 1.0 Public Domain). Installed alongside the university’s 22-foot statue of alumni Tommie Smith and John Carlos, the plaque commemorates their silent 1968 Mexico City Olympic podium salute for \"Justice, Dignity, Equality and Peace\", a moment once condemned by the IOC. Class Discussion: Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?",
           "src": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
           "source": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
-          "image_alt": "Bronze commemorative plaque at San José State University reading \"At the Mexico City 1968 Olympic Games, San José State University Student-Athletes Tommie Smith and John Carlos Stood for Justice, Dignity, Equality and Peace\""
+          "image_alt": "Bronze commemorative plaque at San José State University reading \"At the Mexico City 1968 Olympic Games, San José State University Student-Athletes Tommie Smith and John Carlos Stood for Justice, Dignity, Equality and Peace\"",
+          "hinge_question": "Why were Tommie Smith and John Carlos expelled by the U.S. Olympic Committee in 1968 yet permanently honoured on a campus memorial plaque decades later?"
         },
         {
           "id": "usa_lesson_2_3_d",
@@ -14785,7 +14807,7 @@ window.UNIT_DATA = {
               "type": "photograph",
               "title": "Source E: 'Resurrection City' Shanty Town Established by the Poor People's Campaign on the National Mall in Washington D.C. (May 1968)",
               "date": "May 1968",
-              "caption": "Aerial view of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination.",
+              "caption": "Ground-level photograph of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination.",
               "image": "/units/usa/assets/sources/poor-peoples-campaign-1968.jpg",
               "image_url": "/units/usa/assets/sources/poor-peoples-campaign-1968.jpg",
               "attribution": "Library of Congress, Prints and Photographs Division",
@@ -16190,7 +16212,7 @@ window.UNIT_DATA = {
           "type": "photograph",
           "title": "Source E: 'Resurrection City' Shanty Town Established by the Poor People's Campaign on the National Mall in Washington D.C. (May 1968)",
           "date": "May 1968",
-          "caption": "Aerial view of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination.",
+          "caption": "Ground-level photograph of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination.",
           "image": "/units/usa/assets/sources/poor-peoples-campaign-1968.jpg",
           "image_url": "/units/usa/assets/sources/poor-peoples-campaign-1968.jpg",
           "attribution": "Library of Congress, Prints and Photographs Division",
@@ -18961,12 +18983,12 @@ window.UNIT_DATA = {
               "id": "usa_lesson_3_2_a",
               "letter": "E",
               "type": "photograph",
-              "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Wading Ashore at Red Beach, Da Nang (8 March 1965)",
+              "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Advancing Across the Beach at Da Nang (March 1965)",
               "date": "8 March 1965",
-              "caption": "Combat troops of the 9th Marine Expeditionary Brigade wading ashore at Red Beach, Da Nang (8 March 1965), marking the first deployment of American ground combat units in the Vietnam War.",
-              "image": "/units/usa/assets/sources/marines-landing-danang.jpg",
-              "image_url": "/units/usa/assets/sources/marines-landing-danang.jpg",
-              "attribution": "Larry Burrows photograph for Life Magazine / US Marine Corps Historical Center",
+              "caption": "Combat troops of the 9th Marine Expeditionary Brigade advancing up the sandy beach at Da Nang (March 1965, US Marine Corps), marking the first deployment of American ground combat units in the Vietnam War.",
+              "image": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+              "image_url": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+              "attribution": "United States Marine Corps Official Photograph (Public Domain)",
               "question_badge": "Source Inference",
               "question": "What can you infer from Source E about the transition of the American role in Vietnam from advisory assistance to direct combat engagement?",
               "model_answer": "Source E marks the decisive shift from covert advisory support to an overt American ground war. The landing of 3,500 fully combat-equipped US Marines on the beaches of Da Nang was the first deployment of American ground combat units, beginning an escalation that would reach over 536,000 troops by 1968.",
@@ -18975,8 +18997,9 @@ window.UNIT_DATA = {
                 "hinge_question": "Why did General Westmoreland insist on deploying ground combat troops rather than relying solely on the air campaign?"
               },
               "source_context": "Captured by Life Magazine photojournalist Larry Burrows at Da Nang (March 1965): Larry Burrows, legendary combat photojournalist for The American public and global news readership with the objective: To record the historic first wave of American combat troops arriving on the Asian mainland since the Korean War..",
-              "src": "/units/usa/assets/sources/marines-landing-danang.jpg",
-              "source": "/units/usa/assets/sources/marines-landing-danang.jpg"
+              "src": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+              "source": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+              "image_alt": "Black-and-white U.S. Marine Corps photograph showing armed American Marines carrying rifles and combat packs advancing off a sandy Da Nang beach inland toward palm trees."
             }
           ],
           "isReversed": false,
@@ -19774,12 +19797,12 @@ window.UNIT_DATA = {
           "id": "usa_lesson_3_2_a",
           "letter": "E",
           "type": "photograph",
-          "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Wading Ashore at Red Beach, Da Nang (8 March 1965)",
+          "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Advancing Across the Beach at Da Nang (March 1965)",
           "date": "8 March 1965",
-          "caption": "Combat troops of the 9th Marine Expeditionary Brigade wading ashore at Red Beach, Da Nang (8 March 1965), marking the first deployment of American ground combat units in the Vietnam War.",
-          "image": "/units/usa/assets/sources/marines-landing-danang.jpg",
-          "image_url": "/units/usa/assets/sources/marines-landing-danang.jpg",
-          "attribution": "Larry Burrows photograph for Life Magazine / US Marine Corps Historical Center",
+          "caption": "Combat troops of the 9th Marine Expeditionary Brigade advancing up the sandy beach at Da Nang (March 1965, US Marine Corps), marking the first deployment of American ground combat units in the Vietnam War.",
+          "image": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+          "image_url": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+          "attribution": "United States Marine Corps Official Photograph (Public Domain)",
           "question_badge": "Source Inference",
           "question": "What can you infer from Source E about the transition of the American role in Vietnam from advisory assistance to direct combat engagement?",
           "model_answer": "Source E marks the decisive shift from covert advisory support to an overt American ground war. The landing of 3,500 fully combat-equipped US Marines on the beaches of Da Nang was the first deployment of American ground combat units, beginning an escalation that would reach over 536,000 troops by 1968.",
@@ -19788,8 +19811,9 @@ window.UNIT_DATA = {
             "hinge_question": "Why did General Westmoreland insist on deploying ground combat troops rather than relying solely on the air campaign?"
           },
           "source_context": "Captured by Life Magazine photojournalist Larry Burrows at Da Nang (March 1965): Larry Burrows, legendary combat photojournalist for The American public and global news readership with the objective: To record the historic first wave of American combat troops arriving on the Asian mainland since the Korean War..",
-          "src": "/units/usa/assets/sources/marines-landing-danang.jpg",
-          "source": "/units/usa/assets/sources/marines-landing-danang.jpg"
+          "src": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+          "source": "/units/usa/assets/sources/marines_landing_beach_danang_1965.jpg",
+          "image_alt": "Black-and-white U.S. Marine Corps photograph showing armed American Marines carrying rifles and combat packs advancing off a sandy Da Nang beach inland toward palm trees."
         }
       ],
       "video": [
@@ -20523,23 +20547,25 @@ window.UNIT_DATA = {
             {
               "id": "usa_lesson_3_3_e",
               "letter": "A",
-              "type": "schematic_diagram",
-              "title": "Source A: Cutaway Technical Diagram of the Multi-Level Vietcong Underground Tunnel System at Cu Chi (c. 1968)",
-              "date": "c. 1968",
-              "caption": "Cutaway engineering schematic detailing the complex, multi-level underground tunnel complex constructed by the Vietcong at Cu Chi, including sleeping quarters, field hospitals, and booby-trapped trapdoors.",
+              "type": "photograph",
+              "title": "Source A: U.S. Army \"Tunnel Rats\" Preparing Demolition Charges at a Vietcong Tunnel Shaft (1967)",
+              "date": "1967",
+              "caption": "U.S. Army Signal Corps photograph showing infantry engineers (\"Tunnel Rats\") emerging from a narrow Vietcong tunnel shaft with C-4 plastic explosive satchels and detonating cord in South Vietnam (1967, National Archives).",
               "image": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
               "image_url": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
-              "attribution": "MACV Combined Intelligence Center, Exploitation of Enemy Facilities Section",
+              "attribution": "U.S. Army Signal Corps / U.S. National Archives (Public Domain)",
               "question_badge": "Cross-Referencing",
-              "question": "How does the architectural diagram in Source A corroborate the difficulties described by American soldiers in locating and destroying the Vietcong?",
-              "model_answer": "Source A directly corroborates the inability of US forces to destroy the insurgency from the air. The Cu Chi network extended over 250 kilometres on multiple subterranean tiers, featuring bomb-resistant trapdoors, hospitals, sleeping quarters, and ventilation shafts disguised as termite mounds, allowing guerrillas to launch surprise attacks and vanish underground.",
+              "question": "How does the scene captured in Source A demonstrate why massive American firepower and aerial bombing failed to eliminate Vietcong fighters?",
+              "model_answer": "Source A shows an entrance shaft barely wide enough for one volunteer American \"Tunnel Rat\" soldier, forcing U.S. engineers to climb underground individually with pistols, torches, and C-4 explosives. Around Cu Chi alone, Vietcong fighters dug over 200 kilometres of multi-level tunnels with trapdoors, kitchens, and hospitals that survived B-52 bombing and chemical defoliation.",
               "teacher_notes": {
-                "source_context": "Compiled by US military intelligence in South Vietnam (c. 1968): US military intelligence analysts and combat engineers for Infantry battalion commanders and tunnel clearance specialists with the objective: To illustrate the immense structural depth and defensive capabilities of Vietcong subterranean complexes.. **Hinge Question:** Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
+                "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, 1967). Because B-52 carpet bombing could not collapse multi-tiered Vietcong tunnel networks at Cu Chi and the Iron Triangle, small volunteer infantrymen known as \"Tunnel Rats\" crawled headfirst into booby-trapped shafts armed only with torches, pistols, and C-4 explosives. Class Discussion: Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
                 "hinge_question": "Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?"
               },
-              "source_context": "Compiled by US military intelligence in South Vietnam (c. 1968): US military intelligence analysts and combat engineers for Infantry battalion commanders and tunnel clearance specialists with the objective: To illustrate the immense structural depth and defensive capabilities of Vietcong subterranean complexes..",
+              "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, 1967). Because B-52 carpet bombing could not collapse multi-tiered Vietcong tunnel networks at Cu Chi and the Iron Triangle, small volunteer infantrymen known as \"Tunnel Rats\" crawled headfirst into booby-trapped shafts armed only with torches, pistols, and C-4 explosives. Class Discussion: Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
               "src": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
-              "source": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg"
+              "source": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
+              "image_alt": "1967 U.S. Army photograph of three American soldiers around a narrow earthen tunnel shaft as one climbs out and two handle canvas demolition satchels packed with white C-4 blocks.",
+              "hinge_question": "Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?"
             }
           ],
           "isReversed": false,
@@ -20627,15 +20653,15 @@ window.UNIT_DATA = {
               "id": "usa_lesson_3_3_b",
               "letter": "C",
               "type": "photograph",
-              "title": "Source C: Vietcong Porters Pushing Bicycles Heavily Laden with Weapons and Artillery Shells along the Ho Chi Minh Trail (c. 1967)",
+              "title": "Source C: Vietnamese Porters Pushing Pack-Bicycles Laden with Heavy Supply Crates and Sacks (c. 1967)",
               "date": "c. 1967",
-              "caption": "Communist porters pushing reinforced bicycles laden with weapons, ammunition, and rations along the jungle paths of the Ho Chi Minh Trail (c. 1967).",
+              "caption": "Vietnamese porters pushing heavy supply crates and sacks mounted on modified push-bicycles along a rural road feeding the southern supply network (c. 1967).",
               "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
               "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
               "attribution": "Vietnam News Agency (VNA) Historical Archives, Hanoi",
               "question_badge": "Author's Purpose",
               "question": "What was the purpose of the North Vietnamese photographer in capturing the low-tech logistical operations in Source C?",
-              "model_answer": "The purpose was to celebrate the extraordinary endurance, resourcefulness, and collective determination of the Vietnamese people. By showing porters using reinforced bicycles to transport hundreds of pounds of supplies through mountain jungles, the image emphasised that human willpower and revolutionary dedication would triumph over American industrial machines.",
+              "model_answer": "The purpose was to celebrate the extraordinary endurance, resourcefulness, and collective determination of Vietnamese porters. By showing workers pushing modified bicycles stacked high with heavy supply crates and sacks along unpaved roads, the image emphasised that human willpower and simple logistics could sustain guerrilla fighters despite American industrial superiority.",
               "teacher_notes": {
                 "source_context": "Vietnam News Agency (VNA) Historical Archives, Hanoi. Official combat photographer of the North Vietnamese Ministry of Culture for The North Vietnamese population, NLF fighters, and communist bloc allies with the objective: To boost wartime morale and demonstrate that simple, decentralised logistics could survive relentless American bombardment.. **Hinge Question:** How did the decentralised, multi-path nature of the Ho Chi Minh Trail render American interdiction bombing ineffective?",
                 "hinge_question": "How did the decentralised, multi-path nature of the Ho Chi Minh Trail render American interdiction bombing ineffective?"
@@ -22024,23 +22050,25 @@ window.UNIT_DATA = {
         {
           "id": "usa_lesson_3_3_e",
           "letter": "A",
-          "type": "schematic_diagram",
-          "title": "Source A: Cutaway Technical Diagram of the Multi-Level Vietcong Underground Tunnel System at Cu Chi (c. 1968)",
-          "date": "c. 1968",
-          "caption": "Cutaway engineering schematic detailing the complex, multi-level underground tunnel complex constructed by the Vietcong at Cu Chi, including sleeping quarters, field hospitals, and booby-trapped trapdoors.",
+          "type": "photograph",
+          "title": "Source A: U.S. Army \"Tunnel Rats\" Preparing Demolition Charges at a Vietcong Tunnel Shaft (1967)",
+          "date": "1967",
+          "caption": "U.S. Army Signal Corps photograph showing infantry engineers (\"Tunnel Rats\") emerging from a narrow Vietcong tunnel shaft with C-4 plastic explosive satchels and detonating cord in South Vietnam (1967, National Archives).",
           "image": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
           "image_url": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
-          "attribution": "MACV Combined Intelligence Center, Exploitation of Enemy Facilities Section",
+          "attribution": "U.S. Army Signal Corps / U.S. National Archives (Public Domain)",
           "question_badge": "Cross-Referencing",
-          "question": "How does the architectural diagram in Source A corroborate the difficulties described by American soldiers in locating and destroying the Vietcong?",
-          "model_answer": "Source A directly corroborates the inability of US forces to destroy the insurgency from the air. The Cu Chi network extended over 250 kilometres on multiple subterranean tiers, featuring bomb-resistant trapdoors, hospitals, sleeping quarters, and ventilation shafts disguised as termite mounds, allowing guerrillas to launch surprise attacks and vanish underground.",
+          "question": "How does the scene captured in Source A demonstrate why massive American firepower and aerial bombing failed to eliminate Vietcong fighters?",
+          "model_answer": "Source A shows an entrance shaft barely wide enough for one volunteer American \"Tunnel Rat\" soldier, forcing U.S. engineers to climb underground individually with pistols, torches, and C-4 explosives. Around Cu Chi alone, Vietcong fighters dug over 200 kilometres of multi-level tunnels with trapdoors, kitchens, and hospitals that survived B-52 bombing and chemical defoliation.",
           "teacher_notes": {
-            "source_context": "Compiled by US military intelligence in South Vietnam (c. 1968): US military intelligence analysts and combat engineers for Infantry battalion commanders and tunnel clearance specialists with the objective: To illustrate the immense structural depth and defensive capabilities of Vietcong subterranean complexes.. **Hinge Question:** Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
+            "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, 1967). Because B-52 carpet bombing could not collapse multi-tiered Vietcong tunnel networks at Cu Chi and the Iron Triangle, small volunteer infantrymen known as \"Tunnel Rats\" crawled headfirst into booby-trapped shafts armed only with torches, pistols, and C-4 explosives. Class Discussion: Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
             "hinge_question": "Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?"
           },
-          "source_context": "Compiled by US military intelligence in South Vietnam (c. 1968): US military intelligence analysts and combat engineers for Infantry battalion commanders and tunnel clearance specialists with the objective: To illustrate the immense structural depth and defensive capabilities of Vietcong subterranean complexes..",
+          "source_context": "U.S. Army Signal Corps Official Photograph (National Archives, 1967). Because B-52 carpet bombing could not collapse multi-tiered Vietcong tunnel networks at Cu Chi and the Iron Triangle, small volunteer infantrymen known as \"Tunnel Rats\" crawled headfirst into booby-trapped shafts armed only with torches, pistols, and C-4 explosives. Class Discussion: Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?",
           "src": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
-          "source": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg"
+          "source": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
+          "image_alt": "1967 U.S. Army photograph of three American soldiers around a narrow earthen tunnel shaft as one climbs out and two handle canvas demolition satchels packed with white C-4 blocks.",
+          "hinge_question": "Why could heavy B-52 carpet bombing and chemical defoliation not destroy the underground tunnel systems?"
         },
         {
           "id": "usa_lesson_3_3_c",
@@ -22065,15 +22093,15 @@ window.UNIT_DATA = {
           "id": "usa_lesson_3_3_b",
           "letter": "C",
           "type": "photograph",
-          "title": "Source C: Vietcong Porters Pushing Bicycles Heavily Laden with Weapons and Artillery Shells along the Ho Chi Minh Trail (c. 1967)",
+          "title": "Source C: Vietnamese Porters Pushing Pack-Bicycles Laden with Heavy Supply Crates and Sacks (c. 1967)",
           "date": "c. 1967",
-          "caption": "Communist porters pushing reinforced bicycles laden with weapons, ammunition, and rations along the jungle paths of the Ho Chi Minh Trail (c. 1967).",
+          "caption": "Vietnamese porters pushing heavy supply crates and sacks mounted on modified push-bicycles along a rural road feeding the southern supply network (c. 1967).",
           "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
           "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
           "attribution": "Vietnam News Agency (VNA) Historical Archives, Hanoi",
           "question_badge": "Author's Purpose",
           "question": "What was the purpose of the North Vietnamese photographer in capturing the low-tech logistical operations in Source C?",
-          "model_answer": "The purpose was to celebrate the extraordinary endurance, resourcefulness, and collective determination of the Vietnamese people. By showing porters using reinforced bicycles to transport hundreds of pounds of supplies through mountain jungles, the image emphasised that human willpower and revolutionary dedication would triumph over American industrial machines.",
+          "model_answer": "The purpose was to celebrate the extraordinary endurance, resourcefulness, and collective determination of Vietnamese porters. By showing workers pushing modified bicycles stacked high with heavy supply crates and sacks along unpaved roads, the image emphasised that human willpower and simple logistics could sustain guerrilla fighters despite American industrial superiority.",
           "teacher_notes": {
             "source_context": "Vietnam News Agency (VNA) Historical Archives, Hanoi. Official combat photographer of the North Vietnamese Ministry of Culture for The North Vietnamese population, NLF fighters, and communist bloc allies with the objective: To boost wartime morale and demonstrate that simple, decentralised logistics could survive relentless American bombardment.. **Hinge Question:** How did the decentralised, multi-path nature of the Ho Chi Minh Trail render American interdiction bombing ineffective?",
             "hinge_question": "How did the decentralised, multi-path nature of the Ho Chi Minh Trail render American interdiction bombing ineffective?"
@@ -22929,7 +22957,7 @@ window.UNIT_DATA = {
               "question": "Compare President Nixon in his dark business suit with the tightly packed, helmeted combat soldiers surrounding him in Source B. Why did the White House stage and release this close-quarters photograph at the exact moment Nixon announced 'Vietnamisation'?",
               "model_answer": "Framing Nixon smiling at ease among frontline troops in combat gear projected personal solidarity and calm authority as the United States began phased troop withdrawals. By publicising warm support from soldiers in the field, the White House aimed to reassure domestic voters and armed forces that 'Vietnamisation' represented an orderly transfer of responsibility rather than defeat.",
               "teacher_notes": {
-                "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour..",
+                "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour.. **Hinge Question:** Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'",
                 "hinge_question": "Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'"
               },
               "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour..",
@@ -22961,23 +22989,24 @@ window.UNIT_DATA = {
               "type": "speech_transcript",
               "title": "Source C: From President Nixon’s Address to the Nation Announcing the Cambodian Incursion (30 April 1970)",
               "date": "30 April 1970",
-              "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-              "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
+              "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+              "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
               "attribution": "President Richard Nixon, Address to the Nation on the Situation in Southeast Asia (30 April 1970)",
               "question_badge": "Author's Purpose",
-              "question": "What was the purpose of President Nixon in delivering the televised address shown in Source C?",
+              "question": "What was the purpose of President Nixon in delivering the nationally broadcast 30 April 1970 address excerpted in Source C?",
               "model_answer": "Nixon's purpose was to justify the controversial expansion of the war into neutral Cambodia to destroy communist headquarters and supply sanctuaries. He sought to preempt anti-war criticism by framing the invasion not as an escalation, but as a decisive military strike necessary to protect departing American soldiers and guarantee 'peace with honour.'",
               "teacher_notes": {
                 "source_context": "Public Papers of the Presidents: Richard Nixon, 1970. President Richard Nixon for The American electorate, anti-war activists, and the North Vietnamese leadership with the objective: To rally public support for a high-risk military offensive and warn that America would not act like 'a pitiful, helpless giant.'. **Hinge Question:** Why did the invasion of Cambodia trigger the largest wave of campus protests and student strikes in American history?",
                 "hinge_question": "Why did the invasion of Cambodia trigger the largest wave of campus protests and student strikes in American history?"
               },
               "source_context": "Public Papers of the Presidents: Richard Nixon, 1970. President Richard Nixon for The American electorate, anti-war activists, and the North Vietnamese leadership with the objective: To rally public support for a high-risk military offensive and warn that America would not act like 'a pitiful, helpless giant.'.",
-              "src": "/units/usa/assets/sources/nixon-television-address.jpg",
-              "source": "/units/usa/assets/sources/nixon-television-address.jpg",
-              "caption": "President Richard Nixon delivering a televised address from the Oval Office with a map of Cambodia, 30 April 1970.",
+              "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+              "source": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+              "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
               "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
               "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
-              "studio_voice_label": "From President Nixon’s Address t…"
+              "studio_voice_label": "From President Nixon’s Address t…",
+              "image_alt": "Black-and-white NARA photograph (194695) of President Richard Nixon leaning over broadcast microphones gesturing emphatically during a national speech."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Stunned by anti-war challenger Eugene McCarthy's strong vote in the New Hampshire primary, a weary **President Lyndon B. Johnson** addressed the nation on 31 March 1968. Ordering a partial bombing halt above the 20th parallel to invite peace talks, he shocked viewers worldwide. In his closing lines, Johnson announced he would neither seek nor accept re-election as president.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Republican **Richard Nixon** won the November 1968 election promising **\"Peace with Honour\"**. Speaking on Guam in July 1969, he set out the **Nixon Doctrine**, warning Asian allies they must supply their own ground troops backed by US weapons and air power. Phased withdrawal of US troops cut American forces from 543,000 in early 1969 to fewer than 156,000 soldiers by late 1971.</p>",
@@ -23028,22 +23057,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_3_4_b",
               "letter": "D",
               "type": "photograph",
-              "title": "Source D: South Vietnamese ARVN Troops Clinging to Helicopter Skids in Chaotic Retreat from Laos During Operation Lam Son 719 (March 1971)",
-              "date": "March 1971",
-              "caption": "South Vietnamese ARVN soldiers desperately clinging to the landing skids of an overloaded US evacuation helicopter during the disastrous retreat from Laos during Operation Lam Son 719 (March 1971).",
-              "image": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-              "image_url": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-              "attribution": "Larry Burrows / Associated Press Archive",
+              "title": "Source D: South Vietnamese (ARVN) 1st Armored Brigade Column on Route 9 in Laos During Operation Lam Son 719 (1971)",
+              "date": "February–March 1971",
+              "caption": "Armored Cavalry Assault Vehicles (ACAVs) and troops of the South Vietnamese (ARVN) 1st Armored Brigade along Route 9 in Laos during Operation Lam Son 719 (1971, U.S. Department of the Army, Public Domain).",
+              "image": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+              "image_url": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+              "attribution": "U.S. Department of the Army / National Archives (Public Domain)",
               "question_badge": "Historical Context",
               "question": "Explain how the military disaster depicted in Source D exposed the fatal flaw of Nixon's 'Vietnamisation' policy.",
-              "model_answer": "Source D exposed that the South Vietnamese army (ARVN) was incapable of fighting North Vietnamese regulars without massive American ground and air support. Operation Lam Son 719 was intended to prove that ARVN could operate independently; instead, it turned into a catastrophic rout where soldiers panicked and clung to the skids of overloaded evacuation helicopters.",
+              "model_answer": "Operation Lam Son 719 was launched in February 1971 to test Nixon’s \"Vietnamisation\" policy by sending South Vietnamese ARVN ground forces into Laos along Route 9—backed only by U.S. airpower—to cut the Ho Chi Minh Trail. Encountering fierce North Vietnamese counter-attacks and losing roughly half its armoured and infantry strength before retreating, ARVN’s failure showed South Vietnam could not survive without massive American support.",
               "teacher_notes": {
-                "source_context": "Larry Burrows / Associated Press Archive. Associated Press photojournalist for The American public and congressional military committees with the objective: To record the chaotic, desperate retreat of South Vietnamese forces from cross-border combat in Laos.. **Hinge Question:** Why was the South Vietnamese officer corps so plagued by corruption, political patronage, and military incompetence?",
-                "hinge_question": "Why was the South Vietnamese officer corps so plagued by corruption, political patronage, and military incompetence?"
+                "source_context": "U.S. Department of the Army Official Archive (Donn A. Starry, Mounted Combat in Vietnam; Public Domain). Under the Cooper–Church Amendment barring U.S. ground troops from Laos, the February–March 1971 Route 9 offensive relied on ARVN armoured columns supported by American helicopters—ending in a costly withdrawal that exposed Vietnamisation’s military limits. Class Discussion: Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?",
+                "hinge_question": "Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?"
               },
-              "source_context": "Larry Burrows / Associated Press Archive. Associated Press photojournalist for The American public and congressional military committees with the objective: To record the chaotic, desperate retreat of South Vietnamese forces from cross-border combat in Laos..",
-              "src": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-              "source": "/units/usa/assets/sources/arvn-troops-combat.jpg"
+              "source_context": "U.S. Department of the Army Official Archive (Donn A. Starry, Mounted Combat in Vietnam; Public Domain). Under the Cooper–Church Amendment barring U.S. ground troops from Laos, the February–March 1971 Route 9 offensive relied on ARVN armoured columns supported by American helicopters—ending in a costly withdrawal that exposed Vietnamisation’s military limits. Class Discussion: Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?",
+              "src": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+              "source": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+              "image_alt": "Black-and-white U.S. Army photograph showing South Vietnamese soldiers standing beside parked jeeps and an Armored Cavalry Assault Vehicle along dirt Route 9 cut into forested Laotian hills during Operation Lam Son 719 (1971).",
+              "hinge_question": "Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?"
             }
           ],
           "isReversed": true,
@@ -23743,12 +23774,12 @@ window.UNIT_DATA = {
                 "date": "30 April 1970",
                 "provenance": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
                 "attribution": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
-                "caption": "President Richard Nixon addressing the nation on television beside a map of Cambodia on 30 April 1970.",
+                "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
                 "content": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
                 "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
-                "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "src": "/units/usa/assets/sources/nixon-television-address.jpg",
+                "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
                 "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
                 "studio_voice_label": "From President Nixon’s Address t…"
               }
@@ -23917,12 +23948,12 @@ window.UNIT_DATA = {
                 "date": "30 April 1970",
                 "provenance": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
                 "attribution": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
-                "caption": "President Richard Nixon addressing the nation on television beside a map of Cambodia on 30 April 1970.",
+                "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
                 "content": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
                 "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
-                "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "src": "/units/usa/assets/sources/nixon-television-address.jpg",
+                "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
                 "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
                 "studio_voice_label": "From President Nixon’s Address t…"
               }
@@ -24064,12 +24095,12 @@ window.UNIT_DATA = {
                 "date": "30 April 1970",
                 "provenance": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
                 "attribution": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
-                "caption": "President Richard Nixon addressing the nation on television beside a map of Cambodia on 30 April 1970.",
+                "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
                 "content": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
                 "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
-                "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "src": "/units/usa/assets/sources/nixon-television-address.jpg",
+                "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
                 "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
                 "studio_voice_label": "From President Nixon’s Address t…"
               }
@@ -24248,12 +24279,12 @@ window.UNIT_DATA = {
                 "date": "30 April 1970",
                 "provenance": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
                 "attribution": "From President Richard Nixon's televised address to the nation from the Oval Office on 30 April 1970, justifying US and South Vietnamese cross-border attacks into Cambodia.",
-                "caption": "President Richard Nixon addressing the nation on television beside a map of Cambodia on 30 April 1970.",
+                "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
                 "content": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
                 "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
-                "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
-                "src": "/units/usa/assets/sources/nixon-television-address.jpg",
+                "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+                "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
                 "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
                 "studio_voice_label": "From President Nixon’s Address t…"
               }
@@ -24559,44 +24590,47 @@ window.UNIT_DATA = {
           "type": "speech_transcript",
           "title": "Source C: From President Nixon’s Address to the Nation Announcing the Cambodian Incursion (30 April 1970)",
           "date": "30 April 1970",
-          "image": "/units/usa/assets/sources/nixon-television-address.jpg",
-          "image_url": "/units/usa/assets/sources/nixon-television-address.jpg",
+          "image": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+          "image_url": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
           "attribution": "President Richard Nixon, Address to the Nation on the Situation in Southeast Asia (30 April 1970)",
           "question_badge": "Author's Purpose",
-          "question": "What was the purpose of President Nixon in delivering the televised address shown in Source C?",
+          "question": "What was the purpose of President Nixon in delivering the nationally broadcast 30 April 1970 address excerpted in Source C?",
           "model_answer": "Nixon's purpose was to justify the controversial expansion of the war into neutral Cambodia to destroy communist headquarters and supply sanctuaries. He sought to preempt anti-war criticism by framing the invasion not as an escalation, but as a decisive military strike necessary to protect departing American soldiers and guarantee 'peace with honour.'",
           "teacher_notes": {
             "source_context": "Public Papers of the Presidents: Richard Nixon, 1970. President Richard Nixon for The American electorate, anti-war activists, and the North Vietnamese leadership with the objective: To rally public support for a high-risk military offensive and warn that America would not act like 'a pitiful, helpless giant.'. **Hinge Question:** Why did the invasion of Cambodia trigger the largest wave of campus protests and student strikes in American history?",
             "hinge_question": "Why did the invasion of Cambodia trigger the largest wave of campus protests and student strikes in American history?"
           },
           "source_context": "Public Papers of the Presidents: Richard Nixon, 1970. President Richard Nixon for The American electorate, anti-war activists, and the North Vietnamese leadership with the objective: To rally public support for a high-risk military offensive and warn that America would not act like 'a pitiful, helpless giant.'.",
-          "src": "/units/usa/assets/sources/nixon-television-address.jpg",
-          "source": "/units/usa/assets/sources/nixon-television-address.jpg",
-          "caption": "President Richard Nixon delivering a televised address from the Oval Office with a map of Cambodia, 30 April 1970.",
+          "src": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+          "source": "/images/usa/kt3/usa_l12_nixon_broadcast_address_1970_nara.jpg",
+          "caption": "President Richard Nixon speaking forcefully into broadcast microphones while addressing the nation to defend U.S. Cold War policy (National Archives, NARA 194695, Public Domain), paired with his 30 April 1970 Cambodian incursion speech.",
           "text": "Tonight, American and South Vietnamese units will attack the headquarters for the entire Communist military operation in South Vietnam. A major responsibility for the ground operations is being assumed by South Vietnamese forces... This is not an invasion of Cambodia. The areas in which these attacks will take place are completely occupied and controlled by North Vietnamese forces... Our purpose is not to expand the war into Cambodia, but to end the war in Vietnam and to win the just peace we all desire.",
           "studio_audio": "/audio/sources/usa/lesson_3_4_sC.mp3",
-          "studio_voice_label": "From President Nixon’s Address t…"
+          "studio_voice_label": "From President Nixon’s Address t…",
+          "image_alt": "Black-and-white NARA photograph (194695) of President Richard Nixon leaning over broadcast microphones gesturing emphatically during a national speech."
         },
         {
           "id": "usa_lesson_3_4_b",
           "letter": "D",
           "type": "photograph",
-          "title": "Source D: South Vietnamese ARVN Troops Clinging to Helicopter Skids in Chaotic Retreat from Laos During Operation Lam Son 719 (March 1971)",
-          "date": "March 1971",
-          "caption": "South Vietnamese ARVN soldiers desperately clinging to the landing skids of an overloaded US evacuation helicopter during the disastrous retreat from Laos during Operation Lam Son 719 (March 1971).",
-          "image": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-          "image_url": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-          "attribution": "Larry Burrows / Associated Press Archive",
+          "title": "Source D: South Vietnamese (ARVN) 1st Armored Brigade Column on Route 9 in Laos During Operation Lam Son 719 (1971)",
+          "date": "February–March 1971",
+          "caption": "Armored Cavalry Assault Vehicles (ACAVs) and troops of the South Vietnamese (ARVN) 1st Armored Brigade along Route 9 in Laos during Operation Lam Son 719 (1971, U.S. Department of the Army, Public Domain).",
+          "image": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+          "image_url": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+          "attribution": "U.S. Department of the Army / National Archives (Public Domain)",
           "question_badge": "Historical Context",
           "question": "Explain how the military disaster depicted in Source D exposed the fatal flaw of Nixon's 'Vietnamisation' policy.",
-          "model_answer": "Source D exposed that the South Vietnamese army (ARVN) was incapable of fighting North Vietnamese regulars without massive American ground and air support. Operation Lam Son 719 was intended to prove that ARVN could operate independently; instead, it turned into a catastrophic rout where soldiers panicked and clung to the skids of overloaded evacuation helicopters.",
+          "model_answer": "Operation Lam Son 719 was launched in February 1971 to test Nixon’s \"Vietnamisation\" policy by sending South Vietnamese ARVN ground forces into Laos along Route 9—backed only by U.S. airpower—to cut the Ho Chi Minh Trail. Encountering fierce North Vietnamese counter-attacks and losing roughly half its armoured and infantry strength before retreating, ARVN’s failure showed South Vietnam could not survive without massive American support.",
           "teacher_notes": {
-            "source_context": "Larry Burrows / Associated Press Archive. Associated Press photojournalist for The American public and congressional military committees with the objective: To record the chaotic, desperate retreat of South Vietnamese forces from cross-border combat in Laos.. **Hinge Question:** Why was the South Vietnamese officer corps so plagued by corruption, political patronage, and military incompetence?",
-            "hinge_question": "Why was the South Vietnamese officer corps so plagued by corruption, political patronage, and military incompetence?"
+            "source_context": "U.S. Department of the Army Official Archive (Donn A. Starry, Mounted Combat in Vietnam; Public Domain). Under the Cooper–Church Amendment barring U.S. ground troops from Laos, the February–March 1971 Route 9 offensive relied on ARVN armoured columns supported by American helicopters—ending in a costly withdrawal that exposed Vietnamisation’s military limits. Class Discussion: Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?",
+            "hinge_question": "Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?"
           },
-          "source_context": "Larry Burrows / Associated Press Archive. Associated Press photojournalist for The American public and congressional military committees with the objective: To record the chaotic, desperate retreat of South Vietnamese forces from cross-border combat in Laos..",
-          "src": "/units/usa/assets/sources/arvn-troops-combat.jpg",
-          "source": "/units/usa/assets/sources/arvn-troops-combat.jpg"
+          "source_context": "U.S. Department of the Army Official Archive (Donn A. Starry, Mounted Combat in Vietnam; Public Domain). Under the Cooper–Church Amendment barring U.S. ground troops from Laos, the February–March 1971 Route 9 offensive relied on ARVN armoured columns supported by American helicopters—ending in a costly withdrawal that exposed Vietnamisation’s military limits. Class Discussion: Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?",
+          "src": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+          "source": "/images/usa/kt3/usa_l12_lam_son_719_arvn_laos_1971_nara.jpg",
+          "image_alt": "Black-and-white U.S. Army photograph showing South Vietnamese soldiers standing beside parked jeeps and an Armored Cavalry Assault Vehicle along dirt Route 9 cut into forested Laotian hills during Operation Lam Son 719 (1971).",
+          "hinge_question": "Why did the breakdown of Operation Lam Son 719 deal such a severe blow to public confidence in Nixon’s Vietnamisation strategy?"
         },
         {
           "id": "usa_lesson_3_4_e",
@@ -25414,23 +25448,24 @@ window.UNIT_DATA = {
             {
               "id": "usa_lesson_4_1_c",
               "letter": "B",
-              "type": "investigative_letter",
+              "type": "photograph",
               "title": "Source B: US Army Combat Photographer Ronald L. Haeberle's Photograph of Soldiers Burning Dwellings in My Lai (16 March 1968)",
-              "date": "29 March 1969",
+              "date": "16 March 1968",
               "caption": "US Army combat photographer Ronald L. Haeberle's photograph documenting American infantrymen setting fire to thatched civilian dwellings in My Lai village (16 March 1968).",
               "image": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
               "image_url": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
-              "attribution": "Congressional Record, 91st Congress, 1st Session, Washington D.C.",
+              "attribution": "SP4 Ronald L. Haeberle / U.S. Army Official Photograph (Public Domain)",
               "question_badge": "Author's Purpose",
-              "question": "What was the purpose of veteran Ron Ridenhour in sending detailed investigative evidence to thirty members of Congress in Source B?",
-              "model_answer": "Ridenhour's purpose was to break through the military cover-up that had concealed the murder of over 500 unarmed Vietnamese civilians by Charlie Company for over a year. By sending thirty registered letters containing specific eyewitness testimonies, he ensured that military authorities could no longer bury the atrocity.",
+              "question": "What was the impact of official U.S. Army photographs like Ronald Haeberle’s Source B—exposed alongside veteran Ron Ridenhour’s 1969 letters—once they reached the American public?",
+              "model_answer": "Haeberle’s stark photograph of an American soldier setting fire to a civilian thatched hut in My Lai—published in 1969 after veteran Ron Ridenhour’s letters broke the military cover-up—shattered official claims of a disciplined \"hearts and minds\" campaign. Concrete photographic proof of atrocities at My Lai outraged Americans, fuelled anti-war protests, and deepened distrust of military and presidential credibility.",
               "teacher_notes": {
-                "source_context": "Congressional Record, 91st Congress, 1st Session, Washington D.C.. Ron Ridenhour, Vietnam veteran who gathered accounts from fellow soldiers for Thirty members of Congress, the Secretary of Defense, and the Joint Chiefs of Staff with the objective: To demand an official congressional and military investigation into widespread atrocities and hold perpetrators accountable.. **Hinge Question:** Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
+                "source_context": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer (16 March 1968, Peers Inquiry Exhibit P-14). Kept concealed during a year-long military cover-up until veteran Ron Ridenhour’s March 1969 letters forced an official investigation, Haeberle’s images provided irrefutable visual evidence of Charlie Company’s destruction of My Lai village. Class Discussion: Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
                 "hinge_question": "Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?"
               },
-              "source_context": "Congressional Record, 91st Congress, 1st Session, Washington D.C.. Ron Ridenhour, Vietnam veteran who gathered accounts from fellow soldiers for Thirty members of Congress, the Secretary of Defense, and the Joint Chiefs of Staff with the objective: To demand an official congressional and military investigation into widespread atrocities and hold perpetrators accountable..",
+              "source_context": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer (16 March 1968, Peers Inquiry Exhibit P-14). Kept concealed during a year-long military cover-up until veteran Ron Ridenhour’s March 1969 letters forced an official investigation, Haeberle’s images provided irrefutable visual evidence of Charlie Company’s destruction of My Lai village. Class Discussion: Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
               "src": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
-              "source": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg"
+              "source": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
+              "hinge_question": "Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?"
             }
           ],
           "isReversed": true,
@@ -25495,22 +25530,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_4_1_b",
               "letter": "D",
               "type": "photograph",
-              "title": "Source D: Ohio National Guardsmen Advancing with Fixed Bayonets Toward Unarmed Demonstrators at Kent State University (4 May 1970)",
+              "title": "Source D: Ohio National Guardsmen Dispersing Student Demonstrators with Tear Gas on Kent State Commons (4 May 1970)",
               "date": "4 May 1970",
-              "caption": "Armed Ohio National Guardsmen with fixed bayonets advancing toward unarmed student demonstrators on the campus of Kent State University moments before opening fire (4 May 1970).",
+              "caption": "Wide-angle archival photograph across Kent State University Commons showing student protesters scattering through clouds of arcing tear gas while Ohio National Guardsmen form a line across the distant lawn (4 May 1970).",
               "image": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
               "image_url": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
-              "attribution": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971)",
+              "attribution": "Kent State University Shootings Photographic Archive (4 May 1970)",
               "question_badge": "Historical Context",
               "question": "Explain how the tragic shooting at Kent State University depicted in Source D affected the national anti-war movement.",
               "model_answer": "The killing of four unarmed white college students by state troops brought the violence of the war directly home to middle-class America. The tragedy triggered an unprecedented national student strike, shutting down over 450 colleges and universities as four million students protested, demonstrating that the war was tearing the nation itself apart.",
               "teacher_notes": {
-                "source_context": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971). John Filo, journalism student at Kent State University for National and global news media with the objective: To record the horrifying reality of military force being unleashed against domestic student demonstrators.. **Hinge Question:** Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
+                "source_context": "Kent State University Photographic Archive (4 May 1970). Following President Nixon’s announcement of the Cambodian incursion, Ohio National Guardsmen deployed to Kent State fired tear gas to clear demonstrators across the Commons before opening live rifle fire shortly afterward—killing four students and injuring nine. Class Discussion: Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
                 "hinge_question": "Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?"
               },
-              "source_context": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971). John Filo, journalism student at Kent State University for National and global news media with the objective: To record the horrifying reality of military force being unleashed against domestic student demonstrators..",
+              "source_context": "Kent State University Photographic Archive (4 May 1970). Following President Nixon’s announcement of the Cambodian incursion, Ohio National Guardsmen deployed to Kent State fired tear gas to clear demonstrators across the Commons before opening live rifle fire shortly afterward—killing four students and injuring nine. Class Discussion: Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
               "src": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
-              "source": "/units/usa/assets/sources/kent-state-protests-1970.jpg"
+              "source": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
+              "image_alt": "Archival wide photograph of Kent State University Commons on 4 May 1970 showing students running through billowing tear-gas canisters while National Guardsmen stand across the distant grass.",
+              "hinge_question": "Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?"
             }
           ],
           "isReversed": true,
@@ -26860,23 +26897,24 @@ window.UNIT_DATA = {
         {
           "id": "usa_lesson_4_1_c",
           "letter": "B",
-          "type": "investigative_letter",
+          "type": "photograph",
           "title": "Source B: US Army Combat Photographer Ronald L. Haeberle's Photograph of Soldiers Burning Dwellings in My Lai (16 March 1968)",
-          "date": "29 March 1969",
+          "date": "16 March 1968",
           "caption": "US Army combat photographer Ronald L. Haeberle's photograph documenting American infantrymen setting fire to thatched civilian dwellings in My Lai village (16 March 1968).",
           "image": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
           "image_url": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
-          "attribution": "Congressional Record, 91st Congress, 1st Session, Washington D.C.",
+          "attribution": "SP4 Ronald L. Haeberle / U.S. Army Official Photograph (Public Domain)",
           "question_badge": "Author's Purpose",
-          "question": "What was the purpose of veteran Ron Ridenhour in sending detailed investigative evidence to thirty members of Congress in Source B?",
-          "model_answer": "Ridenhour's purpose was to break through the military cover-up that had concealed the murder of over 500 unarmed Vietnamese civilians by Charlie Company for over a year. By sending thirty registered letters containing specific eyewitness testimonies, he ensured that military authorities could no longer bury the atrocity.",
+          "question": "What was the impact of official U.S. Army photographs like Ronald Haeberle’s Source B—exposed alongside veteran Ron Ridenhour’s 1969 letters—once they reached the American public?",
+          "model_answer": "Haeberle’s stark photograph of an American soldier setting fire to a civilian thatched hut in My Lai—published in 1969 after veteran Ron Ridenhour’s letters broke the military cover-up—shattered official claims of a disciplined \"hearts and minds\" campaign. Concrete photographic proof of atrocities at My Lai outraged Americans, fuelled anti-war protests, and deepened distrust of military and presidential credibility.",
           "teacher_notes": {
-            "source_context": "Congressional Record, 91st Congress, 1st Session, Washington D.C.. Ron Ridenhour, Vietnam veteran who gathered accounts from fellow soldiers for Thirty members of Congress, the Secretary of Defense, and the Joint Chiefs of Staff with the objective: To demand an official congressional and military investigation into widespread atrocities and hold perpetrators accountable.. **Hinge Question:** Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
+            "source_context": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer (16 March 1968, Peers Inquiry Exhibit P-14). Kept concealed during a year-long military cover-up until veteran Ron Ridenhour’s March 1969 letters forced an official investigation, Haeberle’s images provided irrefutable visual evidence of Charlie Company’s destruction of My Lai village. Class Discussion: Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
             "hinge_question": "Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?"
           },
-          "source_context": "Congressional Record, 91st Congress, 1st Session, Washington D.C.. Ron Ridenhour, Vietnam veteran who gathered accounts from fellow soldiers for Thirty members of Congress, the Secretary of Defense, and the Joint Chiefs of Staff with the objective: To demand an official congressional and military investigation into widespread atrocities and hold perpetrators accountable..",
+          "source_context": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer (16 March 1968, Peers Inquiry Exhibit P-14). Kept concealed during a year-long military cover-up until veteran Ron Ridenhour’s March 1969 letters forced an official investigation, Haeberle’s images provided irrefutable visual evidence of Charlie Company’s destruction of My Lai village. Class Discussion: Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?",
           "src": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
-          "source": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg"
+          "source": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
+          "hinge_question": "Why did the revelation of the My Lai Massacre shatter the moral certainty of millions of Americans regarding the righteousness of the war?"
         },
         {
           "id": "usa_lesson_4_1_a",
@@ -26903,22 +26941,24 @@ window.UNIT_DATA = {
           "id": "usa_lesson_4_1_b",
           "letter": "D",
           "type": "photograph",
-          "title": "Source D: Ohio National Guardsmen Advancing with Fixed Bayonets Toward Unarmed Demonstrators at Kent State University (4 May 1970)",
+          "title": "Source D: Ohio National Guardsmen Dispersing Student Demonstrators with Tear Gas on Kent State Commons (4 May 1970)",
           "date": "4 May 1970",
-          "caption": "Armed Ohio National Guardsmen with fixed bayonets advancing toward unarmed student demonstrators on the campus of Kent State University moments before opening fire (4 May 1970).",
+          "caption": "Wide-angle archival photograph across Kent State University Commons showing student protesters scattering through clouds of arcing tear gas while Ohio National Guardsmen form a line across the distant lawn (4 May 1970).",
           "image": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
           "image_url": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
-          "attribution": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971)",
+          "attribution": "Kent State University Shootings Photographic Archive (4 May 1970)",
           "question_badge": "Historical Context",
           "question": "Explain how the tragic shooting at Kent State University depicted in Source D affected the national anti-war movement.",
           "model_answer": "The killing of four unarmed white college students by state troops brought the violence of the war directly home to middle-class America. The tragedy triggered an unprecedented national student strike, shutting down over 450 colleges and universities as four million students protested, demonstrating that the war was tearing the nation itself apart.",
           "teacher_notes": {
-            "source_context": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971). John Filo, journalism student at Kent State University for National and global news media with the objective: To record the horrifying reality of military force being unleashed against domestic student demonstrators.. **Hinge Question:** Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
+            "source_context": "Kent State University Photographic Archive (4 May 1970). Following President Nixon’s announcement of the Cambodian incursion, Ohio National Guardsmen deployed to Kent State fired tear gas to clear demonstrators across the Commons before opening live rifle fire shortly afterward—killing four students and injuring nine. Class Discussion: Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
             "hinge_question": "Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?"
           },
-          "source_context": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971). John Filo, journalism student at Kent State University for National and global news media with the objective: To record the horrifying reality of military force being unleashed against domestic student demonstrators..",
+          "source_context": "Kent State University Photographic Archive (4 May 1970). Following President Nixon’s announcement of the Cambodian incursion, Ohio National Guardsmen deployed to Kent State fired tear gas to clear demonstrators across the Commons before opening live rifle fire shortly afterward—killing four students and injuring nine. Class Discussion: Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?",
           "src": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
-          "source": "/units/usa/assets/sources/kent-state-protests-1970.jpg"
+          "source": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
+          "image_alt": "Archival wide photograph of Kent State University Commons on 4 May 1970 showing students running through billowing tear-gas canisters while National Guardsmen stand across the distant grass.",
+          "hinge_question": "Why was the public reaction to the Kent State shootings so deeply polarised between student grief and conservative support for the National Guard?"
         },
         {
           "id": "usa_lesson_4_1_e",
@@ -27736,23 +27776,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_4_2_c",
               "letter": "B",
               "type": "photograph",
-              "title": "Source B: Construction Workers in Hard Hats Clashing with Anti-War Student Protesters at Federal Hall in New York City (8 May 1970)",
-              "date": "8 May 1970",
-              "caption": "Blue-collar construction and industrial workers wearing hard hats rallying enthusiastically to greet President Richard Nixon (National Archives): in May 1970, New York hard-hat workers clashed violently with anti-war student demonstrators near Wall Street and marched in support of the administration’s Vietnam policy.",
+              "title": "Source B: President Richard Nixon Greeting Hard-Hatted Construction Workers (1970, National Archives)",
+              "date": "May 1970",
+              "caption": "President Richard Nixon smiling and reaching up to shake hands with hard-hatted construction and industrial workers cheering from steel scaffolding (White House Photo Office / National Archives, Public Domain).",
               "image": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
-              "image_url": "/units/usa/assets/sources/hard-hat-riot-1970.jpg",
-              "attribution": "Don Hogan Charles photograph / The New York Times Archive",
+              "image_url": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
+              "attribution": "White House Photo Office / U.S. National Archives (NARA, Public Domain)",
               "question_badge": "Historical Context",
-              "question": "Explain the social and class tensions that triggered the 'Hard Hat Riot' depicted in Source B.",
-              "model_answer": "The Hard Hat Riot reflected deep working-class anger toward privileged college students who had draft deferments while working-class sons were drafted and killed. When anti-war students rallied after Kent State, 200 construction workers attacked them with steel rebar and wrenches while singing 'The Star-Spangled Banner,' cheered on by Wall Street office workers.",
+              "question": "Explain the social and class tensions that prompted working-class construction workers to rally behind President Nixon (Source B) after the May 1970 \"Hard Hat\" demonstrations.",
+              "model_answer": "Blue-collar resentment grew against privileged college anti-war protesters who held student draft deferments while working-class sons fought and died in Vietnam. Following the May 1970 Wall Street \"Hard Hat\" pro-war rallies—after which construction workers clashed with anti-war students—Nixon courted union workers, framing them as patriotic members of his \"Silent Majority\" in contrast to campus radicals.",
               "teacher_notes": {
-                "source_context": "Don Hogan Charles photograph / The New York Times Archive. Don Hogan Charles, staff photographer for The New York Times for Readers of The New York Times and national news networks with the objective: To capture the violent physical clash between blue-collar patriotic workers and affluent anti-war student demonstrators.. **Hinge Question:** How did the 'Hard Hat Riot' demonstrate that the Vietnam War was as much a domestic class war as an overseas military conflict?",
-                "hinge_question": "How did the 'Hard Hat Riot' demonstrate that the Vietnam War was as much a domestic class war as an overseas military conflict?"
+                "source_context": "White House Photo Office / U.S. National Archives (1970). After New York construction workers marched in support of Nixon’s Vietnam policy and clashed with student protesters on 8 May 1970, Nixon deliberately cultivated hard-hatted union workers—aligning patriotic blue-collar anger against anti-war demonstrators. Class Discussion: How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?",
+                "hinge_question": "How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?"
               },
-              "source_context": "Don Hogan Charles photograph / The New York Times Archive. Don Hogan Charles, staff photographer for The New York Times for Readers of The New York Times and national news networks with the objective: To capture the violent physical clash between blue-collar patriotic workers and affluent anti-war student demonstrators..",
+              "source_context": "White House Photo Office / U.S. National Archives (1970). After New York construction workers marched in support of Nixon’s Vietnam policy and clashed with student protesters on 8 May 1970, Nixon deliberately cultivated hard-hatted union workers—aligning patriotic blue-collar anger against anti-war demonstrators. Class Discussion: How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?",
               "src": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
-              "source": "/units/usa/assets/sources/hard-hat-riot-1970.jpg",
-              "image_alt": "Blue-collar construction and shipyard workers wearing safety hard hats leaning from steel scaffolding to cheer and shake hands with President Richard Nixon (NARA)"
+              "source": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
+              "image_alt": "Blue-collar construction and shipyard workers wearing safety hard hats leaning from steel scaffolding to cheer and shake hands with President Richard Nixon (NARA)",
+              "hinge_question": "How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?"
             }
           ],
           "isReversed": true,
@@ -27775,24 +27816,25 @@ window.UNIT_DATA = {
             {
               "id": "usa_lesson_4_2_e",
               "letter": "C",
-              "type": "editorial",
+              "type": "photograph",
               "title": "Source C: Archival Photograph of Construction Union Hard Hats on the White House Cabinet Table Following the Hard Hat Riots (26 May 1970)",
-              "date": "11 May 1970",
+              "date": "26 May 1970",
               "caption": "Construction union hard hats—topped with an American flag and emblazoned \"NIXON\"—displayed down the White House Cabinet Room table following President Nixon’s 26 May 1970 meeting with New York Building and Construction Trades Council president Peter J. Brennan and union leaders.",
               "image": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
-              "image_url": "/units/usa/assets/sources/hard_hat_riot_cabinet_table_1970.jpg",
-              "attribution": "New York Daily News Editorial Board, May 1970",
+              "image_url": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
+              "attribution": "White House Photo Office / Library of Congress (26 May 1970, Public Domain)",
               "question_badge": "Cross-Referencing",
-              "question": "How does the editorial stance in Source C corroborate President Nixon's rhetoric in the 'Silent Majority' address (Source A)?",
-              "model_answer": "Source C strongly corroborates Source A by celebrating the construction workers as the true heart of patriotic America. The paper argued that working men had endured enough insults to the flag, desecration of national symbols, and lawlessness from spoiled campus radicals, echoing Nixon's framing of a decent, hard-working majority confronting minority anarchy.",
+              "question": "How does the symbolic display of union hard hats on the White House Cabinet table in Source C corroborate President Nixon’s \"Silent Majority\" strategy (Source A)?",
+              "model_answer": "Source C corroborates Source A by turning Nixon’s rhetoric about a patriotic \"Silent Majority\" into White House political theatre. Receiving gift hard hats—one bearing an American flag and emblazoned \"NIXON\"—from New York Building Trades leader Peter Brennan inside the Cabinet Room allowed Nixon to claim organised blue-collar labour stood firmly with him against anti-war campus protesters.",
               "teacher_notes": {
-                "source_context": "New York Daily News Editorial Board, May 1970. The Editorial Board of the New York Daily News (the nation's largest circulation tabloid) for Millions of working-class and trade-union readers in the New York metropolitan area with the objective: To defend blue-collar patriotism and legitimise popular resistance against campus radicalism.. **Hinge Question:** How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
+                "source_context": "White House Photo Office / Library of Congress (26 May 1970). Two weeks after New York construction workers clashed with anti-war students near Wall Street, Building and Construction Trades Council president Peter J. Brennan presented Nixon with hard hats inside the Cabinet Room—symbolising blue-collar alignment behind the administration. Class Discussion: How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
                 "hinge_question": "How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?"
               },
-              "source_context": "New York Daily News Editorial Board, May 1970. The Editorial Board of the New York Daily News (the nation's largest circulation tabloid) for Millions of working-class and trade-union readers in the New York metropolitan area with the objective: To defend blue-collar patriotism and legitimise popular resistance against campus radicalism..",
+              "source_context": "White House Photo Office / Library of Congress (26 May 1970). Two weeks after New York construction workers clashed with anti-war students near Wall Street, Building and Construction Trades Council president Peter J. Brennan presented Nixon with hard hats inside the Cabinet Room—symbolising blue-collar alignment behind the administration. Class Discussion: How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
               "src": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
-              "source": "/units/usa/assets/sources/hard_hat_riot_cabinet_table_1970.jpg",
-              "image_alt": "Construction union hard hats—including one emblazoned \"NIXON\" topped with a miniature American flag and another marked \"Safety First\"—arrayed down the White House Cabinet Room table on 26 May 1970"
+              "source": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
+              "image_alt": "Construction union hard hats—including one emblazoned \"NIXON\" topped with a miniature American flag and another marked \"Safety First\"—arrayed down the White House Cabinet Room table on 26 May 1970",
+              "hinge_question": "How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?"
             }
           ],
           "isReversed": true,
@@ -28595,45 +28637,47 @@ window.UNIT_DATA = {
           "id": "usa_lesson_4_2_c",
           "letter": "B",
           "type": "photograph",
-          "title": "Source B: Construction Workers in Hard Hats Clashing with Anti-War Student Protesters at Federal Hall in New York City (8 May 1970)",
-          "date": "8 May 1970",
-          "caption": "Blue-collar construction and industrial workers wearing hard hats rallying enthusiastically to greet President Richard Nixon (National Archives): in May 1970, New York hard-hat workers clashed violently with anti-war student demonstrators near Wall Street and marched in support of the administration’s Vietnam policy.",
+          "title": "Source B: President Richard Nixon Greeting Hard-Hatted Construction Workers (1970, National Archives)",
+          "date": "May 1970",
+          "caption": "President Richard Nixon smiling and reaching up to shake hands with hard-hatted construction and industrial workers cheering from steel scaffolding (White House Photo Office / National Archives, Public Domain).",
           "image": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
-          "image_url": "/units/usa/assets/sources/hard-hat-riot-1970.jpg",
-          "attribution": "Don Hogan Charles photograph / The New York Times Archive",
+          "image_url": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
+          "attribution": "White House Photo Office / U.S. National Archives (NARA, Public Domain)",
           "question_badge": "Historical Context",
-          "question": "Explain the social and class tensions that triggered the 'Hard Hat Riot' depicted in Source B.",
-          "model_answer": "The Hard Hat Riot reflected deep working-class anger toward privileged college students who had draft deferments while working-class sons were drafted and killed. When anti-war students rallied after Kent State, 200 construction workers attacked them with steel rebar and wrenches while singing 'The Star-Spangled Banner,' cheered on by Wall Street office workers.",
+          "question": "Explain the social and class tensions that prompted working-class construction workers to rally behind President Nixon (Source B) after the May 1970 \"Hard Hat\" demonstrations.",
+          "model_answer": "Blue-collar resentment grew against privileged college anti-war protesters who held student draft deferments while working-class sons fought and died in Vietnam. Following the May 1970 Wall Street \"Hard Hat\" pro-war rallies—after which construction workers clashed with anti-war students—Nixon courted union workers, framing them as patriotic members of his \"Silent Majority\" in contrast to campus radicals.",
           "teacher_notes": {
-            "source_context": "Don Hogan Charles photograph / The New York Times Archive. Don Hogan Charles, staff photographer for The New York Times for Readers of The New York Times and national news networks with the objective: To capture the violent physical clash between blue-collar patriotic workers and affluent anti-war student demonstrators.. **Hinge Question:** How did the 'Hard Hat Riot' demonstrate that the Vietnam War was as much a domestic class war as an overseas military conflict?",
-            "hinge_question": "How did the 'Hard Hat Riot' demonstrate that the Vietnam War was as much a domestic class war as an overseas military conflict?"
+            "source_context": "White House Photo Office / U.S. National Archives (1970). After New York construction workers marched in support of Nixon’s Vietnam policy and clashed with student protesters on 8 May 1970, Nixon deliberately cultivated hard-hatted union workers—aligning patriotic blue-collar anger against anti-war demonstrators. Class Discussion: How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?",
+            "hinge_question": "How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?"
           },
-          "source_context": "Don Hogan Charles photograph / The New York Times Archive. Don Hogan Charles, staff photographer for The New York Times for Readers of The New York Times and national news networks with the objective: To capture the violent physical clash between blue-collar patriotic workers and affluent anti-war student demonstrators..",
+          "source_context": "White House Photo Office / U.S. National Archives (1970). After New York construction workers marched in support of Nixon’s Vietnam policy and clashed with student protesters on 8 May 1970, Nixon deliberately cultivated hard-hatted union workers—aligning patriotic blue-collar anger against anti-war demonstrators. Class Discussion: How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?",
           "src": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
-          "source": "/units/usa/assets/sources/hard-hat-riot-1970.jpg",
-          "image_alt": "Blue-collar construction and shipyard workers wearing safety hard hats leaning from steel scaffolding to cheer and shake hands with President Richard Nixon (NARA)"
+          "source": "/images/usa/kt4/usa_kt4_l14_s1_nixon_hardhat_workers_nara.jpg",
+          "image_alt": "Blue-collar construction and shipyard workers wearing safety hard hats leaning from steel scaffolding to cheer and shake hands with President Richard Nixon (NARA)",
+          "hinge_question": "How did Nixon turn class resentment over Vietnam and the draft into durable working-class support for his Silent Majority coalition?"
         },
         {
           "id": "usa_lesson_4_2_e",
           "letter": "C",
-          "type": "editorial",
+          "type": "photograph",
           "title": "Source C: Archival Photograph of Construction Union Hard Hats on the White House Cabinet Table Following the Hard Hat Riots (26 May 1970)",
-          "date": "11 May 1970",
+          "date": "26 May 1970",
           "caption": "Construction union hard hats—topped with an American flag and emblazoned \"NIXON\"—displayed down the White House Cabinet Room table following President Nixon’s 26 May 1970 meeting with New York Building and Construction Trades Council president Peter J. Brennan and union leaders.",
           "image": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
-          "image_url": "/units/usa/assets/sources/hard_hat_riot_cabinet_table_1970.jpg",
-          "attribution": "New York Daily News Editorial Board, May 1970",
+          "image_url": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
+          "attribution": "White House Photo Office / Library of Congress (26 May 1970, Public Domain)",
           "question_badge": "Cross-Referencing",
-          "question": "How does the editorial stance in Source C corroborate President Nixon's rhetoric in the 'Silent Majority' address (Source A)?",
-          "model_answer": "Source C strongly corroborates Source A by celebrating the construction workers as the true heart of patriotic America. The paper argued that working men had endured enough insults to the flag, desecration of national symbols, and lawlessness from spoiled campus radicals, echoing Nixon's framing of a decent, hard-working majority confronting minority anarchy.",
+          "question": "How does the symbolic display of union hard hats on the White House Cabinet table in Source C corroborate President Nixon’s \"Silent Majority\" strategy (Source A)?",
+          "model_answer": "Source C corroborates Source A by turning Nixon’s rhetoric about a patriotic \"Silent Majority\" into White House political theatre. Receiving gift hard hats—one bearing an American flag and emblazoned \"NIXON\"—from New York Building Trades leader Peter Brennan inside the Cabinet Room allowed Nixon to claim organised blue-collar labour stood firmly with him against anti-war campus protesters.",
           "teacher_notes": {
-            "source_context": "New York Daily News Editorial Board, May 1970. The Editorial Board of the New York Daily News (the nation's largest circulation tabloid) for Millions of working-class and trade-union readers in the New York metropolitan area with the objective: To defend blue-collar patriotism and legitimise popular resistance against campus radicalism.. **Hinge Question:** How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
+            "source_context": "White House Photo Office / Library of Congress (26 May 1970). Two weeks after New York construction workers clashed with anti-war students near Wall Street, Building and Construction Trades Council president Peter J. Brennan presented Nixon with hard hats inside the Cabinet Room—symbolising blue-collar alignment behind the administration. Class Discussion: How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
             "hinge_question": "How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?"
           },
-          "source_context": "New York Daily News Editorial Board, May 1970. The Editorial Board of the New York Daily News (the nation's largest circulation tabloid) for Millions of working-class and trade-union readers in the New York metropolitan area with the objective: To defend blue-collar patriotism and legitimise popular resistance against campus radicalism..",
+          "source_context": "White House Photo Office / Library of Congress (26 May 1970). Two weeks after New York construction workers clashed with anti-war students near Wall Street, Building and Construction Trades Council president Peter J. Brennan presented Nixon with hard hats inside the Cabinet Room—symbolising blue-collar alignment behind the administration. Class Discussion: How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?",
           "src": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
-          "source": "/units/usa/assets/sources/hard_hat_riot_cabinet_table_1970.jpg",
-          "image_alt": "Construction union hard hats—including one emblazoned \"NIXON\" topped with a miniature American flag and another marked \"Safety First\"—arrayed down the White House Cabinet Room table on 26 May 1970"
+          "source": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
+          "image_alt": "Construction union hard hats—including one emblazoned \"NIXON\" topped with a miniature American flag and another marked \"Safety First\"—arrayed down the White House Cabinet Room table on 26 May 1970",
+          "hinge_question": "How did Nixon successfully recruit traditional working-class Democratic union voters into the new Republican majority in 1972?"
         },
         {
           "id": "usa_lesson_4_2_d",
@@ -31124,7 +31168,7 @@ window.UNIT_DATA = {
               "question": "Look closely at the infantryman's open-collared uniform, heavy M60 machine gun, chest-draped ammunition belt, and knee-deep muddy canal in Source A. What do these physical burdens and surroundings imply about why superior U.S. firepower struggled against guerrilla warfare in the Mekong Delta?",
               "model_answer": "Hauling a heavy M60 machine gun and linked ammunition belt while wading knee-deep through flooded tall grass shows how waterlogged terrain slowed and exhausted heavily armed American patrols. Operating in dense vegetation and oppressive heat against elusive guerrilla fighters denied U.S. infantry clear battle lines and eroded troop morale.",
               "teacher_notes": {
-                "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen..",
+                "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen.. **Hinge Question:** Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?",
                 "hinge_question": "Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?"
               },
               "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen..",
@@ -31234,22 +31278,24 @@ window.UNIT_DATA = {
               "id": "usa_lesson_4_4_b",
               "letter": "B",
               "type": "photograph",
-              "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Traversing the Mountainous Spine of the Truong Son (Ho Chi Minh Trail) (c. 1968)",
+              "title": "Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail)",
               "date": "c. 1968",
-              "caption": "Archival photograph of a camouflaged North Vietnamese transport column using carts and bicycles to haul artillery shells across the rugged Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-              "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-              "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-              "attribution": "Museum of the Vietnamese Revolution, Hanoi",
+              "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+              "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "attribution": "Captured PAVN/NLF Photograph via Wikimedia Commons (Public Domain)",
               "question_badge": "Historical Context",
               "question": "Explain how the relentless flow of supplies illustrated in Source B neutralised the military superiority of the United States.",
               "model_answer": "Source B illustrates the fatal asymmetry of the conflict. While the United States deployed advanced jet bombers, helicopters, and millions of tons of artillery, North Vietnam matched it with patient, low-tech logistical resilience; the Ho Chi Minh Trail was continually repaired by hundreds of thousands of volunteers, ensuring that communist troops in the South were always resupplied.",
               "teacher_notes": {
-                "source_context": "Museum of the Vietnamese Revolution, Hanoi. North Vietnamese state documentary archive for International socialist allies and the Vietnamese people with the objective: To commemorate the epic logistical achievement that sustained the anti-imperialist liberation struggle.. **Hinge Question:** Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+                "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
                 "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
               },
-              "source_context": "Museum of the Vietnamese Revolution, Hanoi. North Vietnamese state documentary archive for International socialist allies and the Vietnamese people with the objective: To commemorate the epic logistical achievement that sustained the anti-imperialist liberation struggle..",
-              "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-              "source": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+              "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+              "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "source": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "image_alt": "Black-and-white photograph of porters with large shoulder-borne supply crates climbing steep log ladders through dense mountain jungle along the Ho Chi Minh Trail.",
+              "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
             }
           ],
           "isReversed": true,
@@ -31955,14 +32001,14 @@ window.UNIT_DATA = {
                 "sourceLetter": "B",
                 "label": "Source B",
                 "type": "photograph",
-                "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Along the Ho Chi Minh Trail (c. 1968)",
+                "title": "Source B: Porters Hauling Supply Crates Up Steep Mountain Ladders on the Ho Chi Minh Trail (Truong Son)",
                 "date": "c. 1968",
                 "provenance": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
                 "attribution": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-                "caption": "Archival photograph of North Vietnamese porters in pith helmets and sandals pushing reinforced pack bicycles steered with wooden pole extensions and laden with heavy wooden crates and burlap sacks along the Ho Chi Minh Trail (c. 1968).",
-                "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+                "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+                "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg"
               },
               {
                 "letter": "C",
@@ -32123,14 +32169,14 @@ window.UNIT_DATA = {
                 "sourceLetter": "B",
                 "label": "Source B",
                 "type": "photograph",
-                "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Along the Ho Chi Minh Trail (c. 1968)",
+                "title": "Source B: Porters Hauling Supply Crates Up Steep Mountain Ladders on the Ho Chi Minh Trail (Truong Son)",
                 "date": "c. 1968",
                 "provenance": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
                 "attribution": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-                "caption": "Archival photograph of North Vietnamese porters in pith helmets and sandals pushing reinforced pack bicycles steered with wooden pole extensions and laden with heavy wooden crates and burlap sacks along the Ho Chi Minh Trail (c. 1968).",
-                "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+                "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+                "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg"
               },
               {
                 "letter": "C",
@@ -32264,14 +32310,14 @@ window.UNIT_DATA = {
                 "sourceLetter": "B",
                 "label": "Source B",
                 "type": "photograph",
-                "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Along the Ho Chi Minh Trail (c. 1968)",
+                "title": "Source B: Porters Hauling Supply Crates Up Steep Mountain Ladders on the Ho Chi Minh Trail (Truong Son)",
                 "date": "c. 1968",
                 "provenance": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
                 "attribution": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-                "caption": "Archival photograph of North Vietnamese porters in pith helmets and sandals pushing reinforced pack bicycles steered with wooden pole extensions and laden with heavy wooden crates and burlap sacks along the Ho Chi Minh Trail (c. 1968).",
-                "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+                "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+                "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg"
               },
               {
                 "letter": "C",
@@ -32442,14 +32488,14 @@ window.UNIT_DATA = {
                 "sourceLetter": "B",
                 "label": "Source B",
                 "type": "photograph",
-                "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Along the Ho Chi Minh Trail (c. 1968)",
+                "title": "Source B: Porters Hauling Supply Crates Up Steep Mountain Ladders on the Ho Chi Minh Trail (Truong Son)",
                 "date": "c. 1968",
                 "provenance": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
                 "attribution": "Archival photograph from the Museum of the Vietnamese Revolution, Hanoi, showing North Vietnamese porters using camouflaged bicycles and carts to haul supplies through the Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-                "caption": "Archival photograph of North Vietnamese porters in pith helmets and sandals pushing reinforced pack bicycles steered with wooden pole extensions and laden with heavy wooden crates and burlap sacks along the Ho Chi Minh Trail (c. 1968).",
-                "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-                "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+                "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+                "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+                "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg"
               },
               {
                 "letter": "C",
@@ -32749,22 +32795,24 @@ window.UNIT_DATA = {
           "id": "usa_lesson_4_4_b",
           "letter": "B",
           "type": "photograph",
-          "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Traversing the Mountainous Spine of the Truong Son (Ho Chi Minh Trail) (c. 1968)",
+          "title": "Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail)",
           "date": "c. 1968",
-          "caption": "Archival photograph of a camouflaged North Vietnamese transport column using carts and bicycles to haul artillery shells across the rugged Truong Son mountains along the Ho Chi Minh Trail (c. 1968).",
-          "image": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-          "image_url": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-          "attribution": "Museum of the Vietnamese Revolution, Hanoi",
+          "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+          "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+          "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+          "attribution": "Captured PAVN/NLF Photograph via Wikimedia Commons (Public Domain)",
           "question_badge": "Historical Context",
           "question": "Explain how the relentless flow of supplies illustrated in Source B neutralised the military superiority of the United States.",
           "model_answer": "Source B illustrates the fatal asymmetry of the conflict. While the United States deployed advanced jet bombers, helicopters, and millions of tons of artillery, North Vietnam matched it with patient, low-tech logistical resilience; the Ho Chi Minh Trail was continually repaired by hundreds of thousands of volunteers, ensuring that communist troops in the South were always resupplied.",
           "teacher_notes": {
-            "source_context": "Museum of the Vietnamese Revolution, Hanoi. North Vietnamese state documentary archive for International socialist allies and the Vietnamese people with the objective: To commemorate the epic logistical achievement that sustained the anti-imperialist liberation struggle.. **Hinge Question:** Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+            "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
             "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
           },
-          "source_context": "Museum of the Vietnamese Revolution, Hanoi. North Vietnamese state documentary archive for International socialist allies and the Vietnamese people with the objective: To commemorate the epic logistical achievement that sustained the anti-imperialist liberation struggle..",
-          "src": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg",
-          "source": "/units/usa/assets/sources/ho-chi-minh-trail-bicycles.jpg"
+          "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+          "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+          "source": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+          "image_alt": "Black-and-white photograph of porters with large shoulder-borne supply crates climbing steep log ladders through dense mountain jungle along the Ho Chi Minh Trail.",
+          "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
         },
         {
           "id": "usa_lesson_4_4_c",

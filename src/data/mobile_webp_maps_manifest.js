@@ -195,6 +195,7 @@ export const MOBILE_WEBP_SVG_MAPS = new Set([
   "/images/usa/maps/usa_map_l12_tet_offensive_cambodia_laos_1968_71.svg",
   "/images/usa/maps/usa_map_l16_peace_accords_fall_of_saigon_1972_75.svg",
   "/images/usa/maps/usa_map_l1_jim_crow_segregation_1954.svg",
+  "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
   "/images/usa/maps/usa_map_l5_sit_ins_freedom_rides_1960_61.svg",
   "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
   "/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg",
@@ -210,6 +211,5 @@ export const MOBILE_WEBP_SVG_MAPS = new Set([
   "/images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg",
   "/images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg",
   "/images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg",
-  "/units/cme_new/assets/syria_fatah.svg",
   "/units/great_war/assets/july_crisis.svg"
 ]);

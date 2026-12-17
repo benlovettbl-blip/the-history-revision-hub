@@ -2,353 +2,11 @@
   "unitId": "usa",
   "version": 1,
   "tours": {
-    "usa_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:22)",
-      "matchSourceIds": [
-        "usa_unit_cover"
-      ],
-      "title": "The USA, 1954–75: Conflict at Home and Abroad — The Big Story",
-      "eyebrow": "EDEXCEL GCSE PAPER 3 • 1954–1975",
-      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-      "audio": "/audio/source_tours/usa_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/usa_unit_cover_score.mp3",
-      "credit": "Archival plates & documents: Library of Congress / FSA (Oklahoma City 1939; Washington Protest), US National Archives NARA (Little Rock 1957; LBJ 1964, 1968; Marines Da Nang 1965; Cu Chi 1967; Pentagon Papers 1971; Saigon 1975), US Dept. of Justice (Selma 1965), The Henry Ford (Montgomery Bus 2857), Birmingham News / AP (1961) & Kent State Archives (1970) • Public Domain / Educational Archive",
-      "durationSec": 141.8,
-      "openingTitle": {
-        "eyebrow": "EDEXCEL GCSE PAPER 3 • 1954–1975",
-        "title": "Conflict at Home & Abroad",
-        "subtitle": "From Little Rock and Selma to the Mekong Delta: What tested American democracy most?"
-      },
-      "closingTitle": {
-        "eyebrow": "THE USA, 1954–75 • CONFLICT AT HOME AND ABROAD",
-        "title": "What tested the United States more deeply—the struggle over civil rights at home, or an unwinnable war abroad?",
-        "tagline": "Four Key Topics • 1954–1975 • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-        "question": "Before we open Key Topic 1: What reshaped the United States more deeply between 1954 and 1975—grassroots protest forcing civil rights laws at home, or the Vietnam War fracturing trust in government?",
-        "tip": "Choose one scene from the trailer—the 101st Airborne in Little Rock, Montgomery Bus 2857, Selma’s bridge, or helicopters off Saigon—and share your 60-second instinct.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "keyTopics": [
-          {
-            "index": 0,
-            "num": "KT1",
-            "title": "Civil Rights Opposition (1954–60)"
-          },
-          {
-            "index": 4,
-            "num": "KT2",
-            "title": "Progress & Radicalism (1960–75)"
-          },
-          {
-            "index": 8,
-            "num": "KT3",
-            "title": "US Involvement in Vietnam (1954–75)"
-          },
-          {
-            "index": 12,
-            "num": "KT4",
-            "title": "Reactions & End of the War (1964–75)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Soldiers in Suburbia",
-          "eraBadge": "1954–1975",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-          "pauseAfterSec": 0.08,
-          "objectPosition": "22% 45%",
-          "startScale": 2.04,
-          "startSec": 0,
-          "speechStartSec": 2.6,
-          "speechEndSec": 13.52,
-          "durSec": 13.52,
-          "isPullBack": false,
-          "scale": 1.72,
-          "originX": 22,
-          "originY": 45,
-          "subtitle": "Combat soldiers in steel helmets, an army jeep, and strict orders—not overseas, but on an American street in autumn."
-        },
-        {
-          "id": "b2",
-          "label": "2. Little Rock, 1957",
-          "eraBadge": "ARKANSAS • SEPT 1957",
-          "speaker": "Archivist Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-          "pauseAfterSec": 0.14,
-          "objectPosition": "50% 45%",
-          "startSec": 13.6,
-          "speechStartSec": 13.6,
-          "speechEndSec": 24.36,
-          "durSec": 10.76,
-          "isPullBack": true,
-          "scale": 1.04,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Step back to Little Rock in September 1957. Federal paratroopers were escorting Black teenagers into Central High School because Arkansas defied the Supreme Court."
-        },
-        {
-          "id": "b3",
-          "label": "3. Jim Crow & Terror",
-          "eraBadge": "THE SOUTH • 1954–1955",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
-          "cutMode": "crossfade",
-          "pauseAfterSec": 0.72,
-          "objectPosition": "52% 42%",
-          "startScale": 1.05,
-          "startSec": 24.36,
-          "speechStartSec": 24.5,
-          "speechEndSec": 36.61,
-          "durSec": 12.25,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 52,
-          "originY": 42,
-          "subtitle": "Across seventeen Southern states, Jim Crow laws split schools, buses, and even drinking fountains—while Emmett Till’s 1955 lynching exposed racial terror."
-        },
-        {
-          "id": "b4",
-          "label": "4. Courts & Boycotts",
-          "eraBadge": "MONTGOMERY • 1954–1956",
-          "speaker": "Archivist Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
-          "compareImages": [
-            {
-              "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
-              "label": "NAACP Legal Campaign • 1956",
-              "objectPosition": "50% 35%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
-              "label": "Montgomery Bus 2857 • 1955–56",
-              "objectPosition": "52% 52%"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.1,
-          "startSec": 37.27,
-          "speechStartSec": 37.33,
-          "speechEndSec": 51.19,
-          "durSec": 13.92,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Legal breakthroughs like Brown versus Topeka met Massive Resistance. So ordinary Black commuters emptied Montgomery buses for 381 days to break segregation."
-        },
-        {
-          "id": "b5",
-          "label": "5. Sit-Ins & Freedom Rides",
-          "eraBadge": "DIRECT ACTION • 1960–1961",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/usa/kt2/usa_l2_1_b3_freedom_riders_attacked_1961.jpg",
-          "compareImages": [
-            {
-              "image": "/images/usa/kt2/usa_l2_1_b3_freedom_riders_attacked_1961.jpg",
-              "label": "Birmingham Mob • May 1961",
-              "objectPosition": "54% 44%"
-            },
-            {
-              "image": "/images/usa/kt2/usa_l2_1_s2_anniston_bus_birmingham_news_1961.jpg",
-              "label": "Birmingham News • 15 May 1961",
-              "objectPosition": "50% 42%",
-              "fit": "contain"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.08,
-          "startSec": 51.23,
-          "speechStartSec": 51.29,
-          "speechEndSec": 61.28,
-          "durSec": 10.05,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "In the early 1960s, students sat at segregated counters and rode interstate buses into mob ambushes—forcing federal marshals to intervene."
-        },
-        {
-          "id": "b6",
-          "label": "6. Selma & Federal Law",
-          "eraBadge": "CIVIL RIGHTS LAWS • 1963–1965",
-          "speaker": "Archivist Lens",
-          "voiceKey": "female_historian",
-          "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
-          "compareImages": [
-            {
-              "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
-              "label": "Selma Bridge • March 1965",
-              "objectPosition": "46% 48%"
-            },
-            {
-              "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
-              "label": "Civil Rights Act • July 1964",
-              "objectPosition": "48% 42%"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.12,
-          "startSec": 61.3,
-          "speechStartSec": 61.36,
-          "speechEndSec": 69.92,
-          "durSec": 8.62,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Televised brutality in Birmingham and on Selma’s bridge turned local courage into landmark Civil Rights and Voting Rights Acts."
-        },
-        {
-          "id": "b7",
-          "label": "7. Radicalism & 1968",
-          "eraBadge": "NORTHERN CITIES • 1965–1968",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
-          "cutMode": "hard",
-          "pauseAfterSec": 0.1,
-          "objectPosition": "45% 45%",
-          "startScale": 1.05,
-          "startSec": 69.98,
-          "speechStartSec": 70.04,
-          "speechEndSec": 82.72,
-          "durSec": 12.74,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 45,
-          "originY": 45,
-          "subtitle": "Yet laws could not cure northern poverty. Voices like Malcolm X and the Black Panthers surged—and after Martin Luther King’s 1968 murder, cities burned."
-        },
-        {
-          "id": "b8",
-          "label": "8. Vietnam Escalation",
-          "eraBadge": "VIETNAM • 1964–1965",
-          "speaker": "Archivist Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/usa/kt3/usa_l10_b4_marines_red_beach_danang_8mar1965.jpg",
-          "compareImages": [
-            {
-              "image": "/images/usa/kt3/usa_l10_b2_lbj_signing_tonkin_resolution_1964.jpg",
-              "label": "Tonkin Resolution • Aug 1964",
-              "objectPosition": "50% 44%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/usa/kt3/usa_l10_b4_marines_red_beach_danang_8mar1965.jpg",
-              "label": "Marines at Da Nang • Mar 1965",
-              "objectPosition": "50% 48%"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.14,
-          "startSec": 82.76,
-          "speechStartSec": 82.82,
-          "speechEndSec": 94.76,
-          "durSec": 12,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Meanwhile, fears of Asian communism pulled Washington deeper into Vietnam. After the 1964 Tonkin Resolution, Johnson committed ground troops and sustained bombing."
-        },
-        {
-          "id": "b9",
-          "label": "9. Asymmetric War",
-          "eraBadge": "GUERRILLA WAR • 1965–1968",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
-          "compareImages": [
-            {
-              "image": "/images/usa/kt3/usa_l11_b1_cu_chi_tunnel_entrance_cedar_falls_1967.jpg",
-              "label": "Cu Chi Tunnels • 1967",
-              "objectPosition": "50% 46%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
-              "label": "Agent Orange Spraying",
-              "objectPosition": "50% 50%"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.8,
-          "startSec": 94.84,
-          "speechStartSec": 94.9,
-          "speechEndSec": 106.21,
-          "durSec": 11.37,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Inside hidden jungle tunnels and along the Ho Chi Minh Trail, Vietcong guerrillas outlasted chemical defoliants, heavy bombing, and search-and-destroy sweeps."
-        },
-        {
-          "id": "b10",
-          "label": "10. Fractured Trust",
-          "eraBadge": "BACKLASH & SECRETS • 1968–1972",
-          "speaker": "Archivist Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/usa/kt4/usa_kt4_l13_b4_pentagon_papers_cover_1971.jpg",
-          "cutMode": "dip-black",
-          "scoreDrop": true,
-          "pauseAfterSec": 0.85,
-          "objectPosition": "50% 50%",
-          "fit": "contain",
-          "startScale": 0.94,
-          "startSec": 106.69,
-          "speechStartSec": 107.01,
-          "speechEndSec": 121.33,
-          "durSec": 14.64,
-          "isPullBack": false,
-          "scale": 1.03,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Tet, My Lai, four dead at Kent State, and these leaked Pentagon Papers fractured public trust—even as Nixon’s Silent Majority demanded peace with honour."
-        },
-        {
-          "id": "b11",
-          "label": "11. The Big Question",
-          "eraBadge": "1954–1975 • YOU DECIDE",
-          "speaker": "The Big Enquiry",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
-          "cutMode": "crossfade",
-          "scoreGain": 0.14,
-          "objectPosition": "52% 46%",
-          "startScale": 1.62,
-          "startSec": 121.63,
-          "speechStartSec": 122.18,
-          "speechEndSec": 137.98,
-          "durSec": 16.35,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 52,
-          "originY": 46,
-          "subtitle": "From Little Rock’s classroom steps to helicopters pushed off decks in April 1975—what tested American democracy deeper: civil rights at home, or war in Vietnam? You decide."
-        }
-      ],
-      "audioHash": "b161e20cb2b7",
-      "scoreHash": "281584814eaa"
-    },
     "usa_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "One cinema door reads 'White Men Only' while a painted arrow sends Black neighbours up steep outside stairs. What made everyday Jim Crow laws so hard to overturn in court?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "One cinema door reads 'White Men Only' while a painted arrow sends Black neighbours up steep outside stairs. What made everyday Jim Crow laws so hard to overturn in court?",
       "matchSourceIds": [
         "usa_lesson_1_1_banner"
       ],
@@ -386,8 +44,7 @@
           "originY": 32,
           "subtitle": "Beneath a cheerful soft-drink mural, one man climbs alone into the dark upper gallery. How could activists begin dismantling a racial system built into daily life?"
         }
-      ],
-      "audioHash": "9bce54b0bd25"
+      ]
     },
     "usa_l01_cameo": {
       "mode": "cameo_intro",
@@ -430,13 +87,15 @@
           "originY": 48,
           "subtitle": "By threatening a hundred-thousand-strong wartime march on Washington, Randolph forced two presidents to open defence factories and desegregate the armed forces."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "6e4f986a8ed2"
+      ]
     },
     "usa_l01_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the solid crimson Southern states with the patchier shaded states further north and west.",
+        "question": "Why does a legal map of state statutes conceal the informal housing and school segregation found outside the South?"
+      },
       "matchSourceIds": [
         "usa_lesson_1_1_e"
       ],
@@ -477,18 +136,13 @@
           "originY": 83,
           "subtitle": "Compare the four-colour key on the lower left. Because segregation rested on state statutes, one Supreme Court ruling could strike down classroom barriers nationwide."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the solid crimson Southern states with the patchier shaded states further north and west.",
-        "question": "Why does a legal map of state statutes conceal the informal housing and school segregation found outside the South?"
-      },
-      "audioHash": "bea151df5fd7"
+      ]
     },
     "usa_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Four carved statues of Opportunity and Ambition guard Central High's doors, yet soldiers stood outside to bar nine teenagers — why did one court ruling spark such fierce resistance?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Four carved statues of Opportunity and Ambition guard Central High's doors, yet soldiers stood outside to bar nine teenagers — why did one court ruling spark such fierce resistance?",
       "matchSourceIds": [
         "usa_lesson_1_2_banner"
       ],
@@ -526,8 +180,7 @@
           "originY": 84,
           "subtitle": "Down at this wide brick portico in September 1957, an Arkansas governor posted armed guardsmen to bar nine Black teenagers—forcing a showdown with the White House."
         }
-      ],
-      "audioHash": "ab80ad9fe704"
+      ]
     },
     "usa_l02_cameo": {
       "mode": "cameo_intro",
@@ -570,13 +223,15 @@
           "originY": 32,
           "subtitle": "Thirteen Topeka families sued together in 1951, yet Oliver Brown stood near the top of the list—linking Linda’s name forever to the end of legal classroom segregation."
         }
-      ],
-      "targetStage": 1,
-      "audioHash": "9ce7c81286a7"
+      ]
     },
     "usa_l02_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Contrast the student holding schoolbooks beside the car with the armed soldier and military jeep.",
+        "question": "What does needing paratroopers for nine teenagers reveal about the limits of a single Supreme Court ruling?"
+      },
       "matchSourceIds": [
         "usa_lesson_1_2_a"
       ],
@@ -617,18 +272,13 @@
           "originY": 54,
           "subtitle": "On the right, an armed paratrooper marches guard beside the car. President Eisenhower sent federal troops because Governor Faubus and white mobs defied Brown v. Board."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Contrast the student holding schoolbooks beside the car with the armed soldier and military jeep.",
-        "question": "What does needing paratroopers for nine teenagers reveal about the limits of a single Supreme Court ruling?"
-      },
-      "audioHash": "86f624b45ff7"
+      ]
     },
     "usa_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Domestic workers and porters filled these pews to organise carpools after Rosa Parks's arrest. What can we infer about why church networks mattered so much in beating segregated buses?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Domestic workers and porters filled these pews to organise carpools after Rosa Parks's arrest. What can we infer about why church networks mattered so much in beating segregated buses?",
       "matchSourceIds": [
         "usa_lesson_1_3_banner"
       ],
@@ -666,8 +316,7 @@
           "originY": 46,
           "subtitle": "Beneath that glowing cross stood a new twenty-six-year-old minister, Martin Luther King Jr. How did this congregation sustain a boycott for three hundred and eighty-one days?"
         }
-      ],
-      "audioHash": "4e5f123703de"
+      ]
     },
     "usa_l03_cameo": {
       "mode": "cameo_intro",
@@ -710,15 +359,17 @@
           "originY": 28,
           "subtitle": "Far from a tired accidental protester, Parks had served twelve years as Montgomery NAACP branch secretary and trained at the activist Highlander Folk School."
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "d8dde87709a3"
+      ]
     },
     "usa_l03_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the formal legal extracts printed alongside bold instructions for passenger behaviour below.",
+        "question": "Why did boycott leaders urge calm dignity in print even after winning full legal victory in court?"
+      },
       "matchSourceIds": [
-        "usa_lesson_1_3_c"
+        "usa_lesson_1_3_d"
       ],
       "matchImageSubstrings": [
         "usa_l03_s1_mia_boycott_flyer_1956"
@@ -757,19 +408,14 @@
           "originY": 86,
           "subtitle": "Down at the foot comes Dr King’s discipline: 'Be calm, be quiet, be friendly, be prayerful—but be FREE!' preventing segregationists from provoking riots."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the formal legal extracts printed alongside bold instructions for passenger behaviour below.",
-        "question": "Why did boycott leaders urge calm dignity in print even after winning full legal victory in court?"
-      },
-      "audioHash": "1fc26f3001a9"
+      ]
     },
     "usa_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Silent brick ruins mark where fourteen-year-old Emmett Till stopped for sweets before his murder. What does a swift all-white jury acquittal reveal about Southern defiance?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:40)",
+      "watchQuestion": "Silent brick ruins mark where fourteen-year-old Emmett Till stopped for sweets before his murder. What does a swift all-white jury acquittal reveal about Southern defiance?",
       "matchSourceIds": [
         "usa_lesson_1_4_banner"
       ],
@@ -807,8 +453,7 @@
           "originY": 56,
           "subtitle": "Because Blacks were barred from Leflore County’s voter rolls, an all-white jury acquitted both killers in sixty-seven minutes, exposing violent Southern defiance."
         }
-      ],
-      "audioHash": "13bd365d1287"
+      ]
     },
     "usa_l04_cameo": {
       "mode": "cameo_intro",
@@ -851,13 +496,15 @@
           "originY": 50,
           "subtitle": "One year later, he spoke non-stop on the Senate floor for twenty-four hours and eighteen minutes trying to block the Civil Rights Act of 1957."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "5c6daa46ecbb"
+      ]
     },
     "usa_l04_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the giant national flags raised beside handwritten anti-integration banners on the marble steps.",
+        "question": "Why did segregationist speakers link integration to communism and patriotism when appealing to respectable white families?"
+      },
       "matchSourceIds": [
         "usa_lesson_1_4_b"
       ],
@@ -898,18 +545,13 @@
           "originY": 68,
           "subtitle": "Notice the speaker at the chrome microphone flanked by families in summer shirts. White Citizens’ Councils mobilised respectable townsfolk openly in broad daylight."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the giant national flags raised beside handwritten anti-integration banners on the marble steps.",
-        "question": "Why did segregationist speakers link integration to communism and patriotism when appealing to respectable white families?"
-      },
-      "audioHash": "b9142ad7e6a1"
+      ]
     },
     "usa_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Woolworth happily took Black shoppers' cash for stationery yet barred them from its lunch counter. Why might four neat students simply taking a seat rattle Southern segregation so badly?",
       "ctaLabel": "Enter the Scene (0:32)",
+      "watchQuestion": "Woolworth happily took Black shoppers' cash for stationery yet barred them from its lunch counter. Why might four neat students simply taking a seat rattle Southern segregation so badly?",
       "matchSourceIds": [
         "usa_lesson_2_1_banner"
       ],
@@ -947,8 +589,7 @@
           "originY": 66,
           "subtitle": "Woolworth gladly took Black shoppers’ money for stationery, yet barred them from its sixty-six-seat lunch counter. What happened when students simply refused to leave?"
         }
-      ],
-      "audioHash": "4347df9fdf08"
+      ]
     },
     "usa_l05_cameo": {
       "mode": "cameo_intro",
@@ -991,15 +632,17 @@
           "originY": 72,
           "subtitle": "Dressed in a dark suit and narrow tie, Lewis had already survived brutal mob beatings as one of the thirteen original May 1961 Freedom Riders."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "046760c8c878"
+      ]
     },
     "usa_l05_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
+      "watchQuestion": {
+        "watchCue": "Compare the burnt bus photograph in the centre with the sharp headline above the masthead.",
+        "question": "Why does a local white newspaper openly questioning police conduct expose a turning point in federal intervention?"
+      },
       "matchSourceIds": [
         "usa_lesson_2_1_b"
       ],
@@ -1040,19 +683,14 @@
           "originY": 82,
           "subtitle": "Compare the bottom-right column: Police Commissioner Bull Connor blames 'out-of-towners' and Mother’s Day leave, forcing Attorney General Robert Kennedy to intervene."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the burnt bus photograph in the centre with the sharp headline above the masthead.",
-        "question": "Why does a local white newspaper openly questioning police conduct expose a turning point in federal intervention?"
-      },
-      "audioHash": "476c105e77b3"
+      ]
     },
     "usa_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "The Edmund Pettus Bridge climbs steeply above the river, hiding armed troopers waiting beyond its crest. Why did television pictures of peaceful marchers beaten here shift laws across America?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
+      "watchQuestion": "The Edmund Pettus Bridge climbs steeply above the river, hiding armed troopers waiting beyond its crest. Why did television pictures of peaceful marchers beaten here shift laws across America?",
       "matchSourceIds": [
         "usa_lesson_2_2_banner"
       ],
@@ -1090,8 +728,7 @@
           "originY": 55,
           "subtitle": "When six hundred peaceful voting-rights marchers crested that span on 7 March 1965, gas-masked state troopers charged with clubs—shocking television viewers nationwide."
         }
-      ],
-      "audioHash": "093d6847a2ef"
+      ]
     },
     "usa_l06_cameo": {
       "mode": "cameo_intro",
@@ -1134,13 +771,15 @@
           "originY": 16,
           "subtitle": "Johnson deliberately chose this ornate President’s Room because Abraham Lincoln had signed the first emancipation measure freeing enslaved soldiers here in 1861."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "4b1a56263884"
+      ]
     },
     "usa_l06_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past Dr King’s raised hand toward the packed crowd and white-hatted marshals below.",
+        "question": "How could peaceful television pictures of this rally help build support yet still mask deep divisions inside the movement?"
+      },
       "matchSourceIds": [
         "usa_lesson_2_2_a"
       ],
@@ -1181,18 +820,13 @@
           "originY": 54,
           "subtitle": "Spot the volunteer marshals in white hats below a peaceful multiracial crowd of two hundred and fifty thousand, pressuring Congress over Kennedy’s civil rights bill."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past Dr King’s raised hand toward the packed crowd and white-hatted marshals below.",
-        "question": "How could peaceful television pictures of this rally help build support yet still mask deep divisions inside the movement?"
-      },
-      "audioHash": "b6e1ef41cb43"
+      ]
     },
     "usa_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Two rival leaders met for barely one minute in a Capitol corridor while senators debated civil rights inside. Why might Malcolm X's message appeal where King's patience felt too slow?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Two rival leaders met for barely one minute in a Capitol corridor while senators debated civil rights inside. Why might Malcolm X's message appeal where King's patience felt too slow?",
       "matchSourceIds": [
         "usa_lesson_2_3_banner"
       ],
@@ -1230,8 +864,7 @@
           "originY": 34,
           "subtitle": "Smiling wryly beneath horn-rimmed spectacles, Malcolm had just left the Nation of Islam. Why did growing numbers of young Black Americans reject King’s non-violence?"
         }
-      ],
-      "audioHash": "59deeacebc12"
+      ]
     },
     "usa_l07_cameo": {
       "mode": "cameo_intro",
@@ -1274,13 +907,15 @@
           "originY": 80,
           "subtitle": "Alongside armed police patrols and their Ten-Point Programme, the Panthers ran free children’s breakfast clinics—and in 1973 Seale nearly won election as Mayor of Oakland."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "ffd5c3ba2011"
+      ]
     },
     "usa_l07_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the carved ideals beneath the raised fists and laurel wreath on this bronze plaque.",
+        "question": "Why do memorials erected decades later often smooth away the fierce hostility protesters faced at the time?"
+      },
       "matchSourceIds": [
         "usa_lesson_2_3_a"
       ],
@@ -1321,19 +956,14 @@
           "originY": 66,
           "subtitle": "Olympic officials expelled both athletes within forty-eight hours and critics condemned them at home. Decades later, this commemorative laurel plaque honours their stand for human rights."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the carved ideals beneath the raised fists and laurel wreath on this bronze plaque.",
-        "question": "Why do memorials erected decades later often smooth away the fierce hostility protesters faced at the time?"
-      },
-      "audioHash": "b4f69f6c62f6"
+      ]
     },
     "usa_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "An armed paratrooper stands watch beside smoking Washington storefronts four days after Dr King's murder. What did unrest across northern cities reveal about the limits of legal equality?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:39)",
+      "watchQuestion": "An armed paratrooper stands watch beside smoking Washington storefronts four days after Dr King's murder. What did unrest across northern cities reveal about the limits of legal equality?",
       "matchSourceIds": [
         "usa_lesson_2_4_banner"
       ],
@@ -1371,8 +1001,7 @@
           "originY": 44,
           "subtitle": "Grief and long-festering northern anger erupted across more than a hundred cities, testing how much legal civil rights victories had really changed urban Black lives."
         }
-      ],
-      "audioHash": "b8bee0063882"
+      ]
     },
     "usa_l08_cameo": {
       "mode": "cameo_intro",
@@ -1415,13 +1044,15 @@
           "originY": 68,
           "subtitle": "Supporting striking Black sanitation workers in Memphis cost him his life at thirty-nine—just seven days before Congress passed the Fair Housing Act."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "74c4d4759e76"
+      ]
     },
     "usa_l08_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the muddy plywood huts in front with the pale Capitol dome beyond the trees.",
+        "question": "Why did civil rights leaders shift toward staging poverty right outside Congress after winning voting laws?"
+      },
       "matchSourceIds": [
         "usa_lesson_2_4_b"
       ],
@@ -1462,18 +1093,13 @@
           "originY": 33,
           "subtitle": "Peer just above the trees to spot the white Capitol dome, placing American poverty directly beneath the lawmakers funding war in Vietnam."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the muddy plywood huts in front with the pale Capitol dome beyond the trees.",
-        "question": "Why did civil rights leaders shift toward staging poverty right outside Congress after winning voting laws?"
-      },
-      "audioHash": "a51c242bdf4d"
+      ]
     },
     "usa_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "American lawmakers cheered Ngo Dinh Diem under a forty-eight-star flag, even as his rule alienated South Vietnam's Buddhist majority. Why might Cold War fears bind Washington to such a leader?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "American lawmakers cheered Ngo Dinh Diem under a forty-eight-star flag, even as his rule alienated South Vietnam's Buddhist majority. Why might Cold War fears bind Washington to such a leader?",
       "matchSourceIds": [
         "usa_lesson_3_1_banner"
       ],
@@ -1511,8 +1137,7 @@
           "originY": 72,
           "subtitle": "Yet back in South Vietnam, Diem’s corrupt Catholic family rule alienated the Buddhist majority and rural peasants. Why did Washington trap itself behind an unpopular ally?"
         }
-      ],
-      "audioHash": "231a206a8a95"
+      ]
     },
     "usa_l09_cameo": {
       "mode": "cameo_intro",
@@ -1555,13 +1180,15 @@
           "originY": 62,
           "subtitle": "Six years after this red-carpet welcome, exasperated Kennedy officials quietly cleared the way for Saigon generals to overthrow him in November 1963."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "16783085623a"
+      ]
     },
     "usa_l09_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow how the thick arrows swing wide around the guarded border through neighbouring neutral countries.",
+        "question": "How does an American military map explain why bombing North Vietnam alone could not stop guerrilla supply lines?"
+      },
       "matchSourceIds": [
         "usa_lesson_3_1_e"
       ],
@@ -1602,18 +1229,13 @@
           "originY": 74,
           "subtitle": "Trace the lowest arrow curving past Tay Ninh toward Saigon: thousands of jungle tracks supplied Vietcong guerrillas along a thousand-kilometre border South Vietnam could not seal."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow how the thick arrows swing wide around the guarded border through neighbouring neutral countries.",
-        "question": "How does an American military map explain why bombing North Vietnam alone could not stop guerrilla supply lines?"
-      },
-      "audioHash": "b12b8b7c9a51"
+      ]
     },
     "usa_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Even USS Maddox's own commander warned that a second night attack in rough seas might never have happened. Why might Washington seize on that shaky report to escalate the war?",
       "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "Even USS Maddox's own commander warned that a second night attack in rough seas might never have happened. Why might Washington seize on that shaky report to escalate the war?",
       "matchSourceIds": [
         "usa_lesson_3_2_banner"
       ],
@@ -1651,8 +1273,7 @@
           "originY": 44,
           "subtitle": "Yet Washington acted before the fog cleared. How did one disputed night at sea hand President Johnson legal authority to wage full-scale war?"
         }
-      ],
-      "audioHash": "42e1ee445d24"
+      ]
     },
     "usa_l10_cameo": {
       "mode": "cameo_intro",
@@ -1695,13 +1316,15 @@
           "originY": 52,
           "subtitle": "Three days later Congress passed the Gulf of Tonkin Resolution by 416 to nil in the House—a blank cheque Johnson privately joked covered everything like grandma’s nightshirt."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "f6326186d84e"
+      ]
     },
     "usa_l10_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Watch the strings of dark bombs dropping silently beneath the huge silver eight-engine bomber.",
+        "question": "What fatal mismatch between American industrial firepower and Vietnamese guerrilla warfare does this photograph expose?"
+      },
       "matchSourceIds": [
         "usa_lesson_3_2_d"
       ],
@@ -1742,18 +1365,13 @@
           "originY": 18,
           "subtitle": "Although Rolling Thunder dropped more explosive tonnage than the Allied air war in Europe, agricultural North Vietnam lacked giant factory cities to knock out."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Watch the strings of dark bombs dropping silently beneath the huge silver eight-engine bomber.",
-        "question": "What fatal mismatch between American industrial firepower and Vietnamese guerrilla warfare does this photograph expose?"
-      },
-      "audioHash": "8c6d6fdbaa10"
+      ]
     },
     "usa_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Huey helicopters could drop American riflemen into any clearing within minutes. What disadvantages might rapid air raids still face against local fighters who knew every village and tunnel?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Huey helicopters could drop American riflemen into any clearing within minutes. What disadvantages might rapid air raids still face against local fighters who knew every village and tunnel?",
       "matchSourceIds": [
         "usa_lesson_3_3_banner"
       ],
@@ -1791,8 +1409,7 @@
           "originY": 52,
           "subtitle": "Helicopters let American commanders drop battalions into any clearing within minutes—yet why could high-tech Search and Destroy sweeps never hold the countryside?"
         }
-      ],
-      "audioHash": "0c8bfa1ec2ce"
+      ]
     },
     "usa_l11_cameo": {
       "mode": "cameo_intro",
@@ -1835,13 +1452,15 @@
           "originY": 54,
           "subtitle": "Trained in Second World War artillery warfare, Westmoreland measured victory by enemy 'body counts' rather than winning rural villagers’ loyalty."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "15ab332bc73e"
+      ]
     },
     "usa_l11_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the narrow earthen shaft beneath the soldier with the explosive satchels beside him.",
+        "question": "What does relying on lone volunteers to crawl underground reveal about the limits of American technology in Vietnam?"
+      },
       "matchSourceIds": [
         "usa_lesson_3_3_e"
       ],
@@ -1882,18 +1501,13 @@
           "originY": 48,
           "subtitle": "Around Cu Chi alone, Vietcong fighters dug over two hundred kilometres of multi-level tunnels with trapdoors, hospitals, and kitchens impervious to B-52 raids."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the narrow earthen shaft beneath the soldier with the explosive satchels beside him.",
-        "question": "What does relying on lone volunteers to crawl underground reveal about the limits of American technology in Vietnam?"
-      },
-      "audioHash": "0d03e9b1e20f"
+      ]
     },
     "usa_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Elected promising troop withdrawals, Nixon instead pointed his finger at neutral Cambodia on live television. How might widening the war after Tet shock a public expecting peace?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Elected promising troop withdrawals, Nixon instead pointed his finger at neutral Cambodia on live television. How might widening the war after Tet shock a public expecting peace?",
       "matchSourceIds": [
         "usa_lesson_3_4_banner"
       ],
@@ -1931,8 +1545,7 @@
           "originY": 42,
           "subtitle": "Instead of announcing peace, Nixon stunned millions by sending American ground troops across into Cambodia—why did his gamble ignite fury across America?"
         }
-      ],
-      "audioHash": "b74cfd35cde0"
+      ]
     },
     "usa_l12_cameo": {
       "mode": "cameo_intro",
@@ -1975,13 +1588,15 @@
           "originY": 62,
           "subtitle": "Behind this composed pose, Nixon privately urged aides to convince Hanoi he might use extreme force—secretly bombing Cambodia under Operation Menu."
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "877e85d608cf"
+      ]
     },
     "usa_l12_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the television crew’s portable camera and helmeted presenter standing amid Hue’s shattered stone walls.",
+        "question": "Why could one respected broadcast journalist reporting from Hue shake public trust in official Pentagon optimism?"
+      },
       "matchSourceIds": [
         "usa_lesson_3_4_d"
       ],
@@ -2022,18 +1637,13 @@
           "originY": 44,
           "subtitle": "Returning from Tet, Cronkite told millions on 27 February 1968 the war was mired in stalemate—prompting Lyndon Johnson to sigh that he had lost Middle America."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the television crew’s portable camera and helmeted presenter standing amid Hue’s shattered stone walls.",
-        "question": "Why could one respected broadcast journalist reporting from Hue shake public trust in official Pentagon optimism?"
-      },
-      "audioHash": "36d8df5b2b42"
+      ]
     },
     "usa_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Hand-lettered signs demanding 'End the Draft!' lined the White House fence in early 1968. How might uncensored nightly television news soon turn small protests like this into mass anger?",
       "ctaLabel": "Enter the Scene (0:32)",
+      "watchQuestion": "Hand-lettered signs demanding 'End the Draft!' lined the White House fence in early 1968. How might uncensored nightly television news soon turn small protests like this into mass anger?",
       "matchSourceIds": [
         "usa_lesson_4_1_banner"
       ],
@@ -2071,8 +1681,7 @@
           "originY": 56,
           "subtitle": "On the right marches a young man demanding 'End the Draft!' Why did protest swell from small pickets into America’s largest anti-war movement?"
         }
-      ],
-      "audioHash": "7e7b46741117"
+      ]
     },
     "usa_l13_cameo": {
       "mode": "cameo_intro",
@@ -2115,15 +1724,17 @@
           "originY": 56,
           "subtitle": "Fined ten thousand dollars and banned for over three years, Ali asked why Black Americans denied rights at home should shoot farmers ten thousand miles away."
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "5f87484d8b0d"
+      ]
     },
     "usa_l13_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:40)",
+      "watchQuestion": {
+        "watchCue": "Look quietly from the armed soldier lighting the thatch down toward the woven bamboo basket.",
+        "question": "Why did publishing personal combat photographs in 1969 force Americans to confront what official reports had concealed?"
+      },
       "matchSourceIds": [
         "usa_lesson_4_1_c"
       ],
@@ -2164,18 +1775,13 @@
           "originY": 96,
           "subtitle": "Read 'Haeberle' along the bottom margin: Army photographer Ronald Haeberle kept extra rolls in his personal camera, exposing the twenty-month cover-up in November 1969."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look quietly from the armed soldier lighting the thatch down toward the woven bamboo basket.",
-        "question": "Why did publishing personal combat photographs in 1969 force Americans to confront what official reports had concealed?"
-      },
-      "audioHash": "d541bcce9e98"
+      ]
     },
     "usa_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Thousands wave miniature flags for Nixon just days before he won forty-nine states. What hopes or worries kept so many 'Silent Majority' voters loyal while marches dominated the news?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Thousands wave miniature flags for Nixon just days before he won forty-nine states. What hopes or worries kept so many 'Silent Majority' voters loyal while marches dominated the news?",
       "matchSourceIds": [
         "usa_lesson_4_2_banner"
       ],
@@ -2213,8 +1819,7 @@
           "originY": 24,
           "subtitle": "If anti-war marches filled television screens every evening, why did millions of suburban and working-class voters rally behind Nixon’s war policies?"
         }
-      ],
-      "audioHash": "0959e2d867fa"
+      ]
     },
     "usa_l14_cameo": {
       "mode": "cameo_intro",
@@ -2257,13 +1862,15 @@
           "originY": 52,
           "subtitle": "By replacing student draft deferments with a birthdate lottery and steadily cutting troop numbers, Nixon defused middle-class anger while isolating radical protesters."
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "81c2a4cdbd92"
+      ]
     },
     "usa_l14_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the bright union helmets resting directly on the polished mahogany White House table.",
+        "question": "How did staging this photograph help Nixon turn domestic protest into a political weapon against anti-war critics?"
+      },
       "matchSourceIds": [
         "usa_lesson_4_2_e"
       ],
@@ -2304,18 +1911,13 @@
           "originY": 28,
           "subtitle": "Weeks earlier, two hundred New York hard-hats had attacked anti-war students on Wall Street; welcoming union bosses here helped Nixon win working-class Democrats."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the bright union helmets resting directly on the polished mahogany White House table.",
-        "question": "How did staging this photograph help Nixon turn domestic protest into a political weapon against anti-war critics?"
-      },
-      "audioHash": "32f9319a6185"
+      ]
     },
     "usa_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Twelve sailors heave a million-dollar helicopter into the sea just to make deck space for refugees — what does that scramble suggest about the weakness of America's 1973 exit?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Twelve sailors heave a million-dollar helicopter into the sea just to make deck space for refugees — what does that scramble suggest about the weakness of America's 1973 exit?",
       "matchSourceIds": [
         "usa_lesson_4_3_banner"
       ],
@@ -2353,8 +1955,7 @@
           "originY": 68,
           "subtitle": "Every cleared square metre let another packed refugee helicopter land from burning Saigon. Why did America’s 'peace with honour' collapse in just twenty-seven months?"
         }
-      ],
-      "audioHash": "dfb3fe8b2a42"
+      ]
     },
     "usa_l15_cameo": {
       "mode": "cameo_intro",
@@ -2397,13 +1998,15 @@
           "originY": 52,
           "subtitle": "Awarded the 1973 Nobel Peace Prize jointly for the Paris Accords, Le Duc Tho refused his medal—insisting real peace had still not arrived in Vietnam."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "3b9df30eeacf"
+      ]
     },
     "usa_l15_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the rack of signing pens before Rogers and the plain wall without national flags.",
+        "question": "Why did this carefully staged ceasefire still fail to guarantee long-term survival for South Vietnam?"
+      },
       "matchSourceIds": [
         "usa_lesson_4_3_a"
       ],
@@ -2444,18 +2047,13 @@
           "originY": 72,
           "subtitle": "Crucially, the treaty brought American troops and prisoners home, yet allowed over a hundred and fifty thousand North Vietnamese soldiers to remain inside South Vietnam."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the rack of signing pens before Rogers and the plain wall without national flags.",
-        "question": "Why did this carefully staged ceasefire still fail to guarantee long-term survival for South Vietnam?"
-      },
-      "audioHash": "f07eec1167fb"
+      ]
     },
     "usa_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "An elderly villager and small child watch beside clay cooking pots as armed soldiers search their home. What does this quiet doorway reveal about why superior firepower never won rural loyalty?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "An elderly villager and small child watch beside clay cooking pots as armed soldiers search their home. What does this quiet doorway reveal about why superior firepower never won rural loyalty?",
       "matchSourceIds": [
         "usa_lesson_4_4_banner"
       ],
@@ -2493,8 +2091,7 @@
           "originY": 54,
           "subtitle": "Every frame captures America’s central dilemma: how did the wealthiest military superpower on earth lose both the rural struggle and political will by 1975?"
         }
-      ],
-      "audioHash": "da246ba8431d"
+      ]
     },
     "usa_l16_cameo": {
       "mode": "cameo_intro",
@@ -2537,13 +2134,15 @@
           "originY": 54,
           "subtitle": "Yet domestic time had already run out: instead of winning the war, Abrams spent four years managing troop withdrawals and declining conscript morale."
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "a4f28f16df7a"
+      ]
     },
     "usa_l16_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the White House receipt stamp on the left with the Federal Register stamp opposite.",
+        "question": "How did two marginal stamps on one parchment mark a lasting shift in power between Congress and the President?"
+      },
       "matchSourceIds": [
         "usa_lesson_4_4_c"
       ],
@@ -2584,12 +2183,7 @@
           "originY": 22,
           "subtitle": "Now inspect the circular Federal Register stamp on the right dated 'Nov 8 1973', proving Congress overrode Nixon’s veto and barred future presidents from re-entering Vietnam."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the White House receipt stamp on the left with the Federal Register stamp opposite.",
-        "question": "How did two marginal stamps on one parchment mark a lasting shift in power between Congress and the President?"
-      },
-      "audioHash": "5d4266283a4b"
+      ]
     }
   }
 }

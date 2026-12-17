@@ -2407,37 +2407,37 @@
         "source_e_govt_antismoking_combined"
       ],
       "matchImageSubstrings": [
-        "plain_cigarette_packaging_uk.jpg"
+        "med_kt4_5_s4_uk_plain_packaging_gatwick.jpg"
       ],
-      "title": "Statutory UK Indoor ‘No Smoking or Vaping’ Penalty Notice",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • COMPULSORY PUBLIC HEALTH, POST-2007",
-      "image": "/images/plain_cigarette_packaging_uk.jpg",
-      "credit": "UK indoor No Smoking or Vaping enforcement notice citing £100 statutory penalty • Wikimedia Commons (CC BY-SA 4.0)",
+      "title": "UK Standardised Plain Cigarette Packaging Display (Post-2016)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GOVERNMENT COMPULSION, POST-2016",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_5_s4_uk_plain_packaging_gatwick.jpg",
+      "credit": "UK Standardised Plain Cigarette Packaging Display at London Gatwick Airport • Wikimedia Commons (CC BY 4.0)",
       "styleSuffix": "speaking with sharp modern policy precision, contrasting persuasion and compulsion",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crossed-Out Cigarette and Vape",
-          "scale": 2.1,
-          "originX": 56,
+          "label": "1. Pantone 448 C Drab Cartons",
+          "scale": 2,
+          "originX": 46,
           "originY": 38,
-          "text": "Look at the red-rimmed warning circle at the top: both traditional tobacco cigarettes and modern electronic vapes are barred inside shared UK indoor spaces."
+          "text": "Look across the shelves: bright logos and glossy colours have vanished under UK law, replaced by uniform olive-brown Pantone 448 C cartons with uniform plain lettering."
         },
         {
           "id": "b2",
-          "label": "2. From Advice to Compulsion",
-          "scale": 1.95,
-          "originX": 56,
-          "originY": 53,
-          "text": "Read the bold white headline below: under the Health Act 2006, enforced across England in July 2007, voluntary health warnings gave way to binding law."
+          "label": "2. Graphic Disease Warnings",
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 22,
+          "text": "Focus on the top-right packs: sixty-five percent of every carton must carry blunt photographs and bold white warnings linking smoking directly to lung cancer, stroke, and blindness."
         },
         {
           "id": "b3",
-          "label": "3. Sensors and Hundred-Pound Fines",
+          "label": "3. NHS Cessation & Legal Shift",
           "scale": 2.05,
-          "originX": 54,
-          "originY": 72,
-          "text": "Notice the sensitive smoke-detector warning and one-hundred-pound fine, joined later by 2015 car bans with children and 2016 plain packaging to prevent lung cancer."
+          "originX": 86,
+          "originY": 34,
+          "text": "Read the white NHS quitline signs beside the shelves: paired with the 2007 indoor smoking ban, parliament escalated from mild health leaflets to binding statutory compulsion."
         }
       ]
     },
