@@ -1844,7 +1844,8 @@ const unitData = {
           "title": "The Monopolies Crisis & Parliament’s Growing Voice",
           "text": "<p><span class=\"para-ref\">[4.1]</span> By the late 1590s, grinding war in Ireland and rising inflation strained Crown finances, leading to bitter rows over <strong>monopolies</strong>. Unable to afford cash rewards, Elizabeth handed courtiers exclusive licences to produce or sell everyday goods—including salt, starch, iron, glass, and vinegar. Patent holders hiked retail prices sharply, angering ordinary shoppers and county MPs alike.</p>\n<p><span class=\"para-ref\">[4.2]</span> Complaints rumbled in 1597 and boiled over in November 1601, when MPs shouted down lists of monopolies and demanded legal reform rather than royal promises. Sensing her war taxation bill could stall, Elizabeth acted with masterly grace. She cancelled the worst monopolies immediately and charmed 140 MPs in her Golden Speech, turning conflict back into tears and loyalty.</p>",
           "prose_hash": "b3b0b17362ed",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> By the late 1590s, grinding war in Ireland and rising inflation strained Crown finances, leading to bitter rows over <strong>monopolies</strong>. Unable to afford cash rewards, Elizabeth handed courtiers exclusive licences to produce or sell everyday goods—including salt, starch, iron, glass, and vinegar. Patent holders hiked retail prices sharply, angering ordinary shoppers and county MPs alike.</p>\n<p><span class=\"para-ref\">[4.2]</span> Complaints rumbled in 1597 and boiled over in November 1601, when MPs shouted down lists of monopolies and demanded legal reform rather than royal promises. Sensing her war taxation bill could stall, Elizabeth acted with masterly grace. She cancelled the worst monopolies immediately and charmed 140 MPs in her Golden Speech, turning conflict back into tears and loyalty.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> By the late 1590s, grinding war in Ireland and rising inflation strained Crown finances, leading to bitter rows over <strong>monopolies</strong>. Unable to afford cash rewards, Elizabeth handed courtiers exclusive licences to produce or sell everyday goods—including salt, starch, iron, glass, and vinegar. Patent holders hiked retail prices sharply, angering ordinary shoppers and county MPs alike.</p>\n<p><span class=\"para-ref\">[4.2]</span> Complaints rumbled in 1597 and boiled over in November 1601, when MPs shouted down lists of monopolies and demanded legal reform rather than royal promises. Sensing her war taxation bill could stall, Elizabeth acted with masterly grace. She cancelled the worst monopolies immediately and charmed 140 MPs in her Golden Speech, turning conflict back into tears and loyalty.</p>",
+          "pair_bridge": "Ordinary tradesmen’s anger vs Commons revolt"
         },
         {
           "id": "aqa_elizabethan_england_l2_b5",
@@ -1857,7 +1858,8 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg",
           "image_alt": "Flint-chequered Tudor Guildhall in Norwich where civic magistrates and JPs heard local court cases and organised poor relief",
           "caption": "Norwich Guildhall, one of England’s finest Tudor civic halls where local magistrates and Justices of the Peace enforced Crown laws and poor relief (CC BY-SA 4.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Outside London, <strong>local government</strong> depended entirely on unpaid county elites rather than salaried police. Each shire was headed by a nobleman named <strong>Lord Lieutenant</strong>, usually a Privy Councillor. Lords Lieutenant commanded county militias and inspected warning beacons. They also supervised gunpowder stores and answered urgently during invasion scares or rebellions.</p>\n<p><span class=\"para-ref\">[5.2]</span> Beneath them worked dozens of wealthy county gentlemen serving as <strong>Justices of the Peace</strong>, or <strong>JPs</strong>. Meeting four times yearly at Quarter Sessions courts, JPs judged thefts and brawls, fined Catholic recusants, fixed local wages and bread prices, maintained bridges, and oversaw parish poor relief. Serving unpaid brought prestige and local power, binding county gentry loyally to Elizabeth’s Crown.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Outside London, <strong>local government</strong> depended entirely on unpaid county elites rather than salaried police. Each shire was headed by a nobleman named <strong>Lord Lieutenant</strong>, usually a Privy Councillor. Lords Lieutenant commanded county militias and inspected warning beacons. They also supervised gunpowder stores and answered urgently during invasion scares or rebellions.</p>\n<p><span class=\"para-ref\">[5.2]</span> Beneath them worked dozens of wealthy county gentlemen serving as <strong>Justices of the Peace</strong>, or <strong>JPs</strong>. Meeting four times yearly at Quarter Sessions courts, JPs judged thefts and brawls, fined Catholic recusants, fixed local wages and bread prices, maintained bridges, and oversaw parish poor relief. Serving unpaid brought prestige and local power, binding county gentry loyally to Elizabeth’s Crown.</p>",
+          "pair_bridge": "Shire mapping vs hands-on JP enforcement"
         }
       ],
       "workbook_stages": [
@@ -2027,6 +2029,25 @@ const unitData = {
         {
           "id": "aqa_elizabethan_england_l2_src_a",
           "letter": "A",
+          "source_label": "Source A",
+          "title": "Peter Wentworth Challenges the Queen in the Commons (1576)",
+          "type": "text",
+          "quote": "Sweet is the name of liberty, yet nothing is more necessary than freedom of speech in this House. None can speak without fear if rumours fly that Her Majesty is displeased with certain matters.",
+          "provenance": "Adapted from Peter Wentworth’s speech to the House of Commons, 8 February 1576.",
+          "question_badge": "Parliamentary Privilege",
+          "question": "What complaint does Source A raise about limits on freedom of speech in Elizabeth’s Parliament?",
+          "model_answer": "Source A argues that MPs could not debate honestly when royal warnings made them afraid of displeasing Queen Elizabeth, showing tight limits on parliamentary freedom of speech.",
+          "context": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him.",
+          "discussion_prompt": "Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
+          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sA.mp3",
+          "studio_voice_label": "Peter Wentworth Challenges the Q…",
+          "target_stage": 3,
+          "evidential_move": "Tests Limits of Parliamentary Speech",
+          "story_bridge": "Peter Wentworth’s 1576 protest shows how far MPs pushed against Elizabeth’s claim that religion and marriage belonged strictly to royal prerogative."
+        },
+        {
+          "id": "aqa_elizabethan_england_l2_src_b",
+          "letter": "B",
           "source_label": "Source E",
           "title": "A Surrey Mustard-Maker Petitions Against a Salt Monopoly (1601)",
           "type": "text",
@@ -2038,12 +2059,34 @@ const unitData = {
           "context": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter.",
           "discussion_prompt": "How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?",
           "question_type": "Working-People’s Voice",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sA.mp3",
-          "studio_voice_label": "A Surrey Mustard-Maker Petitions…"
+          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sB.mp3",
+          "studio_voice_label": "A Surrey Mustard-Maker Petitions…",
+          "target_stage": 4,
+          "evidential_move": "Shows Everyday Harm of Salt Patents",
+          "story_bridge": "Moving beyond royal finances, this Surrey petition shows how salt monopolies drove up everyday prices for small tradesmen and poor cottagers."
         },
         {
-          "id": "aqa_elizabethan_england_l2_src_b",
-          "letter": "B",
+          "id": "aqa_elizabethan_england_l2_src_c",
+          "letter": "C",
+          "source_label": "Source B",
+          "title": "MPs Protest Over Monopolies in the House of Commons (1601)",
+          "type": "text",
+          "quote": "Since I was born, I never saw the country in such misery from patents. Why is bread not on the list? Wait until next session and there will be a monopoly on bread as well!",
+          "provenance": "Adapted from Townshend’s Journal recording Commons protests by MPs Robert Wroth and William Hakewill during the November 1601 Monopolies Debate.",
+          "question_badge": "Economic Grievance",
+          "question": "Why did monopolies provoke such fierce anger in the 1601 Parliament according to Source C?",
+          "model_answer": "Source C reveals that monopolies on basic goods caused acute hardship for ordinary shoppers, leading MPs to mock royal patents sarcastically and warn that even daily bread might soon be monopolised.",
+          "context": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch.",
+          "discussion_prompt": "Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
+          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sC.mp3",
+          "studio_voice_label": "MPs Protest Over Monopolies in t…",
+          "target_stage": 4,
+          "evidential_move": "Captures MPs Forcing Elizabeth to Yield",
+          "story_bridge": "Beside the Surrey petition, these heated Commons speeches show why Elizabeth finally backed down with her Golden Speech in 1601."
+        },
+        {
+          "id": "aqa_elizabethan_england_l2_src_d",
+          "letter": "D",
           "source_label": "Source D",
           "title": "Christopher Saxton’s Atlas Map of Tudor Counties (1579)",
           "type": "image",
@@ -2052,43 +2095,14 @@ const unitData = {
           "caption": "Christopher Saxton’s 1579 county map of England and Wales, commissioned under Thomas Seckford and Lord Burghley to aid Tudor administration (Public Domain).",
           "provenance": "First national county atlas of England and Wales, surveyed by Christopher Saxton (1579).",
           "question_badge": "State Mapping",
-          "question": "How does Source B help explain how Burghley and Lords Lieutenant coordinated local government?",
-          "model_answer": "Source B shows that Burghley’s Privy Council used accurate county maps to track coastal harbours, militia musters under Lords Lieutenant, and shire administration across the realm.",
+          "question": "How does Source D help explain how Burghley and Lords Lieutenant coordinated local government?",
+          "model_answer": "Source D shows that Burghley’s Privy Council used accurate county maps to track coastal harbours, militia musters under Lords Lieutenant, and shire administration across the realm.",
           "context": "Burghley annotated Saxton’s county maps personally with notes on defensive coasts and local Catholic families.",
           "discussion_prompt": "Why was reliable geography vital for both local government and national security after 1570?",
-          "src": "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg"
-        },
-        {
-          "id": "aqa_elizabethan_england_l2_src_c",
-          "letter": "C",
-          "source_label": "Source A",
-          "title": "Peter Wentworth Challenges the Queen in the Commons (1576)",
-          "type": "text",
-          "quote": "Sweet is the name of liberty, yet nothing is more necessary than freedom of speech in this House. None can speak without fear if rumours fly that Her Majesty is displeased with certain matters.",
-          "provenance": "Adapted from Peter Wentworth’s speech to the House of Commons, 8 February 1576.",
-          "question_badge": "Parliamentary Privilege",
-          "question": "What complaint does Source C raise about limits on freedom of speech in Elizabeth’s Parliament?",
-          "model_answer": "Source C argues that MPs could not debate honestly when royal warnings made them afraid of displeasing Queen Elizabeth, showing tight limits on parliamentary freedom of speech.",
-          "context": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him.",
-          "discussion_prompt": "Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sC.mp3",
-          "studio_voice_label": "Peter Wentworth Challenges the Q…"
-        },
-        {
-          "id": "aqa_elizabethan_england_l2_src_d",
-          "letter": "D",
-          "source_label": "Source B",
-          "title": "MPs Protest Over Monopolies in the House of Commons (1601)",
-          "type": "text",
-          "quote": "Since I was born, I never saw the country in such misery from patents. Why is bread not on the list? Wait until next session and there will be a monopoly on bread as well!",
-          "provenance": "Adapted from Townshend’s Journal recording Commons protests by MPs Robert Wroth and William Hakewill during the November 1601 Monopolies Debate.",
-          "question_badge": "Economic Grievance",
-          "question": "Why did monopolies provoke such fierce anger in the 1601 Parliament according to Source D?",
-          "model_answer": "Source D reveals that monopolies on basic goods caused acute hardship for ordinary shoppers, leading MPs to mock royal patents sarcastically and warn that even daily bread might soon be monopolised.",
-          "context": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch.",
-          "discussion_prompt": "Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sD.mp3",
-          "studio_voice_label": "MPs Protest Over Monopolies in t…"
+          "src": "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg",
+          "target_stage": 5,
+          "evidential_move": "Maps Shire Network Burghley Directed",
+          "story_bridge": "Burghley kept Saxton’s county maps on hand to track coastal defences, muster lists, and the unpaid local elites running every shire."
         },
         {
           "id": "aqa_elizabethan_england_l2_src_e",
@@ -2104,7 +2118,10 @@ const unitData = {
           "context": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets.",
           "discussion_prompt": "What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?",
           "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sE.mp3",
-          "studio_voice_label": "Privy Council Orders to County J…"
+          "studio_voice_label": "Privy Council Orders to County J…",
+          "target_stage": 5,
+          "evidential_move": "Shows JPs Enforcing Crown Orders",
+          "story_bridge": "Paired with Saxton’s county map, these Privy Council instructions reveal how unpaid Justices of the Peace policed grain prices and public order."
         }
       ],
       "vocab": [
@@ -2791,10 +2808,10 @@ const unitData = {
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
         "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
         "source_context": {
-          "Source A": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him. Class Discussion: Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
-          "Source B": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch. Class Discussion: Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
-          "Source C": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets. Class Discussion: What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?",
-          "Source D": "Burghley annotated Saxton’s county maps personally with notes on defensive coasts and local Catholic families. Class Discussion: Why was reliable geography vital for both local government and national security after 1570?",
+          "Source A": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets. Class Discussion: What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?",
+          "Source B": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him. Class Discussion: Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
+          "Source C": "Burghley annotated Saxton’s county maps personally with notes on defensive coasts and local Catholic families. Class Discussion: Why was reliable geography vital for both local government and national security after 1570?",
+          "Source D": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch. Class Discussion: Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
           "Source E": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter. Class Discussion: How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?"
         }
       },
@@ -17854,8 +17871,7 @@ const unitData = {
     }
   ],
   "cover_image_position": "center 48%"
-}
-;
+};
 if (typeof window !== 'undefined') {
   window.UNIT_DATA = unitData;
 }

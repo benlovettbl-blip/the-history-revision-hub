@@ -114,7 +114,7 @@
         {
           "id": "b1",
           "label": "1. Not an Invincible Army",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 40,
           "originY": 66,
           "text": "Look closely at the famous March on Rome. Instead of roaring tanks, a muddy, uneven column of Fascist Blackshirts trudges past a single boxy car."
@@ -376,7 +376,7 @@
         {
           "id": "b2",
           "label": "2. Coats on the Opposite Wall",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 12,
           "originY": 56,
           "text": "Swing left across the tunnel to see dozens of coats and hats hooked straight onto the tiles like a giant shared wardrobe sixty feet underground."
@@ -409,7 +409,7 @@
         {
           "id": "b1",
           "label": "1. Before the Legend",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 36,
           "text": "Before he became Britain’s bulldog wartime icon, Winston Churchill spent years in the political wilderness — dismissed by his own party as reckless and outdated."
@@ -461,7 +461,7 @@
         {
           "id": "b2",
           "label": "2. A Brief Breath Between Sorties",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 48,
           "text": "Still strapped into bulky yellow Mae West lifejackets, both airmen lean over a Hawker Hurricane’s tailplane to stroke their little squadron puppy between deadly dogfights."
@@ -495,7 +495,7 @@
         {
           "id": "b1",
           "label": "1. Pushing Up Into Rubble",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 78,
           "text": "Start at the bottom: one Soviet soldier braces his shoulder to hoist a comrade’s boot straight up a collapsed concrete slab."
@@ -536,7 +536,7 @@
         {
           "id": "b1",
           "label": "1. A Schoolboy’s Gaze",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 32,
           "text": "Nothing in this quiet portrait hints at a war hero. Yet this sharp-minded young mathematician helped decide the Battle of the Atlantic from a country house in Buckinghamshire."
@@ -588,7 +588,7 @@
         {
           "id": "b2",
           "label": "2. Skeletal Dome Above",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 28,
           "text": "Raise your eyes to the blackened iron ribs of the collapsed dome above bullet-scarred columns — silent proof of how ruthlessly Red Army shells battered central Berlin."
@@ -622,7 +622,7 @@
         {
           "id": "b1",
           "label": "1. Netted Helmets in the Jungle",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 26,
           "text": "Meet two soldiers of the Indian Army resting in Burmese straw, wearing standard British netted steel helmets and grinning straight down the lens."
@@ -663,7 +663,7 @@
         {
           "id": "b1",
           "label": "1. Red-Bordered Fame",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 16,
           "text": "Spot the red border and bold date along the top: November 1930, when TIME magazine crowned Emperor Haile Selassie of Ethiopia on its front cover."

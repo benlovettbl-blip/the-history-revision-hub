@@ -25,6 +25,45 @@
     ]
   },
   "l1_collapse_of_democracy_sB": {
+    "dur": 25.87,
+    "sentences": [
+      [
+        0.25,
+        6.69
+      ],
+      [
+        7.62,
+        11.84
+      ],
+      [
+        12.62,
+        19.08
+      ],
+      [
+        20.07,
+        25.59
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sC": {
+    "dur": 15.02,
+    "sentences": [
+      [
+        0.08,
+        14.72
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sD": {
+    "dur": 18.54,
+    "sentences": [
+      [
+        0.08,
+        18.24
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sE": {
     "dur": 38.54,
     "sentences": [
       [
@@ -46,45 +85,6 @@
       [
         28.03,
         38.22
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sC": {
-    "dur": 25.87,
-    "sentences": [
-      [
-        0.25,
-        6.69
-      ],
-      [
-        7.62,
-        11.84
-      ],
-      [
-        12.62,
-        19.08
-      ],
-      [
-        20.07,
-        25.59
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sD": {
-    "dur": 15.02,
-    "sentences": [
-      [
-        0.08,
-        14.72
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sE": {
-    "dur": 18.54,
-    "sentences": [
-      [
-        0.08,
-        18.24
       ]
     ]
   },
@@ -118,6 +118,15 @@
     ]
   },
   "l2_appeasement_road_to_war_sB": {
+    "dur": 19.56,
+    "sentences": [
+      [
+        0.33,
+        19.26
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sC": {
     "dur": 17.82,
     "sentences": [
       [
@@ -126,7 +135,7 @@
       ]
     ]
   },
-  "l2_appeasement_road_to_war_sC": {
+  "l2_appeasement_road_to_war_sD": {
     "dur": 25.97,
     "sentences": [
       [
@@ -147,21 +156,12 @@
       ]
     ]
   },
-  "l2_appeasement_road_to_war_sD": {
+  "l2_appeasement_road_to_war_sE": {
     "dur": 13.94,
     "sentences": [
       [
         0.08,
         13.62
-      ]
-    ]
-  },
-  "l2_appeasement_road_to_war_sE": {
-    "dur": 19.56,
-    "sentences": [
-      [
-        0.33,
-        19.26
       ]
     ]
   },
@@ -235,15 +235,6 @@
     ]
   },
   "l4_global_turning_points_sA": {
-    "dur": 13.39,
-    "sentences": [
-      [
-        0.27,
-        13.09
-      ]
-    ]
-  },
-  "l4_global_turning_points_sB": {
     "dur": 25.54,
     "sentences": [
       [
@@ -260,7 +251,7 @@
       ]
     ]
   },
-  "l4_global_turning_points_sC": {
+  "l4_global_turning_points_sB": {
     "dur": 17.29,
     "sentences": [
       [
@@ -269,7 +260,7 @@
       ]
     ]
   },
-  "l4_global_turning_points_sD": {
+  "l4_global_turning_points_sC": {
     "dur": 22.42,
     "sentences": [
       [
@@ -286,7 +277,7 @@
       ]
     ]
   },
-  "l4_global_turning_points_sE": {
+  "l4_global_turning_points_sD": {
     "dur": 24.44,
     "sentences": [
       [
@@ -300,6 +291,15 @@
       [
         19.73,
         24.01
+      ]
+    ]
+  },
+  "l4_global_turning_points_sE": {
+    "dur": 13.39,
+    "sentences": [
+      [
+        0.27,
+        13.09
       ]
     ]
   },
@@ -381,15 +381,6 @@
     ]
   },
   "l6_pacific_atomic_aftermath_sA": {
-    "dur": 17.32,
-    "sentences": [
-      [
-        0.23,
-        17.03
-      ]
-    ]
-  },
-  "l6_pacific_atomic_aftermath_sB": {
     "dur": 16.67,
     "sentences": [
       [
@@ -402,7 +393,7 @@
       ]
     ]
   },
-  "l6_pacific_atomic_aftermath_sC": {
+  "l6_pacific_atomic_aftermath_sB": {
     "dur": 29.33,
     "sentences": [
       [
@@ -419,7 +410,7 @@
       ]
     ]
   },
-  "l6_pacific_atomic_aftermath_sD": {
+  "l6_pacific_atomic_aftermath_sC": {
     "dur": 24.1,
     "sentences": [
       [
@@ -433,6 +424,15 @@
       [
         19.14,
         23.74
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sD": {
+    "dur": 17.32,
+    "sentences": [
+      [
+        0.23,
+        17.03
       ]
     ]
   },

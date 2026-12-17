@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-17T20:20:18.151Z",
+  "updatedAt": "2026-12-17T22:10:38.462Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -54954,11 +54954,11 @@
       "uploadedAt": "2026-12-02T01:18:23.108Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_2_sA.mp3": {
-      "sha256": "07e08ea6ef38d0554b9b95b13cd103eab080be3ae707e2c8a2e0dce7987ad007",
-      "md5": "722164688effefe56a41bdd481d32b87",
-      "bytes": 56876,
-      "mtimeMs": 1796174002940,
-      "uploadedAt": "2026-12-17T01:05:16.462Z"
+      "sha256": "506e2f69a6d436531d328f743374b78825b71e643925147d107a08aeba6e10b1",
+      "md5": "e5a1ed38bf635c451634e5e0c7d496be",
+      "bytes": 57260,
+      "mtimeMs": 1797544549886,
+      "uploadedAt": "2026-12-17T22:10:38.207Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_13_sD.mp3": {
       "sha256": "3b1dd35afeb3fc59700cafa5595f10c1d85bfbb2936bb578530a791573e2f560",
@@ -54968,17 +54968,17 @@
       "uploadedAt": "2026-12-02T01:18:23.121Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_2_sC.mp3": {
-      "sha256": "506e2f69a6d436531d328f743374b78825b71e643925147d107a08aeba6e10b1",
-      "md5": "e5a1ed38bf635c451634e5e0c7d496be",
-      "bytes": 57260,
-      "mtimeMs": 1796173988789,
-      "uploadedAt": "2026-12-17T01:05:16.436Z"
+      "sha256": "d2765a76dfdd49903274db5e1d0d5a934ee198ed8b1ac87dc53d813b444db360",
+      "md5": "1cc3509ebab2861971fa6c06cd748fb5",
+      "bytes": 49292,
+      "mtimeMs": 1797544549887,
+      "uploadedAt": "2026-12-17T22:10:38.319Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_2_sE.mp3": {
       "sha256": "a5605b05be7b760290bfbab426d05878af7e5c32417ee59b9fbe1b316cd7a6c4",
       "md5": "425091d703f3d7ad65814090f6df848b",
       "bytes": 63788,
-      "mtimeMs": 1796174002666,
+      "mtimeMs": 1797544549888,
       "uploadedAt": "2026-12-17T01:05:16.468Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_3_sA.mp3": {
@@ -54996,11 +54996,11 @@
       "uploadedAt": "2026-12-02T01:18:23.169Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_2_sB.mp3": {
-      "sha256": "d2765a76dfdd49903274db5e1d0d5a934ee198ed8b1ac87dc53d813b444db360",
-      "md5": "1cc3509ebab2861971fa6c06cd748fb5",
-      "bytes": 49292,
-      "mtimeMs": 1796173989071,
-      "uploadedAt": "2026-12-02T01:18:23.176Z"
+      "sha256": "07e08ea6ef38d0554b9b95b13cd103eab080be3ae707e2c8a2e0dce7987ad007",
+      "md5": "722164688effefe56a41bdd481d32b87",
+      "bytes": 56876,
+      "mtimeMs": 1797544549887,
+      "uploadedAt": "2026-12-17T22:10:38.285Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_3_sE.mp3": {
       "sha256": "3f8c73e3cff65eb58ffef7a7f5d53fbf7c91b37edb265fda2ac1ef535e77fdb8",
@@ -55143,11 +55143,11 @@
       "uploadedAt": "2026-12-02T01:18:23.369Z"
     },
     "audio/sources/aqa_elizabethan_england/timings.json": {
-      "sha256": "d201f92d45d1cf1c208d734a6c09f4ae9ee973927523cbb587dba9ac415cfb16",
-      "md5": "0f1cae24ff35888b9b1457a406b54aea",
+      "sha256": "e47a083b179a98a42df85e993ce980a6f31354a0eafe390577cff0bb9ac7fa80",
+      "md5": "6bce38e7660c5de3c3a50da4f1cdbf0a",
       "bytes": 5867,
-      "mtimeMs": 1797469423910,
-      "uploadedAt": "2026-12-17T01:05:16.634Z"
+      "mtimeMs": 1797544549899,
+      "uploadedAt": "2026-12-17T22:10:38.257Z"
     },
     "audio/visual_sheets/aqa_elizabethan_england/l01_s1.mp3": {
       "sha256": "5be2ca287d8f7287de09fc3ded15ac910f27cc0220cd020c6d70c9384dc6b09b",
@@ -179158,7 +179158,7 @@
       "sha256": "b07ce2a2b06580909289d7b5b99d72704c231a415d87d1067f8117d14dfd9972",
       "md5": "c85992c0eafdc8bae909413135027df5",
       "bytes": 101996,
-      "mtimeMs": 1797112526098,
+      "mtimeMs": 1797543687491,
       "uploadedAt": "2026-12-12T22:30:47.841Z"
     },
     "audio/source_tours/iww2_cf_aldwych_blitz_1940.mp3": {
@@ -179169,46 +179169,46 @@
       "uploadedAt": "2026-12-12T22:30:46.283Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3": {
-      "sha256": "e73864d2d692d1fd09b6cae6aae3b66d36a5b8cbf7572bd9d3fbc4300f1ab61d",
-      "md5": "f9ce4b97ab7174e83a5ef07efa3fd978",
-      "bytes": 103916,
-      "mtimeMs": 1797112514926,
-      "uploadedAt": "2026-12-17T01:05:19.319Z"
-    },
-    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sD.mp3": {
       "sha256": "e8902e1c25c1b916e0e2afd04ebffd0eadf7010865772dae91f23f7e290435bc",
       "md5": "e2f1403e46795e30557957a61112be5f",
       "bytes": 60524,
-      "mtimeMs": 1797112515454,
-      "uploadedAt": "2026-12-12T22:30:47.846Z"
+      "mtimeMs": 1797543687492,
+      "uploadedAt": "2026-12-17T22:10:38.252Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sD.mp3": {
+      "sha256": "92f8ae2528d0769162ea88e2d33d365e9ca15ae6d52fee398b3204cd3e1d1d75",
+      "md5": "344b423c34762bf409f9e00b8614c5ca",
+      "bytes": 74636,
+      "mtimeMs": 1797543687493,
+      "uploadedAt": "2026-12-17T22:10:38.265Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3": {
-      "sha256": "4aef9b6c52bc7844a1649bb8dce7e7080e9ac201db8f6ebb2fce7b7742a3d610",
-      "md5": "0067c81003cc372118e389a8f36866bd",
-      "bytes": 154604,
-      "mtimeMs": 1797112527043,
-      "uploadedAt": "2026-12-17T01:05:19.312Z"
+      "sha256": "e73864d2d692d1fd09b6cae6aae3b66d36a5b8cbf7572bd9d3fbc4300f1ab61d",
+      "md5": "f9ce4b97ab7174e83a5ef07efa3fd978",
+      "bytes": 103916,
+      "mtimeMs": 1797543687491,
+      "uploadedAt": "2026-12-17T22:10:38.266Z"
     },
     "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3": {
-      "sha256": "3abefb14cfe419e080fad5f7c0996a4b1f945530a4f7158168c0446109d03713",
-      "md5": "0d0fc30fd49ff1de8ddac20f66c03e5c",
-      "bytes": 71756,
-      "mtimeMs": 1797348898095,
-      "uploadedAt": "2026-12-17T01:05:19.329Z"
+      "sha256": "8e6304afce81251998419011ac2fcdb7f60545882539169806ed9d25c35b5bfa",
+      "md5": "9f9e64e4069a951465e754ae17638216",
+      "bytes": 78668,
+      "mtimeMs": 1797543687536,
+      "uploadedAt": "2026-12-17T22:10:38.366Z"
     },
     "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sA.mp3": {
       "sha256": "1ecb84f2c59d51ff4f6c9a4ace47886ab0ad0ee2b453c060146af84da94d75d8",
       "md5": "ee91dfee46e379e90431941fa8063611",
       "bytes": 96812,
-      "mtimeMs": 1797112527801,
+      "mtimeMs": 1797543687536,
       "uploadedAt": "2026-12-12T22:30:47.866Z"
     },
     "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3": {
-      "sha256": "8e6304afce81251998419011ac2fcdb7f60545882539169806ed9d25c35b5bfa",
-      "md5": "9f9e64e4069a951465e754ae17638216",
-      "bytes": 78668,
-      "mtimeMs": 1797348891457,
-      "uploadedAt": "2026-12-17T01:05:19.350Z"
+      "sha256": "8bf9d877dfbc7bff4e3a6121d8e45dac38497ff7bdda09bd49a1bb7365c2ce2e",
+      "md5": "451a90f94aa262a8bbc1fafdf4225aec",
+      "bytes": 56204,
+      "mtimeMs": 1797543687539,
+      "uploadedAt": "2026-12-17T22:10:38.215Z"
     },
     "audio/source_tours/iww2_cf_indian_african_1944.mp3": {
       "sha256": "86ea8a07ba40d768b742e80af39c82225dd6ce0b6434f2eabef84bed370e1084",
@@ -179225,11 +179225,11 @@
       "uploadedAt": "2026-12-15T15:39:19.896Z"
     },
     "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sC.mp3": {
-      "sha256": "c26458248eb5a6270e002cc8bf1c15975548b01108b5f6d6364af0cc90015aa4",
-      "md5": "84c5dbcc9caf78197b709b94a0c58c92",
-      "bytes": 104396,
-      "mtimeMs": 1797112528226,
-      "uploadedAt": "2026-12-12T22:30:47.934Z"
+      "sha256": "3abefb14cfe419e080fad5f7c0996a4b1f945530a4f7158168c0446109d03713",
+      "md5": "0d0fc30fd49ff1de8ddac20f66c03e5c",
+      "bytes": 71756,
+      "mtimeMs": 1797543687537,
+      "uploadedAt": "2026-12-17T22:10:38.240Z"
     },
     "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3": {
       "sha256": "4978ff2e63da4ef7ebd734c2637ad2d8a6991ceeeab0e0910cd706f5bf6aaba2",
@@ -179239,25 +179239,25 @@
       "uploadedAt": "2026-12-17T01:05:19.354Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sE.mp3": {
-      "sha256": "92f8ae2528d0769162ea88e2d33d365e9ca15ae6d52fee398b3204cd3e1d1d75",
-      "md5": "344b423c34762bf409f9e00b8614c5ca",
-      "bytes": 74636,
-      "mtimeMs": 1797348897789,
-      "uploadedAt": "2026-12-17T01:05:19.316Z"
+      "sha256": "4aef9b6c52bc7844a1649bb8dce7e7080e9ac201db8f6ebb2fce7b7742a3d610",
+      "md5": "0067c81003cc372118e389a8f36866bd",
+      "bytes": 154604,
+      "mtimeMs": 1797543687493,
+      "uploadedAt": "2026-12-17T22:10:38.235Z"
     },
     "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3": {
-      "sha256": "8bf9d877dfbc7bff4e3a6121d8e45dac38497ff7bdda09bd49a1bb7365c2ce2e",
-      "md5": "451a90f94aa262a8bbc1fafdf4225aec",
-      "bytes": 56204,
-      "mtimeMs": 1797112528552,
-      "uploadedAt": "2026-12-17T01:05:19.334Z"
+      "sha256": "c26458248eb5a6270e002cc8bf1c15975548b01108b5f6d6364af0cc90015aa4",
+      "md5": "84c5dbcc9caf78197b709b94a0c58c92",
+      "bytes": 104396,
+      "mtimeMs": 1797543687538,
+      "uploadedAt": "2026-12-17T22:10:38.201Z"
     },
     "audio/sources/interwar_ww2/l4_global_turning_points_sA.mp3": {
-      "sha256": "fba0bf458cc3ae7e9d85ebf41373dfd3abe1468dbb7a6752f6b906f6a40a0de2",
-      "md5": "ce74c3080e7b723c1bf6968d528f96aa",
-      "bytes": 53996,
-      "mtimeMs": 1797112517832,
-      "uploadedAt": "2026-12-17T01:05:19.385Z"
+      "sha256": "6b65b77cb81542fc117ccae601c044192e04e8594803861f095adf27d3f8b317",
+      "md5": "5bab4dd0bbf0da6e5139b8b3ee6a5190",
+      "bytes": 102668,
+      "mtimeMs": 1797543687553,
+      "uploadedAt": "2026-12-17T22:10:38.310Z"
     },
     "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3": {
       "sha256": "70e4ef16ca187001184f71e075e917ba111731a533f72179d407c66525118d23",
@@ -179267,18 +179267,18 @@
       "uploadedAt": "2026-12-17T01:05:19.344Z"
     },
     "audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3": {
+      "sha256": "a8a3d45964319e41a0e7eeaa354676a0d8e83177aea7bf941c93583edf3aef21",
+      "md5": "dc1aebbaec0688017f22ee0728c32616",
+      "bytes": 90188,
+      "mtimeMs": 1797543687554,
+      "uploadedAt": "2026-12-17T22:10:38.332Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3": {
       "sha256": "166c1f62bd416650492b3cc57561df6f854817ced55b6170f196e4509a0a689b",
       "md5": "ab5a0ccb1c55bc19973c297e4c5b0201",
       "bytes": 69644,
-      "mtimeMs": 1797112517388,
-      "uploadedAt": "2026-12-17T01:05:19.405Z"
-    },
-    "audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3": {
-      "sha256": "6b65b77cb81542fc117ccae601c044192e04e8594803861f095adf27d3f8b317",
-      "md5": "5bab4dd0bbf0da6e5139b8b3ee6a5190",
-      "bytes": 102668,
-      "mtimeMs": 1797112524842,
-      "uploadedAt": "2026-12-17T01:05:19.434Z"
+      "mtimeMs": 1797543687553,
+      "uploadedAt": "2026-12-17T22:10:38.330Z"
     },
     "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3": {
       "sha256": "a364fb8a42c4b941ff9deb4021ddc2fdad4134eb9a29b905f5e121f7ffd6fcb8",
@@ -179288,18 +179288,18 @@
       "uploadedAt": "2026-12-17T01:05:19.500Z"
     },
     "audio/sources/interwar_ww2/l4_global_turning_points_sD.mp3": {
-      "sha256": "a8a3d45964319e41a0e7eeaa354676a0d8e83177aea7bf941c93583edf3aef21",
-      "md5": "dc1aebbaec0688017f22ee0728c32616",
-      "bytes": 90188,
-      "mtimeMs": 1797112524413,
-      "uploadedAt": "2026-12-17T01:05:19.402Z"
-    },
-    "audio/sources/interwar_ww2/l4_global_turning_points_sE.mp3": {
       "sha256": "df0f22eae3379646da8c033abb56597c042e49611aafd54ceaf7781a6b9719a7",
       "md5": "0827474391654be0868dbcd8e682669f",
       "bytes": 98252,
-      "mtimeMs": 1797112525251,
-      "uploadedAt": "2026-12-12T22:30:48.028Z"
+      "mtimeMs": 1797543687555,
+      "uploadedAt": "2026-12-17T22:10:38.230Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sE.mp3": {
+      "sha256": "fba0bf458cc3ae7e9d85ebf41373dfd3abe1468dbb7a6752f6b906f6a40a0de2",
+      "md5": "ce74c3080e7b723c1bf6968d528f96aa",
+      "bytes": 53996,
+      "mtimeMs": 1797543687555,
+      "uploadedAt": "2026-12-17T22:10:38.461Z"
     },
     "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3": {
       "sha256": "7ff2573dbbb6e9449155978f7ffe9141634c51941416e0c5ed3526b3ae1178d6",
@@ -179330,18 +179330,18 @@
       "uploadedAt": "2026-12-12T22:30:48.030Z"
     },
     "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sB.mp3": {
-      "sha256": "303875284b437b423df2ffee487634bf1dcd23baeec6ad5b37b98ba75fe30dfa",
-      "md5": "53a07df9e8aac19474ae2ed3d9313dfb",
-      "bytes": 67148,
-      "mtimeMs": 1797112508510,
-      "uploadedAt": "2026-12-17T01:05:19.466Z"
+      "sha256": "ec0b866fc30e1d42e3eaafac951f19772bf52eb0b91c6012d93215fc8e9e2b35",
+      "md5": "4d7e43c4715eb98d6074023e3d3fc8d3",
+      "bytes": 117836,
+      "mtimeMs": 1797543687564,
+      "uploadedAt": "2026-12-17T22:10:38.395Z"
     },
     "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sD.mp3": {
-      "sha256": "75286b53153740c8f1555030329e8c68ca378d296d222a811e6f68653e7a8bc2",
-      "md5": "f3850fb855251cc8666f77e1a8437774",
-      "bytes": 96908,
-      "mtimeMs": 1797112513050,
-      "uploadedAt": "2026-12-17T01:05:19.534Z"
+      "sha256": "055adb130668ed3e70f07cdf753eed86e79376eb38685273e522e4a741c30967",
+      "md5": "e7605600fb72b2cb193ec3e6c84edaec",
+      "bytes": 69740,
+      "mtimeMs": 1797543687565,
+      "uploadedAt": "2026-12-17T22:10:38.408Z"
     },
     "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3": {
       "sha256": "c15d86cba6ec1c75f43ff0f4f49e372a3d075ce3d20efab4007d7e742f78ac07",
@@ -179361,15 +179361,15 @@
       "sha256": "563c4f5aa361471e47d6eb8ebb4525533b35862cda926746e50e6f125d8698de",
       "md5": "5e68cb8936e46386ba2b489b32930719",
       "bytes": 102572,
-      "mtimeMs": 1797112509728,
+      "mtimeMs": 1797543687565,
       "uploadedAt": "2026-12-12T22:30:48.117Z"
     },
     "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3": {
-      "sha256": "055adb130668ed3e70f07cdf753eed86e79376eb38685273e522e4a741c30967",
-      "md5": "e7605600fb72b2cb193ec3e6c84edaec",
-      "bytes": 69740,
-      "mtimeMs": 1797112513462,
-      "uploadedAt": "2026-12-17T01:05:19.514Z"
+      "sha256": "303875284b437b423df2ffee487634bf1dcd23baeec6ad5b37b98ba75fe30dfa",
+      "md5": "53a07df9e8aac19474ae2ed3d9313dfb",
+      "bytes": 67148,
+      "mtimeMs": 1797543687563,
+      "uploadedAt": "2026-12-17T22:10:38.358Z"
     },
     "audio/visual_sheets/interwar_ww2/l01_cinema.mp3": {
       "sha256": "4e0337a0e4e42940f7984aa092a950e26312b61b4b846ca8e15e9d81c4e07b90",
@@ -179379,11 +179379,11 @@
       "uploadedAt": "2026-12-16T11:39:59.134Z"
     },
     "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sC.mp3": {
-      "sha256": "ec0b866fc30e1d42e3eaafac951f19772bf52eb0b91c6012d93215fc8e9e2b35",
-      "md5": "4d7e43c4715eb98d6074023e3d3fc8d3",
-      "bytes": 117836,
-      "mtimeMs": 1797112509224,
-      "uploadedAt": "2026-12-12T22:30:48.129Z"
+      "sha256": "75286b53153740c8f1555030329e8c68ca378d296d222a811e6f68653e7a8bc2",
+      "md5": "f3850fb855251cc8666f77e1a8437774",
+      "bytes": 96908,
+      "mtimeMs": 1797543687564,
+      "uploadedAt": "2026-12-17T22:10:38.408Z"
     },
     "audio/visual_sheets/interwar_ww2/l03_cinema.mp3": {
       "sha256": "170c59b74fc0b17523c857670bb69010fd02385593fe91e22f9d232e2f7256ea",
@@ -191482,11 +191482,11 @@
       "uploadedAt": "2026-12-12T22:30:48.126Z"
     },
     "audio/sources/interwar_ww2/timings.json": {
-      "sha256": "e8190c2a39d5d6b73e62351bafb1218f2c6c42bcf63a8b3b0d89d0cc3b9f94aa",
-      "md5": "9393a897ee185ce3638ef0d17ee78a4b",
+      "sha256": "6176527b1c3c64eed4e9058408aab4101a7c84600cdd4564f7919e6d5b8a8377",
+      "md5": "a21a735fcd90f7431df6effcd387ddc2",
       "bytes": 6039,
-      "mtimeMs": 1797469426960,
-      "uploadedAt": "2026-12-17T01:05:19.495Z"
+      "mtimeMs": 1797543687582,
+      "uploadedAt": "2026-12-17T22:10:38.433Z"
     },
     "audio/sources/maos_china/lesson_10_sB.mp3": {
       "sha256": "c7d85fcb236b7532378741df2ade55e1f0e64a6e4353c7f77863d20664a22931",

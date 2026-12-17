@@ -94,7 +94,11 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
 
     const expectedLetters = ['A', 'B', 'C', 'D', 'E'];
 
-    // 3. Check 1-to-1 alignment between blocks and sources
+    // 3. Check alignment between blocks and sources (supports Option A 0-2 sources/block OR strict 1-to-1)
+    const usesOptionA = lesson.narrative_blocks.some((b) => Array.isArray(b.sources) && b.sources.length !== 1) ||
+      lesson.sources.some((s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1);
+
+    let runningSourceCursor = 0;
     lesson.narrative_blocks.forEach((block, bIdx) => {
       const step = bIdx + 1;
       const expectedLetter = expectedLetters[bIdx];
@@ -108,8 +112,38 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
       }
 
       // Check inline sources count
-      const bSources = block.sources || (block.source ? [block.source] : []);
-      if (bSources.length !== 1) {
+      const bSources = Array.isArray(block.sources) ? block.sources : block.source ? [block.source] : [];
+      if (usesOptionA) {
+        if (bSources.length > 2) {
+          console.error(
+            `   ❌ [${unitId} L${lessonNum} Block ${step}] Has ${bSources.length} sources (Option A cap is 0-2 per block)!`,
+          );
+          totalErrors++;
+        }
+        bSources.forEach((inlineSrc) => {
+          const seqLetter = expectedLetters[runningSourceCursor];
+          const rootSrc = lesson.sources[runningSourceCursor];
+          runningSourceCursor++;
+          if (inlineSrc.letter && seqLetter && inlineSrc.letter !== seqLetter) {
+            console.error(
+              `   ❌ [${unitId} L${lessonNum} Block ${step}] Inline source has letter '${inlineSrc.letter}', expected '${seqLetter}'!`,
+            );
+            totalErrors++;
+          }
+          if (rootSrc && rootSrc.letter && seqLetter && rootSrc.letter !== seqLetter) {
+            console.error(
+              `   ❌ [${unitId} L${lessonNum}] Root Source ${runningSourceCursor} letter is '${rootSrc.letter}', expected '${seqLetter}'!`,
+            );
+            totalErrors++;
+          }
+          if (inlineSrc.src && inlineSrc.image && inlineSrc.src !== inlineSrc.image) {
+            console.error(
+              `   ❌ [${unitId} L${lessonNum} Block ${step}] Source ${inlineSrc.letter} src !== image ('${inlineSrc.src}' vs '${inlineSrc.image}')!`,
+            );
+            totalErrors++;
+          }
+        });
+      } else if (bSources.length !== 1) {
         console.error(
           `   ❌ [${unitId} L${lessonNum} Block ${step}] Has ${bSources.length} sources (strictly 1 required per block)!`,
         );
@@ -148,6 +182,12 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
         }
       }
     });
+    if (usesOptionA && runningSourceCursor !== lesson.sources.length) {
+      console.error(
+        `   ❌ [${unitId} L${lessonNum}] Embedded block sources total (${runningSourceCursor}) !== root lesson.sources (${lesson.sources.length})!`,
+      );
+      totalErrors++;
+    }
   });
 });
 

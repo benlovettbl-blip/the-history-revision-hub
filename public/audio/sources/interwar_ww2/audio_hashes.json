@@ -9,32 +9,32 @@
       "updatedAt": "2026-12-12T21:55:26.115Z"
     },
     "l1_collapse_of_democracy_sB": {
-      "hash": "f67f5c25edd3164a",
-      "bytes": 154604,
-      "voiceKey": "male_historian",
-      "badge": "The Reichstag Fire Decree (28 Fe…",
-      "updatedAt": "2026-12-12T21:55:27.060Z"
-    },
-    "l1_collapse_of_democracy_sC": {
       "hash": "c50b3e09246bd08d",
       "bytes": 103916,
       "voiceKey": "female_historian",
       "badge": "Forced Labour in a Soviet Gulag…",
       "updatedAt": "2026-12-12T21:55:14.956Z"
     },
-    "l1_collapse_of_democracy_sD": {
+    "l1_collapse_of_democracy_sC": {
       "hash": "5fdc3b8d1031eb90",
       "bytes": 60524,
       "voiceKey": "female_historian",
       "badge": "Hitler Bows to President Hindenb…",
       "updatedAt": "2026-12-12T21:55:15.466Z"
     },
-    "l1_collapse_of_democracy_sE": {
+    "l1_collapse_of_democracy_sD": {
       "hash": "208d3bac7d0672ed",
       "bytes": 74636,
       "voiceKey": "male_historian",
       "badge": "“The Temporary Triangle”",
       "updatedAt": "2026-12-15T15:34:57.800Z"
+    },
+    "l1_collapse_of_democracy_sE": {
+      "hash": "f67f5c25edd3164a",
+      "bytes": 154604,
+      "voiceKey": "male_historian",
+      "badge": "The Reichstag Fire Decree (28 Fe…",
+      "updatedAt": "2026-12-12T21:55:27.060Z"
     },
     "l2_appeasement_road_to_war_sA": {
       "hash": "396213d8c2b608e7",
@@ -44,32 +44,32 @@
       "updatedAt": "2026-12-12T21:55:27.812Z"
     },
     "l2_appeasement_road_to_war_sB": {
+      "hash": "5f467470e4d35dbf",
+      "bytes": 78668,
+      "voiceKey": "female_historian",
+      "badge": "Ethiopian Defenders at War Again…",
+      "updatedAt": "2026-12-15T15:34:51.467Z"
+    },
+    "l2_appeasement_road_to_war_sC": {
       "hash": "3196ff82b2060e93",
       "bytes": 71756,
       "voiceKey": "male_historian",
       "badge": "Chamberlain Negotiates Directly…",
       "updatedAt": "2026-12-15T15:34:58.106Z"
     },
-    "l2_appeasement_road_to_war_sC": {
+    "l2_appeasement_road_to_war_sD": {
       "hash": "5aab2d2b205ed523",
       "bytes": 104396,
       "voiceKey": "male_historian",
       "badge": "Neville Chamberlain Returns from…",
       "updatedAt": "2026-12-12T21:55:28.241Z"
     },
-    "l2_appeasement_road_to_war_sD": {
+    "l2_appeasement_road_to_war_sE": {
       "hash": "704f90e055533bc7",
       "bytes": 56204,
       "voiceKey": "male_historian",
       "badge": "“Wonder How Long the Honeymoon W…",
       "updatedAt": "2026-12-12T21:55:28.564Z"
-    },
-    "l2_appeasement_road_to_war_sE": {
-      "hash": "5f467470e4d35dbf",
-      "bytes": 78668,
-      "voiceKey": "female_historian",
-      "badge": "Ethiopian Defenders at War Again…",
-      "updatedAt": "2026-12-15T15:34:51.467Z"
     },
     "l3_1940_survival_and_blitz_sA": {
       "hash": "5f041aaa784c172e",
@@ -107,39 +107,39 @@
       "updatedAt": "2026-12-15T15:34:58.676Z"
     },
     "l4_global_turning_points_sA": {
-      "hash": "2940d5e9bacf5ca1",
-      "bytes": 53996,
-      "voiceKey": "female_historian",
-      "badge": "Ruins of the Reichstag in Berlin…",
-      "updatedAt": "2026-12-12T21:55:17.853Z"
-    },
-    "l4_global_turning_points_sB": {
       "hash": "04d8716c91185556",
       "bytes": 102668,
       "voiceKey": "male_historian",
       "badge": "British Eighth Army Trooper Afte…",
       "updatedAt": "2026-12-12T21:55:24.859Z"
     },
-    "l4_global_turning_points_sC": {
+    "l4_global_turning_points_sB": {
       "hash": "5205e359f73b57fb",
       "bytes": 69644,
       "voiceKey": "female_historian",
       "badge": "Convoy JW.51B & RA.51 Movements…",
       "updatedAt": "2026-12-12T21:55:17.404Z"
     },
-    "l4_global_turning_points_sD": {
+    "l4_global_turning_points_sC": {
       "hash": "eba73aa2acaf1c4d",
       "bytes": 90188,
       "voiceKey": "male_historian",
       "badge": "Lieutenant Vasily Chuikov & Stre…",
       "updatedAt": "2026-12-12T21:55:24.431Z"
     },
-    "l4_global_turning_points_sE": {
+    "l4_global_turning_points_sD": {
       "hash": "1c3a46e1371b4516",
       "bytes": 98252,
       "voiceKey": "male_historian",
       "badge": "French Resistance Sabotage Befor…",
       "updatedAt": "2026-12-12T21:55:25.263Z"
+    },
+    "l4_global_turning_points_sE": {
+      "hash": "2940d5e9bacf5ca1",
+      "bytes": 53996,
+      "voiceKey": "female_historian",
+      "badge": "Ruins of the Reichstag in Berlin…",
+      "updatedAt": "2026-12-12T21:55:17.853Z"
     },
     "l5_empire_commonwealth_victory_sA": {
       "hash": "d1a758ab099523b1",
@@ -177,32 +177,32 @@
       "updatedAt": "2026-12-12T21:55:12.406Z"
     },
     "l6_pacific_atomic_aftermath_sA": {
-      "hash": "60fb92be79d52fa8",
-      "bytes": 69740,
-      "voiceKey": "female_historian",
-      "badge": "Japanese Foreign Minister Shigem…",
-      "updatedAt": "2026-12-12T21:55:13.480Z"
-    },
-    "l6_pacific_atomic_aftermath_sB": {
       "hash": "3bd48274617969df",
       "bytes": 67148,
       "voiceKey": "male_historian",
       "badge": "US Interim Committee Recommends…",
       "updatedAt": "2026-12-12T21:55:08.581Z"
     },
-    "l6_pacific_atomic_aftermath_sC": {
+    "l6_pacific_atomic_aftermath_sB": {
       "hash": "d3ed04fcdfddd66f",
       "bytes": 117836,
       "voiceKey": "male_historian",
       "badge": "Setsuko Thurlow (1945)",
       "updatedAt": "2026-12-12T21:55:09.242Z"
     },
-    "l6_pacific_atomic_aftermath_sD": {
+    "l6_pacific_atomic_aftermath_sC": {
       "hash": "687986bc601fba71",
       "bytes": 96908,
       "voiceKey": "female_historian",
       "badge": "Emperor Hirohito’s Surrender Bro…",
       "updatedAt": "2026-12-12T21:55:13.065Z"
+    },
+    "l6_pacific_atomic_aftermath_sD": {
+      "hash": "60fb92be79d52fa8",
+      "bytes": 69740,
+      "voiceKey": "female_historian",
+      "badge": "Japanese Foreign Minister Shigem…",
+      "updatedAt": "2026-12-12T21:55:13.480Z"
     },
     "l6_pacific_atomic_aftermath_sE": {
       "hash": "f9501b2f7b2d05df",

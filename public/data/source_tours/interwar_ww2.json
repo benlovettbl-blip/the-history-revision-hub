@@ -534,7 +534,7 @@
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:38)",
       "matchSourceIds": [
-        "l1_collapse_of_democracy_src_d"
+        "l1_collapse_of_democracy_src_c"
       ],
       "matchImageSubstrings": [
         "l01_src_d_potsdam_hitler_hindenburg_1933"
@@ -806,7 +806,7 @@
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:40)",
       "matchSourceIds": [
-        "l3_1940_survival_and_blitz_src_a"
+        "l3_1940_survival_and_blitz_src_b"
       ],
       "matchImageSubstrings": [
         "l03_src_f_polish_303_squadron_1940"
@@ -942,7 +942,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:38)",
       "matchSourceIds": [
-        "l4_global_turning_points_src_d"
+        "l4_global_turning_points_src_e"
       ],
       "matchImageSubstrings": [
         "l04_b5_reichstag_ruins_1945"

@@ -5717,6 +5717,7 @@ export function renderLesson(lesson) {
                 <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: wrap;">
                   <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${drawerPillLabel}</span>
                   <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
+                  ${rawSource.evidential_move ? `<span class="hh-evidential-move-pill">${escHtmlSafe(rawSource.evidential_move)}</span>` : ''}
                   ${rawDrawerTourPill}
                   ${rawDrawerFuntleyPill}
                 </div>
@@ -5729,6 +5730,7 @@ export function renderLesson(lesson) {
                 </div>
               </summary>
               <div class="cme-source-content" style="padding: 10px 14px; background: #ffffff; border-top: 1px solid #e2e8f0;">
+                ${rawSource.story_bridge ? `<p class="hh-story-bridge-lead"><i class="fa-solid fa-link" aria-hidden="true"></i> ${escHtmlSafe(rawSource.story_bridge)}</p>` : ''}
                 ${sourceBodyHtml}
                 ${
                   !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
@@ -5793,6 +5795,9 @@ export function renderLesson(lesson) {
           attribution: matched.attribution || src.attribution || '',
           citation: matched.citation || src.citation || '',
           source_context: matched.source_context || src.source_context || '',
+          evidential_move: matched.evidential_move || src.evidential_move || '',
+          story_bridge: matched.story_bridge || src.story_bridge || '',
+          target_stage: matched.target_stage ?? src.target_stage ?? null,
           text_type: matched.text_type || src.text_type || '',
           perspective_pair: matched.perspective_pair || src.perspective_pair || null,
           studio_audio: matched.studio_audio || src.studio_audio || '',
@@ -5800,6 +5805,11 @@ export function renderLesson(lesson) {
           provenance_clues: undefined,
         };
       };
+
+      const hasExplicitTargetStages =
+        Array.isArray(lesson.sources) &&
+        lesson.sources.some((s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1);
+      const isOptionAExplicitStage = Boolean(Array.isArray(block.sources) || hasExplicitTargetStages);
 
       if (Array.isArray(block.sources)) {
         rawSourcesList.push(...block.sources.map(mergeWithLessonSource));
@@ -5836,21 +5846,91 @@ export function renderLesson(lesson) {
           question: block.source_question || '',
         });
       } else if (Array.isArray(lesson.sources) && lesson.sources.length > 0) {
-        if (lesson.sources[index]) {
-          rawSourcesList.push(lesson.sources[index]);
-        }
-        // If this is the final narrative block, append any extra sources so nothing is ever dropped
-        if (
-          index === lesson.narrative_blocks.length - 1 &&
-          lesson.sources.length > lesson.narrative_blocks.length
-        ) {
-          for (let extra = lesson.narrative_blocks.length; extra < lesson.sources.length; extra++) {
-            rawSourcesList.push(lesson.sources[extra]);
+        if (hasExplicitTargetStages) {
+          rawSourcesList.push(
+            ...lesson.sources.filter((s) => s && Number(s.target_stage) === index + 1),
+          );
+        } else {
+          if (lesson.sources[index]) {
+            rawSourcesList.push(lesson.sources[index]);
+          }
+          // If this is the final narrative block, append any extra sources so nothing is ever dropped
+          if (
+            index === lesson.narrative_blocks.length - 1 &&
+            lesson.sources.length > lesson.narrative_blocks.length
+          ) {
+            for (let extra = lesson.narrative_blocks.length; extra < lesson.sources.length; extra++) {
+              rawSourcesList.push(lesson.sources[extra]);
+            }
           }
         }
       }
 
-      let blockSourceHtml = rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('');
+      let blockSourceHtml = '';
+      if (rawSourcesList.length === 2) {
+        const safePairLessonId = String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-');
+        const pairGroupId = `hh-paired-sources-${safePairLessonId}-${index}`;
+        const pairBridgeText = String(block.pair_bridge || '').trim();
+        blockSourceHtml = `
+          <div class="hh-paired-sources-group" id="${pairGroupId}" data-source-count="2">
+            <div class="hh-paired-sources-bar no-print">
+              <div class="hh-paired-sources-bar-left">
+                <span class="hh-paired-kicker"><i class="fa-solid fa-columns" aria-hidden="true"></i> 2 Sources on Stage ${stageNum}</span>
+                ${pairBridgeText ? `<span class="hh-paired-bridge-text">${escHtmlSafe(pairBridgeText)}</span>` : ''}
+              </div>
+              <button type="button" class="hh-pair-compare-btn" data-action="toggle-compare-pair" aria-pressed="false">
+                <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
+                <span class="hh-pair-btn-desktop">Compare Side-by-Side</span>
+                <span class="hh-pair-btn-mobile">Open Both Sources</span>
+              </button>
+            </div>
+            <div class="hh-paired-sources-grid">
+              ${rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('')}
+            </div>
+          </div>
+        `;
+        window.postRenderHooks.push(() => {
+          const group = document.getElementById(pairGroupId);
+          if (!group || group.dataset.pairBound === '1') return;
+          group.dataset.pairBound = '1';
+          const grid = group.querySelector('.hh-paired-sources-grid');
+          const btn = group.querySelector('.hh-pair-compare-btn');
+          const btnDesktop = btn ? btn.querySelector('.hh-pair-btn-desktop') : null;
+          const btnMobile = btn ? btn.querySelector('.hh-pair-btn-mobile') : null;
+          const drawers = Array.from(group.querySelectorAll(':scope > .hh-paired-sources-grid > details.cme-source-drawer'));
+          if (!grid || !btn) return;
+
+          const syncPairState = (active) => {
+            group.classList.toggle('is-side-by-side', active);
+            grid.classList.toggle('is-side-by-side', active);
+            btn.classList.toggle('is-active', active);
+            btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (btnDesktop) {
+              btnDesktop.textContent = active ? 'Close Comparison' : 'Compare Side-by-Side';
+            }
+            if (btnMobile) {
+              btnMobile.textContent = active ? 'Close Both' : 'Open Both Sources';
+            }
+          };
+
+          btn.addEventListener('click', () => {
+            const nextSideBySide = !grid.classList.contains('is-side-by-side');
+            drawers.forEach((d) => {
+              d.open = nextSideBySide;
+            });
+            syncPairState(nextSideBySide);
+          });
+
+          drawers.forEach((d) => {
+            d.addEventListener('toggle', () => {
+              const openCount = drawers.filter((el) => el.open).length;
+              syncPairState(openCount >= 2);
+            });
+          });
+        });
+      } else {
+        blockSourceHtml = rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('');
+      }
 
       // Ensure ALL lesson.sources are rendered (e.g. Sources D & E when blocks 0..2 rendered inline A, B, C)
       if (
@@ -6008,7 +6088,7 @@ export function renderLesson(lesson) {
               </div>
               <div class="narrative-chunk-audio">
                 ${
-                  matchingLetter && isFiveBlockUnit && !blockSourceHtml.trim()
+                  matchingLetter && isFiveBlockUnit && !isOptionAExplicitStage && !blockSourceHtml.trim()
                     ? `
                   <button type="button" class="stage-source-jump-btn" onclick="event.stopPropagation(); if(window.jumpToSourceDrawer){window.jumpToSourceDrawer('${matchingLetter}');}" title="Jump directly to Source ${matchingLetter} Evidence Drawer below">
                     <i class="fa-solid fa-scroll"></i> Source ${matchingLetter}

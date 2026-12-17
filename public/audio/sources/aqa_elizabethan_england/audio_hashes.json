@@ -30,20 +30,13 @@
       "updatedAt": "2026-12-02T01:13:22.079Z"
     },
     "lesson_2_sA": {
-      "hash": "d42e619f21725f8e",
-      "bytes": 56876,
-      "voiceKey": "male_historian",
-      "badge": "A Surrey Mustard-Maker Petitions…",
-      "updatedAt": "2026-12-02T01:13:22.949Z"
-    },
-    "lesson_2_sC": {
       "hash": "35ba65266060e534",
       "bytes": 57260,
       "voiceKey": "female_historian",
       "badge": "Peter Wentworth Challenges the Q…",
       "updatedAt": "2026-12-02T01:13:08.798Z"
     },
-    "lesson_2_sD": {
+    "lesson_2_sC": {
       "hash": "7ba9d6d7cc9acd67",
       "bytes": 49292,
       "voiceKey": "female_historian",
@@ -322,6 +315,13 @@
       "voiceKey": "male_historian",
       "badge": "Anonymous Petition of a Stamford…",
       "updatedAt": "2026-12-02T01:13:15.096Z"
+    },
+    "lesson_2_sB": {
+      "hash": "d42e619f21725f8e",
+      "bytes": 56876,
+      "voiceKey": "male_historian",
+      "badge": "A Surrey Mustard-Maker Petitions…",
+      "updatedAt": "2026-12-02T01:13:22.949Z"
     }
   }
 }

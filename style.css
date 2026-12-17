@@ -14870,6 +14870,208 @@ body.sen-mode .standard-narrative-container.is-unified-stage-card .narrative-chu
   border-bottom: 1px solid #e7dec8 !important;
 }
 
+/* 5b. Bespoke Evidential Move Pill, Story Bridge & Smart Hybrid Paired Sources */
+.hh-evidential-move-pill {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #78350f;
+  background: #fef3c7;
+  border: 1px solid #fcd34d;
+  padding: 2px 8px;
+  border-radius: 999px;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+details.cme-source-drawer[open] > summary .hh-evidential-move-pill,
+details.archival-drawer[open] > summary .hh-evidential-move-pill {
+  display: none;
+}
+
+.hh-story-bridge-lead {
+  margin: 0 0 8px 0;
+  padding: 0 0 8px 0;
+  border-bottom: 1px solid #f1ead8;
+  font-size: 0.87rem;
+  line-height: 1.48;
+  color: #334155;
+  font-weight: 500;
+}
+
+.hh-story-bridge-lead i {
+  color: #b45309;
+  font-size: 0.76rem;
+  margin-right: 5px;
+}
+
+.hh-pair-btn-desktop {
+  display: inline;
+}
+
+.hh-pair-btn-mobile {
+  display: none;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-group {
+  border-top: 1px solid #e7dec8;
+  border-left: 4px solid #b45309;
+  background: #fbf8f1;
+}
+
+.hh-paired-sources-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 16px;
+  background: #f5efe0;
+  border-bottom: 1px solid #e7dec8;
+}
+
+.hh-paired-sources-bar-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+
+.hh-paired-kicker {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #92400e;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hh-paired-bridge-text {
+  font-size: 0.83rem;
+  color: #334155;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.hh-pair-compare-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  min-height: 30px;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: #ffffff;
+  color: #78350f;
+  border: 1px solid #d97706;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-pair-compare-btn:hover {
+  background: #fef3c7;
+  border-color: #b45309;
+}
+
+.hh-pair-compare-btn.is-active,
+.hh-pair-compare-btn[aria-pressed="true"] {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+
+.hh-paired-sources-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer {
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: #fbf8f1 !important;
+  min-width: 0;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer + details.cme-source-drawer,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer + details.archival-drawer {
+  border-top: 1px solid #e7dec8 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary {
+  padding: 8px 16px !important;
+  background: #fbf8f1 !important;
+  border-radius: 0 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary:hover,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary:hover {
+  background: #f5efe0 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer .archival-meta-tag,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer .archival-meta-tag {
+  background: #92400e !important;
+  color: #fef3c7 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer .drawer-toggle-indicator,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer .drawer-toggle-indicator {
+  color: #78350f !important;
+  background: #fef3c7 !important;
+  border: 1px solid #f59e0b !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open],
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] {
+  margin: 0 !important;
+  background: #fffdf8 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open] > summary,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] > summary {
+  background: #fef3c7 !important;
+  border-bottom: 1px solid #e7dec8 !important;
+}
+
+.hh-paired-sources-grid.is-side-by-side {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 12px 14px;
+  background: #f8f4ea;
+  align-items: start;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer {
+  border: 1px solid #e7dec8 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05) !important;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.hh-paired-sources-grid.is-side-by-side .archival-image {
+  max-height: 260px !important;
+}
+
 /* 6. KS2 Touch Target Ergonomics & Narrow-Viewport Single-Column Adaptation */
 body.ks2-mode-active .hh-sq-btn,
 body.ks2-mode-active .hh-sq-starter-toggle {
@@ -14907,6 +15109,24 @@ body.ks2-mode-active .hh-sq-stretch-btn {
     border-right: 0 !important;
     border-top: 1px solid #e2e8f0 !important;
     padding: 14px 16px !important;
+  }
+
+  .hh-paired-sources-grid.is-side-by-side {
+    grid-template-columns: 1fr !important;
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .hh-evidential-move-pill {
+    white-space: normal;
+  }
+
+  .hh-pair-btn-desktop {
+    display: none;
+  }
+
+  .hh-pair-btn-mobile {
+    display: inline;
   }
 }
 

@@ -26,7 +26,7 @@
         {
           "id": "b2",
           "label": "2. The Great Gatehouse",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 52,
           "text": "Pass beneath the central stone-carved Gatehouse archway where nobles waited hours for one nod, land grant, or monopoly licence."
@@ -68,7 +68,7 @@
         {
           "id": "b2",
           "label": "2. Privy Stairs & Barges",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 72,
           "text": "At the right water-gate wooden landing pier, foreign ambassadors and bishops stepped straight off Thames wherries toward the Queen’s inner Privy Chamber."
@@ -142,7 +142,7 @@
         {
           "id": "b1",
           "label": "1. Royal Praise Cartouche",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 86,
           "originY": 28,
           "text": "In the top-right Latin panel, Saxton’s engraved shield hails Elizabeth’s twenty years of peaceful rule above Tudor lions and dragons."
@@ -182,7 +182,7 @@
         {
           "id": "b1",
           "label": "1. Imperial Crown & Face",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 28,
           "text": "Examine the young twenty-five-year-old Queen staring firmly ahead beneath an arched jewelled imperial crown with loose maiden golden hair framing pale skin."
@@ -264,7 +264,7 @@
         {
           "id": "b1",
           "label": "1. Inner Privy Windows",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 56,
           "text": "Peer along the battlemented white stone wing facing the river—corridors where Sir Robert Cecil guarded secretaries, clerks, and royal correspondence."
@@ -388,7 +388,7 @@
         {
           "id": "b1",
           "label": "1. Master & Birch Rod",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 14,
           "originY": 60,
           "text": "Seated in a broad black hat and pleated gown on the left, the schoolmaster grips an open volume beside his slender birch cane."
@@ -470,7 +470,7 @@
         {
           "id": "b1",
           "label": "1. Walls of Wood & Lime",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 44,
           "text": "Focus on that round limewashed drum of timber framing pierced by neat bands of tiny horizontal tier windows along open Bankside fields."
@@ -478,7 +478,7 @@
         {
           "id": "b2",
           "label": "2. Gabled Rooflines & Hut",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 22,
           "text": "Above twin pitched thatch roofs rises a compact timber tower topped by an onion cupola where playhouse flags summoned afternoon crowds."
@@ -512,7 +512,7 @@
         {
           "id": "b1",
           "label": "1. Trumpeter & Tiring House",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 32,
           "text": "At the top hut beside a floating swan banner, a trumpeter blasts to open the show over two double doors labelled mimorum aedes."
@@ -560,7 +560,7 @@
         {
           "id": "b2",
           "label": "2. Midday Bread Under Pear Tree",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 74,
           "text": "Under a single shady pear tree sit tired harvesters slicing bread and drinking thin cider beside neatly stacked golden stooks."
@@ -594,7 +594,7 @@
         {
           "id": "b1",
           "label": "1. Sensational Blackletter Title",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 22,
           "text": "Read the bold printed warning across the top banner: “A Caueat or Warening for Commen Cursetors Vulgarely Called Vagabones”, cleared by Queen’s Injunctions."
@@ -636,7 +636,7 @@
         {
           "id": "b1",
           "label": "1. Ragged Travelling Shepherd",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 62,
           "text": "Notice the standing figure on the left clutching his tall wooden crook—ragged cloak torn at both knees beside a small flock near hedged fields."
@@ -644,7 +644,7 @@
         {
           "id": "b2",
           "label": "2. Warning Over Greed",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 68,
           "text": "Facing him sits an exhausted companion leaning back against woven wattle fencing while autumn Libra weighing-scales float among dark upper clouds."
@@ -676,7 +676,7 @@
         {
           "id": "b1",
           "label": "1. High Sterns & Canvas",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 48,
           "text": "Scan that central ocean vessel tilting forward under taut cream squaresails—carrying broadside cannon ports built for both spice freight and sea battle."
@@ -718,7 +718,7 @@
         {
           "id": "b1",
           "label": "1. Procession & Necklaces",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 20,
           "text": "At the top shoreline, Miwok elders advance holding ceremonial shell strings and woven gifts as steel-helmeted English musketeers stand ready."
@@ -760,7 +760,7 @@
         {
           "id": "b1",
           "label": "1. Ships & Royal Roses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 62,
           "text": "At the heart of the shield sail three square-rigged ships directly underneath Tudor roses and the quartered English royal lions and fleurs-de-lis."
@@ -800,7 +800,7 @@
         {
           "id": "b1",
           "label": "1. Enthroned Litter Under Canopy",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 64,
           "text": "Look at Queen Elizabeth riding London’s streets in a carved golden litter held high beneath an embroidered silk canopy and bareheaded footmen."
@@ -850,7 +850,7 @@
         {
           "id": "b2",
           "label": "2. Papal Keys & Tiara",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 82,
           "originY": 34,
           "text": "Over the chair post gleaming crossed silver-and-gold keys beneath a three-tiered papal tiara claim supreme spiritual authority over Christian monarchs."
@@ -924,7 +924,7 @@
         {
           "id": "b1",
           "label": "1. Smashing Stone Saints",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 60,
           "originY": 44,
           "text": "Follow the long timber ladders inside that vaulted Catholic nave as men swing clubs and haul down carved saints with straining ropes."
@@ -932,7 +932,7 @@
         {
           "id": "b2",
           "label": "2. Dated Verse Warning",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 78,
           "text": "Below splintered chests and shattered masonry, German verse explicitly stamps the chaos 20 August 1566—when Antwerp Calvinists purged church ornament overnight."
@@ -966,7 +966,7 @@
         {
           "id": "b1",
           "label": "1. Preacher in Plain Gown",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 42,
           "text": "Dressed simply without ornate Catholic vestments or gilded incense, white-bearded Hugh Latimer raises an earnest finger above his timber pulpit rail."
@@ -974,7 +974,7 @@
         {
           "id": "b2",
           "label": "2. Young King Watching",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 14,
           "originY": 38,
           "text": "Look up into the labelled palace balcony window where young King Edward VI listens attentively over tightly packed crowds and courtiers."
@@ -1098,7 +1098,7 @@
         {
           "id": "b2",
           "label": "2. Folded Paper in Hand",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 76,
           "text": "Glance down at his right fingers gripping a folded white dispatch sheet—daily bread of Europe’s most efficient Elizabethan intelligence desk."
@@ -1130,7 +1130,7 @@
         {
           "id": "b1",
           "label": "1. Towering Oak Castles",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 56,
           "text": "Steadying against deep swells sits a high-sided oak warship bristling with cannon tiers beneath cream canvas and fluttering crimson pennants."
@@ -1214,7 +1214,7 @@
         {
           "id": "b1",
           "label": "1. Wall of Mutual Protection",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 52,
           "text": "Look right to the disciplined seven-mile Spanish crescent—heavy armed galleons guarding slow bulky supply hulks tightly nestled inside the wings."
@@ -1254,7 +1254,7 @@
         {
           "id": "b1",
           "label": "1. Keep & Towering Windows",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 40,
           "text": "Look up along the broken skyline—Norman stone keep blending cleanly into tall arched Great Hall casements and Dudley’s shattered four-storey apartment tower."
@@ -1338,7 +1338,7 @@
         {
           "id": "b1",
           "label": "1. Golden Fleece & Dispatch",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 66,
           "text": "Look below his black nobleman’s robe at the heavy Golden Fleece collar chain and crisp folded white paper clutched firmly in his left hand."

@@ -507,7 +507,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l2_src_b"
+        "aqa_elizabethan_england_l2_src_d"
       ],
       "matchImageSubstrings": [
         "l02_saxton_map_1579.jpg"
@@ -1018,7 +1018,7 @@
         {
           "id": "b1",
           "label": "1. Sensational Blackletter Title",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2,
           "originX": 50,
           "originY": 22,
