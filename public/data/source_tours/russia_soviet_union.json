@@ -501,7 +501,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_1_1_source_c"
+        "russia_lesson_1_1_source_d"
       ],
       "matchImageSubstrings": [
         "l01_src_b_rasputin_cartoon"
@@ -642,7 +642,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_1_2_source_a"
+        "russia_lesson_1_2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_src_a_order_no1_soldiers"
@@ -924,7 +924,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_1_4_source_b"
+        "russia_lesson_1_4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_a_mrc_trotsky"
@@ -974,7 +974,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_1_4_source_d"
+        "russia_lesson_1_4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_b_decree_peace_land"
@@ -1115,7 +1115,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_2_1_source_a"
+        "russia_lesson_2_1_source_b"
       ],
       "matchImageSubstrings": [
         "l05_src_a_brest_map_1918"
@@ -1165,7 +1165,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_2_1_source_b"
+        "russia_lesson_2_1_source_c"
       ],
       "matchImageSubstrings": [
         "l05_src_b_chernov_sr_poster"
@@ -1306,7 +1306,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_2_2_source_a",
+        "russia_lesson_2_2_source_d",
         "rsu_kt2_wb_source_b"
       ],
       "matchImageSubstrings": [
@@ -1357,7 +1357,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_2_2_source_b"
+        "russia_lesson_2_2_source_a"
       ],
       "matchImageSubstrings": [
         "l06_src_b_white_poster"
@@ -1539,7 +1539,7 @@
         }
       ],
       "watchQuestion": {
-        "watchCue": "Look at the former imperial family seated quietly against a bare brick wall and roof.",
+        "watchCue": "Look at the former imperial family standing quietly beside a brick wall and snowy roof.",
         "question": "How does an intimate family photograph complicate Bolshevik claims that the Romanovs remained an active threat?"
       },
       "audioHash": "32059746a312"
@@ -1548,7 +1548,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_2_3_source_b"
+        "russia_lesson_2_3_source_c"
       ],
       "matchImageSubstrings": [
         "l07_src_b_famine_relief_1921"
@@ -1689,7 +1689,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_2_4_source_b"
+        "russia_lesson_2_4_source_e"
       ],
       "matchImageSubstrings": [
         "l08_src_b_pioneers_1922"
@@ -1880,17 +1880,17 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_3_1_source_b"
+        "russia_lesson_3_1_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_b_trotsky_coyoacan"
       ],
-      "title": "Leon Trotsky Working at His Desk in Exile (Coyoacán, Mexico)",
+      "title": "Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.1 • 1924 – 1929",
       "image": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
       "audio": "/audio/source_tours/rsu_l09_src_b.mp3",
-      "credit": "en:User:fabioj, Leon Trotsky Working at His Desk in Exile (Coyoacán, Mexico) • Own work (CC BY-SA 3.0 (Commercial Use Permitted))",
-      "durationSec": 37.3,
+      "credit": "en:User:fabioj, Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico) • Own work (CC BY-SA 3.0 (Commercial Use Permitted))",
+      "durationSec": 34,
       "beats": [
         {
           "id": "b1",
@@ -1899,12 +1899,12 @@
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Leon Trotsky Working at His Desk in Exile (Coyoacán, Mexico). Focus first on who produced it and what visual details stand out immediately."
+          "subtitle": "Examine this contemporary record closely: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico). Focus first on who produced it and what visual details stand out immediately."
         },
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 13.7,
+          "startSec": 12.8,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
@@ -1913,7 +1913,7 @@
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 25.4,
+          "startSec": 24,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
@@ -1924,7 +1924,7 @@
         "watchCue": "Look across the book-piled wooden table toward the wall map of Mexico behind his desk.",
         "question": "What does preserving this quiet study reveal about the power of ideas against a distant dictatorship?"
       },
-      "audioHash": "c5db7432229b"
+      "audioHash": "4bfd2e9aae2a"
     },
     "rsu_l10_banner": {
       "mode": "banner_intro",
@@ -1938,8 +1938,8 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.2 • 1934 – 1939",
       "image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "audio": "/audio/source_tours/rsu_l10_banner.mp3",
-      "credit": "Sergei Kirov (second from left) walking alongside Stalin (right) before Kirov’s December 1934 murder sparked the Great Terror (Public Domain). • Museum of Political History of Russia (Public domain (Commercial Use Permitted))",
-      "durationSec": 47.1,
+      "credit": "Joseph Stalin (second from left) walking alongside Sergei Kirov (second from right) before Kirov’s December 1934 murder sparked the Great Terror (Public Domain). • Museum of Political History of Russia (Public domain (Commercial Use Permitted))",
+      "durationSec": 46.6,
       "beats": [
         {
           "id": "b1",
@@ -1948,12 +1948,12 @@
           "scale": 1.9,
           "originX": 38,
           "originY": 40,
-          "subtitle": "Look closely at the foreground of this historical record from 1934 – 1939. Sergei Kirov (second from left) walking alongside Stalin (right) before Kirov’s December 1934 murder sparked the Great Terror."
+          "subtitle": "Look closely at the foreground of this historical record from 1934 – 1939. Joseph Stalin (second from left) walking alongside Sergei Kirov (second from right) before Kirov’s December 1934 murder sparked the Great Terror."
         },
         {
           "id": "b2",
           "label": "2. Pressure Points & Human Stakes",
-          "startSec": 15.6,
+          "startSec": 18.7,
           "scale": 1.95,
           "originX": 64,
           "originY": 48,
@@ -1962,14 +1962,14 @@
         {
           "id": "b3",
           "label": "3. Stepping Into the Enquiry",
-          "startSec": 33.3,
+          "startSec": 33.6,
           "scale": 1.15,
           "originX": 50,
           "originY": 50,
           "subtitle": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Purges, Show Trials & the NKVD Police State."
         }
       ],
-      "audioHash": "7de098a921d3"
+      "audioHash": "67a6ffd41889"
     },
     "rsu_l10_cameo": {
       "mode": "cameo_intro",
@@ -2021,7 +2021,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_3_2_source_a"
+        "russia_lesson_3_2_source_e"
       ],
       "matchImageSubstrings": [
         "l10_src_a_yezhov_erased_before"
@@ -2071,7 +2071,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_3_2_source_b",
+        "russia_lesson_3_2_source_c",
         "rsu_kt3_wb_source_b"
       ],
       "matchImageSubstrings": [
@@ -2213,7 +2213,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_3_3_source_a"
+        "russia_lesson_3_3_source_c"
       ],
       "matchImageSubstrings": [
         "l11_src_a_bezbozhnik_poster"
@@ -2263,7 +2263,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_3_3_source_b"
+        "russia_lesson_3_3_source_a"
       ],
       "matchImageSubstrings": [
         "l11_src_b_palace_of_soviets_plan"
@@ -2409,12 +2409,12 @@
       "matchImageSubstrings": [
         "l12_src_a_stalin_children_mamlakat"
       ],
-      "title": "Joseph Stalin Carrying Daughter Svetlana at a State Event (1935)",
+      "title": "Joseph Stalin Carrying Daughter Svetlana (1935)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.4 • 1931 – 1941",
       "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
       "audio": "/audio/source_tours/rsu_l12_src_a.mp3",
-      "credit": "Joseph Stalin Carrying Daughter Svetlana at a State Event (1935) • \"Сталин. К шестидесятилетию со дня рождения.\" Москва, Правда, 1940. (Public domain (Commercial Use Permitted))",
-      "durationSec": 42.4,
+      "credit": "Joseph Stalin Carrying Daughter Svetlana (1935) • \"Сталин. К шестидесятилетию со дня рождения.\" Москва, Правда, 1940. (Public domain (Commercial Use Permitted))",
+      "durationSec": 38.6,
       "beats": [
         {
           "id": "b1",
@@ -2423,12 +2423,12 @@
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Joseph Stalin Carrying Daughter Svetlana at a State Event (1935). Focus first on who produced it and what visual details stand out immediately."
+          "subtitle": "Examine this contemporary record closely: Joseph Stalin Carrying Daughter Svetlana (1935). Focus first on who produced it and what visual details stand out immediately."
         },
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.4,
+          "startSec": 13.8,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
@@ -2437,7 +2437,7 @@
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 29.1,
+          "startSec": 27.4,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
@@ -2448,7 +2448,7 @@
         "watchCue": "Focus on Stalin’s military cap and warm embrace while lifting his smiling daughter outdoors.",
         "question": "How did carefully staged domestic photographs help disguise state terror inside ordinary Soviet homes?"
       },
-      "audioHash": "7fb39a85c78d"
+      "audioHash": "9c1b1f9ba4d7"
     },
     "rsu_l12_src_b": {
       "mode": "source_tour",
@@ -2600,12 +2600,12 @@
       "matchImageSubstrings": [
         "l13_src_a_kolkhoz_grain_transport"
       ],
-      "title": "Soviet State Grain Procurement vs Total Harvest Chart (1928–33)",
+      "title": "Soviet State Grain Procurement Chart (1930–33)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.1 • 1928 – 1934",
       "image": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
       "audio": "/audio/source_tours/rsu_l13_src_a.mp3",
-      "credit": "Jo0doe, Soviet State Grain Procurement vs Total Harvest Chart (1928–33) • Own work (CC BY-SA 3.0 (Commercial Use Permitted))",
-      "durationSec": 40.9,
+      "credit": "Jo0doe, Soviet State Grain Procurement Chart (1930–33) • Own work (CC BY-SA 3.0 (Commercial Use Permitted))",
+      "durationSec": 41.8,
       "beats": [
         {
           "id": "b1",
@@ -2614,21 +2614,21 @@
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Soviet State Grain Procurement vs Total Harvest Chart (1928–33). Focus first on who produced it and what visual details stand out immediately."
+          "subtitle": "Examine this contemporary record closely: Soviet State Grain Procurement Chart (1930–33). Focus first on who produced it and what visual details stand out immediately."
         },
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.7,
+          "startSec": 14.1,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
-          "subtitle": "Compare 1928 (when peasants ate first) against 1932 (when state procurements jumped above 22 million tonnes despite lower output)."
+          "subtitle": "Compare 1931 (22.8 million tonnes collected) and 1932 (17.8 million tonnes collected, with 4.23 million taken from Ukraine even as famine devastated the countryside)."
         },
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 26.8,
+          "startSec": 30.7,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
@@ -2639,13 +2639,13 @@
         "watchCue": "Compare the lower Ukrainian bars across 1930 to 1933 against the total Soviet procurement columns.",
         "question": "What human devastation inside collective villages does a dry statistical bar chart inevitably leave invisible?"
       },
-      "audioHash": "82119e71888d"
+      "audioHash": "249febdfddb9"
     },
     "rsu_l13_src_b": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_4_1_source_b"
+        "russia_lesson_4_1_source_d"
       ],
       "matchImageSubstrings": [
         "l13_src_b_kolkhoz_poster_1930s"
@@ -2786,7 +2786,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_4_2_source_a"
+        "russia_lesson_4_2_source_c"
       ],
       "matchImageSubstrings": [
         "cover_kt4_economy_society"
@@ -2885,7 +2885,7 @@
     "rsu_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Overcrowded Moscow streets sit right beneath the luxury flats of the elite House on the Embankment. Why did rapid industrial growth produce such sharply unequal daily lives?",
+      "watchQuestion": "Three women kneel beside metal tubs on stone steps along the Moskva River near the elite House on the Embankment. Why did rapid industrial growth produce such sharply unequal daily lives?",
       "ctaLabel": "Enter the Scene (0:52)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_4_3_banner"
@@ -2982,12 +2982,12 @@
       "matchImageSubstrings": [
         "l15_src_a_internal_passport_ussr"
       ],
-      "title": "Official Soviet Internal Identity Passport Format (Continuing the 1932 System)",
+      "title": "Soviet Bilingual Identity and Residence Booklet (Post-War Example)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
       "audio": "/audio/source_tours/rsu_l15_src_a.mp3",
-      "credit": "МВД СССР, Official Soviet Internal Identity Passport Format (Continuing the 1932 System) • МВД СССР (Public domain (Commercial Use Permitted))",
-      "durationSec": 39.4,
+      "credit": "USSR Ministry of Foreign Affairs (МИД СССР), Soviet Bilingual Identity and Residence Booklet • Public domain (Commercial Use Permitted)",
+      "durationSec": 36.5,
       "beats": [
         {
           "id": "b1",
@@ -2996,7 +2996,7 @@
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Official Soviet Internal Identity Passport Format (Continuing the 1932 System). Focus first on who produced it and what visual details stand out immediately."
+          "subtitle": "Examine this contemporary record closely: a Soviet bilingual identity and residence booklet stamped by the Ministry of Foreign Affairs. Focus first on who produced it and what visual details stand out immediately."
         },
         {
           "id": "b2",
@@ -3010,7 +3010,7 @@
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 26,
+          "startSec": 24.7,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
@@ -3018,10 +3018,10 @@
         }
       ],
       "watchQuestion": {
-        "watchCue": "Examine the typed personal lines, pasted portrait, and double ink stamps certifying identity and residence.",
+        "watchCue": "Examine the handwritten personal entries, pasted portrait, and double Ministry of Foreign Affairs ink stamps certifying identity and residence.",
         "question": "How did an everyday administrative document quietly create two unequal classes of Soviet citizen?"
       },
-      "audioHash": "5f6b21eee9b8"
+      "audioHash": "d07b0390c2e0"
     },
     "rsu_l15_src_b": {
       "mode": "source_tour",
@@ -3218,7 +3218,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "russia_lesson_4_4_source_a"
+        "russia_lesson_4_4_source_b"
       ],
       "matchImageSubstrings": [
         "l16_src_a_motherhood_hospital_1930s"
@@ -3268,7 +3268,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "russia_lesson_4_4_source_b"
+        "russia_lesson_4_4_source_d"
       ],
       "matchImageSubstrings": [
         "l16_src_b_hujum_unveiling_1927"

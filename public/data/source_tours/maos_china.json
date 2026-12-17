@@ -430,7 +430,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice the luxury storefront overhead and the soldiers' bedrolls below: why did calm street discipline matter as much as battlefield guns in May 1949?",
       "matchSourceIds": [
-        "mc_l1_source_a"
+        "mc_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_s1_nanjing_road_pla_1949"
@@ -477,7 +477,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Compare the bold vertical command on the right with the numbered clauses down the left: who is this November 1948 notice trying to split?",
       "matchSourceIds": [
-        "mc_l1_source_c"
+        "mc_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_s3_kmt_war_crime_order_1948"
@@ -613,7 +613,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Read the overhead banner and study the twenty-eight women seated beneath it: what public image was the 1954 Constitution meant to project?",
       "matchSourceIds": [
-        "mc_l2_source_a"
+        "mc_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_s1_constitution_1954_draft"
@@ -660,7 +660,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Inspect the planes, open jeep, tanks, and carved heading in solid granite: why freeze a temporary parade permanently in stone?",
       "matchSourceIds": [
-        "mc_l2_source_c"
+        "mc_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_s3_tiananmen_parade_1949"
@@ -798,7 +798,7 @@
       "tone": "solemn",
       "watchQuestion": "Study the faces standing in the courtyard shadows and the sentry on the far left: why print foreign and Chinese suspects together in 1951?",
       "matchSourceIds": [
-        "mc_l3_source_a"
+        "mc_l3_source_c"
       ],
       "matchImageSubstrings": [
         "l03_s1_tiananmen_plot_execution_1951"
@@ -845,7 +845,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Look from the heavy iron castings on the left to the pasted cartoon sheet top right: how did the Five Antis reshape private factories?",
       "matchSourceIds": [
-        "mc_l3_source_d"
+        "mc_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_s4_shanghai_daxin_factory_1952"
@@ -981,7 +981,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Check the December 1978 date inside that bright red star stamp and the phrase removing the Rightist cap: what does a twenty-one-year wait prove?",
       "matchSourceIds": [
-        "mc_l4_source_a"
+        "mc_l4_source_e"
       ],
       "matchImageSubstrings": [
         "l04_s2_anti_rightist_file_2"
@@ -1254,7 +1254,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Focus on the brass microscope, cut rock samples, and notebook: what did the First Five-Year Plan value that later campaigns attacked?",
       "matchSourceIds": [
-        "mc_l6_source_a"
+        "mc_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_s1_anshan_engineers_ore"
@@ -1301,7 +1301,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice the lone welder perched on the tank edge and bare inland hills behind: why build China's oil refinery deep in the northwest?",
       "matchSourceIds": [
-        "mc_l6_source_c"
+        "mc_l6_source_d"
       ],
       "matchImageSubstrings": [
         "l06_s3_lanzhou_refinery_1957"
@@ -1484,7 +1484,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Trace from the boy's wooden slingshot down to the girl's catch and the red bottom slogan: how did targeting birds deepen crop disaster?",
       "matchSourceIds": [
-        "mc_l7_source_c"
+        "mc_l7_source_b"
       ],
       "matchImageSubstrings": [
         "l07_s3_four_pests_sparrow_poster"
@@ -1620,7 +1620,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Look at the steel rotary floor and cheering roughnecks above it: why did Daqing become Beijing's proudest showcase after 1962?",
       "matchSourceIds": [
-        "mc_l8_source_a"
+        "mc_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s2_daqing_oil_field"
@@ -1667,7 +1667,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Look at the sheer carved stone cliff beside that concrete channel: what does this 1962 canal reveal about post-famine priorities?",
       "matchSourceIds": [
-        "mc_l8_source_c"
+        "mc_l8_source_a"
       ],
       "matchImageSubstrings": [
         "l08_s4_hebei_canal_1962"
@@ -1850,7 +1850,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Look at the handwritten sheets glued from bricks to roof and the pointing crowd below: how did student wall posters bypass Party bosses?",
       "matchSourceIds": [
-        "mc_l9_source_c"
+        "mc_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_s3_pk_university_criticism_1966"
@@ -1986,7 +1986,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Look closely at the three standing figures raising Little Red Books in this military jeep: what does their presence prove about Red Guard anarchy?",
       "matchSourceIds": [
-        "mc_l10_source_a"
+        "mc_l10_source_c"
       ],
       "matchImageSubstrings": [
         "l10_s1_jiang_qing_zhou_red_guards"
@@ -2033,7 +2033,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice the makeshift reed-matting fence cutting right down the avenue between those crowds: how did wall posters transform city life by 1967?",
       "matchSourceIds": [
-        "mc_l10_source_c"
+        "mc_l10_source_a"
       ],
       "matchImageSubstrings": [
         "l10_s3_dazibao_wall_posters_1967"
@@ -2170,7 +2170,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Compare the giant hammer-wielding worker with the tiny fleeing official clutching 'Back Pay': why attack wages during a worker revolution?",
       "matchSourceIds": [
-        "mc_l11_source_a"
+        "mc_l11_source_d"
       ],
       "matchImageSubstrings": [
         "l11_s2_smash_economism_poster_1967"
@@ -2218,7 +2218,7 @@
       "tone": "solemn",
       "watchQuestion": "Look at the bowed figure before three microphones and the fingers jabbed near his face: what did public struggle sessions seek to break?",
       "matchSourceIds": [
-        "mc_l11_source_c"
+        "mc_l11_source_e"
       ],
       "matchImageSubstrings": [
         "l11_s4_panchen_lama_struggle"
@@ -2491,7 +2491,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice the porcelain portraits, red sunrays, and mountain peaks across these nine pins: why wear Mao badges pinned straight over the chest?",
       "matchSourceIds": [
-        "mc_l13_source_a"
+        "mc_l13_source_c"
       ],
       "matchImageSubstrings": [
         "l13_s1_mao_badges_collection"
@@ -2538,7 +2538,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Compare the colossal golden bust above with the tiny crowd below—and inspect the Roman alphabet printed right down the side margin.",
       "matchSourceIds": [
-        "mc_l13_source_c"
+        "mc_l13_source_a"
       ],
       "matchImageSubstrings": [
         "l13_s3_red_flag_poster"
@@ -2674,7 +2674,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice who holds the pointer stick on the left and which senior leaders listen on the right: why celebrate Dazhai's model labour?",
       "matchSourceIds": [
-        "mc_l14_source_c"
+        "mc_l14_source_d"
       ],
       "matchImageSubstrings": [
         "l14_s3_dazhai_women_labour"
@@ -2810,7 +2810,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Look at the mix of soldiers, girls, and workers crowded round those palm-sized booklets: why use picture stories to fight illiteracy?",
       "matchSourceIds": [
-        "mc_l15_source_a"
+        "mc_l15_source_b"
       ],
       "matchImageSubstrings": [
         "l15_s1_reading_picture_books_1951"
@@ -2857,7 +2857,7 @@
       "voice": "British Female Historian",
       "watchQuestion": "Look at the rain umbrella overhead and the workers kneeling in that mud trench: what explains falling death rates more than clinics alone?",
       "matchSourceIds": [
-        "mc_l15_source_c"
+        "mc_l15_source_e"
       ],
       "matchImageSubstrings": [
         "l15_s3_shanghai_waterworks_1967"
@@ -3040,7 +3040,7 @@
       "voice": "British Male Historian",
       "watchQuestion": "Notice the peaceful prayer rows and the 1950 date: why must historians avoid using this early scene to judge all twenty-seven years of Mao's rule?",
       "matchSourceIds": [
-        "mc_l16_source_c"
+        "mc_l16_source_e"
       ],
       "matchImageSubstrings": [
         "l16_s3_niujie_mosque_beijing"

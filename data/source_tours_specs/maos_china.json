@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l1_source_a"
+        "mc_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_s1_nanjing_road_pla_1949"
@@ -129,7 +129,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l1_source_c"
+        "mc_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_s3_kmt_war_crime_order_1948"
@@ -252,7 +252,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l2_source_a"
+        "mc_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_s1_constitution_1954_draft"
@@ -295,7 +295,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l2_source_c"
+        "mc_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_s3_tiananmen_parade_1949"
@@ -420,7 +420,7 @@
       "voiceKey": "male_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "mc_l3_source_a"
+        "mc_l3_source_c"
       ],
       "matchImageSubstrings": [
         "l03_s1_tiananmen_plot_execution_1951"
@@ -463,7 +463,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l3_source_d"
+        "mc_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_s4_shanghai_daxin_factory_1952"
@@ -586,7 +586,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l4_source_a"
+        "mc_l4_source_e"
       ],
       "matchImageSubstrings": [
         "l04_s2_anti_rightist_file_2"
@@ -833,7 +833,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l6_source_a"
+        "mc_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_s1_anshan_engineers_ore"
@@ -876,7 +876,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l6_source_c"
+        "mc_l6_source_d"
       ],
       "matchImageSubstrings": [
         "l06_s3_lanzhou_refinery_1957"
@@ -1042,7 +1042,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l7_source_c"
+        "mc_l7_source_b"
       ],
       "matchImageSubstrings": [
         "l07_s3_four_pests_sparrow_poster"
@@ -1165,7 +1165,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l8_source_a"
+        "mc_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s2_daqing_oil_field"
@@ -1208,7 +1208,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l8_source_c"
+        "mc_l8_source_a"
       ],
       "matchImageSubstrings": [
         "l08_s4_hebei_canal_1962"
@@ -1374,7 +1374,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l9_source_c"
+        "mc_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_s3_pk_university_criticism_1966"
@@ -1497,7 +1497,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l10_source_a"
+        "mc_l10_source_c"
       ],
       "matchImageSubstrings": [
         "l10_s1_jiang_qing_zhou_red_guards"
@@ -1540,7 +1540,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l10_source_c"
+        "mc_l10_source_a"
       ],
       "matchImageSubstrings": [
         "l10_s3_dazibao_wall_posters_1967"
@@ -1664,7 +1664,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l11_source_a"
+        "mc_l11_source_d"
       ],
       "matchImageSubstrings": [
         "l11_s2_smash_economism_poster_1967"
@@ -1708,7 +1708,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "mc_l11_source_c"
+        "mc_l11_source_e"
       ],
       "matchImageSubstrings": [
         "l11_s4_panchen_lama_struggle"
@@ -1955,7 +1955,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l13_source_a"
+        "mc_l13_source_c"
       ],
       "matchImageSubstrings": [
         "l13_s1_mao_badges_collection"
@@ -1998,7 +1998,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l13_source_c"
+        "mc_l13_source_a"
       ],
       "matchImageSubstrings": [
         "l13_s3_red_flag_poster"
@@ -2121,7 +2121,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l14_source_c"
+        "mc_l14_source_d"
       ],
       "matchImageSubstrings": [
         "l14_s3_dazhai_women_labour"
@@ -2244,7 +2244,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l15_source_a"
+        "mc_l15_source_b"
       ],
       "matchImageSubstrings": [
         "l15_s1_reading_picture_books_1951"
@@ -2287,7 +2287,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mc_l15_source_c"
+        "mc_l15_source_e"
       ],
       "matchImageSubstrings": [
         "l15_s3_shanghai_waterworks_1967"
@@ -2453,7 +2453,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mc_l16_source_c"
+        "mc_l16_source_e"
       ],
       "matchImageSubstrings": [
         "l16_s3_niujie_mosque_beijing"

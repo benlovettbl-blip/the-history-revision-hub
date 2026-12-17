@@ -899,7 +899,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_1_1_source_b",
           "letter": "B",
-          "title": "Source B: Secret Petrograd Okhrana Police Report on Bread Queues (October 1916)",
+          "title": "Source B: From an Infantryman’s Unsent Trench Letter, Russian South-Western Front (January 1917)",
+          "type": "text",
+          "source_category": "Soldier’s Diary / Letter",
+          "provenance": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
+          "citation": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
+          "context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
+          "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why would this soldier’s double complaint about the front line and his village help turn the Tsar’s peasant army into a revolutionary threat by early 1917?",
+          "model_answer": "Sharing two rifles among five men under relentless German shelling destroyed morale at the front, while worthless currency and the loss of plough horses convinced soldiers that fighting was ruining their families at home. Once troops asked ‘who are we dying for now?’, loyalty to Nicholas II evaporated and mass desertions soon fuelled unrest in the cities.",
+          "teacher_notes": {
+            "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg. Hinge Question: Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?",
+            "hinge_question": "Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?"
+          },
+          "content": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
+          "quote": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
+          "text": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sB.mp3",
+          "studio_voice_label": "From an Infantryman’s Unsent Tre…"
+        },
+        {
+          "id": "russia_lesson_1_1_source_c",
+          "letter": "C",
+          "title": "Source C: Secret Petrograd Okhrana Police Report on Bread Queues (October 1916)",
           "type": "text",
           "source_category": "Secret Police Report",
           "provenance": "Confidential report from the Petrograd Okhrana (Tsarist secret police) to the Interior Ministry, October 1916.",
@@ -917,13 +941,13 @@ window.UNIT_DATA = {
           "content": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from Mogilev.”",
           "quote": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from Mogilev.”",
           "text": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from Mogilev.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sB.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sC.mp3",
           "studio_voice_label": "Secret Petrograd Okhrana Police…"
         },
         {
-          "id": "russia_lesson_1_1_source_c",
-          "letter": "C",
-          "title": "Source C: “The Russian Ruling House” — Satirical Caricature of Rasputin, Nicholas II & Alexandra (1916)",
+          "id": "russia_lesson_1_1_source_d",
+          "letter": "D",
+          "title": "Source D: “The Russian Ruling House” — Satirical Caricature of Rasputin, Nicholas II & Alexandra (1916)",
           "type": "visual",
           "source_category": "Political Caricature",
           "provenance": "Widely circulated Russian underground postcard caricature published in 1916.",
@@ -945,9 +969,9 @@ window.UNIT_DATA = {
           "desc": "Anti-monarchy 1916 caricature showing a giant looming Rasputin cradling miniature puppet figures of Tsar Nicholas II and Tsarina Alexandra in his hands"
         },
         {
-          "id": "russia_lesson_1_1_source_d",
-          "letter": "D",
-          "title": "Source D: Letter from Tsarina Alexandra to Tsar Nicholas II at Mogilev (December 1916)",
+          "id": "russia_lesson_1_1_source_e",
+          "letter": "E",
+          "title": "Source E: Letter from Tsarina Alexandra to Tsar Nicholas II at Mogilev (December 1916)",
           "type": "text",
           "source_category": "Private Royal Letter",
           "provenance": "Private correspondence written by Empress Alexandra Feodorovna to Tsar Nicholas II, 14 December 1916.",
@@ -965,32 +989,8 @@ window.UNIT_DATA = {
           "content": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”",
           "quote": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”",
           "text": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sD.mp3",
-          "studio_voice_label": "Letter from Tsarina Alexandra to…"
-        },
-        {
-          "id": "russia_lesson_1_1_source_e",
-          "letter": "E",
-          "title": "Source E: From an Infantryman’s Unsent Trench Letter, Russian South-Western Front (January 1917)",
-          "type": "text",
-          "source_category": "Soldier’s Diary / Letter",
-          "provenance": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
-          "citation": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
-          "context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
-          "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
-          "question_badge": "Cause & Consequence",
-          "question_type": "Cause & Consequence",
-          "question": "Why would this soldier’s double complaint about the front line and his village help turn the Tsar’s peasant army into a revolutionary threat by early 1917?",
-          "model_answer": "Sharing two rifles among five men under relentless German shelling destroyed morale at the front, while worthless currency and the loss of plough horses convinced soldiers that fighting was ruining their families at home. Once troops asked ‘who are we dying for now?’, loyalty to Nicholas II evaporated and mass desertions soon fuelled unrest in the cities.",
-          "teacher_notes": {
-            "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg. Hinge Question: Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?",
-            "hinge_question": "Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?"
-          },
-          "content": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
-          "quote": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
-          "text": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sE.mp3",
-          "studio_voice_label": "From an Infantryman’s Unsent Tre…"
+          "studio_voice_label": "Letter from Tsarina Alexandra to…"
         }
       ],
       "quiz": [
@@ -2314,7 +2314,79 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_1_2_source_a",
           "letter": "A",
-          "title": "Source A: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917)",
+          "title": "Source A: Account by Menshevik Witness Nikolai Sukhanov on International Women’s Day (23 February 1917)",
+          "type": "text",
+          "source_category": "Eyewitness Memoir",
+          "provenance": "From Nikolai Sukhanov, Notes on the Revolution (1922), recalling events he witnessed in Petrograd on 23 February 1917.",
+          "citation": "From Nikolai Sukhanov, Notes on the Revolution (1922), recalling events he witnessed in Petrograd on 23 February 1917.",
+          "context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave.",
+          "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why can historians trust Sukhanov’s claim that the 23 February uprising caught party leaders by surprise, yet still treat his 1922 memoir with caution?",
+          "model_answer": "As an experienced socialist journalist living in Petrograd who watched the Women’s Day march unfold, Sukhanov had no reason to invent the fact that party leaders failed to organise the initial bread strikes. However, writing his memoirs five years later in 1922, hindsight may have led him to smooth over the chaos or understate local factory activists who urged workers onto the streets.",
+          "teacher_notes": {
+            "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave. Hinge Question: If no major party leader planned 23 February, who truly made the February Revolution happen?",
+            "hinge_question": "If no major party leader planned 23 February, who truly made the February Revolution happen?"
+          },
+          "content": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
+          "quote": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
+          "text": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sA.mp3",
+          "studio_voice_label": "Account by Menshevik Witness Nik…"
+        },
+        {
+          "id": "russia_lesson_1_2_source_b",
+          "letter": "B",
+          "title": "Source B: Urgent Telegram from Duma President Mikhail Rodzianko to Tsar Nicholas II (26 February 1917)",
+          "type": "text",
+          "source_category": "Official State Telegram",
+          "provenance": "Telegram sent by State Duma Chairman Mikhail Rodzianko to Tsar Nicholas II at Mogilev headquarters, evening of 26 February 1917.",
+          "citation": "Telegram sent by State Duma Chairman Mikhail Rodzianko to Tsar Nicholas II at Mogilev headquarters, evening of 26 February 1917.",
+          "context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.”",
+          "source_context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.”",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did monarchist Duma Chairman Rodzianko send such dramatic language to the Tsar on 26 February 1917?",
+          "model_answer": "Rodzianko’s purpose was to frighten Nicholas II out of his complacency at Mogilev and persuade him immediately to appoint a trusted Duma cabinet before street mutinies destroyed the monarchy altogether. Being a loyal moderate monarchist rather than a socialist makes his alarm over “troops shooting at one another” especially credible.",
+          "teacher_notes": {
+            "source_context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.” Hinge Question: What does the Tsar’s dismissal of Rodzianko’s warning reveal about the dangers of his absence at Mogilev?",
+            "hinge_question": "What does the Tsar’s dismissal of Rodzianko’s warning reveal about the dangers of his absence at Mogilev?"
+          },
+          "content": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
+          "quote": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
+          "text": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sB.mp3",
+          "studio_voice_label": "Urgent Telegram from Duma Presid…"
+        },
+        {
+          "id": "russia_lesson_1_2_source_c",
+          "letter": "C",
+          "title": "Source C: From Sergeant Timofei Kirpichnikov’s Recollection of the Volynsky Regiment Mutiny (27 February 1917)",
+          "type": "text",
+          "source_category": "Soldier’s Account",
+          "provenance": "Recollection by Sergeant Timofei Kirpichnikov of the Volynsky Guards Training Detachment, published in Petrograd later in 1917.",
+          "citation": "Recollection by Sergeant Timofei Kirpichnikov of the Volynsky Guards Training Detachment, published in Petrograd later in 1917.",
+          "context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism.",
+          "source_context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Kirpichnikov’s account explain why Sunday’s shooting turned into Monday’s army mutiny?",
+          "model_answer": "Kirpichnikov explains that being ordered to shoot unarmed neighbours on Sunday left soldiers “pale and sick at heart,” destroying their obedience overnight. This matches eyewitness reports showing that garrison troops refused a second bloodbath, killed Captain Lashkevich, and spread mutiny from barracks to barracks on 27 February.",
+          "teacher_notes": {
+            "source_context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism. Hinge Question: Why did the Tsar’s order to open fire backfire in 1917 when soldiers had obeyed similar orders during Bloody Sunday in 1905?",
+            "hinge_question": "Why did the Tsar’s order to open fire backfire in 1917 when soldiers had obeyed similar orders during Bloody Sunday in 1905?"
+          },
+          "content": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
+          "quote": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
+          "text": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sC.mp3",
+          "studio_voice_label": "From Sergeant Timofei Kirpichnik…"
+        },
+        {
+          "id": "russia_lesson_1_2_source_d",
+          "letter": "D",
+          "title": "Source D: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Russian archival photograph, Petrograd, February/March 1917 (Published in contemporary chronicle of the 1917 Revolution).",
@@ -2334,78 +2406,6 @@ window.UNIT_DATA = {
           "source": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
           "caption": "Armed Petrograd soldiers and commandeered car patrolling the city during the February/March Revolution (Public Domain).",
           "desc": "Soldiers of the Petrograd garrison wearing fur papakha hats and armed with rifles surrounding an open commandeered motor car outside a public building in March 1917"
-        },
-        {
-          "id": "russia_lesson_1_2_source_b",
-          "letter": "B",
-          "title": "Source B: Account by Menshevik Witness Nikolai Sukhanov on International Women’s Day (23 February 1917)",
-          "type": "text",
-          "source_category": "Eyewitness Memoir",
-          "provenance": "From Nikolai Sukhanov, Notes on the Revolution (1922), recalling events he witnessed in Petrograd on 23 February 1917.",
-          "citation": "From Nikolai Sukhanov, Notes on the Revolution (1922), recalling events he witnessed in Petrograd on 23 February 1917.",
-          "context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave.",
-          "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why can historians trust Sukhanov’s claim that the 23 February uprising caught party leaders by surprise, yet still treat his 1922 memoir with caution?",
-          "model_answer": "As an experienced socialist journalist living in Petrograd who watched the Women’s Day march unfold, Sukhanov had no reason to invent the fact that party leaders failed to organise the initial bread strikes. However, writing his memoirs five years later in 1922, hindsight may have led him to smooth over the chaos or understate local factory activists who urged workers onto the streets.",
-          "teacher_notes": {
-            "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave. Hinge Question: If no major party leader planned 23 February, who truly made the February Revolution happen?",
-            "hinge_question": "If no major party leader planned 23 February, who truly made the February Revolution happen?"
-          },
-          "content": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
-          "quote": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
-          "text": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sB.mp3",
-          "studio_voice_label": "Account by Menshevik Witness Nik…"
-        },
-        {
-          "id": "russia_lesson_1_2_source_c",
-          "letter": "C",
-          "title": "Source C: Urgent Telegram from Duma President Mikhail Rodzianko to Tsar Nicholas II (26 February 1917)",
-          "type": "text",
-          "source_category": "Official State Telegram",
-          "provenance": "Telegram sent by State Duma Chairman Mikhail Rodzianko to Tsar Nicholas II at Mogilev headquarters, evening of 26 February 1917.",
-          "citation": "Telegram sent by State Duma Chairman Mikhail Rodzianko to Tsar Nicholas II at Mogilev headquarters, evening of 26 February 1917.",
-          "context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.”",
-          "source_context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.”",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did monarchist Duma Chairman Rodzianko send such dramatic language to the Tsar on 26 February 1917?",
-          "model_answer": "Rodzianko’s purpose was to frighten Nicholas II out of his complacency at Mogilev and persuade him immediately to appoint a trusted Duma cabinet before street mutinies destroyed the monarchy altogether. Being a loyal moderate monarchist rather than a socialist makes his alarm over “troops shooting at one another” especially credible.",
-          "teacher_notes": {
-            "source_context": "Nicholas II famously remarked upon reading Rodzianko’s warning: “That fat man Rodzianko has written me some nonsense again, which I won’t even bother answering.” Hinge Question: What does the Tsar’s dismissal of Rodzianko’s warning reveal about the dangers of his absence at Mogilev?",
-            "hinge_question": "What does the Tsar’s dismissal of Rodzianko’s warning reveal about the dangers of his absence at Mogilev?"
-          },
-          "content": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
-          "quote": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
-          "text": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sC.mp3",
-          "studio_voice_label": "Urgent Telegram from Duma Presid…"
-        },
-        {
-          "id": "russia_lesson_1_2_source_d",
-          "letter": "D",
-          "title": "Source D: From Sergeant Timofei Kirpichnikov’s Recollection of the Volynsky Regiment Mutiny (27 February 1917)",
-          "type": "text",
-          "source_category": "Soldier’s Account",
-          "provenance": "Recollection by Sergeant Timofei Kirpichnikov of the Volynsky Guards Training Detachment, published in Petrograd later in 1917.",
-          "citation": "Recollection by Sergeant Timofei Kirpichnikov of the Volynsky Guards Training Detachment, published in Petrograd later in 1917.",
-          "context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism.",
-          "source_context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism.",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Kirpichnikov’s account explain why Sunday’s shooting turned into Monday’s army mutiny?",
-          "model_answer": "Kirpichnikov explains that being ordered to shoot unarmed neighbours on Sunday left soldiers “pale and sick at heart,” destroying their obedience overnight. This matches eyewitness reports showing that garrison troops refused a second bloodbath, killed Captain Lashkevich, and spread mutiny from barracks to barracks on 27 February.",
-          "teacher_notes": {
-            "source_context": "Kirpichnikov became celebrated across Petrograd as one of the first non-commissioned officers to swing the military balance against Tsarism. Hinge Question: Why did the Tsar’s order to open fire backfire in 1917 when soldiers had obeyed similar orders during Bloody Sunday in 1905?",
-            "hinge_question": "Why did the Tsar’s order to open fire backfire in 1917 when soldiers had obeyed similar orders during Bloody Sunday in 1905?"
-          },
-          "content": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
-          "quote": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
-          "text": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sD.mp3",
-          "studio_voice_label": "From Sergeant Timofei Kirpichnik…"
         },
         {
           "id": "russia_lesson_1_2_source_e",
@@ -3702,7 +3702,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_1_3_source_a",
           "letter": "A",
-          "title": "Source A: Soviet Order Number 1 Issued by the Petrograd Soviet (1 March 1917)",
+          "title": "Source A: From British Ambassador Sir George Buchanan’s Diary on the Aftermath of Kornilov (September 1917)",
+          "type": "text",
+          "source_category": "Diplomatic Diary",
+          "provenance": "Private diary entry by British Ambassador Sir George Buchanan in Petrograd, September 1917 (published in My Mission to Russia, 1923).",
+          "citation": "Private diary entry by British Ambassador Sir George Buchanan in Petrograd, September 1917 (published in My Mission to Russia, 1923).",
+          "context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917.",
+          "source_context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Buchanan’s diary corroborate the argument that the Kornilov Revolt was a turning point for Kerensky?",
+          "model_answer": "Buchanan confirms that defeating Kornilov destroyed Kerensky’s support on both sides: military officers felt betrayed and “refuse to lift a finger,” while Bolshevik workers now held “40,000 rifles inside the city.” As a well-informed foreign diplomat watching Petrograd politics closely, his alarm supports later historical assessments.",
+          "teacher_notes": {
+            "source_context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917. Hinge Question: After September 1917, did Kerensky still possess any realistic chance of defending his government?",
+            "hinge_question": "After September 1917, did Kerensky still possess any realistic chance of defending his government?"
+          },
+          "content": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
+          "quote": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
+          "text": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sA.mp3",
+          "studio_voice_label": "From British Ambassador Sir Geor…"
+        },
+        {
+          "id": "russia_lesson_1_3_source_b",
+          "letter": "B",
+          "title": "Source B: Soviet Order Number 1 Issued by the Petrograd Soviet (1 March 1917)",
           "type": "text",
           "source_category": "Official Soviet Decree",
           "provenance": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
@@ -3720,13 +3744,13 @@ window.UNIT_DATA = {
           "content": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
           "quote": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
           "text": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sA.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sB.mp3",
           "studio_voice_label": "Soviet Order Number 1 Issued by…"
         },
         {
-          "id": "russia_lesson_1_3_source_b",
-          "letter": "B",
-          "title": "Source B: Declaration by the Provisional Government on Land Reform (19 March 1917)",
+          "id": "russia_lesson_1_3_source_c",
+          "letter": "C",
+          "title": "Source C: Declaration by the Provisional Government on Land Reform (19 March 1917)",
           "type": "text",
           "source_category": "Official State Policy",
           "provenance": "Official Provisional Government proclamation issued from Petrograd under Prime Minister Prince Lvov, 19 March 1917.",
@@ -3744,32 +3768,8 @@ window.UNIT_DATA = {
           "content": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new land laws carefully.”",
           "quote": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new land laws carefully.”",
           "text": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new land laws carefully.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sB.mp3",
-          "studio_voice_label": "Declaration by the Provisional G…"
-        },
-        {
-          "id": "russia_lesson_1_3_source_c",
-          "letter": "C",
-          "title": "Source C: Proclamation by General Lavr Kornilov During His Advance on Petrograd (27 August 1917)",
-          "type": "text",
-          "source_category": "Military Proclamation",
-          "provenance": "Telegraphed proclamation issued by Commander-in-Chief General Lavr Kornilov from Mogilev HQ, 27 August 1917.",
-          "citation": "Telegraphed proclamation issued by Commander-in-Chief General Lavr Kornilov from Mogilev HQ, 27 August 1917.",
-          "context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city.",
-          "source_context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why should historians treat Kornilov’s claim that he wanted only to protect the Constituent Assembly with caution?",
-          "model_answer": "Kornilov issued this telegram as political propaganda to justify marching troops onto Petrograd against an elected government’s partner, the Soviet. Claiming selfless patriotism (“I seek nothing for myself”) helped reassure moderate officers and Allied diplomats, even though he actually intended military dictatorship.",
-          "teacher_notes": {
-            "source_context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city. Hinge Question: How did Kornilov’s fear of “anarchy” end up handing real weapons to the very revolutionaries he hated?",
-            "hinge_question": "How did Kornilov’s fear of “anarchy” end up handing real weapons to the very revolutionaries he hated?"
-          },
-          "content": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
-          "quote": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
-          "text": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sC.mp3",
-          "studio_voice_label": "Proclamation by General Lavr Kor…"
+          "studio_voice_label": "Declaration by the Provisional G…"
         },
         {
           "id": "russia_lesson_1_3_source_d",
@@ -3798,26 +3798,26 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_1_3_source_e",
           "letter": "E",
-          "title": "Source E: From British Ambassador Sir George Buchanan’s Diary on the Aftermath of Kornilov (September 1917)",
+          "title": "Source E: Proclamation by General Lavr Kornilov During His Advance on Petrograd (27 August 1917)",
           "type": "text",
-          "source_category": "Diplomatic Diary",
-          "provenance": "Private diary entry by British Ambassador Sir George Buchanan in Petrograd, September 1917 (published in My Mission to Russia, 1923).",
-          "citation": "Private diary entry by British Ambassador Sir George Buchanan in Petrograd, September 1917 (published in My Mission to Russia, 1923).",
-          "context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917.",
-          "source_context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917.",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Buchanan’s diary corroborate the argument that the Kornilov Revolt was a turning point for Kerensky?",
-          "model_answer": "Buchanan confirms that defeating Kornilov destroyed Kerensky’s support on both sides: military officers felt betrayed and “refuse to lift a finger,” while Bolshevik workers now held “40,000 rifles inside the city.” As a well-informed foreign diplomat watching Petrograd politics closely, his alarm supports later historical assessments.",
+          "source_category": "Military Proclamation",
+          "provenance": "Telegraphed proclamation issued by Commander-in-Chief General Lavr Kornilov from Mogilev HQ, 27 August 1917.",
+          "citation": "Telegraphed proclamation issued by Commander-in-Chief General Lavr Kornilov from Mogilev HQ, 27 August 1917.",
+          "context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city.",
+          "source_context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why should historians treat Kornilov’s claim that he wanted only to protect the Constituent Assembly with caution?",
+          "model_answer": "Kornilov issued this telegram as political propaganda to justify marching troops onto Petrograd against an elected government’s partner, the Soviet. Claiming selfless patriotism (“I seek nothing for myself”) helped reassure moderate officers and Allied diplomats, even though he actually intended military dictatorship.",
           "teacher_notes": {
-            "source_context": "Right after Kornilov’s defeat, the Bolsheviks won their first majorities in both the Petrograd and Moscow Soviets in September 1917. Hinge Question: After September 1917, did Kerensky still possess any realistic chance of defending his government?",
-            "hinge_question": "After September 1917, did Kerensky still possess any realistic chance of defending his government?"
+            "source_context": "Kerensky dismissed Kornilov as a traitor and armed Petrograd workers to block the coup before it reached the city. Hinge Question: How did Kornilov’s fear of “anarchy” end up handing real weapons to the very revolutionaries he hated?",
+            "hinge_question": "How did Kornilov’s fear of “anarchy” end up handing real weapons to the very revolutionaries he hated?"
           },
-          "content": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
-          "quote": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
-          "text": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
+          "content": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
+          "quote": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
+          "text": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sE.mp3",
-          "studio_voice_label": "From British Ambassador Sir Geor…"
+          "studio_voice_label": "Proclamation by General Lavr Kor…"
         }
       ],
       "quiz": [
@@ -5114,7 +5114,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_1_4_source_b",
           "letter": "B",
-          "title": "Source B: Leon Trotsky Inspecting Armed Red Detachments on Red Square (1917–18)",
+          "title": "Source B: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917)",
+          "type": "visual",
+          "source_category": "Official State Newspaper / Decree",
+          "provenance": "Izvestia (News of the Petrograd Soviet), Issue No. 209, Saturday 28 October 1917 (Old Style), Russian State Archive.",
+          "citation": "Izvestia (News of the Petrograd Soviet), Issue No. 209, Saturday 28 October 1917 (Old Style), Russian State Archive.",
+          "context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme.",
+          "source_context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Lenin immediately rush the Decree on Land into print across newspapers like Izvestia within hours of seizing power?",
+          "model_answer": "Printing the Decree on Land immediately proved to millions of peasants that the new Soviet government delivered what the Provisional Government kept delaying, confiscating landlord estates without compensation. Publicising this overnight secured swift rural acquiescence across provinces before opposition armies could mobilise.",
+          "teacher_notes": {
+            "source_context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme. Hinge Question: Was publishing the Decree on Land an ideological conviction or a clever political bribe to keep peasants neutral?",
+            "hinge_question": "Was publishing the Decree on Land an ideological conviction or a clever political bribe to keep peasants neutral?"
+          },
+          "src": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+          "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+          "source": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+          "caption": "Front page of Izvestia (28 October 1917): printing the Bolshevik Decree on Land ratified at 2 am on 26 October (Public Domain).",
+          "desc": "Historic front page of Izvestia dated 28 October 1917 headed Decree on Land printed in bold Cyrillic columns and signed by Vladimir Ulyanov Lenin"
+        },
+        {
+          "id": "russia_lesson_1_4_source_c",
+          "letter": "C",
+          "title": "Source C: Leon Trotsky Inspecting Armed Red Detachments on Red Square (1917–18)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Archival photograph published in Albert Rhys Williams, Through the Russian Revolution (1921).",
@@ -5136,9 +5160,9 @@ window.UNIT_DATA = {
           "desc": "Leon Trotsky in military coat and peaked cap saluting lines of armed Red Guards and soldiers in front of Kremlin walls"
         },
         {
-          "id": "russia_lesson_1_4_source_c",
-          "letter": "C",
-          "title": "Source C: John Reed’s Eyewitness Account of Guards and Citizens Outside the Winter Palace (25 October 1917)",
+          "id": "russia_lesson_1_4_source_d",
+          "letter": "D",
+          "title": "Source D: John Reed’s Eyewitness Account of Guards and Citizens Outside the Winter Palace (25 October 1917)",
           "type": "text",
           "source_category": "Foreign Eyewitness Report",
           "provenance": "From American journalist John Reed, Ten Days That Shook the World (1919), describing Petrograd on the evening of 25 October 1917.",
@@ -5156,32 +5180,8 @@ window.UNIT_DATA = {
           "content": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted cadets were drifting home.”",
           "quote": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted cadets were drifting home.”",
           "text": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted cadets were drifting home.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_sC.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_sD.mp3",
           "studio_voice_label": "John Reed’s Eyewitness Account o…"
-        },
-        {
-          "id": "russia_lesson_1_4_source_d",
-          "letter": "D",
-          "title": "Source D: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917)",
-          "type": "visual",
-          "source_category": "Official State Newspaper / Decree",
-          "provenance": "Izvestia (News of the Petrograd Soviet), Issue No. 209, Saturday 28 October 1917 (Old Style), Russian State Archive.",
-          "citation": "Izvestia (News of the Petrograd Soviet), Issue No. 209, Saturday 28 October 1917 (Old Style), Russian State Archive.",
-          "context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme.",
-          "source_context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Lenin immediately rush the Decree on Land into print across newspapers like Izvestia within hours of seizing power?",
-          "model_answer": "Printing the Decree on Land immediately proved to millions of peasants that the new Soviet government delivered what the Provisional Government kept delaying, confiscating landlord estates without compensation. Publicising this overnight secured swift rural acquiescence across provinces before opposition armies could mobilise.",
-          "teacher_notes": {
-            "source_context": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme. Hinge Question: Was publishing the Decree on Land an ideological conviction or a clever political bribe to keep peasants neutral?",
-            "hinge_question": "Was publishing the Decree on Land an ideological conviction or a clever political bribe to keep peasants neutral?"
-          },
-          "src": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
-          "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
-          "source": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
-          "caption": "Front page of Izvestia (28 October 1917): printing the Bolshevik Decree on Land ratified at 2 am on 26 October (Public Domain).",
-          "desc": "Historic front page of Izvestia dated 28 October 1917 headed Decree on Land printed in bold Cyrillic columns and signed by Vladimir Ulyanov Lenin"
         },
         {
           "id": "russia_lesson_1_4_source_e",
@@ -6916,7 +6916,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_2_1_source_a",
           "letter": "A",
-          "title": "Source A: Map of Territory Ceded under the Treaty of Brest-Litovsk (1918)",
+          "title": "Source A: The Bolshevik Decree on Land (26 October 1917)",
+          "type": "text",
+          "source_category": "Official State Decree",
+          "provenance": "Drafted by Vladimir Lenin and passed by the Second All-Russian Congress of Soviets, 26 October 1917.",
+          "citation": "Drafted by Vladimir Lenin and passed by the Second All-Russian Congress of Soviets, 26 October 1917.",
+          "context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Class Discussion: Did this decree genuinely turn peasants into loyal Bolsheviks?",
+          "source_context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Class Discussion: Did this decree genuinely turn peasants into loyal Bolsheviks?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Lenin adopt the Socialist Revolutionaries’ peasant land policy in Source A within hours of seizing power?",
+          "model_answer": "Lenin adopted peasant land seizures because the Bolsheviks had very little rural following and needed to win peasant support—or at least keep peasants neutral—while consolidating urban control.",
+          "teacher_notes": {
+            "source_context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Hinge Question: Did this decree genuinely turn peasants into loyal Bolsheviks?",
+            "hinge_question": "Did this decree genuinely turn peasants into loyal Bolsheviks?"
+          },
+          "content": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
+          "quote": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
+          "text": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_1_sA.mp3",
+          "studio_voice_label": "The Bolshevik Decree on Land"
+        },
+        {
+          "id": "russia_lesson_2_1_source_b",
+          "letter": "B",
+          "title": "Source B: Map of Territory Ceded under the Treaty of Brest-Litovsk (1918)",
           "type": "visual",
           "source_category": "Cartographic Map",
           "provenance": "Historical territorial boundary map illustrating the March 1918 Treaty of Brest-Litovsk.",
@@ -6925,8 +6949,8 @@ window.UNIT_DATA = {
           "source_context": "Losing Ukraine immediately cut off northern Russian cities from their chief grain supplies. Class Discussion: Why did Lenin argue giving up territory shown on this map was better than fighting on?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What can you infer from Source A about the economic and strategic cost of Brest-Litovsk to Russia?",
-          "model_answer": "Source A reveals that Russia surrendered its entire western industrial and agricultural belt, losing buffer borders from Finland through Poland to Ukraine while leaving Moscow and Petrograd dangerously exposed.",
+          "question": "What can you infer from Source B about the economic and strategic cost of Brest-Litovsk to Russia?",
+          "model_answer": "Source B reveals that Russia surrendered its entire western industrial and agricultural belt, losing buffer borders from Finland through Poland to Ukraine while leaving Moscow and Petrograd dangerously exposed.",
           "teacher_notes": {
             "source_context": "Losing Ukraine immediately cut off northern Russian cities from their chief grain supplies. Hinge Question: Why did Lenin argue giving up territory shown on this map was better than fighting on?",
             "hinge_question": "Why did Lenin argue giving up territory shown on this map was better than fighting on?"
@@ -6938,9 +6962,9 @@ window.UNIT_DATA = {
           "desc": "Historical map showing western Russian territories lost under the March 1918 Treaty of Brest-Litovsk"
         },
         {
-          "id": "russia_lesson_2_1_source_b",
-          "letter": "B",
-          "title": "Source B: Pro-Constituent Assembly Demonstration in Petrograd (January 1918)",
+          "id": "russia_lesson_2_1_source_c",
+          "letter": "C",
+          "title": "Source C: Pro-Constituent Assembly Demonstration in Petrograd (January 1918)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Contemporary street photograph taken during the pro-Assembly march in Petrograd, 5 January 1918.",
@@ -6960,30 +6984,6 @@ window.UNIT_DATA = {
           "source": "/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg",
           "caption": "Citizens demonstrating in support of the Constituent Assembly in Petrograd, 5 January 1918 (Public Domain).",
           "desc": "Large winter crowd of citizens marching with banners demanding power for the Constituent Assembly in January 1918"
-        },
-        {
-          "id": "russia_lesson_2_1_source_c",
-          "letter": "C",
-          "title": "Source C: The Bolshevik Decree on Land (26 October 1917)",
-          "type": "text",
-          "source_category": "Official State Decree",
-          "provenance": "Drafted by Vladimir Lenin and passed by the Second All-Russian Congress of Soviets, 26 October 1917.",
-          "citation": "Drafted by Vladimir Lenin and passed by the Second All-Russian Congress of Soviets, 26 October 1917.",
-          "context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Class Discussion: Did this decree genuinely turn peasants into loyal Bolsheviks?",
-          "source_context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Class Discussion: Did this decree genuinely turn peasants into loyal Bolsheviks?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Lenin adopt the Socialist Revolutionaries’ peasant land policy in Source C within hours of seizing power?",
-          "model_answer": "Lenin adopted peasant land seizures because the Bolsheviks had very little rural following and needed to win peasant support—or at least keep peasants neutral—while consolidating urban control.",
-          "teacher_notes": {
-            "source_context": "Though orthodox Marxism favoured state-owned collective farms, Lenin bowed to peasant reality in autumn 1917. Hinge Question: Did this decree genuinely turn peasants into loyal Bolsheviks?",
-            "hinge_question": "Did this decree genuinely turn peasants into loyal Bolsheviks?"
-          },
-          "content": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
-          "quote": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
-          "text": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_1_sC.mp3",
-          "studio_voice_label": "The Bolshevik Decree on Land"
         },
         {
           "id": "russia_lesson_2_1_source_d",
@@ -8363,50 +8363,50 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_2_2_source_a",
           "letter": "A",
-          "title": "Source A: Bolshevik Propaganda Poster: “Have You Volunteered?” (1920)",
-          "type": "visual",
-          "source_category": "Political Poster",
-          "provenance": "Designed by Soviet artist Dmitry Moor in 1920 to urge factory workers and peasants to enlist in the Red Army.",
-          "citation": "Designed by Soviet artist Dmitry Moor in 1920 to urge factory workers and peasants to enlist in the Red Army.",
-          "context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Class Discussion: How does Source A avoid mentioning hunger or harsh discipline?",
-          "source_context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Class Discussion: How does Source A avoid mentioning hunger or harsh discipline?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Dmitry Moor design Source A in this direct, confronting style during 1920?",
-          "model_answer": "Moor showed a Red Army soldier pointing straight at the viewer against smoking factory chimneys to make military service feel like an urgent personal duty to defend workers’ gains.",
-          "teacher_notes": {
-            "source_context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Hinge Question: How does Source A avoid mentioning hunger or harsh discipline?",
-            "hinge_question": "How does Source A avoid mentioning hunger or harsh discipline?"
-          },
-          "src": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
-          "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
-          "source": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
-          "caption": "Dmitry Moor’s famous Civil War recruitment poster asking citizens: “Have you volunteered?” (Public Domain).",
-          "desc": "Iconic 1920 Soviet propaganda poster by Dmitry Moor showing a Red Army soldier pointing directly at the viewer asking Have You Volunteered?"
-        },
-        {
-          "id": "russia_lesson_2_2_source_b",
-          "letter": "B",
-          "title": "Source B: White Army Propaganda Poster Depicting Trotsky (1919)",
+          "title": "Source A: White Army Propaganda Poster Depicting Trotsky (1919)",
           "type": "visual",
           "source_category": "Political Poster",
           "provenance": "Produced by White propaganda offices (OSVAG) in southern Russia, 1919.",
           "citation": "Produced by White propaganda offices (OSVAG) in southern Russia, 1919.",
-          "context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Class Discussion: Compare Source A and Source B—which gave ordinary people a clearer reason to fight?",
-          "source_context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Class Discussion: Compare Source A and Source B—which gave ordinary people a clearer reason to fight?",
+          "context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Class Discussion: Compare Source D and Source A—which gave ordinary people a clearer reason to fight?",
+          "source_context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Class Discussion: Compare Source D and Source A—which gave ordinary people a clearer reason to fight?",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "What can you infer from Source B about how White propaganda tried to win support—and why did this message fail?",
-          "model_answer": "Source B sought to terrify Russians by blaming Trotsky and Jewish or \"alien\" Bolsheviks for Moscow’s destruction and mass death, yet it offered peasants no positive promise to protect their newly won land.",
+          "question": "What can you infer from Source A about how White propaganda tried to win support—and why did this message fail?",
+          "model_answer": "Source A sought to terrify Russians by blaming Trotsky and Jewish or \"alien\" Bolsheviks for Moscow’s destruction and mass death, yet it offered peasants no positive promise to protect their newly won land.",
           "teacher_notes": {
-            "source_context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Hinge Question: Compare Source A and Source B—which gave ordinary people a clearer reason to fight?",
-            "hinge_question": "Compare Source A and Source B—which gave ordinary people a clearer reason to fight?"
+            "source_context": "White propaganda routinely blended anti-Bolshevism with violent antisemitism while remaining vague about Russia’s future land ownership. Hinge Question: Compare Source D and Source A—which gave ordinary people a clearer reason to fight?",
+            "hinge_question": "Compare Source D and Source A—which gave ordinary people a clearer reason to fight?"
           },
           "src": "/images/russia_soviet_union/l06_src_b_white_poster.jpg",
           "image": "/images/russia_soviet_union/l06_src_b_white_poster.jpg",
           "source": "/images/russia_soviet_union/l06_src_b_white_poster.jpg",
           "caption": "White Army propaganda poster depicting Trotsky above Moscow and piles of skulls, 1919 (Public Domain).",
           "desc": "Anti-Bolshevik White propaganda poster portraying Leon Trotsky as a monstrous red figure looming over Moscow above piles of human skulls"
+        },
+        {
+          "id": "russia_lesson_2_2_source_b",
+          "letter": "B",
+          "title": "Source B: Winston Churchill on British Aid and Withdrawal (1919–20)",
+          "type": "text",
+          "source_category": "Government Statement",
+          "provenance": "Adapted from statements by British Secretary of State for War Winston Churchill reflecting on Allied intervention, 1920.",
+          "citation": "Adapted from statements by British Secretary of State for War Winston Churchill reflecting on Allied intervention, 1920.",
+          "context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Class Discussion: Did foreign intervention hurt the Whites more than it helped them?",
+          "source_context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Class Discussion: Did foreign intervention hurt the Whites more than it helped them?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Source B explain why foreign intervention failed to stop a Bolshevik victory?",
+          "model_answer": "Source B shows Allied intervention was half-hearted and inconsistent—Britain and its partners sent surplus weapons rather than decisive combat armies, helping Bolshevik propaganda depict Whites as foreign puppets.",
+          "teacher_notes": {
+            "source_context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Hinge Question: Did foreign intervention hurt the Whites more than it helped them?",
+            "hinge_question": "Did foreign intervention hurt the Whites more than it helped them?"
+          },
+          "content": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
+          "quote": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
+          "text": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sB.mp3",
+          "studio_voice_label": "Winston Churchill on British Aid…"
         },
         {
           "id": "russia_lesson_2_2_source_c",
@@ -8435,7 +8435,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_2_2_source_d",
           "letter": "D",
-          "title": "Source D: Report on White Rule in Southern Russia by General Wrangel (1919)",
+          "title": "Source D: Bolshevik Propaganda Poster: “Have You Volunteered?” (1920)",
+          "type": "visual",
+          "source_category": "Political Poster",
+          "provenance": "Designed by Soviet artist Dmitry Moor in 1920 to urge factory workers and peasants to enlist in the Red Army.",
+          "citation": "Designed by Soviet artist Dmitry Moor in 1920 to urge factory workers and peasants to enlist in the Red Army.",
+          "context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Class Discussion: How does Source D avoid mentioning hunger or harsh discipline?",
+          "source_context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Class Discussion: How does Source D avoid mentioning hunger or harsh discipline?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Dmitry Moor design Source D in this direct, confronting style during 1920?",
+          "model_answer": "Moor showed a Red Army soldier pointing straight at the viewer against smoking factory chimneys to make military service feel like an urgent personal duty to defend workers’ gains.",
+          "teacher_notes": {
+            "source_context": "Trotsky understood morale mattered as much as rifles, covering railway stations with bold, simple posters readable even by illiterate peasants. Hinge Question: How does Source D avoid mentioning hunger or harsh discipline?",
+            "hinge_question": "How does Source D avoid mentioning hunger or harsh discipline?"
+          },
+          "src": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+          "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+          "source": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+          "caption": "Dmitry Moor’s famous Civil War recruitment poster asking citizens: “Have you volunteered?” (Public Domain).",
+          "desc": "Iconic 1920 Soviet propaganda poster by Dmitry Moor showing a Red Army soldier pointing directly at the viewer asking Have You Volunteered?"
+        },
+        {
+          "id": "russia_lesson_2_2_source_e",
+          "letter": "E",
+          "title": "Source E: Report on White Rule in Southern Russia by General Wrangel (1919)",
           "type": "text",
           "source_category": "Private Diary",
           "provenance": "Written by senior White general Baron Pyotr Wrangel observing fellow White commanders in southern Russia, 1919.",
@@ -8453,32 +8477,8 @@ window.UNIT_DATA = {
           "content": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”",
           "quote": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”",
           "text": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sD.mp3",
-          "studio_voice_label": "Report on White Rule in Southern…"
-        },
-        {
-          "id": "russia_lesson_2_2_source_e",
-          "letter": "E",
-          "title": "Source E: Winston Churchill on British Aid and Withdrawal (1919–20)",
-          "type": "text",
-          "source_category": "Government Statement",
-          "provenance": "Adapted from statements by British Secretary of State for War Winston Churchill reflecting on Allied intervention, 1920.",
-          "citation": "Adapted from statements by British Secretary of State for War Winston Churchill reflecting on Allied intervention, 1920.",
-          "context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Class Discussion: Did foreign intervention hurt the Whites more than it helped them?",
-          "source_context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Class Discussion: Did foreign intervention hurt the Whites more than it helped them?",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Source E explain why foreign intervention failed to stop a Bolshevik victory?",
-          "model_answer": "Source E shows Allied intervention was half-hearted and inconsistent—Britain and its partners sent surplus weapons rather than decisive combat armies, helping Bolshevik propaganda depict Whites as foreign puppets.",
-          "teacher_notes": {
-            "source_context": "British dockworkers even struck in 1920 to stop ships loading munitions bound for Poland against Soviet Russia. Hinge Question: Did foreign intervention hurt the Whites more than it helped them?",
-            "hinge_question": "Did foreign intervention hurt the Whites more than it helped them?"
-          },
-          "content": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
-          "quote": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
-          "text": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sE.mp3",
-          "studio_voice_label": "Winston Churchill on British Aid…"
+          "studio_voice_label": "Report on White Rule in Southern…"
         }
       ],
       "quiz": [
@@ -9870,12 +9870,36 @@ window.UNIT_DATA = {
           "image": "/images/russia_soviet_union/l07_src_a_romanov_ekaterinburg.jpg",
           "source": "/images/russia_soviet_union/l07_src_a_romanov_ekaterinburg.jpg",
           "caption": "Nicholas II and his children during captivity in Tobolsk prior to their execution in Yekaterinburg, July 1918 (Public Domain).",
-          "desc": "Deposed Tsar Nicholas II seated with his five children on a greenhouse roof during Siberian captivity in Tobolsk before their transfer to Yekaterinburg"
+          "desc": "Deposed Tsar Nicholas II standing with three of his daughters on a snowy roof during Siberian captivity in Tobolsk before their transfer to Yekaterinburg"
         },
         {
           "id": "russia_lesson_2_3_source_b",
           "letter": "B",
-          "title": "Source B: Save the Children Relief Photograph from the 1921 Volga Famine",
+          "title": "Source B: Felix Dzerzhinsky Explaining Cheka Methods (June 1918)",
+          "type": "text",
+          "source_category": "Press Interview",
+          "provenance": "Statement by Cheka chief Felix Dzerzhinsky published in Moscow’s Novaia Zhizn newspaper, June 1918.",
+          "citation": "Statement by Cheka chief Felix Dzerzhinsky published in Moscow’s Novaia Zhizn newspaper, June 1918.",
+          "context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Class Discussion: Does Source B show the Red Terror was already planned before the attempt on Lenin’s life?",
+          "source_context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Class Discussion: Does Source B show the Red Terror was already planned before the attempt on Lenin’s life?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Felix Dzerzhinsky speak so openly about “organised terror” in Source B?",
+          "model_answer": "Dzerzhinsky spoke bluntly to intimidate potential anti-Bolshevik conspirators with the certainty of swift arrest and execution while reassuring party militants that the Cheka would defend the revolution ruthlessly.",
+          "teacher_notes": {
+            "source_context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Hinge Question: Does Source B show the Red Terror was already planned before the attempt on Lenin’s life?",
+            "hinge_question": "Does Source B show the Red Terror was already planned before the attempt on Lenin’s life?"
+          },
+          "content": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
+          "quote": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
+          "text": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_sB.mp3",
+          "studio_voice_label": "Felix Dzerzhinsky Explaining Che…"
+        },
+        {
+          "id": "russia_lesson_2_3_source_c",
+          "letter": "C",
+          "title": "Source C: Save the Children Relief Photograph from the 1921 Volga Famine",
           "type": "visual",
           "source_category": "Humanitarian Plate",
           "provenance": "Issued by European humanitarian relief charities during the 1921–22 Volga famine appeal.",
@@ -9895,30 +9919,6 @@ window.UNIT_DATA = {
           "source": "/images/russia_soviet_union/l07_src_b_famine_relief_1921.jpg",
           "caption": "International famine relief card from the 1921 Volga famine crisis following Civil War and War Communism (Public Domain).",
           "desc": "1921 humanitarian relief card published during the Russian Volga famine appealing for urgent grain aid for starving children"
-        },
-        {
-          "id": "russia_lesson_2_3_source_c",
-          "letter": "C",
-          "title": "Source C: Felix Dzerzhinsky Explaining Cheka Methods (June 1918)",
-          "type": "text",
-          "source_category": "Press Interview",
-          "provenance": "Statement by Cheka chief Felix Dzerzhinsky published in Moscow’s Novaia Zhizn newspaper, June 1918.",
-          "citation": "Statement by Cheka chief Felix Dzerzhinsky published in Moscow’s Novaia Zhizn newspaper, June 1918.",
-          "context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Class Discussion: Does Source C show the Red Terror was already planned before the attempt on Lenin’s life?",
-          "source_context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Class Discussion: Does Source C show the Red Terror was already planned before the attempt on Lenin’s life?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Felix Dzerzhinsky speak so openly about “organised terror” in Source C?",
-          "model_answer": "Dzerzhinsky spoke bluntly to intimidate potential anti-Bolshevik conspirators with the certainty of swift arrest and execution while reassuring party militants that the Cheka would defend the revolution ruthlessly.",
-          "teacher_notes": {
-            "source_context": "Notice Dzerzhinsky admitted this even two months before Fanny Kaplan shot Lenin in August 1918. Hinge Question: Does Source C show the Red Terror was already planned before the attempt on Lenin’s life?",
-            "hinge_question": "Does Source C show the Red Terror was already planned before the attempt on Lenin’s life?"
-          },
-          "content": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
-          "quote": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
-          "text": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_sC.mp3",
-          "studio_voice_label": "Felix Dzerzhinsky Explaining Che…"
         },
         {
           "id": "russia_lesson_2_3_source_d",
@@ -11332,26 +11332,26 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_2_4_source_b",
           "letter": "B",
-          "title": "Source B: Young Pioneers Troop at a Soviet Camp (Mid-1920s)",
-          "type": "visual",
-          "source_category": "Archival Photograph",
-          "provenance": "Archival photograph of a Young Pioneers youth detachment, mid-1920s.",
-          "citation": "Archival photograph of a Young Pioneers youth detachment, mid-1920s.",
-          "context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Class Discussion: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
-          "source_context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Class Discussion: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can you infer from Source B about how the Bolsheviks used youth groups to reshape Soviet society?",
-          "model_answer": "Source B shows boys and girls dressed in matching Pioneer uniforms beneath collective banners, suggesting the state used peer discipline, outdoor camps and shared identity to raise children loyal to socialism rather than religion or family traditions.",
+          "title": "Source B: Moscow Worker’s Reaction to Nepmen Prosperity (1923)",
+          "type": "text",
+          "source_category": "Worker Letter",
+          "provenance": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
+          "citation": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
+          "context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
+          "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why does this 1923 Moscow worker contrast Civil War graves and bread queues with ‘silk-hatted Nepmen’ in Arbat cafés, and what threat did that resentment pose to the NEP?",
+          "model_answer": "By juxtaposing workers’ sacrifices against Kolchak with private traders dining on pastries, the writer frames the NEP as a betrayal of Communist equality while urban unemployment remained high. That deep ideological bitterness among loyal Party members and factory workers later helped Stalin build support for abandoning the NEP in 1928.",
           "teacher_notes": {
-            "source_context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Hinge Question: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
-            "hinge_question": "Why were youth clubs and literacy classes more effective long-term than closing churches by force?"
+            "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Hinge Question: Why did peasants usually view the NEP much more warmly than angry factory workers?",
+            "hinge_question": "Why did peasants usually view the NEP much more warmly than angry factory workers?"
           },
-          "src": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
-          "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
-          "source": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
-          "caption": "Soviet Young Pioneers troop photographed during the mid-1920s youth movement expansion (Public Domain).",
-          "desc": "Group of uniformed boys and girls wearing Young Pioneer neckerchiefs standing in front of an arched camp banner in the 1920s"
+          "content": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
+          "quote": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
+          "text": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sB.mp3",
+          "studio_voice_label": "Moscow Worker’s Reaction to Nepm…"
         },
         {
           "id": "russia_lesson_2_4_source_c",
@@ -11380,31 +11380,7 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_2_4_source_d",
           "letter": "D",
-          "title": "Source D: Moscow Worker’s Reaction to Nepmen Prosperity (1923)",
-          "type": "text",
-          "source_category": "Worker Letter",
-          "provenance": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
-          "citation": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
-          "context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
-          "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
-          "question_badge": "Cause & Consequence",
-          "question_type": "Cause & Consequence",
-          "question": "Why does this 1923 Moscow worker contrast Civil War graves and bread queues with ‘silk-hatted Nepmen’ in Arbat cafés, and what threat did that resentment pose to the NEP?",
-          "model_answer": "By juxtaposing workers’ sacrifices against Kolchak with private traders dining on pastries, the writer frames the NEP as a betrayal of Communist equality while urban unemployment remained high. That deep ideological bitterness among loyal Party members and factory workers later helped Stalin build support for abandoning the NEP in 1928.",
-          "teacher_notes": {
-            "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Hinge Question: Why did peasants usually view the NEP much more warmly than angry factory workers?",
-            "hinge_question": "Why did peasants usually view the NEP much more warmly than angry factory workers?"
-          },
-          "content": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
-          "quote": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
-          "text": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sD.mp3",
-          "studio_voice_label": "Moscow Worker’s Reaction to Nepm…"
-        },
-        {
-          "id": "russia_lesson_2_4_source_e",
-          "letter": "E",
-          "title": "Source E: Decree on the Liquidation of Illiteracy (December 1919)",
+          "title": "Source D: Decree on the Liquidation of Illiteracy (December 1919)",
           "type": "text",
           "source_category": "Official State Decree",
           "provenance": "Signed by Vladimir Lenin for Sovnarkom launching the nationwide Likbez drive, 26 December 1919.",
@@ -11413,8 +11389,8 @@ window.UNIT_DATA = {
           "source_context": "Although 1921 funding cuts briefly slowed school building during the famine, adult literacy climbed noticeably by the mid-1920s. Class Discussion: How did teaching reading also serve the Communist Party’s political propaganda goals?",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does Source E explain the rapid growth of Soviet literacy alongside the youth culture shown in Source B?",
-          "model_answer": "Source E proves the Bolshevik state treated literacy as both an obligation and a funded right—releasing workers from shifts to study—which paired with youth movements like Source B to raise a literate, ideologically loyal generation.",
+          "question": "How does Source D explain the rapid growth of Soviet literacy alongside the youth culture shown in Source E?",
+          "model_answer": "Source D proves the Bolshevik state treated literacy as both an obligation and a funded right—releasing workers from shifts to study—which paired with youth movements like Source E to raise a literate, ideologically loyal generation.",
           "teacher_notes": {
             "source_context": "Although 1921 funding cuts briefly slowed school building during the famine, adult literacy climbed noticeably by the mid-1920s. Hinge Question: How did teaching reading also serve the Communist Party’s political propaganda goals?",
             "hinge_question": "How did teaching reading also serve the Communist Party’s political propaganda goals?"
@@ -11422,8 +11398,32 @@ window.UNIT_DATA = {
           "content": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”",
           "quote": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”",
           "text": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sE.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sD.mp3",
           "studio_voice_label": "Decree on the Liquidation of Ill…"
+        },
+        {
+          "id": "russia_lesson_2_4_source_e",
+          "letter": "E",
+          "title": "Source E: Young Pioneers Troop at a Soviet Camp (Mid-1920s)",
+          "type": "visual",
+          "source_category": "Archival Photograph",
+          "provenance": "Archival photograph of a Young Pioneers youth detachment, mid-1920s.",
+          "citation": "Archival photograph of a Young Pioneers youth detachment, mid-1920s.",
+          "context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Class Discussion: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
+          "source_context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Class Discussion: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can you infer from Source E about how the Bolsheviks used youth groups to reshape Soviet society?",
+          "model_answer": "Source E shows boys and girls dressed in matching Pioneer uniforms beneath collective banners, suggesting the state used peer discipline, outdoor camps and shared identity to raise children loyal to socialism rather than religion or family traditions.",
+          "teacher_notes": {
+            "source_context": "Founded in May 1922 for ten-to-fifteen-year-olds, the Pioneers replaced disbanded Boy Scout troops. Hinge Question: Why were youth clubs and literacy classes more effective long-term than closing churches by force?",
+            "hinge_question": "Why were youth clubs and literacy classes more effective long-term than closing churches by force?"
+          },
+          "src": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+          "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+          "source": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+          "caption": "Soviet Young Pioneers troop photographed during the mid-1920s youth movement expansion (Public Domain).",
+          "desc": "Group of uniformed boys and girls wearing Young Pioneer neckerchiefs standing in front of an arched camp banner in the 1920s"
         }
       ],
       "quiz": [
@@ -13193,11 +13193,59 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_1_source_b",
           "letter": "B",
-          "title": "Source B: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
+          "title": "Source B: Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923)",
+          "type": "text",
+          "source_category": "Private Letter",
+          "provenance": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until 1956.",
+          "citation": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until 1956.",
+          "context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Class Discussion: Why did Zinoviev and Kamenev mistakenly help hide Source B?",
+          "source_context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Class Discussion: Why did Zinoviev and Kamenev mistakenly help hide Source B?",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can you infer from Source B about why Lenin feared Stalin before dying in 1924?",
+          "model_answer": "Source B shows Lenin clearly recognised Stalin’s General Secretary post gave him dangerous hidden power over the Party apparatus, fearing his harsh, vindictive personality would abuse it.",
+          "teacher_notes": {
+            "source_context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Hinge Question: Why did Zinoviev and Kamenev mistakenly help hide Source B?",
+            "hinge_question": "Why did Zinoviev and Kamenev mistakenly help hide Source B?"
+          },
+          "content": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
+          "quote": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
+          "text": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sB.mp3",
+          "studio_voice_label": "Extracts from Lenin’s Secret Pol…"
+        },
+        {
+          "id": "russia_lesson_3_1_source_c",
+          "letter": "C",
+          "title": "Source C: Stalin’s Speech Defending “Socialism in One Country” (December 1924)",
+          "type": "text",
+          "source_category": "Political Essay",
+          "provenance": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
+          "citation": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
+          "context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Class Discussion: Did ideas or Party jobs matter more in Stalin’s victory?",
+          "source_context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Class Discussion: Did ideas or Party jobs matter more in Stalin’s victory?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Source C explain why Stalin defeated Trotsky despite Bukharin’s claim in Source E that Stalin lacked fixed principles?",
+          "model_answer": "Source C proves Stalin knew how to craft optimistic patriotic slogans—making Russian workers feel proud and self-reliant—which contrasted sharply with Trotsky’s warnings of foreign dependence.",
+          "teacher_notes": {
+            "source_context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Hinge Question: Did ideas or Party jobs matter more in Stalin’s victory?",
+            "hinge_question": "Did ideas or Party jobs matter more in Stalin’s victory?"
+          },
+          "content": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
+          "quote": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
+          "text": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sC.mp3",
+          "studio_voice_label": "Stalin’s Speech Defending “Socia…"
+        },
+        {
+          "id": "russia_lesson_3_1_source_d",
+          "letter": "D",
+          "title": "Source D: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Contemporary photograph of exiled former War Commissar Leon Trotsky’s preserved study at the Leon Trotsky House Museum in Coyoacán, Mexico City, where he lived from 1937 until his murder in 1940.",
-          "citation": "Archival portrait of exiled former War Commissar Leon Trotsky during his years abroad after being deported from the USSR in 1929.",
+          "citation": "Contemporary photograph of exiled former War Commissar Leon Trotsky’s preserved study at the Leon Trotsky House Museum in Coyoacán, Mexico City (CC BY-SA 3.0).",
           "context": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Class Discussion: Why did Stalin still fear an unarmed writer thousands of miles away?",
           "source_context": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Class Discussion: Why did Stalin still fear an unarmed writer thousands of miles away?",
           "question_badge": "Change & Continuity",
@@ -13212,37 +13260,13 @@ window.UNIT_DATA = {
           "image": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
           "source": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
           "caption": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Domain).",
-          "desc": "Exiled Leon Trotsky sitting in his study in Mexico surrounded by books and manuscripts before his 1940 assassination",
+          "desc": "Preserved empty study of exiled Leon Trotsky in Mexico surrounded by his books, desk papers, and wall map",
           "image_alt": "Colour photograph of Leon Trotsky’s preserved study in Coyoacán, Mexico, showing a wooden desk stacked with books, rush-seated chairs, a bookcase with a bust, and a map of Mexico on the wall."
         },
         {
-          "id": "russia_lesson_3_1_source_c",
-          "letter": "C",
-          "title": "Source C: Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923)",
-          "type": "text",
-          "source_category": "Private Letter",
-          "provenance": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until 1956.",
-          "citation": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until 1956.",
-          "context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Class Discussion: Why did Zinoviev and Kamenev mistakenly help hide Source C?",
-          "source_context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Class Discussion: Why did Zinoviev and Kamenev mistakenly help hide Source C?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can you infer from Source C about why Lenin feared Stalin before dying in 1924?",
-          "model_answer": "Source C shows Lenin clearly recognised Stalin’s General Secretary post gave him dangerous hidden power over the Party apparatus, fearing his harsh, vindictive personality would abuse it.",
-          "teacher_notes": {
-            "source_context": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Hinge Question: Why did Zinoviev and Kamenev mistakenly help hide Source C?",
-            "hinge_question": "Why did Zinoviev and Kamenev mistakenly help hide Source C?"
-          },
-          "content": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
-          "quote": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
-          "text": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sC.mp3",
-          "studio_voice_label": "Extracts from Lenin’s Secret Pol…"
-        },
-        {
-          "id": "russia_lesson_3_1_source_d",
-          "letter": "D",
-          "title": "Source D: Nikolai Bukharin’s Secret Warning to Lev Kamenev (July 1928)",
+          "id": "russia_lesson_3_1_source_e",
+          "letter": "E",
+          "title": "Source E: Nikolai Bukharin’s Secret Warning to Lev Kamenev (July 1928)",
           "type": "text",
           "source_category": "Recorded Conversation",
           "provenance": "Notes made by Lev Kamenev of a desperate private meeting with Nikolai Bukharin in Moscow, July 1928.",
@@ -13251,8 +13275,8 @@ window.UNIT_DATA = {
           "source_context": "Ironically, Kamenev himself had helped Stalin silence Trotsky four years earlier before realising Bukharin’s grim warning was true. Class Discussion: Why did Bukharin lack the power to stop Stalin even after seeing through him in 1928?",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How reliable is Source D as evidence of Stalin’s tactics during the 1924–29 leadership struggle?",
-          "model_answer": "Source D is highly revealing because it was recorded secretly by a bitter rival speaking to Bukharin in private panic—accurately capturing how Stalin switched between Left and Right economic policies purely to eliminate opponents.",
+          "question": "How reliable is Source E as evidence of Stalin’s tactics during the 1924–29 leadership struggle?",
+          "model_answer": "Source E is highly revealing because it was recorded secretly by a bitter rival speaking to Bukharin in private panic—accurately capturing how Stalin switched between Left and Right economic policies purely to eliminate opponents.",
           "teacher_notes": {
             "source_context": "Ironically, Kamenev himself had helped Stalin silence Trotsky four years earlier before realising Bukharin’s grim warning was true. Hinge Question: Why did Bukharin lack the power to stop Stalin even after seeing through him in 1928?",
             "hinge_question": "Why did Bukharin lack the power to stop Stalin even after seeing through him in 1928?"
@@ -13260,32 +13284,8 @@ window.UNIT_DATA = {
           "content": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”",
           "quote": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”",
           "text": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sD.mp3",
-          "studio_voice_label": "Nikolai Bukharin’s Secret Warnin…"
-        },
-        {
-          "id": "russia_lesson_3_1_source_e",
-          "letter": "E",
-          "title": "Source E: Stalin’s Speech Defending “Socialism in One Country” (December 1924)",
-          "type": "text",
-          "source_category": "Political Essay",
-          "provenance": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
-          "citation": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
-          "context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Class Discussion: Did ideas or Party jobs matter more in Stalin’s victory?",
-          "source_context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Class Discussion: Did ideas or Party jobs matter more in Stalin’s victory?",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Source E explain why Stalin defeated Trotsky despite Bukharin’s claim in Source D that Stalin lacked fixed principles?",
-          "model_answer": "Source E proves Stalin knew how to craft optimistic patriotic slogans—making Russian workers feel proud and self-reliant—which contrasted sharply with Trotsky’s warnings of foreign dependence.",
-          "teacher_notes": {
-            "source_context": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Hinge Question: Did ideas or Party jobs matter more in Stalin’s victory?",
-            "hinge_question": "Did ideas or Party jobs matter more in Stalin’s victory?"
-          },
-          "content": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
-          "quote": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
-          "text": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sE.mp3",
-          "studio_voice_label": "Stalin’s Speech Defending “Socia…"
+          "studio_voice_label": "Nikolai Bukharin’s Secret Warnin…"
         }
       ],
       "quiz": [
@@ -14090,7 +14090,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "card_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "banner_position": "center 25%",
-      "banner_caption": "Sergei Kirov (second from left) walking alongside Stalin (right) before Kirov’s December 1934 murder sparked the Great Terror (Public Domain).",
+      "banner_caption": "Joseph Stalin (second from left) walking alongside Sergei Kirov (second from right) before Kirov’s December 1934 murder sparked the Great Terror (Public Domain).",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -14599,31 +14599,55 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_2_source_a",
           "letter": "A",
-          "title": "Source A: Stalin Walking with NKVD Chief Nikolai Yezhov along the Moscow–Volga Canal (1937)",
-          "type": "visual",
-          "source_category": "Archival Photograph",
-          "provenance": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet censors after Yezhov’s execution.",
-          "citation": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet censors after Yezhov’s execution.",
-          "context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
-          "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why is comparing this 1937 canal photograph with the later version—where Soviet censors airbrushed Yezhov out beside Stalin—so valuable for historians studying the Great Terror?",
-          "model_answer": "The unaltered 1937 print proves NKVD chief Nikolai Yezhov stood in Stalin’s inner circle at the height of the Terror, directly contradicting later Soviet claims that Yezhov acted alone. Its subsequent retouching exposes how Stalin’s regime manipulated official photographs to erase purged officials and shift blame away from Stalin himself.",
+          "title": "Source A: Poet Anna Akhmatova Remembering Queues Outside Leningrad’s Prison (Late 1930s)",
+          "type": "text",
+          "source_category": "Eyewitness Memoir",
+          "provenance": "From the preface to Requiem by Russian poet Anna Akhmatova, whose husband was executed and son imprisoned in the Gulag.",
+          "citation": "From the preface to Requiem by Russian poet Anna Akhmatova, whose husband was executed and son imprisoned in the Gulag.",
+          "context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Class Discussion: Why were wives and children often targeted alongside arrested husbands?",
+          "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Class Discussion: Why were wives and children often targeted alongside arrested husbands?",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "In Anna Akhmatova’s account of the Leningrad prison queues, why did the blue-lipped woman’s whispered question—‘Can you describe this?’—produce something like a smile?",
+          "model_answer": "Amid seventeen months of freezing silence where official newspapers denied the arrests and people feared speaking aloud, the woman wanted assurance that someone would bear witness so their relatives’ suffering would not vanish unrecorded. Akhmatova’s promise—‘I can’—offered rare human solidarity and defiance against a regime trying to erase its victims from memory.",
           "teacher_notes": {
-            "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Hinge Question: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
-            "hinge_question": "Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?"
+            "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Hinge Question: Why were wives and children often targeted alongside arrested husbands?",
+            "hinge_question": "Why were wives and children often targeted alongside arrested husbands?"
           },
-          "src": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
-          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
-          "source": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
-          "caption": "Stalin (second right) beside NKVD head Nikolai Yezhov (right) in 1937—censors later airbrushed Yezhov completely out of this photograph after his 1939–40 fall (Public Domain).",
-          "desc": "Archival 1937 photograph showing Voroshilov, Molotov, Stalin and NKVD chief Nikolai Yezhov strolling along the Moscow-Volga Canal before Yezhov was purged and airbrushed out"
+          "content": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
+          "quote": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
+          "text": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sA.mp3",
+          "studio_voice_label": "Poet Anna Akhmatova Remembering…"
         },
         {
           "id": "russia_lesson_3_2_source_b",
           "letter": "B",
-          "title": "Source B: NKVD Troika Execution Order Typed “To Be Shot” (8 November 1937)",
+          "title": "Source B: Andrei Vyshinsky’s Closing Speech at the First Moscow Show Trial (August 1936)",
+          "type": "text",
+          "source_category": "Courtroom Transcript",
+          "provenance": "Spoken by Soviet State Prosecutor Andrei Vyshinsky against Kamenev, Zinoviev and fourteen co-defendants, August 1936.",
+          "citation": "Spoken by Soviet State Prosecutor Andrei Vyshinsky against Kamenev, Zinoviev and fourteen co-defendants, August 1936.",
+          "context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Class Discussion: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
+          "source_context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Class Discussion: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Vyshinsky deliver speeches like Source B in front of foreign ambassadors and Soviet radio microphones?",
+          "model_answer": "Vyshinsky’s theatrical fury aimed to convince terrified Soviet listeners and foreign observers that Stalin’s old political rivals were genuine Nazi spies deserving death, hiding the real motive of eliminating any potential alternative to Stalin.",
+          "teacher_notes": {
+            "source_context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Hinge Question: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
+            "hinge_question": "Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?"
+          },
+          "content": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
+          "quote": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
+          "text": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sB.mp3",
+          "studio_voice_label": "Andrei Vyshinsky’s Closing Speec…"
+        },
+        {
+          "id": "russia_lesson_3_2_source_c",
+          "letter": "C",
+          "title": "Source C: NKVD Troika Execution Order Typed “To Be Shot” (8 November 1937)",
           "type": "visual",
           "source_category": "State Archive Document",
           "provenance": "Authenticated 1937 archival NKVD administrative record issuing mass shooting verdicts during Order 00447.",
@@ -14645,57 +14669,9 @@ window.UNIT_DATA = {
           "desc": "Official typed 1937 NKVD Troika document ordering immediate execution by shooting of listed prisoners during the Great Terror"
         },
         {
-          "id": "russia_lesson_3_2_source_c",
-          "letter": "C",
-          "title": "Source C: Poet Anna Akhmatova Remembering Queues Outside Leningrad’s Prison (Late 1930s)",
-          "type": "text",
-          "source_category": "Eyewitness Memoir",
-          "provenance": "From the preface to Requiem by Russian poet Anna Akhmatova, whose husband was executed and son imprisoned in the Gulag.",
-          "citation": "From the preface to Requiem by Russian poet Anna Akhmatova, whose husband was executed and son imprisoned in the Gulag.",
-          "context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Class Discussion: Why were wives and children often targeted alongside arrested husbands?",
-          "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Class Discussion: Why were wives and children often targeted alongside arrested husbands?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "In Anna Akhmatova’s account of the Leningrad prison queues, why did the blue-lipped woman’s whispered question—‘Can you describe this?’—produce something like a smile?",
-          "model_answer": "Amid seventeen months of freezing silence where official newspapers denied the arrests and people feared speaking aloud, the woman wanted assurance that someone would bear witness so their relatives’ suffering would not vanish unrecorded. Akhmatova’s promise—‘I can’—offered rare human solidarity and defiance against a regime trying to erase its victims from memory.",
-          "teacher_notes": {
-            "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Hinge Question: Why were wives and children often targeted alongside arrested husbands?",
-            "hinge_question": "Why were wives and children often targeted alongside arrested husbands?"
-          },
-          "content": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
-          "quote": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
-          "text": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sC.mp3",
-          "studio_voice_label": "Poet Anna Akhmatova Remembering…"
-        },
-        {
           "id": "russia_lesson_3_2_source_d",
           "letter": "D",
-          "title": "Source D: Andrei Vyshinsky’s Closing Speech at the First Moscow Show Trial (August 1936)",
-          "type": "text",
-          "source_category": "Courtroom Transcript",
-          "provenance": "Spoken by Soviet State Prosecutor Andrei Vyshinsky against Kamenev, Zinoviev and fourteen co-defendants, August 1936.",
-          "citation": "Spoken by Soviet State Prosecutor Andrei Vyshinsky against Kamenev, Zinoviev and fourteen co-defendants, August 1936.",
-          "context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Class Discussion: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
-          "source_context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Class Discussion: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Vyshinsky deliver speeches like Source D in front of foreign ambassadors and Soviet radio microphones?",
-          "model_answer": "Vyshinsky’s theatrical fury aimed to convince terrified Soviet listeners and foreign observers that Stalin’s old political rivals were genuine Nazi spies deserving death, hiding the real motive of eliminating any potential alternative to Stalin.",
-          "teacher_notes": {
-            "source_context": "British journalist Walter Duranty and others initially believed several confessions until evidence later surfaced. Hinge Question: Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?",
-            "hinge_question": "Why did forced confessions make the show trials persuasive to many loyal Soviet citizens?"
-          },
-          "content": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
-          "quote": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
-          "text": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sD.mp3",
-          "studio_voice_label": "Andrei Vyshinsky’s Closing Speec…"
-        },
-        {
-          "id": "russia_lesson_3_2_source_e",
-          "letter": "E",
-          "title": "Source E: Kolyma Gulag Survivor Varlam Shalamov on Camp Survival (1937–39)",
+          "title": "Source D: Kolyma Gulag Survivor Varlam Shalamov on Camp Survival (1937–39)",
           "type": "text",
           "source_category": "Camp Testimony",
           "provenance": "Adapted from Kolyma Tales by Varlam Shalamov, imprisoned in northeastern Siberian gold camps from 1937.",
@@ -14704,8 +14680,8 @@ window.UNIT_DATA = {
           "source_context": "Around eighteen million Soviet citizens passed through the Gulag system between 1929 and Stalin’s death, with roughly 1.6 million dying inside camps. Class Discussion: Was the Gulag mainly an economic slave workforce or a death sentence?",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does Source E deepen understanding of the consequences shown on the Gulag map in Stage 5 alongside Source B?",
-          "model_answer": "While Source B shows instant execution verdicts, Source E proves even prisoners spared shooting faced slow extermination through extreme cold, impossible mine quotas and food deprivation across remote Gulag regions.",
+          "question": "How does Source D deepen understanding of the consequences shown on the Gulag map in Stage 5 alongside Source C?",
+          "model_answer": "While Source C shows instant execution verdicts, Source D proves even prisoners spared shooting faced slow extermination through extreme cold, impossible mine quotas and food deprivation across remote Gulag regions.",
           "teacher_notes": {
             "source_context": "Around eighteen million Soviet citizens passed through the Gulag system between 1929 and Stalin’s death, with roughly 1.6 million dying inside camps. Hinge Question: Was the Gulag mainly an economic slave workforce or a death sentence?",
             "hinge_question": "Was the Gulag mainly an economic slave workforce or a death sentence?"
@@ -14713,8 +14689,32 @@ window.UNIT_DATA = {
           "content": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”",
           "quote": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”",
           "text": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sE.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sD.mp3",
           "studio_voice_label": "Kolyma Gulag Survivor Varlam Sha…"
+        },
+        {
+          "id": "russia_lesson_3_2_source_e",
+          "letter": "E",
+          "title": "Source E: Stalin Walking with NKVD Chief Nikolai Yezhov along the Moscow–Volga Canal (1937)",
+          "type": "visual",
+          "source_category": "Archival Photograph",
+          "provenance": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet censors after Yezhov’s execution.",
+          "citation": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet censors after Yezhov’s execution.",
+          "context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
+          "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why is comparing this 1937 canal photograph with the later version—where Soviet censors airbrushed Yezhov out beside Stalin—so valuable for historians studying the Great Terror?",
+          "model_answer": "The unaltered 1937 print proves NKVD chief Nikolai Yezhov stood in Stalin’s inner circle at the height of the Terror, directly contradicting later Soviet claims that Yezhov acted alone. Its subsequent retouching exposes how Stalin’s regime manipulated official photographs to erase purged officials and shift blame away from Stalin himself.",
+          "teacher_notes": {
+            "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Hinge Question: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
+            "hinge_question": "Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?"
+          },
+          "src": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "source": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "caption": "Stalin (second right) beside NKVD head Nikolai Yezhov (right) in 1937—censors later airbrushed Yezhov completely out of this photograph after his 1939–40 fall (Public Domain).",
+          "desc": "Archival 1937 photograph showing Voroshilov, Molotov, Stalin and NKVD chief Nikolai Yezhov strolling along the Moscow-Volga Canal before Yezhov was purged and airbrushed out"
         }
       ],
       "quiz": [
@@ -16057,44 +16057,20 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_3_source_a",
           "letter": "A",
-          "title": "Source A: Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s)",
-          "type": "visual",
-          "source_category": "Political Poster",
-          "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
-          "citation": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
-          "context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Class Discussion: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
-          "source_context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Class Discussion: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How does Dmitry Moor attempt to turn believers away from religion in Source A?",
-          "model_answer": "Moor mocks Christian teaching as hypocritical—depicting priests blessing weapons and wealth while promising peace—to convince workers that religion was a capitalist trick keeping the poor obedient.",
-          "teacher_notes": {
-            "source_context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Hinge Question: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
-            "hinge_question": "Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?"
-          },
-          "src": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
-          "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
-          "source": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
-          "caption": "Dmitry Moor’s anti-religious poster attacking Christianity as hypocritical support for war and inequality, 1930s (Public Domain).",
-          "desc": "Soviet anti-religious satirical poster by Dmitry Moor contrasting Christian humility teachings against images of warfare and poverty"
-        },
-        {
-          "id": "russia_lesson_3_3_source_b",
-          "letter": "B",
-          "title": "Source B: Planned Architectural Model of the Palace of Soviets (1930s)",
+          "title": "Source A: Planned Architectural Model of the Palace of Soviets (1930s)",
           "type": "visual",
           "source_category": "Propaganda Model",
           "provenance": "Official 1930s architectural model overseen by Boris Iofan and Stalin’s Moscow planning committee; left unbuilt due to marshy foundations and the 1941 German invasion.",
           "citation": "Official 1930s architectural model overseen by Boris Iofan and Stalin’s Moscow planning committee; left unbuilt due to marshy foundations and the 1941 German invasion.",
-          "context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
-          "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
+          "context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source A with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
+          "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source A with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
           "question_badge": "Historical Significance",
           "question_type": "Historical Significance",
           "question": "Looking at the vast footprint and towering shadow cast across the Moskva riverbank in this architectural model, why did Stalin’s planners want the Palace of Soviets to dominate Moscow’s skyline?",
           "model_answer": "By designing a 415-metre Lenin tower meant to dwarf surrounding blocks on the site of the demolished Cathedral of Christ the Saviour, Stalin intended Soviet architecture to proclaim that socialism had visibly replaced the Russian Orthodox Church. Even unbuilt, the colossal scale expressed the regime’s determination to awe citizens and rival Western skyscrapers.",
           "teacher_notes": {
-            "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Hinge Question: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
-            "hinge_question": "Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?"
+            "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Hinge Question: Compare Source A with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
+            "hinge_question": "Compare Source A with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?"
           },
           "src": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
           "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
@@ -16103,9 +16079,9 @@ window.UNIT_DATA = {
           "desc": "Dramatic towering architectural model of the never-completed Palace of Soviets crowned by a giant statue of Vladimir Lenin on the Moscow site of the demolished Cathedral"
         },
         {
-          "id": "russia_lesson_3_3_source_c",
-          "letter": "C",
-          "title": "Source C: Rules of Socialist Realism at the First Congress of Soviet Writers (1934)",
+          "id": "russia_lesson_3_3_source_b",
+          "letter": "B",
+          "title": "Source B: Rules of Socialist Realism at the First Congress of Soviet Writers (1934)",
           "type": "text",
           "source_category": "Official Charter",
           "provenance": "Issued in the Statute of the Union of Soviet Writers championed by Andrei Zhdanov and Maxim Gorky, August 1934.",
@@ -16123,13 +16099,61 @@ window.UNIT_DATA = {
           "content": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”",
           "quote": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”",
           "text": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sC.mp3",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sB.mp3",
           "studio_voice_label": "Rules of Socialist Realism at th…"
+        },
+        {
+          "id": "russia_lesson_3_3_source_c",
+          "letter": "C",
+          "title": "Source C: Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s)",
+          "type": "visual",
+          "source_category": "Political Poster",
+          "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
+          "citation": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
+          "context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Class Discussion: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
+          "source_context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Class Discussion: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How does Dmitry Moor attempt to turn believers away from religion in Source C?",
+          "model_answer": "Moor mocks Christian teaching as hypocritical—depicting a bloated, top-hatted capitalist driving chained, bloodied workers under a giant yellow cross behind Christ—to convince workers that religion served wealthy exploiters keeping the poor obedient.",
+          "teacher_notes": {
+            "source_context": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Hinge Question: Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?",
+            "hinge_question": "Why were mocking posters and school atheism lessons less risky for Stalin than closing every church?"
+          },
+          "src": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+          "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+          "source": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+          "caption": "Dmitry Moor’s anti-religious poster attacking Christianity as a tool of wealthy exploitation keeping chained workers obedient, 1930s (Public Domain).",
+          "desc": "Soviet anti-religious satirical poster by Dmitry Moor (“The Triumph of Christianity”) depicting a top-hatted capitalist whipping chained, bloodied workers hauling a giant yellow cross behind Christ"
         },
         {
           "id": "russia_lesson_3_3_source_d",
           "letter": "D",
-          "title": "Source D: Alexander Solzhenitsyn Describing Forced Standing Ovations (Late 1930s)",
+          "title": "Source D: Article 125 & Article 126 of the New Constitution of the USSR (1936)",
+          "type": "text",
+          "source_category": "Constitutional Text",
+          "provenance": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
+          "citation": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
+          "context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Class Discussion: Why would Stalin bother publishing Article 125 at all during 1936?",
+          "source_context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Class Discussion: Why would Stalin bother publishing Article 125 at all during 1936?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does reading Article 126 alongside Source E expose the contradiction inside the 1936 Constitution?",
+          "model_answer": "While Article 125 loudly proclaimed democratic speech freedoms, Article 126 guaranteed a permanent Communist one-party monopoly—confirming Source E’s picture of a society where real dissent remained illegal and dangerous.",
+          "teacher_notes": {
+            "source_context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Hinge Question: Why would Stalin bother publishing Article 125 at all during 1936?",
+            "hinge_question": "Why would Stalin bother publishing Article 125 at all during 1936?"
+          },
+          "content": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
+          "quote": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
+          "text": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sD.mp3",
+          "studio_voice_label": "Article 125 & Article 126 of the…"
+        },
+        {
+          "id": "russia_lesson_3_3_source_e",
+          "letter": "E",
+          "title": "Source E: Alexander Solzhenitsyn Describing Forced Standing Ovations (Late 1930s)",
           "type": "text",
           "source_category": "Later Memoir",
           "provenance": "Adapted from Alexander Solzhenitsyn’s The Gulag Archipelago recounting terror-driven applause rituals of the late 1930s.",
@@ -16147,32 +16171,8 @@ window.UNIT_DATA = {
           "content": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the factory director finally stopped and was arrested that night.”",
           "quote": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the factory director finally stopped and was arrested that night.”",
           "text": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the factory director finally stopped and was arrested that night.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sD.mp3",
-          "studio_voice_label": "Alexander Solzhenitsyn Describin…"
-        },
-        {
-          "id": "russia_lesson_3_3_source_e",
-          "letter": "E",
-          "title": "Source E: Article 125 & Article 126 of the New Constitution of the USSR (1936)",
-          "type": "text",
-          "source_category": "Constitutional Text",
-          "provenance": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
-          "citation": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
-          "context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Class Discussion: Why would Stalin bother publishing Article 125 at all during 1936?",
-          "source_context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Class Discussion: Why would Stalin bother publishing Article 125 at all during 1936?",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does reading Article 126 alongside Source D expose the contradiction inside the 1936 Constitution?",
-          "model_answer": "While Article 125 loudly proclaimed democratic speech freedoms, Article 126 guaranteed a permanent Communist one-party monopoly—confirming Source D’s picture of a society where real dissent remained illegal and dangerous.",
-          "teacher_notes": {
-            "source_context": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Hinge Question: Why would Stalin bother publishing Article 125 at all during 1936?",
-            "hinge_question": "Why would Stalin bother publishing Article 125 at all during 1936?"
-          },
-          "content": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
-          "quote": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
-          "text": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sE.mp3",
-          "studio_voice_label": "Article 125 & Article 126 of the…"
+          "studio_voice_label": "Alexander Solzhenitsyn Describin…"
         }
       ],
       "quiz": [
@@ -17511,7 +17511,7 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_4_source_a",
           "letter": "A",
-          "title": "Source A: Joseph Stalin Carrying Daughter Svetlana at a State Event (1935)",
+          "title": "Source A: Joseph Stalin Carrying Daughter Svetlana (1935)",
           "type": "visual",
           "source_category": "Propaganda Portrait",
           "provenance": "Released widely in Soviet press and school classrooms during the mid-1930s height of the \"Happy Childhood\" campaign.",
@@ -17530,7 +17530,7 @@ window.UNIT_DATA = {
           "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
           "source": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
           "caption": "Smiling Stalin holding his young daughter Svetlana in 1935—carefully curated fatherly images underpinned the Cult of Stalin in schools and homes (Public Domain).",
-          "desc": "Smiling Joseph Stalin lifting his young daughter Svetlana against a background of Soviet flowers and cheering spectators in 1935"
+          "desc": "Smiling Joseph Stalin carrying his young daughter Svetlana on a wooden veranda beside a glass-paned doorway in 1935"
         },
         {
           "id": "russia_lesson_3_4_source_b",
@@ -19365,47 +19365,47 @@ window.UNIT_DATA = {
           "title": "Source A: Soviet State Grain Procurement Chart (1930–33)",
           "type": "visual",
           "source_category": "Archival Statistics Chart",
-          "provenance": "Data visualised from Soviet archival grain harvest and state procurement records, 1928–33.",
+          "provenance": "Data bar chart compiled from official Soviet state grain procurement totals for the 1930–33 harvests (in million tons).",
           "citation": "Data visualised from Soviet archival state grain procurement records, 1930–33.",
-          "context": "Compare 1928 (when peasants ate first) against 1932 (when state procurements jumped above 22 million tonnes despite lower output). Class Discussion: Why does Source A make historians call the 1932–33 famine a \"man-made disaster\"?",
+          "context": "Compare 1931 (22.8 million tonnes collected) and 1932 (17.8 million tonnes collected, with 4.23 million taken from Ukraine even as famine devastated the countryside). Class Discussion: Why does Source A help historians explain how state procurement targets turned poor harvests into the 1932–33 famine?",
           "source_context": "Compare 1931 (22.8 million tonnes collected) and 1932 (17.8 million tonnes collected, with 4.23 million taken from Ukraine even as famine devastated the countryside). Class Discussion: Why does Source A help historians explain how state procurement targets turned poor harvests into the 1932–33 famine?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "question": "What can you infer from Source A about why the 1932–33 famine occurred despite harvests not collapsing completely?",
-          "model_answer": "Source A proves the famine was heavily state-driven: even when overall grain harvests dipped in 1931–32, Moscow sharply raised the amount of grain seized from villages—stripping peasants of food so cities and exports kept running.",
+          "model_answer": "Source A shows that even as famine hit the countryside in 1932 and total procurements dipped from 22.8 million tons (1931) to 17.8 million tons before rebounding to 22.7 million in 1933, the Soviet state still extracted 4.23 million tons from Ukraine alone rather than halting requisitions or leaving peasants enough food to survive.",
           "teacher_notes": {
-            "source_context": "Compare 1928 (when peasants ate first) against 1932 (when state procurements jumped above 22 million tonnes despite lower output). Hinge Question: Why does Source A make historians call the 1932–33 famine a \"man-made disaster\"?",
-            "hinge_question": "Why does Source A make historians call the 1932–33 famine a \"man-made disaster\"?"
+            "source_context": "Compare 1931 (22.8 million tonnes collected) and 1932 (17.8 million tonnes collected, with 4.23 million taken from Ukraine even as famine devastated the countryside). Hinge Question: Why does Source A help historians explain how state procurement targets turned poor harvests into the 1932–33 famine?",
+            "hinge_question": "Why does Source A help historians explain how state procurement targets turned poor harvests into the 1932–33 famine?"
           },
           "src": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "image": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "source": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "caption": "Soviet state grain procurement from the 1930–1933 harvests (in million tons): state grain collection rose from 22.1m in 1930 to 22.8m in 1931, fell to 17.8m in 1932 during severe famine (including 4.2m from the Ukrainian SSR), and climbed back to 22.7m in 1933 (CC BY-SA).",
-          "desc": "Economic chart tracking Soviet grain procurement rising sharply between 1928 and 1933 even as total national harvests fell into famine"
+          "desc": "Bar chart tracking official Soviet state grain procurement totals from the 1930–33 harvests, breaking down Ukraine’s share against the rest of the USSR"
         },
         {
           "id": "russia_lesson_4_1_source_b",
           "letter": "B",
-          "title": "Source B: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s)",
-          "type": "visual",
-          "source_category": "Political Poster",
-          "provenance": "Issued in Soviet Ukraine around 1930–31 to mobilise rural youths and poor peasants against village elites and churches.",
-          "citation": "Issued in Soviet Ukraine around 1930–31 to mobilise rural youths and poor peasants against village elites and churches.",
-          "context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Class Discussion: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
-          "source_context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Class Discussion: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How does Source B try to justify dekulakisation and gain village backing for collective farms?",
-          "model_answer": "Source B caricatures richer farmers (\"kulaks\") and village priests as lazy, selfish parasites blocking gleaming tractors—encouraging poor villagers to blame neighbours for food shortages and welcome state takeovers.",
+          "title": "Source B: Notice Under the “Law of Five Ears of Grain” (August 1932)",
+          "type": "text",
+          "source_category": "Official State Decree",
+          "provenance": "Summarised from the Sovnarkom Decree on Safeguarding Socialist Property (\"Law of Five Ears\"), 7 August 1932.",
+          "citation": "Summarised from the Sovnarkom Decree on Safeguarding Socialist Property (\"Law of Five Ears\"), 7 August 1932.",
+          "context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Class Discussion: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
+          "source_context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Class Discussion: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Source B explain the worsening starvation described in Source E and shown in Source A?",
+          "model_answer": "Source B proves the Soviet state criminalised even gleaning leftover fallen stalks on penalty of shooting or ten-year Gulag terms, trapping starving Ukrainian peasants between impossible state procurements (Source A) and execution if they tried feeding their children.",
           "teacher_notes": {
-            "source_context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Hinge Question: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
-            "hinge_question": "Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?"
+            "source_context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Hinge Question: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
+            "hinge_question": "Why was this decree dubbed \"The Law of Five Ears\" by villagers?"
           },
-          "src": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
-          "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
-          "source": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
-          "caption": "Ukrainian Soviet propaganda poster equating village priests and \"kulaks\" as greedy wreckers holding back kolkhoz tractors (Public Domain).",
-          "desc": "Ukrainian Soviet propaganda poster portraying priests and rich kulaks trying to block modern tractors advancing toward collective farms"
+          "content": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
+          "quote": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
+          "text": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sB.mp3",
+          "studio_voice_label": "Notice Under the “Law of Five Ea…"
         },
         {
           "id": "russia_lesson_4_1_source_c",
@@ -19434,7 +19434,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_4_1_source_d",
           "letter": "D",
-          "title": "Source D: Lev Kopelev Remembering Grain Requisition Squads in Ukraine (1932–33)",
+          "title": "Source D: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s)",
+          "type": "visual",
+          "source_category": "Political Poster",
+          "provenance": "Issued in Soviet Ukraine around 1930–31 to mobilise rural youths and poor peasants against village elites and churches.",
+          "citation": "Issued in Soviet Ukraine around 1930–31 to mobilise rural youths and poor peasants against village elites and churches.",
+          "context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Class Discussion: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
+          "source_context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Class Discussion: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How does Source D try to justify dekulakisation and gain village backing for collective farms?",
+          "model_answer": "Source D caricatures richer farmers (\"kulaks\") and village priests as lazy, selfish parasites blocking gleaming tractors—encouraging poor villagers to blame neighbours for food shortages and welcome state takeovers.",
+          "teacher_notes": {
+            "source_context": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses. Hinge Question: Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?",
+            "hinge_question": "Why was dividing villages into \"poor peasants\" vs \"kulaks\" useful to Moscow?"
+          },
+          "src": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "source": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "caption": "Ukrainian Soviet propaganda poster equating village priests and \"kulaks\" as greedy wreckers holding back kolkhoz tractors (Public Domain).",
+          "desc": "Ukrainian Soviet propaganda poster portraying priests and rich kulaks trying to block modern tractors advancing toward collective farms"
+        },
+        {
+          "id": "russia_lesson_4_1_source_e",
+          "letter": "E",
+          "title": "Source E: Lev Kopelev Remembering Grain Requisition Squads in Ukraine (1932–33)",
           "type": "text",
           "source_category": "Activist Memoir",
           "provenance": "From The Education of a True Believer by Lev Kopelev, a young Komsomol activist in 1932 Ukraine who later grew horrified by what he did.",
@@ -19452,32 +19476,8 @@ window.UNIT_DATA = {
           "content": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
           "quote": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
           "text": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sD.mp3",
-          "studio_voice_label": "Lev Kopelev Remembering Grain Re…"
-        },
-        {
-          "id": "russia_lesson_4_1_source_e",
-          "letter": "E",
-          "title": "Source E: Notice Under the “Law of Five Ears of Grain” (August 1932)",
-          "type": "text",
-          "source_category": "Official State Decree",
-          "provenance": "Summarised from the Sovnarkom Decree on Safeguarding Socialist Property (\"Law of Five Ears\"), 7 August 1932.",
-          "citation": "Summarised from the Sovnarkom Decree on Safeguarding Socialist Property (\"Law of Five Ears\"), 7 August 1932.",
-          "context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Class Discussion: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
-          "source_context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Class Discussion: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Source E explain the worsening starvation described in Source D and shown in Source A?",
-          "model_answer": "Source E proves the Soviet state criminalised even gleaning leftover fallen stalks on penalty of shooting or ten-year Gulag terms, trapping starving Ukrainian peasants between impossible state procurements (Source A) and execution if they tried feeding their children.",
-          "teacher_notes": {
-            "source_context": "More than 125,000 peasants were prosecuted under this single decree within eighteen months, including desperate mothers gathering dropped kernels after harvest. Hinge Question: Why was this decree dubbed \"The Law of Five Ears\" by villagers?",
-            "hinge_question": "Why was this decree dubbed \"The Law of Five Ears\" by villagers?"
-          },
-          "content": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
-          "quote": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
-          "text": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sE.mp3",
-          "studio_voice_label": "Notice Under the “Law of Five Ea…"
+          "studio_voice_label": "Lev Kopelev Remembering Grain Re…"
         }
       ],
       "quiz": [
@@ -20786,26 +20786,26 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_4_2_source_a",
           "letter": "A",
-          "title": "Source A: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
-          "type": "visual",
-          "source_category": "Archival Photograph",
-          "provenance": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
-          "citation": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
-          "context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
-          "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
-          "question_badge": "Historical Significance",
-          "question_type": "Historical Significance",
-          "question": "Looking at the scale of this riveted steel turbine casing and the tiny figures clambering over its timber scaffolding, why were mega-projects like hydroelectric plants central to Stalin’s Five-Year Plans?",
-          "model_answer": "Enormous hydroelectric turbines delivered the raw electrical power needed for heavy industry, steelmaking, and rearmament while serving as dramatic propaganda trophies of Soviet modernisation. At the same time, the precarious wooden scaffolding around so huge a structure hints at the chaotic rush and safety risks hidden behind official output figures.",
+          "title": "Source A: Joseph Stalin’s Warning to Factory Managers (February 1931)",
+          "type": "text",
+          "source_category": "Political Speech",
+          "provenance": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
+          "citation": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
+          "context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Class Discussion: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
+          "source_context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Class Discussion: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Stalin invoke urgent foreign threats in Source A when speaking to industrial managers in 1931?",
+          "model_answer": "Stalin framed rapid targets as national life-or-death survival—exactly ten years before Nazi invasion in 1941—to silence managers begging for slower, more realistic schedules.",
           "teacher_notes": {
-            "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Hinge Question: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
-            "hinge_question": "Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?"
+            "source_context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Hinge Question: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
+            "hinge_question": "Did Stalin’s 1931 prediction prove tragically accurate by June 1941?"
           },
-          "src": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
-          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
-          "source": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
-          "caption": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Public Domain).",
-          "desc": "Vast industrial workshop inside a Soviet hydroelectric engineering plant showing teams hoisting a colossal steel turbine ring during the Five-Year Plans"
+          "content": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
+          "quote": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
+          "text": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_2_sA.mp3",
+          "studio_voice_label": "Joseph Stalin’s Warning to Facto…"
         },
         {
           "id": "russia_lesson_4_2_source_b",
@@ -20829,31 +20829,31 @@ window.UNIT_DATA = {
           "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
           "source": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
           "caption": "Tikhov’s socialist realist painting of happy female factory Stakhanovites—official art celebrated women winning production awards (Public Domain).",
-          "desc": "Socialist realist painting by Alexei Tikhov depicting cheerful female Soviet textile factory Stakhanovite workers proudly operating looms under production banners"
+          "desc": "Socialist realist painting by Vitaly Tikhov depicting cheerful female Soviet Stakhanovite workers assembling folding cameras around sunlit workshop benches"
         },
         {
           "id": "russia_lesson_4_2_source_c",
           "letter": "C",
-          "title": "Source C: Joseph Stalin’s Warning to Factory Managers (February 1931)",
-          "type": "text",
-          "source_category": "Political Speech",
-          "provenance": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
-          "citation": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
-          "context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Class Discussion: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
-          "source_context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Class Discussion: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Stalin invoke urgent foreign threats in Source C when speaking to industrial managers in 1931?",
-          "model_answer": "Stalin framed rapid targets as national life-or-death survival—exactly ten years before Nazi invasion in 1941—to silence managers begging for slower, more realistic schedules.",
+          "title": "Source C: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
+          "type": "visual",
+          "source_category": "Archival Photograph",
+          "provenance": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
+          "citation": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
+          "context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
+          "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Looking at the scale of this riveted steel turbine casing and the tiny figures clambering over its timber scaffolding, why were mega-projects like hydroelectric plants central to Stalin’s Five-Year Plans?",
+          "model_answer": "Enormous hydroelectric turbines delivered the raw electrical power needed for heavy industry, steelmaking, and rearmament while serving as dramatic propaganda trophies of Soviet modernisation. At the same time, the precarious wooden scaffolding around so huge a structure hints at the chaotic rush and safety risks hidden behind official output figures.",
           "teacher_notes": {
-            "source_context": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Hinge Question: Did Stalin’s 1931 prediction prove tragically accurate by June 1941?",
-            "hinge_question": "Did Stalin’s 1931 prediction prove tragically accurate by June 1941?"
+            "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Hinge Question: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
+            "hinge_question": "Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?"
           },
-          "content": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
-          "quote": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
-          "text": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_2_sC.mp3",
-          "studio_voice_label": "Joseph Stalin’s Warning to Facto…"
+          "src": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "source": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Public Domain).",
+          "desc": "Vast industrial workshop inside a Soviet hydroelectric engineering plant showing teams hoisting a colossal steel turbine ring during the Five-Year Plans"
         },
         {
           "id": "russia_lesson_4_2_source_d",
@@ -21705,7 +21705,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "card_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "banner_position": "center 25%",
-      "banner_caption": "Everyday urban Moscow life along the Moskva River beneath the elite House on the Embankment, 1930s—sharp inequality separated senior officials from overcrowded flats (Public Domain).",
+      "banner_caption": "Women washing laundry in metal tubs on stone steps along the Moskva River near Moscow’s elite House on the Embankment, 1930s—sharp inequality separated senior officials from overcrowded flats (Public Domain).",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -22254,7 +22254,7 @@ window.UNIT_DATA = {
           "type": "visual",
           "source_category": "State Identification Document",
           "provenance": "Official bilingual (Russian and French) Soviet residence and identity booklet stamped by the USSR Ministry of Foreign Affairs for a holder born in the Moldavian SSR on 17 May 1928.",
-          "citation": "Standard Soviet internal passport booklet issued under the 1932 residency registration system.",
+          "citation": "Post-war bilingual Soviet Ministry of Foreign Affairs identity and residence booklet illustrating continuity with the 1932 residency passport regime (Public Domain).",
           "context": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Class Discussion: Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?",
           "source_context": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Class Discussion: Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?",
           "question_badge": "Reliability & Provenance",
@@ -22269,7 +22269,7 @@ window.UNIT_DATA = {
           "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "source": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "caption": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain).",
-          "desc": "Official Soviet internal passport booklet recording citizen photograph, nationality, residence registration and workplace control stamps",
+          "desc": "Official bilingual Russian-and-French Soviet identity booklet recording holder photograph, birth date and place, marital status, last USSR residence, and Ministry of Foreign Affairs stamps",
           "image_alt": "Open pink bilingual Russian and French Soviet identity booklet with a woman’s passport photograph, handwritten birth details from 1928 in Moldavia, and purple USSR Ministry of Foreign Affairs stamps."
         },
         {
@@ -23736,7 +23736,31 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_4_4_source_a",
           "letter": "A",
-          "title": "Source A: Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935)",
+          "title": "Source A: Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936)",
+          "type": "text",
+          "source_category": "Official State Decree",
+          "provenance": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
+          "citation": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
+          "context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Class Discussion: Did Source A protect working women or add to their daily strain?",
+          "source_context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Class Discussion: Did Source A protect working women or add to their daily strain?",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Stalin’s government enforce Source A despite praising women’s freedom in the 1920s?",
+          "model_answer": "Alarmed by plunging Soviet birth rates, rising street orphans and approaching European war, Stalin’s regime dropped 1920s sexual freedom and used bans and fines in Source A to pressure women into stable marriages raising large families.",
+          "teacher_notes": {
+            "source_context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Hinge Question: Did Source A protect working women or add to their daily strain?",
+            "hinge_question": "Did Source A protect working women or add to their daily strain?"
+          },
+          "content": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
+          "quote": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
+          "text": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sA.mp3",
+          "studio_voice_label": "Extracts from the Decree Protect…"
+        },
+        {
+          "id": "russia_lesson_4_4_source_b",
+          "letter": "B",
+          "title": "Source B: Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Photographed inside a Soviet textile or industrial hostel, 1935, showcasing women entering urban manufacturing jobs.",
@@ -23758,9 +23782,33 @@ window.UNIT_DATA = {
           "desc": "Young Soviet women workers resting in a clean 1935 factory dormitory beneath Stalin’s famous slogan Cadres Decide Everything"
         },
         {
-          "id": "russia_lesson_4_4_source_b",
-          "letter": "B",
-          "title": "Source B: Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
+          "id": "russia_lesson_4_4_source_c",
+          "letter": "C",
+          "title": "Source C: Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s)",
+          "type": "text",
+          "source_category": "Press Letter",
+          "provenance": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
+          "citation": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
+          "context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Class Discussion: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
+          "source_context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Class Discussion: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Source C add nuance to both Source B’s factory opportunity and Source A’s family law?",
+          "model_answer": "Source C reconciles Source B and Source A by proving women really did gain industrial factory work, yet underfunded nurseries and unchanged male attitudes left mothers exhausting themselves under a heavy \"double burden\" heightened by Source A’s abortion ban.",
+          "teacher_notes": {
+            "source_context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Hinge Question: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
+            "hinge_question": "Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?"
+          },
+          "content": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
+          "quote": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
+          "text": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
+          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sC.mp3",
+          "studio_voice_label": "Working Mother’s Complaint Print…"
+        },
+        {
+          "id": "russia_lesson_4_4_source_d",
+          "letter": "D",
+          "title": "Source D: Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Archival photograph taken during the Communist Party’s Hujum (\"Assault\") campaign in Soviet Central Asia.",
@@ -23782,76 +23830,28 @@ window.UNIT_DATA = {
           "desc": "Large gathering of women and Party delegates in Uzbekistan during the Soviet Hujum campaign urging women to cast off traditional veils"
         },
         {
-          "id": "russia_lesson_4_4_source_c",
-          "letter": "C",
-          "title": "Source C: Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936)",
-          "type": "text",
-          "source_category": "Official State Decree",
-          "provenance": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
-          "citation": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
-          "context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Class Discussion: Did Source C protect working women or add to their daily strain?",
-          "source_context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Class Discussion: Did Source C protect working women or add to their daily strain?",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Stalin’s government enforce Source C despite praising women’s freedom in the 1920s?",
-          "model_answer": "Alarmed by plunging Soviet birth rates, rising street orphans and approaching European war, Stalin’s regime dropped 1920s sexual freedom and used bans and fines in Source C to pressure women into stable marriages raising large families.",
-          "teacher_notes": {
-            "source_context": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Hinge Question: Did Source C protect working women or add to their daily strain?",
-            "hinge_question": "Did Source C protect working women or add to their daily strain?"
-          },
-          "content": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
-          "quote": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
-          "text": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sC.mp3",
-          "studio_voice_label": "Extracts from the Decree Protect…"
-        },
-        {
-          "id": "russia_lesson_4_4_source_d",
-          "letter": "D",
-          "title": "Source D: NKVD Secret Order Deporting Soviet Koreans from the Far East (August 1937)",
+          "id": "russia_lesson_4_4_source_e",
+          "letter": "E",
+          "title": "Source E: NKVD Secret Order Deporting Soviet Koreans from the Far East (August 1937)",
           "type": "text",
           "source_category": "Declassified State Order",
           "provenance": "Adapted from Joint Sovnarkom and Central Committee Resolution No. 1428-326cc signed by Stalin and Molotov, 21 August 1937.",
           "citation": "Adapted from Joint Sovnarkom and Central Committee Resolution No. 1428-326cc signed by Stalin and Molotov, 21 August 1937.",
-          "context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How did Source D set the blueprint for later borderland deportations between 1939 and 1941?",
-          "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How did Source D set the blueprint for later borderland deportations between 1939 and 1941?",
+          "context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How did Source E set the blueprint for later borderland deportations between 1939 and 1941?",
+          "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How did Source E set the blueprint for later borderland deportations between 1939 and 1941?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "question": "Why does Resolution No. 1428-326cc order the removal of the ‘entire Korean population’ rather than individual suspects, and why did that shift mark a turning point in Soviet nationalities policy by August 1937?",
           "model_answer": "Fearing Japanese espionage along the Far Eastern border, Stalin and Molotov treated an entire ethnic minority as inherently untrustworthy regardless of individual loyalty, age, or Party service. Deporting every Korean family to Central Asia marked a decisive turn toward collective ethnic punishment that expanded across borderlands on the eve of the Second World War.",
           "teacher_notes": {
-            "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Hinge Question: How did Source D set the blueprint for later borderland deportations between 1939 and 1941?",
-            "hinge_question": "How did Source D set the blueprint for later borderland deportations between 1939 and 1941?"
+            "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Hinge Question: How did Source E set the blueprint for later borderland deportations between 1939 and 1941?",
+            "hinge_question": "How did Source E set the blueprint for later borderland deportations between 1939 and 1941?"
           },
           "content": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely against escape.”",
           "quote": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely against escape.”",
           "text": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely against escape.”",
-          "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sD.mp3",
-          "studio_voice_label": "NKVD Secret Order Deporting Sovi…"
-        },
-        {
-          "id": "russia_lesson_4_4_source_e",
-          "letter": "E",
-          "title": "Source E: Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s)",
-          "type": "text",
-          "source_category": "Press Letter",
-          "provenance": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
-          "citation": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
-          "context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Class Discussion: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
-          "source_context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Class Discussion: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Source E add nuance to both Source A’s factory opportunity and Source C’s family law?",
-          "model_answer": "Source E reconciles Source A and Source C by proving women really did gain industrial factory work, yet underfunded nurseries and unchanged male attitudes left mothers exhausting themselves under a heavy \"double burden\" heightened by Source C’s abortion ban.",
-          "teacher_notes": {
-            "source_context": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Hinge Question: Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?",
-            "hinge_question": "Why was Stalin’s USSR simultaneously one of the most modern nations for female doctors yet traditional inside homes?"
-          },
-          "content": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
-          "quote": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
-          "text": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sE.mp3",
-          "studio_voice_label": "Working Mother’s Complaint Print…"
+          "studio_voice_label": "NKVD Secret Order Deporting Sovi…"
         }
       ],
       "quiz": [
