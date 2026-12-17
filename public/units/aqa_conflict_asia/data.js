@@ -267,7 +267,7 @@ export default {
       "role": "Commander of Viet Minh & North Vietnamese Forces",
       "lifespan": "1911–2013",
       "entity_type": "person",
-      "image": "/images/aqa_conflict_asia/l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg",
+      "image": "/images/aqa_conflict_asia/ki_vo_nguyen_giap.jpg",
       "achievements": [
         "Engineered the May 1954 siege victory over France at Dien Bien Phu by hauling artillery up jungle ridges.",
         "Built guerrilla resilience, tunnel networks and the Ho Chi Minh Trail supply artery despite massive US bombing.",

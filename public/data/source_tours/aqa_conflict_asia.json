@@ -370,21 +370,21 @@
       "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l01_banner.mp3",
       "credit": "UN Military Observers at the 38th Parallel Prior to June 1950 • Wikimedia Commons / Archival Collection",
-      "durationSec": 29.8,
+      "durationSec": 27.75,
       "beats": [
         {
           "id": "b1",
           "label": "1. Partition at the 38th Parallel",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea."
+          "subtitle": "Step into the opening scene of the Korean War’s origins. As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea."
         },
         {
           "id": "b2",
           "label": "2. Chinese Revolution and Domino Theory",
-          "startSec": 13.1,
+          "startSec": 12.36,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -393,14 +393,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: June 1950 Invasion Across the Line",
-          "startSec": 21.4,
+          "startSec": 20.83,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the division of Korea at the 38th parallel erupt into war in June 1950?"
         }
       ],
-      "audioHash": "b71f17f9c884"
+      "audioHash": "86ab85374299"
     },
     "aqaca_l01_src_a": {
       "mode": "source_tour",
@@ -460,21 +460,21 @@
       "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l02_banner.mp3",
       "credit": "First Lieutenant Baldomero Lopez Leading US Marines Over the Inchon Seawall (15 September 1950) • Wikimedia Commons / U.S. Marine Corps (Public Domain)",
-      "durationSec": 22.1,
+      "durationSec": 26.02,
       "beats": [
         {
           "id": "b1",
           "label": "1. Truman and the Soviet UN Boycott",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. News of the invasion reached President Harry S."
+          "subtitle": "Step into the opening scene of UN intervention in Korea. News of the invasion reached President Harry S. Truman in June 1950."
         },
         {
           "id": "b2",
           "label": "2. MacArthur’s Gamble at Inchon",
-          "startSec": 6.7,
+          "startSec": 10.47,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -483,14 +483,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Pushing North to the Yalu River",
-          "startSec": 14.2,
+          "startSec": 18.89,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?"
         }
       ],
-      "audioHash": "b45187c4e96d"
+      "audioHash": "58fc6f113882"
     },
     "aqaca_l02_src_a": {
       "mode": "source_tour",
@@ -550,21 +550,21 @@
       "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l03_banner.mp3",
       "credit": "US Marines Retreating From the Chosin Reservoir in Sub-Zero Winter (December 1950) • Wikimedia Commons / Archival Repository",
-      "durationSec": 33.8,
+      "durationSec": 29.22,
       "beats": [
         {
           "id": "b1",
           "label": "1. Why Mao Sent China Into Korea",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. As UN forces neared the Yalu River in October 1950, Mao Zedong feared US bases would threaten Manchuria, China’s key industrial belt."
+          "subtitle": "Step into the opening scene of China’s entry into the Korean War. As UN forces neared the Yalu River in October 1950, Mao Zedong feared US bases would threaten Manchuria, China’s key industrial belt."
         },
         {
           "id": "b2",
           "label": "2. Limited War Versus Total Escalation",
-          "startSec": 15.7,
+          "startSec": 14.66,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -573,14 +573,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Truman Sacks MacArthur in April 1951",
-          "startSec": 26,
+          "startSec": 23.48,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?"
         }
       ],
-      "audioHash": "6750df209fbf"
+      "audioHash": "f3ef460a62ba"
     },
     "aqaca_l03_src_b": {
       "mode": "source_tour",
@@ -640,21 +640,21 @@
       "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
       "audio": "/audio/source_tours/aqaca_l04_banner.mp3",
       "credit": "US M4A3E8 Sherman Tank Firing Near Napalm Ridge During the Korean Stalemate (11 May 1952) • U.S. Army Signal Corps 111-SC-398704 / Wikimedia Commons (Public Domain)",
-      "durationSec": 22.7,
+      "durationSec": 24.31,
       "beats": [
         {
           "id": "b1",
           "label": "1. Grinding Stalemate and Air Devastation",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. From July 1951, neither army could break through without huge losses."
+          "subtitle": "Step into the opening scene of trench stalemate and peace talks in Korea. From July 1951, neither army could break through without huge losses."
         },
         {
           "id": "b2",
           "label": "2. Eisenhower and the Death of Stalin",
-          "startSec": 8.8,
+          "startSec": 11.46,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -663,14 +663,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Human Cost and Cold War Impact",
-          "startSec": 13.2,
+          "startSec": 17.11,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?"
         }
       ],
-      "audioHash": "f6e8e472ea64"
+      "audioHash": "babe37ef6658"
     },
     "aqaca_l04_src_a": {
       "mode": "source_tour",
@@ -730,21 +730,21 @@
       "image": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
       "audio": "/audio/source_tours/aqaca_l05_banner.mp3",
       "credit": "International delegations at the Palais des Nations during the final Indochina plenary session of the Geneva Conference (21 July 1954) • Wikimedia Commons / Palais des Nations Historical Archive",
-      "durationSec": 22.8,
+      "durationSec": 23.15,
       "beats": [
         {
           "id": "b1",
           "label": "1. French Defeat at Dien Bien Phu",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. Since 1946, leader Ho Chi Minh had fought to end harsh French colonial rule in Vietnam."
+          "subtitle": "Step into the opening scene of Dien Bien Phu and the Geneva Accords. Since 1946, leader Ho Chi Minh had fought to end harsh French colonial rule in Vietnam."
         },
         {
           "id": "b2",
           "label": "2. Domino Theory and Cancelled Elections",
-          "startSec": 11.3,
+          "startSec": 11.97,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -753,14 +753,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Birth of the Vietcong in 1960",
-          "startSec": 14.2,
+          "startSec": 16.37,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?"
         }
       ],
-      "audioHash": "b5dffbbf6501"
+      "audioHash": "020da9a6d4f2"
     },
     "aqaca_l05_src_a": {
       "mode": "source_tour",
@@ -820,21 +820,21 @@
       "image": "/images/aqa_conflict_asia/l06_banner_uss_maddox_1964.jpg",
       "audio": "/audio/source_tours/aqaca_l06_banner.mp3",
       "credit": "Destroyer USS Maddox (DD-731) Underway in the Gulf of Tonkin • Naval History and Heritage Command / National Archives Still Picture Branch",
-      "durationSec": 19.9,
+      "durationSec": 25.3,
       "beats": [
         {
           "id": "b1",
           "label": "1. Kennedy’s Advisers and Strategic Hamlets",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. Young Cold War president John F."
+          "subtitle": "Step into the opening scene of Kennedy and the Gulf of Tonkin escalation. Young Cold War president John F. Kennedy feared looking weak after clashes over Berlin and Cuba."
         },
         {
           "id": "b2",
           "label": "2. The August 1964 Gulf of Tonkin Incident",
-          "startSec": 6.9,
+          "startSec": 12.45,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -843,14 +843,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Rolling Thunder and Da Nang Marines",
-          "startSec": 11.2,
+          "startSec": 17.55,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?"
         }
       ],
-      "audioHash": "8abd896d96ea"
+      "audioHash": "968ab5ee3979"
     },
     "aqaca_l06_src_a": {
       "mode": "source_tour",
@@ -910,21 +910,21 @@
       "image": "/images/aqa_conflict_asia/l07_banner_search_and_destroy_1966.jpg",
       "audio": "/audio/source_tours/aqaca_l07_banner.mp3",
       "credit": "Sergeant Richard McConchie of the 28th Infantry, 1st Infantry Division watching flames burn a suspected Vietcong village structure and rice cache near Bien Hoa during Operation Crimp (14 January 1966) • National Archives and Records Administration (NARA), Record Group 111",
-      "durationSec": 24.6,
+      "durationSec": 24.38,
       "beats": [
         {
           "id": "b1",
           "label": "1. Vietcong Guerrilla Warfare and Tunnels",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war ."
+          "subtitle": "Step into the opening scene of guerrilla warfare in Vietnam. Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war."
         },
         {
           "id": "b2",
           "label": "2. Search and Destroy and Zippo Raids",
-          "startSec": 10.6,
+          "startSec": 9.59,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -933,14 +933,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Dr Đặng Thùy Trâm and Lived Endurance",
-          "startSec": 17.5,
+          "startSec": 15.48,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?"
         }
       ],
-      "audioHash": "ade52eb53bb1"
+      "audioHash": "515066c1d921"
     },
     "aqaca_l07_src_a": {
       "mode": "source_tour",
@@ -1000,21 +1000,21 @@
       "image": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
       "audio": "/audio/source_tours/aqaca_l08_banner.mp3",
       "credit": "US Marines Advancing Through Ruined Hue During the Tet Offensive (February 1968) • Wikimedia Commons / Archival Repository",
-      "durationSec": 31.1,
+      "durationSec": 30.28,
       "beats": [
         {
           "id": "b1",
           "label": "1. Surprise Attacks Across South Vietnam",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. US hopes vanished before dawn on 31 January 1968 ."
+          "subtitle": "Step into the opening scene of the 1968 Tet Offensive. US hopes vanished before dawn on 31 January 1968."
         },
         {
           "id": "b2",
           "label": "2. Walter Cronkite and Johnson Steps Down",
-          "startSec": 9.8,
+          "startSec": 11.27,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -1023,14 +1023,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Hugh Thompson’s Rescue and 1969 Exposure",
-          "startSec": 21.8,
+          "startSec": 23.04,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?"
         }
       ],
-      "audioHash": "cd6180fbc78d"
+      "audioHash": "289dd1e9dec5"
     },
     "aqaca_l08_src_c": {
       "mode": "source_tour",
@@ -1090,21 +1090,21 @@
       "image": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
       "audio": "/audio/source_tours/aqaca_l09_banner.mp3",
       "credit": "Column of South Vietnamese Army (ARVN) M113 armored cavalry vehicles advancing along a dirt road into Cambodia during the Spring 1970 Cambodian Campaign • Department of Defense / National Archives and Records Administration (NARA)",
-      "durationSec": 26.1,
+      "durationSec": 24.39,
       "beats": [
         {
           "id": "b1",
           "label": "1. Nixon, Kissinger and Peace With Honour",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam."
+          "subtitle": "Step into the opening scene of Nixon and Vietnamisation. In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam."
         },
         {
           "id": "b2",
           "label": "2. Secret Bombing of Cambodia",
-          "startSec": 10.7,
+          "startSec": 11.42,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -1113,14 +1113,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Madman Theory, China, USSR and Linebacker",
-          "startSec": 17.8,
+          "startSec": 17.35,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?"
         }
       ],
-      "audioHash": "4014c42da48c"
+      "audioHash": "260ee61482a3"
     },
     "aqaca_l09_src_b": {
       "mode": "source_tour",
@@ -1180,21 +1180,21 @@
       "image": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
       "audio": "/audio/source_tours/aqaca_l10_banner.mp3",
       "credit": "Demonstrator Offering a Flower to Military Police at the March on the Pentagon • U.S. National Archives and Records Administration (NARA)",
-      "durationSec": 29.5,
+      "durationSec": 30.62,
       "beats": [
         {
           "id": "b1",
           "label": "1. Television and the Fulbright Hearings",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops."
+          "subtitle": "Step into the opening scene of US media coverage and the anti-war movement. Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops."
         },
         {
           "id": "b2",
           "label": "2. Kent State University Shootings (May 1970)",
-          "startSec": 14.2,
+          "startSec": 14.94,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -1203,14 +1203,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: The Silent Majority Divide",
-          "startSec": 22.3,
+          "startSec": 24.0,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "How deeply did media coverage and anti-war protests weaken the US war effort?"
         }
       ],
-      "audioHash": "747135c261bc"
+      "audioHash": "8fea1f4f3171"
     },
     "aqaca_l10_src_a": {
       "mode": "source_tour",
@@ -1270,21 +1270,21 @@
       "image": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
       "audio": "/audio/source_tours/aqaca_l11_banner.mp3",
       "credit": "South Vietnamese Evacuees Disembarking Helicopter Aboard USS Midway During Operation Frequent Wind • National Archives and Records Administration (NARA) / US Naval History and Heritage Command",
-      "durationSec": 31.6,
+      "durationSec": 29.18,
       "beats": [
         {
           "id": "b1",
           "label": "1. Four-Party Peace Signing in Paris",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. After Linebacker II bombing, Henry Kissinger, Hanoi’s Le Duc Tho , and southern diplomat Nguyễn Thị Bình wrapped up the Paris Peace Accords on 27 January 1973 ."
+          "subtitle": "Step into the opening scene of the Paris Peace Accords and the Fall of Saigon. After Linebacker II bombing, Henry Kissinger, Hanoi’s Le Duc Tho, and southern diplomat Nguyễn Thị Bình wrapped up the Paris Peace Accords on 27 January 1973."
         },
         {
           "id": "b2",
           "label": "2. Watergate and Congress Cuts the Purse",
-          "startSec": 17.2,
+          "startSec": 16.1,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -1293,14 +1293,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Operation Frequent Wind and Fall of Saigon",
-          "startSec": 24.5,
+          "startSec": 22.2,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?"
         }
       ],
-      "audioHash": "127ea836b4b1"
+      "audioHash": "3df01cbabccf"
     },
     "aqaca_l11_src_a": {
       "mode": "source_tour",
@@ -1360,21 +1360,21 @@
       "image": "/images/aqa_conflict_asia/l12_banner_vietnam_veterans_memorial.jpg",
       "audio": "/audio/source_tours/aqaca_l12_banner.mp3",
       "credit": "The Vietnam Veterans Memorial Wall in Washington, D.C. • Wikimedia Commons / Archival Repository",
-      "durationSec": 38.3,
+      "durationSec": 35.57,
       "beats": [
         {
           "id": "b1",
           "label": "1. Vietcong Willpower and Communist Backing",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Step into the opening scene of undefined. For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep nationalist commitment ."
+          "subtitle": "Step into the opening scene of why the USA failed in Vietnam. For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep nationalist commitment."
         },
         {
           "id": "b2",
           "label": "2. Media Opposition, Protests and Economic Strain",
-          "startSec": 20.8,
+          "startSec": 17.16,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
@@ -1383,14 +1383,14 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: Human Legacy and the Vietnam Syndrome",
-          "startSec": 29.2,
+          "startSec": 26.72,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?"
         }
       ],
-      "audioHash": "08c0418c6d15"
+      "audioHash": "deddb98c774b"
     },
     "aqaca_l12_src_a": {
       "mode": "source_tour",
