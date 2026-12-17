@@ -2424,9 +2424,10 @@
       for (var i = 0; i < wraps.length; i++) {
         var wrap = wraps[i];
         var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
         for (var s = 1.12; s >= 0.72; s -= 0.015) {
           wrap.style.setProperty('--p1-s', s.toFixed(3));
-          if (wrap.getBoundingClientRect().height <= 995) {
+          if (wrap.getBoundingClientRect().height <= maxH) {
             chosen = s;
             break;
           }

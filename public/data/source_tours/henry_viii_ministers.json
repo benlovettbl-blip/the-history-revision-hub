@@ -405,7 +405,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l1_source_a"
+        "h8m_l1_source_c"
       ],
       "matchImageSubstrings": [
         "l01_src_a_coronation_henry_catherine_1509.jpg"
@@ -500,7 +500,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l2_source_a"
+        "h8m_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_src_a_wolsey_arms_terracotta.jpg"
@@ -595,7 +595,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l3_source_b"
+        "h8m_l3_source_d"
       ],
       "matchImageSubstrings": [
         "l03_src_b_battle_of_pavia_1525.jpg"
@@ -785,7 +785,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l5_source_c"
+        "h8m_l5_source_b"
       ],
       "matchImageSubstrings": [
         "l05_src_c_charles_brandon_suffolk.jpg"
@@ -975,7 +975,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l7_source_b"
+        "h8m_l7_source_c"
       ],
       "matchImageSubstrings": [
         "l07_src_b_tudor_silver_groat_henry_viii.jpg"
@@ -1070,7 +1070,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l8_source_a"
+        "h8m_l8_source_e"
       ],
       "matchImageSubstrings": [
         "l08_src_a_tower_hill_execution_engraving.jpg"
@@ -1165,7 +1165,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l9_source_a"
+        "h8m_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_src_a_pope_leo_x_raphael.jpg"
@@ -1260,7 +1260,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l10_source_b"
+        "h8m_l10_source_c"
       ],
       "matchImageSubstrings": [
         "ki_margaret_roper_holbein.jpg"
@@ -1450,7 +1450,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l12_source_a"
+        "h8m_l12_source_c"
       ],
       "matchImageSubstrings": [
         "h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg"
@@ -1552,7 +1552,7 @@
       "eyebrow": "WOLSEY’S REFORMS CLUE • TAXATION & JUSTICE, 1515–25",
       "image": "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg",
       "audio": "/audio/source_tours/h8_l2_cameo.mp3",
-      "credit": "Medieval Wooden Exchequer Tally Sticks (The National Archives) • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Medieval Split Wooden Exchequer Tally Sticks (Winchester City Council Museums) • Wikimedia Commons (CC BY-SA 2.0)",
       "durationSec": 42.9,
       "beats": [
         {
@@ -1769,30 +1769,30 @@
     "h8_l7_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Emblem Clue (0:48)",
+      "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
         "henry_viii_ministers_lesson_7_cameo"
       ],
-      "title": "Gilded Tudor Ceiling Badge of Queen Anne Boleyn’s Crowned White Falcon",
+      "title": "Wenceslaus Hollar Portrait Engraving Traditionally Titled as Anne Boleyn",
       "eyebrow": "COURT FACTION CLUE • FALL OF ANNE BOLEYN, MAY 1536",
       "image": "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
       "audio": "/audio/source_tours/h8_l7_cameo.mp3",
-      "credit": "Crowned White Falcon Badge of Anne Boleyn, Hampton Court Palace • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 47.9,
+      "credit": "Wenceslaus Hollar Monochrome Circular Etching after Hans Holbein (traditionally titled Anne Boleyn) • Wikimedia Commons (Public Domain)",
+      "durationSec": 46.0,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crowned Falcon and Sceptre",
-          "startSec": 0,
-          "scale": 2.05,
-          "originX": 50,
-          "originY": 44,
-          "subtitle": "Carved and gilded high in Hampton Court’s Great Hall, Anne Boleyn’s personal heraldic white falcon wears a royal crown and grips a golden sceptre above blossoming Tudor roses."
+          "label": "1. Tudor Gabled Hood Portrait",
+          "startSec": 0.0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "Etched in monochrome ink by seventeenth-century printmaker Wenceslaus Hollar, this circular Tudor court portrait—traditionally titled as Queen Anne Boleyn—shows a pearl-rimmed gabled hood and pearl necklace."
         },
         {
           "id": "b2",
           "label": "2. Waiting for a Prince",
-          "startSec": 15,
+          "startSec": 13.5,
           "scale": 2,
           "originX": 50,
           "originY": 72,
@@ -1801,7 +1801,7 @@
         {
           "id": "b3",
           "label": "3. Quarrel With Cromwell",
-          "startSec": 29,
+          "startSec": 27.2,
           "scale": 1.85,
           "originX": 50,
           "originY": 26,
@@ -1809,7 +1809,7 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "71fc830983bd"
+      "audioHash": "23ad5112ef83"
     },
     "h8_l8_cameo": {
       "mode": "cameo_intro",
@@ -1994,39 +1994,39 @@
     "h8_l12_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Banner Clue (0:43)",
+      "ctaLabel": "Badge Clue (0:41)",
       "matchSourceIds": [
         "henry_viii_ministers_lesson_12_cameo"
       ],
-      "title": "Embroidered Banner of the Five Wounds of Christ (Pilgrimage of Grace, 1536)",
+      "title": "Copper-Alloy Five Wounds of Christ Devotional Badge (PAS Record)",
       "eyebrow": "NORTHERN REBELLION CLUE • OCTOBER–DECEMBER 1536",
       "image": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
       "audio": "/audio/source_tours/h8_l12_cameo.mp3",
-      "credit": "Embroidered Banner of the Five Wounds of Christ (16th Century) • Wikimedia Commons (Public Domain)",
-      "durationSec": 43.5,
+      "credit": "Copper-Alloy Heart-Shaped Devotional Badge of the Five Wounds of Christ • Portable Antiquities Scheme / Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 40.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Chalice, Host, and Bleeding Heart",
-          "startSec": 0,
+          "label": "1. Heart-Shaped Bronze Relief",
+          "startSec": 0.0,
           "scale": 2.05,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Stitched onto crimson silk at the centre gleams a golden chalice and consecrated communion wafer above Christ’s pierced heart, proclaiming loyalty to traditional Catholic worship."
+          "originX": 27,
+          "originY": 54,
+          "subtitle": "Cast in copper alloy with a scalloped border and green patina, this heart-shaped devotional badge displays five stamped circular roundels—emblems of Christ’s Five Wounds worn by traditional Catholic worshippers."
         },
         {
           "id": "b2",
-          "label": "2. Pierced Hands and Feet",
-          "startSec": 12.6,
-          "scale": 2.05,
-          "originX": 26,
-          "originY": 26,
-          "subtitle": "In the four corners bleed the wounds of the Crucifixion above a crown of thorns—worn on the sleeves of forty thousand northern marchers led by one-eyed Yorkshire lawyer Robert Aske."
+          "label": "2. Badge of Northern Loyalty",
+          "startSec": 12.9,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 52,
+          "subtitle": "Shown beside its narrow edge and reverse face against an archaeological scale bar, Five Wounds emblems—echoed on the rebels’ banner—marked forty thousand northern marchers led by one-eyed Yorkshire lawyer Robert Aske."
         },
         {
           "id": "b3",
           "label": "3. Peaceful Oath, Fatal Trust",
-          "startSec": 27.7,
+          "startSec": 26.1,
           "scale": 1.85,
           "originX": 50,
           "originY": 74,
@@ -2034,7 +2034,7 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "fccffa110f50"
+      "audioHash": "567fafa1b745"
     }
   }
 }

@@ -48,7 +48,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l1_source_a"
+        "h8m_l1_source_c"
       ],
       "matchImageSubstrings": [
         "l01_src_a_coronation_henry_catherine_1509.jpg"
@@ -132,7 +132,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l2_source_a"
+        "h8m_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_src_a_wolsey_arms_terracotta.jpg"
@@ -216,7 +216,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l3_source_b"
+        "h8m_l3_source_d"
       ],
       "matchImageSubstrings": [
         "l03_src_b_battle_of_pavia_1525.jpg"
@@ -384,7 +384,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l5_source_c"
+        "h8m_l5_source_b"
       ],
       "matchImageSubstrings": [
         "l05_src_c_charles_brandon_suffolk.jpg"
@@ -552,7 +552,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l7_source_b"
+        "h8m_l7_source_c"
       ],
       "matchImageSubstrings": [
         "l07_src_b_tudor_silver_groat_henry_viii.jpg"
@@ -636,7 +636,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l8_source_a"
+        "h8m_l8_source_e"
       ],
       "matchImageSubstrings": [
         "l08_src_a_tower_hill_execution_engraving.jpg"
@@ -720,7 +720,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l9_source_a"
+        "h8m_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_src_a_pope_leo_x_raphael.jpg"
@@ -804,7 +804,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l10_source_b"
+        "h8m_l10_source_c"
       ],
       "matchImageSubstrings": [
         "ki_margaret_roper_holbein.jpg"
@@ -972,7 +972,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "h8m_l12_source_a"
+        "h8m_l12_source_c"
       ],
       "matchImageSubstrings": [
         "h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg"
@@ -1060,7 +1060,7 @@
       "title": "Notched Medieval Wooden Exchequer Tally Sticks",
       "eyebrow": "WOLSEY’S REFORMS CLUE • TAXATION & JUSTICE, 1515–25",
       "image": "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg",
-      "credit": "Medieval Wooden Exchequer Tally Sticks (The National Archives) • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Medieval Split Wooden Exchequer Tally Sticks (Winchester City Council Museums) • Wikimedia Commons (CC BY-SA 2.0)",
       "styleSuffix": "speaking with crisp administrative insight and political realism",
       "beats": [
         {
@@ -1253,23 +1253,23 @@
       "id": "h8_l7_cameo",
       "mode": "cameo_intro",
       "voiceKey": "female_historian",
-      "ctaLabel": "Emblem Clue",
+      "ctaLabel": "Portrait Clue",
       "matchSourceIds": [
         "henry_viii_ministers_lesson_7_cameo"
       ],
-      "title": "Gilded Tudor Ceiling Badge of Queen Anne Boleyn’s Crowned White Falcon",
+      "title": "Wenceslaus Hollar Portrait Engraving Traditionally Titled as Anne Boleyn",
       "eyebrow": "COURT FACTION CLUE • FALL OF ANNE BOLEYN, MAY 1536",
       "image": "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
-      "credit": "Crowned White Falcon Badge of Anne Boleyn, Hampton Court Palace • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Wenceslaus Hollar Monochrome Circular Etching after Hans Holbein (traditionally titled Anne Boleyn) • Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with taut palace-intrigue tension and forensic clarity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crowned Falcon and Sceptre",
-          "originX": 50,
-          "originY": 44,
-          "scale": 2.05,
-          "text": "Carved and gilded high in Hampton Court’s Great Hall, Anne Boleyn’s personal heraldic white falcon wears a royal crown and grips a golden sceptre above blossoming Tudor roses."
+          "label": "1. Tudor Gabled Hood Portrait",
+          "originX": 48,
+          "originY": 40,
+          "scale": 1.95,
+          "text": "Etched in monochrome ink by seventeenth-century printmaker Wenceslaus Hollar, this circular Tudor court portrait—traditionally titled as Queen Anne Boleyn—shows a pearl-rimmed gabled hood and pearl necklace."
         },
         {
           "id": "b2",
@@ -1453,31 +1453,31 @@
       "id": "h8_l12_cameo",
       "mode": "cameo_intro",
       "voiceKey": "male_historian",
-      "ctaLabel": "Banner Clue",
+      "ctaLabel": "Badge Clue",
       "matchSourceIds": [
         "henry_viii_ministers_lesson_12_cameo"
       ],
-      "title": "Embroidered Banner of the Five Wounds of Christ (Pilgrimage of Grace, 1536)",
+      "title": "Copper-Alloy Five Wounds of Christ Devotional Badge (PAS Record)",
       "eyebrow": "NORTHERN REBELLION CLUE • OCTOBER–DECEMBER 1536",
       "image": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
-      "credit": "Embroidered Banner of the Five Wounds of Christ (16th Century) • Wikimedia Commons (Public Domain)",
+      "credit": "Copper-Alloy Heart-Shaped Devotional Badge of the Five Wounds of Christ • Portable Antiquities Scheme / Wikimedia Commons (CC BY 2.0)",
       "styleSuffix": "speaking with marching northern urgency and dramatic suspense",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Chalice, Host, and Bleeding Heart",
-          "originX": 50,
-          "originY": 48,
+          "label": "1. Heart-Shaped Bronze Relief",
+          "originX": 27,
+          "originY": 54,
           "scale": 2.05,
-          "text": "Stitched onto crimson silk at the centre gleams a golden chalice and consecrated communion wafer above Christ’s pierced heart, proclaiming loyalty to traditional Catholic worship."
+          "text": "Cast in copper alloy with a scalloped border and green patina, this heart-shaped devotional badge displays five stamped circular roundels—emblems of Christ’s Five Wounds worn by traditional Catholic worshippers."
         },
         {
           "id": "b2",
-          "label": "2. Pierced Hands and Feet",
-          "originX": 26,
-          "originY": 26,
-          "scale": 2.05,
-          "text": "In the four corners bleed the wounds of the Crucifixion above a crown of thorns—worn on the sleeves of forty thousand northern marchers led by one-eyed Yorkshire lawyer Robert Aske."
+          "label": "2. Badge of Northern Loyalty",
+          "originX": 78,
+          "originY": 52,
+          "scale": 1.95,
+          "text": "Shown beside its narrow edge and reverse face against an archaeological scale bar, Five Wounds emblems—echoed on the rebels’ banner—marked forty thousand northern marchers led by one-eyed Yorkshire lawyer Robert Aske."
         },
         {
           "id": "b3",

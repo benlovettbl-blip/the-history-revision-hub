@@ -60995,6 +60995,34 @@
           "asset_path": "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg"
         },
         {
+          "lesson_num": 2,
+          "lesson_title": "KT 1.2: Wolsey’s Rise & Domestic Policies, 1515–25",
+          "source_id": "Artefact 2.1",
+          "artifact_title": "Medieval Split Wooden Exchequer Tally Sticks with Carved Amount Notches and Inked Inscriptions",
+          "date": "Medieval",
+          "creator": "Winchester City Council Museums",
+          "repository": "Winchester City Council Museums / Wikimedia Commons",
+          "accession_id": "Commons: Medieval_tally_sticks.jpg",
+          "rights_status": "CC BY-SA 2.0 (Creative Commons Attribution-ShareAlike 2.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Medieval_tally_sticks.jpg",
+          "asset_path": "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "KT 2.3: Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
+          "source_id": "Artefact 7.1",
+          "artifact_title": "Monochrome Circular Portrait Etching after Hans Holbein Traditionally Titled as Queen Anne Boleyn",
+          "date": "17th century",
+          "creator": "Wenceslaus Hollar (1607–1677)",
+          "repository": "Wikimedia Commons / Public Domain Print Collection",
+          "accession_id": "Wenceslas Hollar - Anne Boleyn cropped.jpg",
+          "rights_status": "Public Domain (17th-Century Print — Term Expired)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Anne_Boleyn_cropped.jpg",
+          "asset_path": "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg"
+        },
+        {
           "lesson_num": 4,
           "lesson_title": "KT 1.4: Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
           "source_id": "Artefact 4.1",
@@ -84051,7 +84079,7 @@
           "lesson_num": 2,
           "lesson_title": "KT 1.2: Kingship, Richard I & King John’s Succession, 1189–1203",
           "source_id": "Banner 2",
-          "artifact_title": "Massive Norman Stone Arches of the Transept inside Winchester Cathedral",
+          "artifact_title": "Exterior View of Winchester Cathedral’s Norman Stone Transept and Crossing Tower",
           "date": "c. 1079–1093 (Geograph 1557096)",
           "creator": "Graham Horn / Geograph Britain and Ireland",
           "repository": "Winchester Cathedral / Geograph / Wikimedia Commons",

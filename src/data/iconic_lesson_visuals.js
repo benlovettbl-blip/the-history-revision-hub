@@ -2628,7 +2628,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_2: {
       cardImage: "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
       heroCameo: "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg",
-      cameoAlt: "Notched medieval wooden Exchequer tally sticks inscribed in Latin ink to record royal taxes and household debts (The National Archives)",
+      cameoAlt: "Notched medieval split wooden Exchequer tally sticks inscribed in Latin ink to record fixed taxes and debts (Winchester City Council Museums)",
     },
     lesson_3: {
       cardImage: "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
@@ -2654,7 +2654,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_7: {
       cardImage: "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
       heroCameo: "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
-      cameoAlt: "Carved and gilded Tudor ceiling boss at Hampton Court Palace displaying Queen Anne Boleyn’s crowned white falcon perched on roses",
+      cameoAlt: "Wenceslaus Hollar’s monochrome circular portrait etching after Hans Holbein, traditionally titled as Queen Anne Boleyn in a pearl-trimmed gabled hood",
     },
     lesson_8: {
       cardImage: "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
@@ -2680,7 +2680,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_12: {
       cardImage: "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
       heroCameo: "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
-      cameoAlt: "Embroidered crimson silk banner of the Five Wounds of Christ carried by northern rebels during the 1536 Pilgrimage of Grace",
+      cameoAlt: "Corroded copper-alloy heart-shaped devotional badge of the Five Wounds of Christ stamped with circular wound roundels (Portable Antiquities Scheme)",
     },
   },
   // =========================================================================
