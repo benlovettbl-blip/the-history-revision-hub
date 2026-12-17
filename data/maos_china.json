@@ -406,7 +406,8 @@
           "image_alt": "People’s Liberation Army troops advancing alongside a captured armoured vehicle during the 1948–49 Huaihai Campaign",
           "caption": "PLA forces pressing forward during the decisive Huaihai Campaign of 1948–49 (Public Domain).",
           "prose_hash": "4dae0fd48c",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> By 1948, crucial <strong>military factors</strong> swung the Civil War decisively toward the Communists. Renamed the <strong>People’s Liberation Army</strong> (<strong>PLA</strong>), guerrilla units merged into conventional field armies using captured Japanese and American artillery. In Manchuria, commander <strong>Lin Biao</strong> cut railway supply routes and destroyed 470,000 Nationalist troops by November 1948.</p><p><span class=\"para-ref\">[3.2]</span> Weeks later, the massive <strong>Huaihai Campaign</strong> (November 1948–January 1949) settled China’s fate. Supported by five million peasant cart-pushers hauling food and shells, PLA encirclements crushed over half a million Guomindang soldiers. Starving Nationalist conscripts, often forced to fight at gunpoint, deserted or surrendered in whole regiments.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> By 1948, crucial <strong>military factors</strong> swung the Civil War decisively toward the Communists. Renamed the <strong>People’s Liberation Army</strong> (<strong>PLA</strong>), guerrilla units merged into conventional field armies using captured Japanese and American artillery. In Manchuria, commander <strong>Lin Biao</strong> cut railway supply routes and destroyed 470,000 Nationalist troops by November 1948.</p><p><span class=\"para-ref\">[3.2]</span> Weeks later, the massive <strong>Huaihai Campaign</strong> (November 1948–January 1949) settled China’s fate. Supported by five million peasant cart-pushers hauling food and shells, PLA encirclements crushed over half a million Guomindang soldiers. Starving Nationalist conscripts, often forced to fight at gunpoint, deserted or surrendered in whole regiments.</p>",
+          "pair_bridge": "PLA political warfare vs starving conscript despair"
         },
         {
           "id": 4,
@@ -607,7 +608,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_1_sA.mp3",
-          "studio_voice_label": "US State Department White Paper…"
+          "studio_voice_label": "US State Department White Paper…",
+          "target_stage": 1,
+          "evidential_move": "Weighs US Aid Against Nationalist Collapse",
+          "story_bridge": "Read Washington's August 1949 assessment alongside the opening balance of forces to see why American supplies could not rescue Nationalist morale."
         },
         {
           "id": "mc_l1_source_b",
@@ -625,7 +629,10 @@
           "image": "/images/maos_china/l01_s3_kmt_war_crime_order_1948.jpg",
           "src": "/images/maos_china/l01_s3_kmt_war_crime_order_1948.jpg",
           "image_alt": "Printed 1 November 1948 PLA General Headquarters order signed by Zhu De and Peng Dehuai on punishing war criminals",
-          "caption": "PLA General Headquarters printed order on punishing war criminals, 1 November 1948 (CC BY-SA 4.0)."
+          "caption": "PLA General Headquarters printed order on punishing war criminals, 1 November 1948 (CC BY-SA 4.0).",
+          "target_stage": 3,
+          "evidential_move": "Targets Enemy Ranks With Conditional Leniency",
+          "story_bridge": "Examine this November 1948 headquarters order alongside PLA battlefield encirclements to see how promises of leniency encouraged Nationalist troops to defect."
         },
         {
           "id": "mc_l1_source_c",
@@ -644,7 +651,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_1_sC.mp3",
-          "studio_voice_label": "Account of a Conscripted Peasant…"
+          "studio_voice_label": "Account of a Conscripted Peasant…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Conscript Starvation Inside Nationalist Ranks",
+          "story_bridge": "Compare this Shandong rifleman's bitter winter account with PLA offers of soup and land to understand why half a million Nationalist soldiers surrendered."
         },
         {
           "id": "mc_l1_source_d",
@@ -663,7 +673,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_1_sD.mp3",
-          "studio_voice_label": "Diary of Shanghai Resident & Sho…"
+          "studio_voice_label": "Diary of Shanghai Resident & Sho…",
+          "target_stage": 4,
+          "evidential_move": "Records Hyperinflation Ruining Urban Support",
+          "story_bridge": "Follow Wu Meiling's November 1948 diary through Shanghai's flour queues and student beatings to trace why city workers turned against Chiang Kai-shek."
         },
         {
           "id": "mc_l1_source_e",
@@ -681,7 +694,10 @@
           "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
           "src": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
           "image_alt": "Columns of People’s Liberation Army troops marching past crowded shopfronts on Nanjing Road, Shanghai, May 1949",
-          "caption": "PLA columns marching calmly along Shanghai’s Nanjing Road in May 1949 (Public Domain)."
+          "caption": "PLA columns marching calmly along Shanghai’s Nanjing Road in May 1949 (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Projects PLA Restraint Upon Entering Cities",
+          "story_bridge": "Study this May 1949 photograph of disciplined columns along Nanjing Road to see how the victorious PLA sought to reassure anxious Shanghai residents."
         }
       ],
       "do_now": {
@@ -1792,7 +1808,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_2_sA.mp3",
-          "studio_voice_label": "Mao Zedong’s Speech \"On the Peop…"
+          "studio_voice_label": "Mao Zedong’s Speech \"On the Peop…",
+          "target_stage": 1,
+          "evidential_move": "Defines Dictatorship Over Perceived Class Enemies",
+          "story_bridge": "Read Mao's June 1949 directive to see how his ideology promised freedoms to loyal citizens while denying legal protection to labelled enemies."
         },
         {
           "id": "mc_l2_source_b",
@@ -1810,7 +1829,10 @@
           "image": "/images/maos_china/l02_s3_tiananmen_parade_1949.jpg",
           "src": "/images/maos_china/l02_s3_tiananmen_parade_1949.jpg",
           "image_alt": "Stone relief showing Zhu De inspecting marching PLA columns at Tiananmen on 1 October 1949",
-          "caption": "Commemorative stone relief depicting the 1 October 1949 Tiananmen military parade (CC BY-SA 4.0)."
+          "caption": "Commemorative stone relief depicting the 1 October 1949 Tiananmen military parade (CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Celebrates Military Might Behind Mao's Rule",
+          "story_bridge": "Inspect this carved state monument of the 1949 Tiananmen parade to recognise how army loyalty and military triumph anchored Mao's unchallenged prestige."
         },
         {
           "id": "mc_l2_source_c",
@@ -1828,7 +1850,10 @@
           "image": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
           "src": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
           "image_alt": "Group of twenty-eight women delegates, including Soong Ching-ling at front centre, beneath a 1954 Constitution drafting banner",
-          "caption": "Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain)."
+          "caption": "Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Projects Broad Representation Under CCP Control",
+          "story_bridge": "Examine this staged 1954 drafting committee portrait of Soong Ching-ling and fellow delegates alongside the façade of multi-party consultation in government."
         },
         {
           "id": "mc_l2_source_d",
@@ -1847,7 +1872,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_2_sD.mp3",
-          "studio_voice_label": "Recollection of an Alleyway Resi…"
+          "studio_voice_label": "Recollection of an Alleyway Resi…",
+          "target_stage": 4,
+          "evidential_move": "Traces Neighbourhood Surveillance Over Daily Survival",
+          "story_bridge": "Read a Beijing resident's 1953 account to understand how work-unit ration stamps and street-committee snooping pulled everyday families under local CCP watch."
         },
         {
           "id": "mc_l2_source_e",
@@ -1866,7 +1894,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_2_sE.mp3",
-          "studio_voice_label": "From Article 2 of the CCP Consti…"
+          "studio_voice_label": "From Article 2 of the CCP Consti…",
+          "target_stage": 5,
+          "evidential_move": "Mandates Strict Obedience to Central Authority",
+          "story_bridge": "Check Article 2 of the Party Constitution to see the exact disciplinary rule that bound every branch and regional leader to Politburo orders."
         }
       ],
       "quiz": [
@@ -2764,7 +2795,8 @@
           "title": "Use of Terror & Mass Trials",
           "text": "<p><span class=\"para-ref\">[2.1]</span> Between 1951 and 1952, the Campaign to Suppress Counter-Revolutionaries turned fear into public theatre. Stadiums, parks, and town squares staged giant <strong>mass accusation rallies</strong> broadcast over loudspeakers and newspapers. Crowds chanted condemnation before condemned prisoners were paraded and shot immediately before horrified neighbours.</p><p><span class=\"para-ref\">[2.2]</span> Mao himself urged officials to avoid being \"soft-hearted,\" approving execution quotas reaching one in every thousand residents in parts of China. At least 700,000 people were executed and over a million more sent to prison camps—eliminating organised anti-CCP resistance across southern towns and villages.</p>",
           "prose_hash": "88abc67cfb",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Between 1951 and 1952, the Campaign to Suppress Counter-Revolutionaries turned fear into public theatre. Stadiums, parks, and town squares staged giant <strong>mass accusation rallies</strong> broadcast over loudspeakers and newspapers. Crowds chanted condemnation before condemned prisoners were paraded and shot immediately before horrified neighbours.</p><p><span class=\"para-ref\">[2.2]</span> Mao himself urged officials to avoid being \"soft-hearted,\" approving execution quotas reaching one in every thousand residents in parts of China. At least 700,000 people were executed and over a million more sent to prison camps—eliminating organised anti-CCP resistance across southern towns and villages.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Between 1951 and 1952, the Campaign to Suppress Counter-Revolutionaries turned fear into public theatre. Stadiums, parks, and town squares staged giant <strong>mass accusation rallies</strong> broadcast over loudspeakers and newspapers. Crowds chanted condemnation before condemned prisoners were paraded and shot immediately before horrified neighbours.</p><p><span class=\"para-ref\">[2.2]</span> Mao himself urged officials to avoid being \"soft-hearted,\" approving execution quotas reaching one in every thousand residents in parts of China. At least 700,000 people were executed and over a million more sent to prison camps—eliminating organised anti-CCP resistance across southern towns and villages.</p>",
+          "pair_bridge": "Secret killing quotas vs public deterrent photos"
         },
         {
           "id": 3,
@@ -2973,7 +3005,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_3_sA.mp3",
-          "studio_voice_label": "Speech by Mayor Chen Yi Reportin…"
+          "studio_voice_label": "Speech by Mayor Chen Yi Reportin…",
+          "target_stage": 1,
+          "evidential_move": "Frames Mass Campaigns as Voluntary Reform",
+          "story_bridge": "Read Mayor Chen Yi's later 1952 claim of peaceful urban compliance to frame how Beijing masked coercion when tackling lingering opposition across Chinese cities."
         },
         {
           "id": "mc_l3_source_b",
@@ -2992,7 +3027,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_3_sB.mp3",
-          "studio_voice_label": "Mao Zedong’s Telegram on Executi…"
+          "studio_voice_label": "Mao Zedong’s Telegram on Executi…",
+          "target_stage": 2,
+          "evidential_move": "Reveals Central Quotas Driving State Terror",
+          "story_bridge": "Read Mao's confidential 1951 telegram demanding higher killing targets to prove that mass executions were directed from Beijing rather than local excesses."
         },
         {
           "id": "mc_l3_source_c",
@@ -3010,7 +3048,10 @@
           "image": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
           "src": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
           "image_alt": "Archival September 1951 photograph of seven accused foreign and Chinese defendants standing in line inside a Beijing courtyard under an armed PLA sentry",
-          "caption": "China Pictorial (Sept 1951) photograph of seven accused foreign and Chinese plotters lined up under armed PLA guard in a Beijing courtyard (Public Domain)."
+          "caption": "China Pictorial (Sept 1951) photograph of seven accused foreign and Chinese plotters lined up under armed PLA guard in a Beijing courtyard (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Publicises Arrests to Deter Surviving Rivals",
+          "story_bridge": "Inspect this September 1951 magazine photograph alongside Mao's telegram to see how the regime broadcast high-profile arrests to intimidate surviving rivals."
         },
         {
           "id": "mc_l3_source_d",
@@ -3029,7 +3070,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_3_sD.mp3",
-          "studio_voice_label": "Testimony of a Shanghai Textile…"
+          "studio_voice_label": "Testimony of a Shanghai Textile…",
+          "target_stage": 4,
+          "evidential_move": "Captures Workplace Fear During Ledger Audits",
+          "story_bridge": "Follow this Shanghai clerk's spring 1952 account inside Five Antis audits to see how street loud-hailers and ledger checks trapped workers and bosses in mutual fear."
         },
         {
           "id": "mc_l3_source_e",
@@ -3047,7 +3091,10 @@
           "image": "/images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg",
           "src": "/images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg",
           "image_alt": "Two workers in peaked caps inspecting heavy cast-iron machine housings at Shanghai Daxin Machine Works, April 1952",
-          "caption": "Shanghai Daxin Machine Works under state supervision in April 1952 (Public Domain)."
+          "caption": "Shanghai Daxin Machine Works under state supervision in April 1952 (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Showcases Orderly Output Under Party Control",
+          "story_bridge": "View this April 1952 factory inspection photograph to weigh claims of calm state-supervised production against the fines and suicides sweeping private business."
         }
       ],
       "quiz": [
@@ -4159,7 +4206,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_4_sA.mp3",
-          "studio_voice_label": "People’s Daily Editorial Announc…"
+          "studio_voice_label": "People’s Daily Editorial Announc…",
+          "target_stage": 1,
+          "evidential_move": "Claims Invitation Was Abused by Critics",
+          "story_bridge": "Read the June 1957 People's Daily editorial defending the Party's original invitation to judge whether Mao genuinely invited debate or laid a trap."
         },
         {
           "id": "mc_l4_source_b",
@@ -4178,7 +4228,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_4_sB.mp3",
-          "studio_voice_label": "Peking University Student Lin Zh…"
+          "studio_voice_label": "Peking University Student Lin Zh…",
+          "target_stage": 2,
+          "evidential_move": "Shows Idealistic Belief in Open Debate",
+          "story_bridge": "Read student Lin Zhao's May 1957 defiance to understand why young intellectuals trusted Mao's call and filled university walls with bold criticism."
         },
         {
           "id": "mc_l4_source_c",
@@ -4197,7 +4250,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_4_sC.mp3",
-          "studio_voice_label": "Peking University Professor Ge P…"
+          "studio_voice_label": "Peking University Professor Ge P…",
+          "target_stage": 3,
+          "evidential_move": "Challenges Communist Party Monopoly Over China",
+          "story_bridge": "Examine Professor Ge Peiqi's blunt warning that citizens could overthrow arrogant rulers to see why May 1957 criticism crossed Mao's red line."
         },
         {
           "id": "mc_l4_source_d",
@@ -4215,7 +4271,10 @@
           "image": "/images/maos_china/l04_s4_dazibao_wall_criticism.jpg",
           "src": "/images/maos_china/l04_s4_dazibao_wall_criticism.jpg",
           "image_alt": "Busy reading hall filled with Chinese students and researchers inside Shanghai Library in 1953",
-          "caption": "Shanghai Library reading room filled with young scholars in 1953 (Public Domain)."
+          "caption": "Shanghai Library reading room filled with young scholars in 1953 (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Highlights Scarce Specialists Purged in 1957",
+          "story_bridge": "Look at this crowded 1953 Shanghai reading room to appreciate China's tiny pool of trained scientists and scholars just before the 1957 purge struck."
         },
         {
           "id": "mc_l4_source_e",
@@ -4233,7 +4292,10 @@
           "image": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
           "src": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
           "image_alt": "Official December 1978 Chinese bureaucratic rehabilitation notice stamped with a red star seal removing a 1957 Rightist verdict",
-          "caption": "Official December 1978 rehabilitation notice overturning a 1957 Anti-Rightist verdict (CC0)."
+          "caption": "Official December 1978 rehabilitation notice overturning a 1957 Anti-Rightist verdict (CC0).",
+          "target_stage": 5,
+          "evidential_move": "Documents Decades of Lasting Political Stigma",
+          "story_bridge": "Inspect this 1978 rehabilitation slip to trace how a 1957 Rightist label shadowed victims' work and housing dossiers for more than twenty years."
         }
       ],
       "quiz": [
@@ -5594,7 +5656,8 @@
           "image_alt": "Model peasant leader Li Shunda guiding his Shanxi mutual-aid farming team in 1951",
           "caption": "Model peasant Li Shunda leading one of China’s early rural mutual-aid farming teams in 1951 (Public Domain).",
           "prose_hash": "e508b070d1",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Between 1950 and 1952, key features of the <strong>attacks on landlordism</strong> and the <strong>redistribution of land</strong> unfolded through tense village <strong>Speak Bitterness</strong> meetings. Guided by young CCP work teams, villagers classified neighbours as landlords, rich, middle, or poor peasants before denouncing cruel rents, beating landlords, and burning old title deeds publicly.</p><p><span class=\"para-ref\">[2.2]</span> Across China, roughly forty per cent of farmland plus tools, draught animals, and grain stores passed to three hundred million peasants. Yet justice proved bloody: between one and two million landlords were executed or beaten to death, while richer peasants stayed intact temporarily to keep vital harvests flowing while recovery continued.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Between 1950 and 1952, key features of the <strong>attacks on landlordism</strong> and the <strong>redistribution of land</strong> unfolded through tense village <strong>Speak Bitterness</strong> meetings. Guided by young CCP work teams, villagers classified neighbours as landlords, rich, middle, or poor peasants before denouncing cruel rents, beating landlords, and burning old title deeds publicly.</p><p><span class=\"para-ref\">[2.2]</span> Across China, roughly forty per cent of farmland plus tools, draught animals, and grain stores passed to three hundred million peasants. Yet justice proved bloody: between one and two million landlords were executed or beaten to death, while richer peasants stayed intact temporarily to keep vital harvests flowing while recovery continued.</p>",
+          "pair_bridge": "Peasant land gains vs public class violence"
         },
         {
           "id": 3,
@@ -5807,7 +5870,10 @@
           "image": "/images/maos_china/l05_b1_land_reform_trial_nara.jpg",
           "src": "/images/maos_china/l05_b1_land_reform_trial_nara.jpg",
           "image_alt": "Illustrated early 1950s US anti-communist pamphlet sheet depicting rural land reform scenes in China",
-          "caption": "US Information Service anti-communist pamphlet depicting PRC land reform, early 1950s (NARA / Public Domain)."
+          "caption": "US Information Service anti-communist pamphlet depicting PRC land reform, early 1950s (NARA / Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Frames Land Reform Through Cold War Lens",
+          "story_bridge": "Examine this American Cold War leaflet alongside Mao's 1950 law to weigh outside condemnation against the CCP's push to shatter landlord power."
         },
         {
           "id": "mc_l5_source_b",
@@ -5826,7 +5892,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_5_sB.mp3",
-          "studio_voice_label": "Recollection of a Poor Shanxi Pe…"
+          "studio_voice_label": "Recollection of a Poor Shanxi Pe…",
+          "target_stage": 2,
+          "evidential_move": "Shows Poor Tenants Winning Land Deeds",
+          "story_bridge": "Read this Shanxi peasant woman's 1950 memory to see how public Speak Bitterness accusations bound landless families directly to the Communist revolution."
         },
         {
           "id": "mc_l5_source_c",
@@ -5844,7 +5913,10 @@
           "image": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
           "src": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
           "image_alt": "Archival photograph of villagers and cadres behind wooden tables watching an accused landowner kneel beside an armed guard during early 1950s land reform",
-          "caption": "Villagers gathered around an accused landlord during early 1950s land reform (NARA / Public Domain)."
+          "caption": "Villagers gathered around an accused landlord during early 1950s land reform (NARA / Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Depicts Public Village Confrontation and Violence",
+          "story_bridge": "Study this struggle-session photograph beside the Shanxi peasant account to witness how armed cadres turned entire villages into public accusers."
         },
         {
           "id": "mc_l5_source_d",
@@ -5863,7 +5935,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_5_sD.mp3",
-          "studio_voice_label": "From Mao Zedong’s Speech \"On the…"
+          "studio_voice_label": "From Mao Zedong’s Speech \"On the…",
+          "target_stage": 4,
+          "evidential_move": "Pushes Rapid Collectivisation to Fuel Industry",
+          "story_bridge": "Read Mao's July 1955 speech mocking cautious ministers to see why urban industrial demand drove him to force rapid rural collectivisation."
         },
         {
           "id": "mc_l5_source_e",
@@ -5882,7 +5957,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_5_sE.mp3",
-          "studio_voice_label": "Rural Middle Peasant’s Complaint…"
+          "studio_voice_label": "Rural Middle Peasant’s Complaint…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Resentment at Losing Private Deeds",
+          "story_bridge": "Hear this middle peasant's 1956 complaint to understand why surrendering recently won deeds and livestock for state work-points sparked quiet anger."
         }
       ],
       "quiz": [
@@ -6997,7 +7075,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_6_sA.mp3",
-          "studio_voice_label": "Testimony of a Female Shanghai C…"
+          "studio_voice_label": "Testimony of a Female Shanghai C…",
+          "target_stage": 1,
+          "evidential_move": "Balances Urban Wage Gains Against Queues",
+          "story_bridge": "Read this 1956 cotton weaver's account of steadier wages alongside dawn queues to preview the living-standard trade-offs behind China's First Five-Year Plan."
         },
         {
           "id": "mc_l6_source_b",
@@ -7015,7 +7096,10 @@
           "image": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
           "src": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
           "image_alt": "Two Chinese engineers at Anshan Iron and Steel Works inspecting iron ore specimens at a desk, 1952–53",
-          "caption": "Engineers Guan Zixiang and Luo Yaoxing inspecting iron ore at Anshan Steel (Public Domain)."
+          "caption": "Engineers Guan Zixiang and Luo Yaoxing inspecting iron ore at Anshan Steel (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Shows Technical Skill Behind Soviet-Backed Steel",
+          "story_bridge": "Inspect these Anshan engineers testing iron ore to see how Chinese technical expertise paired with Soviet equipment to build giant Manchurian plants."
         },
         {
           "id": "mc_l6_source_c",
@@ -7034,7 +7118,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_6_sC.mp3",
-          "studio_voice_label": "From Premier Zhou Enlai’s Report…"
+          "studio_voice_label": "From Premier Zhou Enlai’s Report…",
+          "target_stage": 3,
+          "evidential_move": "Justifies Heavy Industry Over Consumer Goods",
+          "story_bridge": "Read Premier Zhou Enlai's defence of heavy industrial targets to understand why planners poured eighty-eight per cent of funds into steel, fuel, and defence."
         },
         {
           "id": "mc_l6_source_d",
@@ -7052,7 +7139,10 @@
           "image": "/images/maos_china/l06_s3_lanzhou_refinery_1957.jpg",
           "src": "/images/maos_china/l06_s3_lanzhou_refinery_1957.jpg",
           "image_alt": "Construction site of dark cylindrical oil storage tanks and hoisting derricks at Lanzhou Refinery in western China, 1957",
-          "caption": "Lanzhou Oil Refinery construction site in Gansu province, 1957 (Public Domain)."
+          "caption": "Lanzhou Oil Refinery construction site in Gansu province, 1957 (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Inland Heavy Industrial Expansion",
+          "story_bridge": "Examine this 1957 Lanzhou construction photograph to verify how the First Five-Year Plan pushed vast modern refineries deep into inland provinces."
         },
         {
           "id": "mc_l6_source_e",
@@ -7071,7 +7161,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_6_sE.mp3",
-          "studio_voice_label": "Recollection of a Chinese Engine…"
+          "studio_voice_label": "Recollection of a Chinese Engine…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Rising Debt and Friction With Moscow",
+          "story_bridge": "Read this engineer's memory of costly Russian specialists and food repayments to explain why Soviet dependence left Beijing seeking a faster alternative."
         }
       ],
       "quiz": [
@@ -8183,7 +8276,10 @@
           "image": "/images/maos_china/l07_s1_glf_wall_mural_shanghai.jpg",
           "src": "/images/maos_china/l07_s1_glf_wall_mural_shanghai.jpg",
           "image_alt": "Faded 1958 Great Leap Forward propaganda mural painted on a rural Shanghai farmhouse wall",
-          "caption": "Great Leap Forward propaganda painting preserved on a rural Shanghai house wall (CC BY-SA 3.0)."
+          "caption": "Great Leap Forward propaganda painting preserved on a rural Shanghai house wall (CC BY-SA 3.0).",
+          "target_stage": 1,
+          "evidential_move": "Projects Impossible Abundance to Spur Zeal",
+          "story_bridge": "Study this 1958 rural wall mural of giant pigs to see how utopian Party propaganda pressured villages to chase fantastical output targets."
         },
         {
           "id": "mc_l7_source_b",
@@ -8201,7 +8297,10 @@
           "image": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
           "src": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
           "image_alt": "1958 Chinese propaganda poster showing a boy in a red neckerchief aiming a slingshot and a girl holding dead sparrows above the slogan 'Everybody Come Beat Sparrows'",
-          "caption": "1958 Four Pests campaign poster urging citizens to exterminate sparrows (CC BY-SA 4.0)."
+          "caption": "1958 Four Pests campaign poster urging citizens to exterminate sparrows (CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Mobilises Mass Crowds Behind Flawed Science",
+          "story_bridge": "Examine this 1958 sparrow-hunting poster alongside commune mobilisation to see how mass campaigns spread ecological mistakes that soon wrecked grain harvests."
         },
         {
           "id": "mc_l7_source_c",
@@ -8220,7 +8319,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_7_sC.mp3",
-          "studio_voice_label": "Statement by Liu Shaoqi to the S…"
+          "studio_voice_label": "Statement by Liu Shaoqi to the S…",
+          "target_stage": 3,
+          "evidential_move": "Admits Man-Made Mistakes Caused Economic Collapse",
+          "story_bridge": "Read Head of State Liu Shaoqi's blunt 1962 admission that blind targets broke production to pinpoint the human errors behind Great Leap failures."
         },
         {
           "id": "mc_l7_source_d",
@@ -8239,7 +8341,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_7_sD.mp3",
-          "studio_voice_label": "Peng Dehuai’s Private Letter to…"
+          "studio_voice_label": "Peng Dehuai’s Private Letter to…",
+          "target_stage": 4,
+          "evidential_move": "Warns Mao Privately About Backyard Waste",
+          "story_bridge": "Read Defence Minister Peng Dehuai's respectful Lushan letter to judge why his accurate warning about backyard furnaces triggered Mao's furious purge."
         },
         {
           "id": "mc_l7_source_e",
@@ -8258,7 +8363,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_7_sE.mp3",
-          "studio_voice_label": "Testimony of a Henan Commune Vil…"
+          "studio_voice_label": "Testimony of a Henan Commune Vil…",
+          "target_stage": 5,
+          "evidential_move": "Details Famine Seizures and Armed Cordons",
+          "story_bridge": "Listen to this Xinyang survivor's winter 1959 testimony to trace how false quotas, empty canteens, and militia roadblocks turned hunger into mass starvation."
         }
       ],
       "quiz": [
@@ -9366,7 +9474,10 @@
           "image": "/images/maos_china/l08_s4_hebei_canal_1962.jpg",
           "src": "/images/maos_china/l08_s4_hebei_canal_1962.jpg",
           "image_alt": "Deep stone-carved mountain irrigation canal carrying water to rural farmland, 1962",
-          "caption": "Mountain irrigation canal constructed in northern China, photographed in early 1962 (Public Domain)."
+          "caption": "Mountain irrigation canal constructed in northern China, photographed in early 1962 (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Showcase Projects With Quiet Retreat",
+          "story_bridge": "Inspect this 1962 canal photograph to note how public magazines still praised collective waterworks even as Beijing quietly retreated from Mao's Great Leap."
         },
         {
           "id": "mc_l8_source_b",
@@ -9385,7 +9496,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_8_sB.mp3",
-          "studio_voice_label": "Deng Xiaoping’s Pragmatic Remark…"
+          "studio_voice_label": "Deng Xiaoping’s Pragmatic Remark…",
+          "target_stage": 2,
+          "evidential_move": "Prioritises Practical Harvests Over Pure Ideology",
+          "story_bridge": "Read Deng Xiaoping's famous cat proverb from July 1962 to see why pragmatists restored personal farm incentives regardless of strict Marxist theory."
         },
         {
           "id": "mc_l8_source_c",
@@ -9404,7 +9518,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_8_sC.mp3",
-          "studio_voice_label": "Recollection of an Anhui Village…"
+          "studio_voice_label": "Recollection of an Anhui Village…",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Rapid Recovery From Family Plots",
+          "story_bridge": "Follow this Anhui villager's memory of reopened rural markets and family vegetable plots to see how dismantling canteens revived food supplies within one autumn."
         },
         {
           "id": "mc_l8_source_d",
@@ -9422,7 +9539,10 @@
           "image": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
           "src": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
           "image_alt": "Team of Chinese oil workers operating heavy steel drilling rig machinery at Daqing Oilfield",
-          "caption": "Workers at the Daqing Oilfield—key to China’s industrial recovery and energy self-reliance (Public Domain)."
+          "caption": "Workers at the Daqing Oilfield—key to China’s industrial recovery and energy self-reliance (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Shows Drive Toward Domestic Energy Self-Reliance",
+          "story_bridge": "Study these Daqing drilling teams to understand how China rebuilt key heavy industry and achieved oil self-sufficiency after Soviet advisers withdrew."
         },
         {
           "id": "mc_l8_source_e",
@@ -9441,7 +9561,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_8_sE.mp3",
-          "studio_voice_label": "Mao Zedong’s Warning to the CCP…"
+          "studio_voice_label": "Mao Zedong’s Warning to the CCP…",
+          "target_stage": 5,
+          "evidential_move": "Signals Mao's Anger at Rural Markets",
+          "story_bridge": "Read Mao's September 1962 warning against private enrichment to see why economic recovery alarmed the Chairman and sowed seeds for 1966."
         }
       ],
       "quiz": [
@@ -11015,7 +11138,10 @@
           "image": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
           "src": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
           "image_alt": "1966–67 Chinese woodcut poster showing a giant worker punching small figures representing Liu Shaoqi and Deng Xiaoping",
-          "caption": "Cultural Revolution poster demanding the expulsion of Liu Shaoqi and Deng Xiaoping (Public Domain)."
+          "caption": "Cultural Revolution poster demanding the expulsion of Liu Shaoqi and Deng Xiaoping (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Portrays Leadership Rivals as Expelled Traitors",
+          "story_bridge": "Examine this woodcut poster showing a worker punching Liu Shaoqi and Deng Xiaoping to see how Maoists dramatised the leadership power struggle."
         },
         {
           "id": "mc_l9_source_b",
@@ -11034,7 +11160,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_9_sB.mp3",
-          "studio_voice_label": "Mao Zedong’s Criticism of Elitis…"
+          "studio_voice_label": "Mao Zedong’s Criticism of Elitis…",
+          "target_stage": 2,
+          "evidential_move": "Attacks Exam Cramming as Bourgeois Privilege",
+          "story_bridge": "Read Mao's Politburo attack on exam-heavy schooling to understand why he pushed educational overhaul as central to purifying communist values."
         },
         {
           "id": "mc_l9_source_c",
@@ -11053,7 +11182,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_9_sC.mp3",
-          "studio_voice_label": "Recollection of a Beijing Second…"
+          "studio_voice_label": "Recollection of a Beijing Second…",
+          "target_stage": 3,
+          "evidential_move": "Captures Teenage Enthusiasm for Maoist Rebellion",
+          "story_bridge": "Listen to this schoolgirl's summer 1966 account to see how radical radio broadcasts and suspended exams drew students behind Mao's allies."
         },
         {
           "id": "mc_l9_source_d",
@@ -11071,7 +11203,10 @@
           "image": "/images/maos_china/l09_s3_pk_university_criticism_1966.jpg",
           "src": "/images/maos_china/l09_s3_pk_university_criticism_1966.jpg",
           "image_alt": "Large student crowd gathering beneath big-character posters at Peking University in summer 1966",
-          "caption": "1966 mass criticism of Peking University leadership beneath wall posters (Public Domain)."
+          "caption": "1966 mass criticism of Peking University leadership beneath wall posters (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Reveals Campus Agitation Ousting University Chiefs",
+          "story_bridge": "Inspect this summer 1966 Peking University poster rally to trace how campus wall campaigns escalated the May crackdown into open purges of senior administrators."
         },
         {
           "id": "mc_l9_source_e",
@@ -11090,7 +11225,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_9_sE.mp3",
-          "studio_voice_label": "Mao Zedong’s \"Bombard the Headqu…"
+          "studio_voice_label": "Mao Zedong’s \"Bombard the Headqu…",
+          "target_stage": 5,
+          "evidential_move": "Authorises Youth Attacks on Senior Leaders",
+          "story_bridge": "Read Mao's August 1966 wall poster directly accusing top comrades of white terror to see how he unleashed the final assault on Liu and Deng."
         }
       ],
       "quiz": [
@@ -12199,7 +12337,10 @@
           "image": "/images/maos_china/l10_s3_dazibao_wall_posters_1967.jpg",
           "src": "/images/maos_china/l10_s3_dazibao_wall_posters_1967.jpg",
           "image_alt": "Crowds of Chinese citizens reading walls covered in overlapping handwritten dazibao posters, 1967",
-          "caption": "Street walls covered in big-character posters (dazibao) read by crowds in early 1967 (Public Domain)."
+          "caption": "Street walls covered in big-character posters (dazibao) read by crowds in early 1967 (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Shows Mass Youth Mobilisation Through Posters",
+          "story_bridge": "Study this crowd reading sunlit street posters to trace how wall-poster campaigns drew students and citizens into the Cultural Revolution, while hiding the fear beneath."
         },
         {
           "id": "mc_l10_source_b",
@@ -12218,7 +12359,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_10_sB.mp3",
-          "studio_voice_label": "Red Guard Proclamation on Smashi…"
+          "studio_voice_label": "Red Guard Proclamation on Smashi…",
+          "target_stage": 2,
+          "evidential_move": "Outlaws Traditional Dress, Books, and Customs",
+          "story_bridge": "Read this August 1966 Red Guard proclamation to understand why destroying books, hairstyles, and old shop signs became an immediate campaign."
         },
         {
           "id": "mc_l10_source_c",
@@ -12236,7 +12380,10 @@
           "image": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
           "src": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
           "image_alt": "Jiang Qing, Zhou Enlai, and Kang Sheng standing in an open military jeep holding Little Red Books before stadium crowds of Red Guards, December 1966",
-          "caption": "Jiang Qing, Zhou Enlai, and Kang Sheng meeting Red Guards in Beijing, December 1966 (Public Domain)."
+          "caption": "Jiang Qing, Zhou Enlai, and Kang Sheng meeting Red Guards in Beijing, December 1966 (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Top Radical Backing for Militancy",
+          "story_bridge": "Examine this December 1966 jeep photograph of Jiang Qing cheering student crowds to see how Beijing radicals emboldened Red Guards against Party officials."
         },
         {
           "id": "mc_l10_source_d",
@@ -12255,7 +12402,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_10_sD.mp3",
-          "studio_voice_label": "Account by a Surviving Beijing T…"
+          "studio_voice_label": "Account by a Surviving Beijing T…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Pupil Torture While Police Watched",
+          "story_bridge": "Read this Beijing teacher's harrowing account of ink drenching and beatings to witness the Red Terror unleashed once police stood aside."
         },
         {
           "id": "mc_l10_source_e",
@@ -12274,7 +12424,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_10_sE.mp3",
-          "studio_voice_label": "Confidential Warning From a Form…"
+          "studio_voice_label": "Confidential Warning From a Form…",
+          "target_stage": 5,
+          "evidential_move": "Traces Armed Clashes Between Rival Factions",
+          "story_bridge": "Read this former Red Guard's 1967 warning to understand how looting army rifles turned rival youth factions into deadly rooftop gun battles."
         }
       ],
       "quiz": [
@@ -13393,7 +13546,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_11_sA.mp3",
-          "studio_voice_label": "Recollection of a Former Senior…"
+          "studio_voice_label": "Recollection of a Former Senior…",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Rebel Committees Purging Experienced Staff",
+          "story_bridge": "Read this Wuhan engineer's dismissal into toilet-scrubbing to see how revolutionary committees stripped experienced authority across state institutions as well as ministries."
         },
         {
           "id": "mc_l11_source_b",
@@ -13412,7 +13568,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_11_sB.mp3",
-          "studio_voice_label": "Official CCP Central Committee C…"
+          "studio_voice_label": "Official CCP Central Committee C…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Official Reversal After Lin's Crash",
+          "story_bridge": "Examine this official communiqué branding Mao's designated heir a traitor to understand why Lin Biao's 1971 crash shattered public faith."
         },
         {
           "id": "mc_l11_source_c",
@@ -13431,7 +13590,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_11_sC.mp3",
-          "studio_voice_label": "Diary Extract of a Shanghai Scho…"
+          "studio_voice_label": "Diary Extract of a Shanghai Scho…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Lost Educational Chances Over Class Labels",
+          "story_bridge": "Follow this top chemistry student's exile to a pig farm to see how closed schools and family class labels created a scarred Lost Generation."
         },
         {
           "id": "mc_l11_source_d",
@@ -13449,7 +13611,10 @@
           "image": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
           "src": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
           "image_alt": "1967 Chinese poster showing a giant rebel worker swinging a sledgehammer toward a tiny fleeing figure clutching back-pay slips under the slogan Smash Economism",
-          "caption": "1967 poster \"Smash Economism\" attacking industrial wage bonuses (Public Domain)."
+          "caption": "1967 poster \"Smash Economism\" attacking industrial wage bonuses (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Attacks Wage Bonuses as Capitalist Bribery",
+          "story_bridge": "Inspect this March 1967 Shanghai poster smashing wage-earners to understand why radical attacks on factory bonuses disrupted industrial production."
         },
         {
           "id": "mc_l11_source_e",
@@ -13467,7 +13632,10 @@
           "image": "/images/maos_china/l11_s4_panchen_lama_struggle.jpg",
           "src": "/images/maos_china/l11_s4_panchen_lama_struggle.jpg",
           "image_alt": "Tenth Panchen Lama standing bowed before shouting accusers at a public struggle session",
-          "caption": "Public struggle session (thamzing) against the Panchen Lama after he criticised famine policy (Public Domain)."
+          "caption": "Public struggle session (thamzing) against the Panchen Lama after he criticised famine policy (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Shows Rural Famine Critics Humiliated in Borderlands",
+          "story_bridge": "Look closely at the Panchen Lama's public denunciation after protesting rural famine to recognise how Maoist purges reached frontier regions beyond Chinese cities."
         }
       ],
       "quiz": [
@@ -14368,7 +14536,8 @@
           "image_alt": "Group of urban educated youths arriving in rural countryside villages carrying bedrolls and packs",
           "caption": "Sent-down urban youth marching into rural countryside farms under the Down to the Countryside movement (Public Domain).",
           "prose_hash": "995126e8a2",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai. In December 1968, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as revolutionary education to remove volatile teenagers quietly from urban streets.</p><p><span class=\"para-ref\">[2.2]</span> Over seventeen million urban youths, known as <strong>zhiqing</strong>, boarded trains for distant frontier farms in Heilongjiang, Inner Mongolia, and Yunnan. Stranded in mud huts for years without university access or city <em>hukou</em> permits, disillusioned young people silently doubted Mao’s promises.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai. In December 1968, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as revolutionary education to remove volatile teenagers quietly from urban streets.</p><p><span class=\"para-ref\">[2.2]</span> Over seventeen million urban youths, known as <strong>zhiqing</strong>, boarded trains for distant frontier farms in Heilongjiang, Inner Mongolia, and Yunnan. Stranded in mud huts for years without university access or city <em>hukou</em> permits, disillusioned young people silently doubted Mao’s promises.</p>",
+          "pair_bridge": "State honour certificate vs frozen frontier hardship"
         },
         {
           "id": 3,
@@ -14391,7 +14560,8 @@
           "title": "Gang of Four & Mao’s Death",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Meanwhile, radical propaganda remained locked under the <strong>‘Gang of Four’</strong>—Mao’s wife <strong>Jiang Qing</strong> alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen. Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns.</p><p><span class=\"para-ref\">[4.2]</span> When Zhou Enlai died in January 1976, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more. Five months later, on 9 September 1976, <strong>the death of Mao</strong> left moderate successor <strong>Hua Guofeng</strong> facing the Gang of Four.</p>",
           "prose_hash": "f22a7b443f",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Meanwhile, radical propaganda remained locked under the <strong>‘Gang of Four’</strong>—Mao’s wife <strong>Jiang Qing</strong> alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen. Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns.</p><p><span class=\"para-ref\">[4.2]</span> When Zhou Enlai died in January 1976, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more. Five months later, on 9 September 1976, <strong>the death of Mao</strong> left moderate successor <strong>Hua Guofeng</strong> facing the Gang of Four.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Meanwhile, radical propaganda remained locked under the <strong>‘Gang of Four’</strong>—Mao’s wife <strong>Jiang Qing</strong> alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen. Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns.</p><p><span class=\"para-ref\">[4.2]</span> When Zhou Enlai died in January 1976, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more. Five months later, on 9 September 1976, <strong>the death of Mao</strong> left moderate successor <strong>Hua Guofeng</strong> facing the Gang of Four.</p>",
+          "pair_bridge": "Popular Tiananmen dissent vs official Maoist monument"
         },
         {
           "id": 5,
@@ -14581,7 +14751,10 @@
           "image": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
           "src": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
           "image_alt": "Red and gold Chinese certificate of honour issued to educated youth sent down to Heilongjiang farms",
-          "caption": "Honour certificate issued to educated youth sent to Heilongjiang frontier farms (CC BY-SA 4.0)."
+          "caption": "Honour certificate issued to educated youth sent to Heilongjiang frontier farms (CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Disguises Youth Exile as Patriotic Duty",
+          "story_bridge": "Inspect this bright red honour certificate to see how Beijing dressed forced frontier settlement as proud revolutionary service for city teenagers."
         },
         {
           "id": "mc_l12_source_b",
@@ -14600,7 +14773,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_12_sB.mp3",
-          "studio_voice_label": "Recollection of a Sent-Down Shan…"
+          "studio_voice_label": "Recollection of a Sent-Down Shan…",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Frontier Hardship Against Rally Glory",
+          "story_bridge": "Read this sent-down youth's freezing Heilongjiang memory beside the honour certificate to see why mud-hut exile bred deep cynicism toward Maoism."
         },
         {
           "id": "mc_l12_source_c",
@@ -14619,7 +14795,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_12_sC.mp3",
-          "studio_voice_label": "Anonymous Protest Poem Pasted at…"
+          "studio_voice_label": "Anonymous Protest Poem Pasted at…",
+          "target_stage": 4,
+          "evidential_move": "Uses Metaphor to Challenge Gang of Four",
+          "story_bridge": "Read this anonymous April 1976 wreath poem attacking demons and jackals to hear ordinary Beijing citizens defying Jiang Qing's circle after Zhou Enlai died."
         },
         {
           "id": "mc_l12_source_d",
@@ -14637,7 +14816,10 @@
           "image": "/images/maos_china/l12_s3_mourning_mao_1976.jpg",
           "src": "/images/maos_china/l12_s3_mourning_mao_1976.jpg",
           "image_alt": "Grand marble and red-tiled Chairman Mao Memorial Hall standing in Tiananmen Square, Beijing",
-          "caption": "Chairman Mao Memorial Hall in Tiananmen Square, built immediately after Mao’s September 1976 death (CC BY-SA 3.0)."
+          "caption": "Chairman Mao Memorial Hall in Tiananmen Square, built immediately after Mao’s September 1976 death (CC BY-SA 3.0).",
+          "target_stage": 4,
+          "evidential_move": "Preserves Mao's Image After His Death",
+          "story_bridge": "Study this Tiananmen mausoleum built just after September 1976 to see how Mao's nervous successors leaned on his embalmed prestige even as upheaval ended."
         },
         {
           "id": "mc_l12_source_e",
@@ -14656,7 +14838,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_12_sE.mp3",
-          "studio_voice_label": "CCP Central Committee Notice Con…"
+          "studio_voice_label": "CCP Central Committee Notice Con…",
+          "target_stage": 5,
+          "evidential_move": "Justifies Radical Arrest Using Mao's Authority",
+          "story_bridge": "Read this October 1976 notice accusing the Gang of Four of betraying Mao's dying wishes to see how Hua Guofeng ended Cultural Revolution rule peacefully."
         }
       ],
       "quiz": [
@@ -16083,7 +16268,8 @@
             "discussion_prompt": "Why did Mao’s state invest so heavily in endless thought-control study meetings and confessions rather than simply jailing opponents quietly?"
           },
           "prose_hash": "5024d72479",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> When persuasion and shaming failed, Beijing imposed the harsh <strong>‘Reform Through Labour’ system</strong> across Mao’s China. Formalised under 1954 regulations, this <strong>Laogai</strong> network built over a thousand forced-labour camps, mines, and barren farms from Manchuria across Qinghai and Xinjiang.</p><p><span class=\"para-ref\">[5.2]</span> Millions of targeted \"rightists,\" landlords, clergy, and dissidents—estimated at ten million inmates at peak—laboured fourteen-hour days on starvation rations. Guards forced prisoners to write weekly confessions proving inner thought reform. Inmates endured beatings and freezing barracks while feeding cheap coal and goods directly into China’s state economy.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> When persuasion and shaming failed, Beijing imposed the harsh <strong>‘Reform Through Labour’ system</strong> across Mao’s China. Formalised under 1954 regulations, this <strong>Laogai</strong> network built over a thousand forced-labour camps, mines, and barren farms from Manchuria across Qinghai and Xinjiang.</p><p><span class=\"para-ref\">[5.2]</span> Millions of targeted \"rightists,\" landlords, clergy, and dissidents—estimated at ten million inmates at peak—laboured fourteen-hour days on starvation rations. Guards forced prisoners to write weekly confessions proving inner thought reform. Inmates endured beatings and freezing barracks while feeding cheap coal and goods directly into China’s state economy.</p>",
+          "pair_bridge": "Inmate camp survival vs formal state law"
         }
       ],
       "workbook_stages": [
@@ -16234,7 +16420,10 @@
           "image": "/images/maos_china/l13_s3_red_flag_poster.jpg",
           "src": "/images/maos_china/l13_s3_red_flag_poster.jpg",
           "image_alt": "Red Cultural Revolution propaganda poster showing workers, peasants, and soldiers holding Little Red Books below a towering banner of Mao",
-          "caption": "Official propaganda poster celebrating unity beneath Mao Zedong Thought (CC BY 2.0)."
+          "caption": "Official propaganda poster celebrating unity beneath Mao Zedong Thought (CC BY 2.0).",
+          "target_stage": 1,
+          "evidential_move": "Projects Mass Unity Beneath Mao's Thought",
+          "story_bridge": "Examine this glowing lithograph of marching workers and soldiers to see how central state propaganda equated Mao's thought with universal national progress."
         },
         {
           "id": "mc_l13_source_b",
@@ -16253,7 +16442,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_13_sB.mp3",
-          "studio_voice_label": "Secret Letter Written in Blood b…"
+          "studio_voice_label": "Secret Letter Written in Blood b…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Defiant Conscience Despite Prison Censorship",
+          "story_bridge": "Read imprisoned student Lin Zhao's blood-written protest to measure both the ruthlessness of CCP censorship and its inability to break every mind."
         },
         {
           "id": "mc_l13_source_c",
@@ -16271,7 +16463,10 @@
           "image": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
           "src": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
           "image_alt": "Display of red and gold enamel Chairman Mao loyalty badges from the Cultural Revolution",
-          "caption": "Cultural Revolution enamel Mao loyalty badges manufactured in billions across China (CC0)."
+          "caption": "Cultural Revolution enamel Mao loyalty badges manufactured in billions across China (CC0).",
+          "target_stage": 3,
+          "evidential_move": "Turns Personal Dress Into Daily Loyalty Test",
+          "story_bridge": "Inspect these mass-produced Mao badges to see how the personality cult made wearing the Chairman's portrait an everyday requirement across public life."
         },
         {
           "id": "mc_l13_source_d",
@@ -16290,7 +16485,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_13_sD.mp3",
-          "studio_voice_label": "Recollection of a Former \"Righti…"
+          "studio_voice_label": "Recollection of a Former \"Righti…",
+          "target_stage": 5,
+          "evidential_move": "Details Forced Labour and Nightly Confessions",
+          "story_bridge": "Read this Qinghai survivor's account of frozen salt flats and nightly self-criticism to witness how the Laogai combined exhaustion with ideological policing."
         },
         {
           "id": "mc_l13_source_e",
@@ -16309,7 +16507,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_13_sE.mp3",
-          "studio_voice_label": "State Regulations on Reform Thro…"
+          "studio_voice_label": "State Regulations on Reform Thro…",
+          "target_stage": 5,
+          "evidential_move": "Codifies Economic Exploitation Alongside Thought Reform",
+          "story_bridge": "Compare Article 2 of the 1954 Laogai regulations against the Qinghai testimony to prove forced production and political re-education were formal state policy."
         }
       ],
       "quiz": [
@@ -17447,7 +17648,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_14_sA.mp3",
-          "studio_voice_label": "Articles 1 and 2 of the Marriage…"
+          "studio_voice_label": "Articles 1 and 2 of the Marriage…",
+          "target_stage": 1,
+          "evidential_move": "Outlaws Patriarchy and Grants Free Marriage",
+          "story_bridge": "Read Articles 1 and 2 of the May 1950 Marriage Law to see how new legal rights dismantled arranged betrothals, concubinage, and male legal supremacy."
         },
         {
           "id": "mc_l14_source_b",
@@ -17466,7 +17670,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_14_sB.mp3",
-          "studio_voice_label": "Recollection of a Shanghai Cotto…"
+          "studio_voice_label": "Recollection of a Shanghai Cotto…",
+          "target_stage": 2,
+          "evidential_move": "Shows Urban Welfare Gains Outpacing Villages",
+          "story_bridge": "Read this Shanghai textile mother's 1956 memory of paid maternity leave and factory childcare to contrast urban breakthroughs against fierce village resistance."
         },
         {
           "id": "mc_l14_source_c",
@@ -17484,7 +17691,10 @@
           "image": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
           "src": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
           "image_alt": "Two masked cooks in white caps arranging rows of identical white food bowls across a long table inside a 1958 People’s Commune kitchen",
-          "caption": "Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain)."
+          "caption": "Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Collective Dining Replacing Home Cooking",
+          "story_bridge": "Examine this 1958 commune kitchen photograph to see how planners tried shifting family cooking into mess halls to release rural mothers for fieldwork."
         },
         {
           "id": "mc_l14_source_d",
@@ -17502,7 +17712,10 @@
           "image": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
           "src": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
           "image_alt": "1966 China Pictorial photograph showing a female guide using a pointer wand over a 3D agricultural relief table before Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping",
-          "caption": "Female guide briefing senior CCP leaders (Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping) at a 1966 \"Learn from Dazhai in Agriculture\" exhibition in China Pictorial (Public Domain)."
+          "caption": "Female guide briefing senior CCP leaders (Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping) at a 1966 \"Learn from Dazhai in Agriculture\" exhibition in China Pictorial (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Promotes Female Role Models Under Male Leadership",
+          "story_bridge": "Study this 1966 China Pictorial scene of a female guide briefing top leaders to weigh public praise of Iron Girls against male dominance at the summit."
         },
         {
           "id": "mc_l14_source_e",
@@ -17521,7 +17734,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_14_sE.mp3",
-          "studio_voice_label": "Recollection of a Shanxi Commune…"
+          "studio_voice_label": "Recollection of a Shanxi Commune…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Unequal Work-Points and Double Burden",
+          "story_bridge": "Hear this Shanxi farmer celebrate freedom from foot binding while lamenting fewer work-points and endless evening chores to assess Maoist equality's limits."
         }
       ],
       "quiz": [
@@ -18673,7 +18889,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_15_sA.mp3",
-          "studio_voice_label": "Mao Zedong’s \"June 26 Directive\"…"
+          "studio_voice_label": "Mao Zedong’s \"June 26 Directive\"…",
+          "target_stage": 1,
+          "evidential_move": "Condemns Urban Bias Neglecting Rural Masses",
+          "story_bridge": "Read Mao's 1965 attack on urban privilege alongside China's 1949 literacy gap to compare how Beijing confronted deep educational and health divides between city and village."
         },
         {
           "id": "mc_l15_source_b",
@@ -18691,7 +18910,10 @@
           "image": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
           "src": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
           "image_alt": "Shanghai citizens standing outdoors reading small illustrated picture books at a street stall in 1951",
-          "caption": "Shanghai citizens reading illustrated story booklets at a street stall during the 1951 literacy drive (Public Domain)."
+          "caption": "Shanghai citizens reading illustrated story booklets at a street stall during the 1951 literacy drive (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Shows Accessible Illustrated Formats Boosting Literacy",
+          "story_bridge": "Inspect this 1951 street bookstall scene to see how cheap illustrated booklets paired with simplified characters helped ordinary workers practise basic reading."
         },
         {
           "id": "mc_l15_source_c",
@@ -18710,7 +18932,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_15_sC.mp3",
-          "studio_voice_label": "Recollection of a Former Beijing…"
+          "studio_voice_label": "Recollection of a Former Beijing…",
+          "target_stage": 3,
+          "evidential_move": "Records Classroom Collapse After 1966 Purges",
+          "story_bridge": "Read this Beijing student's memory of humiliated teachers and slogan-filled pamphlets to trace how the Cultural Revolution crippled secondary and university science."
         },
         {
           "id": "mc_l15_source_d",
@@ -18729,7 +18954,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_15_sD.mp3",
-          "studio_voice_label": "Recollection of a Teenage Barefo…"
+          "studio_voice_label": "Recollection of a Teenage Barefo…",
+          "target_stage": 4,
+          "evidential_move": "Balances Rural Prevention Against Training Limits",
+          "story_bridge": "Follow this Anhui barefoot doctor's muddy bicycle rounds to see how quick rural training saved infants from diarrhoea yet lacked surgical care."
         },
         {
           "id": "mc_l15_source_e",
@@ -18747,7 +18975,10 @@
           "image": "/images/maos_china/l15_s3_shanghai_waterworks_1967.jpg",
           "src": "/images/maos_china/l15_s3_shanghai_waterworks_1967.jpg",
           "image_alt": "Workers in rain gear and rubber boots using a winch and steel beams to lay water pipes inside a muddy Shanghai trench, April 1967",
-          "caption": "Shanghai municipal crews laying underground water mains in wet weather to expand urban clean water supply, 1967 (Public Domain)."
+          "caption": "Shanghai municipal crews laying underground water mains in wet weather to expand urban clean water supply, 1967 (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Confirms Urban Sanitation While Missing Villages",
+          "story_bridge": "Examine this 1967 Shanghai pipe-laying photograph to credit piped urban sanitation for raising life expectancy while remembering persistent gaps in rural clinics."
         }
       ],
       "quiz": [
@@ -19884,7 +20115,10 @@
           "image": "/images/maos_china/l16_s1_white_horse_temple.jpg",
           "src": "/images/maos_china/l16_s1_white_horse_temple.jpg",
           "image_alt": "Monumental painted and gilded Buddhist Heavenly King guardian statues behind crimson wooden pillars beneath ornate painted timber beams inside White Horse Temple, Luoyang",
-          "caption": "Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0)."
+          "caption": "Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0).",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Historic Heritage Targeted as Feudal",
+          "story_bridge": "Examine these painted Buddhist guardian statues inside White Horse Temple to see why Red Guards condemned centuries of religious heritage as Four Olds superstition."
         },
         {
           "id": "mc_l16_source_b",
@@ -19903,7 +20137,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_16_sB.mp3",
-          "studio_voice_label": "Jiang Qing’s Speech to Military…"
+          "studio_voice_label": "Jiang Qing’s Speech to Military…",
+          "target_stage": 2,
+          "evidential_move": "Demands Art Serve Solely Proletarian Politics",
+          "story_bridge": "Read Jiang Qing's February 1966 speech condemning older plays and music to understand why only eight revolutionary operas and ballets survived."
         },
         {
           "id": "mc_l16_source_c",
@@ -19922,7 +20159,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_16_sC.mp3",
-          "studio_voice_label": "Recollection of a Chinese Protes…"
+          "studio_voice_label": "Recollection of a Chinese Protes…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Clandestine Faith Surviving Church Closures",
+          "story_bridge": "Read how this Protestant family hid handwritten Psalms inside bedding to see how believers kept Christian faith alive after chapels were boarded up."
         },
         {
           "id": "mc_l16_source_d",
@@ -19941,7 +20181,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/maos_china/lesson_16_sD.mp3",
-          "studio_voice_label": "Statement From Tan Houlan’s Red…"
+          "studio_voice_label": "Statement From Tan Houlan’s Red…",
+          "target_stage": 4,
+          "evidential_move": "Justifies Smashing Confucian Hierarchy and Shrines",
+          "story_bridge": "Read this November 1966 raid statement from Qufu to see why Red Guards targeted Confucius's teachings on obedience as feudal oppression."
         },
         {
           "id": "mc_l16_source_e",
@@ -19959,7 +20202,10 @@
           "image": "/images/maos_china/l16_s3_niujie_mosque_beijing.jpg",
           "src": "/images/maos_china/l16_s3_niujie_mosque_beijing.jpg",
           "image_alt": "Row of Muslim worshippers kneeling in prayer rows on carpets inside a Chinese mosque around 1950",
-          "caption": "Muslim men praying in congregation at a mosque in western China, c.1950—before later Cultural Revolution closures (Public Domain)."
+          "caption": "Muslim men praying in congregation at a mosque in western China, c.1950—before later Cultural Revolution closures (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Early Toleration With Later Closures",
+          "story_bridge": "Study this c.1950 mosque photograph to trace how tactical toleration along western borders gave way to locked mosques during the Cultural Revolution."
         }
       ],
       "quiz": [

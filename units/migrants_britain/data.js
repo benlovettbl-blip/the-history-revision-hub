@@ -617,7 +617,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
           "image_alt": "Stone keep of William the Conqueror’s White Tower rising behind the riverside curtain wall of the Tower of London beside the River Thames",
-          "caption": "The White Tower at the Tower of London, begun in Caen limestone under William I in the late 1070s to project royal power over England’s largest trading port (CC BY-SA 3.0)."
+          "caption": "The White Tower at the Tower of London, begun in Caen limestone under William I in the late 1070s to project royal power over England’s largest trading port (CC BY-SA 3.0).",
+          "pair_bridge": "Monastic outcry vs Latin tax ledger"
         },
         {
           "stage": 5,
@@ -828,37 +829,14 @@ export default {
         {
           "id": "mb_l1_source_a",
           "letter": "A",
-          "title": "Source A: Conquered English Voices in the Peterborough Chronicle (1087)",
-          "type": "text",
-          "provenance": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle (E-text, c1087).",
-          "citation": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle (E-text, c1087).",
-          "question_badge": "Community Voice",
-          "question_type": "Community Voice",
-          "question": "From the monk’s words in Source A, what can you infer about why Norman rule felt so different from earlier conquests to ordinary English people?",
-          "model_answer": "English communities experienced Norman rule as relentless material dispossession rather than a mere change of king, marked by forced unpaid labour raising castles and the confiscation of native land across the realm.",
-          "context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language.",
-          "source_context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language.",
-          "teacher_notes": {
-            "source_context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language. **Class Discussion:** Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?",
-            "class_discussion": "Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?"
-          },
-          "quote": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
-          "text": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
-          "content": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sA.mp3",
-          "studio_voice_label": "Conquered English Voices in the…"
-        },
-        {
-          "id": "mb_l1_source_b",
-          "letter": "B",
-          "title": "Source B: The Anglo-Saxon Chronicle Records Viking Ploughing (876)",
+          "title": "Source A: The Anglo-Saxon Chronicle Records Viking Ploughing (876)",
           "type": "text",
           "provenance": "Entry for the year 876 in the Anglo-Saxon Chronicle, compiled by West Saxon monastic scribes during the reign of King Alfred (late ninth century).",
           "citation": "Entry for the year 876 in the Anglo-Saxon Chronicle, compiled by West Saxon monastic scribes during the reign of King Alfred (late ninth century).",
           "question_badge": "Turning Point Evidence",
           "question_type": "Turning Point Evidence",
-          "question": "Why is this brief entry in Source B treated by historians as a vital turning point in medieval migration?",
-          "model_answer": "Source B pinpoints the moment in 876 when Halfdan’s Great Heathen Army stopped living off mobile raiding and divided Northumbrian estates to farm permanently, creating settled Anglo-Scandinavian communities.",
+          "question": "Why is this brief entry in Source A treated by historians as a vital turning point in medieval migration?",
+          "model_answer": "Source A pinpoints the moment in 876 when Halfdan’s Great Heathen Army stopped living off mobile raiding and divided Northumbrian estates to farm permanently, creating settled Anglo-Scandinavian communities.",
           "context": "Similar land divisions followed across Mercia in 877 and East Anglia under Guthrum in 879–80.",
           "source_context": "Similar land divisions followed across Mercia in 877 and East Anglia under Guthrum in 879–80.",
           "teacher_notes": {
@@ -868,8 +846,36 @@ export default {
           "quote": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
           "text": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
           "content": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sB.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle Record…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sA.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Record…",
+          "target_stage": 1,
+          "evidential_move": "Pinpoints Shift From Raiding to Ploughing",
+          "story_bridge": "Examine this brief 876 Anglo-Saxon Chronicle entry to catch the exact turning point when Viking warriors stopped merely raiding and divided Northumbrian farms."
+        },
+        {
+          "id": "mb_l1_source_b",
+          "letter": "B",
+          "title": "Source B: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903)",
+          "type": "visual",
+          "provenance": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the Cuerdale Hoard (York Museums Trust, YORYM:2000.594).",
+          "citation": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the Cuerdale Hoard (York Museums Trust, YORYM:2000.594).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can a historian infer from Source B about how quickly Viking rulers adapted to English society?",
+          "model_answer": "Source B suggests Viking rulers in York rapidly adopted Christian symbols, Latin script, and regulated silver coinage rather than relying solely on plunder, helping them trade smoothly across England and Christian Europe.",
+          "context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins.",
+          "source_context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins.",
+          "teacher_notes": {
+            "source_context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins. **Class Discussion:** Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?",
+            "class_discussion": "Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?"
+          },
+          "image": "/images/migrants_britain/l01_src_a_york_cnut_penny_rev.jpg",
+          "src": "/images/migrants_britain/l01_src_a_york_cnut_penny_rev.jpg",
+          "image_alt": "High-resolution photograph of the reverse of a late-ninth-century silver penny struck in Viking York showing a small equal-armed Christian cross pattée flanked by two pellets inside a beaded circle and Latin lettering",
+          "caption": "Silver penny of Viking King Cnut of York (c895–903), bearing a Christian cross and Latin inscription (York Museums Trust, CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates Rapid Christian and Commercial Integration",
+          "story_bridge": "Study this silver penny struck at Viking York around 900 to see how Danelaw rulers blended Norse kingship with Christian symbols and Latin coinage."
         },
         {
           "id": "mb_l1_source_c",
@@ -885,25 +891,54 @@ export default {
           "context": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential.",
           "source_context": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential.",
           "teacher_notes": {
-            "source_context": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential. **Class Discussion:** How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source A?",
-            "class_discussion": "How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source A?"
+            "source_context": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential. **Class Discussion:** How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source D?",
+            "class_discussion": "How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source D?"
           },
           "quote": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
           "text": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
           "content": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_1_sC.mp3",
-          "studio_voice_label": "King William I’s Charter to the…"
+          "studio_voice_label": "King William I’s Charter to the…",
+          "target_stage": 3,
+          "evidential_move": "Shows Royal Protection for Urban Traders",
+          "story_bridge": "Read King William's 1067 writ greeting both French and English citizens to see how conquest immediately brought cross-Channel merchants into London under royal safeguards."
         },
         {
           "id": "mb_l1_source_d",
           "letter": "D",
-          "title": "Source D: Great Domesday Book Latin Survey Entry for Surrey (1086)",
+          "title": "Source D: Conquered English Voices in the Peterborough Chronicle (1087)",
+          "type": "text",
+          "provenance": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle (E-text, c1087).",
+          "citation": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle (E-text, c1087).",
+          "question_badge": "Community Voice",
+          "question_type": "Community Voice",
+          "question": "From the monk’s words in Source D, what can you infer about why Norman rule felt so different from earlier conquests to ordinary English people?",
+          "model_answer": "English communities experienced Norman rule as relentless material dispossession rather than a mere change of king, marked by forced unpaid labour raising castles and the confiscation of native land across the realm.",
+          "context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language.",
+          "source_context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language.",
+          "teacher_notes": {
+            "source_context": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language. **Class Discussion:** Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?",
+            "class_discussion": "Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?"
+          },
+          "quote": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
+          "text": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
+          "content": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sD.mp3",
+          "studio_voice_label": "Conquered English Voices in the…",
+          "target_stage": 4,
+          "evidential_move": "Records Native Outcry Over Castle Building",
+          "story_bridge": "Read the Peterborough monk's bitter 1087 chronicle alongside Domesday figures to hear how ordinary English villagers felt forced castle labour and land seizure."
+        },
+        {
+          "id": "mb_l1_source_e",
+          "letter": "E",
+          "title": "Source E: Great Domesday Book Latin Survey Entry for Surrey (1086)",
           "type": "visual",
           "provenance": "Latin survey entry from Great Domesday Book (1086) for Wallington Hundred in Surrey, compiled on the orders of King William I (The National Archives, E 31/2).",
           "citation": "Latin survey entry from Great Domesday Book (1086) for Wallington Hundred in Surrey, compiled on the orders of King William I (The National Archives, E 31/2).",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "What evidence in Source D allows historians to trace Norman land redistribution in Surrey, and what human realities does a Latin tax survey leave out?",
+          "question": "What evidence in Source E allows historians to trace Norman land redistribution in Surrey, and what human realities does a Latin tax survey leave out?",
           "model_answer": "Compiled on King William’s orders in legal Latin, the entry reliably quantifies how Italian-Norman Archbishop Lanfranc and knights like Restold and Radulf held Croydon’s hides, ploughs, and peasant rents by 1086, yet its dry tax totals omit how English villagers experienced that dispossession.",
           "context": "Commissioners recorded landholders in 1066 alongside 1086 across 13,418 settlements, proving a ninety-five per cent elite land transfer.",
           "source_context": "Commissioners recorded landholders in 1066 alongside 1086 across 13,418 settlements, proving a ninety-five per cent elite land transfer.",
@@ -914,29 +949,10 @@ export default {
           "image": "/images/migrants_britain/l01_src_d_great_domesday_folio.jpg",
           "src": "/images/migrants_britain/l01_src_d_great_domesday_folio.jpg",
           "image_alt": "Printed facsimile of a 1086 Great Domesday Book Latin entry recording Archbishop Lanfranc holding Croydon manor with hides, ploughs, villeins, and cash values",
-          "caption": "Great Domesday Book entry (1086) recording Italian-Norman Archbishop Lanfranc’s manor of Croydon in Surrey (The National Archives E 31/2, OGL / Public Domain)."
-        },
-        {
-          "id": "mb_l1_source_e",
-          "letter": "E",
-          "title": "Source E: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903)",
-          "type": "visual",
-          "provenance": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the Cuerdale Hoard (York Museums Trust, YORYM:2000.594).",
-          "citation": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the Cuerdale Hoard (York Museums Trust, YORYM:2000.594).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can a historian infer from Source E about how quickly Viking rulers adapted to English society?",
-          "model_answer": "Source E suggests Viking rulers in York rapidly adopted Christian symbols, Latin script, and regulated silver coinage rather than relying solely on plunder, helping them trade smoothly across England and Christian Europe.",
-          "context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins.",
-          "source_context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins.",
-          "teacher_notes": {
-            "source_context": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins. **Class Discussion:** Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?",
-            "class_discussion": "Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?"
-          },
-          "image": "/images/migrants_britain/l01_src_a_york_cnut_penny_rev.jpg",
-          "src": "/images/migrants_britain/l01_src_a_york_cnut_penny_rev.jpg",
-          "image_alt": "High-resolution photograph of the reverse of a late-ninth-century silver penny struck in Viking York showing a small equal-armed Christian cross pattée flanked by two pellets inside a beaded circle and Latin lettering",
-          "caption": "Silver penny of Viking King Cnut of York (c895–903), bearing a Christian cross and Latin inscription (York Museums Trust, CC BY-SA 4.0)."
+          "caption": "Great Domesday Book entry (1086) recording Italian-Norman Archbishop Lanfranc’s manor of Croydon in Surrey (The National Archives E 31/2, OGL / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Quantifies Sweeping Norman Estate Confiscation",
+          "story_bridge": "Inspect this 1086 Domesday Book folio for Croydon beside the Peterborough Chronicle to verify how systematically Norman lords replaced English landholders."
         }
       ],
       "vocab": [
@@ -1591,11 +1607,11 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
         "source_context": {
-          "Source A": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins. Class Discussion: Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?",
-          "Source B": "Similar land divisions followed across Mercia in 877 and East Anglia under Guthrum in 879–80. Class Discussion: How might a West Saxon monk writing for King Alfred view Danes ploughing English fields differently from the settlers themselves?",
+          "Source D": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins. Class Discussion: Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?",
+          "Source A": "Similar land divisions followed across Mercia in 877 and East Anglia under Guthrum in 879–80. Class Discussion: How might a West Saxon monk writing for King Alfred view Danes ploughing English fields differently from the settlers themselves?",
           "Source C": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language. Class Discussion: Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?",
-          "Source D": "Commissioners recorded landholders in 1066 alongside 1086 across 13,418 settlements, proving a ninety-five per cent elite land transfer. Class Discussion: Why did English villagers nickname William’s Latin land survey ‘Domesday’, after God’s Last Judgement?",
-          "Source E": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential. Class Discussion: How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source A?"
+          "Source E": "Commissioners recorded landholders in 1066 alongside 1086 across 13,418 settlements, proving a ninety-five per cent elite land transfer. Class Discussion: Why did English villagers nickname William’s Latin land survey ‘Domesday’, after God’s Last Judgement?",
+          "Source B": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential. Class Discussion: How does William’s friendly tone toward London traders in Source C contrast with the Peterborough monk’s verdict in Source D?"
         }
       },
       "pair_share": {
@@ -1885,7 +1901,8 @@ export default {
           "isReversed": false,
           "image": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
           "image_alt": "Early sixteenth-century Flemish illuminated manuscript miniature by Simon Bening showing workers shearing sheep in a green pasture beside farm buildings",
-          "caption": "Illuminated calendar miniature by Simon Bening showing seasonal sheep-shearing—the rural backbone of medieval England’s export wealth and credit markets (Public Domain)."
+          "caption": "Illuminated calendar miniature by Simon Bening showing seasonal sheep-shearing—the rural backbone of medieval England’s export wealth and credit markets (Public Domain).",
+          "pair_bridge": "Fragile castle refuge vs royal abbey loans"
         },
         {
           "stage": 2,
@@ -1969,7 +1986,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg",
           "image_alt": "Historical engraving after Matthäus Merian showing the gabled Thames-side warehouses, wharves, and ships of the German Hanseatic Steelyard in London",
-          "caption": "Historical engraving after Matthäus Merian depicting the walled riverside compound of the German Hanseatic Steelyard (Stahlhof) on the north bank of the Thames in London (Public Domain)."
+          "caption": "Historical engraving after Matthäus Merian depicting the walled riverside compound of the German Hanseatic Steelyard (Stahlhof) on the north bank of the Thames in London (Public Domain).",
+          "pair_bridge": "Trade routes map vs safe-conduct charter"
         },
         {
           "stage": 5,
@@ -2148,59 +2166,14 @@ export default {
         {
           "id": "mb_l2_source_a",
           "letter": "A",
-          "title": "Source A: Reference Map — Medieval & Early Modern Migration Routes (c800–c1700)",
-          "type": "visual",
-          "provenance": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.",
-          "citation": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.",
-          "question_badge": "Geographic Context",
-          "question_type": "Geographic Context",
-          "question": "Using Source A and your own knowledge, why did east-coast and Thames ports dominate medieval European trader settlement?",
-          "model_answer": "Source A shows that London, Norwich, Lincoln, Boston, and York faced directly across the narrow North Sea and Channel toward Flanders, Rouen, and Baltic Hanseatic ports, minimising sea-voyage times for wool and timber ships.",
-          "context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts.",
-          "source_context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts.",
-          "teacher_notes": {
-            "source_context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts. **Class Discussion:** Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?",
-            "class_discussion": "Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?"
-          },
-          "image": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
-          "src": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
-          "image_alt": "Cartographic reference map showing Viking Danelaw, Rouen-to-England Norman and Jewish routes, Flemish Low Countries cloth routes, and London Steelyard",
-          "caption": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
-        },
-        {
-          "id": "mb_l2_source_b",
-          "letter": "B",
-          "title": "Source B: King Edward III’s Letter of Protection to John Kempe (1331)",
-          "type": "text",
-          "provenance": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National Archives, C 66).",
-          "citation": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National Archives, C 66).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did King Edward III attach the condition ‘to instruct and inform those of our people’ to John Kempe’s royal protection in Source B?",
-          "model_answer": "Edward III offered special royal safe-conducts not out of charity but as deliberate economic statecraft, using skilled Flemish weavers, fullers, and dyers to train English apprentices and build a domestic cloth industry.",
-          "context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income.",
-          "source_context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income.",
-          "teacher_notes": {
-            "source_context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income. **Class Discussion:** Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source B?",
-            "class_discussion": "Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source B?"
-          },
-          "quote": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
-          "text": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
-          "content": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sB.mp3",
-          "studio_voice_label": "King Edward III’s Letter of Prot…"
-        },
-        {
-          "id": "mb_l2_source_c",
-          "letter": "C",
-          "title": "Source C: Clifford’s Tower on the Royal Castle Mound at York",
+          "title": "Source A: Clifford’s Tower on the Royal Castle Mound at York",
           "type": "visual",
           "provenance": "Thirteenth-century quatrefoil stone keep of Clifford’s Tower at York Castle, standing on the site of the timber royal keep burned during the anti-Jewish massacre of 16 March 1190.",
           "citation": "Thirteenth-century quatrefoil stone keep of Clifford’s Tower at York Castle, standing on the site of the timber royal keep burned during the anti-Jewish massacre of 16 March 1190.",
           "question_badge": "Historical Utility",
           "question_type": "Historical Utility",
-          "question": "What does the history of the site in Source C reveal about the limits of royal protection for medieval Jewish communities?",
-          "model_answer": "Source C highlights a tragic contradiction: although Jewish families lived as protected royal subjects who fled into the king’s castle at York in March 1190, indebted local nobles and crusading mobs still besieged the tower, killing around 150 people.",
+          "question": "What does the history of the site in Source A reveal about the limits of royal protection for medieval Jewish communities?",
+          "model_answer": "Source A highlights a tragic contradiction: although Jewish families lived as protected royal subjects who fled into the king’s castle at York in March 1190, indebted local nobles and crusading mobs still besieged the tower, killing around 150 people.",
           "context": "After 1194, royal officials created locked chests (archae) in six cities to protect Jewish loan bonds for the Crown’s own financial benefit.",
           "source_context": "After 1194, royal officials created locked chests (archae) in six cities to protect Jewish loan bonds for the Crown’s own financial benefit.",
           "teacher_notes": {
@@ -2210,18 +2183,98 @@ export default {
           "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
           "src": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
           "image_alt": "Thirteenth-century stone keep of Clifford’s Tower standing atop the steep grassy royal castle motte in York",
-          "caption": "Clifford’s Tower in York, rebuilt in stone under Henry III on the royal castle mound where York’s Jewish community sought royal refuge in March 1190 (Public Domain)."
+          "caption": "Clifford’s Tower in York, rebuilt in stone under Henry III on the royal castle mound where York’s Jewish community sought royal refuge in March 1190 (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Exposes Fragility of Royal Jewish Protection",
+          "story_bridge": "Look closely at Clifford's Tower in York to weigh the Crown's financial guardianship against the deadly limits exposed during the 1190 castle siege."
+        },
+        {
+          "id": "mb_l2_source_b",
+          "letter": "B",
+          "title": "Source B: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
+          "type": "text",
+          "provenance": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages from Licoricia of Winchester.",
+          "citation": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages from Licoricia of Winchester.",
+          "question_badge": "Migrant Perspective",
+          "question_type": "Migrant Perspective",
+          "question": "What can you learn from Source B about the economic significance and status of Jewish women in thirteenth-century England?",
+          "model_answer": "Source B demonstrates that widowed Jewish businesswomen like Licoricia of Winchester managed vast independent fortunes and dealt directly with King Henry III’s court, personally helping finance landmarks such as Westminster Abbey.",
+          "context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester.",
+          "source_context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester.",
+          "teacher_notes": {
+            "source_context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester. **Class Discussion:** How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?",
+            "class_discussion": "How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?"
+          },
+          "quote": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
+          "text": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
+          "content": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sB.mp3",
+          "studio_voice_label": "Royal Grant Rewarding Licoricia…",
+          "target_stage": 1,
+          "evidential_move": "Documents Elite Jewish Finance Under Crown",
+          "story_bridge": "Read this 1250s Westminster grant beside the York tower evidence to see how wealthy Jewish financiers like Licoricia of Winchester funded major royal projects."
+        },
+        {
+          "id": "mb_l2_source_c",
+          "letter": "C",
+          "title": "Source C: King Edward III’s Letter of Protection to John Kempe (1331)",
+          "type": "text",
+          "provenance": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National Archives, C 66).",
+          "citation": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National Archives, C 66).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did King Edward III attach the condition ‘to instruct and inform those of our people’ to John Kempe’s royal protection in Source C?",
+          "model_answer": "Edward III offered special royal safe-conducts not out of charity but as deliberate economic statecraft, using skilled Flemish weavers, fullers, and dyers to train English apprentices and build a domestic cloth industry.",
+          "context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income.",
+          "source_context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income.",
+          "teacher_notes": {
+            "source_context": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income. **Class Discussion:** Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source C?",
+            "class_discussion": "Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source C?"
+          },
+          "quote": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
+          "text": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
+          "content": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sC.mp3",
+          "studio_voice_label": "King Edward III’s Letter of Prot…",
+          "target_stage": 2,
+          "evidential_move": "Ties Royal Protection to Craft Training",
+          "story_bridge": "Read King Edward III's 1331 patent to Flemish weaver John Kempe to see how the Crown used royal safe-conducts to import skilled clothmaking into England."
         },
         {
           "id": "mb_l2_source_d",
           "letter": "D",
-          "title": "Source D: King Edward I’s Carta Mercatoria Protecting Foreign Traders (1303)",
+          "title": "Source D: Reference Map — Medieval & Early Modern Migration Routes (c800–c1700)",
+          "type": "visual",
+          "provenance": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.",
+          "citation": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.",
+          "question_badge": "Geographic Context",
+          "question_type": "Geographic Context",
+          "question": "Using Source D and your own knowledge, why did east-coast and Thames ports dominate medieval European trader settlement?",
+          "model_answer": "Source D shows that London, Norwich, Lincoln, Boston, and York faced directly across the narrow North Sea and Channel toward Flanders, Rouen, and Baltic Hanseatic ports, minimising sea-voyage times for wool and timber ships.",
+          "context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts.",
+          "source_context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts.",
+          "teacher_notes": {
+            "source_context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts. **Class Discussion:** Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?",
+            "class_discussion": "Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?"
+          },
+          "image": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
+          "src": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
+          "image_alt": "Cartographic reference map showing Viking Danelaw, Rouen-to-England Norman and Jewish routes, Flemish Low Countries cloth routes, and London Steelyard",
+          "caption": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Maps North Sea and Channel Corridors",
+          "story_bridge": "Trace the eastern maritime lanes on this reference map alongside Hanseatic trading charters to see why Thames and North Sea ports anchored European commerce."
+        },
+        {
+          "id": "mb_l2_source_e",
+          "letter": "E",
+          "title": "Source E: King Edward I’s Carta Mercatoria Protecting Foreign Traders (1303)",
           "type": "text",
           "provenance": "Royal Charter of King Edward I (Carta Mercatoria, 1 February 1303, The National Archives), granting legal and trading rights to overseas merchants in return for new customs duties.",
           "citation": "Royal Charter of King Edward I (Carta Mercatoria, 1 February 1303, The National Archives), granting legal and trading rights to overseas merchants in return for new customs duties.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "Why was the mixed-jury promise in Source D so valuable to Lombard, Flemish, and Hanseatic merchants?",
+          "question": "Why was the mixed-jury promise in Source E so valuable to Lombard, Flemish, and Hanseatic merchants?",
           "model_answer": "Guaranteeing that half the courtroom jury would be fellow foreign merchants protected overseas traders against biased local English guildsmen in commercial disputes, making England a safer place to invest and trade.",
           "context": "Local London citizens resented Carta Mercatoria because it let foreigners sell wholesale without paying city guild fees.",
           "source_context": "Local London citizens resented Carta Mercatoria because it let foreigners sell wholesale without paying city guild fees.",
@@ -2232,31 +2285,11 @@ export default {
           "quote": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
           "text": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
           "content": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sD.mp3",
-          "studio_voice_label": "King Edward I’s Carta Mercatoria…"
-        },
-        {
-          "id": "mb_l2_source_e",
-          "letter": "E",
-          "title": "Source E: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
-          "type": "text",
-          "provenance": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages from Licoricia of Winchester.",
-          "citation": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages from Licoricia of Winchester.",
-          "question_badge": "Migrant Perspective",
-          "question_type": "Migrant Perspective",
-          "question": "What can you learn from Source E about the economic significance and status of Jewish women in thirteenth-century England?",
-          "model_answer": "Source E demonstrates that widowed Jewish businesswomen like Licoricia of Winchester managed vast independent fortunes and dealt directly with King Henry III’s court, personally helping finance landmarks such as Westminster Abbey.",
-          "context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester.",
-          "source_context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester.",
-          "teacher_notes": {
-            "source_context": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester. **Class Discussion:** How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?",
-            "class_discussion": "How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?"
-          },
-          "quote": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
-          "text": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
-          "content": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_2_sE.mp3",
-          "studio_voice_label": "Royal Grant Rewarding Licoricia…"
+          "studio_voice_label": "King Edward I’s Carta Mercatoria…",
+          "target_stage": 4,
+          "evidential_move": "Guarantees Fair Courts for Foreign Merchants",
+          "story_bridge": "Examine the mixed-jury promise inside Edward I's 1303 Carta Mercatoria alongside coastal trade routes to understand why Hanseatic and Italian traders invested in England."
         }
       ],
       "vocab": [
@@ -2951,11 +2984,11 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
         "source_context": {
-          "Source A": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income. Class Discussion: Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source B?",
-          "Source B": "After 1194, royal officials created locked chests (archae) in six cities to protect Jewish loan bonds for the Crown’s own financial benefit. Class Discussion: Why did medieval kings guard written Jewish loan records so carefully after attacks like York in 1190?",
-          "Source C": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester. Class Discussion: How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?",
-          "Source D": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts. Class Discussion: Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?",
-          "Source E": "Local London citizens resented Carta Mercatoria because it let foreigners sell wholesale without paying city guild fees. Class Discussion: Why did medieval monarchs so often side with wealthy foreign merchants against native town guilds?"
+          "Source D": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income. Class Discussion: Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source C?",
+          "Source C": "After 1194, royal officials created locked chests (archae) in six cities to protect Jewish loan bonds for the Crown’s own financial benefit. Class Discussion: Why did medieval kings guard written Jewish loan records so carefully after attacks like York in 1190?",
+          "Source A": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester. Class Discussion: How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?",
+          "Source E": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts. Class Discussion: Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?",
+          "Source B": "Local London citizens resented Carta Mercatoria because it let foreigners sell wholesale without paying city guild fees. Class Discussion: Why did medieval monarchs so often side with wealthy foreign merchants against native town guilds?"
         }
       },
       "pair_share": {
@@ -3386,7 +3419,8 @@ export default {
               }
             ],
             "prose_hash": "e85635ab8e10"
-          }
+          },
+          "pair_bridge": "Westminster Gothic art vs national settlement map"
         }
       ],
       "workbook_stages": [
@@ -3564,7 +3598,10 @@ export default {
           "text": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture.",
           "content": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_3_sA.mp3",
-          "studio_voice_label": "King Edward I’s Writ to Sheriffs…"
+          "studio_voice_label": "King Edward I’s Writ to Sheriffs…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Royal Writ Against Expulsion Reality",
+          "story_bridge": "Read Edward I's July 1290 expulsion writ carefully to spot the gap between promised safe passage and the violence and confiscation Jewish families suffered."
         },
         {
           "id": "mb_l3_source_b",
@@ -3587,41 +3624,22 @@ export default {
           "text": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot.",
           "content": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_3_sB.mp3",
-          "studio_voice_label": "Chronicler Thomas Walsingham on…"
+          "studio_voice_label": "Chronicler Thomas Walsingham on…",
+          "target_stage": 2,
+          "evidential_move": "Records Targeted Anti-Flemish Street Violence",
+          "story_bridge": "Examine Thomas Walsingham's account of the 1381 accent test to see how post-Black Death guild rivalry exploded into deadly attacks on Flemish weavers."
         },
         {
           "id": "mb_l3_source_c",
           "letter": "C",
-          "title": "Source C: Apocalypse Wall Painting in the Chapter House, Westminster Abbey (late 14th century)",
-          "type": "visual",
-          "provenance": "Medieval Apocalypse wall painting inside the Chapter House at Westminster Abbey, depicting the Lamb of God, crowned elders, and Christ in Majesty within pointed oval mandorlas, reflecting continental Gothic influences in English royal patronage.",
-          "citation": "Medieval Apocalypse wall painting inside the Chapter House at Westminster Abbey, depicting the Lamb of God, crowned elders, and Christ in Majesty within pointed oval mandorlas, reflecting continental Gothic influences in English royal patronage.",
-          "question_badge": "Cultural Impact",
-          "question_type": "Cultural Impact",
-          "question": "How does Source C support the view that medieval migration enriched England’s culture and built environment?",
-          "model_answer": "Source C demonstrates how continental painters, stone-carvers, and Italian mosaicists working for English monarchs raised sacred art and architecture at Westminster and great cathedrals to the highest European standards.",
-          "context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework.",
-          "source_context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework.",
-          "teacher_notes": {
-            "source_context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework. **Class Discussion:** Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?",
-            "class_discussion": "Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?"
-          },
-          "image": "/images/migrants_britain/l03_src_c_westminster_chapter_tiles.jpg",
-          "src": "/images/migrants_britain/l03_src_c_westminster_chapter_tiles.jpg",
-          "image_alt": "Medieval Apocalypse wall painting from Westminster Abbey Chapter House showing the Lamb of God on a draped altar and Christ in Majesty holding an open book inside pointed oval mandorlas, flanked by winged angels and crowned elders",
-          "caption": "Medieval Apocalypse wall painting in the Chapter House of Westminster Abbey reflecting continental European Gothic artistic mastery patronised by the English Crown (Public Domain)."
-        },
-        {
-          "id": "mb_l3_source_d",
-          "letter": "D",
-          "title": "Source D: Petition of Widow Katherine Duchewoman for Fair Treatment (c1440s)",
+          "title": "Source C: Petition of Widow Katherine Duchewoman for Fair Treatment (c1440s)",
           "type": "text",
           "provenance": "Adapted from fifteenth-century Chancery and Alien Subsidy petitions submitted by Low Countries female brewers in Southwark (The National Archives, E 179 / C 1).",
           "citation": "Adapted from fifteenth-century Chancery and Alien Subsidy petitions submitted by Low Countries female brewers in Southwark (The National Archives, E 179 / C 1).",
           "question_badge": "Migrant Perspective",
           "question_type": "Migrant Perspective",
-          "question": "What can a historian learn from Source D about how long-settled female migrants navigated the legal status of ‘alien’?",
-          "model_answer": "Source D reveals that migrant women like Dutch brewsters ran independent businesses for decades, raised English-born children, paid local parish rates, and actively petitioned royal courts when Alien Subsidy collectors seized their tools.",
+          "question": "What can a historian learn from Source C about how long-settled female migrants navigated the legal status of ‘alien’?",
+          "model_answer": "Source C reveals that migrant women like Dutch brewsters ran independent businesses for decades, raised English-born children, paid local parish rates, and actively petitioned royal courts when Alien Subsidy collectors seized their tools.",
           "context": "Hundreds of fifteenth-century petitions preserved in The National Archives record aliens appealing directly to the Lord Chancellor for fairness.",
           "source_context": "Hundreds of fifteenth-century petitions preserved in The National Archives record aliens appealing directly to the Lord Chancellor for fairness.",
           "teacher_notes": {
@@ -3631,8 +3649,36 @@ export default {
           "quote": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
           "text": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
           "content": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_3_sD.mp3",
-          "studio_voice_label": "Petition of Widow Katherine Duch…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_3_sC.mp3",
+          "studio_voice_label": "Petition of Widow Katherine Duch…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Female Migrant Integration and Petitions",
+          "story_bridge": "Read Southwark beer-brewer Katherine Duchewoman's 1440s petition to witness how long-settled foreign-born women raised English children and defended their rights in court."
+        },
+        {
+          "id": "mb_l3_source_d",
+          "letter": "D",
+          "title": "Source D: Apocalypse Wall Painting in the Chapter House, Westminster Abbey (late 14th century)",
+          "type": "visual",
+          "provenance": "Medieval Apocalypse wall painting inside the Chapter House at Westminster Abbey, depicting the Lamb of God, crowned elders, and Christ in Majesty within pointed oval mandorlas, reflecting continental Gothic influences in English royal patronage.",
+          "citation": "Medieval Apocalypse wall painting inside the Chapter House at Westminster Abbey, depicting the Lamb of God, crowned elders, and Christ in Majesty within pointed oval mandorlas, reflecting continental Gothic influences in English royal patronage.",
+          "question_badge": "Cultural Impact",
+          "question_type": "Cultural Impact",
+          "question": "How does Source D support the view that medieval migration enriched England’s culture and built environment?",
+          "model_answer": "Source D demonstrates how continental painters, stone-carvers, and Italian mosaicists working for English monarchs raised sacred art and architecture at Westminster and great cathedrals to the highest European standards.",
+          "context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework.",
+          "source_context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework.",
+          "teacher_notes": {
+            "source_context": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework. **Class Discussion:** Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?",
+            "class_discussion": "Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?"
+          },
+          "image": "/images/migrants_britain/l03_src_c_westminster_chapter_tiles.jpg",
+          "src": "/images/migrants_britain/l03_src_c_westminster_chapter_tiles.jpg",
+          "image_alt": "Medieval Apocalypse wall painting from Westminster Abbey Chapter House showing the Lamb of God on a draped altar and Christ in Majesty holding an open book inside pointed oval mandorlas, flanked by winged angels and crowned elders",
+          "caption": "Medieval Apocalypse wall painting in the Chapter House of Westminster Abbey reflecting continental European Gothic artistic mastery patronised by the English Crown (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Evidences Continental Craft Shaping Sacred Architecture",
+          "story_bridge": "Inspect this Westminster Chapter House wall painting to see how skilled European painters and stoneworkers transformed England's greatest medieval buildings."
         },
         {
           "id": "mb_l3_source_e",
@@ -3654,7 +3700,10 @@ export default {
           "image": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
           "src": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
           "image_alt": "Cartographic reference map highlighting the Danelaw, York, Lincoln, Norwich, London Steelyard, Sandwich, and Rouen routes",
-          "caption": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
+          "caption": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Compares Regional Danelaw With Urban Quarters",
+          "story_bridge": "Study this medieval settlement map beside Westminster's artwork to contrast broad rural Danelaw change with concentrated merchant and artisan life in towns."
         }
       ],
       "vocab": [
@@ -4352,8 +4401,8 @@ export default {
         "source_context": {
           "Source A": "Even within towns, royal charters often concentrated foreign merchants along specific streets such as Lombard Street or Thames-side wharves. Class Discussion: Why did visible clustering in town centres make urban migrants both economically influential and vulnerable during riots?",
           "Source B": "Notably, rebel peasants in Essex and Kent targeted royal tax collectors and landlords, whereas London craft workers specifically hunted rival Flemish weavers. Class Discussion: Why did Flemish weavers in Norwich and York escape the mass killings seen in London in June 1381?",
-          "Source C": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework. Class Discussion: Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?",
-          "Source D": "Hundreds of fifteenth-century petitions preserved in The National Archives record aliens appealing directly to the Lord Chancellor for fairness. Class Discussion: Why did having English-born children create painful legal anomalies for ‘alien’-born parents in the 1440s?",
+          "Source D": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework. Class Discussion: Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?",
+          "Source C": "Hundreds of fifteenth-century petitions preserved in The National Archives record aliens appealing directly to the Lord Chancellor for fairness. Class Discussion: Why did having English-born children create painful legal anomalies for ‘alien’-born parents in the 1440s?",
           "Source E": "One shipmaster was hanged for leaving Jewish families to drown on a tidal sandbank, yet the Crown kept properties worth thousands of pounds. Class Discussion: What was the decisive factor behind 1290: religious anti-Semitism among subjects or Edward I’s own financial calculation?"
         }
       },
@@ -4765,7 +4814,8 @@ export default {
             "placement": "post_stage_5",
             "continuity_anchor": "York kept Scandinavian laws, Anglo-Danish earls, over 70% Norse-named coin-makers around AD 1000, and surviving '-gate' streets like Coppergate and Micklegate.",
             "prose_hash": "8db6a4ff79de"
-          }
+          },
+          "pair_bridge": "Monastic chronicle praise vs layered stone ruins"
         }
       ],
       "workbook_stages": [
@@ -4943,18 +4993,72 @@ export default {
           "text": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls.",
           "content": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_4_sA.mp3",
-          "studio_voice_label": "Simeon of Durham on the 866 Viki…"
+          "studio_voice_label": "Simeon of Durham on the 866 Viki…",
+          "target_stage": 1,
+          "evidential_move": "Links River Geography to Political Division",
+          "story_bridge": "Read Simeon of Durham's chronicle of 866 to verify how Northumbrian royal rivalry and York's Ouse river access handed the city to Viking raiders."
         },
         {
           "id": "mb_l4_source_b",
           "letter": "B",
-          "title": "Source B: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005)",
+          "title": "Source B: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum",
+          "type": "visual",
+          "provenance": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum, York.",
+          "citation": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum, York.",
+          "question_badge": "Archaeological Utility",
+          "question_type": "Archaeological Utility",
+          "question": "Why was archaeology at Coppergate (Source B) so transformative for historians studying Viking York?",
+          "model_answer": "Before the 1976–81 Coppergate dig, written monastic chronicles mostly portrayed Vikings as violent raiders, whereas preserved wooden bowls, leather shoes, and imported Rhineland pottery in Source B proved Jorvik was a peaceful, industrious craft and trading city.",
+          "context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away.",
+          "source_context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away.",
+          "teacher_notes": {
+            "source_context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away. **Class Discussion:** Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?",
+            "class_discussion": "Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?"
+          },
+          "image": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
+          "src": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
+          "image_alt": "Display case in the Yorkshire Museum exhibiting Viking-age York ceramic vessels including imported German Pingsdorf red-painted pottery, turned wooden bowls, and leather shoes",
+          "caption": "Excavated Viking-Age domestic ceramics, Rhineland red-painted Pingsdorf ware, turned wooden bowls, and leatherwork from York in the Yorkshire Museum (CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Replaces Raider Stereotypes With Workshop Craft",
+          "story_bridge": "Inspect these excavated wooden bowls, shoes, and imported pots from York to see how Coppergate archaeology proved Jorvik functioned as a busy manufacturing town."
+        },
+        {
+          "id": "mb_l4_source_c",
+          "letter": "C",
+          "title": "Source C: Coppergate Coin-Die & Moneyers’ Inscriptions from Tenth-Century Jorvik",
+          "type": "text",
+          "provenance": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust / British Museum).",
+          "citation": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust / British Museum).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can you infer from Source C about who controlled skilled minting and how identities blended in tenth-century Jorvik?",
+          "model_answer": "Source C shows that skilled Scandinavian craftsmen bearing Old Norse names like Arnketill and Thorfast ran Jorvik’s Coppergate mint, deliberately pairing Christian St Peter’s Latin title with Viking sword and Thor’s-hammer symbols to appeal to both communities.",
+          "context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking.",
+          "source_context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking.",
+          "teacher_notes": {
+            "source_context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking. **Class Discussion:** Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?",
+            "class_discussion": "Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?"
+          },
+          "quote": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
+          "text": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
+          "content": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_4_sC.mp3",
+          "studio_voice_label": "Coppergate Coin-Die & Moneyers’…",
+          "target_stage": 4,
+          "evidential_move": "Traces Hybrid Christian and Norse Identity",
+          "story_bridge": "Examine this tenth-century Coppergate coin-die bearing St Peter's Latin name beside Thor's hammer to see how Scandinavian moneyers bridged two faiths."
+        },
+        {
+          "id": "mb_l4_source_d",
+          "letter": "D",
+          "title": "Source D: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005)",
           "type": "text",
           "provenance": "Monk Byrhtferth of Ramsey Abbey, Life of St Oswald (written c995–1005; St Oswald served concurrently as Archbishop of York).",
           "citation": "Monk Byrhtferth of Ramsey Abbey, Life of St Oswald (written c995–1005; St Oswald served concurrently as Archbishop of York).",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How far can historians trust Byrhtferth’s claim of ‘thirty thousand’ residents in Source B, and what underlying truth about Anglo-Danish York still holds weight?",
+          "question": "How far can historians trust Byrhtferth’s claim of ‘thirty thousand’ residents in Source D, and what underlying truth about Anglo-Danish York still holds weight?",
           "model_answer": "Medieval chroniclers routinely inflated population numbers for dramatic praise, yet Byrhtferth’s close links to Archbishop Oswald of York make his testimony strong evidence that York remained a wealthy trading hub attracting Danish merchants decades after 954.",
           "context": "Because Ramsey Abbey had close ties to Archbishop Oswald of York, Byrhtferth knew northern England’s capital first-hand.",
           "source_context": "Because Ramsey Abbey had close ties to Archbishop Oswald of York, Byrhtferth knew northern England’s capital first-hand.",
@@ -4965,53 +5069,11 @@ export default {
           "quote": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
           "text": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
           "content": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_4_sB.mp3",
-          "studio_voice_label": "Byrhtferth of Ramsey Describes T…"
-        },
-        {
-          "id": "mb_l4_source_c",
-          "letter": "C",
-          "title": "Source C: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum",
-          "type": "visual",
-          "provenance": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum, York.",
-          "citation": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum, York.",
-          "question_badge": "Archaeological Utility",
-          "question_type": "Archaeological Utility",
-          "question": "Why was archaeology at Coppergate (Source C) so transformative for historians studying Viking York?",
-          "model_answer": "Before the 1976–81 Coppergate dig, written monastic chronicles mostly portrayed Vikings as violent raiders, whereas preserved wooden bowls, leather shoes, and imported Rhineland pottery in Source C proved Jorvik was a peaceful, industrious craft and trading city.",
-          "context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away.",
-          "source_context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away.",
-          "teacher_notes": {
-            "source_context": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away. **Class Discussion:** Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?",
-            "class_discussion": "Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?"
-          },
-          "image": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
-          "src": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
-          "image_alt": "Display case in the Yorkshire Museum exhibiting Viking-age York ceramic vessels including imported German Pingsdorf red-painted pottery, turned wooden bowls, and leather shoes",
-          "caption": "Excavated Viking-Age domestic ceramics, Rhineland red-painted Pingsdorf ware, turned wooden bowls, and leatherwork from York in the Yorkshire Museum (CC BY-SA 4.0)."
-        },
-        {
-          "id": "mb_l4_source_d",
-          "letter": "D",
-          "title": "Source D: Coppergate Coin-Die & Moneyers’ Inscriptions from Tenth-Century Jorvik",
-          "type": "text",
-          "provenance": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust / British Museum).",
-          "citation": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust / British Museum).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can you infer from Source D about who controlled skilled minting and how identities blended in tenth-century Jorvik?",
-          "model_answer": "Source D shows that skilled Scandinavian craftsmen bearing Old Norse names like Arnketill and Thorfast ran Jorvik’s Coppergate mint, deliberately pairing Christian St Peter’s Latin title with Viking sword and Thor’s-hammer symbols to appeal to both communities.",
-          "context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking.",
-          "source_context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking.",
-          "teacher_notes": {
-            "source_context": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking. **Class Discussion:** Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?",
-            "class_discussion": "Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?"
-          },
-          "quote": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
-          "text": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
-          "content": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_4_sD.mp3",
-          "studio_voice_label": "Coppergate Coin-Die & Moneyers’…"
+          "studio_voice_label": "Byrhtferth of Ramsey Describes T…",
+          "target_stage": 5,
+          "evidential_move": "Corroborates Post-954 Danish Commercial Prosperity",
+          "story_bridge": "Test Byrhtferth's proud estimate of York's wealth around AD 1000 to confirm that Anglo-Danish merchants kept trading decades after Eric Bloodaxe fell."
         },
         {
           "id": "mb_l4_source_e",
@@ -5033,7 +5095,10 @@ export default {
           "image": "/images/migrants_britain/l04_src_d_st_marys_abbey_york.jpg",
           "src": "/images/migrants_britain/l04_src_d_st_marys_abbey_york.jpg",
           "image_alt": "Pointed stone window arches of the medieval ruins of St Mary’s Abbey standing in green grounds beside the River Ouse just outside York’s walls",
-          "caption": "Ruins of St Mary’s Abbey in York, re-founded in 1088 on the site of the Anglo-Danish church of St Olaf built for Earl Siward of Northumbria in 1055 (CC BY-SA 2.0)."
+          "caption": "Ruins of St Mary’s Abbey in York, re-founded in 1088 on the site of the Anglo-Danish church of St Olaf built for Earl Siward of Northumbria in 1055 (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Illustrates Successive Viking and Norman Layers",
+          "story_bridge": "Study St Mary's Abbey ruins beside Byrhtferth's praise to see how Norman builders raised a stone abbey directly atop Earl Siward's Anglo-Danish church."
         }
       ],
       "vocab": [
@@ -5925,9 +5990,9 @@ export default {
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
         "source_context": {
           "Source A": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away. Class Discussion: Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?",
-          "Source B": "Because Ramsey Abbey had close ties to Archbishop Oswald of York, Byrhtferth knew northern England’s capital first-hand. Class Discussion: Why did Danish sea-merchants keep sailing peacefully to York long after Eric Bloodaxe was expelled in 954?",
-          "Source C": "When Osberht and Aella belatedly united to storm York in March 867, both kings were killed inside the breached walls. Class Discussion: Would the Great Heathen Army have succeeded in settling Yorkshire without that 866 Northumbrian civil war?",
-          "Source D": "Nearby Marygate and St Olave’s parish church still preserve the eleventh-century Scandinavian dedication right beside the Norman abbey. Class Discussion: Why did Norman kings fund grand stone abbeys and cathedrals in York immediately after crushing northern rebellions?",
+          "Source D": "Because Ramsey Abbey had close ties to Archbishop Oswald of York, Byrhtferth knew northern England’s capital first-hand. Class Discussion: Why did Danish sea-merchants keep sailing peacefully to York long after Eric Bloodaxe was expelled in 954?",
+          "Source B": "When Osberht and Aella belatedly united to storm York in March 867, both kings were killed inside the breached walls. Class Discussion: Would the Great Heathen Army have succeeded in settling Yorkshire without that 866 Northumbrian civil war?",
+          "Source C": "Nearby Marygate and St Olave’s parish church still preserve the eleventh-century Scandinavian dedication right beside the Norman abbey. Class Discussion: Why did Norman kings fund grand stone abbeys and cathedrals in York immediately after crushing northern rebellions?",
           "Source E": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking. Class Discussion: Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?"
         }
       },
@@ -6264,7 +6329,8 @@ export default {
             "title": "Documented Free Black Tudors in Sixteenth-Century England",
             "placement": "stage",
             "prose_hash": "3c81156e6544"
-          }
+          },
+          "pair_bridge": "Royal court trumpeter vs parish seamstress"
         },
         {
           "stage": 3,
@@ -6302,7 +6368,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l05_b4_drake_ship_1588_woodcut.jpg",
           "image_alt": "Sixteenth-century black-and-white woodcut print of an armed three-masted English galleon under billowing sails dated 1588",
-          "caption": "Sixteenth-century woodcut of an English ocean-going galleon (1588), symbolising the maritime trade networks that linked London to Amsterdam, Iberia, Africa, and the Americas (Public Domain)."
+          "caption": "Sixteenth-century woodcut of an English ocean-going galleon (1588), symbolising the maritime trade networks that linked London to Amsterdam, Iberia, Africa, and the Americas (Public Domain).",
+          "pair_bridge": "Expulsion statute vs commercial readmission plea"
         },
         {
           "stage": 5,
@@ -6513,36 +6580,13 @@ export default {
         {
           "id": "mb_l5_source_a",
           "letter": "A",
-          "title": "Source A: Preamble to Henry VIII’s Egyptians Act Targeting Romani Travellers (1530)",
-          "type": "text",
-          "provenance": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
-          "citation": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
-          "question_badge": "Official Hostility",
-          "question_type": "Official Hostility",
-          "question": "Why did Tudor authorities react so harshly toward Romani Gypsies in Source A compared with settled Protestant weavers?",
-          "model_answer": "Source A shows Tudor rulers feared mobile, masterless communities moving from shire to shire outside parish tax and church supervision, stereotyping Romani crafts and fortune-telling as criminal deception.",
-          "context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master.",
-          "source_context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master.",
-          "teacher_notes": {
-            "source_context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master. **Class Discussion:** What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?",
-            "class_discussion": "What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?"
-          },
-          "quote": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
-          "text": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
-          "content": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sA.mp3",
-          "studio_voice_label": "Preamble to Henry VIII’s Egyptia…"
-        },
-        {
-          "id": "mb_l5_source_b",
-          "letter": "B",
-          "title": "Source B: Westminster Tournament Roll Depicting Royal Trumpeter John Blanke (1511)",
+          "title": "Source A: Westminster Tournament Roll Depicting Royal Trumpeter John Blanke (1511)",
           "type": "visual",
           "provenance": "Illuminated vellum Westminster Tournament Roll (February 1511, College of Arms, London), celebrating the birth of Henry VIII and Catherine of Aragon’s son.",
           "citation": "Illuminated vellum Westminster Tournament Roll (February 1511, College of Arms, London), celebrating the birth of Henry VIII and Catherine of Aragon’s son.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "Looking closely at clothing, horses, and banners in Source B, how can you infer John Blanke’s standing among Henry VIII’s royal musicians in 1511?",
+          "question": "Looking closely at clothing, horses, and banners in Source A, how can you infer John Blanke’s standing among Henry VIII’s royal musicians in 1511?",
           "model_answer": "Painted in identical yellow-and-grey Tudor livery, mounted on horseback, and blowing a trumpet hung with Henry VIII’s royal arms alongside his white colleagues, Blanke visibly held equal rank and prestige within the royal court’s ceremonial retinue.",
           "context": "Blanke is the first Black Briton for whom both an identifiable visual portrait and written royal pay records survive.",
           "source_context": "Blanke is the first Black Briton for whom both an identifiable visual portrait and written royal pay records survive.",
@@ -6553,7 +6597,36 @@ export default {
           "image": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
           "src": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
           "image_alt": "Illuminated vellum roll from 1511 showing Black royal trumpeter John Blanke riding on horseback in yellow-and-grey Tudor livery wearing a green turban and blowing a long ceremonial trumpet hung with Henry VIII’s royal arms",
-          "caption": "John Blanke (centre, wearing a green head-wrap) riding among six mounted royal trumpeters on the 1511 Westminster Tournament Roll (College of Arms, Public Domain)."
+          "caption": "John Blanke (centre, wearing a green head-wrap) riding among six mounted royal trumpeters on the 1511 Westminster Tournament Roll (College of Arms, Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Evidences Free Black Musician's Court Standing",
+          "story_bridge": "Look closely at royal trumpeter John Blanke riding in Tudor livery on the 1511 Tournament Roll to confirm the status of free Black Tudor earners."
+        },
+        {
+          "id": "mb_l5_source_b",
+          "letter": "B",
+          "title": "Source B: Baptismal Entry for Mary Fillis of Morisco at St Botolph’s Aldgate (1597)",
+          "type": "text",
+          "provenance": "Parish Register Memorandum of Clerk Thomas Harridance at St Botolph without Aldgate, London, 3 June 1597 (London Metropolitan Archives).",
+          "citation": "Parish Register Memorandum of Clerk Thomas Harridance at St Botolph without Aldgate, London, 3 June 1597 (London Metropolitan Archives).",
+          "question_badge": "Community Voice",
+          "question_type": "Community Voice",
+          "question": "What can you infer from Source B about how African women integrated into Elizabethan London parishes?",
+          "model_answer": "Source B shows that Moroccan-born Mary Fillis learned a skilled seamstress trade in East Smithfield, chose adult baptism freely, and was welcomed into St Botolph’s parish community backed by her employer and local neighbours.",
+          "context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font.",
+          "source_context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font.",
+          "teacher_notes": {
+            "source_context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font. **Class Discussion:** How does Source B challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?",
+            "class_discussion": "How does Source B challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?"
+          },
+          "quote": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
+          "text": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
+          "content": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sB.mp3",
+          "studio_voice_label": "Baptismal Entry for Mary Fillis…",
+          "target_stage": 2,
+          "evidential_move": "Captures African Seamstress Integration in London",
+          "story_bridge": "Read Mary Fillis's 1597 Aldgate baptismal entry beside John Blanke's royal portrait to see how free African women lived and worked inside ordinary Tudor parishes."
         },
         {
           "id": "mb_l5_source_c",
@@ -6575,19 +6648,48 @@ export default {
           "image": "/images/migrants_britain/l05_src_c_james_ii_elephant_guinea_1686.jpg",
           "src": "/images/migrants_britain/l05_src_c_james_ii_elephant_guinea_1686.jpg",
           "image_alt": "Obverse and reverse of a 1686 English gold guinea coin of King James II showing a small elephant and castle mint-mark beneath the king’s bust",
-          "caption": "Gold guinea of King James II (1686) stamped beneath the royal bust with the elephant-and-castle emblem of the Royal African Company (Public Domain)."
+          "caption": "Gold guinea of King James II (1686) stamped beneath the royal bust with the elephant-and-castle emblem of the Royal African Company (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Links Crown Coinage to Slave-Trading Companies",
+          "story_bridge": "Inspect James II's 1686 elephant-and-castle gold guinea to see how royal charters bound Stuart monarchy, West African trade, and transatlantic enslavement together."
         },
         {
           "id": "mb_l5_source_d",
           "letter": "D",
-          "title": "Source D: Rabbi Menasseh ben Israel’s Humble Addresses to Oliver Cromwell (1655)",
+          "title": "Source D: Preamble to Henry VIII’s Egyptians Act Targeting Romani Travellers (1530)",
+          "type": "text",
+          "provenance": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
+          "citation": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
+          "question_badge": "Official Hostility",
+          "question_type": "Official Hostility",
+          "question": "Why did Tudor authorities react so harshly toward Romani Gypsies in Source D compared with settled Protestant weavers?",
+          "model_answer": "Source D shows Tudor rulers feared mobile, masterless communities moving from shire to shire outside parish tax and church supervision, stereotyping Romani crafts and fortune-telling as criminal deception.",
+          "context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master.",
+          "source_context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master.",
+          "teacher_notes": {
+            "source_context": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master. **Class Discussion:** What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?",
+            "class_discussion": "What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?"
+          },
+          "quote": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
+          "text": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
+          "content": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sD.mp3",
+          "studio_voice_label": "Preamble to Henry VIII’s Egyptia…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Tudor Hostility Toward Mobile Communities",
+          "story_bridge": "Read the preamble to Henry VIII's 1530 Egyptians Act to see how Tudor officials feared masterless Romani travellers outside settled parish control."
+        },
+        {
+          "id": "mb_l5_source_e",
+          "letter": "E",
+          "title": "Source E: Rabbi Menasseh ben Israel’s Humble Addresses to Oliver Cromwell (1655)",
           "type": "text",
           "provenance": "Rabbi Menasseh ben Israel of Amsterdam, To His Highnesse the Lord Protector of the Commonwealth of England, Scotland, and Ireland: The Humble Addresses (London, 1655).",
           "citation": "Rabbi Menasseh ben Israel of Amsterdam, To His Highnesse the Lord Protector of the Commonwealth of England, Scotland, and Ireland: The Humble Addresses (London, 1655).",
           "question_badge": "Migrant Perspective",
           "question_type": "Migrant Perspective",
-          "question": "How did Menasseh ben Israel persuade Oliver Cromwell in Source D to allow Jewish readmission?",
-          "model_answer": "Alongside religious appeals, Menasseh shrewdly argued in Source D that welcoming Sephardic Jewish merchants would divert global shipping, silver, and trade networks away from rival Amsterdam into English ports.",
+          "question": "How did Menasseh ben Israel persuade Oliver Cromwell in Source E to allow Jewish readmission?",
+          "model_answer": "Alongside religious appeals, Menasseh shrewdly argued in Source E that welcoming Sephardic Jewish merchants would divert global shipping, silver, and trade networks away from rival Amsterdam into English ports.",
           "context": "Cromwell had passed the 1651 Navigation Act to challenge Dutch maritime dominance, making Jewish commercial networks in Spain’s empire doubly attractive.",
           "source_context": "Cromwell had passed the 1651 Navigation Act to challenge Dutch maritime dominance, making Jewish commercial networks in Spain’s empire doubly attractive.",
           "teacher_notes": {
@@ -6597,31 +6699,11 @@ export default {
           "quote": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
           "text": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
           "content": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sD.mp3",
-          "studio_voice_label": "Rabbi Menasseh ben Israel’s Humb…"
-        },
-        {
-          "id": "mb_l5_source_e",
-          "letter": "E",
-          "title": "Source E: Baptismal Entry for Mary Fillis of Morisco at St Botolph’s Aldgate (1597)",
-          "type": "text",
-          "provenance": "Parish Register Memorandum of Clerk Thomas Harridance at St Botolph without Aldgate, London, 3 June 1597 (London Metropolitan Archives).",
-          "citation": "Parish Register Memorandum of Clerk Thomas Harridance at St Botolph without Aldgate, London, 3 June 1597 (London Metropolitan Archives).",
-          "question_badge": "Community Voice",
-          "question_type": "Community Voice",
-          "question": "What can you infer from Source E about how African women integrated into Elizabethan London parishes?",
-          "model_answer": "Source E shows that Moroccan-born Mary Fillis learned a skilled seamstress trade in East Smithfield, chose adult baptism freely, and was welcomed into St Botolph’s parish community backed by her employer and local neighbours.",
-          "context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font.",
-          "source_context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font.",
-          "teacher_notes": {
-            "source_context": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font. **Class Discussion:** How does Source E challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?",
-            "class_discussion": "How does Source E challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?"
-          },
-          "quote": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
-          "text": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
-          "content": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_5_sE.mp3",
-          "studio_voice_label": "Baptismal Entry for Mary Fillis…"
+          "studio_voice_label": "Rabbi Menasseh ben Israel’s Humb…",
+          "target_stage": 4,
+          "evidential_move": "Appeals to Cromwell's Maritime Trade Rivalry",
+          "story_bridge": "Read Rabbi Menasseh ben Israel's 1655 petition alongside the harsh Romani expulsion law to compare why Cromwell welcomed Sephardic merchants into London."
         }
       ],
       "vocab": [
@@ -7317,11 +7399,11 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
         "source_context": {
-          "Source A": "Blanke is the first Black Briton for whom both an identifiable visual portrait and written royal pay records survive. Class Discussion: Why is matching the 1511 painted roll with Henry VIII’s treasury wage warrants so valuable for historians?",
-          "Source B": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font. Class Discussion: How does Source E challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?",
+          "Source D": "Blanke is the first Black Briton for whom both an identifiable visual portrait and written royal pay records survive. Class Discussion: Why is matching the 1511 painted roll with Henry VIII’s treasury wage warrants so valuable for historians?",
+          "Source A": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font. Class Discussion: How does Source B challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?",
           "Source C": "Between 1672 and 1689 the Royal African Company transported roughly 90,000–100,000 enslaved Africans to Caribbean and American colonies, shifting British legal and racial attitudes. Class Discussion: How did the rise of the Royal African Company alter the status of Africans arriving in late-seventeenth-century English ports compared with John Blanke’s era?",
-          "Source D": "Cromwell had passed the 1651 Navigation Act to challenge Dutch maritime dominance, making Jewish commercial networks in Spain’s empire doubly attractive. Class Discussion: Why did Cromwell allow Jewish worship informally in 1656 rather than pushing a formal bill through a divided Parliament?",
-          "Source E": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master. Class Discussion: What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?"
+          "Source E": "Cromwell had passed the 1651 Navigation Act to challenge Dutch maritime dominance, making Jewish commercial networks in Spain’s empire doubly attractive. Class Discussion: Why did Cromwell allow Jewish worship informally in 1656 rather than pushing a formal bill through a divided Parliament?",
+          "Source B": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master. Class Discussion: What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?"
         }
       },
       "pair_share": {
@@ -7660,7 +7742,8 @@ export default {
             "title": "Why Tudor and Stuart Authorities Protected Stranger Churches",
             "placement": "stage",
             "prose_hash": "d76452be572f"
-          }
+          },
+          "pair_bridge": "Edward VI's Dutch church vs Charles II's synagogue"
         },
         {
           "stage": 3,
@@ -7917,7 +8000,10 @@ export default {
           "text": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon.",
           "content": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_6_sA.mp3",
-          "studio_voice_label": "Edward Hall’s Chronicle on Londo…"
+          "studio_voice_label": "Edward Hall’s Chronicle on Londo…",
+          "target_stage": 1,
+          "evidential_move": "Shows Guild Jealousy Meeting Royal Suppression",
+          "story_bridge": "Read Edward Hall's account of Evil May Day 1517 to trace how apprentice hostility flared against foreign artisans before royal troops crushed the riot."
         },
         {
           "id": "mb_l6_source_b",
@@ -7939,64 +8025,22 @@ export default {
           "image": "/images/migrants_britain/l06_src_a_dutch_church_austin_friars.jpg",
           "src": "/images/migrants_britain/l06_src_a_dutch_church_austin_friars.jpg",
           "image_alt": "Exterior stone walls and spire of the Dutch Church at Austin Friars in the City of London, site of the oldest Dutch-language Protestant congregation in the world since 1550",
-          "caption": "The Dutch Church at Austin Friars in the City of London, granted by Royal Charter of King Edward VI in July 1550 to Low Countries Protestant refugees (CC BY 2.0; rebuilt after 1940 Blitz on its 1550 site)."
+          "caption": "The Dutch Church at Austin Friars in the City of London, granted by Royal Charter of King Edward VI in July 1550 to Low Countries Protestant refugees (CC BY 2.0; rebuilt after 1940 Blitz on its 1550 site).",
+          "target_stage": 2,
+          "evidential_move": "Illustrates Chartered Self-Rule for Stranger Churches",
+          "story_bridge": "Examine Austin Friars in London to understand how Edward VI's 1550 royal charter let Dutch and French refugees worship freely and support their own poor."
         },
         {
           "id": "mb_l6_source_c",
           "letter": "C",
-          "title": "Source C: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
-          "type": "text",
-          "provenance": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir William Dugdale’s History of Imbanking and Draining (1662).",
-          "citation": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir William Dugdale’s History of Imbanking and Draining (1662).",
-          "question_badge": "Local Resistance",
-          "question_type": "Local Resistance",
-          "question": "Why did local Fenland villagers (‘Fen Tigers’) oppose Cornelius Vermuyden’s Dutch drainage engineers according to Source C?",
-          "model_answer": "Source C reveals that draining marshes into dry cattle and grain estates destroyed commoners’ traditional free livelihoods catching fish, wildfowl, and thatch-reeds, enriching wealthy investors and migrant settlers at poor locals’ expense.",
-          "context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney.",
-          "source_context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney.",
-          "teacher_notes": {
-            "source_context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney. **Class Discussion:** Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?",
-            "class_discussion": "Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?"
-          },
-          "quote": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
-          "text": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
-          "content": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sC.mp3",
-          "studio_voice_label": "Protest Ballad of the ‘Powte’s C…"
-        },
-        {
-          "id": "mb_l6_source_d",
-          "letter": "D",
-          "title": "Source D: Claes Jansz Visscher’s Engraved Panorama of Thames Shipping (1616)",
-          "type": "visual",
-          "provenance": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
-          "citation": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
-          "question_badge": "Economic Scale",
-          "question_type": "Economic Scale",
-          "question": "How does Source D help explain why London absorbed tens of thousands of migrants more smoothly after 1600 than smaller medieval towns?",
-          "model_answer": "Source D depicts London’s vast expanding riverside suburbs such as Southwark and East Smithfield alongside dense international shipping, showing an economy growing rapidly enough to employ thousands of weavers, brewers, sailors, and printers.",
-          "context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700.",
-          "source_context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700.",
-          "teacher_notes": {
-            "source_context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700. **Class Discussion:** Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?",
-            "class_discussion": "Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?"
-          },
-          "image": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
-          "src": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
-          "image_alt": "Wide 1616 copperplate panorama of London across the River Thames by Dutch artist Claes Jansz Visscher showing Old St Paul’s, London Bridge, Southwark theatres, and dozens of merchant ships",
-          "caption": "Claes Jansz Visscher’s 1616 panorama of London across the River Thames (‘Thamesis Fluvius’), swarming with Dutch, French, and English merchant vessels (Public Domain)."
-        },
-        {
-          "id": "mb_l6_source_e",
-          "letter": "E",
-          "title": "Source E: Samuel Pepys Visits the Synagogue at Creechurch Lane (14 October 1663)",
+          "title": "Source C: Samuel Pepys Visits the Synagogue at Creechurch Lane (14 October 1663)",
           "type": "text",
           "provenance": "Diary of naval administrator Samuel Pepys, entry for 14 October 1663, describing a peaceful public visit to Creechurch Lane Synagogue in Aldgate, London.",
           "citation": "Diary of naval administrator Samuel Pepys, entry for 14 October 1663, describing a peaceful public visit to Creechurch Lane Synagogue in Aldgate, London.",
           "question_badge": "Social Attitudes",
           "question_type": "Social Attitudes",
-          "question": "What does Pepys’s diary entry in Source E suggest about the status of London’s readmitted Jewish community under Charles II?",
-          "model_answer": "Source E shows that seven years after Cromwell’s 1656 readmission, Sephardic Jews worshipped openly in Aldgate under King Charles II’s protection, attracting curious, peaceful visits from respectable London officials and their wives.",
+          "question": "What does Pepys’s diary entry in Source C suggest about the status of London’s readmitted Jewish community under Charles II?",
+          "model_answer": "Source C shows that seven years after Cromwell’s 1656 readmission, Sephardic Jews worshipped openly in Aldgate under King Charles II’s protection, attracting curious, peaceful visits from respectable London officials and their wives.",
           "context": "In 1664 Charles II’s Privy Council formally confirmed in writing that London’s Jews could continue living and worshipping unmolested so long as they kept the peace.",
           "source_context": "In 1664 Charles II’s Privy Council formally confirmed in writing that London’s Jews could continue living and worshipping unmolested so long as they kept the peace.",
           "teacher_notes": {
@@ -8006,8 +8050,62 @@ export default {
           "quote": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
           "text": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
           "content": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sE.mp3",
-          "studio_voice_label": "Samuel Pepys Visits the Synagogu…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sC.mp3",
+          "studio_voice_label": "Samuel Pepys Visits the Synagogu…",
+          "target_stage": 2,
+          "evidential_move": "Confirms Peaceful Synagogue Worship Under Charles II",
+          "story_bridge": "Read Samuel Pepys's 1663 diary visit to Creechurch Lane beside Austin Friars to see how Stuart royal protection shielded Jewish worship alongside Stranger Churches."
+        },
+        {
+          "id": "mb_l6_source_d",
+          "letter": "D",
+          "title": "Source D: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
+          "type": "text",
+          "provenance": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir William Dugdale’s History of Imbanking and Draining (1662).",
+          "citation": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir William Dugdale’s History of Imbanking and Draining (1662).",
+          "question_badge": "Local Resistance",
+          "question_type": "Local Resistance",
+          "question": "Why did local Fenland villagers (‘Fen Tigers’) oppose Cornelius Vermuyden’s Dutch drainage engineers according to Source D?",
+          "model_answer": "Source D reveals that draining marshes into dry cattle and grain estates destroyed commoners’ traditional free livelihoods catching fish, wildfowl, and thatch-reeds, enriching wealthy investors and migrant settlers at poor locals’ expense.",
+          "context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney.",
+          "source_context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney.",
+          "teacher_notes": {
+            "source_context": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney. **Class Discussion:** Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?",
+            "class_discussion": "Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?"
+          },
+          "quote": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
+          "text": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
+          "content": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sD.mp3",
+          "studio_voice_label": "Protest Ballad of the ‘Powte’s C…",
+          "target_stage": 3,
+          "evidential_move": "Voices Fenland Resistance to Dutch Drainage",
+          "story_bridge": "Read this protest ballad against Vermuyden's canals to understand why Fenlanders fought drainage works that destroyed common fishing and reed beds."
+        },
+        {
+          "id": "mb_l6_source_e",
+          "letter": "E",
+          "title": "Source E: Claes Jansz Visscher’s Engraved Panorama of Thames Shipping (1616)",
+          "type": "visual",
+          "provenance": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
+          "citation": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
+          "question_badge": "Economic Scale",
+          "question_type": "Economic Scale",
+          "question": "How does Source E help explain why London absorbed tens of thousands of migrants more smoothly after 1600 than smaller medieval towns?",
+          "model_answer": "Source E depicts London’s vast expanding riverside suburbs such as Southwark and East Smithfield alongside dense international shipping, showing an economy growing rapidly enough to employ thousands of weavers, brewers, sailors, and printers.",
+          "context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700.",
+          "source_context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700.",
+          "teacher_notes": {
+            "source_context": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700. **Class Discussion:** Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?",
+            "class_discussion": "Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?"
+          },
+          "image": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
+          "src": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
+          "image_alt": "Wide 1616 copperplate panorama of London across the River Thames by Dutch artist Claes Jansz Visscher showing Old St Paul’s, London Bridge, Southwark theatres, and dozens of merchant ships",
+          "caption": "Claes Jansz Visscher’s 1616 panorama of London across the River Thames (‘Thamesis Fluvius’), swarming with Dutch, French, and English merchant vessels (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Visualises Commercial Scale Absorbing Urban Newcomers",
+          "story_bridge": "Study Claes Jansz Visscher's 1616 Thames panorama to picture the booming London river economy that absorbed printers, court artists, and merchant capital."
         }
       ],
       "vocab": [
@@ -8707,9 +8805,9 @@ export default {
         "source_context": {
           "Source A": "Austin Friars became the mother church and model for Stranger congregations subsequently established in Sandwich, Norwich, Colchester, and Maidstone. Class Discussion: Why did making Stranger Churches pay for their own poor relief defuse so much potential hostility from English ratepayers?",
           "Source B": "Queen Catherine of Aragon famously knelt before Henry VIII at Westminster Hall to win pardons for 400 young prisoners after thirteen ringleaders were executed. Class Discussion: Why did Evil May Day result in property looting and zero migrant deaths, whereas 1381 had killed dozens of Flemings?",
-          "Source C": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney. Class Discussion: Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?",
-          "Source D": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700. Class Discussion: Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?",
-          "Source E": "In 1664 Charles II’s Privy Council formally confirmed in writing that London’s Jews could continue living and worshipping unmolested so long as they kept the peace. Class Discussion: How does Pepys’s calm curiosity in 1663 contrast with thirteenth-century attitudes before the 1290 Expulsion?"
+          "Source D": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney. Class Discussion: Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?",
+          "Source E": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700. Class Discussion: Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?",
+          "Source C": "In 1664 Charles II’s Privy Council formally confirmed in writing that London’s Jews could continue living and worshipping unmolested so long as they kept the peace. Class Discussion: How does Pepys’s calm curiosity in 1663 contrast with thirteenth-century attitudes before the 1290 Expulsion?"
         }
       },
       "pair_share": {
@@ -9089,7 +9187,8 @@ export default {
             "title": "From Sandwich’s Harbour to Canterbury’s Crypt (1560–1590s)",
             "placement": "stage",
             "prose_hash": "734d597b4af9"
-          }
+          },
+          "pair_bridge": "Civic settlement articles vs riverside loom houses"
         },
         {
           "stage": 5,
@@ -9295,24 +9394,28 @@ export default {
         {
           "id": "mb_l7_source_a",
           "letter": "A",
-          "title": "Source A: Historic Timber-Framed Weavers’ Houses Beside the River Stour, Canterbury",
-          "type": "visual",
-          "provenance": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour, Canterbury.",
-          "citation": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour, Canterbury.",
-          "question_badge": "Economic Geography",
-          "question_type": "Economic Geography",
-          "question": "Why were riverside buildings with wide upper windows like those in Source A essential to the Walloons’ role in Canterbury’s economy?",
-          "model_answer": "Wide upper windows maximised daylight for intricate silk and bombazine loom-work, while direct access to the clean River Stour below allowed dyers and fullers to wash fleeces and rinse dyed yarn straight from the workshops.",
-          "context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor.",
-          "source_context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor.",
+          "title": "Source A: Queen Elizabeth I’s Letters Patent for Sandwich Strangers (6 July 1561)",
+          "type": "text",
+          "provenance": "Royal Letters Patent of Queen Elizabeth I issued at Westminster on 6 July 1561 (Patent Rolls, 3 Elizabeth I, The National Archives).",
+          "citation": "Royal Letters Patent of Queen Elizabeth I issued at Westminster on 6 July 1561 (Patent Rolls, 3 Elizabeth I, The National Archives).",
+          "question_badge": "Official Authority",
+          "question_type": "Official Authority",
+          "question": "What careful conditions did Elizabeth I write into Source A to satisfy both Sandwich’s economy and local English workers?",
+          "model_answer": "Source A capped the initial settlement at twenty to twenty-five households and restricted newcomers specifically to fishing or weaving new fabrics (‘says and bays’) not previously made in England, protecting existing English trades from direct competition.",
+          "context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone.",
+          "source_context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone.",
           "teacher_notes": {
-            "source_context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor. **Class Discussion:** Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?",
-            "class_discussion": "Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?"
+            "source_context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone. **Class Discussion:** Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?",
+            "class_discussion": "Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?"
           },
-          "image": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
-          "src": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
-          "image_alt": "Tall sixteenth-century timber-framed gabled weavers’ houses rising directly from the stone bank of the River Stour in Canterbury",
-          "caption": "Tall gabled sixteenth-century weavers’ houses directly flanking the River Stour in Canterbury, built with wide upper-floor casement windows to light silk and worsted looms (CC BY 2.0)."
+          "quote": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
+          "text": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
+          "content": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_7_sA.mp3",
+          "studio_voice_label": "Queen Elizabeth I’s Letters Pate…",
+          "target_stage": 1,
+          "evidential_move": "Restricts Newcomers to Non-Competing Textile Trades",
+          "story_bridge": "Check Elizabeth I's July 1561 Letters Patent for Sandwich to see how royal conditions welcomed twenty-five Stranger households while protecting existing English crafts."
         },
         {
           "id": "mb_l7_source_b",
@@ -9335,30 +9438,35 @@ export default {
           "text": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend.",
           "content": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_7_sB.mp3",
-          "studio_voice_label": "Letter from Flemish Refugee Jan…"
+          "studio_voice_label": "Letter from Flemish Refugee Jan…",
+          "target_stage": 2,
+          "evidential_move": "Reveals Chain Migration Incentives and Guild Limits",
+          "story_bridge": "Read Flemish weaver Jan Govertsen's 1567 letter home to see how religious safety and steady pay in bays drew relatives to Sandwich, provided they avoided retail."
         },
         {
           "id": "mb_l7_source_c",
           "letter": "C",
-          "title": "Source C: Queen Elizabeth I’s Letters Patent for Sandwich Strangers (6 July 1561)",
-          "type": "text",
-          "provenance": "Royal Letters Patent of Queen Elizabeth I issued at Westminster on 6 July 1561 (Patent Rolls, 3 Elizabeth I, The National Archives).",
-          "citation": "Royal Letters Patent of Queen Elizabeth I issued at Westminster on 6 July 1561 (Patent Rolls, 3 Elizabeth I, The National Archives).",
-          "question_badge": "Official Authority",
-          "question_type": "Official Authority",
-          "question": "What careful conditions did Elizabeth I write into Source C to satisfy both Sandwich’s economy and local English workers?",
-          "model_answer": "Source C capped the initial settlement at twenty to twenty-five households and restricted newcomers specifically to fishing or weaving new fabrics (‘says and bays’) not previously made in England, protecting existing English trades from direct competition.",
-          "context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone.",
-          "source_context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone.",
+          "title": "Source C: Historic Timber-Framed Weavers’ Houses Beside the River Stour, Canterbury",
+          "type": "visual",
+          "provenance": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour, Canterbury.",
+          "citation": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour, Canterbury.",
+          "question_badge": "Economic Geography",
+          "question_type": "Economic Geography",
+          "question": "Why were riverside buildings with wide upper windows like those in Source C essential to the Walloons’ role in Canterbury’s economy?",
+          "model_answer": "Wide upper windows maximised daylight for intricate silk and bombazine loom-work, while direct access to the clean River Stour below allowed dyers and fullers to wash fleeces and rinse dyed yarn straight from the workshops.",
+          "context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor.",
+          "source_context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor.",
           "teacher_notes": {
-            "source_context": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone. **Class Discussion:** Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?",
-            "class_discussion": "Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?"
+            "source_context": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor. **Class Discussion:** Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?",
+            "class_discussion": "Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?"
           },
-          "quote": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
-          "text": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
-          "content": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_7_sC.mp3",
-          "studio_voice_label": "Queen Elizabeth I’s Letters Pate…"
+          "image": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
+          "src": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
+          "image_alt": "Tall sixteenth-century timber-framed gabled weavers’ houses rising directly from the stone bank of the River Stour in Canterbury",
+          "caption": "Tall gabled sixteenth-century weavers’ houses directly flanking the River Stour in Canterbury, built with wide upper-floor casement windows to light silk and worsted looms (CC BY 2.0).",
+          "target_stage": 4,
+          "evidential_move": "Links Workshop Architecture to Cloth Production",
+          "story_bridge": "Inspect these Canterbury weavers' houses overhanging the Stour to see how tall loom windows and direct river access powered Walloon silk production."
         },
         {
           "id": "mb_l7_source_d",
@@ -9381,7 +9489,10 @@ export default {
           "text": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops.",
           "content": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_7_sD.mp3",
-          "studio_voice_label": "Canterbury’s 1575 Articles Grant…"
+          "studio_voice_label": "Canterbury’s 1575 Articles Grant…",
+          "target_stage": 4,
+          "evidential_move": "Details Mutual Bargain Between Town and Walloons",
+          "story_bridge": "Read Canterbury's 1575 Articles alongside the Stour weavers' houses to verify how council rents, French schools, and self-funded poor relief balanced civic interests."
         },
         {
           "id": "mb_l7_source_e",
@@ -9403,7 +9514,10 @@ export default {
           "image": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg",
           "src": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg",
           "image_alt": "Street view along King Street in Sandwich, Kent, showing the whitewashed Flemish-brick facade of the Old Dutch House with moulded pilasters, oval medallions, and curved scroll ornaments beneath a straight tiled roof, beside a red-brick gabled house and green shopfront",
-          "caption": "The Old Dutch House on King Street in Sandwich, displaying Low Countries moulded brick pilasters, oval medallions, and curved scroll ornaments behind multi-pane sash windows (CC BY-SA 2.0)."
+          "caption": "The Old Dutch House on King Street in Sandwich, displaying Low Countries moulded brick pilasters, oval medallions, and curved scroll ornaments behind multi-pane sash windows (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Evidences Lasting Flemish Stamp on Streetscape",
+          "story_bridge": "Examine this moulded Dutch brick facade on King Street to see how settled Flemish weavers reinvested profits into Sandwich's permanent architecture."
         }
       ],
       "vocab": [
@@ -10099,9 +10213,9 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
         "source_context": {
-          "Source A": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone. Class Discussion: Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?",
+          "Source C": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone. Class Discussion: Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?",
           "Source B": "Contemporary visitors in the 1570s remarked that Flemish tenants had repaired scores of ruined timber houses across Sandwich. Class Discussion: How can surviving street architecture help historians test written claims that migrants revitalised declining towns?",
-          "Source C": "Canterbury Cathedral’s western undercroft (crypt) was fitted out for Walloon services and has hosted French Protestant worship ever since 1576. Class Discussion: Which clause in Source D mattered most for keeping long-term peace on Canterbury’s streets?",
+          "Source A": "Canterbury Cathedral’s western undercroft (crypt) was fitted out for Walloon services and has hosted French Protestant worship ever since 1576. Class Discussion: Which clause in Source D mattered most for keeping long-term peace on Canterbury’s streets?",
           "Source D": "Personal letters home triggered chain migration that multiplied Sandwich’s Stranger community sixfold within ten years. Class Discussion: Why are personal letters written home by migrants such valuable evidence alongside official town council minutes?",
           "Source E": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor. Class Discussion: Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?"
         }
@@ -10412,7 +10526,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
           "image_alt": "Georgian brick townhouses along Fournier Street in Spitalfields showing distinctive wide third-floor glazed attic windows built to light Huguenot silk weavers’ looms",
-          "caption": "Tall brick townhouses along Fournier Street in Spitalfields, built with wide top-floor ‘weaver’s windows’ to flood silk-weaving attics with natural daylight (CC BY-SA 2.0)."
+          "caption": "Tall brick townhouses along Fournier Street in Spitalfields, built with wide top-floor ‘weaver’s windows’ to flood silk-weaving attics with natural daylight (CC BY-SA 2.0).",
+          "pair_bridge": "London diarist vs Devon refugee memoir"
         },
         {
           "stage": 3,
@@ -10683,37 +10798,14 @@ export default {
         {
           "id": "mb_l8_source_a",
           "letter": "A",
-          "title": "Source A: Diarist John Evelyn Responds to the Revocation of the Edict of Nantes (3 November 1685)",
-          "type": "text",
-          "provenance": "Diary of English writer and Royal Society fellow John Evelyn, entry for 3 November 1685.",
-          "citation": "Diary of English writer and Royal Society fellow John Evelyn, entry for 3 November 1685.",
-          "question_badge": "Source Provenance",
-          "question_type": "Source Provenance",
-          "question": "What tension between royal censorship under James II and popular English feeling does John Evelyn reveal in Source A?",
-          "model_answer": "Source A shows that although Catholic King James II’s official ‘London Gazette’ initially downplayed French atrocities to avoid offending Louis XIV, ordinary English Protestants viewed Huguenots as skilled, pious victims deserving generous charity.",
-          "context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England.",
-          "source_context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England.",
-          "teacher_notes": {
-            "source_context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England. **Class Discussion:** Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?",
-            "class_discussion": "Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?"
-          },
-          "quote": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
-          "text": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
-          "content": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sA.mp3",
-          "studio_voice_label": "Diarist John Evelyn Responds to…"
-        },
-        {
-          "id": "mb_l8_source_b",
-          "letter": "B",
-          "title": "Source B: Contemporary Dutch Print Depicting the Dragonnades in France (1686)",
+          "title": "Source A: Contemporary Dutch Print Depicting the Dragonnades in France (1686)",
           "type": "visual",
           "provenance": "Illustrated broadsheet engraving published in the Netherlands in 1686 documenting the dragonnades, demolition of Huguenot temples, and maritime escape.",
           "citation": "Illustrated broadsheet engraving published in the Netherlands in 1686 documenting the dragonnades, demolition of Huguenot temples, and maritime escape.",
           "question_badge": "Public Sympathy",
           "question_type": "Public Sympathy",
-          "question": "How did illustrated prints like Source B shape the reception of Huguenot refugees in England in 1685–87?",
-          "model_answer": "Widely circulated prints and translated eyewitness accounts like Source B horrified English Protestants with scenes of demolished churches and abused families, inspiring over £40,000–£64,000 in nationwide parish Royal Bounty donations.",
+          "question": "How did illustrated prints like Source A shape the reception of Huguenot refugees in England in 1685–87?",
+          "model_answer": "Widely circulated prints and translated eyewitness accounts like Source A horrified English Protestants with scenes of demolished churches and abused families, inspiring over £40,000–£64,000 in nationwide parish Royal Bounty donations.",
           "context": "Fear that Catholic King James II might copy Louis XIV’s absolutism made helping Huguenots a patriotic Protestant cause across England.",
           "source_context": "Fear that Catholic King James II might copy Louis XIV’s absolutism made helping Huguenots a patriotic Protestant cause across England.",
           "teacher_notes": {
@@ -10723,41 +10815,48 @@ export default {
           "image": "/images/migrants_britain/l08_src_a_huguenot_persecution_print_1686.jpg",
           "src": "/images/migrants_britain/l08_src_a_huguenot_persecution_print_1686.jpg",
           "image_alt": "Detailed 1686 multi-scene copperplate broadsheet titled Tirannien Tegen de Gereformeerden in Vrankryk depicting French soldiers demolishing Protestant churches, torturing families, and refugees escaping in small boats",
-          "caption": "Contemporary 1686 Dutch print (‘Tyrannies Against the Reformed in France’, Rijksmuseum, CC0), widely circulated in England to stir sympathy and Royal Bounty donations for fleeing Huguenots."
+          "caption": "Contemporary 1686 Dutch print (‘Tyrannies Against the Reformed in France’, Rijksmuseum, CC0), widely circulated in England to stir sympathy and Royal Bounty donations for fleeing Huguenots.",
+          "target_stage": 1,
+          "evidential_move": "Explains Persecution Driving Cross-Channel Flight",
+          "story_bridge": "Examine this 1686 Dutch print of Louis XIV's dragonnades to see the violent raids that drove up to fifty thousand French Protestants across the Channel."
+        },
+        {
+          "id": "mb_l8_source_b",
+          "letter": "B",
+          "title": "Source B: Diarist John Evelyn Responds to the Revocation of the Edict of Nantes (3 November 1685)",
+          "type": "text",
+          "provenance": "Diary of English writer and Royal Society fellow John Evelyn, entry for 3 November 1685.",
+          "citation": "Diary of English writer and Royal Society fellow John Evelyn, entry for 3 November 1685.",
+          "question_badge": "Source Provenance",
+          "question_type": "Source Provenance",
+          "question": "What tension between royal censorship under James II and popular English feeling does John Evelyn reveal in Source B?",
+          "model_answer": "Source B shows that although Catholic King James II’s official ‘London Gazette’ initially downplayed French atrocities to avoid offending Louis XIV, ordinary English Protestants viewed Huguenots as skilled, pious victims deserving generous charity.",
+          "context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England.",
+          "source_context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England.",
+          "teacher_notes": {
+            "source_context": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England. **Class Discussion:** Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?",
+            "class_discussion": "Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?"
+          },
+          "quote": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
+          "text": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
+          "content": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sB.mp3",
+          "studio_voice_label": "Diarist John Evelyn Responds to…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Tension Between Crown Silence and Charity",
+          "story_bridge": "Read John Evelyn's November 1685 diary to spot the clash between James II's cautious silence and fierce English Protestant generosity toward Huguenots."
         },
         {
           "id": "mb_l8_source_c",
           "letter": "C",
-          "title": "Source C: Blue Plaque & Georgian Silk-Master’s House at 2 Princelet Street, Spitalfields",
-          "type": "visual",
-          "provenance": "Early Georgian brick townhouse at 2 Princelet Street, Spitalfields (London E1), home from c1730 to silk designer Anna Maria Garthwaite working for Huguenot master weavers.",
-          "citation": "Early Georgian brick townhouse at 2 Princelet Street, Spitalfields (London E1), home from c1730 to silk designer Anna Maria Garthwaite working for Huguenot master weavers.",
-          "question_badge": "Built Environment",
-          "question_type": "Built Environment",
-          "question": "How does the streetscape of Princelet and Fournier Streets in Source C reflect the economic success of Spitalfields Huguenots?",
-          "model_answer": "Substantial three- and four-storey brick townhouses in Source C prove that master Huguenot silk-merchants progressed rapidly from penniless 1685 refugees to prosperous employers shaping whole Georgian streets around Christ Church Spitalfields.",
-          "context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration.",
-          "source_context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration.",
-          "teacher_notes": {
-            "source_context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration. **Class Discussion:** Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?",
-            "class_discussion": "Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?"
-          },
-          "image": "/images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg",
-          "src": "/images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg",
-          "image_alt": "Early eighteenth-century brick silk-master’s house at 2 Princelet Street in Spitalfields bearing a blue plaque to silk designer Anna Maria Garthwaite with Christ Church Spitalfields visible at the end of the street",
-          "caption": "2 Princelet Street in Spitalfields, built in the early 1700s in the heart of Huguenot silk-weaving London, where master weavers collaborated with designer Anna Maria Garthwaite (CC BY-SA 4.0)."
-        },
-        {
-          "id": "mb_l8_source_d",
-          "letter": "D",
-          "title": "Source D: Memoir of Huguenot Refugee Jacques Fontaine Escaping to Barnstaple (1685)",
+          "title": "Source C: Memoir of Huguenot Refugee Jacques Fontaine Escaping to Barnstaple (1685)",
           "type": "text",
           "provenance": "Reverend Jacques Fontaine, Memoirs of a Huguenot Family (written 1722 for his children, describing his December 1685 landing in north Devon).",
           "citation": "Reverend Jacques Fontaine, Memoirs of a Huguenot Family (written 1722 for his children, describing his December 1685 landing in north Devon).",
           "question_badge": "Migrant Perspective",
           "question_type": "Migrant Perspective",
-          "question": "What does Jacques Fontaine’s memoir in Source D reveal about provincial English responses to Huguenot refugees?",
-          "model_answer": "Source D shows that even in smaller south-western ports like Barnstaple, local households and magistrates welcomed destitute Huguenots with free lodging, French worship space, and startup credit—though Fontaine later noted jealous shopkeepers once his business prospered.",
+          "question": "What does Jacques Fontaine’s memoir in Source C reveal about provincial English responses to Huguenot refugees?",
+          "model_answer": "Source C shows that even in smaller south-western ports like Barnstaple, local households and magistrates welcomed destitute Huguenots with free lodging, French worship space, and startup credit—though Fontaine later noted jealous shopkeepers once his business prospered.",
           "context": "Fontaine’s candid memoir records both heartwarming initial charity in 1685 and later commercial rivalry from local Barnstaple grocers when he undercut prices.",
           "source_context": "Fontaine’s candid memoir records both heartwarming initial charity in 1685 and later commercial rivalry from local Barnstaple grocers when he undercut prices.",
           "teacher_notes": {
@@ -10767,8 +10866,36 @@ export default {
           "quote": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
           "text": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
           "content": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sD.mp3",
-          "studio_voice_label": "Memoir of Huguenot Refugee Jacqu…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sC.mp3",
+          "studio_voice_label": "Memoir of Huguenot Refugee Jacqu…",
+          "target_stage": 2,
+          "evidential_move": "Illustrates Warm Provincial Welcome in Devon",
+          "story_bridge": "Read Jacques Fontaine's Barnstaple memoir alongside John Evelyn's diary to see how smaller English ports housed refugees and advanced startup trading credit."
+        },
+        {
+          "id": "mb_l8_source_d",
+          "letter": "D",
+          "title": "Source D: Blue Plaque & Georgian Silk-Master’s House at 2 Princelet Street, Spitalfields",
+          "type": "visual",
+          "provenance": "Early Georgian brick townhouse at 2 Princelet Street, Spitalfields (London E1), home from c1730 to silk designer Anna Maria Garthwaite working for Huguenot master weavers.",
+          "citation": "Early Georgian brick townhouse at 2 Princelet Street, Spitalfields (London E1), home from c1730 to silk designer Anna Maria Garthwaite working for Huguenot master weavers.",
+          "question_badge": "Built Environment",
+          "question_type": "Built Environment",
+          "question": "How does the streetscape of Princelet and Fournier Streets in Source D reflect the economic success of Spitalfields Huguenots?",
+          "model_answer": "Substantial three- and four-storey brick townhouses in Source D prove that master Huguenot silk-merchants progressed rapidly from penniless 1685 refugees to prosperous employers shaping whole Georgian streets around Christ Church Spitalfields.",
+          "context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration.",
+          "source_context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration.",
+          "teacher_notes": {
+            "source_context": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration. **Class Discussion:** Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?",
+            "class_discussion": "Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?"
+          },
+          "image": "/images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg",
+          "src": "/images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg",
+          "image_alt": "Early eighteenth-century brick silk-master’s house at 2 Princelet Street in Spitalfields bearing a blue plaque to silk designer Anna Maria Garthwaite with Christ Church Spitalfields visible at the end of the street",
+          "caption": "2 Princelet Street in Spitalfields, built in the early 1700s in the heart of Huguenot silk-weaving London, where master weavers collaborated with designer Anna Maria Garthwaite (CC BY-SA 4.0).",
+          "target_stage": 3,
+          "evidential_move": "Proves Master Weavers' Prosperity in Spitalfields",
+          "story_bridge": "Inspect this Georgian townhouse on Princelet Street to trace how Spitalfields Huguenot silk masters rose from 1685 refugees into wealthy urban employers."
         },
         {
           "id": "mb_l8_source_e",
@@ -10791,7 +10918,10 @@ export default {
           "text": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands.",
           "content": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_8_sE.mp3",
-          "studio_voice_label": "Daniel Defoe Praises Migrant Con…"
+          "studio_voice_label": "Daniel Defoe Praises Migrant Con…",
+          "target_stage": 5,
+          "evidential_move": "Rebuts Xenophobia Using Britain's Migrant Past",
+          "story_bridge": "Read Daniel Defoe's satirical verse from the 1700s to see how writers answered anti-alien grumbles by celebrating mixed English origins and Protestant skills."
         }
       ],
       "vocab": [
@@ -11682,10 +11812,10 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
         "source_context": {
-          "Source A": "Fear that Catholic King James II might copy Louis XIV’s absolutism made helping Huguenots a patriotic Protestant cause across England. Class Discussion: How did print media in 1686 shape public sympathy toward refugees compared with newspapers and television in later eras?",
-          "Source B": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England. Class Discussion: Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?",
-          "Source C": "Fontaine’s candid memoir records both heartwarming initial charity in 1685 and later commercial rivalry from local Barnstaple grocers when he undercut prices. Class Discussion: Why did local shopkeepers sometimes shift from generous hosts in December 1685 to commercial critics three years later?",
-          "Source D": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration. Class Discussion: Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?",
+          "Source B": "Fear that Catholic King James II might copy Louis XIV’s absolutism made helping Huguenots a patriotic Protestant cause across England. Class Discussion: How did print media in 1686 shape public sympathy toward refugees compared with newspapers and television in later eras?",
+          "Source A": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England. Class Discussion: Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?",
+          "Source D": "Fontaine’s candid memoir records both heartwarming initial charity in 1685 and later commercial rivalry from local Barnstaple grocers when he undercut prices. Class Discussion: Why did local shopkeepers sometimes shift from generous hosts in December 1685 to commercial critics three years later?",
+          "Source C": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration. Class Discussion: Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?",
           "Source E": "Defoe’s satirical poem sold tens of thousands of copies, defending Dutch-born King William III and Huguenot newcomers alike. Class Discussion: Why was Defoe’s argument in 1701 so relevant to the entire Edexcel thematic story from c800 to the present?"
         }
       },
@@ -12023,7 +12153,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
           "image_alt": "Open 1784 third-edition book of Letters of the Late Ignatius Sancho, an African, showing his engraved portrait opposite the title page",
-          "caption": "Third edition of Letters of the Late Ignatius Sancho, an African (1784), showcasing the literary voice of Westminster’s celebrated Black shopkeeper, composer, and voter (CC BY 4.0)."
+          "caption": "Third edition of Letters of the Late Ignatius Sancho, an African (1784), showcasing the literary voice of Westminster’s celebrated Black shopkeeper, composer, and voter (CC BY 4.0).",
+          "pair_bridge": "Freed abolitionist memoir vs High Court ruling"
         },
         {
           "stage": 3,
@@ -12285,7 +12416,10 @@ export default {
           "text": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work.",
           "content": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_9_sA.mp3",
-          "studio_voice_label": "Newspaper Report on Destitute Ir…"
+          "studio_voice_label": "Newspaper Report on Destitute Ir…",
+          "target_stage": 1,
+          "evidential_move": "Connects Famine Push to Steamship Pull",
+          "story_bridge": "Read this 1847 Mersey press report to see how Irish potato blight collided with cheap steamship tickets and Liverpool dock demand."
         },
         {
           "id": "mb_l9_source_b",
@@ -12308,34 +12442,15 @@ export default {
           "text": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade.",
           "content": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_9_sB.mp3",
-          "studio_voice_label": "Olaudah Equiano Recalls Reaching…"
+          "studio_voice_label": "Olaudah Equiano Recalls Reaching…",
+          "target_stage": 2,
+          "evidential_move": "Showcases Black British Agency and Abolitionism",
+          "story_bridge": "Read Olaudah Equiano's 1789 memoir alongside Mansfield's ruling to see how self-freed Black Londoners educated themselves and campaigned nationwide against slavery."
         },
         {
           "id": "mb_l9_source_c",
           "letter": "C",
-          "title": "Source C: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
-          "type": "Archival Photograph",
-          "provenance": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in Hackney, East London (Public Domain).",
-          "citation": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in Hackney, East London (Public Domain).",
-          "question_badge": "Imperial Labour Inference",
-          "question_type": "Imperial Labour Inference",
-          "question": "Why did a dedicated hostel for South Asian ayahs need to exist in East London during the height of Empire?",
-          "model_answer": "British colonial families routinely hired Indian ayahs to look after children on steamers home from India and then dismissed them on arrival without return fares, making the Hackney hostel essential to shelter women and match them with outward-bound families.",
-          "context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries.",
-          "source_context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries.",
-          "teacher_notes": {
-            "source_context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries. **Class Discussion:** What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?",
-            "class_discussion": "What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?"
-          },
-          "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
-          "src": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
-          "image_alt": "Archival group portrait of South Asian women in saris standing together at the Hackney Ayahs’ Home with missionary William Fletcher and his wife and daughter in the rear row, above a printed missionary caption",
-          "caption": "Resident South Asian ayahs photographed at the London City Mission’s Ayahs’ Home in Hackney, where nannies stayed while securing return passages as travelling companions (Public Domain)."
-        },
-        {
-          "id": "mb_l9_source_d",
-          "letter": "D",
-          "title": "Source D: Lord Chief Justice Mansfield’s Ruling in Somerset v Stewart (22 June 1772)",
+          "title": "Source C: Lord Chief Justice Mansfield’s Ruling in Somerset v Stewart (22 June 1772)",
           "type": "Court Judgment",
           "provenance": "Judgment of William Murray, 1st Earl of Mansfield, Court of King’s Bench, Westminster Hall, in Somerset v Stewart (22 June 1772).",
           "citation": "Judgment of William Murray, 1st Earl of Mansfield, Court of King’s Bench, Westminster Hall, in Somerset v Stewart (22 June 1772).",
@@ -12352,8 +12467,36 @@ export default {
           "quote": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
           "text": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
           "content": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_9_sD.mp3",
-          "studio_voice_label": "Lord Chief Justice Mansfield’s R…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_9_sC.mp3",
+          "studio_voice_label": "Lord Chief Justice Mansfield’s R…",
+          "target_stage": 2,
+          "evidential_move": "Defines Legal Limit on Colonial Deportation",
+          "story_bridge": "Read Lord Mansfield's June 1772 Somerset judgment to verify how English courts barred forced removal into slavery while leaving colonial plantations untouched until 1833."
+        },
+        {
+          "id": "mb_l9_source_d",
+          "letter": "D",
+          "title": "Source D: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
+          "type": "Archival Photograph",
+          "provenance": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in Hackney, East London (Public Domain).",
+          "citation": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in Hackney, East London (Public Domain).",
+          "question_badge": "Imperial Labour Inference",
+          "question_type": "Imperial Labour Inference",
+          "question": "Why did a dedicated hostel for South Asian ayahs need to exist in East London during the height of Empire?",
+          "model_answer": "British colonial families routinely hired Indian ayahs to look after children on steamers home from India and then dismissed them on arrival without return fares, making the Hackney hostel essential to shelter women and match them with outward-bound families.",
+          "context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries.",
+          "source_context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries.",
+          "teacher_notes": {
+            "source_context": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries. **Class Discussion:** What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?",
+            "class_discussion": "What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?"
+          },
+          "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+          "src": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+          "image_alt": "Archival group portrait of South Asian women in saris standing together at the Hackney Ayahs’ Home with missionary William Fletcher and his wife and daughter in the rear row, above a printed missionary caption",
+          "caption": "Resident South Asian ayahs photographed at the London City Mission’s Ayahs’ Home in Hackney, where nannies stayed while securing return passages as travelling companions (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Reveals Vulnerability of Stranded Imperial Nannies",
+          "story_bridge": "Study this portrait at Hackney's Ayahs' Home to understand why South Asian child-nannies dismissed without return fares needed hostel shelter in East London."
         },
         {
           "id": "mb_l9_source_e",
@@ -12375,7 +12518,10 @@ export default {
           "image": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
           "src": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
           "image_alt": "Reference map of industrial Britain and Empire showing transatlantic and Indian Ocean shipping lanes, Russian Pale flight, Irish Sea crossings from Dublin and Cork to Liverpool, and settlement hubs including Glasgow, Cardiff (Tiger Bay), and East End London",
-          "caption": "Reference Map: Global imperial shipping routes, Irish Sea crossings to Liverpool, and nineteenth-century settlement hubs including Glasgow, Cardiff (Tiger Bay), and East End London (c1700–c1900)."
+          "caption": "Reference Map: Global imperial shipping routes, Irish Sea crossings to Liverpool, and nineteenth-century settlement hubs including Glasgow, Cardiff (Tiger Bay), and East End London (c1700–c1900).",
+          "target_stage": 5,
+          "evidential_move": "Tracks Westward Shift to Industrial Hubs",
+          "story_bridge": "Use this nineteenth-century reference map to compare how industrial work and imperial shipping pulled newcomers into Liverpool, Glasgow, Cardiff, and East London."
         }
       ],
       "vocab": [
@@ -13063,8 +13209,8 @@ export default {
         "source_context": {
           "Source A": "Coal, cotton, iron, and Atlantic shipping shifted Britain’s economic gravity northward and westward after 1750. Class Discussion: Why did Liverpool and Cardiff grow into multi-ethnic global ports long before many inland English market towns?",
           "Source B": "Equiano led the Sons of Africa group in London, lobbying MPs ahead of the 1807 Abolition of the Slave Trade Act. Class Discussion: Why was hearing first-hand testimony from Equiano far harder for pro-slavery MPs to dismiss than pamphlets by white campaigners alone?",
-          "Source C": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries. Class Discussion: What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?",
-          "Source D": "Around two hundred Black Londoners packed Westminster Hall to cheer Somerset’s release in June 1772. Class Discussion: Why did enslaved people in Britain and the colonies celebrate 1772 as a breakthrough even though Parliament did not abolish colonial slavery until 1833?",
+          "Source D": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries. Class Discussion: What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?",
+          "Source C": "Around two hundred Black Londoners packed Westminster Hall to cheer Somerset’s release in June 1772. Class Discussion: Why did enslaved people in Britain and the colonies celebrate 1772 as a breakthrough even though Parliament did not abolish colonial slavery until 1833?",
           "Source E": "Around 300,000 Irish migrants landed at Liverpool in 1847 alone; over a million died in Ireland during An Gorta Mór. Class Discussion: How did Famine migration in 1845–51 differ from earlier seasonal Irish harvest migration?"
         }
       },
@@ -13662,7 +13808,10 @@ export default {
           "text": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live.",
           "content": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_10_sA.mp3",
-          "studio_voice_label": "William Cuffay’s Speech Before S…"
+          "studio_voice_label": "William Cuffay’s Speech Before S…",
+          "target_stage": 1,
+          "evidential_move": "Challenges Press Ridicule Inside Old Bailey",
+          "story_bridge": "Read Black Chartist leader William Cuffay's 1848 courtroom defiance to hear how hostile cartoons in Punch and The Times shaped middle-class jury prejudice."
         },
         {
           "id": "mb_l10_source_b",
@@ -13684,7 +13833,10 @@ export default {
           "image": "/images/migrants_britain/l10_src_b_kennington_common_daguerreotype.jpg",
           "src": "/images/migrants_britain/l10_src_b_kennington_common_daguerreotype.jpg",
           "image_alt": "Sepia 1848 daguerreotype showing thousands of working-class demonstrators and wagons gathered across Kennington Common",
-          "caption": "Crowd gathered on Kennington Common on 10 April 1848—co-organised by Irish leader Feargus O’Connor and Black London tailor William Cuffay (Public Domain)."
+          "caption": "Crowd gathered on Kennington Common on 10 April 1848—co-organised by Irish leader Feargus O’Connor and Black London tailor William Cuffay (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Captures Migrant Leadership in Chartist Democracy",
+          "story_bridge": "Inspect this 1848 Kennington Common daguerreotype to witness the mass reform rally co-organised by Irish leader Feargus O'Connor and London tailor William Cuffay."
         },
         {
           "id": "mb_l10_source_c",
@@ -13707,7 +13859,10 @@ export default {
           "text": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning.",
           "content": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_10_sC.mp3",
-          "studio_voice_label": "Friedrich Engels Describes ‘Litt…"
+          "studio_voice_label": "Friedrich Engels Describes ‘Litt…",
+          "target_stage": 3,
+          "evidential_move": "Links Mill Labour Demand to Slum Housing",
+          "story_bridge": "Read Friedrich Engels's 1845 Manchester investigation to see how cotton factories relied on low-paid Irish hands packed into undrained riverside cellars."
         },
         {
           "id": "mb_l10_source_d",
@@ -13730,7 +13885,10 @@ export default {
           "text": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”.",
           "content": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_10_sD.mp3",
-          "studio_voice_label": "Mary Seacole Recalls War Office…"
+          "studio_voice_label": "Mary Seacole Recalls War Office…",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Official Rejection With Soldier Gratitude",
+          "story_bridge": "Read Mary Seacole's 1857 memoir to weigh War Office rejection in London against the frontline medical reputation that made Mother Seacole a household hero."
         },
         {
           "id": "mb_l10_source_e",
@@ -13752,7 +13910,10 @@ export default {
           "image": "/images/migrants_britain/l10_src_e_clerkenwell_italian_church_facade.jpg",
           "src": "/images/migrants_britain/l10_src_e_clerkenwell_italian_church_facade.jpg",
           "image_alt": "Elaborate black and gold wrought-iron entrance gate framed by brick arches outside St Peter’s Italian Church in Clerkenwell",
-          "caption": "Entrance screen of St Peter’s Italian Church in Clerkenwell, designed by Irish architect John Miller Bryson after Rome’s Basilica of San Crisogono and opened in 1863 (CC BY-SA 4.0)."
+          "caption": "Entrance screen of St Peter’s Italian Church in Clerkenwell, designed by Irish architect John Miller Bryson after Rome’s Basilica of San Crisogono and opened in 1863 (CC BY-SA 4.0).",
+          "target_stage": 5,
+          "evidential_move": "Demonstrates Settled Italian Footprint in Clerkenwell",
+          "story_bridge": "Look closely at St Peter's Italian Church in Clerkenwell to see how seasonal street artisans built enduring community landmarks across Victorian London."
         }
       ],
       "vocab": [
@@ -14734,7 +14895,8 @@ export default {
           "isReversed": false,
           "image": "/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg",
           "image_alt": "Waterfront view across the broad tidal River Mersey toward Pier Head landing stage and Liverpool’s historic port buildings",
-          "caption": "The River Mersey waterfront at Pier Head, Liverpool, where transatlantic liners, Irish Sea packets, and West African Elder Dempster and Blue Funnel steamers docked (CC BY-SA 2.0)."
+          "caption": "The River Mersey waterfront at Pier Head, Liverpool, where transatlantic liners, Irish Sea packets, and West African Elder Dempster and Blue Funnel steamers docked (CC BY-SA 2.0).",
+          "pair_bridge": "Enclosed dock bricks vs Atlantic trade map"
         },
         {
           "stage": 2,
@@ -15062,7 +15224,10 @@ export default {
           "image": "/images/migrants_britain/l11_src_a_canning_half_tide_dock.jpg",
           "src": "/images/migrants_britain/l11_src_a_canning_half_tide_dock.jpg",
           "image_alt": "Illuminated multi-storey red-brick dockside warehouses reflected in the enclosed water basin at Liverpool’s historic docks",
-          "caption": "Multi-storey brick warehouses at Liverpool’s historic south-central docks, where thousands of casual dock porters unloaded cotton, grain, sugar, and West African palm oil (CC BY-SA 2.0)."
+          "caption": "Multi-storey brick warehouses at Liverpool’s historic south-central docks, where thousands of casual dock porters unloaded cotton, grain, sugar, and West African palm oil (CC BY-SA 2.0).",
+          "target_stage": 1,
+          "evidential_move": "Explains Casual Dock Attraction and Poverty",
+          "story_bridge": "Inspect Liverpool's enclosed brick dock warehouses to understand why unskilled newcomers found immediate casual labour at the stands without regular weekly security."
         },
         {
           "id": "mb_l11_source_b",
@@ -15084,64 +15249,21 @@ export default {
           "image": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
           "src": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
           "image_alt": "Reference map highlighting Liverpool on the Mersey at the hub of Irish Sea crossings from Dublin and Cork and global shipping lanes",
-          "caption": "Reference Map: Liverpool’s maritime position facing Dublin and Cork across the Irish Sea with access to the Atlantic Ocean and Lancashire’s industrial hinterland."
+          "caption": "Reference Map: Liverpool’s maritime position facing Dublin and Cork across the Irish Sea with access to the Atlantic Ocean and Lancashire’s industrial hinterland.",
+          "target_stage": 1,
+          "evidential_move": "Maps Mersey Crossing to Atlantic Network",
+          "story_bridge": "Study this maritime reference map beside the Canning Dock warehouses to see how Irish Sea crossings and railways made Liverpool an imperial crossroads."
         },
         {
           "id": "mb_l11_source_c",
           "letter": "C",
-          "title": "Source C: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847)",
-          "type": "Official Public Health Report",
-          "provenance": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee (1847).",
-          "citation": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee (1847).",
-          "question_badge": "Public Health Evidence",
-          "question_type": "Public Health Evidence",
-          "question": "How did Dr Duncan’s evidence in Source C challenge hostile claims that typhus was naturally ‘Irish fever’?",
-          "model_answer": "Duncan documented objective environmental causes—airless underground cellars ten feet below ground lacking windows, toilets, or clean water—demonstrating that slum overcrowding and landlord neglect caused typhus.",
-          "context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health.",
-          "source_context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health.",
-          "teacher_notes": {
-            "source_context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health. **Class Discussion:** Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?",
-            "class_discussion": "Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?"
-          },
-          "quote": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
-          "text": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
-          "content": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sC.mp3",
-          "studio_voice_label": "Dr William Henry Duncan Reports…"
-        },
-        {
-          "id": "mb_l11_source_d",
-          "letter": "D",
-          "title": "Source D: Evidence to a Parliamentary Select Committee on Kru & Lascar Boarding Houses in Liverpool (c1880s)",
-          "type": "Parliamentary Inquiry Testimony",
-          "provenance": "Testimony recorded by the Mercantile Marine inquiry on West African Kru and Chinese seamen in Liverpool’s south-end Pitt Street district (late nineteenth century).",
-          "citation": "Testimony recorded by the Mercantile Marine inquiry on West African Kru and Chinese seamen in Liverpool’s south-end Pitt Street district (late nineteenth century).",
-          "question_badge": "Multi-Ethnic Docklands",
-          "question_type": "Multi-Ethnic Docklands",
-          "question": "What both supportive and restrictive features of life for Kru and Chinese sailors in Liverpool appear in Source D?",
-          "model_answer": "Source D shows strong community networks—compatriot boarding houses and intermarriage with Liverpool women around Pitt Street—alongside informal shore employment colour bars that kept Black and Chinese workers tied to seafaring.",
-          "context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements.",
-          "source_context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements.",
-          "teacher_notes": {
-            "source_context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements. **Class Discussion:** How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?",
-            "class_discussion": "How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?"
-          },
-          "quote": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
-          "text": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
-          "content": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sD.mp3",
-          "studio_voice_label": "Evidence to a Parliamentary Sele…"
-        },
-        {
-          "id": "mb_l11_source_e",
-          "letter": "E",
-          "title": "Source E: Liverpool Stipendiary Magistrate Edward Rushton Writes to the Home Secretary (April 1847)",
+          "title": "Source C: Liverpool Stipendiary Magistrate Edward Rushton Writes to the Home Secretary (April 1847)",
           "type": "Official Correspondence",
           "provenance": "Letter from Edward Rushton, Stipendiary Magistrate of Liverpool, to Home Secretary Sir George Grey, 21 April 1847 (The National Archives, HO 45).",
           "citation": "Letter from Edward Rushton, Stipendiary Magistrate of Liverpool, to Home Secretary Sir George Grey, 21 April 1847 (The National Archives, HO 45).",
           "question_badge": "Authorities & Ratepayers",
           "question_type": "Authorities & Ratepayers",
-          "question": "Why did Liverpool authorities write urgently to the Home Office in April 1847 (Source E)?",
+          "question": "Why did Liverpool authorities write urgently to the Home Office in April 1847 (Source C)?",
           "model_answer": "With 130,000 destitute Famine refugees landing in barely three months, local parish poor rates and fever hospitals were overwhelmed, prompting Liverpool magistrates to demand national funds and Poor Law removal powers.",
           "context": "Under amended Poor Removal laws in 1847, Liverpool shipped roughly 15,000 destitute Irish claimants without five years’ residency back to Ireland.",
           "source_context": "Under amended Poor Removal laws in 1847, Liverpool shipped roughly 15,000 destitute Irish claimants without five years’ residency back to Ireland.",
@@ -15152,8 +15274,63 @@ export default {
           "quote": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
           "text": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
           "content": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sC.mp3",
+          "studio_voice_label": "Liverpool Stipendiary Magistrate…",
+          "target_stage": 2,
+          "evidential_move": "Quantifies Crisis Strain on Liverpool Parishes",
+          "story_bridge": "Read Magistrate Edward Rushton's April 1847 letter counting 130,000 arrivals in fourteen weeks to grasp the emergency overwhelming Liverpool's docks and rates."
+        },
+        {
+          "id": "mb_l11_source_d",
+          "letter": "D",
+          "title": "Source D: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847)",
+          "type": "Official Public Health Report",
+          "provenance": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee (1847).",
+          "citation": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee (1847).",
+          "question_badge": "Public Health Evidence",
+          "question_type": "Public Health Evidence",
+          "question": "How did Dr Duncan’s evidence in Source D challenge hostile claims that typhus was naturally ‘Irish fever’?",
+          "model_answer": "Duncan documented objective environmental causes—airless underground cellars ten feet below ground lacking windows, toilets, or clean water—demonstrating that slum overcrowding and landlord neglect caused typhus.",
+          "context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health.",
+          "source_context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health.",
+          "teacher_notes": {
+            "source_context": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health. **Class Discussion:** Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?",
+            "class_discussion": "Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?"
+          },
+          "quote": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
+          "text": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
+          "content": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sD.mp3",
+          "studio_voice_label": "Dr William Henry Duncan Reports…",
+          "target_stage": 3,
+          "evidential_move": "Proves Environmental Neglect Behind Typhus Outbreak",
+          "story_bridge": "Read Dr William Henry Duncan's 1847 Vauxhall report to refute claims of natural Irish fever using exact inspections of flooded underground cellars."
+        },
+        {
+          "id": "mb_l11_source_e",
+          "letter": "E",
+          "title": "Source E: Evidence to a Parliamentary Select Committee on Kru & Lascar Boarding Houses in Liverpool (c1880s)",
+          "type": "Parliamentary Inquiry Testimony",
+          "provenance": "Testimony recorded by the Mercantile Marine inquiry on West African Kru and Chinese seamen in Liverpool’s south-end Pitt Street district (late nineteenth century).",
+          "citation": "Testimony recorded by the Mercantile Marine inquiry on West African Kru and Chinese seamen in Liverpool’s south-end Pitt Street district (late nineteenth century).",
+          "question_badge": "Multi-Ethnic Docklands",
+          "question_type": "Multi-Ethnic Docklands",
+          "question": "What both supportive and restrictive features of life for Kru and Chinese sailors in Liverpool appear in Source E?",
+          "model_answer": "Source E shows strong community networks—compatriot boarding houses and intermarriage with Liverpool women around Pitt Street—alongside informal shore employment colour bars that kept Black and Chinese workers tied to seafaring.",
+          "context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements.",
+          "source_context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements.",
+          "teacher_notes": {
+            "source_context": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements. **Class Discussion:** How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?",
+            "class_discussion": "How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?"
+          },
+          "quote": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
+          "text": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
+          "content": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_11_sE.mp3",
-          "studio_voice_label": "Liverpool Stipendiary Magistrate…"
+          "studio_voice_label": "Evidence to a Parliamentary Sele…",
+          "target_stage": 4,
+          "evidential_move": "Balances Crew Solidarity Against Shore Discrimination",
+          "story_bridge": "Read this 1880s inquiry testimony on Pitt Street boarding houses to see how Kru and Chinese sailors built local families despite shore-work prejudice."
         }
       ],
       "vocab": [
@@ -15841,9 +16018,9 @@ export default {
         "source_context": {
           "Source A": "Jesse Hartley’s Albert Dock (1846) used cast iron, brick, and stone without structural timber so ships could unload directly into fireproof warehouses. Class Discussion: How did casual dock portering in Liverpool differ from steady six-day-a-week factory shifts in Manchester cotton mills?",
           "Source B": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health. Class Discussion: Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?",
-          "Source C": "Under amended Poor Removal laws in 1847, Liverpool shipped roughly 15,000 destitute Irish claimants without five years’ residency back to Ireland. Class Discussion: Was it fair for Westminster to leave port ratepayers in Liverpool to fund a national Famine emergency almost alone?",
-          "Source D": "The world’s first inter-city passenger railway opened between Liverpool and Manchester in September 1830. Class Discussion: Why did many migrants who intended to sail on to New York end up settling permanently in Liverpool instead?",
-          "Source E": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements. Class Discussion: How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?"
+          "Source D": "Under amended Poor Removal laws in 1847, Liverpool shipped roughly 15,000 destitute Irish claimants without five years’ residency back to Ireland. Class Discussion: Was it fair for Westminster to leave port ratepayers in Liverpool to fund a national Famine emergency almost alone?",
+          "Source E": "The world’s first inter-city passenger railway opened between Liverpool and Manchester in September 1830. Class Discussion: Why did many migrants who intended to sail on to New York end up settling permanently in Liverpool instead?",
+          "Source C": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements. Class Discussion: How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?"
         }
       },
       "pair_share": {
@@ -16217,7 +16394,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l12_b4_fournier_brick_lane_east_end.jpg",
           "image_alt": "Georgian brick building on the corner of Fournier Street and Brick Lane in Spitalfields—built 1743 as a Huguenot chapel and used in the 1890s as the Machzike Hadath Great Synagogue",
-          "caption": "59 Brick Lane at the corner of Fournier Street, Spitalfields: built in 1743 for French Huguenots, consecrated in 1898 by strict orthodox Ashkenazi migrants as the Machzike Hadath Great Synagogue (CC BY-SA 2.0)."
+          "caption": "59 Brick Lane at the corner of Fournier Street, Spitalfields: built in 1743 for French Huguenots, consecrated in 1898 by strict orthodox Ashkenazi migrants as the Machzike Hadath Great Synagogue (CC BY-SA 2.0).",
+          "pair_bridge": "Yiddish theatre stage vs layered Brick Lane"
         },
         {
           "stage": 5,
@@ -16426,35 +16604,13 @@ export default {
         {
           "id": "mb_l12_source_a",
           "letter": "A",
-          "title": "Source A: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road",
-          "type": "Archival Illustration",
-          "provenance": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road, East London (Public Domain).",
-          "citation": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road, East London (Public Domain).",
-          "question_badge": "Cultural Life",
-          "question_type": "Cultural Life",
-          "question": "What does the popularity of Whitechapel’s Pavilion Theatre (Source A) tell us about migrant life beyond work and poverty?",
-          "model_answer": "Source A proves that East End Jewish life was culturally rich rather than grim survival alone: after the Sabbath ended on Saturday evenings, thousands of tailors and families packed tiered galleries to watch Yiddish plays, operas, and Shakespeare.",
-          "context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’).",
-          "source_context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’).",
-          "teacher_notes": {
-            "source_context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’). **Class Discussion:** How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?",
-            "class_discussion": "How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?"
-          },
-          "image": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
-          "src": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
-          "image_alt": "Nineteenth-century interior wash drawing showing multi-tiered curved balconies and proscenium stage of the Pavilion Theatre on Whitechapel Road",
-          "caption": "Interior of the Pavilion Theatre at 85 Whitechapel Road—celebrated home of London Yiddish drama where garment workers filled the galleries on Saturday nights after Shabbat ended (Public Domain)."
-        },
-        {
-          "id": "mb_l12_source_b",
-          "letter": "B",
-          "title": "Source B: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
+          "title": "Source A: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
           "type": "Educational Record",
           "provenance": "Annual Report of the Jews’ Free School, Bell Lane, Spitalfields, London (1895).",
           "citation": "Annual Report of the Jews’ Free School, Bell Lane, Spitalfields, London (1895).",
           "question_badge": "Anglicisation Policy",
           "question_type": "Anglicisation Policy",
-          "question": "What was the central aim of the Jews’ Free School as described in Source B, and what tension could that create inside families?",
+          "question": "What was the central aim of the Jews’ Free School as described in Source A, and what tension could that create inside families?",
           "model_answer": "JFS aimed at rapid anglicisation—turning Yiddish-speaking refugee children into fluent, patriotic English speakers within a year—which boosted job prospects and disarmed anti-alien critics, though it sometimes created generational gaps with Yiddish-speaking parents.",
           "context": "Funded heavily by the Rothschild family, JFS provided free boots, breakfasts, spectacles, and apprenticeships to thousands of Spitalfields children.",
           "source_context": "Funded heavily by the Rothschild family, JFS provided free boots, breakfasts, spectacles, and apprenticeships to thousands of Spitalfields children.",
@@ -16465,19 +16621,22 @@ export default {
           "quote": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
           "text": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
           "content": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sB.mp3",
-          "studio_voice_label": "Inspectors’ Report on the Jews’…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sA.mp3",
+          "studio_voice_label": "Inspectors’ Report on the Jews’…",
+          "target_stage": 2,
+          "evidential_move": "Traces Rapid Anglicisation Inside East End",
+          "story_bridge": "Read this 1895 inspectors' report on the Jews' Free School to see how Anglo-Jewish charities drilled English fluency and skilled trades into refugee children."
         },
         {
-          "id": "mb_l12_source_c",
-          "letter": "C",
-          "title": "Source C: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888)",
+          "id": "mb_l12_source_b",
+          "letter": "B",
+          "title": "Source B: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888)",
           "type": "Social Investigation",
           "provenance": "Beatrice Potter (later Beatrice Webb), ‘East London Labour: The Jewish Community’, The Nineteenth Century (August 1888), researched for Charles Booth’s Life and Labour survey.",
           "citation": "Beatrice Potter (later Beatrice Webb), ‘East London Labour: The Jewish Community’, The Nineteenth Century (August 1888), researched for Charles Booth’s Life and Labour survey.",
           "question_badge": "Workshop Reality",
           "question_type": "Workshop Reality",
-          "question": "What balanced picture of East End garment workshops emerges from Beatrice Potter’s first-hand observation in Source C?",
+          "question": "What balanced picture of East End garment workshops emerges from Beatrice Potter’s first-hand observation in Source B?",
           "model_answer": "Potter records gruelling physical conditions—six people working fifteen-hour pre-Sabbath shifts beside a hot pressing stove in a tiny room—while admiring workers’ sobriety, cooperative effort, devotion to children’s education, and ambition.",
           "context": "Beatrice Potter trained briefly as a trouser-hand in Whitechapel to observe workshops first-hand for Charles Booth’s landmark poverty survey.",
           "source_context": "Beatrice Potter trained briefly as a trouser-hand in Whitechapel to observe workshops first-hand for Charles Booth’s landmark poverty survey.",
@@ -16488,8 +16647,36 @@ export default {
           "quote": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
           "text": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
           "content": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sC.mp3",
-          "studio_voice_label": "Social Investigator Beatrice Pot…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sB.mp3",
+          "studio_voice_label": "Social Investigator Beatrice Pot…",
+          "target_stage": 3,
+          "evidential_move": "Balances Fifteen-Hour Sweating Against Worker Ambition",
+          "story_bridge": "Read Beatrice Potter's 1888 undercover observation inside a coat garret to weigh gruelling Sabbath-eve shifts against strict sobriety and educational sacrifice."
+        },
+        {
+          "id": "mb_l12_source_c",
+          "letter": "C",
+          "title": "Source C: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road",
+          "type": "Archival Illustration",
+          "provenance": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road, East London (Public Domain).",
+          "citation": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road, East London (Public Domain).",
+          "question_badge": "Cultural Life",
+          "question_type": "Cultural Life",
+          "question": "What does the popularity of Whitechapel’s Pavilion Theatre (Source C) tell us about migrant life beyond work and poverty?",
+          "model_answer": "Source C proves that East End Jewish life was culturally rich rather than grim survival alone: after the Sabbath ended on Saturday evenings, thousands of tailors and families packed tiered galleries to watch Yiddish plays, operas, and Shakespeare.",
+          "context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’).",
+          "source_context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’).",
+          "teacher_notes": {
+            "source_context": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’). **Class Discussion:** How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?",
+            "class_discussion": "How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?"
+          },
+          "image": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
+          "src": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
+          "image_alt": "Nineteenth-century interior wash drawing showing multi-tiered curved balconies and proscenium stage of the Pavilion Theatre on Whitechapel Road",
+          "caption": "Interior of the Pavilion Theatre at 85 Whitechapel Road—celebrated home of London Yiddish drama where garment workers filled the galleries on Saturday nights after Shabbat ended (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Highlights Vibrant Yiddish Theatre Beyond Work",
+          "story_bridge": "Examine this interior sketch of Whitechapel's Pavilion Theatre to picture how garment families celebrated Saturday nights with Yiddish drama, music, and literature."
         },
         {
           "id": "mb_l12_source_d",
@@ -16511,7 +16698,10 @@ export default {
           "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
           "src": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
           "image_alt": "Georgian brick facade and pediment of 59 Brick Lane in Spitalfields alongside its modern minaret",
-          "caption": "59 Brick Lane, Spitalfields: erected in 1743 as La Neuve Église for Huguenots, converted in 1898 into the Ashkenazi Machzike Hadath Synagogue, and since 1976 the Brick Lane Jamme Masjid serving Bangladeshi Londoners (CC BY-SA 3.0)."
+          "caption": "59 Brick Lane, Spitalfields: erected in 1743 as La Neuve Église for Huguenots, converted in 1898 into the Ashkenazi Machzike Hadath Synagogue, and since 1976 the Brick Lane Jamme Masjid serving Bangladeshi Londoners (CC BY-SA 3.0).",
+          "target_stage": 4,
+          "evidential_move": "Embodies Three Migrant Faiths Under One Roof",
+          "story_bridge": "Look closely at 59 Brick Lane beside the Pavilion Theatre to see how East End newcomers turned an old Huguenot chapel into an orthodox synagogue."
         },
         {
           "id": "mb_l12_source_e",
@@ -16534,7 +16724,10 @@ export default {
           "text": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door.",
           "content": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_12_sE.mp3",
-          "studio_voice_label": "British Brothers’ League Rally S…"
+          "studio_voice_label": "British Brothers’ League Rally S…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Scapegoating Inside Anti-Alien Campaigning",
+          "story_bridge": "Read this January 1902 Mile End rally speech to spot how the British Brothers' League blamed Jewish tenants for wider East End demolition and rent hikes."
         }
       ],
       "vocab": [
@@ -17414,9 +17607,9 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
         "source_context": {
-          "Source A": "Beatrice Potter trained briefly as a trouser-hand in Whitechapel to observe workshops first-hand for Charles Booth’s landmark poverty survey. Class Discussion: Why did working alongside a Yiddish-speaking master feel safer to a newly landed refugee than entering a large English factory?",
-          "Source B": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’). Class Discussion: How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?",
-          "Source C": "Funded heavily by the Rothschild family, JFS provided free boots, breakfasts, spectacles, and apprenticeships to thousands of Spitalfields children. Class Discussion: Did JFS’s strict English-only classroom rule empower refugee children, erase heritage, or do a mixture of both?",
+          "Source C": "Beatrice Potter trained briefly as a trouser-hand in Whitechapel to observe workshops first-hand for Charles Booth’s landmark poverty survey. Class Discussion: Why did working alongside a Yiddish-speaking master feel safer to a newly landed refugee than entering a large English factory?",
+          "Source A": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’). Class Discussion: How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?",
+          "Source B": "Funded heavily by the Rothschild family, JFS provided free boots, breakfasts, spectacles, and apprenticeships to thousands of Spitalfields children. Class Discussion: Did JFS’s strict English-only classroom rule empower refugee children, erase heritage, or do a mixture of both?",
           "Source D": "A Latin sundial on the Fournier Street wall still reads Umbra Sumus (‘We are shadows’), carved for Huguenot silk weavers in 1743. Class Discussion: What does each handover of 59 Brick Lane show about upward social mobility across generations in Spitalfields?",
           "Source E": "Over 4,000 people attended the January 1902 People’s Palace rally addressed by Major William Evans-Gordon MP. Class Discussion: How did the 1902–03 Royal Commission test whether British Brothers’ League claims matched real police and economic evidence?"
         }
@@ -17727,7 +17920,8 @@ export default {
           "isReversed": true,
           "image": "/images/migrants_britain/l13_b2_indian_soldiers_brighton_pavilion_1915.jpg",
           "image_alt": "Archival 1915 photograph showing wounded Indian soldiers in hospital coats playing cards outdoors beside Brighton Royal Pavilion",
-          "caption": "Convalescent Indian soldiers at Brighton Royal Pavilion military hospital in 1915—part of over 1.4 million Indian troops who served Britain during the First World War (Public Domain)."
+          "caption": "Convalescent Indian soldiers at Brighton Royal Pavilion military hospital in 1915—part of over 1.4 million Indian troops who served Britain during the First World War (Public Domain).",
+          "pair_bridge": "1938 child rescues vs 1947 veteran resettlement"
         },
         {
           "stage": 3,
@@ -17990,7 +18184,10 @@ export default {
           "text": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds.",
           "content": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_13_sA.mp3",
-          "studio_voice_label": "Definition of an ‘Undesirable Im…"
+          "studio_voice_label": "Definition of an ‘Undesirable Im…",
+          "target_stage": 1,
+          "evidential_move": "Separates Poor Steerage Bar From Asylum",
+          "story_bridge": "Read Section 1 of the 1905 Aliens Act to trace how Westminster barred destitute steerage migrants while preserving Britain's Victorian political asylum clause."
         },
         {
           "id": "mb_l13_source_b",
@@ -18012,7 +18209,10 @@ export default {
           "image": "/images/migrants_britain/l13_src_a_kindertransport_harwich_dec_1938.jpg",
           "src": "/images/migrants_britain/l13_src_a_kindertransport_harwich_dec_1938.jpg",
           "image_alt": "Archival December 1938 photograph of young Jewish refugee children carrying small suitcases down a ship gangplank at Harwich",
-          "caption": "Jewish children walking down the ship’s gangplank in winter coats and hats carrying small suitcases and bags at Harwich on 2 December 1938—the first of nearly 10,000 children rescued before war broke out in September 1939 (Public Domain)."
+          "caption": "Jewish children walking down the ship’s gangplank in winter coats and hats carrying small suitcases and bags at Harwich on 2 December 1938—the first of nearly 10,000 children rescued before war broke out in September 1939 (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Weighs Child Rescue Against Parental Exclusion",
+          "story_bridge": "Inspect this December 1938 Harwich photograph of Kindertransport arrivals to recognise both private British rescue generosity and strict refusal of adult parent visas."
         },
         {
           "id": "mb_l13_source_c",
@@ -18035,7 +18235,10 @@ export default {
           "text": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools.",
           "content": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_13_sC.mp3",
-          "studio_voice_label": "Polish RAF Veteran Recalls Settl…"
+          "studio_voice_label": "Polish RAF Veteran Recalls Settl…",
+          "target_stage": 2,
+          "evidential_move": "Documents State Integration Under 1947 Act",
+          "story_bridge": "Read this Polish RAF veteran's memoir beside the Kindertransport photo to see how post-war Nissen camps, English lessons, and Saturday schools aided 160,000 Poles."
         },
         {
           "id": "mb_l13_source_d",
@@ -18057,7 +18260,10 @@ export default {
           "image": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
           "src": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
           "image_alt": "Original typed June 1948 Board of Trade passenger manifest header for M.V. Empire Windrush listing British Caribbean passengers, ages, and skilled trades",
-          "caption": "Board of Trade passenger manifest for M.V. Empire Windrush (June 1948, TNA BT 26/1237), recording passengers’ British nationality alongside skilled trades such as mechanic, carpenter, tailor, nurse, and musician (OGL v3.0)."
+          "caption": "Board of Trade passenger manifest for M.V. Empire Windrush (June 1948, TNA BT 26/1237), recording passengers’ British nationality alongside skilled trades such as mechanic, carpenter, tailor, nurse, and musician (OGL v3.0).",
+          "target_stage": 4,
+          "evidential_move": "Proves British Citizenship and Skilled Trades",
+          "story_bridge": "Check the June 1948 Empire Windrush passenger manifest to confirm that Caribbean newcomers arrived as skilled British citizens filling urgent post-war shortages."
         },
         {
           "id": "mb_l13_source_e",
@@ -18079,7 +18285,10 @@ export default {
           "image": "/images/migrants_britain/atlas/mb_atlas_era_4_modern_commonwealth_1900_present.svg",
           "src": "/images/migrants_britain/atlas/mb_atlas_era_4_modern_commonwealth_1900_present.svg",
           "image_alt": "Global and UK reference map showing Caribbean, South Asian, East African Asian, Irish, and post-2004 Eastern European migration routes into modern British cities and rural towns",
-          "caption": "Reference Map: Global Commonwealth links (Caribbean, India/Pakistan/Bangladesh, Kenya/Uganda) alongside wartime and post-2004 European flows into Britain."
+          "caption": "Reference Map: Global Commonwealth links (Caribbean, India/Pakistan/Bangladesh, Kenya/Uganda) alongside wartime and post-2004 European flows into Britain.",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Post-War Hubs With 2004 EU Spread",
+          "story_bridge": "Study this modern reference map to track how post-1948 Commonwealth cities were joined after 2004 by Eastern European settlement across rural market towns."
         }
       ],
       "vocab": [
@@ -19105,7 +19314,8 @@ export default {
             "placement": "stage",
             "continuity_anchor": "Across the century, migrant communities repeatedly faced sharp friction with policing, state policy, and public hostility.",
             "prose_hash": "d0b3ee68139a"
-          }
+          },
+          "pair_bridge": "Wartime imperial control vs modern Brexit debate"
         },
         {
           "stage": 3,
@@ -19349,35 +19559,13 @@ export default {
         {
           "id": "mb_l14_source_a",
           "letter": "A",
-          "title": "Source A: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915)",
-          "type": "Archival Photograph",
-          "provenance": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal Pavilion Military Hospital, Brighton (Public Domain).",
-          "citation": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal Pavilion Military Hospital, Brighton (Public Domain).",
-          "question_badge": "Official Attitudes",
-          "question_type": "Official Attitudes",
-          "question": "What contradictory official attitudes toward Indian troops in 1915 Brighton surround Source A?",
-          "model_answer": "Authorities publicised photographs like Source A to showcase imperial gratitude—providing separate halal, Sikh, and Hindu kitchens inside King George IV’s former palace—while War Office rules simultaneously placed barbed wire and chaperones around hospitals to prevent Indian soldiers socialising freely with English women.",
-          "context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915.",
-          "source_context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915.",
-          "teacher_notes": {
-            "source_context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915. **Class Discussion:** Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?",
-            "class_discussion": "Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?"
-          },
-          "image": "/images/migrants_britain/l14_src_a_convalescent_sepoys_brighton.jpg",
-          "src": "/images/migrants_britain/l14_src_a_convalescent_sepoys_brighton.jpg",
-          "image_alt": "Archival 1915 photograph of wounded Indian soldiers in wheelchairs on the lawn outside the onion domes of Brighton Pavilion",
-          "caption": "Wounded Indian soldiers recovering at Brighton Pavilion Hospital in 1915: over 12,000 wounded Indian troops were treated in Brighton, with separate Hindu, Muslim, and Sikh kitchens—though strict curfews limited mixing with local women (Public Domain)."
-        },
-        {
-          "id": "mb_l14_source_b",
-          "letter": "B",
-          "title": "Source B: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s)",
+          "title": "Source A: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s)",
           "type": "Oral Testimony",
           "provenance": "Recorded oral history recollection of a Barbadian trainee nurse recruited to a northern English NHS hospital in 1958.",
           "citation": "Recorded oral history recollection of a Barbadian trainee nurse recruited to a northern English NHS hospital in 1958.",
           "question_badge": "Workplace Nuance",
           "question_type": "Workplace Nuance",
-          "question": "How does Source B reveal subtle institutional barriers inside an NHS that urgently needed Caribbean nurses?",
+          "question": "How does Source A reveal subtle institutional barriers inside an NHS that urgently needed Caribbean nurses?",
           "model_answer": "Beyond individual patient prejudice on the wards, hospital administrators systematically channelled Caribbean recruits onto the practical two-year SEN qualification—which was not recognised overseas and blocked promotion to senior Ward Sister—rather than the three-year SRN track.",
           "context": "By 1965 over 5,000 Jamaican and Barbadian women were training or serving across British NHS hospitals.",
           "source_context": "By 1965 over 5,000 Jamaican and Barbadian women were training or serving across British NHS hospitals.",
@@ -19388,65 +19576,47 @@ export default {
           "quote": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
           "text": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
           "content": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sB.mp3",
-          "studio_voice_label": "Barbadian Nurse Recalls Arriving…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sA.mp3",
+          "studio_voice_label": "Barbadian Nurse Recalls Arriving…",
+          "target_stage": 1,
+          "evidential_move": "Uncovers Institutional Tracking Inside NHS Hospitals",
+          "story_bridge": "Read this Barbadian nurse's 1950s testimony to understand how NHS hospitals relied on Caribbean recruits while steering them away from senior Ward Sister promotion."
+        },
+        {
+          "id": "mb_l14_source_b",
+          "letter": "B",
+          "title": "Source B: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915)",
+          "type": "Archival Photograph",
+          "provenance": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal Pavilion Military Hospital, Brighton (Public Domain).",
+          "citation": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal Pavilion Military Hospital, Brighton (Public Domain).",
+          "question_badge": "Official Attitudes",
+          "question_type": "Official Attitudes",
+          "question": "What contradictory official attitudes toward Indian troops in 1915 Brighton surround Source B?",
+          "model_answer": "Authorities publicised photographs like Source B to showcase imperial gratitude—providing separate halal, Sikh, and Hindu kitchens inside King George IV’s former palace—while War Office rules simultaneously placed barbed wire and chaperones around hospitals to prevent Indian soldiers socialising freely with English women.",
+          "context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915.",
+          "source_context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915.",
+          "teacher_notes": {
+            "source_context": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915. **Class Discussion:** Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?",
+            "class_discussion": "Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?"
+          },
+          "image": "/images/migrants_britain/l14_src_a_convalescent_sepoys_brighton.jpg",
+          "src": "/images/migrants_britain/l14_src_a_convalescent_sepoys_brighton.jpg",
+          "image_alt": "Archival 1915 photograph of wounded Indian soldiers in wheelchairs on the lawn outside the onion domes of Brighton Pavilion",
+          "caption": "Wounded Indian soldiers recovering at Brighton Pavilion Hospital in 1915: over 12,000 wounded Indian troops were treated in Brighton, with separate Hindu, Muslim, and Sikh kitchens—though strict curfews limited mixing with local women (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Exposes Wartime Curfews Behind Imperial Praise",
+          "story_bridge": "Examine this 1915 Brighton Pavilion photograph to contrast public gratitude for wounded Indian soldiers against hidden War Office barbed wire and segregation rules."
         },
         {
           "id": "mb_l14_source_c",
           "letter": "C",
-          "title": "Source C: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
-          "type": "Act of Parliament",
-          "provenance": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
-          "citation": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
-          "question_badge": "Legal Strengths & Limits",
-          "question_type": "Legal Strengths & Limits",
-          "question": "Using Source C, explain why equal-rights campaigners welcomed the 1965 Act as a historic breakthrough yet immediately demanded a stronger law.",
-          "model_answer": "For the first time in British history, Parliament outlawed public-place ‘colour bars’ in pubs, hotels, and transport; however, excluding housing and jobs—where migrants faced the worst daily discrimination—and relying on civil conciliation made the 1968 and 1976 Acts essential.",
-          "context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’.",
-          "source_context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’.",
-          "teacher_notes": {
-            "source_context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’. **Class Discussion:** Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?",
-            "class_discussion": "Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?"
-          },
-          "quote": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
-          "text": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
-          "content": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sC.mp3",
-          "studio_voice_label": "Scope & Exemptions of the First…"
-        },
-        {
-          "id": "mb_l14_source_d",
-          "letter": "D",
-          "title": "Source D: Jayaben Desai’s Famous Rebuke to Management at the Grunwick Walkout (August 1976)",
-          "type": "Eyewitness Strike Statement",
-          "provenance": "Jayaben Desai speaking to Grunwick manager Malcolm Alden upon walking out of the Willesden plant, August 1976 (quoted under CDPA 1988 s.30(1ZA) criticism/review).",
-          "citation": "Jayaben Desai speaking to Grunwick manager Malcolm Alden upon walking out of the Willesden plant, August 1976 (quoted under CDPA 1988 s.30(1ZA) criticism/review).",
-          "question_badge": "Agency & Trade Unionism",
-          "question_type": "Agency & Trade Unionism",
-          "question": "Why did Jayaben Desai’s words in Source D overturn stereotypes held by both employers and British trade-union leaders in 1976?",
-          "model_answer": "Employers had hired East African Asian women assuming they would be docile, cheap, non-unionised workers, while male trade-union officials had often neglected migrant women; Desai’s fearless eloquence rallied 20,000 unionists to Willesden.",
-          "context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy.",
-          "source_context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy.",
-          "teacher_notes": {
-            "source_context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy. **Class Discussion:** Can a strike fail in its immediate workplace demand yet still win a historic national victory?",
-            "class_discussion": "Can a strike fail in its immediate workplace demand yet still win a historic national victory?"
-          },
-          "quote": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
-          "text": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
-          "content": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sD.mp3",
-          "studio_voice_label": "Jayaben Desai’s Famous Rebuke to…"
-        },
-        {
-          "id": "mb_l14_source_e",
-          "letter": "E",
-          "title": "Source E: European Union & Union Flags Outside Westminster During Post-2016 Brexit Debates",
+          "title": "Source C: European Union & Union Flags Outside Westminster During Post-2016 Brexit Debates",
           "type": "Contemporary Photograph",
           "provenance": "Photograph of European Union and Union flags held outside the Palace of Westminster during parliamentary debates over EU exit and free movement (CC BY 2.0).",
           "citation": "Photograph of European Union and Union flags held outside the Palace of Westminster during parliamentary debates over EU exit and free movement (CC BY 2.0).",
           "question_badge": "Modern Media & Politics",
           "question_type": "Modern Media & Politics",
-          "question": "How did debates around EU free movement (Source E) echo and differ from 1960s debates over Commonwealth migration?",
+          "question": "How did debates around EU free movement (Source C) echo and differ from 1960s debates over Commonwealth migration?",
           "model_answer": "Both debates saw newspapers and politicians link migration numbers to pressure on housing and public services, leading to tighter border laws (1962/1968 vouchers vs 2021 points visas); however, post-2021 rules unexpectedly saw higher non-EU health-and-care and student visas from India and Nigeria.",
           "context": "Over five million EU citizens subsequently secured ‘EU Settled Status’ to remain living and working in Britain after 2020.",
           "source_context": "Over five million EU citizens subsequently secured ‘EU Settled Status’ to remain living and working in Britain after 2020.",
@@ -19457,7 +19627,62 @@ export default {
           "image": "/images/migrants_britain/l14_src_d_eu_flag_westminster.jpg",
           "src": "/images/migrants_britain/l14_src_d_eu_flag_westminster.jpg",
           "image_alt": "Large blue-and-gold European Union flag draped over a Union flag beside the Gothic stone windows and gables of the Palace of Westminster",
-          "caption": "EU and Union flags outside Westminster: debates over EU free movement, public-service pressures, and national sovereignty stood at the centre of the June 2016 referendum (CC BY 2.0)."
+          "caption": "EU and Union flags outside Westminster: debates over EU free movement, public-service pressures, and national sovereignty stood at the centre of the June 2016 referendum (CC BY 2.0).",
+          "target_stage": 2,
+          "evidential_move": "Links Sovereignty Politics to Migration Debates",
+          "story_bridge": "View these flags outside Westminster beside 1915 wartime controls to compare how public-service fears and sovereignty shaped both 1960s and 2016 migration debates."
+        },
+        {
+          "id": "mb_l14_source_d",
+          "letter": "D",
+          "title": "Source D: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
+          "type": "Act of Parliament",
+          "provenance": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
+          "citation": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
+          "question_badge": "Legal Strengths & Limits",
+          "question_type": "Legal Strengths & Limits",
+          "question": "Using Source D, explain why equal-rights campaigners welcomed the 1965 Act as a historic breakthrough yet immediately demanded a stronger law.",
+          "model_answer": "For the first time in British history, Parliament outlawed public-place ‘colour bars’ in pubs, hotels, and transport; however, excluding housing and jobs—where migrants faced the worst daily discrimination—and relying on civil conciliation made the 1968 and 1976 Acts essential.",
+          "context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’.",
+          "source_context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’.",
+          "teacher_notes": {
+            "source_context": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’. **Class Discussion:** Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?",
+            "class_discussion": "Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?"
+          },
+          "quote": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
+          "text": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
+          "content": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sD.mp3",
+          "studio_voice_label": "Scope & Exemptions of the First…",
+          "target_stage": 3,
+          "evidential_move": "Shows Breakthrough and Exemptions in 1965 Law",
+          "story_bridge": "Examine the clauses of the 1965 Race Relations Act to see why outlawing pub colour bars immediately spurred campaigners to fight housing and job exclusions."
+        },
+        {
+          "id": "mb_l14_source_e",
+          "letter": "E",
+          "title": "Source E: Jayaben Desai’s Famous Rebuke to Management at the Grunwick Walkout (August 1976)",
+          "type": "Eyewitness Strike Statement",
+          "provenance": "Jayaben Desai speaking to Grunwick manager Malcolm Alden upon walking out of the Willesden plant, August 1976 (quoted under CDPA 1988 s.30(1ZA) criticism/review).",
+          "citation": "Jayaben Desai speaking to Grunwick manager Malcolm Alden upon walking out of the Willesden plant, August 1976 (quoted under CDPA 1988 s.30(1ZA) criticism/review).",
+          "question_badge": "Agency & Trade Unionism",
+          "question_type": "Agency & Trade Unionism",
+          "question": "Why did Jayaben Desai’s words in Source E overturn stereotypes held by both employers and British trade-union leaders in 1976?",
+          "model_answer": "Employers had hired East African Asian women assuming they would be docile, cheap, non-unionised workers, while male trade-union officials had often neglected migrant women; Desai’s fearless eloquence rallied 20,000 unionists to Willesden.",
+          "context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy.",
+          "source_context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy.",
+          "teacher_notes": {
+            "source_context": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy. **Class Discussion:** Can a strike fail in its immediate workplace demand yet still win a historic national victory?",
+            "class_discussion": "Can a strike fail in its immediate workplace demand yet still win a historic national victory?"
+          },
+          "quote": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
+          "text": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
+          "content": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sE.mp3",
+          "studio_voice_label": "Jayaben Desai’s Famous Rebuke to…",
+          "target_stage": 4,
+          "evidential_move": "Captures Migrant Women Leading Union Solidarity",
+          "story_bridge": "Read Jayaben Desai's famous 1976 Grunwick rebuke to see how South Asian women strikers overturned boss and union stereotypes to rally nationwide pickets."
         }
       ],
       "vocab": [
@@ -20145,11 +20370,11 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
         "source_context": {
-          "Source A": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915. Class Discussion: Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?",
-          "Source B": "By 1965 over 5,000 Jamaican and Barbadian women were training or serving across British NHS hospitals. Class Discussion: Why do historians describe steering Black nurses onto the SEN track as an example of indirect or institutional discrimination?",
-          "Source C": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’. Class Discussion: Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?",
-          "Source D": "Over five million EU citizens subsequently secured ‘EU Settled Status’ to remain living and working in Britain after 2020. Class Discussion: Why did sectors like social care, NHS hospitals, and fruit farming immediately ask for skilled-worker visas after EU free movement ended?",
-          "Source E": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy. Class Discussion: Can a strike fail in its immediate workplace demand yet still win a historic national victory?"
+          "Source B": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915. Class Discussion: Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?",
+          "Source A": "By 1965 over 5,000 Jamaican and Barbadian women were training or serving across British NHS hospitals. Class Discussion: Why do historians describe steering Black nurses onto the SEN track as an example of indirect or institutional discrimination?",
+          "Source D": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’. Class Discussion: Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?",
+          "Source E": "Over five million EU citizens subsequently secured ‘EU Settled Status’ to remain living and working in Britain after 2020. Class Discussion: Why did sectors like social care, NHS hospitals, and fruit farming immediately ask for skilled-worker visas after EU free movement ended?",
+          "Source C": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy. Class Discussion: Can a strike fail in its immediate workplace demand yet still win a historic national victory?"
         }
       },
       "pair_share": {
@@ -20507,7 +20732,8 @@ export default {
             "title": "How WIDC Organised the 1963 Bristol Bus Boycott",
             "placement": "stage",
             "prose_hash": "941d33a727ad"
-          }
+          },
+          "pair_bridge": "MP boycott backing vs rejected applicant testimony"
         },
         {
           "stage": 4,
@@ -20567,7 +20793,8 @@ export default {
               }
             ],
             "prose_hash": "0e22758500bd"
-          }
+          },
+          "pair_bridge": "Civic statutory plaque vs St Paul's Carnival"
         }
       ],
       "workbook_stages": [
@@ -20727,35 +20954,13 @@ export default {
         {
           "id": "mb_l15_source_a",
           "letter": "A",
-          "title": "Source A: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station",
-          "type": "Commemorative Inscription",
-          "provenance": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott (CC BY-SA 4.0).",
-          "citation": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott (CC BY-SA 4.0).",
-          "question_badge": "Public Memory & Significance",
-          "question_type": "Public Memory & Significance",
-          "question": "Why does Bristol Bus Station’s plaque (Source A) link a local four-month bus protest directly to Westminster statute law?",
-          "model_answer": "Because national coverage of the Bristol boycott prompted Labour leader Harold Wilson to pledge statutory action against racial discrimination, fulfilled after his October 1964 election win through the 1965 and 1968 Race Relations Acts.",
-          "context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance.",
-          "source_context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance.",
-          "teacher_notes": {
-            "source_context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance. **Class Discussion:** Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?",
-            "class_discussion": "Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?"
-          },
-          "image": "/images/migrants_britain/l15_src_b_bristol_boycott_inscription.jpg",
-          "src": "/images/migrants_britain/l15_src_b_bristol_boycott_inscription.jpg",
-          "image_alt": "Close-up photograph of the 50th-anniversary Bristol Bus Boycott commemorative text panel explaining how Paul Stephenson, Owen Henry, Roy Hackett, Guy Bailey, Prince Brown, and allies overturned the colour bar on 28 August 1963",
-          "caption": "Historical inscription panel at Bristol Bus Station recording how Paul Stephenson, Owen Henry, Roy Hackett, Guy Bailey, and Prince Brown led the campaign to overturn the colour bar in August 1963 and helped inspire the first Race Relations Act in 1965 (CC BY-SA 4.0)."
-        },
-        {
-          "id": "mb_l15_source_b",
-          "letter": "B",
-          "title": "Source B: Bristol Omnibus General Manager Ian Patey Defends the Colour Bar (30 April 1963)",
+          "title": "Source A: Bristol Omnibus General Manager Ian Patey Defends the Colour Bar (30 April 1963)",
           "type": "Press Statement",
           "provenance": "Statement by Bristol Omnibus Company General Manager Ian Patey reported in the Bristol Evening Post, 30 April 1963 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "citation": "Statement by Bristol Omnibus Company General Manager Ian Patey reported in the Bristol Evening Post, 30 April 1963 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "question_badge": "Management Excuses",
           "question_type": "Management Excuses",
-          "question": "What contradiction in Ian Patey’s defence of the Bristol colour bar is exposed inside Source B itself?",
+          "question": "What contradiction in Ian Patey’s defence of the Bristol colour bar is exposed inside Source A itself?",
           "model_answer": "Patey admits that London Transport successfully recruited and employed thousands of Caribbean staff without collapsing, yet still uses speculative prejudice about white staff quitting to justify barring qualified Black citizens on a state-owned Bristol service.",
           "context": "Bristol Omnibus actually had around 300 unfilled platform vacancies in spring 1963, forcing bus cancellations across the city.",
           "source_context": "Bristol Omnibus actually had around 300 unfilled platform vacancies in spring 1963, forcing bus cancellations across the city.",
@@ -20766,19 +20971,22 @@ export default {
           "quote": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
           "text": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
           "content": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sB.mp3",
-          "studio_voice_label": "Bristol Omnibus General Manager…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sA.mp3",
+          "studio_voice_label": "Bristol Omnibus General Manager…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Contradiction in Manager's Colour Bar",
+          "story_bridge": "Read General Manager Ian Patey's April 1963 statement to spot how his own admission about London Transport undercut Bristol Omnibus's refusal of Black conductors."
         },
         {
-          "id": "mb_l15_source_c",
-          "letter": "C",
-          "title": "Source C: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
+          "id": "mb_l15_source_b",
+          "letter": "B",
+          "title": "Source B: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
           "type": "Political Statement",
           "provenance": "Statement by Anthony Wedgwood Benn (Tony Benn), Labour Campaign for Bristol South East, May 1963 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "citation": "Statement by Anthony Wedgwood Benn (Tony Benn), Labour Campaign for Bristol South East, May 1963 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "question_badge": "Coalition Building",
           "question_type": "Coalition Building",
-          "question": "How did winning public backing from national figures like Tony Benn (Source C) and Sir Learie Constantine strengthen WIDC’s campaign?",
+          "question": "How did winning public backing from national figures like Tony Benn (Source B) and Sir Learie Constantine strengthen WIDC’s campaign?",
           "model_answer": "Although Bristol’s 3,000 Black residents formed under one per cent of the city’s population—too small to bankrupt the bus company through lost fares alone—endorsement by MPs, students, church leaders, and Trinidad’s High Commissioner turned the ban into an unsustainable national scandal.",
           "context": "Local Labour councillors and Bristol Trades Council initially stayed silent for fear of offending white TGWU voters, making Benn’s clear stand decisive.",
           "source_context": "Local Labour councillors and Bristol Trades Council initially stayed silent for fear of offending white TGWU voters, making Benn’s clear stand decisive.",
@@ -20789,19 +20997,22 @@ export default {
           "quote": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
           "text": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
           "content": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sC.mp3",
-          "studio_voice_label": "Bristol South East MP Tony Benn…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sB.mp3",
+          "studio_voice_label": "Bristol South East MP Tony Benn…",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates National Political Pressure Backing Boycott",
+          "story_bridge": "Read MP Tony Benn's May 1963 pledge alongside Guy Bailey's rejection to see how national media and political allies turned a local dispute into a scandal."
         },
         {
-          "id": "mb_l15_source_d",
-          "letter": "D",
-          "title": "Source D: Guy Bailey Recalls the Moment His April 1963 Interview Was Cancelled",
+          "id": "mb_l15_source_c",
+          "letter": "C",
+          "title": "Source C: Guy Bailey Recalls the Moment His April 1963 Interview Was Cancelled",
           "type": "Oral History Testimony",
           "provenance": "Guy Bailey OBE recalling his April 1963 appointment at Bristol Omnibus headquarters, Lawrence Hill (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "citation": "Guy Bailey OBE recalling his April 1963 appointment at Bristol Omnibus headquarters, Lawrence Hill (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
           "question_badge": "Test-Case Methodology",
           "question_type": "Test-Case Methodology",
-          "question": "Why was Guy Bailey’s calm, first-hand testimony in Source D the decisive evidence needed to launch the boycott?",
+          "question": "Why was Guy Bailey’s calm, first-hand testimony in Source C the decisive evidence needed to launch the boycott?",
           "model_answer": "Because Bailey had an appointment booked on merit, Boys’ Brigade character references, and that very day’s newspaper advert seeking conductors in hand, proving beyond any doubt that skin colour alone caused his rejection.",
           "context": "Aged eighteen in 1963, Guy Bailey went on to become a successful businessman, housing association founder, and OBE recipient.",
           "source_context": "Aged eighteen in 1963, Guy Bailey went on to become a successful businessman, housing association founder, and OBE recipient.",
@@ -20812,8 +21023,36 @@ export default {
           "quote": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
           "text": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
           "content": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sD.mp3",
-          "studio_voice_label": "Guy Bailey Recalls the Moment Hi…"
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sC.mp3",
+          "studio_voice_label": "Guy Bailey Recalls the Moment Hi…",
+          "target_stage": 3,
+          "evidential_move": "Proves Racial Rejection Through Test Interview",
+          "story_bridge": "Read Guy Bailey's crisp memory of April 1963 to see the exact test-case proof that handed Paul Stephenson and WIDC undeniable evidence of discrimination."
+        },
+        {
+          "id": "mb_l15_source_d",
+          "letter": "D",
+          "title": "Source D: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station",
+          "type": "Commemorative Inscription",
+          "provenance": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott (CC BY-SA 4.0).",
+          "citation": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott (CC BY-SA 4.0).",
+          "question_badge": "Public Memory & Significance",
+          "question_type": "Public Memory & Significance",
+          "question": "Why does Bristol Bus Station’s plaque (Source D) link a local four-month bus protest directly to Westminster statute law?",
+          "model_answer": "Because national coverage of the Bristol boycott prompted Labour leader Harold Wilson to pledge statutory action against racial discrimination, fulfilled after his October 1964 election win through the 1965 and 1968 Race Relations Acts.",
+          "context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance.",
+          "source_context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance.",
+          "teacher_notes": {
+            "source_context": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance. **Class Discussion:** Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?",
+            "class_discussion": "Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?"
+          },
+          "image": "/images/migrants_britain/l15_src_b_bristol_boycott_inscription.jpg",
+          "src": "/images/migrants_britain/l15_src_b_bristol_boycott_inscription.jpg",
+          "image_alt": "Close-up photograph of the 50th-anniversary Bristol Bus Boycott commemorative text panel explaining how Paul Stephenson, Owen Henry, Roy Hackett, Guy Bailey, Prince Brown, and allies overturned the colour bar on 28 August 1963",
+          "caption": "Historical inscription panel at Bristol Bus Station recording how Paul Stephenson, Owen Henry, Roy Hackett, Guy Bailey, and Prince Brown led the campaign to overturn the colour bar in August 1963 and helped inspire the first Race Relations Act in 1965 (CC BY-SA 4.0).",
+          "target_stage": 5,
+          "evidential_move": "Connects Local Protest to Westminster Legislation",
+          "story_bridge": "Read Bristol Bus Station's anniversary plaque to trace how a four-month local boycott helped inspire the 1965 and 1968 Race Relations Acts."
         },
         {
           "id": "mb_l15_source_e",
@@ -20835,7 +21074,10 @@ export default {
           "image": "/images/migrants_britain/l15_src_d_st_pauls_carnival_parade.jpg",
           "src": "/images/migrants_britain/l15_src_d_st_pauls_carnival_parade.jpg",
           "image_alt": "Vibrant masquerade float and crowded diverse spectators lining a terraced street during St Paul’s Carnival in Bristol",
-          "caption": "Performers and spectators at St Paul’s Carnival in Bristol—launched in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, Owen Henry, and local community groups to foster neighbourhood unity (CC BY 2.0)."
+          "caption": "Performers and spectators at St Paul’s Carnival in Bristol—launched in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, Owen Henry, and local community groups to foster neighbourhood unity (CC BY 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Celebrates Shared Civic Culture After Boycott",
+          "story_bridge": "View this St Paul's Carnival photograph beside the bus station plaque to see how boycott veterans launched an annual festival uniting diverse Bristol neighbours."
         }
       ],
       "vocab": [
@@ -21522,10 +21764,10 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
         "source_context": {
-          "Source A": "Bristol Omnibus actually had around 300 unfilled platform vacancies in spring 1963, forcing bus cancellations across the city. Class Discussion: Why was it legally possible in April 1963 for a state-owned bus company to admit openly in a newspaper that it refused Black applicants?",
-          "Source B": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance. Class Discussion: Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?",
-          "Source C": "Local Labour councillors and Bristol Trades Council initially stayed silent for fear of offending white TGWU voters, making Benn’s clear stand decisive. Class Discussion: Why can moral embarrassment and national media spotlight sometimes defeat an institution even faster than financial loss alone?",
-          "Source D": "Today St Paul’s Carnival attracts over 100,000 attendees every July and stands at the heart of Bristol’s civic calendar. Class Discussion: Compare how both St Paul’s Festival (1968) and Notting Hill’s Caribbean Carnival (1959/1966) used culture as an answer to racism.",
+          "Source D": "Bristol Omnibus actually had around 300 unfilled platform vacancies in spring 1963, forcing bus cancellations across the city. Class Discussion: Why was it legally possible in April 1963 for a state-owned bus company to admit openly in a newspaper that it refused Black applicants?",
+          "Source A": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance. Class Discussion: Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?",
+          "Source B": "Local Labour councillors and Bristol Trades Council initially stayed silent for fear of offending white TGWU voters, making Benn’s clear stand decisive. Class Discussion: Why can moral embarrassment and national media spotlight sometimes defeat an institution even faster than financial loss alone?",
+          "Source C": "Today St Paul’s Carnival attracts over 100,000 attendees every July and stands at the heart of Bristol’s civic calendar. Class Discussion: Compare how both St Paul’s Festival (1968) and Notting Hill’s Caribbean Carnival (1959/1966) used culture as an answer to racism.",
           "Source E": "Aged eighteen in 1963, Guy Bailey went on to become a successful businessman, housing association founder, and OBE recipient. Class Discussion: Why did WIDC deliberately choose a polite, uniformed eighteen-year-old Boys’ Brigade officer for the test interview?"
         }
       },
@@ -21881,7 +22123,8 @@ export default {
             "title": "Hostility Versus Solidarity in 1970s Leicester",
             "placement": "stage",
             "prose_hash": "ee39ed9e85e9"
-          }
+          },
+          "pair_bridge": "Commemorative union mural vs factory strike leaflet"
         },
         {
           "stage": 4,
@@ -22101,7 +22344,33 @@ export default {
         {
           "id": "mb_l16_source_a",
           "letter": "A",
-          "title": "Source A: Street Mural Celebrating East African Asian Trade-Union Leader Jayaben Desai",
+          "title": "Source A: Leicester City Council’s Warning Notice Published in the Uganda Argus (15 September 1972)",
+          "type": "Official Newspaper Advertisement",
+          "provenance": "Public notice placed by Leicester City Council in the Uganda Argus (Kampala), 15 September 1972 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
+          "citation": "Public notice placed by Leicester City Council in the Uganda Argus (Kampala), 15 September 1972 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
+          "question_badge": "Intended vs Actual Impact",
+          "question_type": "Intended vs Actual Impact",
+          "question": "Why did Leicester City Council publish Source A in Kampala in September 1972, and why did it produce the exact opposite result?",
+          "model_answer": "Fearing voter backlash and strain on housing and school places, the council paid to deter Ugandan Asian refugees from choosing Leicester; instead, the prominent notice alerted thousands of anxious families in Kampala that Leicester already possessed an established Asian community, attracting over 10,000 arrivals by 1978.",
+          "context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support.",
+          "source_context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support.",
+          "teacher_notes": {
+            "source_context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support. **Class Discussion:** Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?",
+            "class_discussion": "Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?"
+          },
+          "quote": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
+          "text": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
+          "content": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_16_sA.mp3",
+          "studio_voice_label": "Leicester City Council’s Warning…",
+          "target_stage": 2,
+          "evidential_move": "Reveals Council Warning Backfiring Into Migration",
+          "story_bridge": "Read Leicester City Council's September 1972 Uganda Argus notice to understand how an official deterrent advert accidentally drew thousands more Ugandan Asians to Leicester."
+        },
+        {
+          "id": "mb_l16_source_b",
+          "letter": "B",
+          "title": "Source B: Street Mural Celebrating East African Asian Trade-Union Leader Jayaben Desai",
           "type": "Commemorative Mural",
           "provenance": "Outdoor painted brick mural honouring East African Asian women’s labour leadership, inscribed ‘ONE STRUGGLE / STAND WITH WORKERS’ (CC BY-SA 4.0).",
           "citation": "Outdoor painted brick mural honouring East African Asian women’s labour leadership, inscribed ‘ONE STRUGGLE / STAND WITH WORKERS’ (CC BY-SA 4.0).",
@@ -22118,30 +22387,10 @@ export default {
           "image": "/images/migrants_britain/l16_src_d_jayaben_desai_handsworth_mural.jpg",
           "src": "/images/migrants_britain/l16_src_d_jayaben_desai_handsworth_mural.jpg",
           "image_alt": "Lime-green painted brick street mural framed by pink flowers on black brick showing a smiling portrait of Jayaben Desai in a pale pink sari raising her right fist beside white placards reading One Struggle, Stand with Workers, and Enough is Enough",
-          "caption": "Commemorative mural celebrating East African Asian women’s workplace leadership: women forced out of Kenya, Tanzania, and Uganda spearheaded 1970s factory struggles from Leicester’s Imperial Typewriters (1974) to Willesden’s Grunwick (1976–78) (CC BY-SA 4.0)."
-        },
-        {
-          "id": "mb_l16_source_b",
-          "letter": "B",
-          "title": "Source B: Leicester City Council’s Warning Notice Published in the Uganda Argus (15 September 1972)",
-          "type": "Official Newspaper Advertisement",
-          "provenance": "Public notice placed by Leicester City Council in the Uganda Argus (Kampala), 15 September 1972 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
-          "citation": "Public notice placed by Leicester City Council in the Uganda Argus (Kampala), 15 September 1972 (short critiqued excerpt under CDPA 1988 s.30(1ZA)).",
-          "question_badge": "Intended vs Actual Impact",
-          "question_type": "Intended vs Actual Impact",
-          "question": "Why did Leicester City Council publish Source B in Kampala in September 1972, and why did it produce the exact opposite result?",
-          "model_answer": "Fearing voter backlash and strain on housing and school places, the council paid to deter Ugandan Asian refugees from choosing Leicester; instead, the prominent notice alerted thousands of anxious families in Kampala that Leicester already possessed an established Asian community, attracting over 10,000 arrivals by 1978.",
-          "context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support.",
-          "source_context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support.",
-          "teacher_notes": {
-            "source_context": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support. **Class Discussion:** Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?",
-            "class_discussion": "Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?"
-          },
-          "quote": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
-          "text": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
-          "content": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
-          "studio_audio": "/audio/sources/migrants_britain/lesson_16_sB.mp3",
-          "studio_voice_label": "Leicester City Council’s Warning…"
+          "caption": "Commemorative mural celebrating East African Asian women’s workplace leadership: women forced out of Kenya, Tanzania, and Uganda spearheaded 1970s factory struggles from Leicester’s Imperial Typewriters (1974) to Willesden’s Grunwick (1976–78) (CC BY-SA 4.0).",
+          "target_stage": 3,
+          "evidential_move": "Honours East African Women's Factory Resistance",
+          "story_bridge": "Inspect this mural celebrating Jayaben Desai alongside the Imperial Typewriters leaflet to explain why educated East African Asian women led 1970s factory walkouts."
         },
         {
           "id": "mb_l16_source_c",
@@ -22164,7 +22413,10 @@ export default {
           "text": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity.",
           "content": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_16_sC.mp3",
-          "studio_voice_label": "Bulletin of the Imperial Typewri…"
+          "studio_voice_label": "Bulletin of the Imperial Typewri…",
+          "target_stage": 3,
+          "evidential_move": "Documents Bonus Inequality and Union Exclusion",
+          "story_bridge": "Read this June 1974 Imperial Typewriters strike bulletin beside the mural to trace how unequal pay quotas and union neglect sparked a twelve-week walkout."
         },
         {
           "id": "mb_l16_source_d",
@@ -22187,7 +22439,10 @@ export default {
           "text": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets.",
           "content": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_16_sD.mp3",
-          "studio_voice_label": "Ugandan Asian Entrepreneur Recal…"
+          "studio_voice_label": "Ugandan Asian Entrepreneur Recal…",
+          "target_stage": 4,
+          "evidential_move": "Explains Pooled Capital Reviving Belgrave Road",
+          "story_bridge": "Read this Ugandan Asian shopkeeper's memory of shared terraces and night shifts to see how extended family pooling transformed Belgrave Road's boarded-up terraces."
         },
         {
           "id": "mb_l16_source_e",
@@ -22198,8 +22453,8 @@ export default {
           "citation": "Evening photograph of Belgrave Neighbourhood Centre on Belgrave Road, Leicester illuminated with Hindu Om, Sikh Khanda, and ‘HAPPY DIWALI’ lights (CC BY 2.0).",
           "question_badge": "Civic Evolution",
           "question_type": "Civic Evolution",
-          "question": "Contrast Source E directly with Source B to explain how official attitudes in Leicester changed after 1976.",
-          "model_answer": "Whereas Source B (1972) treated Asian arrivals as an unwelcome burden on municipal services, Source E shows Leicester’s municipal Belgrave Neighbourhood Centre proudly co-funding Hindu and Sikh Diwali illuminations—reflecting Asian voter representation and commercial success along the Golden Mile.",
+          "question": "Contrast Source E directly with Source A to explain how official attitudes in Leicester changed after 1976.",
+          "model_answer": "Whereas Source A (1972) treated Asian arrivals as an unwelcome burden on municipal services, Source E shows Leicester’s municipal Belgrave Neighbourhood Centre proudly co-funding Hindu and Sikh Diwali illuminations—reflecting Asian voter representation and commercial success along the Golden Mile.",
           "context": "Leicester’s Diwali lights remain switched on right through Christmas, symbolising shared civic pride across communities.",
           "source_context": "Leicester’s Diwali lights remain switched on right through Christmas, symbolising shared civic pride across communities.",
           "teacher_notes": {
@@ -22209,7 +22464,10 @@ export default {
           "image": "/images/migrants_britain/l16_src_b_leicester_diwali_lights_2006.jpg",
           "src": "/images/migrants_britain/l16_src_b_leicester_diwali_lights_2006.jpg",
           "image_alt": "Night photograph of Belgrave Neighbourhood Centre in Leicester lit up with glowing Diwali lamps, Hindu Om symbol, Sikh Khanda emblem, and Happy Diwali banner",
-          "caption": "Belgrave Neighbourhood Centre glowing with Hindu and Sikh symbols during Leicester’s official Diwali illuminations—co-funded by the same council that had placed the 1972 Uganda Argus notice (CC BY 2.0)."
+          "caption": "Belgrave Neighbourhood Centre glowing with Hindu and Sikh symbols during Leicester’s official Diwali illuminations—co-funded by the same council that had placed the 1972 Uganda Argus notice (CC BY 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Civic Welcome Against 1972 Warning",
+          "story_bridge": "Compare this Diwali illumination photograph with the 1972 Uganda Argus notice to measure how far Leicester's civic leadership shifted within a single generation."
         }
       ],
       "vocab": [
@@ -23091,8 +23349,8 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
         "source_context": {
-          "Source A": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support. Class Discussion: Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?",
-          "Source B": "Leicester’s Diwali lights remain switched on right through Christmas, symbolising shared civic pride across communities. Class Discussion: What caused Leicester City Council to move from deterrence in 1972 to celebration in the 1980s?",
+          "Source B": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support. Class Discussion: Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?",
+          "Source A": "Leicester’s Diwali lights remain switched on right through Christmas, symbolising shared civic pride across communities. Class Discussion: What caused Leicester City Council to move from deterrence in 1972 to celebration in the 1980s?",
           "Source C": "Around 390 of the 500 strikers at Imperial Typewriters were South Asian women, many recently arrived from East Africa. Class Discussion: How did lessons learned by activists in Leicester’s 1974 strike help make the 1976–78 Grunwick strike a national trade-union cause?",
           "Source D": "Women’s double shift—working factory assembly lines while sustaining households stripped of savings—anchored family recovery. Class Discussion: How does studying Imperial Typewriters and Grunwick challenge outdated stereotypes of South Asian migrant women as passive?",
           "Source E": "Property prices and council rates in Belgrave rebounded dramatically once renovation replaced planned demolition. Class Discussion: Compare Ugandan Asian regeneration of Belgrave Road after 1972 with Huguenot regeneration of Spitalfields after 1685."
@@ -23695,7 +23953,10 @@ export default {
           "image": "/images/migrants_britain/l17_src_a_ladbroke_grove_station_w11.jpg",
           "src": "/images/migrants_britain/l17_src_a_ladbroke_grove_station_w11.jpg",
           "image_alt": "Modernised flat-lintelled red-brown brick entrance of Ladbroke Grove Underground Station on Ladbroke Grove, W11, with a bright blue 'LADBROKE GROVE STATION' fascia, triangular glazed pediment, and rectangular upper clerestory windows",
-          "caption": "Ladbroke Grove Underground Station on Ladbroke Grove, W11: two stops west of Paddington Station and minutes from Westbourne Park bus garage, making Notting Hill a prime base for Caribbean rail and transport recruits (CC BY-SA 2.0)."
+          "caption": "Ladbroke Grove Underground Station on Ladbroke Grove, W11: two stops west of Paddington Station and minutes from Westbourne Park bus garage, making Notting Hill a prime base for Caribbean rail and transport recruits (CC BY-SA 2.0).",
+          "target_stage": 1,
+          "evidential_move": "Connects Tube Access to Shift-Worker Housing",
+          "story_bridge": "Examine Ladbroke Grove Station to see why fast links to Paddington, St Mary's Hospital, and Westbourne Park bus garage anchored W11 Caribbean settlement."
         },
         {
           "id": "mb_l17_source_b",
@@ -23719,7 +23980,10 @@ export default {
           "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings.",
           "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
-          "studio_voice_label": "Social Researcher Pearl Jephcott…"
+          "studio_voice_label": "Social Researcher Pearl Jephcott…",
+          "target_stage": 2,
+          "evidential_move": "Quantifies Severe HMO Overcrowding Through Fieldwork",
+          "story_bridge": "Read Pearl Jephcott's 1964 LSE counts of thirty residents sharing one cold tap to measure the true severity behind W11's peeling Victorian terraces."
         },
         {
           "id": "mb_l17_source_c",
@@ -23743,7 +24007,10 @@ export default {
           "text": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement.",
           "content": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_17_sC.mp3",
-          "studio_voice_label": "Trinidadian Tenant Recalls Renti…"
+          "studio_voice_label": "Trinidadian Tenant Recalls Renti…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Exploitation Behind Landlord Colour Bars",
+          "story_bridge": "Read this Trinidadian tenant's memory of paying five pounds for leaking rooms to understand why white landlords' colour bars drove families into Rachman's grip."
         },
         {
           "id": "mb_l17_source_d",
@@ -23767,7 +24034,10 @@ export default {
           "text": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents.",
           "content": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_17_sD.mp3",
-          "studio_voice_label": "Reverend Bruce Kenrick’s Foundin…"
+          "studio_voice_label": "Reverend Bruce Kenrick’s Foundin…",
+          "target_stage": 4,
+          "evidential_move": "Shows Charitable Appeal Mobilising Housing Reform",
+          "story_bridge": "Examine Bruce Kenrick's December 1963 leaflet to see how shocking cellar accounts persuaded donors and councils to fund self-contained fair-rent Trust homes."
         },
         {
           "id": "mb_l17_source_e",
@@ -23790,7 +24060,10 @@ export default {
           "image": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
           "src": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
           "image_alt": "Row of pastel-painted four-storey Victorian stucco townhouses with columned entrance porches, bay windows, upper iron balconies, and parked cars in Notting Hill, W11",
-          "caption": "Pastel-painted four-storey Victorian stucco terraces in Notting Hill, W11: grand nineteenth-century townhouses subdivided into crowded multi-occupied bedsits in the 1950s before later gentrification (CC BY-SA 2.0)."
+          "caption": "Pastel-painted four-storey Victorian stucco terraces in Notting Hill, W11: grand nineteenth-century townhouses subdivided into crowded multi-occupied bedsits in the 1950s before later gentrification (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Cautions Against Reading Gentrified Streets Backward",
+          "story_bridge": "View these modern pastel terraces around Portobello Road to remember how post-1980s wealth masks the damp squalor and stark contrasts of 1950s W11."
         }
       ],
       "vocab": [
@@ -25316,7 +25589,10 @@ export default {
           "text": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
           "content": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_18_sA.mp3",
-          "studio_voice_label": "Jamaican London Transport Conduc…"
+          "studio_voice_label": "Jamaican London Transport Conduc…",
+          "target_stage": 1,
+          "evidential_move": "Links Bank Exclusion to Caribbean Self-Help",
+          "story_bridge": "Read this bus conductor's memory of Barclays refusal and weekly pardner pools to see how exclusion drove Caribbean residents to build independent community networks in W11."
         },
         {
           "id": "mb_l18_source_b",
@@ -25339,7 +25615,10 @@ export default {
           "image": "/images/migrants_britain/l18_src_d_westbourne_park_station.jpg",
           "src": "/images/migrants_britain/l18_src_d_westbourne_park_station.jpg",
           "image_alt": "Open-air Underground platforms and modern dark grey metal-clad station building above a low brick wall at Westbourne Park Station in W11",
-          "caption": "Westbourne Park Station, situated at the top of All Saints Road beside Westbourne Park Bus Garage—explaining why late-shift bus and Tube crews gathered at El Rio and the Mangrove after midnight (CC BY-SA 2.0)."
+          "caption": "Westbourne Park Station, situated at the top of All Saints Road beside Westbourne Park Bus Garage—explaining why late-shift bus and Tube crews gathered at El Rio and the Mangrove after midnight (CC BY-SA 2.0).",
+          "target_stage": 2,
+          "evidential_move": "Explains Night-Shift Need for Mangrove Hub",
+          "story_bridge": "Locate Westbourne Park Station at the head of All Saints Road to see why midnight bus crews depended on the Mangrove Restaurant for hot meals."
         },
         {
           "id": "mb_l18_source_c",
@@ -25363,7 +25642,10 @@ export default {
           "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings.",
           "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
-          "studio_voice_label": "Notting Hill Police Officer’s Re…"
+          "studio_voice_label": "Notting Hill Police Officer’s Re…",
+          "target_stage": 3,
+          "evidential_move": "Balances Blues Party Details Against Police Bias",
+          "story_bridge": "Read this 1961 F Division police report to uncover vivid facts on basement blues dances alongside the moral suspicion that fuelled repeated raids."
         },
         {
           "id": "mb_l18_source_d",
@@ -25387,7 +25669,10 @@ export default {
           "text": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!",
           "content": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!",
           "studio_audio": "/audio/sources/migrants_britain/lesson_18_sD.mp3",
-          "studio_voice_label": "Musician Russ Henderson Recalls…"
+          "studio_voice_label": "Musician Russ Henderson Recalls…",
+          "target_stage": 4,
+          "evidential_move": "Captures Steel Pan Uniting Diverse Streets",
+          "story_bridge": "Read Russ Henderson's memory of the 1966 Portobello steel-band march to witness Caribbean music drawing Irish, English, and West Indian neighbours outdoors together."
         },
         {
           "id": "mb_l18_source_e",
@@ -25410,7 +25695,10 @@ export default {
           "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
           "src": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
           "image_alt": "Tall stone spire-less Gothic tower of All Saints Church rising behind pastel stucco terraces near Portobello Road and All Saints Road in Notting Hill",
-          "caption": "All Saints Church in Notting Hill, standing beside Clydesdale Road, Powis Square, and All Saints Road—where Black-led Pentecostal congregations and community halls flourished alongside established churches (CC BY-SA 2.0)."
+          "caption": "All Saints Church in Notting Hill, standing beside Clydesdale Road, Powis Square, and All Saints Road—where Black-led Pentecostal congregations and community halls flourished alongside established churches (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Maps Dense Walking Solidarity Across W11",
+          "story_bridge": "Inspect All Saints Church beside Portobello and All Saints Roads to picture how worship, markets, music, and mutual-aid circles overlapped within five minutes' walk."
         }
       ],
       "vocab": [
@@ -26930,7 +27218,10 @@ export default {
           "text": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”",
           "content": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”",
           "studio_audio": "/audio/sources/migrants_britain/lesson_19_sA.mp3",
-          "studio_voice_label": "Internal Police Report vs West I…"
+          "studio_voice_label": "Internal Police Report vs West I…",
+          "target_stage": 1,
+          "evidential_move": "Exposes Police Denial Against Gazette Evidence",
+          "story_bridge": "Compare the 1959 police statement with the West Indian Gazette to see why suspicious policing and far-right graffiti around Golborne Road shattered Black community trust."
         },
         {
           "id": "mb_l19_source_b",
@@ -26953,7 +27244,10 @@ export default {
           "image": "/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg",
           "src": "/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg",
           "image_alt": "Detailed street map of Notting Hill W11 and W10 marking Portobello Road, All Saints Road Mangrove Restaurant, Latimer Road 1958 riot flashpoint, Golborne Road Kelso Cochrane site, Powis Square, and Notting Hill Police Station",
-          "caption": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile."
+          "caption": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile.",
+          "target_stage": 2,
+          "evidential_move": "Maps Street Flashpoints During 1958 Riots",
+          "story_bridge": "Trace Latimer, Bramley, and All Saints Roads on this Notting Hill plan to understand where outside attackers entered W11 and where residents rallied to defend homes."
         },
         {
           "id": "mb_l19_source_c",
@@ -26977,7 +27271,10 @@ export default {
           "text": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence.",
           "content": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_19_sC.mp3",
-          "studio_voice_label": "Mr Justice Cyril Salmon’s Senten…"
+          "studio_voice_label": "Mr Justice Cyril Salmon’s Senten…",
+          "target_stage": 3,
+          "evidential_move": "Tests High Court Principle Against Street Reality",
+          "story_bridge": "Read Justice Salmon's September 1958 sentencing speech to weigh strong Old Bailey condemnation of racist attackers against Scotland Yard's reluctance to admit police failings."
         },
         {
           "id": "mb_l19_source_d",
@@ -27001,7 +27298,10 @@ export default {
           "text": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect.",
           "content": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_19_sD.mp3",
-          "studio_voice_label": "Local Newspaper Report on Kelso…"
+          "studio_voice_label": "Local Newspaper Report on Kelso…",
+          "target_stage": 4,
+          "evidential_move": "Evidences Cross-Racial Solidarity at Cochrane's Funeral",
+          "story_bridge": "Read the Kensington News report of twelve hundred Black, Irish, and white mourners walking to Kensal Green to measure Notting Hill's dignified response."
         },
         {
           "id": "mb_l19_source_e",
@@ -27024,7 +27324,10 @@ export default {
           "image": "/images/migrants_britain/l19_src_b_kensal_town_trellick_context.jpg",
           "src": "/images/migrants_britain/l19_src_b_kensal_town_trellick_context.jpg",
           "image_alt": "Concrete entrance canopy of Trellick Tower on Golborne Road in North Kensington, built on cleared slum streets adjacent to Southam Street",
-          "caption": "Golborne Road redevelopment at Trellick Tower (commissioned 1966): built directly beside Southam Street, whose overcrowded slums had been photographed by Roger Mayne and witnessed Kelso Cochrane’s murder on 17 May 1959 (CC BY-SA 4.0)."
+          "caption": "Golborne Road redevelopment at Trellick Tower (commissioned 1966): built directly beside Southam Street, whose overcrowded slums had been photographed by Roger Mayne and witnessed Kelso Cochrane’s murder on 17 May 1959 (CC BY-SA 4.0).",
+          "target_stage": 5,
+          "evidential_move": "Highlights Slum Clearance Erasing 1950s Streets",
+          "story_bridge": "Inspect Trellick Tower beside Golborne Road to understand why 1960s redevelopment demolished Southam Street, making maps and photos vital for reconstructing 1958 and 1959."
         }
       ],
       "vocab": [
@@ -28538,7 +28841,10 @@ export default {
           "image": "/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg",
           "src": "/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg",
           "image_alt": "Original printed December 1971 Black Panther Movement campaign leaflet headlined We Demand Justice for the Mangrove 9 calling supporters to picket the Old Bailey",
-          "caption": "Original 10 December 1971 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
+          "caption": "Original 10 December 1971 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0).",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Grassroots Flyers Rallying Community Defence",
+          "story_bridge": "Study this 1971 Black Panther trial flyer alongside Claudia Jones's earlier West Indian Gazette to trace how printed activism mobilised W11 residents against racism."
         },
         {
           "id": "mb_l20_source_b",
@@ -28562,7 +28868,10 @@ export default {
           "text": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom.",
           "content": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_20_sB.mp3",
-          "studio_voice_label": "Claudia Jones Explains Why She O…"
+          "studio_voice_label": "Claudia Jones Explains Why She O…",
+          "target_stage": 2,
+          "evidential_move": "Links Caribbean Arts Directly to Anti-Racism",
+          "story_bridge": "Read Claudia Jones's 1959 Carnival foreword to understand why masquerade, steelband, and unity were designed as active resistance after the 1958 riots."
         },
         {
           "id": "mb_l20_source_c",
@@ -28585,7 +28894,10 @@ export default {
           "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
           "src": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
           "image_alt": "Black-and-white archival photograph from 9 August 1970 showing demonstrators carrying Black Panther Movement banners alongside uniformed Metropolitan Police officers on Notting Hill streets",
-          "caption": "Demonstrators carrying Black Panther Movement banners flanked by uniformed police officers during the 9 August 1970 march defending the Mangrove Restaurant (The National Archives, CRIM 1/5261, OGL v3.0)."
+          "caption": "Demonstrators carrying Black Panther Movement banners flanked by uniformed police officers during the 9 August 1970 march defending the Mangrove Restaurant (The National Archives, CRIM 1/5261, OGL v3.0).",
+          "target_stage": 3,
+          "evidential_move": "Tests Calm Marchers Against Heavy Police Escort",
+          "story_bridge": "Examine this official 1970 trial photograph of the Mangrove march to weigh peaceful Black Panther banners against five hundred flanking police officers."
         },
         {
           "id": "mb_l20_source_d",
@@ -28609,7 +28921,10 @@ export default {
           "text": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café.",
           "content": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_20_sD.mp3",
-          "studio_voice_label": "Confidential Home Office / Metro…"
+          "studio_voice_label": "Confidential Home Office / Metro…",
+          "target_stage": 4,
+          "evidential_move": "Confirms Private Whitehall Alarm Over Verdict",
+          "story_bridge": "Read this confidential 1971 Whitehall memo to verify how Judge Clarke's comment on police racial hatred stunned Scotland Yard behind closed doors."
         },
         {
           "id": "mb_l20_source_e",
@@ -28633,7 +28948,10 @@ export default {
           "text": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements.",
           "content": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements.",
           "studio_audio": "/audio/sources/migrants_britain/lesson_20_sE.mp3",
-          "studio_voice_label": "Comparing 1961 Census Data With…"
+          "studio_voice_label": "Comparing 1961 Census Data With…",
+          "target_stage": 5,
+          "evidential_move": "Weighs Census Scale Against Sub-Tenant Gaps",
+          "story_bridge": "Compare these 1961 Kensington Census figures with local fieldwork to see both the statistical strength of census tables and their blind spots in hidden bedsits."
         }
       ],
       "vocab": [

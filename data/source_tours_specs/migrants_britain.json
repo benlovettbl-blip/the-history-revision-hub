@@ -46,7 +46,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l1_source_e"
+        "mb_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_src_a_york_cnut_penny_rev"
@@ -130,7 +130,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "mb_l2_source_c"
+        "mb_l2_source_a"
       ],
       "matchImageSubstrings": [
         "l02_src_b_cliffords_tower_york"
@@ -212,7 +212,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l3_source_c"
+        "mb_l3_source_d"
       ],
       "matchImageSubstrings": [
         "l03_src_c_westminster_chapter_tiles"
@@ -294,7 +294,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l4_source_c"
+        "mb_l4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_yorkshire_museum_viking_72"
@@ -376,7 +376,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l5_source_b"
+        "mb_l5_source_a"
       ],
       "matchImageSubstrings": [
         "ki_john_blanke_tournament_roll"
@@ -458,7 +458,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l6_source_d"
+        "mb_l6_source_e"
       ],
       "matchImageSubstrings": [
         "l06_src_d_visscher_thames_panorama"
@@ -540,7 +540,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l7_source_a"
+        "mb_l7_source_c"
       ],
       "matchImageSubstrings": [
         "l07_src_e_canterbury_stour_weavers"
@@ -624,7 +624,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "mb_l8_source_b"
+        "mb_l8_source_a"
       ],
       "matchImageSubstrings": [
         "l08_src_a_huguenot_persecution_print_1686"
@@ -706,7 +706,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l9_source_c"
+        "mb_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_c_ayahs_group_portrait_hackney"
@@ -952,7 +952,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l12_source_a"
+        "mb_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_src_b_pavilion_theatre_whitechapel"
@@ -1118,7 +1118,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l14_source_a"
+        "mb_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_src_a_convalescent_sepoys_brighton"
@@ -1282,7 +1282,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l16_source_a"
+        "mb_l16_source_b"
       ],
       "matchImageSubstrings": [
         "l16_src_d_jayaben_desai_handsworth_mural"
