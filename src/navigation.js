@@ -391,7 +391,7 @@ export function saveUnitReturnOrigin(customOrigin = null) {
       view: 'timeline',
       unitId: activeUnit,
       timelineMilestoneIdx: window._cmeActiveMilestoneIdx ?? 0,
-      shortLabel: 'Living Chronology',
+      shortLabel: String(activeUnit || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline',
       scrollY: currentScroll,
     };
     window._unitReturnOriginSavedTs = Date.now();
@@ -424,10 +424,16 @@ export function getReturnOriginLabel(unitId, fallback = 'Unit Overview') {
     unitId ||
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId);
+  const currentActiveView =
+    appStore.state.currentView ||
+    state.currentView ||
+    (typeof window !== 'undefined' && window.currentView) ||
+    '';
   const orig = typeof window !== 'undefined' ? window._unitReturnOrigin : null;
   if (
     orig &&
     orig.shortLabel &&
+    orig.view !== currentActiveView &&
     (orig.unitId === targetUnit || orig.view === 'dashboard' || orig.view === 'escape-rooms')
   ) {
     return 'Back to ' + orig.shortLabel;
@@ -470,9 +476,15 @@ export function returnToSavedOrigin(unitId) {
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId);
 
+  const currentActiveView =
+    appStore.state.currentView ||
+    state.currentView ||
+    (typeof window !== 'undefined' && window.currentView) ||
+    '';
   const origRef = typeof window !== 'undefined' ? window._unitReturnOrigin : null;
   if (
     origRef &&
+    origRef.view !== currentActiveView &&
     (origRef.unitId === targetUnit || origRef.view === 'dashboard' || origRef.view === 'escape-rooms')
   ) {
     const orig = { ...origRef };
@@ -1194,7 +1206,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'timeline')
       currentSectionLabel = String(unitId || '').startsWith('ks2_')
         ? 'Story Timeline'
-        : 'Chronological Timeline';
+        : 'Timeline';
     else if (viewName === 'mindmap') currentSectionLabel = 'Mind Map Studio';
     else if (viewName === 'booklet') currentSectionLabel = 'Printable Booklet';
     else if (viewName === 'mock-exams' || viewName === 'exam-trainer')
@@ -2372,7 +2384,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'timeline') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
     await loadUnit(targetUnit);
-    renderTimeline();
+    await renderTimeline();
   } else if (viewName === 'mindmap') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
     await loadUnit(targetUnit);
@@ -2593,9 +2605,12 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`
           : 'Mock Exams & Mark Schemes — HistoryStep';
       } else if (viewName === 'timeline') {
+        const tlLabel = String(effectiveTargetUnit || state.selectedUnitId || '').startsWith('ks2_')
+          ? 'Story Timeline'
+          : 'Timeline';
         document.title = unitTitleClean
-          ? `Chronological Timeline — ${unitTitleClean}`
-          : 'Chronological Timeline — HistoryStep';
+          ? `${tlLabel} — ${unitTitleClean}`
+          : `${tlLabel} — HistoryStep`;
       } else if (viewName === 'mindmap') {
         document.title = unitTitleClean
           ? `Mind Map Studio — ${unitTitleClean}`
@@ -3112,10 +3127,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navTimeline.innerHTML =
       String(unitId || '').startsWith('ks2_')
         ? '<i class="fa-solid fa-compass" style="color: #3b82f6;"></i><span>Story Timeline</span>'
-        : '<i class="fa-solid fa-clock-rotate-left" style="color: #10b981;"></i><span>Living Chronology</span>';
+        : '<i class="fa-solid fa-clock-rotate-left" style="color: #10b981;"></i><span>Timeline</span>';
     navTimeline.onclick = (e) => {
       if (e) e.stopPropagation();
-      saveUnitReturnOrigin();
+      const curView = appStore.state.currentView || state.currentView;
+      if (curView !== 'timeline') {
+        saveUnitReturnOrigin();
+      }
       switchView('timeline', unitId);
     };
   } else if (navTimeline) {

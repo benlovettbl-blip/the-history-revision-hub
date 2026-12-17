@@ -669,8 +669,8 @@ function renderAtlasContent() {
           <button type="button" class="cp-ctrl-btn" onclick="window.resetCpBritainAtlasZoom()" title="Reset View (0)">
             <i class="fa-solid fa-arrows-rotate"></i> Reset
           </button>
-          <button type="button" class="cp-ctrl-btn" onclick="window.launchCpTimelineFromAtlas()" title="Open Living Chronology (c1000–Present)">
-            <i class="fa-solid fa-timeline" style="color:#fde68a;"></i> Living Timeline
+          <button type="button" class="cp-ctrl-btn" onclick="window.launchCpTimelineFromAtlas()" title="Open Timeline (c1000–Present)">
+            <i class="fa-solid fa-timeline" style="color:#fde68a;"></i> Timeline
           </button>
           <button type="button" class="cp-ctrl-btn close-btn" onclick="window.closeCpBritainAtlasModal()" title="Close Explorer (Esc)">
             <i class="fa-solid fa-xmark"></i> Close

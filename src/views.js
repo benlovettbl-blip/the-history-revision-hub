@@ -2228,8 +2228,23 @@ window.submitQuizAnswer = function (qid, chosen, btnElement) {
 export async function renderTimeline() {
   const container = document.getElementById('main-content');
   const unitId = state.selectedUnitId || window.currentUnitId;
-  const { renderUniversalLivingTimeline } = await import('./universal_living_timeline.js');
-  renderUniversalLivingTimeline(container, unitId, state.activeUnitData);
+  try {
+    const { renderUniversalLivingTimeline } = await import('./universal_living_timeline.js');
+    await renderUniversalLivingTimeline(container, unitId, state.activeUnitData);
+  } catch (err) {
+    console.error('[renderTimeline] Failed to render timeline:', err);
+    if (container) {
+      container.innerHTML = `
+        <div style="max-width:680px;margin:32px auto;padding:24px;background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;text-align:center;">
+          <h3 style="margin:0 0 8px 0;color:#0f172a;">Timeline could not be loaded</h3>
+          <p style="margin:0 0 16px 0;color:#475569;font-size:0.92rem;">Something went wrong while preparing this timeline.</p>
+          <button type="button" onclick="window.switchView && window.switchView('lessons', '${unitId || ''}')" style="background:#1e3a8a;color:#fff;border:none;border-radius:8px;padding:9px 18px;font-weight:700;cursor:pointer;">
+            Return to Unit Overview
+          </button>
+        </div>
+      `;
+    }
+  }
 }
 
 export async function renderMindMapView() {

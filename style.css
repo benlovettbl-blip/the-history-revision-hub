@@ -18645,16 +18645,16 @@ dialog::backdrop {
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-lessons-tree { order: 12; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-unit-infographics { order: 13; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-individuals { order: 14; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-timeline { order: 15; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-mindmap { order: 16; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-mindmap { order: 15; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-revise { order: 20; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 21; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 22; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-play { order: 30; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 31; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-arcade { order: 32; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-research-labs { order: 33; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-museum { order: 34; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-timeline { order: 32; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-arcade { order: 33; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-research-labs { order: 34; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-museum { order: 35; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-explore { display: none !important; }
 #sidebar-unit-workspace.is-gcse-workspace .sidebar-section-divider { order: 40; }
 

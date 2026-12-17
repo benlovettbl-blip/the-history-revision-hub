@@ -861,7 +861,7 @@ export function universalTimelineStudyLesson(unitId, lessonIdx, milestoneIdx) {
       view: 'timeline',
       unitId,
       timelineMilestoneIdx: resolvedMilestoneIdx,
-      shortLabel: String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Living Timeline',
+      shortLabel: String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline',
       scrollY: window.scrollY || 0,
     };
 
@@ -894,7 +894,7 @@ export function universalTimelineStudyLesson(unitId, lessonIdx, milestoneIdx) {
             if (span && !/Timeline/i.test(span.textContent || '')) {
               span.textContent = String(unitId || '').startsWith('ks2_')
                 ? 'Back to Story Timeline'
-                : 'Back to Living Timeline';
+                : 'Back to Timeline';
             }
           }
         }, 30);
@@ -921,7 +921,7 @@ export function universalTimelineJumpToAgent(unitId, agentName, milestoneIdx) {
     view: 'timeline',
     unitId,
     timelineMilestoneIdx: resolvedMilestoneIdx,
-    shortLabel: 'Living Timeline',
+    shortLabel: String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline',
     scrollY: window.scrollY || 0,
   };
   window.saveUnitReturnOrigin?.(originPayload);
@@ -956,7 +956,7 @@ function getCanonicalBeatLabels(isKs2, isGcse) {
   };
 }
 
-function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse) {
+function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
   const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
   const individualsCatalog = Array.isArray(unitData?.key_individuals) ? unitData.key_individuals : [];
   const eraById = new Map((curatedSidecar.eras || []).map((e) => [e.id, e]));
@@ -1142,7 +1142,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       <div class="ult-root">
         <div class="ult-loading-shell" role="status" aria-live="polite">
           <div class="ult-loading-spinner"><i class="fa-solid fa-compass fa-spin"></i></div>
-          <div style="font-weight: 800; font-size: 0.96rem;">Loading Living Chronology…</div>
+          <div style="font-weight: 800; font-size: 0.96rem;">Loading Timeline…</div>
           <div style="font-size: 0.8rem; opacity: 0.8; margin-top: 4px;">Preparing verified turning points and archival plates</div>
         </div>
       </div>
@@ -1201,7 +1201,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
   function buildMilestonesForDensity(mode) {
     if (mode === 'turning_points' && curatedSidecar) {
-      return normalizeCuratedMilestones(curatedSidecar, hydratedData, isGcse);
+      return normalizeCuratedMilestones(curatedSidecar, hydratedData, isGcse, resolvedUnitId);
     }
     return synthesizeUnitMilestones(
       resolvedUnitId,
@@ -1256,9 +1256,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     window._ultActiveMilestoneIdx = selectedGlobalIdx;
   }
 
-  const isNarrowMobileInit = typeof window !== 'undefined' && window.innerWidth <= 768;
-  let viewMode = isNarrowMobileInit && !hasExplicitFocus ? 'spine' : 'explorer'; // 'spine' | 'explorer' | 'grid'
-  let expandedSpineGlobalIdx = null;
+  let viewMode = 'spine'; // 'spine' | 'explorer' | 'grid'
+  let expandedSpineGlobalIdx = hasExplicitFocus ? selectedGlobalIdx : null;
   let visualMode = 'source'; // 'source' | 'map'
   let currentEraFilter = 'all';
   let currentStreamFilter = 'all';
@@ -1396,7 +1395,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             <i class="fa-solid fa-compass"></i>
             <span id="ult-eyebrow-count">${escapeHtml(headerEyebrowBase)} &bull; ${allMilestones.length} Milestones</span>
           </div>
-          <h1>${escapeHtml(unitTitleClean)}: ${String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Living Timeline'}</h1>
+          <h1>${escapeHtml(unitTitleClean)}: ${String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline'}</h1>
           ${heroSubtitle ? `<p class="ult-hero-subtitle">${escapeHtml(heroSubtitle)}</p>` : ''}
         </div>
 
@@ -1415,10 +1414,6 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
           <button type="button" class="ult-hdr-btn" id="ult-recall-btn" title="Blur Consequences & Bridges to test active recall!">
             🙈 <span id="ult-recall-lbl">Recall<span class="ult-desk-lbl"> Test</span></span>
-          </button>
-
-          <button type="button" class="ult-hdr-btn" id="ult-tour-btn">
-            ▶ Auto-Tour
           </button>
 
           <button type="button" class="ult-hdr-btn ult-staff-print-btn" id="ult-print-btn" title="Print A4 Landscape Chronological Revision or Recall Sheet">
@@ -1444,21 +1439,6 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             </div>
 
             <div class="ult-controls-right">
-              ${
-                !isKs2Profile && totalStagesCount > turningPointsCount
-                  ? `
-                <div class="ult-density-seg" role="group" aria-label="Milestone granularity">
-                  <button type="button" class="ult-density-btn active" data-density="turning_points">
-                    ${curatedSidecar ? 'Curated' : 'Turning Points'} (${turningPointsCount})
-                  </button>
-                  <button type="button" class="ult-density-btn" data-density="all_stages">
-                    All Stages (${totalStagesCount})
-                  </button>
-                </div>
-              `
-                  : ''
-              }
-
               <div class="ult-search-wrap">
                 <i class="fa-solid fa-magnifying-glass"></i>
                 <input
@@ -2539,6 +2519,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                           </div>
                         `
                       }
+                      ${renderQ3ComparisonHTML(m)}
+                      ${renderFactorChipsHTML(m)}
+                      ${renderVocabSectionHTML(m)}
                       <div class="ult-spine-actions">
                         <button type="button" class="ult-spine-action-btn primary" data-action="inspect-on-timeline" data-global-idx="${m.globalIdx}">
                           🧭 Open Full Card &rarr;
@@ -3040,12 +3023,23 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         searchQuery = '';
         if (searchInput) searchInput.value = '';
         selectedGlobalIdx = gIdx;
+        if (viewMode === 'spine') {
+          expandedSpineGlobalIdx = gIdx;
+        }
         activeVocabTerm = null;
         if (typeof window !== 'undefined') {
           window._cmeActiveMilestoneIdx = gIdx;
           window._ultActiveMilestoneIdx = gIdx;
         }
         renderStageArea(true);
+        if (viewMode === 'spine') {
+          const pairedEl = stageContainer?.querySelector(
+            `.ult-spine-item[data-milestone-id="${allMilestones[gIdx].id}"]`,
+          );
+          if (pairedEl) {
+            pairedEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
       }
     } else if (action === 'toggle-detective') {
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
