@@ -446,8 +446,8 @@
       border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
-    .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
-    .mat-grid.is-4-card { grid-template-columns: repeat(2, 1fr); grid-template-rows: 1fr 1fr; gap: 14px; }
+    .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; min-height: 0; }
+    .mat-grid.is-4-card { grid-template-columns: repeat(2, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
     .m-card {
       background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid #0284c7; border-radius: 8px;
       overflow: hidden; display: flex; flex-direction: column; cursor: pointer; min-height: 0;
@@ -464,19 +464,53 @@
     .m-card:nth-child(4) { border-top-color: #7c3aed; }
     .m-card:nth-child(5) { border-top-color: #0d9488; }
     .m-card:nth-child(6) { border-top-color: #1e3a8a; }
-    .m-vis-strip { height: 142px; display: grid; grid-template-columns: 0.86fr 1.14fr; border-bottom: 1px solid #e2e8f0; flex-shrink: 0; }
-    .mat-grid.is-4-card .m-vis-strip { height: 170px; }
-    .m-stat { background: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 10px; text-align: center; border-right: 1px solid #e2e8f0; }
-    .m-stat .num { font-size: 14.5px; font-weight: 900; color: #0f172a; line-height: 1.18; }
-    .mat-grid.is-4-card .m-stat .num { font-size: 16.5px; }
-    .m-stat .lbl { font-size: 9.8px; font-weight: 700; color: #475569; margin-top: 5px; line-height: 1.24; }
-    .mat-grid.is-4-card .m-stat .lbl { font-size: 10.8px; }
-    .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 4px; }
-    .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .m-body { padding: 11px 13px; font-size: 12.6px; line-height: 1.48; color: #1e293b; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; overflow: hidden; }
-    .mat-grid.is-4-card .m-body { padding: 13px 16px; font-size: 14.4px; line-height: 1.54; }
+    .m-photo-hero {
+      position: relative;
+      height: 138px;
+      width: 100%;
+      background: #f3f1ea;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 5px 8px;
+      flex-shrink: 0;
+    }
+    .mat-grid.is-4-card .m-photo-hero { height: 174px; padding: 6px 10px; }
+    .m-photo-hero img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 3px;
+      filter: drop-shadow(0 1px 3px rgba(15, 23, 42, 0.14));
+    }
+    .m-play-cue {
+      position: absolute; right: 7px; bottom: 6px;
+      background: rgba(15, 23, 42, 0.86); color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.5); border-radius: 999px;
+      padding: 2px 8px; font-size: 9.5px; font-weight: 800;
+      letter-spacing: 0.03em; opacity: 0; pointer-events: none;
+      transition: opacity 0.14s ease;
+    }
+    body:not(.qs-blanks-active) .m-card:hover .m-play-cue { opacity: 1; }
+    body.qs-blanks-active .m-play-cue { display: none; }
+    .m-body {
+      padding: 9px 12px 10px; flex: 1; min-height: 0;
+      display: flex; flex-direction: column; justify-content: flex-start; gap: 3px; overflow: hidden;
+    }
+    .mat-grid.is-4-card .m-body { padding: 12px 16px 13px; gap: 5px; }
+    .m-meta { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 9.8px; font-weight: 800; line-height: 1.1; }
+    .m-stage { color: #64748b; letter-spacing: 0.04em; text-transform: uppercase; }
+    .m-date { color: #0369a1; }
+    .m-head { font-family: 'Lora', Georgia, serif; font-size: 14.5px; font-weight: 700; color: #0f172a; line-height: 1.18; }
+    .mat-grid.is-4-card .m-head { font-size: 16.5px; }
+    .m-sub { font-size: 10.6px; font-weight: 700; color: #475569; line-height: 1.2; }
+    .mat-grid.is-4-card .m-sub { font-size: 11.8px; }
+    .m-text { font-size: 13.5px; line-height: 1.44; color: #1e293b; margin-top: 2px; }
+    .mat-grid.is-4-card .m-text { font-size: 15.2px; line-height: 1.5; }
     .m-body strong, .m-body b {
-      font-weight: 800; background: #fef9c3; padding: 0 3px; border-radius: 3px;
+      font-weight: 800; background: #fef9c3; padding: 0 1.5px; border-radius: 3px;
       display: inline; box-decoration-break: clone; -webkit-box-decoration-break: clone;
     }
     body.qs-blanks-active .qs-blank {
@@ -596,11 +630,13 @@
       .mat-hdr .no-print { flex-wrap: wrap; }
       .mat-hdr h2 { font-size: 15px; line-height: 1.25; }
       .mat-grid, .mat-grid.is-4-card { grid-template-columns: 1fr; grid-template-rows: auto; gap: 10px; }
-      .m-vis-strip, .mat-grid.is-4-card .m-vis-strip { height: 118px; }
-      .m-body, .mat-grid.is-4-card .m-body { font-size: 13px; line-height: 1.48; overflow: visible; }
+      .m-photo-hero, .mat-grid.is-4-card .m-photo-hero { height: 146px; }
+      .m-body, .mat-grid.is-4-card .m-body { overflow: visible; padding: 11px 13px 12px; }
+      .m-text, .mat-grid.is-4-card .m-text { font-size: 13.8px; line-height: 1.48; }
+      .m-play-cue { display: none; }
     }
     @media print {
-      .cover-screen, .story-shell, .qc-modal, .no-print { display: none !important; }
+      .cover-screen, .story-shell, .qc-modal, .no-print, .m-play-cue { display: none !important; }
       html, body { background: #ffffff; overflow: visible; height: auto; }
       .overview-wrap { display: block !important; position: static; background: #ffffff; }
       .mat-container { transform: none !important; width: 297mm; height: 210mm; border: none; box-shadow: none; }
@@ -746,9 +782,9 @@
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
           <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
           <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 19</button>
-          <button type="button" class="tb-btn" id="btn-sheet-test-me" style="background:rgba(16,185,129,0.2); border-color:rgba(52,211,153,0.55); color:#a7f3d0; min-width:104px; justify-content:center; text-align:center; display:inline-flex; align-items:center; gap:4px;" onclick="toggleSheetTestMe()">🧠 Test Me</button>
+          <button type="button" class="tb-btn" id="btn-sheet-test-me" style="background:rgba(16,185,129,0.2); border-color:rgba(52,211,153,0.55); color:#a7f3d0; width:148px; white-space:nowrap; font-variant-numeric:tabular-nums; justify-content:center; text-align:center; display:inline-flex; align-items:center; gap:4px;" onclick="toggleSheetTestMe()">🧠 Test Me</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
+          <button type="button" class="tb-btn" onclick="window.print()" title="Print A4 Summary (or Fill-the-Blanks Worksheet when Test Me is ON)">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
@@ -787,15 +823,18 @@
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
       <article class="m-card" onclick="handleMatCardClick(event, ${c.beatIdx})">
-        <div class="m-vis-strip">
-          <div class="m-stat"><div class="num">${c.num}</div><div class="lbl">${c.lbl}</div></div>
-          <div class="m-photo"><img src="${c.img}" alt="Stage ${i + 1}" /></div>
+        <div class="m-photo-hero">
+          <img src="${c.img}" alt="Stage ${i + 1}" />
+          <span class="m-play-cue">▶ Play Stage</span>
         </div>
         <div class="m-body">
-          <div style="display:flex; justify-content:space-between; font-size:10px; font-weight:800; color:#64748b;">
-            <span>STAGE ${i + 1}</span><span style="color:#0369a1;">${c.date}</span>
+          <div class="m-meta">
+            <span class="m-stage">STAGE ${i + 1}</span>
+            <span class="m-date">${c.date}</span>
           </div>
-          <div>${c.html}</div>
+          <div class="m-head">${c.num}</div>
+          ${c.lbl ? '<div class="m-sub">' + c.lbl + '</div>' : ''}
+          <div class="m-text">${c.html}</div>
         </div>
       </article>
     `).join('');
@@ -803,6 +842,24 @@
     let sheetTestMeOn = false;
     function escBlankHtml(s) {
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function syncSheetTestMeBtn() {
+      const btn = document.getElementById('btn-sheet-test-me');
+      if (!btn) return;
+      if (!sheetTestMeOn) {
+        btn.style.background = 'rgba(16,185,129,0.2)';
+        btn.style.borderColor = 'rgba(52,211,153,0.55)';
+        btn.style.color = '#a7f3d0';
+        btn.textContent = '🧠 Test Me';
+        return;
+      }
+      const total = document.querySelectorAll('#mat-grid .qs-blank').length;
+      const rev = document.querySelectorAll('#mat-grid .qs-blank.is-rev').length;
+      btn.style.background = '#059669';
+      btn.style.borderColor = '#6ee7b7';
+      btn.style.color = '#ffffff';
+      btn.textContent = rev === total && total > 0 ? `✓ All ${total} Done` : `👁️ Show All (${rev}/${total})`;
     }
 
     function prepareSheetBlanks() {
@@ -836,32 +893,46 @@
             e.stopPropagation();
             if (!document.body.classList.contains('qs-blanks-active')) return;
             el.classList.toggle('is-rev');
+            syncSheetTestMeBtn();
           }
         });
       });
     }
     prepareSheetBlanks();
 
+    function fitMatCards() {
+      const isNarrow = window.innerWidth <= 900 || window.innerHeight > window.innerWidth;
+      const cards = document.querySelectorAll('#mat-grid .m-card');
+      cards.forEach((card) => {
+        const body = card.querySelector('.m-body');
+        const textEl = card.querySelector('.m-text');
+        const heroEl = card.querySelector('.m-photo-hero');
+        if (!body || !textEl) return;
+        textEl.style.fontSize = '';
+        if (heroEl) heroEl.style.height = '';
+        if (isNarrow) return;
+        let fs = parseFloat(getComputedStyle(textEl).fontSize) || 13.5;
+        while (body.scrollHeight > body.clientHeight && fs > 11.2) {
+          fs = Number((fs - 0.4).toFixed(2));
+          textEl.style.fontSize = fs + 'px';
+        }
+        if (heroEl && body.scrollHeight > body.clientHeight) {
+          let hh = parseFloat(getComputedStyle(heroEl).height) || 138;
+          while (body.scrollHeight > body.clientHeight && hh > 96) {
+            hh -= 8;
+            heroEl.style.height = hh + 'px';
+          }
+        }
+      });
+    }
+
     function toggleSheetTestMe() {
-      const btn = document.getElementById('btn-sheet-test-me');
       sheetTestMeOn = !sheetTestMeOn;
       document.body.classList.toggle('qs-blanks-active', sheetTestMeOn);
       document.querySelectorAll('#mat-grid .qs-blank').forEach((el) => {
         el.classList.remove('is-rev');
       });
-      if (btn) {
-        if (sheetTestMeOn) {
-          btn.style.background = '#059669';
-          btn.style.borderColor = '#6ee7b7';
-          btn.style.color = '#ffffff';
-          btn.textContent = '👁️ Show All';
-        } else {
-          btn.style.background = 'rgba(16,185,129,0.2)';
-          btn.style.borderColor = 'rgba(52,211,153,0.55)';
-          btn.style.color = '#a7f3d0';
-          btn.textContent = '🧠 Test Me';
-        }
-      }
+      syncSheetTestMeBtn();
     }
 
     function handleMatCardClick(ev, beatIdx) {
@@ -871,6 +942,7 @@
           ev.stopPropagation();
           ev.preventDefault();
           blank.classList.toggle('is-rev');
+          syncSheetTestMeBtn();
         }
         return;
       }
@@ -883,10 +955,12 @@
       if (!mat) return;
       if (window.innerWidth <= 900 || window.innerHeight > window.innerWidth) {
         mat.style.transform = '';
+        fitMatCards();
         return;
       }
       const sc = Math.min((window.innerWidth - 20) / 1123, (window.innerHeight - 20) / 794, 1.15);
       mat.style.transform = `scale(${sc.toFixed(4)})`;
+      fitMatCards();
     }
     window.addEventListener('resize', fitMat);
     fitMat();

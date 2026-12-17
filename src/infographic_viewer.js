@@ -2010,6 +2010,48 @@ function renderCurrentItem() {
   else if (currentItem.type === 'thematic_deep_dive') typeLabel = 'Depth Study';
   typeBadge.textContent = typeLabel;
 
+  const isCinemaSlim = Boolean(currentItem.cinemaMode);
+  const headerEl = modal.querySelector('.hub-infographic-header');
+  const iconBadge = modal.querySelector('.hub-infographic-icon-badge');
+  const closeBtnEl = modal.querySelector('#infographic-btn-close');
+  if (headerEl) {
+    headerEl.classList.toggle('is-cinema-slim', isCinemaSlim);
+    headerEl.style.minHeight = isCinemaSlim ? '40px' : '56px';
+    headerEl.style.padding = isCinemaSlim
+      ? 'calc(3px + env(safe-area-inset-top, 0px)) 10px 3px'
+      : 'calc(4px + env(safe-area-inset-top, 0px)) 10px 4px';
+  }
+  if (title) {
+    title.style.display = isCinemaSlim ? 'none' : 'block';
+    if (title.previousElementSibling) {
+      title.previousElementSibling.style.marginBottom = isCinemaSlim ? '0' : '2px';
+    }
+  }
+  if (iconBadge) {
+    if (isCinemaSlim) {
+      iconBadge.style.width = '26px';
+      iconBadge.style.height = '26px';
+      iconBadge.style.fontSize = '0.82rem';
+      iconBadge.style.background = 'linear-gradient(135deg, #f59e0b, #d97706)';
+      iconBadge.style.color = '#0f172a';
+      iconBadge.style.boxShadow = '0 2px 6px rgba(245, 158, 11, 0.35)';
+      iconBadge.innerHTML = '<i class="fa-solid fa-film"></i>';
+    } else {
+      iconBadge.style.width = '32px';
+      iconBadge.style.height = '32px';
+      iconBadge.style.fontSize = '1rem';
+      iconBadge.style.background = 'linear-gradient(135deg, #0284c7, #2563eb)';
+      iconBadge.style.color = '#ffffff';
+      iconBadge.style.boxShadow = '0 2px 8px rgba(37,99,235,0.4)';
+      iconBadge.innerHTML = '<i class="fa-solid fa-chart-pie"></i>';
+    }
+  }
+  if (closeBtnEl) {
+    closeBtnEl.style.width = isCinemaSlim ? '30px' : '36px';
+    closeBtnEl.style.height = isCinemaSlim ? '30px' : '36px';
+    closeBtnEl.style.fontSize = isCinemaSlim ? '0.92rem' : '1.05rem';
+  }
+
   if (currentList.length > 1) {
     counter.textContent = `${currentIndex + 1}/${currentList.length}`;
     counter.style.display = 'inline-block';
