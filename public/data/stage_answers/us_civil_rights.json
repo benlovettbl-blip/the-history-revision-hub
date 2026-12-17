@@ -1,1428 +1,1629 @@
 {
   "unit_id": "us_civil_rights",
+  "plain_english_verified": true,
   "lessons": {
     "l1_jim_crow_brown_till": [
       {
         "stage": 1,
-        "prose_hash": "856838acfd",
-        "question_hash": "66e7ff98e0",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Across seventeen Southern states in 1954, Jim Crow Laws forced Black and white citizens into separate lives"
+            "hint": "Segregation across 17 states",
+            "bullet": "Across seventeen Southern states in 1954, Jim Crow laws forced separate lives → Black schools got worn textbooks, fewer buses, and weak funding"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Behind daily segregation stood total loss of the vote"
+            "hint": "Rigged voting barriers",
+            "bullet": "White clerks used unfair reading tests and cash poll taxes → blocked Black voters from casting ballots"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Without votes, Black citizens could not sit on juries or remove harsh sheriffs"
+            "hint": "Juries and sheriffs",
+            "bullet": "Losing the vote kept Black citizens off juries → they could not vote out harsh sheriffs or change unfair laws"
           }
         ],
-        "context": [],
+        "context": [
+          {
+            "hint": "1896 court ruling",
+            "bullet": "In 1896 Plessy v. Ferguson backed separate facilities → gave Southern segregation laws federal legal cover for decades"
+          },
+          {
+            "hint": "Rural job pressure",
+            "bullet": "Many Black sharecroppers rented land and tools from white landlords → challenging segregation risked sudden eviction"
+          }
+        ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "UNFAIR FACILITIES",
+            "stem": "Although white lawmakers claimed Jim Crow facilities were separate but equal, in practice Black communities received..."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "BLOCKED VOTERS",
+            "stem": "To keep Black citizens powerless, white clerks stopped them from voting by using..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "CHAIN OF POWER",
+            "stem": "Losing the vote trapped Black families in an unfair system because without ballots they could not..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Meanwhile",
-        "prose_fp": "89008985"
+        "watch_out": "\"Jim Crow\" was not a real person or a single law—it was the nickname for a whole system of state and local segregation rules across the South.",
+        "prose_hash": "856838acfd",
+        "prose_fp": "89008985",
+        "question_hash": "66e7ff98e0"
       },
       {
         "stage": 2,
-        "prose_hash": "023cf39bbe",
-        "question_hash": "eb59b6119a",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Legal change began in America’s top court"
+            "hint": "17 May 1954 win",
+            "bullet": "Thurgood Marshall and the NAACP argued Linda Brown’s case → Chief Justice Earl Warren ruled separate schools were never equal"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Board that separate schools were never equal"
+            "hint": "Vague 1955 order",
+            "bullet": "In May 1955 the Supreme Court told judges to act with all deliberate speed → avoided setting a strict start date"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Having no firm deadline let angry governors stall for years"
+            "hint": "Governors stalled change",
+            "bullet": "Having no firm deadline gave Southern governors an excuse → mixed classrooms were delayed for years"
           }
         ],
-        "context": [],
+        "context": [
+          {
+            "hint": "Child psychology evidence",
+            "bullet": "NAACP lawyers used doll studies showing segregation harmed self-worth → proved separation itself created inequality"
+          },
+          {
+            "hint": "Limits of courts",
+            "bullet": "Supreme Court judges had no police force of their own → federal rulings relied on state officials or presidents to enforce them"
+          }
+        ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "LANDMARK VICTORY",
+            "stem": "Brown v. Board was a major victory on 17 May 1954 because Chief Justice Earl Warren ruled that..."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "WEAK TIMETABLE",
+            "stem": "Despite high hopes for mixed schools that autumn, desegregation stalled in May 1955 when the Court told judges to..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "DELAYED IMPACT",
+            "stem": "Without a firm deadline from Washington, angry Southern governors were able to..."
           }
         ],
-        "watch_out": "Link facts directly to the question: However",
-        "prose_fp": "3fc077f1"
+        "watch_out": "Brown v. Board did not instantly desegregate Southern schools in 1954—because the Court set no fixed deadline, most schools stayed segregated for years.",
+        "prose_hash": "023cf39bbe",
+        "prose_fp": "3fc077f1",
+        "question_hash": "eb59b6119a"
       },
       {
         "stage": 3,
-        "prose_hash": "21ebef4e57",
-        "question_hash": "6837d0e5cb",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "White resistance spread fast across the Deep South"
+            "hint": "Economic pressure tactics",
+            "bullet": "White Citizens’ Councils sacked Black workers, halted bank loans, and evicted farm tenants → punished families who backed change"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Southern politicians backed this backlash openly"
+            "hint": "Klan night terror",
+            "bullet": "At night the violent Ku Klux Klan bombed homes and churches → tried to frighten Black campaigners into silence"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "President Dwight Eisenhower stayed silent in public, leaving Black families exposed"
+            "hint": "1956 Southern Manifesto",
+            "bullet": "In March 1956, 101 lawmakers signed the Southern Manifesto while President Eisenhower stayed silent → backed resistance openly and left Black families exposed"
           }
         ],
-        "context": [],
+        "context": [
+          {
+            "hint": "Middle-class respectability",
+            "bullet": "Unlike masked Klan riders, White Citizens’ Councils met in town halls and banks → gave white supremacy a respectable public face"
+          },
+          {
+            "hint": "Political caution",
+            "bullet": "Eisenhower feared losing Southern white votes and splitting his party → avoided condemning the Southern Manifesto publicly"
+          }
+        ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "ECONOMIC PUNISHMENT",
+            "stem": "Local businessmen in White Citizens’ Councils squeezed Black communities economically by..."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "POLITICAL DEFIANCE",
+            "stem": "In March 1956, 101 Southern lawmakers turned resistance into official policy when they signed..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "FEDERAL SILENCE",
+            "stem": "Black families were left especially vulnerable to Klan bombings and job losses because President Dwight Eisenhower..."
           }
         ],
-        "watch_out": "Link facts directly to the question: In response",
-        "prose_fp": "64ca0acc"
+        "watch_out": "",
+        "prose_hash": "21ebef4e57",
+        "prose_fp": "64ca0acc",
+        "question_hash": "6837d0e5cb"
       },
       {
         "stage": 4,
-        "prose_hash": "483ab1fcc7",
-        "question_hash": "8f65981b0d",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In August 1955, fourteen-year-old Emmett Till left Chicago to visit relatives in Money, Mississippi"
+            "hint": "Brutal August killing",
+            "bullet": "In August 1955 Roy Bryant and J. W. Milam murdered fourteen-year-old Emmett Till → showed lethal violence met any breach of racial codes"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Both men dragged the boy out at night and killed him"
+            "hint": "Open-casket witness",
+            "bullet": "Mamie Till-Mobley held an open-casket funeral and Jet magazine printed the photos → forced the world to see racist brutality"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Till’s great-uncle Mose Wright pointed at his killers in court, yet an all-white jury freed them in sixty-seven minutes"
+            "hint": "67-minute acquittal",
+            "bullet": "Mose Wright pointed at his killers in court, yet an all-white jury freed them in sixty-seven minutes → proved Black victims could not get justice in Southern courts"
           }
         ],
-        "context": [],
+        "context": [
+          {
+            "hint": "Black press spotlight",
+            "bullet": "Mainstream white newspapers rarely printed lynching photos → Black publications like Jet carried the truth into homes worldwide"
+          },
+          {
+            "hint": "Double jeopardy shield",
+            "bullet": "Once acquitted, Bryant and Milam could not be retried under US law → they later boasted of the murder in Look magazine"
+          }
+        ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "BRAVE PUBLIC WITNESS",
+            "stem": "Emmett Till’s mother, Mamie Till-Mobley, forced America to confront Southern violence by..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "COURAGE ON TRIAL",
+            "stem": "Inside the Mississippi courtroom, Till’s great-uncle Mose Wright took an extraordinary risk when he..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "BROKEN JUSTICE",
+            "stem": "Even with eyewitness testimony, the trial exposed how rigged Southern courts were because the all-white jury..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Shockingly",
-        "prose_fp": "d4181cd6"
+        "watch_out": "",
+        "prose_hash": "483ab1fcc7",
+        "prose_fp": "d4181cd6",
+        "question_hash": "8f65981b0d"
       },
       {
         "stage": 5,
-        "prose_hash": "fe5b7fceb0",
-        "question_hash": "5ca46452e9",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Board and Emmett Till’s killing taught a hard lesson"
+            "hint": "Federal law ignored",
+            "bullet": "Brown v. Board and Emmett Till’s killing proved Supreme Court votes could not shield Black children → local white juries, police, and governors ignored federal law"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "The cruelty of 1955 did not break Black resolve"
+            "hint": "New generation stirred",
+            "bullet": "Seeing Emmett Till’s photo fired up a new generation of young readers → vowed never to accept lynching and segregation"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Young readers who saw Emmett Till’s photo vowed never to accept lynching and segregation, and ten weeks later Montgomery riders acted"
+            "hint": "Direct action begins",
+            "bullet": "Ten weeks later Montgomery riders refused to wait for judges → turned outrage into organised mass protest"
           }
         ],
-        "context": [],
+        "context": [
+          {
+            "hint": "Shift from NAACP",
+            "bullet": "For forty years the NAACP relied mainly on slow court appeals → 1955 pushed ordinary citizens toward grassroots boycotts and marches"
+          },
+          {
+            "hint": "Shared generational memory",
+            "bullet": "Young activists like future sit-in students were roughly Emmett Till’s age or knew his story → kept his memory central to their protest"
+          }
+        ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "LIMITS OF COURTS",
+            "stem": "The events of 1955 proved that courtroom victories in Washington were not enough because in Mississippi..."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "YOUTH AWAKENING",
+            "stem": "Far from breaking Black resolve, the cruelty of Emmett Till’s murder and trial inspired young readers to..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "TURNING POINT",
+            "stem": "Within ten weeks of the verdict, that widespread anger shifted the movement away from waiting on judges and toward..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Young people vowed never to accept lynching and",
-        "prose_fp": "42248b52"
+        "watch_out": "",
+        "prose_hash": "fe5b7fceb0",
+        "prose_fp": "42248b52",
+        "question_hash": "5ca46452e9"
       }
     ],
     "l2_montgomery_little_rock": [
       {
         "stage": 1,
-        "prose_hash": "05e31e0b66",
-        "question_hash": "f2a9d6905e",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "On 1 December 1955 in Montgomery, Alabama, seamstress Rosa Parks refused to give up her seat on Bus 2857"
+            "hint": "Trained NAACP activist",
+            "bullet": "Rosa Parks was a trained NAACP worker who had studied non-violent protest → her arrest on 1 December 1955 gave campaigners a respected test case"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Behind the scenes, Black women had planned a boycott for months"
+            "hint": "Months of planning",
+            "bullet": "Black women in Montgomery had planned a bus boycott for months → they were ready to act the moment an arrest sparked outrage"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Their flyers urged every Black rider off city buses on Monday 5 December"
+            "hint": "52,000 overnight flyers",
+            "bullet": "Jo Ann Robinson and the Women’s Political Council copied 52,000 leaflets that night → urged every Black rider off city buses on Monday 5 December"
           }
         ],
         "context": [
           {
-            "hint": "Jim Crow & Everyday Fear",
-            "bullet": "Jim Crow & Everyday Fear → Meanwhile"
+            "hint": "Earlier arrest case",
+            "bullet": "Fifteen-year-old Claudette Colvin was arrested for refusing her bus seat nine months earlier → leaders waited for an adult activist like Parks"
+          },
+          {
+            "hint": "Power of Black women",
+            "bullet": "Women made up most daily bus riders and ran church and college networks → their behind-the-scenes organisation made the boycott instant"
           }
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "NOT A WHIM",
+            "stem": "Rosa Parks’s refusal on Bus 2857 sparked swift action because she was not an accidental tired commuter, but..."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "HIDDEN PREPARATION",
+            "stem": "Montgomery’s Black community was able to launch a boycott within four days because Jo Ann Robinson and other Black women had already..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "RAPID MOBILISATION",
+            "stem": "On the very night of Parks’s arrest, the Women’s Political Council spread the boycott call across the city by..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Immediately",
-        "prose_fp": "34da7d8a"
+        "watch_out": "Rosa Parks was not simply a tired seamstress acting on impulse—she was an experienced NAACP secretary, and the Women’s Political Council had planned a boycott for months.",
+        "prose_hash": "05e31e0b66",
+        "prose_fp": "34da7d8a",
+        "question_hash": "f2a9d6905e"
       },
       {
         "stage": 2,
-        "prose_hash": "ed0e57bae1",
-        "question_hash": "6e9fea7a84",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares"
+            "hint": "Economic fare squeeze",
+            "bullet": "Roughly 90 per cent of Black riders stayed off buses under the MIA led by Martin Luther King Jr. → starved the bus firm of fares"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "White mobs bombed King’s porch and police jailed eighty-nine leaders"
+            "hint": "300-car church network",
+            "bullet": "Volunteers ran a 300-car share network from Black churches → helped workers reach jobs without riding city buses"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Gayle, and mixed buses ran on 21 December"
+            "hint": "Enduring 381 days",
+            "bullet": "Walkers held out for 381 days despite porch bombings and 89 jailed leaders → gave NAACP lawyers time to win Browder v. Gayle in November 1956"
           }
         ],
         "context": [
           {
-            "hint": "Jim Crow & Everyday Fear",
-            "bullet": "Jim Crow & Everyday Fear → Meanwhile"
+            "hint": "Black women walkers",
+            "bullet": "Black maids and cooks walked miles across town every day → white employers sometimes had to drive them to keep households running"
+          },
+          {
+            "hint": "Birth of SCLC",
+            "bullet": "King’s national fame from Montgomery led pastors to form the SCLC in 1957 → spread non-violent boycotts across the South"
           }
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "CAR-SHARE NETWORK",
+            "stem": "To keep Black workers getting to their jobs without using city buses, volunteers from Black churches..."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "ECONOMIC PRESSURE",
+            "stem": "Keeping roughly 90 per cent of Black passengers off the buses mattered because..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "COORDINATED VICTORY",
+            "stem": "Holding out through bombings and arrests for 381 days finally succeeded in November 1956 when NAACP lawyers won..."
           }
         ],
-        "watch_out": "Link facts directly to the question: For 381 days",
-        "prose_fp": "de34b7ea"
+        "watch_out": "",
+        "prose_hash": "ed0e57bae1",
+        "prose_fp": "de34b7ea",
+        "question_hash": "6e9fea7a84"
       },
       {
         "stage": 3,
-        "prose_hash": "a4e8c68c03",
-        "question_hash": "fdd5a7da58",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School"
+            "hint": "Soldiers at gates",
+            "bullet": "Governor Orval Faubus sent the Arkansas National Guard to block the Little Rock Nine → defied the federal court admitting nine Black teens to Central High"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together"
+            "hint": "Elizabeth Eckford alone",
+            "bullet": "On 4 September, Elizabeth Eckford missed Daisy Bates’s phone call and walked alone past armed guards and a screaming white crowd → showed stark contrast between calm teens and armed state resistance"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "TV crews beamed those scenes worldwide, handing Soviet media an easy taunt"
+            "hint": "Global TV backlash",
+            "bullet": "TV crews beamed those scenes worldwide → embarrassed Washington and handed Soviet media an easy taunt"
           }
         ],
         "context": [
           {
-            "hint": "Jim Crow & Everyday Fear",
-            "bullet": "Jim Crow & Everyday Fear → Meanwhile"
+            "hint": "Faubus political switch",
+            "bullet": "Earlier in his career Orval Faubus was seen as a moderate → he used segregation in 1957 to win hardline white votes"
+          },
+          {
+            "hint": "Daisy Bates leadership",
+            "bullet": "NAACP state leader Daisy Bates coordinated the nine students from her home → her house became a target for rocks and threats"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "STATE VS FEDERAL",
+            "stem": "To win hardline white votes, Governor Orval Faubus openly defied the federal court ruling at Central High by..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "POWER OF TELEVISION",
+            "stem": "When fifteen-year-old Elizabeth Eckford walked alone past armed guards and a jeering crowd on 4 September, television cameras..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "COLD WAR PRESSURE",
+            "stem": "Broadcasting Little Rock’s chaos worldwide damaged America’s reputation abroad because Soviet media could..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Next autumn",
-        "prose_fp": "39d4811b"
+        "watch_out": "",
+        "prose_hash": "a4e8c68c03",
+        "prose_fp": "39d4811b",
+        "question_hash": "fdd5a7da58"
       },
       {
         "stage": 4,
-        "prose_hash": "e9c11a37f5",
-        "question_hash": "6aed8527c3",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly"
+            "hint": "Mob forced retreat",
+            "bullet": "After a judge removed the Guard on 23 September, an angry mob beat Black reporters and forced the nine teens out → proved local police would not protect them"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door"
+            "hint": "Protecting court authority",
+            "bullet": "Eisenhower warned on TV that mob rule could not override federal courts → saw Faubus’s defiance as a direct challenge to federal law"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "That night, Eisenhower warned on TV that \"mob rule cannot be allowed to override the decisions of our courts.\" He took federal command of the Arkansas"
+            "hint": "1,000 federal troops",
+            "bullet": "He took federal command of the Arkansas Guard and sent 1,000 soldiers of the 101st Airborne → walked the nine pupils safely inside Central High"
           }
         ],
         "context": [
           {
-            "hint": "Jim Crow & Everyday Fear",
-            "bullet": "Jim Crow & Everyday Fear → Meanwhile"
+            "hint": "Reluctant civil rights step",
+            "bullet": "Eisenhower privately doubted Brown v. Board could change hearts quickly → he sent troops to defend the Constitution, not out of strong support for integration"
+          },
+          {
+            "hint": "First troops since 1877",
+            "bullet": "It was the first time since Reconstruction ended in 1877 that a president sent US troops to protect Black rights → signalled federal power could back integration"
           }
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "BREAKDOWN OF ORDER",
+            "stem": "President Eisenhower felt forced to act after 23 September because once the National Guard left, an angry mob..."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "DEFENDING FEDERAL LAW",
+            "stem": "Even though Eisenhower disliked stepping into racial disputes, he told television viewers he had to intervene so that..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "MILITARY ESCORT",
+            "stem": "To overpower local resistance at Central High, Eisenhower took federal command of the Arkansas Guard and sent..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Forced to act",
-        "prose_fp": "589f039a"
+        "watch_out": "Eisenhower did not send the 101st Airborne because he suddenly championed rapid integration—he acted mainly to stop state governors and mobs from defying federal court authority.",
+        "prose_hash": "e9c11a37f5",
+        "prose_fp": "589f039a",
+        "question_hash": "6aed8527c3"
       },
       {
         "stage": 5,
-        "prose_hash": "bdf1501c85",
-        "question_hash": "7d3a4340fc",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Life inside Central High remained harsh"
+            "hint": "High personal cost",
+            "bullet": "White pupils bullied the nine teens daily and Governor Faubus shut all Little Rock high schools for one year after Ernest Green graduated in May 1958 → showed resistance stayed fierce"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Montgomery and Little Rock reshaped tactics for good"
+            "hint": "Hitting business profits",
+            "bullet": "A long bus boycott hit white business profits hard → gave Black communities real economic leverage"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law"
+            "hint": "TV forced action",
+            "bullet": "TV pictures of mob hatred forced a cautious president to send troops → showed Washington acted when crisis threatened federal law"
           }
         ],
         "context": [
           {
-            "hint": "Jim Crow & Everyday Fear",
-            "bullet": "Jim Crow & Everyday Fear → Meanwhile"
+            "hint": "Lost school year",
+            "bullet": "Faubus closed Little Rock’s high schools for 1958–1959 and white families opened private academies → left many Black teenagers locked out of classes for a year"
+          },
+          {
+            "hint": "Blueprint for 1960s",
+            "bullet": "Little Rock proved dramatic public crises on national TV forced Washington to act → shaped King’s future strategy in Birmingham and Selma"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of what montgomery & little rock proved was ____________, which led to..."
+            "badge": "SEVERE BACKLASH",
+            "stem": "Integration at Little Rock came at a heavy price because even after Ernest Green graduated in May 1958, Governor Faubus..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "ECONOMIC LEVERAGE",
+            "stem": "Together, the 1955–1957 protests taught civil rights campaigners two new lessons: boycotts could hurt white profits, and television pictures could..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "FORCING WASHINGTON",
+            "stem": "A cautious president would only step in with federal power when..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Therefore",
-        "prose_fp": "7918a3d6"
+        "watch_out": "",
+        "prose_hash": "bdf1501c85",
+        "prose_fp": "7918a3d6",
+        "question_hash": "7d3a4340fc"
       }
     ],
     "l3_sit_ins_freedom_rides": [
       {
         "stage": 1,
-        "prose_hash": "c033997ed0",
-        "question_hash": "12f13adf43",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina"
+            "hint": "Simple peaceful tactic",
+            "bullet": "Four neatly dressed freshmen, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond, sat calmly at Woolworth’s whites-only lunch counter → showed any student could protest without money or lawyers"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Within two months, sit-in protests swept fifty-five cities across thirteen states"
+            "hint": "50,000 students join",
+            "bullet": "Within two months sit-in protests swept fifty-five cities across thirteen states with roughly fifty thousand young people → turned local anger into a fast youth wave"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "In Nashville, student leader Diane Nash trained protesters never to hit back, so city shops served Black diners by May"
+            "hint": "Disciplined Nashville win",
+            "bullet": "In Nashville, Diane Nash trained protesters never to hit back → won public sympathy and forced city shops to serve Black diners by May"
           }
         ],
         "context": [
           {
-            "hint": "Rosa Parks & WPC Flyers",
-            "bullet": "Rosa Parks & WPC Flyers → Immediately"
+            "hint": "Chain store pressure",
+            "bullet": "Woolworth’s was a national chain with northern customers too → boycotts and pickets outside northern branches multiplied pressure on company bosses"
+          },
+          {
+            "hint": "Earlier 1958 sit-ins",
+            "bullet": "Black youths in Wichita and Oklahoma City held sit-ins in 1958 → Greensboro sparked mass copying because student networks and TV picked it up fast"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "EASY TO COPY",
+            "stem": "The 1 February 1960 Woolworth’s sit-in spread quickly because four neatly dressed students demonstrated a protest method that..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "MASS PARTICIPATION",
+            "stem": "Within two months, the movement jumped far beyond Greensboro as roughly fifty thousand young people across..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "DISCIPLINED VICTORY",
+            "stem": "In Nashville, Diane Nash helped turn non-violent sit-ins into concrete change by training students to..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Meanwhile",
-        "prose_fp": "752f1459"
+        "watch_out": "",
+        "prose_hash": "c033997ed0",
+        "prose_fp": "752f1459",
+        "question_hash": "12f13adf43"
       },
       {
         "stage": 2,
-        "prose_hash": "0e3c04c350",
-        "question_hash": "8395c4ea3d",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing"
+            "hint": "Avoid one-leader risk",
+            "bullet": "Ella Baker saw the risk of depending too much on one famous male voice in Martin Luther King Jr.’s group → believed a movement survived best if ordinary people led locally"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina"
+            "hint": "Easter 1960 meeting",
+            "bullet": "At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh → gave young activists space away from older pastors’ control"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Students chose shared rule and fearless local action"
+            "hint": "Shared student rule",
+            "bullet": "She backed them in founding SNCC with shared rule and fearless local action → kept student tactics flexible, bold, and fast-moving"
           }
         ],
         "context": [
           {
-            "hint": "Rosa Parks & WPC Flyers",
-            "bullet": "Rosa Parks & WPC Flyers → Immediately"
+            "hint": "Baker’s long experience",
+            "bullet": "Ella Baker had spent decades organising NAACP branches and running the SCLC office → she knew top-down male church leadership could sideline young people and women"
+          },
+          {
+            "hint": "Group-centred leadership",
+            "bullet": "Baker taught that strong people did not need a single charismatic saviour → SNCC trained rural residents to speak and vote for themselves"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "CLASH OF STYLES",
+            "stem": "While older pastors in King’s group wanted to absorb students into a youth wing, Ella Baker urged them to stay independent because..."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "FOUNDING AT SHAW",
+            "stem": "At Easter 1960, Ella Baker helped launch SNCC at Shaw University in Raleigh by..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "LOCAL POWER",
+            "stem": "Staying independent from older church leaders allowed SNCC students to build a style based on..."
           }
         ],
-        "watch_out": "Link facts directly to the question: To stay independent",
-        "prose_fp": "f798873c"
+        "watch_out": "SNCC was not run by Martin Luther King Jr.—Ella Baker deliberately helped students form SNCC independently at Shaw University so they could make their own decisions.",
+        "prose_hash": "0e3c04c350",
+        "prose_fp": "f798873c",
+        "question_hash": "8395c4ea3d"
       },
       {
         "stage": 3,
-        "prose_hash": "2198a687b0",
-        "question_hash": "0da1d4f97b",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order"
+            "hint": "Testing ignored ruling",
+            "bullet": "Southern towns ignored the late 1960 Supreme Court ban on segregated cross-state bus depots → CORE chief James Farmer sent thirteen Black and white Freedom Riders south in May 1961 to test terminals"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama"
+            "hint": "Forcing Washington’s hand",
+            "bullet": "Cross-state travel fell under federal law → sending mixed riders dared Washington to enforce its own ruling"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back"
+            "hint": "Anniston firebomb ambush",
+            "bullet": "On 14 May 1961 a Ku Klux Klan mob firebombed the Greyhound bus near Anniston and beat riders while Birmingham police stood back → shocked the nation with clear proof of violent defiance"
           }
         ],
         "context": [
           {
-            "hint": "Rosa Parks & WPC Flyers",
-            "bullet": "Rosa Parks & WPC Flyers → Immediately"
+            "hint": "Earlier 1947 bus ride",
+            "bullet": "CORE had tried an earlier bus ride in 1947 across upper Southern states → 1961 was far riskier because riders drove deep into Alabama and Mississippi"
+          },
+          {
+            "hint": "Birmingham police deal",
+            "bullet": "Birmingham police chief Bull Connor gave Klan attackers fifteen minutes alone with riders at the station → exposed official protection of mob violence"
           }
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "UNENFORCED LAW",
+            "stem": "CORE chief James Farmer launched the Freedom Rides in May 1961 because even after the Supreme Court banned segregated bus depots..."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "CHALLENGING WASHINGTON",
+            "stem": "Sending Black and white riders together across state lines forced federal leaders to pay attention because..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "ANNISTON AMBUSH",
+            "stem": "Near Anniston and in Birmingham on 14 May 1961, the Freedom Riders revealed the depth of Southern defiance when..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Next spring",
-        "prose_fp": "d20c085f"
+        "watch_out": "",
+        "prose_hash": "2198a687b0",
+        "prose_fp": "d20c085f",
+        "question_hash": "0da1d4f97b"
       },
       {
         "stage": 4,
-        "prose_hash": "9caa08aeb1",
-        "question_hash": "5cde8bcd5b",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign"
+            "hint": "Refusing to stop",
+            "bullet": "Diane Nash refused to let mob fear kill peaceful protest and sent fresh SNCC riders into Birmingham → proved bloody attacks in Alabama would not stop the rides"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses"
+            "hint": "Cold War pressure",
+            "bullet": "Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses → pulled federal leaders directly into the crisis"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Over 300 activists chose \"Jail, No Bail\", packing harsh Parchman Farm prison until news spread nationwide"
+            "hint": "Jail No Bail tactic",
+            "bullet": "After Mississippi police arrested riders in Jackson, over 300 activists chose Jail, No Bail and packed harsh Parchman Farm prison → kept national headlines focused on Southern injustice"
           }
         ],
         "context": [
           {
-            "hint": "Rosa Parks & WPC Flyers",
-            "bullet": "Rosa Parks & WPC Flyers → Immediately"
+            "hint": "1961 Vienna Summit",
+            "bullet": "President John F. Kennedy was weeks away from meeting Soviet leader Nikita Khrushchev in Vienna → brutal bus attacks damaged US claims to lead the free world"
+          },
+          {
+            "hint": "Draining prison budgets",
+            "bullet": "Paying bail drained movement funds quietly, so riders refused bail → strained Southern prison budgets and kept moral protest visible"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "KEEPING BUSES ROLLING",
+            "stem": "When segregationists hoped Alabama beatings would end the Freedom Rides, Diane Nash kept the crisis alive by..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "KENNEDY INTERVENES",
+            "stem": "Attorney General Robert Kennedy was pushed to demand police protection for the buses because he feared..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "JAIL NO BAIL",
+            "stem": "Once Mississippi police arrested riders in Jackson, over three hundred activists turned imprisonment into national pressure by choosing..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Refusing to quit",
-        "prose_fp": "3cd1c4b0"
+        "watch_out": "",
+        "prose_hash": "9caa08aeb1",
+        "prose_fp": "3cd1c4b0",
+        "question_hash": "5cde8bcd5b"
       },
       {
         "stage": 5,
-        "prose_hash": "d5d3b9d8cd",
-        "question_hash": "6dbd287475",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Relentless student courage finally forced Washington to enforce its own rules"
+            "hint": "September 1961 ICC order",
+            "bullet": "Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 ICC Ruling → ordered every bus and rail depot to strip White and Colored signs by 1 November"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "By late 1961, students had changed the whole tempo of protest"
+            "hint": "Court speed overtaken",
+            "bullet": "Older lawyers waited years for judges to rule → SNCC and CORE used polite sit-ins, willing arrests, and mixed bus rides to force change in months"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "In contrast, SNCC and CORE used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America"
+            "hint": "Instant national pressure",
+            "bullet": "Direct non-violent confrontation sparked instant pressure across America → changed the whole tempo of civil rights protest"
           }
         ],
         "context": [
           {
-            "hint": "Rosa Parks & WPC Flyers",
-            "bullet": "Rosa Parks & WPC Flyers → Immediately"
+            "hint": "Legal vs direct action",
+            "bullet": "Court battles and direct action worked together → student protests forced enforcement of rights judges had granted on paper"
+          },
+          {
+            "hint": "Seasoned student network",
+            "bullet": "Hundreds of student veterans from sit-ins and Parchman Farm stayed in the Deep South → formed the backbone for 1963–1965 voter campaigns"
           }
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "FORCED ENFORCEMENT",
+            "stem": "Relentless student protest won a clear federal breakthrough in September 1961 when the Interstate Commerce Commission ordered..."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "FASTER TEMPO",
+            "stem": "Compared with older lawyers who waited years for judges to rule, SNCC and CORE sped up civil rights reform by using..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "SHIFTING POWER",
+            "stem": "By late 1961, student direct action had proved that..."
           }
         ],
-        "watch_out": "Link facts directly to the question: As a result",
-        "prose_fp": "d319068c"
+        "watch_out": "",
+        "prose_hash": "d5d3b9d8cd",
+        "prose_fp": "d319068c",
+        "question_hash": "6dbd287475"
       }
     ],
     "l4_birmingham_march_washington": [
       {
         "stage": 1,
-        "prose_hash": "12b57984df",
-        "question_hash": "f45d8f8ef4",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Birmingham, Alabama was nicknamed \"Bombingham\" after eighteen unsolved blasts hit Black homes and churches in six years"
+            "hint": "Why target Bombingham",
+            "bullet": "Birmingham was nicknamed Bombingham after eighteen unsolved blasts hit Black homes and churches in six years → winning there against police chief Bull Connor would challenge the South’s hardest city"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Peaceful boycotts tested brutal police chief Eugene \" Bull Connor \""
+            "hint": "Project C confrontation",
+            "bullet": "With local pastor Fred Shuttlesworth, Martin Luther King Jr. launched Project C in April 1963 → used peaceful boycotts to test Bull Connor"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Writing on newspaper scraps, his Letter from Birmingham Jail explained why direct action could not pause: \"Justice too long delayed is justice denied.\""
+            "hint": "Letter from Jail",
+            "bullet": "Jailed on Good Friday, King wrote his Letter from Birmingham Jail answering eight white priests → defended immediate direct action because justice too long delayed is justice denied"
           }
         ],
         "context": [
           {
-            "hint": "Greensboro & Nashville Sit-Ins",
-            "bullet": "Greensboro & Nashville Sit-Ins → Meanwhile"
+            "hint": "Lessons from Albany",
+            "bullet": "In 1961–1962 King’s Albany campaign failed because police chief Laurie Pritchett avoided open violence → targeting Bull Connor was a deliberate tactical switch"
+          },
+          {
+            "hint": "Easter boycott timing",
+            "bullet": "King and Shuttlesworth launched Project C at Easter when downtown white shops relied on heavy seasonal sales → maximised financial pressure"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "HARDEST TARGET",
+            "stem": "King and local pastor Fred Shuttlesworth targeted Birmingham in April 1963 because after eighteen unsolved bombings and under police chief Bull Connor..."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "ANSWERING CRITICS",
+            "stem": "While jailed on Good Friday, King wrote his Letter from Birmingham Jail to challenge eight white priests who told him to..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "MORAL URGENCY",
+            "stem": "In his jail letter, King argued that peaceful direct action could not pause any longer because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: First",
-        "prose_fp": "29987903"
+        "watch_out": "",
+        "prose_hash": "12b57984df",
+        "prose_fp": "29987903",
+        "question_hash": "f45d8f8ef4"
       },
       {
         "stage": 2,
-        "prose_hash": "6cfca9140b",
-        "question_hash": "518d25776c",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "By late April 1963, adult arrests were slowing because working parents feared losing their jobs"
+            "hint": "Replacing jailed parents",
+            "bullet": "Adult arrests slowed because working parents feared losing jobs, so James Bevel trained over a thousand Black pupils for the 2 May Children’s Crusade → kept Project C moving"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "The next day, Bull Connor snapped"
+            "hint": "Dogs and fire hoses",
+            "bullet": "On 3 May Bull Connor set German Shepherd dogs and fierce fire hoses on the children → shocking front-page photos exposed brutal repression worldwide"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Kennedy, and city shops opened mixed counters on 10 May"
+            "hint": "10 May city deal",
+            "bullet": "The photos horrified President John F. Kennedy and shamed city leaders → Birmingham shops opened mixed counters on 10 May"
           }
         ],
         "context": [
           {
-            "hint": "Greensboro & Nashville Sit-Ins",
-            "bullet": "Greensboro & Nashville Sit-Ins → Meanwhile"
+            "hint": "Debate over children",
+            "bullet": "Even some Black leaders and Malcolm X criticised putting children in danger → yet the students volunteered eagerly and broke the city’s stalemate"
+          },
+          {
+            "hint": "Global front pages",
+            "bullet": "Photos of police dogs lunging at school pupils appeared on front pages across Europe and Africa → gave Washington an urgent diplomatic crisis"
           }
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "STALLED PROTESTS",
+            "stem": "SCLC organiser James Bevel turned to school pupils in late April 1963 because adult marches were slowing down as..."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "BRUTAL BACKFIRE",
+            "stem": "Bull Connor’s violent crackdown on 3 May destroyed his own side’s position because police used..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "VICTORY ON 10 MAY",
+            "stem": "Those shocking front-page photographs forced white leaders and President Kennedy to respond, leading Birmingham shops to..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Then in May",
-        "prose_fp": "0b4dd17c"
+        "watch_out": "",
+        "prose_hash": "6cfca9140b",
+        "prose_fp": "0b4dd17c",
+        "question_hash": "518d25776c"
       },
       {
         "stage": 3,
-        "prose_hash": "4c002eecc7",
-        "question_hash": "f96e9bdd47",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Birmingham shook Washington awake"
+            "hint": "Birmingham shook Washington",
+            "bullet": "Birmingham’s violent scenes shook Washington awake → showed half-measures could not stop open Southern defiance"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "That night, President Kennedy spoke live on television"
+            "hint": "Wallace’s doorway stand",
+            "bullet": "On 11 June 1963 Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him → proved state leaders defied integration on live TV"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Hours later, Mississippi NAACP leader Medgar Evers was shot dead in his driveway, proving white backlash stayed fierce"
+            "hint": "TV moral speech",
+            "bullet": "That night President Kennedy called civil rights a moral issue and backed a strong Civil Rights Bill banning segregation in cafes, hotels, and jobs → hours later Medgar Evers was shot dead, proving fierce backlash remained"
           }
         ],
         "context": [
           {
-            "hint": "Greensboro & Nashville Sit-Ins",
-            "bullet": "Greensboro & Nashville Sit-Ins → Meanwhile"
+            "hint": "Kennedy’s earlier caution",
+            "bullet": "Between 1961 and early 1963, Kennedy avoided big civil rights laws for fear Southern Democrats would block his other bills → 1963 street crises forced his hand"
+          },
+          {
+            "hint": "Federalised National Guard",
+            "bullet": "The two students entered the University of Alabama safely once Kennedy federalised the National Guard → proved presidential action worked when used"
           }
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "STATE DEFIANCE",
+            "stem": "President Kennedy’s dramatic change on 11 June 1963 followed months of Birmingham unrest and Governor George Wallace’s refusal to..."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "NEW MORAL STANCE",
+            "stem": "Speaking live on television that night, Kennedy went further than ever before by calling civil rights a moral issue and backing a bill to..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "VIOLENT BACKLASH",
+            "stem": "Even as the president spoke, the murder of Mississippi NAACP leader Medgar Evers hours later proved that..."
           }
         ],
-        "watch_out": "Link facts directly to the question: One month later",
-        "prose_fp": "887135f3"
+        "watch_out": "President Kennedy did not pass the Civil Rights Act in June 1963—he proposed the bill on TV, and Southern senators blocked it in Congress until after his death.",
+        "prose_hash": "4c002eecc7",
+        "prose_fp": "887135f3",
+        "question_hash": "f96e9bdd47"
       },
       {
         "stage": 4,
-        "prose_hash": "a9e85be7c6",
-        "question_hash": "718cb5a6c2",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A"
+            "hint": "Jobs and freedom",
+            "bullet": "A. Philip Randolph and Bayard Rustin united six rights groups for the 28 August 1963 March on Washington → aimed to push Congress to pass Kennedy’s bill and demand decent jobs"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Together they planned the 28 August 1963 March on Washington for Jobs and Freedom"
+            "hint": "250,000 peaceful marchers",
+            "bullet": "Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial hearing Mahalia Jackson → proved the movement commanded huge peaceful support"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before Martin Luther King Jr. shared his \"I Have a Dream\" speech"
+            "hint": "Lewis and King speeches",
+            "bullet": "SNCC chief John Lewis warned the bill still left Southern voters exposed before Martin Luther King Jr. gave his \"I Have a Dream\" speech → paired sharp warning with a memorable vision of equality"
           }
         ],
         "context": [
           {
-            "hint": "Greensboro & Nashville Sit-Ins",
-            "bullet": "Greensboro & Nashville Sit-Ins → Meanwhile"
+            "hint": "Rustin’s hidden skill",
+            "bullet": "Bayard Rustin organised transport, marshals, and food for 250,000 people in eight weeks → kept a low profile publicly because rivals attacked him for being gay and a past leftist"
+          },
+          {
+            "hint": "1941 march threat",
+            "bullet": "Union leader A. Philip Randolph had first threatened a march on Washington in 1941 to win war-factory jobs → 1963 fulfilled his twenty-two-year plan"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "CORE DEMANDS",
+            "stem": "Organisers A. Philip Randolph and Bayard Rustin united six civil rights groups on 28 August 1963 so 250,000 marchers could demand..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "DIFFERENT VOICES",
+            "stem": "At the Lincoln Memorial, speakers showed both unity and urgency when SNCC’s John Lewis warned that..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "SYMBOLIC SETTING",
+            "stem": "Martin Luther King Jr.’s \"I Have a Dream\" speech before the Lincoln Memorial gave the movement..."
           }
         ],
-        "watch_out": "Link facts directly to the question: To push Congress",
-        "prose_fp": "a9664965"
+        "watch_out": "The 28 August 1963 rally was officially the March on Washington for Jobs and Freedom—Black workers demanded decent wages and fair employment, not just mixed cafes.",
+        "prose_hash": "a9e85be7c6",
+        "prose_fp": "a9664965",
+        "question_hash": "718cb5a6c2"
       },
       {
         "stage": 5,
-        "prose_hash": "68f98be433",
-        "question_hash": "1f29d55acc",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Progress carried a terrible price"
+            "hint": "Sixteenth Street bombing",
+            "bullet": "Eighteen days after the march, Klan bombers killed Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair at Birmingham’s Sixteenth Street Baptist Church → horrified the country and hardened support for action"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Two months later, President Kennedy was shot dead in Dallas"
+            "hint": "Kennedy’s assassination",
+            "bullet": "Two months later President Kennedy was shot dead in Dallas → new President Lyndon B. Johnson pressed Congress to pass the bill in Kennedy’s memory"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "On 2 July 1964, he signed the Civil Rights Act banning public segregation and job bias"
+            "hint": "2 July 1964 Act",
+            "bullet": "Johnson used his Senate skill to break an eighty-three-day Southern blocking speech → signed the Civil Rights Act on 2 July 1964 banning public segregation and job bias"
           }
         ],
         "context": [
           {
-            "hint": "Greensboro & Nashville Sit-Ins",
-            "bullet": "Greensboro & Nashville Sit-Ins → Meanwhile"
+            "hint": "Senate filibuster broken",
+            "bullet": "Southern senators talked for eighty-three days to stall the vote → Johnson worked with Republican leader Everett Dirksen to win the two-thirds vote needed to stop them"
+          },
+          {
+            "hint": "What stayed unfixed",
+            "bullet": "The 1964 Civil Rights Act outlawed Jim Crow signs and workplace bias → however, it still left Black voting barriers in Southern counties largely untouched"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "NATIONAL SHOCK",
+            "stem": "Support for strong federal law grew after the autumn tragedies of 1963, when Ku Klux Klan bombers murdered four young girls in Birmingham and..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "SENATE SKILL",
+            "stem": "Taking office after Kennedy’s murder, President Lyndon B. Johnson got the bill past fierce Southern opposition by..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "HISTORIC LAW",
+            "stem": "When Johnson signed the Civil Rights Act on 2 July 1964, it finally outlawed..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Eventually",
-        "prose_fp": "487dc069"
+        "watch_out": "The 1964 Civil Rights Act banned segregation in public places and discrimination in jobs, but it did not end literacy tests or secure the vote for most Black adults in the Deep South.",
+        "prose_hash": "68f98be433",
+        "prose_fp": "487dc069",
+        "question_hash": "1f29d55acc"
       }
     ],
     "l5_selma_voting_rights": [
       {
         "stage": 1,
-        "prose_hash": "e70b26c5f0",
-        "question_hash": "f515e0a9c8",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "The July 1964 Civil Rights Act opened cafes and parks, yet left white rule over local sheriffs and school boards intact"
+            "hint": "Gap in 1964 Act",
+            "bullet": "The July 1964 Civil Rights Act opened cafes and parks yet left white rule over local sheriffs and school boards intact → did not touch county voter rolls"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "When Black teachers or farmers went to sign up, clerks gave impossible literacy tests like counting soap bubbles"
+            "hint": "Impossible literacy tests",
+            "bullet": "In 1964 Mississippi only 6.7 per cent of Black adults held votes because white clerks gave impossible literacy tests like counting soap bubbles → let clerks block Black teachers and farmers at will"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Worse still, clerks printed applicants’ names in local papers so white bosses could sack them"
+            "hint": "Printing applicants’ names",
+            "bullet": "Clerks printed applicants’ names in local papers so white bosses could sack them → turned registering to vote into an economic threat"
           }
         ],
         "context": [
           {
-            "hint": "Project C & Jail Letter",
-            "bullet": "Project C & Jail Letter → First"
+            "hint": "Fifteenth Amendment ignored",
+            "bullet": "The Fifteenth Amendment had promised voting rights regardless of race since 1870 → Southern states used tests that looked colour-blind on paper to dodge it in practice"
+          },
+          {
+            "hint": "Power of the ballot",
+            "bullet": "County sheriffs, judges, and school boards were elected locally → keeping Black citizens off voting rolls protected every other form of white rule"
           }
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "LAW’S BLIND SPOT",
+            "stem": "Even after the July 1964 Civil Rights Act opened public spaces, white officials kept local power because the law did not..."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "RIGGED REGISTRATION",
+            "stem": "In 1964 Mississippi, white clerks kept Black voter registration down to 6.7 per cent by giving Black teachers and farmers..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "FEAR OF REPRISAL",
+            "stem": "Applying to vote also threatened a family’s livelihood because white clerks..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Yet in 1964",
-        "prose_fp": "fec63a37"
+        "watch_out": "",
+        "prose_hash": "e70b26c5f0",
+        "prose_fp": "fec63a37",
+        "question_hash": "f515e0a9c8"
       },
       {
         "stage": 2,
-        "prose_hash": "e6f1f71433",
-        "question_hash": "2b2e7c49a0",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "To break Mississippi’s wall, SNCC leader Bob Moses launched Freedom Summer in June 1964"
+            "hint": "1,000 northern volunteers",
+            "bullet": "SNCC leader Bob Moses launched Freedom Summer in June 1964 with roughly a thousand northern Black and white students → ran Freedom Schools and drew national attention to Mississippi"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Days in, Klan members and police murdered James Chaney, Andrew Goodman, and Michael Schwerner"
+            "hint": "Chaney, Goodman, Schwerner",
+            "bullet": "Klan members and police murdered James Chaney, Andrew Goodman, and Michael Schwerner and burned thirty-seven Black churches → exposed deadly violence against voter drives"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "On national TV, sharecropper Fannie Lou Hamer described how jail guards beat her for seeking a vote"
+            "hint": "Hamer on live TV",
+            "bullet": "Residents formed the Freedom Democratic Party and sharecropper Fannie Lou Hamer described jail beatings on national TV → forced viewers to confront Mississippi terror"
           }
         ],
         "context": [
           {
-            "hint": "Project C & Jail Letter",
-            "bullet": "Project C & Jail Letter → First"
+            "hint": "Unequal media outrage",
+            "bullet": "When Goodman and Schwerner disappeared, federal agents searched urgently because two victims were white northerners → Black activists had suffered disappearances for years with far less press notice"
+          },
+          {
+            "hint": "Freedom Schools impact",
+            "bullet": "Alongside voter drives, Freedom Schools taught Black history and public speaking → built lasting confidence among Mississippi teenagers"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "OUTSIDE SPOTLIGHT",
+            "stem": "SNCC leader Bob Moses brought roughly a thousand northern students into Mississippi in June 1964 to..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "DEADLY TERROR",
+            "stem": "Freedom Summer exposed the violence protecting white rule almost immediately when Klan members and local police..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "UNFORGETTABLE VOICE",
+            "stem": "At the 1964 party convention, Mississippi sharecropper Fannie Lou Hamer shocked television viewers nationwide by describing..."
           }
         ],
-        "watch_out": "Link facts directly to the question: In response",
-        "prose_fp": "9da5d585"
+        "watch_out": "",
+        "prose_hash": "e6f1f71433",
+        "prose_fp": "9da5d585",
+        "question_hash": "2b2e7c49a0"
       },
       {
         "stage": 3,
-        "prose_hash": "5b5a931e32",
-        "question_hash": "045fbab51f",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In Dallas County, Alabama, roughly two per cent of Black residents held votes under Sheriff Jim Clark’s harsh rule"
+            "hint": "600 marchers cross",
+            "bullet": "Under Sheriff Jim Clark’s rule and after Jimmie Lee Jackson’s killing, six hundred marchers under John Lewis and Hosea Williams crossed Selma’s Edmund Pettus Bridge on 7 March 1965 → marched peacefully toward Montgomery for votes"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "On Sunday 7 March 1965, six hundred marchers under John Lewis and Hosea Williams crossed Selma’s Edmund Pettus Bridge toward Montgomery"
+            "hint": "Troopers’ brutal charge",
+            "bullet": "Waiting troopers and horsemen charged with clubs, whips, and tear gas → injured dozens of unarmed marchers"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "TV networks broadcast this \" Bloody Sunday \" horror to millions of homes"
+            "hint": "Broadcast to millions",
+            "bullet": "TV networks broadcast this Bloody Sunday horror to millions of homes → sparked nationwide fury against Alabama’s crackdown"
           }
         ],
         "context": [
           {
-            "hint": "Project C & Jail Letter",
-            "bullet": "Project C & Jail Letter → First"
+            "hint": "Sheriff Clark’s brutality",
+            "bullet": "Dallas County Sheriff Jim Clark wore a Never button and used cattle prods on protesters → his violent overreaction helped civil rights leaders win public sympathy"
+          },
+          {
+            "hint": "Sunday night broadcast",
+            "bullet": "ABC broke into its Sunday night broadcast of the film Judgment at Nuremberg to show Selma’s bridge attack → the contrast shocked viewers deeply"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of selma & bloody sunday on edmund pettus bridge was ____________, which led to..."
+            "badge": "MARCH FOR VOTES",
+            "stem": "Following the shooting of Jimmie Lee Jackson in early 1965, six hundred marchers under John Lewis and Hosea Williams set off across Selma’s Edmund Pettus Bridge to..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "AMBUSH ON BRIDGE",
+            "stem": "As the peaceful protesters reached the far side of the bridge, waiting state troopers and horsemen..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "NATIONAL HORROR",
+            "stem": "7 March 1965 became known as Bloody Sunday across America because television networks..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Early in 1965",
-        "prose_fp": "5cdb6ad1"
+        "watch_out": "Martin Luther King Jr. did not lead the 7 March Bloody Sunday march across the bridge—John Lewis and Hosea Williams led the six hundred marchers while King was in Atlanta.",
+        "prose_hash": "5b5a931e32",
+        "prose_fp": "5cdb6ad1",
+        "question_hash": "045fbab51f"
       },
       {
         "stage": 4,
-        "prose_hash": "81ddc2e06d",
-        "question_hash": "c16f67b828",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Bloody Sunday backfired completely on Alabama’s pro-ban rulers"
+            "hint": "Supporters poured into Selma",
+            "bullet": "Bloody Sunday drew hundreds of priests, nuns, and ordinary supporters to Selma while Klan killings of James Reeb and Viola Liuzzo continued → made federal delay impossible"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Klan violence continued, killing white minister James Reeb and volunteer driver Viola Liuzzo"
+            "hint": "Johnson’s 15 March speech",
+            "bullet": "On 15 March 1965 President Lyndon Johnson stunned Congress on TV by saying \"And we shall overcome\" → pledged federal backing for voting rights"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "On 15 March 1965, President Lyndon Johnson stunned Congress on TV by repeating the movement’s anthem: \"And we shall overcome.\" Guarded by federal troops"
+            "hint": "25,000 reach Montgomery",
+            "bullet": "Guarded by federal troops, twenty-five thousand marchers walked fifty-four miles down Highway 80 to Montgomery’s Capitol steps by 25 March → turned Bloody Sunday’s violence into federal protection"
           }
         ],
         "context": [
           {
-            "hint": "Project C & Jail Letter",
-            "bullet": "Project C & Jail Letter → First"
+            "hint": "Judge Frank Johnson",
+            "bullet": "Federal Judge Frank Johnson ruled marchers had the constitutional right to walk down Highway 80 → ordered Governor George Wallace not to interfere"
+          },
+          {
+            "hint": "Local Selma roots",
+            "bullet": "Amelia Boynton and local Black teachers had campaigned in Selma since the 1930s → laid the groundwork long before national TV cameras arrived"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "BACKLASH BACKFIRES",
+            "stem": "Instead of crushing protest in Selma, Bloody Sunday and the murders of James Reeb and Viola Liuzzo pushed people across America to..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "PRESIDENTIAL SUPPORT",
+            "stem": "On 15 March 1965, President Lyndon Johnson showed he was fully backing voting reform when he told Congress..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "PROTECTED TRIUMPH",
+            "stem": "Guarded by federal troops, twenty-five thousand marchers completed the fifty-four-mile walk to Montgomery’s Capitol steps on 25 March, proving that..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Within days",
-        "prose_fp": "245cdc2e"
+        "watch_out": "",
+        "prose_hash": "81ddc2e06d",
+        "prose_fp": "245cdc2e",
+        "question_hash": "c16f67b828"
       },
       {
         "stage": 5,
-        "prose_hash": "57d26c6af1",
-        "question_hash": "8721110bab",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "The Voting Rights Act of 6 August 1965 gave federal staff power to end local blocks at once"
+            "hint": "Federal staff took charge",
+            "bullet": "The Voting Rights Act of 6 August 1965 gave federal staff power to end local blocks at once → Black citizens no longer had to sue county by county"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Within six months, 250,000 new Black voters signed on"
+            "hint": "Literacy tests banned",
+            "bullet": "Federal officials banned literacy tests immediately and enrolled voters across the South → 250,000 new Black voters signed on within six months"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "When the Supreme Court banned state poll taxes in 1966, Southern legal walls had finally fallen"
+            "hint": "Dramatic voter surge",
+            "bullet": "Mississippi’s Black voter rate jumped from under seven per cent to nearly sixty per cent by 1968, and the Supreme Court banned state poll taxes in 1966 → broke Southern legal voting barriers"
           }
         ],
         "context": [
           {
-            "hint": "Project C & Jail Letter",
-            "bullet": "Project C & Jail Letter → First"
+            "hint": "Why earlier laws failed",
+            "bullet": "The 1957 and 1960 Civil Rights Acts relied on slow county-by-county lawsuits → white clerks simply invented new excuses faster than judges could rule"
+          },
+          {
+            "hint": "New Black officials",
+            "bullet": "Within a decade of 1965, hundreds of Black mayors, sheriffs, and lawmakers were elected across Southern states → reshaped local government permanently"
           }
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "DIRECT ENFORCEMENT",
+            "stem": "Unlike earlier laws that forced Black citizens to sue county by county, the Voting Rights Act of 6 August 1965 worked immediately because..."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "RAPID REGISTRATION",
+            "stem": "Once federal officials banned literacy tests and enrolled voters directly, registration transformed within months as..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "FALL OF LEGAL WALLS",
+            "stem": "By 1968, aided by the Supreme Court’s 1966 ban on state poll taxes, the 1965 Act had..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Finally",
-        "prose_fp": "4b973241"
+        "watch_out": "",
+        "prose_hash": "57d26c6af1",
+        "prose_fp": "4b973241",
+        "question_hash": "8721110bab"
       }
     ],
     "l6_malcolm_x_black_power": [
       {
         "stage": 1,
-        "prose_hash": "508cfd7565",
-        "question_hash": "bdcebe151b",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "While King campaigned in the South, former Nation of Islam speaker Malcolm X spoke fiercely in northern cities"
+            "hint": "Unsafe under attack",
+            "bullet": "Malcolm X grew up facing racist terror in Michigan → argued asking victims to stay peaceful while bombs hit churches left Black families unsafe"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\""
+            "hint": "Ballot or Bullet speech",
+            "bullet": "In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence by any means → rejected waiting patiently on white leaders"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Gunmen killed him in New York in February 1965"
+            "hint": "Shift after Mecca",
+            "bullet": "He later broke with the Nation of Islam and visited Mecca to widen his message before gunmen killed him in February 1965 → left a lasting call for dignity and self-reliance"
           }
         ],
         "context": [
           {
-            "hint": "Mississippi Voter Lockout",
-            "bullet": "Mississippi Voter Lockout → Yet in 1964"
+            "hint": "Northern urban audience",
+            "bullet": "Unlike Southern churchgoers, young Black residents in Harlem or Detroit faced jobless ghettos and police brutality → Malcolm X spoke directly to their daily anger"
+          },
+          {
+            "hint": "Global human rights",
+            "bullet": "In 1964 Malcolm X argued Black Americans should take their case to the United Nations → framed US racism as a global human rights issue"
           }
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "RIGHT TO SELF-DEFENCE",
+            "stem": "Malcolm X criticised King’s non-violent tactics because after growing up with racist terror in Michigan, he argued that staying peaceful while churches burned..."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "BLACK INDEPENDENCE",
+            "stem": "In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black citizens to build strength through..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "WIDENING MESSAGE",
+            "stem": "Before gunmen murdered him in February 1965, Malcolm X’s views began shifting after he broke with the Nation of Islam and..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Meanwhile up North",
-        "prose_fp": "19fc3949"
+        "watch_out": "Malcolm X did not want anti-white hatred forever—after visiting Mecca in 1964, he left the Nation of Islam and accepted working alongside sincere allies of all races.",
+        "prose_hash": "508cfd7565",
+        "prose_fp": "19fc3949",
+        "question_hash": "bdcebe151b"
       },
       {
         "stage": 2,
-        "prose_hash": "ee1ba3e5ea",
-        "question_hash": "00f8af057e",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Outside the South, de facto segregation worked without written signs"
+            "hint": "Unwritten northern racism",
+            "bullet": "Outside the South, de facto segregation worked without written signs as banks denied home loans, suburbs shut Black buyers out, and rough policing hit crowded slums → trapped families in poor districts"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people"
+            "hint": "Laws missed poverty",
+            "bullet": "Neither the 1964 nor the 1965 law fixed northern jobs or housing → sparked the August 1965 Watts riot and 1967 unrest in Newark and Detroit"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "The 1968 Kerner Commission warned America was splitting into \"two societies, one black, one white\""
+            "hint": "Kerner Commission warning",
+            "bullet": "With 34 killed in Watts and 43 in Detroit, the 1968 Kerner Commission warned America was splitting into \"two societies, one black, one white\" → showed legal rights had not healed urban inequality"
           }
         ],
         "context": [
           {
-            "hint": "Mississippi Voter Lockout",
-            "bullet": "Mississippi Voter Lockout → Yet in 1964"
+            "hint": "De jure vs de facto",
+            "bullet": "Southern de jure segregation was written in state laws Congress could abolish → northern de facto segregation came from housing prices, bank rules, and job patterns"
+          },
+          {
+            "hint": "Rising expectations gap",
+            "bullet": "Between 1964 and 1968 over a hundred US cities saw urban uprisings → frustration grew when new laws raised hopes without changing slum poverty"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "DE FACTO BARRIERS",
+            "stem": "Even without Jim Crow signs outside the South, Black families in northern and western cities faced everyday exclusion because..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "UNFIXED PROBLEMS",
+            "stem": "The August 1965 Watts riot and 1967 unrest in Newark and Detroit erupted right after major federal laws passed because..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "KERNER WARNING",
+            "stem": "In 1968, the Kerner Commission summed up America’s deepening urban crisis by warning that the nation was splitting into..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Across the North",
-        "prose_fp": "7a09ab02"
+        "watch_out": "Segregation was not only a Southern problem—even though northern and western cities had no Jim Crow signs, housing bias, poverty, and police brutality trapped Black families in slums.",
+        "prose_hash": "ee1ba3e5ea",
+        "prose_fp": "7a09ab02",
+        "question_hash": "00f8af057e"
       },
       {
         "stage": 3,
-        "prose_hash": "73c4bace4c",
-        "question_hash": "3c277108af",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Young Southern activists also lost patience with slow marches and broken federal promises"
+            "hint": "Broken federal promises",
+            "bullet": "Young Southern activists lost patience with slow marches and broken federal promises → felt non-violent appeals for white help were failing"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "King and new SNCC chief Stokely Carmichael flew south to finish Meredith’s walk"
+            "hint": "James Meredith shot",
+            "bullet": "On 6 June 1966 a gunman shot James Meredith on Highway 51 while walking to urge Black voters forward → showed Black citizens still risked death even after 1965"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "\", calling for Black leadership and cultural pride"
+            "hint": "27th arrest in Greenwood",
+            "bullet": "Fresh from his twenty-seventh arrest, SNCC chief Stokely Carmichael told Greenwood crowds he would no longer beg for help and sparked chants of \"Black Power!\" → demanded Black leadership and cultural pride"
           }
         ],
         "context": [
           {
-            "hint": "Mississippi Voter Lockout",
-            "bullet": "Mississippi Voter Lockout → Yet in 1964"
+            "hint": "1964 Democratic betrayal",
+            "bullet": "Many SNCC workers felt betrayed in 1964 when national Democrats refused to seat Fannie Lou Hamer’s Freedom Democratic Party → pushed them away from white liberals"
+          },
+          {
+            "hint": "Meaning of Black Power",
+            "bullet": "For Carmichael, Black Power meant electing Black sheriffs, running Black organisations, and valuing African heritage → shifted the goal from white approval to self-reliance"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "GROWING IMPATIENCE",
+            "stem": "By June 1966, younger activists like Stokely Carmichael had lost patience with traditional marches because..."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "MEREDITH MARCH CRISIS",
+            "stem": "The shooting of James Meredith on Highway 51 hardened Carmichael’s anger because it showed that..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "CALL FOR BLACK POWER",
+            "stem": "Fresh from his twenty-seventh arrest in Greenwood, Stokely Carmichael led chants of \"Black Power!\" to demand..."
           }
         ],
-        "watch_out": "Link facts directly to the question: In summer 1966",
-        "prose_fp": "df951537"
+        "watch_out": "\"Black Power\" did not simply mean street violence—for Stokely Carmichael and SNCC, it meant Black leadership, self-reliance, economic control, and cultural pride.",
+        "prose_hash": "73c4bace4c",
+        "prose_fp": "df951537",
+        "question_hash": "3c277108af"
       },
       {
         "stage": 4,
-        "prose_hash": "5afa405b31",
-        "question_hash": "cbd996f58d",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In October 1966 in Oakland, students Huey Newton and Bobby Seale set up the Black Panther Party for Self-Defense"
+            "hint": "Legal armed patrols",
+            "bullet": "Set up in Oakland in October 1966 by Huey Newton and Bobby Seale, Black Panthers carried law books and legal unloaded guns → followed police patrols to deter harsh treatment"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools"
+            "hint": "Ten-Point Program goals",
+            "bullet": "Their Ten-Point Program demanded decent homes, full jobs, fair trials, and Black history in schools → tackled poverty and justice alongside policing"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Edgar Hoover targeted them closely"
+            "hint": "Breakfasts and clinics",
+            "bullet": "Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities while FBI chief J. Edgar Hoover targeted them closely → paired self-defence with everyday community aid"
           }
         ],
         "context": [
           {
-            "hint": "Mississippi Voter Lockout",
-            "bullet": "Mississippi Voter Lockout → Yet in 1964"
+            "hint": "1967 Mulford Act",
+            "bullet": "California lawmakers quickly passed the Mulford Act in 1967 to ban carrying loaded weapons in public → aimed directly at stopping Panther police patrols"
+          },
+          {
+            "hint": "FBI covert pressure",
+            "bullet": "J. Edgar Hoover branded the Panthers America’s biggest internal threat → FBI covert operations used spies and raids to disrupt their breakfast programmes and leaders"
           }
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "POLICING THE POLICE",
+            "stem": "In Oakland from October 1966, Huey Newton and Bobby Seale’s Black Panthers deterred police brutality by carrying..."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "COMMUNITY SURVIVAL",
+            "stem": "Alongside street patrols, the Black Panthers put their Ten-Point Program into action across dozens of cities by running..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "STATE PUSHBACK",
+            "stem": "Despite their local breakfast clubs and clinics, the Panthers faced fierce federal opposition as FBI chief J. Edgar Hoover..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Later in 1966",
-        "prose_fp": "03bc80e5"
+        "watch_out": "",
+        "prose_hash": "5afa405b31",
+        "prose_fp": "03bc80e5",
+        "question_hash": "cbd996f58d"
       },
       {
         "stage": 5,
-        "prose_hash": "630cd6a689",
-        "question_hash": "7a5451c6bc",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Martin Luther King Jr. also saw that Southern laws were not enough"
+            "hint": "Focus on poverty",
+            "bullet": "Seeing Southern laws were not enough, King moved into Chicago slums in 1966, spoke against the Vietnam War, and planned a Poor People’s Campaign → shifted toward economic justice and urban poverty"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "On 4 April 1968, a gunman shot King dead on a Memphis motel balcony"
+            "hint": "Memphis strike & murder",
+            "bullet": "After joining striking Memphis dustmen in March 1968, King was shot dead on 4 April 1968 → grief and fury set off riots across over a hundred cities"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "A week later, Congress passed the Fair Housing Act to ban racism in renting or selling homes, though deep poverty endured"
+            "hint": "1968 Fair Housing Act",
+            "bullet": "A week later Congress passed the Fair Housing Act banning racism in renting or selling homes → closed a major legal gap, though deep poverty endured"
           }
         ],
         "context": [
           {
-            "hint": "Mississippi Voter Lockout",
-            "bullet": "Mississippi Voter Lockout → Yet in 1964"
+            "hint": "Unpopular war stance",
+            "bullet": "King’s 1967 speech condemning the Vietnam War angered President Johnson and cost moderate white allies → yet King insisted war spending starved poor US communities"
+          },
+          {
+            "hint": "Unfinished campaign",
+            "bullet": "Supporters still built Resurrection City in Washington for the Poor People’s Campaign after King’s death → without his unifying voice, the movement splintered"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "NEW CAMPAIGN FOCUS",
+            "stem": "Between 1966 and March 1968, Martin Luther King Jr. broadened his campaign beyond Southern segregation by..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "AFTERMATH OF 4 APRIL",
+            "stem": "When a gunman murdered King on a Memphis motel balcony on 4 April 1968, shock and fury across America triggered..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "LASTING LIMITS",
+            "stem": "Although Congress passed the Fair Housing Act a week later to ban racism in renting or selling homes..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Tragically",
-        "prose_fp": "0c617cfb"
+        "watch_out": "",
+        "prose_hash": "630cd6a689",
+        "prose_fp": "0c617cfb",
+        "question_hash": "7a5451c6bc"
       }
     ],
     "l7_global_protest_bristol_mexico": [
       {
         "stage": 1,
-        "prose_hash": "332bf6c791",
-        "question_hash": "33fa96f86e",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Unlike the American South, post-war Britain had no written Jim Crow laws"
+            "hint": "Unwritten everyday racism",
+            "bullet": "Every newcomer on 1948’s Empire Windrush held legal British citizenship, yet an unwritten colour bar allowed \"No Coloureds\" signs, job exclusions, and 1958 Notting Hill mob attacks → forced newcomers to fight everyday racism"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "British resistance grew partly through transatlantic links"
+            "hint": "Claudia Jones’s newspaper",
+            "bullet": "Forced out of America to London in 1955, Trinidad-born Claudia Jones started the West Indian Gazette → gave Black Britons an organised political voice"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity"
+            "hint": "1959 Caribbean carnival",
+            "bullet": "In 1959 Jones ran Britain’s first indoor Caribbean carnival → built pride and unity after the 1958 attacks"
           }
         ],
         "context": [
           {
-            "hint": "Malcolm X’s Challenge",
-            "bullet": "Malcolm X’s Challenge → Meanwhile up North"
+            "hint": "British Nationality Act 1948",
+            "bullet": "The 1948 British Nationality Act confirmed Commonwealth citizens were British subjects free to settle in Britain → yet many white Britons treated them as unwelcome outsiders"
+          },
+          {
+            "hint": "Roots of Notting Hill",
+            "bullet": "Jones held her 1959 indoor carnival at St Pancras Town Hall → laid the cultural roots for the outdoor Notting Hill Carnival in the mid-1960s"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "UNWRITTEN BARRIER",
+            "stem": "Even though post-war Britain had no written Jim Crow laws, Windrush citizens resisted an unwritten colour bar that..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "TRANSATLANTIC VOICE",
+            "stem": "Having moved from America to London in 1955, activist Claudia Jones helped Black Britons fight back by founding..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "CULTURAL RESISTANCE",
+            "stem": "Following the 1958 Notting Hill mob attacks, Britain’s first indoor Caribbean carnival in 1959 mattered because it..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Across the Atlantic",
-        "prose_fp": "b76a66a8"
+        "watch_out": "Britain did not have written Jim Crow laws like the US South—post-war discrimination operated through an informal \"colour bar\" that was still legal in housing and jobs until the 1960s.",
+        "prose_hash": "332bf6c791",
+        "prose_fp": "b76a66a8",
+        "question_hash": "33fa96f86e"
       },
       {
         "stage": 2,
-        "prose_hash": "b82d4753a1",
-        "question_hash": "74aa38a884",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews"
+            "hint": "Guy Bailey test case",
+            "bullet": "In April 1963 Paul Stephenson booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black → proved the Bristol bus ban openly"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the Bristol Bus Boycott"
+            "hint": "Echoing Rosa Parks",
+            "bullet": "Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the Bristol Bus Boycott → used peaceful consumer pressure against transport racism"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Bristol dropped its ban on 28 August 1963, the very day King spoke in Washington"
+            "hint": "Victory on 28 August",
+            "bullet": "Backed by Bristol students, MP Tony Benn, and Learie Constantine, Bristol dropped its ban on 28 August 1963 → won on the very day King spoke in Washington"
           }
         ],
         "context": [
           {
-            "hint": "Malcolm X’s Challenge",
-            "bullet": "Malcolm X’s Challenge → Meanwhile up North"
+            "hint": "Union and company bar",
+            "bullet": "White transport union members in Bristol threatened strikes if non-white crews were hired → boycott pressure forced both union leaders and bus managers to back down"
+          },
+          {
+            "hint": "Local Caribbean leaders",
+            "bullet": "Roy Hackett, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council → provided local organisation behind Stephenson’s media campaign"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "EXPOSING THE BAN",
+            "stem": "In April 1963, Black British youth worker Paul Stephenson proved Bristol’s bus company operated a hidden colour bar when he..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "BORROWING A TACTIC",
+            "stem": "Inspired openly by Rosa Parks’s stand in Montgomery, Stephenson, Roy Hackett, and Owen Henry responded by launching..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "SHARED VICTORY DAY",
+            "stem": "With backing from Bristol students, MP Tony Benn, and Learie Constantine, the boycott succeeded on 28 August 1963, the very same day that..."
           }
         ],
-        "watch_out": "Link facts directly to the question: In April 1963",
-        "prose_fp": "33c0c385"
+        "watch_out": "",
+        "prose_hash": "b82d4753a1",
+        "prose_fp": "33c0c385",
+        "question_hash": "74aa38a884"
       },
       {
         "stage": 3,
-        "prose_hash": "f0160d2dbf",
-        "question_hash": "7f30b2c541",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Bristol proved peaceful boycotts could beat hidden racism in Britain"
+            "hint": "Bristol proved success",
+            "bullet": "Bristol proved peaceful boycotts could beat hidden racism when Sikh conductor Raghbir Singh became its first non-white bus crewman in September 1963 → showed change was possible in Britain"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Days later, campaigners formed CARD to push for fairer laws"
+            "hint": "King inspires CARD",
+            "bullet": "Stopping in London in December 1964, Martin Luther King Jr. urged Black and Asian Britons to unite → days later campaigners formed CARD to push for fairer laws"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes"
+            "hint": "1965 and 1968 Acts",
+            "bullet": "Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed the Race Relations Act 1965 banning open racism in pubs and hotels → led to a stronger 1968 Act covering jobs and homes"
           }
         ],
         "context": [
           {
-            "hint": "Malcolm X’s Challenge",
-            "bullet": "Malcolm X’s Challenge → Meanwhile up North"
+            "hint": "Smethwick 1964 wake-up",
+            "bullet": "In the October 1964 general election, racist slogans in Smethwick shocked Labour politicians → convinced Harold Wilson’s new government Britain needed anti-discrimination laws"
+          },
+          {
+            "hint": "Limits of 1965 law",
+            "bullet": "Campaigners criticised the 1965 Act for leaving out housing and employment → persistent lobbying pushed Wilson’s government to pass the stronger 1968 Race Relations Act"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of britain’s race relations acts was ____________, which led to..."
+            "badge": "PROOF OF CHANGE",
+            "stem": "Bristol’s 1963 breakthrough, marked when Sikh conductor Raghbir Singh joined city bus crews, showed Prime Minister Harold Wilson that..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "UNITING FOR LAW",
+            "stem": "Following Martin Luther King Jr.’s December 1964 stopover in London, Black and Asian campaigners increased political pressure by forming..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "TWO-STEP REFORM",
+            "stem": "Britain’s first Race Relations Act 1965 banned open racism in pubs and hotels, before a stronger 1968 law extended protection to..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Following Bristol",
-        "prose_fp": "de1c521d"
+        "watch_out": "Britain’s 1965 Race Relations Act did not ban racial discrimination in jobs or housing—it only covered public places like pubs and hotels until the stronger 1968 Act passed.",
+        "prose_hash": "f0160d2dbf",
+        "prose_fp": "de1c521d",
+        "question_hash": "7f30b2c541"
       },
       {
         "stage": 4,
-        "prose_hash": "6414e3fc7e",
-        "question_hash": "53b1b26fdf",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Ideas and support crossed the Atlantic in both directions"
+            "hint": "Malcolm X in Smethwick",
+            "bullet": "In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham → backed Indian and Caribbean groups fighting Britain’s colour bar after racist election slogans"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "There he backed Indian and Caribbean groups fighting Britain’s colour bar"
+            "hint": "Mexico City podium",
+            "bullet": "On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights → broadcast anti-racist protest to a global TV audience"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "White Australian runner Peter Norman wore their rights badge beside them in global support"
+            "hint": "Australian ally Peter Norman",
+            "bullet": "White Australian runner Peter Norman wore their rights badge beside them → showed international support across borders and races"
           }
         ],
         "context": [
           {
-            "hint": "Malcolm X’s Challenge",
-            "bullet": "Malcolm X’s Challenge → Meanwhile up North"
+            "hint": "Cost to athletes",
+            "bullet": "US Olympic officials expelled Smith and Carlos from the Games and Peter Norman faced ostracism in Australia → standing up on a global stage carried heavy personal costs"
+          },
+          {
+            "hint": "Smethwick housing battle",
+            "bullet": "Smethwick’s local council had tried to buy up houses on Marshall Street to keep white families separate → Malcolm X compared it directly to American racism"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "VISIT TO SMETHWICK",
+            "stem": "Nine days before his death in February 1965, Malcolm X brought transatlantic support to Britain when he visited Smethwick to..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "GLOBAL TV STAGE",
+            "stem": "At the 1968 Mexico City Olympics, American sprinters Tommie Smith and John Carlos turned the medal ceremony into a global human rights protest by..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "CROSS-BORDER ALLY",
+            "stem": "White Australian runner Peter Norman demonstrated that anti-racist protest reached across nations and races when he..."
           }
         ],
-        "watch_out": "Link facts directly to the question: At the same time",
-        "prose_fp": "6b4dbdb4"
+        "watch_out": "",
+        "prose_hash": "6414e3fc7e",
+        "prose_fp": "6b4dbdb4",
+        "question_hash": "53b1b26fdf"
       },
       {
         "stage": 5,
-        "prose_hash": "23da8a3062",
-        "question_hash": "66039c808f",
+        "curated": true,
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Historians still debate how deeply US Civil Rights shaped protest abroad"
+            "hint": "Clear US inspiration",
+            "bullet": "Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols echoed from Smethwick to Mexico City, Northern Ireland, and Australia → US protest clearly energised campaigns abroad"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "British and global groups never simply copied America"
+            "hint": "Proud local roots",
+            "bullet": "Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots → proved British and global groups never simply copied America"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Together they turned shared ideas into home-grown wins that reshaped British law"
+            "hint": "Shared two-way blend",
+            "bullet": "Together they turned shared ideas into home-grown wins that reshaped British law → blended US inspiration with local agency"
           }
         ],
         "context": [
           {
-            "hint": "Malcolm X’s Challenge",
-            "bullet": "Malcolm X’s Challenge → Meanwhile up North"
+            "hint": "Empire freedom struggles",
+            "bullet": "Many post-war Caribbean and South Asian activists had already campaigned against British colonial rule in India, Jamaica, or Trinidad → brought seasoned organising skill to Britain"
+          },
+          {
+            "hint": "Northern Ireland marchers",
+            "bullet": "In 1968–1969, Northern Ireland civil rights marchers sang We Shall Overcome and copied Selma-style marches → adapted US non-violent tactics to local housing and voting battles"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of two-way exchange: inspiration or home-grown agency? was ____________, which led to..."
+            "badge": "TRANSATLANTIC SPARK",
+            "stem": "On one side, US Civil Rights clearly inspired protest overseas because examples like Rosa Parks, King’s 1964 London visit, and Black Power..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "ANTI-COLONIAL ROOTS",
+            "stem": "On the other hand, British activists were never passive imitators because Claudia Jones, Indian Workers’ Associations, and Caribbean dockers already drew on..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "HISTORICAL BALANCE",
+            "stem": "Taken together, the fairest balance is that British and global campaigners..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Reshaping British law through",
-        "prose_fp": "76e4c690"
+        "watch_out": "",
+        "prose_hash": "23da8a3062",
+        "prose_fp": "76e4c690",
+        "question_hash": "66039c808f"
       }
     ]
   }
