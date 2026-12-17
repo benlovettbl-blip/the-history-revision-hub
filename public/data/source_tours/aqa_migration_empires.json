@@ -404,12 +404,12 @@
       "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
       "audio": "/audio/source_tours/aqame_l01_src_a.mp3",
       "credit": "Lindisfarne Priory Collection, English Heritage (Public Domain).",
-      "durationSec": 44.7,
+      "durationSec": 46.3,
       "beats": [
         {
           "id": "b1",
           "label": "1. Observe the Evidence",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
@@ -418,7 +418,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 17.8,
+          "startSec": 16.5,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -427,14 +427,14 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 25.7,
+          "startSec": 25.0,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "The stone depicts coordinated raiders brandishing axes beneath Christian symbols, showing monks viewed the attack as a terrifying judgement on England. Surviving on Holy Island itself, it also confirms monastic memory endured after the raid."
+          "subtitle": "The stone’s front face depicts coordinated raiders brandishing swords and axes, while its unpictured reverse bears Christian Last Judgement symbols showing monks viewed the attack as a terrifying judgement on England. Surviving on Holy Island itself, it also confirms monastic memory endured after the raid."
         }
       ],
-      "audioHash": "501911060c62"
+      "audioHash": "daf43f2fd7ac"
     },
     "aqame_l02_banner": {
       "mode": "banner_intro",
@@ -627,7 +627,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1337–1453)",
       "image": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
       "audio": "/audio/source_tours/aqame_l04_banner.mp3",
-      "credit": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing English archers and dismounted men-at-arms engaging French knights at Agincourt (BNF, Public Domain). • Wikimedia Commons / Imperial War Museums / The National Archives",
+      "credit": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing armoured foot soldiers and mounted knights clashing in close combat at Agincourt (BNF, Public Domain). • Wikimedia Commons / Imperial War Museums / The National Archives",
       "durationSec": 38.2,
       "beats": [
         {
@@ -1527,7 +1527,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.2 (1948–1979)",
       "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
       "audio": "/audio/source_tours/aqame_l14_banner.mp3",
-      "credit": "Arrival of Passengers Aboard HMT Empire Windrush at Tilbury Docks (22 June 1948) • Science Museum Group / National Science and Media Museum",
+      "credit": "HMT Empire Windrush (1948 voyage to Tilbury Docks, 22 June 1948) • Science Museum Group / National Science and Media Museum",
       "durationSec": 33.6,
       "beats": [
         {

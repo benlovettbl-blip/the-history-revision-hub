@@ -188,9 +188,9 @@
     {
       "lesson_num": 2,
       "asset_path": "/images/aqa_migration_empires/l02_s3_great_domesday_folio.jpg",
-      "artifact_title": "Great Domesday Book Folio (1086)",
-      "date": "1086",
-      "creator": "Royal Scribes and Commissioners of King William I",
+      "artifact_title": "Great Domesday Book Folio for Surrey (1783 Abraham Farley Printed Edition)",
+      "date": "1783 (printed from 1086 MS)",
+      "creator": "Abraham Farley (printer) from Royal Scribes and Commissioners of King William I",
       "repository": "The National Archives, Kew (E 31/2)",
       "accession_id": "TNA E 31/2",
       "rights_status": "Open Government Licence v3.0 / Public Domain (Term Expired; Commercial Use Permitted)",
@@ -344,7 +344,7 @@
     {
       "lesson_num": 4,
       "asset_path": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
-      "artifact_title": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing English archers and dismounted men-at-arms engaging French knights at Agincourt (BNF, Public Domain).",
+      "artifact_title": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing armoured foot soldiers and mounted knights clashing in close combat at Agincourt (BNF, Public Domain).",
       "date": "circa 1484",
       "creator": "AnonymousUnknown author",
       "repository": "Wikimedia Commons / Imperial War Museums / The National Archives",
@@ -396,14 +396,14 @@
     {
       "lesson_num": 4,
       "asset_path": "/images/aqa_migration_empires/l04_s4_medieval_trading_cog.jpg",
-      "artifact_title": "Northern European Medieval Merchant Cog Trading Vessel Arriving at Quayside",
-      "date": "c. 1350",
-      "creator": "Flemish Chronicler and Miniaturist",
-      "repository": "The British Library, London",
-      "accession_id": "British Library Royal MS 18 E.V, fol. 104r",
+      "artifact_title": "Fifteenth-Century Illuminated Manuscript Miniature of Medieval Sailing Ships and Compass (Le Livre des merveilles)",
+      "date": "c. 1410–1412",
+      "creator": "Workshop of the Egerton Master (Parisian Illuminator)",
+      "repository": "Bibliothèque nationale de France, Paris / Wikimedia Commons",
+      "accession_id": "BnF MS Français 2810, fol. 188v",
       "rights_status": "Public Domain (Pre-1500 Medieval Manuscript)",
       "commercial_use_permitted": true,
-      "source_url": "https://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Royal_MS_18_E_V",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medieval_ship_and_compass_(Mandeville).jpg",
       "copied_from": "/images/medieval_trading_cog_ship.jpg"
     },
     {
@@ -1202,7 +1202,7 @@
     {
       "lesson_num": 12,
       "asset_path": "/images/aqa_migration_empires/l12_s2_whitechapel_tenements_1888.jpg",
-      "artifact_title": "Illustrated London News Sketches of Crowded Whitechapel Tenements and Lanes (13 October 1888)",
+      "artifact_title": "With the Vigilance Committee in the East-End: A Suspicious Character (Illustrated London News, 13 October 1888)",
       "date": "13 October 1888",
       "creator": "R. & E. Taylor (Illustrated London News)",
       "repository": "Wikimedia Commons",
@@ -1319,7 +1319,7 @@
     {
       "lesson_num": 14,
       "asset_path": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
-      "artifact_title": "Arrival of Passengers Aboard HMT Empire Windrush at Tilbury Docks (22 June 1948)",
+      "artifact_title": "HMT Empire Windrush (1948 Voyage to Tilbury Docks, 22 June 1948)",
       "date": "22 June 1948",
       "creator": "Daily Herald Archive Photographer",
       "repository": "Science Museum Group / National Science and Media Museum",
