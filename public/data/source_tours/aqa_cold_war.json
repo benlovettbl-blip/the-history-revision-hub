@@ -433,7 +433,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l1_source_c"
+        "aqa_cold_war_l1_source_d"
       ],
       "matchImageSubstrings": [
         "l01_s2_potsdam_truman_stalin_1945.jpg"
@@ -616,7 +616,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l2_source_a"
+        "aqa_cold_war_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_s1_moedlareuth_border_1949.jpg"
@@ -714,26 +714,26 @@
       "matchSourceIds": [
         "aqa_cold_war_lesson_3_cameo"
       ],
-      "title": "Marshall Plan Recovery Works (1948)",
-      "eyebrow": "KEY DETAIL • EUROPEAN RECOVERY PROGRAM, 1948",
+      "title": "Marshall Plan Recovery Billboard in West Germany (1953)",
+      "eyebrow": "KEY DETAIL • EUROPEAN RECOVERY PROGRAM, 1948–1953",
       "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
       "audio": "/audio/source_tours/aqacw_l03_cameo.mp3",
-      "credit": "Workers beside a Marshall Plan Aid factory sign in Western Germany (1948) • Public Domain",
-      "durationSec": 23.8,
+      "credit": "Bundesarchiv, Bild 183-20671-0013, Recklinghausen, Marshall Plan Billboard (August 1953) • German Federal Archive (CC BY-SA 3.0 DE)",
+      "durationSec": 24.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Dollars Turning Factories",
+          "label": "1. Marshall Plan Billboard",
           "startSec": 0,
           "scale": 1.65,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Look closely at the placard reading Hier hilft der Marshallplan inside this rebuilt Western German workshop in 1948."
+          "subtitle": "Look closely at the wooden roadside placard reading Hier hilft der Marshallplan beside West German factory chimneys in this August 1953 archive photograph."
         },
         {
           "id": "b2",
           "label": "2. Containment in Action",
-          "startSec": 10.7,
+          "startSec": 11.2,
           "scale": 1.15,
           "originX": 50,
           "originY": 50,
@@ -741,7 +741,7 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "ea7412e1d266"
+      "audioHash": "3bf10cf4ad35"
     },
     "aqacw_l03_src_a": {
       "mode": "source_tour",
@@ -878,7 +878,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l4_source_b"
+        "aqa_cold_war_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_s2_candy_bomber_1948.jpg"
@@ -928,7 +928,7 @@
       "mode": "banner_intro",
       "voice": "British Male Historian",
       "watchQuestion": "Mao’s calm announcement at Tiananmen Gate brought a quarter of humanity into the Communist orbit — how might that single shift reshape American strategy across East Asia?",
-      "ctaLabel": "Enter the Scene (0:39)",
+      "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "aqa_cold_war_lesson_5_banner"
       ],
@@ -937,7 +937,7 @@
       "image": "/images/aqa_cold_war/l05_banner_mao_prc_1949.jpg",
       "audio": "/audio/source_tours/aqacw_l05_banner.mp3",
       "credit": "Mao Zedong Reading the Proclamation at Tiananmen Gate (1 October 1949) • Public Domain",
-      "durationSec": 38.5,
+      "durationSec": 34.1,
       "beats": [
         {
           "id": "b1",
@@ -946,12 +946,12 @@
           "scale": 1.95,
           "originX": 38,
           "originY": 38,
-          "subtitle": "Tiananmen Gate, Beijing, on the first of October 1949. Reading calmly into silver microphones in a grey cotton tunic, Communist victor Mao Zedong proclaims the People’s Republic of China."
+          "subtitle": "Tiananmen Gate, Beijing, on the first of October 1949. Reading calmly into silver microphones in a brown cotton tunic, Communist victor Mao Zedong proclaims the People’s Republic of China."
         },
         {
           "id": "b2",
           "label": "2. Seismic Shock",
-          "startSec": 15,
+          "startSec": 14.1,
           "scale": 1.95,
           "originX": 70,
           "originY": 42,
@@ -960,14 +960,14 @@
         {
           "id": "b3",
           "label": "3. From China to Korea",
-          "startSec": 28.5,
+          "startSec": 25.7,
           "scale": 1.15,
           "originX": 50,
           "originY": 50,
           "subtitle": "Within eight months, Beijing, Moscow, and divided Korea would drag United Nations troops into a brutal Asian war."
         }
       ],
-      "audioHash": "5c1476f383b0"
+      "audioHash": "5d63291c0d39"
     },
     "aqacw_l05_cameo": {
       "mode": "cameo_intro",
@@ -1140,17 +1140,17 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l6_source_d"
+        "aqa_cold_war_l6_source_c"
       ],
       "matchImageSubstrings": [
         "l06_s4_vietcong_tunnel.jpg"
       ],
-      "title": "US Combat Engineer Entering a Vietcong Tunnel",
+      "title": "US Combat Engineers at a Vietcong Tunnel Shaft",
       "eyebrow": "GUIDED SOURCE TOUR • SOUTH VIETNAM, 1960s",
       "image": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
       "audio": "/audio/source_tours/aqacw_l06_src_d.mp3",
-      "credit": "U.S. Army Combat Engineer Lowered Into a Hidden Vietcong Tunnel • U.S. Army / NARA (Public Domain)",
-      "durationSec": 37.9,
+      "credit": "U.S. Army Combat Engineer Emerging From a Hidden Vietcong Tunnel • U.S. Army / NARA (Public Domain)",
+      "durationSec": 33.1,
       "beats": [
         {
           "id": "b1",
@@ -1159,21 +1159,21 @@
           "scale": 2,
           "originX": 35,
           "originY": 82,
-          "subtitle": "Look down at this tiny earthen opening cut invisibly into red jungle clay. One US soldier lowers himself into pitch darkness armed only with torch and pistol."
+          "subtitle": "Look down at this tiny earthen opening cut into bare jungle earth. One US soldier emerges from the narrow shaft grasping a canvas pack of demolition charges."
         },
         {
           "id": "b2",
           "label": "2. Guerrilla Advantage",
-          "startSec": 14.1,
+          "startSec": 11,
           "scale": 1.9,
           "originX": 62,
           "originY": 42,
-          "subtitle": "Overhead, two teammates crouch in open brush carrying heavy explosives to collapse the shaft. Yet miles of connected bunkers, clinics, and kitchens stretched unseen below."
+          "subtitle": "Above him, two teammates pull heavy explosive blocks and firing wire clear while brush closes in around them. Miles of connected bunkers, clinics, and kitchens stretched unseen below."
         },
         {
           "id": "b3",
           "label": "3. Limits of Firepower",
-          "startSec": 27.2,
+          "startSec": 23.4,
           "scale": 1.15,
           "originX": 50,
           "originY": 50,
@@ -1181,10 +1181,10 @@
         }
       ],
       "watchQuestion": {
-        "watchCue": "Compare the two standing soldiers above with the narrow earthen hole beneath them.",
-        "question": "Why does a single soldier crawling into clay with a torch expose why America’s massive technological superiority failed to crush Vietcong guerrilla networks?"
+        "watchCue": "Compare the two teammates hoisting explosive packs above with the narrow earthen shaft beneath them.",
+        "question": "Why does a single soldier emerging from a narrow earthen hole hauling demolition charges expose why America’s massive technological superiority failed to crush Vietcong guerrilla networks?"
       },
-      "audioHash": "a47ba6a2a30c"
+      "audioHash": "5c8a850fc9cf"
     },
     "aqacw_l07_banner": {
       "mode": "banner_intro",
@@ -1636,7 +1636,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l9_source_a"
+        "aqa_cold_war_l9_source_c"
       ],
       "matchImageSubstrings": [
         "l09_s1_conrad_schumann_1961.jpg"
@@ -2032,7 +2032,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_cold_war_l12_source_c"
+        "aqa_cold_war_l12_source_d"
       ],
       "matchImageSubstrings": [
         "l12_s3_apollo_8_earthrise_1968.jpg"

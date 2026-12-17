@@ -78,7 +78,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l1_source_c"
+        "aqa_cold_war_l1_source_d"
       ],
       "matchImageSubstrings": [
         "l01_s2_potsdam_truman_stalin_1945.jpg"
@@ -236,7 +236,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l2_source_a"
+        "aqa_cold_war_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_s1_moedlareuth_border_1949.jpg"
@@ -321,19 +321,19 @@
       "matchSourceIds": [
         "aqa_cold_war_lesson_3_cameo"
       ],
-      "title": "Marshall Plan Recovery Works (1948)",
-      "eyebrow": "KEY DETAIL • EUROPEAN RECOVERY PROGRAM, 1948",
+      "title": "Marshall Plan Recovery Billboard in West Germany (1953)",
+      "eyebrow": "KEY DETAIL • EUROPEAN RECOVERY PROGRAM, 1948–1953",
       "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
-      "credit": "Workers beside a Marshall Plan Aid factory sign in Western Germany (1948) • Public Domain",
+      "credit": "Bundesarchiv, Bild 183-20671-0013, Recklinghausen, Marshall Plan Billboard (August 1953) • German Federal Archive (CC BY-SA 3.0 DE)",
       "styleSuffix": "speaking with sharp historical clarity and intrigue",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Dollars Turning Factories",
+          "label": "1. Marshall Plan Billboard",
           "scale": 1.65,
           "originX": 50,
           "originY": 44,
-          "text": "Look closely at the placard reading Hier hilft der Marshallplan inside this rebuilt Western German workshop in 1948."
+          "text": "Look closely at the wooden roadside placard reading Hier hilft der Marshallplan beside West German factory chimneys in this August 1953 archive photograph."
         },
         {
           "id": "b2",
@@ -464,7 +464,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l4_source_b"
+        "aqa_cold_war_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_s2_candy_bomber_1948.jpg"
@@ -521,7 +521,7 @@
           "scale": 1.95,
           "originX": 38,
           "originY": 38,
-          "text": "Tiananmen Gate, Beijing, on the first of October 1949. Reading calmly into silver microphones in a grey cotton tunic, Communist victor Mao Zedong proclaims the People’s Republic of China."
+          "text": "Tiananmen Gate, Beijing, on the first of October 1949. Reading calmly into silver microphones in a brown cotton tunic, Communist victor Mao Zedong proclaims the People’s Republic of China."
         },
         {
           "id": "b2",
@@ -692,15 +692,15 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l6_source_d"
+        "aqa_cold_war_l6_source_c"
       ],
       "matchImageSubstrings": [
         "l06_s4_vietcong_tunnel.jpg"
       ],
-      "title": "US Combat Engineer Entering a Vietcong Tunnel",
+      "title": "US Combat Engineers at a Vietcong Tunnel Shaft",
       "eyebrow": "GUIDED SOURCE TOUR • SOUTH VIETNAM, 1960s",
       "image": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
-      "credit": "U.S. Army Combat Engineer Lowered Into a Hidden Vietcong Tunnel • U.S. Army / NARA (Public Domain)",
+      "credit": "U.S. Army Combat Engineer Emerging From a Hidden Vietcong Tunnel • U.S. Army / NARA (Public Domain)",
       "styleSuffix": "speaking with tactical documentary focus",
       "beats": [
         {
@@ -709,7 +709,7 @@
           "scale": 2,
           "originX": 35,
           "originY": 82,
-          "text": "Look down at this tiny earthen opening cut invisibly into red jungle clay. One US soldier lowers himself into pitch darkness armed only with torch and pistol."
+          "text": "Look down at this tiny earthen opening cut into bare jungle earth. One US soldier emerges from the narrow shaft grasping a canvas pack of demolition charges."
         },
         {
           "id": "b2",
@@ -717,7 +717,7 @@
           "scale": 1.9,
           "originX": 62,
           "originY": 42,
-          "text": "Overhead, two teammates crouch in open brush carrying heavy explosives to collapse the shaft. Yet miles of connected bunkers, clinics, and kitchens stretched unseen below."
+          "text": "Above him, two teammates pull heavy explosive blocks and firing wire clear while brush closes in around them. Miles of connected bunkers, clinics, and kitchens stretched unseen below."
         },
         {
           "id": "b3",
@@ -1121,7 +1121,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l9_source_a"
+        "aqa_cold_war_l9_source_c"
       ],
       "matchImageSubstrings": [
         "l09_s1_conrad_schumann_1961.jpg"
@@ -1466,7 +1466,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_cold_war_l12_source_c"
+        "aqa_cold_war_l12_source_d"
       ],
       "matchImageSubstrings": [
         "l12_s3_apollo_8_earthrise_1968.jpg"

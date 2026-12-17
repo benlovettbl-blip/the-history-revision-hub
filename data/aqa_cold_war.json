@@ -702,6 +702,28 @@
         {
           "id": "aqa_cold_war_l1_source_a",
           "letter": "A",
+          "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
+          "type": "image",
+          "provenance": "Archival press photograph of central Berlin following the May 1945 German surrender.",
+          "citation": "Archival press photograph of central Berlin following the May 1945 German surrender.",
+          "question_badge": "Context of Occupation",
+          "question_type": "Context of Occupation",
+          "question": "Looking at the shattered streets around the Brandenburg Gate and Reichstag in July 1945, why would dividing Germany into four occupation zones create immediate conflict between Stalin and Truman?",
+          "model_answer": "The gutted Reichstag and empty rubble-strewn streets show an economy in total collapse, meaning each occupying power faced millions of hungry civilians without working industry or food supplies. This devastation explains why Stalin urgently demanded massive industrial reparations from Germany to rebuild the USSR, while Truman feared stripping Germany bare would trigger starvation and spread communism.",
+          "context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive.",
+          "source_context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive.",
+          "teacher_notes": {
+            "source_context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive. **Class Discussion:** Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?",
+            "class_discussion": "Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?"
+          },
+          "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
+          "src": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
+          "image_alt": "Bombed-out Brandenburg Gate and shattered buildings in central Berlin, July 1945",
+          "caption": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
+        },
+        {
+          "id": "aqa_cold_war_l1_source_b",
+          "letter": "B",
           "title": "Top Secret Yalta Far East Agreement (11 February 1945)",
           "type": "image",
           "provenance": "Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945.",
@@ -722,8 +744,8 @@
           "caption": "Top Secret Yalta agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945 (NARA / Public Domain)."
         },
         {
-          "id": "aqa_cold_war_l1_source_b",
-          "letter": "B",
+          "id": "aqa_cold_war_l1_source_c",
+          "letter": "C",
           "title": "Winston Churchill’s Private Warning to Truman on Poland (May 1945)",
           "type": "text",
           "provenance": "Adapted from a private telegram sent by Prime Minister Winston Churchill to President Harry Truman, 12 May 1945.",
@@ -735,18 +757,18 @@
           "context": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly.",
           "source_context": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly.",
           "teacher_notes": {
-            "source_context": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly. **Class Discussion:** How does Source B challenge the view that Cold War suspicion began only after Hiroshima?",
-            "class_discussion": "How does Source B challenge the view that Cold War suspicion began only after Hiroshima?"
+            "source_context": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly. **Class Discussion:** How does Source C challenge the view that Cold War suspicion began only after Hiroshima?",
+            "class_discussion": "How does Source C challenge the view that Cold War suspicion began only after Hiroshima?"
           },
           "quote": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
           "text": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
           "content": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_1_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_1_sC.mp3",
           "studio_voice_label": "Winston Churchill’s Private Warn…"
         },
         {
-          "id": "aqa_cold_war_l1_source_c",
-          "letter": "C",
+          "id": "aqa_cold_war_l1_source_d",
+          "letter": "D",
           "title": "Truman, Stalin and Molotov at Potsdam (July 1945)",
           "type": "image",
           "provenance": "Official US Army Signal Corps photograph taken inside Cecilienhof Palace, Potsdam, July 1945.",
@@ -765,28 +787,6 @@
           "src": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
           "image_alt": "Harry Truman, James Byrnes, Joseph Stalin, and Vyacheslav Molotov standing behind a white wrought-iron balcony railing during the Potsdam Conference in July 1945",
           "caption": "James Byrnes, Harry Truman, Joseph Stalin, and Vyacheslav Molotov standing together on a balcony during the Potsdam Conference, July 1945 (NARA / Public Domain)."
-        },
-        {
-          "id": "aqa_cold_war_l1_source_d",
-          "letter": "D",
-          "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
-          "type": "image",
-          "provenance": "Archival press photograph of central Berlin following the May 1945 German surrender.",
-          "citation": "Archival press photograph of central Berlin following the May 1945 German surrender.",
-          "question_badge": "Context of Occupation",
-          "question_type": "Context of Occupation",
-          "question": "Looking at the shattered streets around the Brandenburg Gate and Reichstag in July 1945, why would dividing Germany into four occupation zones create immediate conflict between Stalin and Truman?",
-          "model_answer": "The gutted Reichstag and empty rubble-strewn streets show an economy in total collapse, meaning each occupying power faced millions of hungry civilians without working industry or food supplies. This devastation explains why Stalin urgently demanded massive industrial reparations from Germany to rebuild the USSR, while Truman feared stripping Germany bare would trigger starvation and spread communism.",
-          "context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive.",
-          "source_context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive.",
-          "teacher_notes": {
-            "source_context": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive. **Class Discussion:** Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?",
-            "class_discussion": "Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?"
-          },
-          "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
-          "src": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
-          "image_alt": "Bombed-out Brandenburg Gate and shattered buildings in central Berlin, July 1945",
-          "caption": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
         },
         {
           "id": "aqa_cold_war_l1_source_e",
@@ -1628,7 +1628,7 @@
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did the wartime Grand Alliance crack apart between February and August 1945?",
         "source_context": {
           "Source A": "At Yalta, Roosevelt prioritised bringing the Red Army into the Pacific War to save American lives, leading him to tolerate vague language over Eastern Europe. Class Discussion: Why did urgent wartime survival force Roosevelt and Churchill to accept promises from Stalin they could not easily enforce?",
-          "Source B": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly. Class Discussion: How does Source B challenge the view that Cold War suspicion began only after Hiroshima?",
+          "Source B": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly. Class Discussion: How does Source C challenge the view that Cold War suspicion began only after Hiroshima?",
           "Source C": "Truman later wrote in his diary that dealing with Stalin was like bargaining with a tough machine politician who respected only strength. Class Discussion: What can an official conference photograph reveal—and what must a historian check in diaries to uncover?",
           "Source D": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive. Class Discussion: Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?",
           "Source E": "Soviet marshals immediately accelerated espionage and uranium mining so the USSR would not remain vulnerable to US nuclear intimidation. Class Discussion: Did Hiroshima and Nagasaki make peace safer in 1945, or did they guarantee a nuclear arms race?"
@@ -2159,28 +2159,6 @@
         {
           "id": "aqa_cold_war_l2_source_a",
           "letter": "A",
-          "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
-          "type": "image",
-          "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
-          "citation": "Bundesarchiv, Bild 183-N0415-363 / Otto Donath (July 1949, CC BY-SA 3.0 DE).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Looking closely at the wooden signpost and the villagers standing on opposite banks of the Mödlareuth stream, how did political division reshape ordinary daily life by July 1949?",
-          "model_answer": "The stark bilingual board reading \"BORDER US ZONE / GRENZE AMERIKANISCHE ZONE\" turns a tiny village stream into an armed international frontier policed by a uniformed guard. Standing metres apart yet separated by opposing occupation zones, the barefoot children and their neighbour on the far bank illustrate how superpower rivalry sliced straight through close-knit local communities.",
-          "context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
-          "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
-          "teacher_notes": {
-            "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village. **Class Discussion:** What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?",
-            "class_discussion": "What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?"
-          },
-          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
-          "src": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
-          "image_alt": "July 1949 photograph of Mödlareuth showing a wooden sign reading BORDER US ZONE beside a small stream separating barefoot children and a border guard from a neighbour on the opposite bank",
-          "caption": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
-        },
-        {
-          "id": "aqa_cold_war_l2_source_b",
-          "letter": "B",
           "title": "Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946)",
           "type": "text",
           "provenance": "Adapted from Joseph Stalin’s published reply to Churchill’s Fulton speech in the Soviet Communist Party newspaper Pravda, 13 March 1946.",
@@ -2192,18 +2170,18 @@
           "context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe.",
           "source_context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe.",
           "teacher_notes": {
-            "source_context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. **Class Discussion:** Why is Source B useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
-            "class_discussion": "Why is Source B useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?"
+            "source_context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. **Class Discussion:** Why is Source A useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
+            "class_discussion": "Why is Source A useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?"
           },
           "quote": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
           "text": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
           "content": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sA.mp3",
           "studio_voice_label": "Joseph Stalin’s Interview in Pra…"
         },
         {
-          "id": "aqa_cold_war_l2_source_c",
-          "letter": "C",
+          "id": "aqa_cold_war_l2_source_b",
+          "letter": "B",
           "title": "Soviet State Poster Glorifying Joseph Stalin (1946)",
           "type": "image",
           "provenance": "Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: \"Long live our teacher, our father, our leader Comrade Stalin!\"",
@@ -2224,16 +2202,16 @@
           "caption": "1946 Soviet state propaganda poster hailing Stalin as \"our teacher, our father, our leader\" — part of the ideological cult that underpinned one-party rule across the Eastern Bloc (Public Domain)."
         },
         {
-          "id": "aqa_cold_war_l2_source_d",
-          "letter": "D",
+          "id": "aqa_cold_war_l2_source_c",
+          "letter": "C",
           "title": "US Embassy Telegram Reporting the Prague Coup (26 February 1948)",
           "type": "text",
           "provenance": "Adapted from a confidential US State Department cable from Prague to Washington, February 1948.",
           "citation": "Adapted from a confidential US State Department cable from Prague to Washington, February 1948.",
           "question_badge": "Provenance & Evidence",
           "question_type": "Provenance & Evidence",
-          "question": "What does Source D tell a historian about how Czechoslovakia became communist in 1948?",
-          "model_answer": "Source D shows that armed Czech communist militias seized ministries and media from inside without needing a direct Soviet invasion, though fear of nearby Red Army forces crushed democratic resistance.",
+          "question": "What does Source C tell a historian about how Czechoslovakia became communist in 1948?",
+          "model_answer": "Source C shows that armed Czech communist militias seized ministries and media from inside without needing a direct Soviet invasion, though fear of nearby Red Army forces crushed democratic resistance.",
           "context": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later.",
           "source_context": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later.",
           "teacher_notes": {
@@ -2243,8 +2221,30 @@
           "quote": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
           "text": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
           "content": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sC.mp3",
           "studio_voice_label": "US Embassy Telegram Reporting th…"
+        },
+        {
+          "id": "aqa_cold_war_l2_source_d",
+          "letter": "D",
+          "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+          "type": "image",
+          "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+          "citation": "Bundesarchiv, Bild 183-N0415-363 / Otto Donath (July 1949, CC BY-SA 3.0 DE).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Looking closely at the wooden signpost and the villagers standing on opposite banks of the Mödlareuth stream, how did political division reshape ordinary daily life by July 1949?",
+          "model_answer": "The stark bilingual board reading \"BORDER US ZONE / GRENZE AMERIKANISCHE ZONE\" turns a tiny village stream into an armed international frontier policed by a uniformed guard. Standing metres apart yet separated by opposing occupation zones, the barefoot children and their neighbour on the far bank illustrate how superpower rivalry sliced straight through close-knit local communities.",
+          "context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
+          "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
+          "teacher_notes": {
+            "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village. **Class Discussion:** What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?",
+            "class_discussion": "What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?"
+          },
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "src": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "image_alt": "July 1949 photograph of Mödlareuth showing a wooden sign reading BORDER US ZONE beside a small stream separating barefoot children and a border guard from a neighbour on the opposite bank",
+          "caption": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
         },
         {
           "id": "aqa_cold_war_l2_source_e",
@@ -3100,7 +3100,7 @@
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did Stalin seal Eastern Europe behind an Iron Curtain—and why did Tito break free?",
         "source_context": {
           "Source A": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village. **Class Discussion:** What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?",
-          "Source B": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. Class Discussion: Why is Source B useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
+          "Source B": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. Class Discussion: Why is Source A useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
           "Source C": "State posters glorified Stalin as an infallible father figure at home just as Moscow imposed one-party \"single-list\" rule across Eastern Europe between 1946 and 1948. Class Discussion: Why did state propaganda presenting Stalin as an all-wise \"teacher and father\" leave no room for multi-party Yalta elections?",
           "Source D": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later. Class Discussion: Why might a confidential US embassy telegram be especially reliable on the mechanics of the Prague takeover?",
           "Source E": "Tito’s defiance proved that not all communist states were Soviet puppets, encouraging the USA to quietly send economic aid to Yugoslavia after 1948. Class Discussion: Why was Tito able to defy Stalin in 1948 when Czechoslovakia’s democrats could not?"
@@ -3404,8 +3404,8 @@
           "level_4": "Launched in June 1947 by Secretary of State George Marshall, the Marshall Plan invested over $13 billion in Western European food, machinery, and fuel to end post-war poverty—which Truman saw as communism’s main breeding ground—and secure US trading partners.",
           "prose_hash": "e5d579e410",
           "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
-          "image_alt": "1948 photograph of reconstruction work and supplies funded by the Marshall Plan in West Germany",
-          "caption": "Marshall Plan economic recovery supplies arriving in western Germany in 1948—turning Western poverty into prosperity (US Federal Work / Public Domain).",
+          "image_alt": "August 1953 Bundesarchiv photograph of a wooden Marshall Plan billboard reading Hier hilft der Marshallplan beside a coal heap, woman and child, and Ruhr factory chimneys",
+          "caption": "Roadside Marshall Plan billboard in Recklinghausen, western Germany (August 1953) highlighting US recovery aid in front of Ruhr factory chimneys (Bundesarchiv, Bild 183-20671-0013 / CC BY-SA 3.0 DE).",
           "image_align": "right"
         },
         {
@@ -3698,29 +3698,6 @@
         {
           "id": "aqa_cold_war_l3_source_d",
           "letter": "D",
-          "title": "Andrei Zhdanov’s \"Two Camps\" Speech Launching Cominform (September 1947)",
-          "type": "text",
-          "provenance": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland, September 1947.",
-          "citation": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland, September 1947.",
-          "question_badge": "Soviet Counter-View",
-          "question_type": "Soviet Counter-View",
-          "question": "How does Source D mirror—and invert—President Truman’s language in Source B?",
-          "model_answer": "Like Truman, Zhdanov divides the globe into two incompatible camps, yet flips the labels by branding America \"imperialist\" while claiming the USSR leads the \"democratic\" peace camp.",
-          "context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947.",
-          "source_context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947.",
-          "teacher_notes": {
-            "source_context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947. **Class Discussion:** Why did Zhdanov call US Marshall Aid \"economic enslavement\" while banning Eastern satellites from touching it?",
-            "class_discussion": "Why did Zhdanov call US Marshall Aid \"economic enslavement\" while banning Eastern satellites from touching it?"
-          },
-          "quote": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
-          "text": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
-          "content": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sD.mp3",
-          "studio_voice_label": "Andrei Zhdanov’s \"Two Camps\" Spe…"
-        },
-        {
-          "id": "aqa_cold_war_l3_source_e",
-          "letter": "E",
           "title": "Founding Communiqué of Comecon (January 1949)",
           "type": "text",
           "provenance": "Adapted from the official founding announcement published in Moscow upon the launch of Comecon, 25 January 1949.",
@@ -3738,8 +3715,31 @@
           "quote": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
           "text": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
           "content": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sD.mp3",
           "studio_voice_label": "Founding Communiqué of Comecon (…"
+        },
+        {
+          "id": "aqa_cold_war_l3_source_e",
+          "letter": "E",
+          "title": "Andrei Zhdanov’s \"Two Camps\" Speech Launching Cominform (September 1947)",
+          "type": "text",
+          "provenance": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland, September 1947.",
+          "citation": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland, September 1947.",
+          "question_badge": "Soviet Counter-View",
+          "question_type": "Soviet Counter-View",
+          "question": "How does Source E mirror—and invert—President Truman’s language in Source B?",
+          "model_answer": "Like Truman, Zhdanov divides the globe into two incompatible camps, yet flips the labels by branding America \"imperialist\" while claiming the USSR leads the \"democratic\" peace camp.",
+          "context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947.",
+          "source_context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947.",
+          "teacher_notes": {
+            "source_context": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947. **Class Discussion:** Why did Zhdanov call US Marshall Aid \"economic enslavement\" while banning Eastern satellites from touching it?",
+            "class_discussion": "Why did Zhdanov call US Marshall Aid \"economic enslavement\" while banning Eastern satellites from touching it?"
+          },
+          "quote": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
+          "text": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
+          "content": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sE.mp3",
+          "studio_voice_label": "Andrei Zhdanov’s \"Two Camps\" Spe…"
         }
       ],
       "vocab": [
@@ -4916,8 +4916,8 @@
           "level_4": "Shocked by the Berlin Blockade and 1948 Prague coup, twelve Western states signed the North Atlantic Treaty in April 1949, creating NATO’s peacetime military alliance pledging that an attack on one member meant an attack on all.",
           "prose_hash": "bdbdee1904",
           "image": "/images/aqa_cold_war/l04_b5_truman_signing_nato_1949.jpg",
-          "image_alt": "President Harry S. Truman signing the North Atlantic Treaty ratifying the formation of NATO in Washington, 1949",
-          "caption": "President Harry S. Truman signing the North Atlantic Treaty ratification in Washington in 1949, locking America into Western Europe’s military defence (Public Domain).",
+          "image_alt": "President Harry S. Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats",
+          "caption": "President Harry S. Truman signing the North Atlantic Treaty proclamation in the Oval Office on 24 August 1949, locking America into Western Europe’s military defence (NARA / Public Domain).",
           "image_align": "right"
         }
       ],
@@ -5101,6 +5101,28 @@
         {
           "id": "aqa_cold_war_l4_source_b",
           "letter": "B",
+          "title": "President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949)",
+          "type": "image",
+          "provenance": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation putting the North Atlantic Treaty into effect, Oval Office, Washington, D.C., 24 August 1949.",
+          "citation": "Harry S. Truman Library & NARA archival photograph by Abbie Rowe, Oval Office, Washington, D.C., 24 August 1949.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Why was President Truman’s formal Oval Office proclamation bringing the North Atlantic Treaty into effect in August 1949 a decisive break with past American foreign policy?",
+          "model_answer": "Signing the proclamation bringing NATO into force at the Oval Office desk alongside Secretary of State Dean Acheson, US defence chief Louis Johnson, and Allied diplomats sealed America’s entry into a permanent peacetime European military alliance. Shocked by the 1948 Prague coup and the Berlin Blockade, Washington abandoned its historic isolationism and committed US military power to Western Europe’s defence.",
+          "context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign.",
+          "source_context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign.",
+          "teacher_notes": {
+            "source_context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign. **Class Discussion:** Why did Stalin later claim NATO proved the West—not the USSR—was preparing aggressive war?",
+            "class_discussion": "Why did Stalin later claim NATO proved the West—not the USSR—was preparing aggressive war?"
+          },
+          "image": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
+          "src": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
+          "image_alt": "President Harry S. Truman seated at his White House Oval Office desk signing the North Atlantic Treaty proclamation on 24 August 1949 while Secretary of State Dean Acheson, US defence chief Louis Johnson, and Allied diplomats stand behind him",
+          "caption": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain)."
+        },
+        {
+          "id": "aqa_cold_war_l4_source_c",
+          "letter": "C",
           "title": "Lieutenant Gail Halvorsen, \"The Candy Bomber\" (1948)",
           "type": "image",
           "provenance": "Official US Air Force publicity photograph taken during Operation Little Vittles, 1948.",
@@ -5121,8 +5143,8 @@
           "caption": "Lieutenant Gail Halvorsen tying miniature handkerchief parachutes to sweets for West Berlin children during the 1948–49 Airlift (USAF / Public Domain)."
         },
         {
-          "id": "aqa_cold_war_l4_source_c",
-          "letter": "C",
+          "id": "aqa_cold_war_l4_source_d",
+          "letter": "D",
           "title": "Mayor Ernst Reuter’s Speech to 300,000 West Berliners (9 September 1948)",
           "type": "text",
           "provenance": "Adapted from West Berlin Mayor Ernst Reuter’s speech outside the ruined Reichstag before 300,000 Berliners, 9 September 1948.",
@@ -5140,30 +5162,8 @@
           "quote": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
           "text": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
           "content": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sD.mp3",
           "studio_voice_label": "Mayor Ernst Reuter’s Speech to 3…"
-        },
-        {
-          "id": "aqa_cold_war_l4_source_d",
-          "letter": "D",
-          "title": "President Truman Signing US Ratification of the North Atlantic Treaty (25 July 1949)",
-          "type": "image",
-          "provenance": "Official White House photograph of President Harry S. Truman signing the US instrument of ratification for NATO in the Oval Office, Washington, D.C., 25 July 1949.",
-          "citation": "Official US Department of State photograph taken in the Departmental Auditorium, Washington, D.C., 4 April 1949.",
-          "question_badge": "Historical Significance",
-          "question_type": "Historical Significance",
-          "question": "Why was President Truman’s formal White House ratification of the North Atlantic Treaty in July 1949 a decisive break with past American foreign policy?",
-          "model_answer": "Signing the ratification document at the Oval Office desk alongside Secretary of State Dean Acheson and senior senators sealed America’s Senate-backed entry into a permanent peacetime European military alliance. Shocked by the 1948 Prague coup and the Berlin Blockade, Washington abandoned its historic isolationism and committed US military power to Western Europe’s defence.",
-          "context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign.",
-          "source_context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign.",
-          "teacher_notes": {
-            "source_context": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign. **Class Discussion:** Why did Stalin later claim NATO proved the West—not the USSR—was preparing aggressive war?",
-            "class_discussion": "Why did Stalin later claim NATO proved the West—not the USSR—was preparing aggressive war?"
-          },
-          "image": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
-          "src": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
-          "image_alt": "President Harry S. Truman seated at his White House Oval Office desk signing the US ratification of the North Atlantic Treaty on 25 July 1949 while eleven American officials and senators stand behind him",
-          "caption": "President Truman seated at his White House desk signing the US ratification of the North Atlantic Treaty on 25 July 1949, flanked by Secretary of State Dean Acheson and congressional leaders (Public Domain)."
         },
         {
           "id": "aqa_cold_war_l4_source_e",
@@ -5678,11 +5678,11 @@
               },
               {
                 "label": "Source D",
-                "title": "Signing Ceremony of the North Atlantic Treaty (4 April 1949)",
-                "provenance": "Official US Department of State photograph taken in the Departmental Auditorium, Washington, D.C., 4 April 1949.",
+                "title": "President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949)",
+                "provenance": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation putting the North Atlantic Treaty into effect, Oval Office, Washington, D.C., 24 August 1949.",
                 "type": "image",
                 "image": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
-                "caption": "Foreign ministers signing the North Atlantic Treaty in Washington on 4 April 1949, watched by President Truman (NARA / Public Domain).",
+                "caption": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain).",
                 "quote": null
               }
             ],
@@ -5691,7 +5691,7 @@
               "NEVER criticise a source anachronistically for events after its date, and never dismiss political cartoons as \"just biased\"!",
               "Finish with a complex comparative verdict showing how both sources work together (~300–355 words)."
             ],
-            "model": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the lasting diplomatic outcome in Washington on 4 April 1949, even before Stalin lifted the blockade in May. Recording President Truman seated signing the North Atlantic Treaty flanked by Western diplomats, this official State Department photograph proves how the Berlin crisis drove twelve nations into Article 5 collective defence, ending US peacetime isolationism—though it omits the subsequent founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>",
+            "model": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the August 1949 White House ceremony bringing NATO into effect, months after April’s treaty signing. Recording President Truman seated in the Oval Office signing the NATO proclamation beside Secretary Dean Acheson and Allied diplomats, this official White House photograph proves the Berlin crisis drove twelve nations into Article 5 defence, ending US isolationism—though it omits the founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>",
             "scaffolding": {
               "acronym": "Content + Knowledge + Provenance (Both Sources) + Comparative Verdict • 15 mins",
               "button_label": "Starters & Connectives",
@@ -5723,14 +5723,14 @@
                 "title": "4/12 Basic Utility",
                 "score": "4 / 12 Marks",
                 "level": "Level 1–2 (Simple Description / Assertive Bias)",
-                "text": "<p>Source B is useful because it shows an American pilot, Gail Halvorsen, tying sweets to little parachutes for children in West Berlin during the 1948 Airlift. This shows America was trying to look friendly and help people, though it is an official Air Force photo so it only shows good things.</p><p>Source D is useful because it shows President Truman signing the North Atlantic Treaty in Washington in April 1949 with foreign officials behind him, proving NATO was created against the Soviet Union.</p>",
+                "text": "<p>Source B is useful because it shows an American pilot, Gail Halvorsen, tying sweets to little parachutes for children in West Berlin during the 1948 Airlift. This shows America was trying to look friendly and help people, though it is an official Air Force photo so it only shows good things.</p><p>Source D is useful because it shows President Truman signing the NATO proclamation in the White House in August 1949 with officials behind him, proving NATO was created against the Soviet Union.</p>",
                 "verdict": "Level 1–2 (4/12) — Describes surface content with generic comments on bias rather than structured provenance + knowledge."
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "score": "8 / 12 Marks",
                 "level": "Level 3 (Developed Evaluation of Both)",
-                "text": "<p>Source B is useful because this 1948 US Air Force publicity photo of Lieutenant Gail Halvorsen (\"The Candy Bomber\") shows how the Allied Berlin Airlift won the support of West Berliners after Stalin blockaded road, rail, and canal links in June 1948. However, because its purpose was positive publicity, it hides the severe winter cold, four-hour electricity rations, and nuclear tension when B-29 bombers moved to Britain.</p><p>Source D is useful because the April 1949 State Department photo captures President Truman signing the North Atlantic Treaty alongside Western officials, proving the Berlin crisis pushed America into a permanent military alliance through Article 5. Yet an official ceremony omits Moscow’s fears and the later division of Germany. Together, they show both public goodwill and NATO’s creation.</p>",
+                "text": "<p>Source B is useful because this 1948 US Air Force publicity photo of Lieutenant Gail Halvorsen (\"The Candy Bomber\") shows how the Allied Berlin Airlift won the support of West Berliners after Stalin blockaded road, rail, and canal links in June 1948. However, because its purpose was positive publicity, it hides the severe winter cold, four-hour electricity rations, and nuclear tension when B-29 bombers moved to Britain.</p><p>Source D is useful because the August 1949 White House photo captures President Truman signing the NATO proclamation alongside Dean Acheson and Allied diplomats, proving the Berlin crisis pushed America into a permanent military alliance through Article 5. Yet an official ceremony omits Moscow’s fears and Germany’s division. Together, they show both goodwill and NATO’s creation.</p>",
                 "verdict": "Level 3 (8/12) — Evaluates both sources using context and provenance, needing tighter synthesis across both."
               },
               "tier_12m": {
@@ -5738,11 +5738,11 @@
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (AQA 12/12 Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the lasting diplomatic outcome in Washington on 4 April 1949, even before Stalin lifted the blockade in May. Recording President Truman seated signing the North Atlantic Treaty flanked by Western diplomats, this official State Department photograph proves how the Berlin crisis drove twelve nations into Article 5 collective defence, ending US peacetime isolationism—though it omits the subsequent founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>",
+                "text": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the August 1949 White House ceremony bringing NATO into effect, months after April’s treaty signing. Recording President Truman seated in the Oval Office signing the NATO proclamation beside Secretary Dean Acheson and Allied diplomats, this official White House photograph proves the Berlin crisis drove twelve nations into Article 5 defence, ending US isolationism—though it omits the founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>",
                 "verdict": "Level 4 (12/12) — Content, specific provenance, and contextual knowledge across both sources plus pair evaluation (160–200w)."
               }
             },
-            "model_answer": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the lasting diplomatic outcome in Washington on 4 April 1949, even before Stalin lifted the blockade in May. Recording President Truman seated signing the North Atlantic Treaty flanked by Western diplomats, this official State Department photograph proves how the Berlin crisis drove twelve nations into Article 5 collective defence, ending US peacetime isolationism—though it omits the subsequent founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>"
+            "model_answer": "<p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p><p>Source D complements Source B by capturing the August 1949 White House ceremony bringing NATO into effect, months after April’s treaty signing. Recording President Truman seated in the Oval Office signing the NATO proclamation beside Secretary Dean Acheson and Allied diplomats, this official White House photograph proves the Berlin crisis drove twelve nations into Article 5 defence, ending US isolationism—though it omits the founding of the FRG and GDR.</p><p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>"
           },
           {
             "id": "aqa_cold_war_l4_q3",
@@ -7890,29 +7890,6 @@
         {
           "id": "aqa_cold_war_l6_source_a",
           "letter": "A",
-          "title": "Ho Chi Minh’s Vietnamese Declaration of Independence (2 September 1945)",
-          "type": "text",
-          "provenance": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
-          "citation": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
-          "question_badge": "Audience & Purpose",
-          "question_type": "Audience & Purpose",
-          "question": "Why did communist leader Ho Chi Minh quote the US Declaration of Independence in Source A?",
-          "model_answer": "Ho Chi Minh echoed America’s own founding anti-colonial ideals to persuade Washington in 1945 to support Vietnamese freedom against returning French colonial rule rather than treating him purely as a Soviet agent.",
-          "context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
-          "source_context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
-          "teacher_notes": {
-            "source_context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead. **Class Discussion:** How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?",
-            "class_discussion": "How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?"
-          },
-          "quote": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
-          "text": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
-          "content": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sA.mp3",
-          "studio_voice_label": "Ho Chi Minh’s Vietnamese Declara…"
-        },
-        {
-          "id": "aqa_cold_war_l6_source_b",
-          "letter": "B",
           "title": "President Eisenhower Explains the \"Domino Theory\" (7 April 1954)",
           "type": "text",
           "provenance": "Adapted from President Dwight D. Eisenhower’s press conference remarks in Washington as Dien Bien Phu faced siege, 7 April 1954.",
@@ -7930,20 +7907,20 @@
           "quote": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
           "text": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
           "content": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sA.mp3",
           "studio_voice_label": "President Eisenhower Explains th…"
         },
         {
-          "id": "aqa_cold_war_l6_source_c",
-          "letter": "C",
+          "id": "aqa_cold_war_l6_source_b",
+          "letter": "B",
           "title": "Final Declaration of the Geneva Conference on Indochina (21 July 1954)",
           "type": "text",
           "provenance": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
           "citation": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
           "question_badge": "Treaty vs Reality",
           "question_type": "Treaty vs Reality",
-          "question": "Why did the terms written in Source C fail to bring lasting peace to Vietnam?",
-          "model_answer": "Although Source C states the 17th Parallel was temporary until July 1956 elections, South Vietnamese ruler Diem—backed by Washington—refused to hold the vote out of fear Ho Chi Minh would win, turning a temporary truce into civil war.",
+          "question": "Why did the terms written in Source B fail to bring lasting peace to Vietnam?",
+          "model_answer": "Although Source B states the 17th Parallel was temporary until July 1956 elections, South Vietnamese ruler Diem—backed by Washington—refused to hold the vote out of fear Ho Chi Minh would win, turning a temporary truce into civil war.",
           "context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
           "source_context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
           "teacher_notes": {
@@ -7953,13 +7930,13 @@
           "quote": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
           "text": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
           "content": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sB.mp3",
           "studio_voice_label": "Final Declaration of the Geneva…"
         },
         {
-          "id": "aqa_cold_war_l6_source_d",
-          "letter": "D",
-          "title": "US Army Combat Engineer Entering a Vietcong Tunnel Complex",
+          "id": "aqa_cold_war_l6_source_c",
+          "letter": "C",
+          "title": "US Army Combat Engineers at a Vietcong Tunnel Shaft",
           "type": "image",
           "provenance": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
           "citation": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
@@ -7970,13 +7947,36 @@
           "context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
           "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
           "teacher_notes": {
-            "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. **Class Discussion:** Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source D?",
-            "class_discussion": "Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source D?"
+            "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. **Class Discussion:** Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?",
+            "class_discussion": "Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?"
           },
           "image": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
           "src": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
-          "image_alt": "US soldier crouching to enter a narrow hidden earthen Vietcong tunnel entrance in South Vietnam",
-          "caption": "A US combat engineer descending into a hidden Vietcong tunnel network in South Vietnam (US Army / Public Domain)."
+          "image_alt": "Black-and-white photograph of three US soldiers at a narrow dirt Vietcong tunnel shaft in South Vietnam as one soldier emerges gripping a canvas pack of demolition charges while a shirtless teammate hoists it and another crouches beside a second pack",
+          "caption": "US combat engineers hauling canvas demolition packs and firing wire from a narrow Vietcong tunnel shaft in South Vietnam (US Army / NARA, Public Domain)."
+        },
+        {
+          "id": "aqa_cold_war_l6_source_d",
+          "letter": "D",
+          "title": "Ho Chi Minh’s Vietnamese Declaration of Independence (2 September 1945)",
+          "type": "text",
+          "provenance": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
+          "citation": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
+          "question_badge": "Audience & Purpose",
+          "question_type": "Audience & Purpose",
+          "question": "Why did communist leader Ho Chi Minh quote the US Declaration of Independence in Source D?",
+          "model_answer": "Ho Chi Minh echoed America’s own founding anti-colonial ideals to persuade Washington in 1945 to support Vietnamese freedom against returning French colonial rule rather than treating him purely as a Soviet agent.",
+          "context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
+          "source_context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
+          "teacher_notes": {
+            "source_context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead. **Class Discussion:** How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?",
+            "class_discussion": "How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?"
+          },
+          "quote": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
+          "text": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
+          "content": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sD.mp3",
+          "studio_voice_label": "Ho Chi Minh’s Vietnamese Declara…"
         },
         {
           "id": "aqa_cold_war_l6_source_e",
@@ -8730,7 +8730,7 @@
           "Source A": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead. Class Discussion: How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?",
           "Source B": "Eisenhower refused direct US airstrikes to save Dien Bien Phu without British support, yet his Domino Theory locked America into defending South Vietnam afterwards. Class Discussion: Why did the Domino Theory persuade Americans after 1949 China and 1950 Korea even though Vietnam had little strategic industry?",
           "Source C": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. Class Discussion: Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
-          "Source D": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. Class Discussion: Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source D?",
+          "Source D": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. Class Discussion: Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?",
           "Source E": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment. Class Discussion: How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?"
         }
       },
@@ -12008,24 +12008,25 @@
         {
           "id": "aqa_cold_war_l9_source_a",
           "letter": "A",
-          "title": "East German Border Militia Sealing the Brandenburg Gate (August 1961)",
-          "type": "image",
-          "provenance": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate, August 1961.",
-          "citation": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate, August 1961.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did East German state photographers line uniformed factory militia across the Brandenburg Gate in front of armoured vehicles in August 1961?",
-          "model_answer": "Photographing disciplined ranks of armed Kampfgruppen factory workers backing armoured trucks presented the border closure as a popular defensive stand by loyal East German citizens. At the same time, deploying heavy armed guards at Berlin’s historic centre sent a blunt warning to both would-be escapees and Western commanders not to challenge the partition.",
-          "context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans.",
-          "source_context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans.",
+          "title": "East German Government Decree Establishing the Berlin Border (13 August 1961)",
+          "type": "text",
+          "provenance": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
+          "citation": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why did Walter Ulbricht’s government blame \"hostile espionage\" and \"Western warmongers\" in its 13 August 1961 decree, and how can historians use an unreliable excuse like this alongside refugee figures?",
+          "model_answer": "Branding West Berlin as a nest of Western spies let East Germany’s rulers disguise a humiliating containment wall as routine border defence for a \"sovereign state\". Even though the spy claim is biased state propaganda, historians cross-check it with flight records showing 2.7 million East Germans had already escaped west—proving the Wall was actually built to halt a catastrophic brain drain.",
+          "context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962.",
+          "source_context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962.",
           "teacher_notes": {
-            "source_context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans. **Class Discussion:** Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?",
-            "class_discussion": "Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?"
+            "source_context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962. **Class Discussion:** How can an exaggerated propaganda decree like Source A still be valuable evidence for a historian?",
+            "class_discussion": "How can an exaggerated propaganda decree like Source A still be valuable evidence for a historian?"
           },
-          "image": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
-          "src": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
-          "image_alt": "Armed East German Kampfgruppen factory militia lined up side by side in front of the Brandenburg Gate in August 1961",
-          "caption": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE)."
+          "quote": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
+          "text": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
+          "content": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sA.mp3",
+          "studio_voice_label": "East German Government Decree Es…"
         },
         {
           "id": "aqa_cold_war_l9_source_b",
@@ -12053,14 +12054,36 @@
         {
           "id": "aqa_cold_war_l9_source_c",
           "letter": "C",
+          "title": "East German Border Militia Sealing the Brandenburg Gate (August 1961)",
+          "type": "image",
+          "provenance": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate, August 1961.",
+          "citation": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate, August 1961.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did East German state photographers line uniformed factory militia across the Brandenburg Gate in front of armoured vehicles in August 1961?",
+          "model_answer": "Photographing disciplined ranks of armed Kampfgruppen factory workers backing armoured trucks presented the border closure as a popular defensive stand by loyal East German citizens. At the same time, deploying heavy armed guards at Berlin’s historic centre sent a blunt warning to both would-be escapees and Western commanders not to challenge the partition.",
+          "context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans.",
+          "source_context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans.",
+          "teacher_notes": {
+            "source_context": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans. **Class Discussion:** Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?",
+            "class_discussion": "Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?"
+          },
+          "image": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
+          "src": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
+          "image_alt": "Armed East German Kampfgruppen factory militia lined up side by side in front of the Brandenburg Gate in August 1961",
+          "caption": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE)."
+        },
+        {
+          "id": "aqa_cold_war_l9_source_d",
+          "letter": "D",
           "title": "President Kennedy’s Televised Address on the Berlin Crisis (25 July 1961)",
           "type": "text",
           "provenance": "Adapted from President John F. Kennedy’s national radio and television broadcast to Americans on Berlin, 25 July 1961.",
           "citation": "Adapted from President John F. Kennedy’s national radio and television broadcast to Americans on Berlin, 25 July 1961.",
           "question_badge": "Firmness vs Caution",
           "question_type": "Firmness vs Caution",
-          "question": "How does Source C help explain both Kennedy’s toughness and why he did not attack East Berlin on 13 August 1961?",
-          "model_answer": "Source C commits America firmly to defending Western access to West Berlin itself, yet says nothing about intervening inside Soviet-held East Berlin—explaining why Kennedy left the Wall standing while standing guard at Checkpoint Charlie.",
+          "question": "How does Source D help explain both Kennedy’s toughness and why he did not attack East Berlin on 13 August 1961?",
+          "model_answer": "Source D commits America firmly to defending Western access to West Berlin itself, yet says nothing about intervening inside Soviet-held East Berlin—explaining why Kennedy left the Wall standing while standing guard at Checkpoint Charlie.",
           "context": "Notice how Kennedy spoke three weeks before the Wall went up, carefully drawing America’s red line around West Berlin only.",
           "source_context": "Notice how Kennedy spoke three weeks before the Wall went up, carefully drawing America’s red line around West Berlin only.",
           "teacher_notes": {
@@ -12070,31 +12093,8 @@
           "quote": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
           "text": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
           "content": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sC.mp3",
-          "studio_voice_label": "President Kennedy’s Televised Ad…"
-        },
-        {
-          "id": "aqa_cold_war_l9_source_d",
-          "letter": "D",
-          "title": "East German Government Decree Establishing the Berlin Border (13 August 1961)",
-          "type": "text",
-          "provenance": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
-          "citation": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why did Walter Ulbricht’s government blame \"hostile espionage\" and \"Western warmongers\" in its 13 August 1961 decree, and how can historians use an unreliable excuse like this alongside refugee figures?",
-          "model_answer": "Branding West Berlin as a nest of Western spies let East Germany’s rulers disguise a humiliating containment wall as routine border defence for a \"sovereign state\". Even though the spy claim is biased state propaganda, historians cross-check it with flight records showing 2.7 million East Germans had already escaped west—proving the Wall was actually built to halt a catastrophic brain drain.",
-          "context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962.",
-          "source_context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962.",
-          "teacher_notes": {
-            "source_context": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962. **Class Discussion:** How can an exaggerated propaganda decree like Source D still be valuable evidence for a historian?",
-            "class_discussion": "How can an exaggerated propaganda decree like Source D still be valuable evidence for a historian?"
-          },
-          "quote": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
-          "text": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
-          "content": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sD.mp3",
-          "studio_voice_label": "East German Government Decree Es…"
+          "studio_voice_label": "President Kennedy’s Televised Ad…"
         },
         {
           "id": "aqa_cold_war_l9_source_e",
@@ -12930,7 +12930,7 @@
           "Source A": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans. Class Discussion: Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?",
           "Source B": "Instead of backing down, Kennedy increased the US defence budget by $3.2 billion and prepared reserves for a Berlin crisis. Class Discussion: Did Khrushchev’s hard ultimatum in June 1961 succeed or backfire by forcing even more East Germans to flee immediately?",
           "Source C": "Notice how Kennedy spoke three weeks before the Wall went up, carefully drawing America’s red line around West Berlin only. Class Discussion: Why did drawing a strict boundary around West Berlin in July 1961 signal to Khrushchev that closing East Berlin would not spark war?",
-          "Source D": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962. Class Discussion: How can an exaggerated propaganda decree like Source D still be valuable evidence for a historian?",
+          "Source D": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962. Class Discussion: How can an exaggerated propaganda decree like Source A still be valuable evidence for a historian?",
           "Source E": "Notice Kennedy’s speech came eight months after the Cuban Missile Crisis had pushed both superpowers toward calmer nuclear talks. Class Discussion: Who gained more overall from the Berlin Wall between 1961 and 1963: Khrushchev’s East Germany or Kennedy’s Western alliance?"
         }
       },
@@ -14879,6 +14879,29 @@
         {
           "id": "aqa_cold_war_l11_source_d",
           "letter": "D",
+          "title": "Leonid Brezhnev Explains the \"Brezhnev Doctrine\" in Warsaw (12 November 1968)",
+          "type": "text",
+          "provenance": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’ Party, 12 November 1968.",
+          "citation": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’ Party, 12 November 1968.",
+          "question_badge": "Soviet Ideology",
+          "question_type": "Soviet Ideology",
+          "question": "What warning does Source D send to every Eastern European government after November 1968?",
+          "model_answer": "Brezhnev warns that no satellite country holds true national independence if it weakens Communist Party monopoly; every Eastern European ruler must preserve Soviet-style socialism or face lawful Warsaw Pact military intervention.",
+          "context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades.",
+          "source_context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades.",
+          "teacher_notes": {
+            "source_context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades. **Class Discussion:** How did the Brezhnev Doctrine in Source D differ from Yugoslavia’s independent path under Tito since 1948?",
+            "class_discussion": "How did the Brezhnev Doctrine in Source D differ from Yugoslavia’s independent path under Tito since 1948?"
+          },
+          "quote": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
+          "text": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
+          "content": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sD.mp3",
+          "studio_voice_label": "Leonid Brezhnev Explains the \"Br…"
+        },
+        {
+          "id": "aqa_cold_war_l11_source_e",
+          "letter": "E",
           "title": "Romanian Leader Nicolae Ceaușescu Condemning the Invasion in Bucharest (21 August 1968)",
           "type": "image",
           "provenance": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968.",
@@ -14890,36 +14913,13 @@
           "context": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow.",
           "source_context": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow.",
           "teacher_notes": {
-            "source_context": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow. **Class Discussion:** Why might it surprise students to see a communist dictator in Source D denouncing Soviet tanks?",
-            "class_discussion": "Why might it surprise students to see a communist dictator in Source D denouncing Soviet tanks?"
+            "source_context": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow. **Class Discussion:** Why might it surprise students to see a communist dictator in Source E denouncing Soviet tanks?",
+            "class_discussion": "Why might it surprise students to see a communist dictator in Source E denouncing Soviet tanks?"
           },
           "image": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
           "src": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
           "image_alt": "Romanian Communist leader Nicolae Ceausescu speaking from a Bucharest balcony before tens of thousands condemning the Warsaw Pact invasion of Czechoslovakia, 21 August 1968",
           "caption": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain)."
-        },
-        {
-          "id": "aqa_cold_war_l11_source_e",
-          "letter": "E",
-          "title": "Leonid Brezhnev Explains the \"Brezhnev Doctrine\" in Warsaw (12 November 1968)",
-          "type": "text",
-          "provenance": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’ Party, 12 November 1968.",
-          "citation": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’ Party, 12 November 1968.",
-          "question_badge": "Soviet Ideology",
-          "question_type": "Soviet Ideology",
-          "question": "What warning does Source E send to every Eastern European government after November 1968?",
-          "model_answer": "Brezhnev warns that no satellite country holds true national independence if it weakens Communist Party monopoly; every Eastern European ruler must preserve Soviet-style socialism or face lawful Warsaw Pact military intervention.",
-          "context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades.",
-          "source_context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades.",
-          "teacher_notes": {
-            "source_context": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades. **Class Discussion:** How did the Brezhnev Doctrine in Source E differ from Yugoslavia’s independent path under Tito since 1948?",
-            "class_discussion": "How did the Brezhnev Doctrine in Source E differ from Yugoslavia’s independent path under Tito since 1948?"
-          },
-          "quote": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
-          "text": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
-          "content": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sE.mp3",
-          "studio_voice_label": "Leonid Brezhnev Explains the \"Br…"
         }
       ],
       "vocab": [
@@ -15733,8 +15733,8 @@
           "Source A": "Notice that unlike Hungary in 1956, Dubček never questioned Warsaw Pact membership, proving Moscow invaded over political reform itself. Class Discussion: Why did Dubček’s pledge of Warsaw Pact loyalty in Source A still fail to stop Soviet tanks?",
           "Source B": "Soviet hardliners used the Two Thousand Words manifesto as proof of \"counter-revolution\" during summer negotiations with Dubček. Class Discussion: Did bold manifestos like Source B protect the Prague Spring or hand Kremlin generals their excuse to invade?",
           "Source C": "Over 100 Czechoslovaks were killed during August 1968 protests before Gustáv Husák’s regime imposed strict \"normalisation\". Class Discussion: Why did non-violent resistance and moral courage in images like Source C embarrass Moscow worldwide even though Soviet tanks won militarily?",
-          "Source D": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow. Class Discussion: Why might it surprise students to see a communist dictator in Source D denouncing Soviet tanks?",
-          "Source E": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades. Class Discussion: How did the Brezhnev Doctrine in Source E differ from Yugoslavia’s independent path under Tito since 1948?"
+          "Source D": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow. Class Discussion: Why might it surprise students to see a communist dictator in Source E denouncing Soviet tanks?",
+          "Source E": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades. Class Discussion: How did the Brezhnev Doctrine in Source D differ from Yugoslavia’s independent path under Tito since 1948?"
         }
       },
       "visual_story_sheet": {
@@ -16233,6 +16233,29 @@
         {
           "id": "aqa_cold_war_l12_source_a",
           "letter": "A",
+          "title": "Poet Natalya Gorbanevskaya’s Account of the Red Square Protest (25 August 1968)",
+          "type": "text",
+          "provenance": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25 August 1968.",
+          "citation": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25 August 1968.",
+          "question_badge": "Soviet Human Rights",
+          "question_type": "Soviet Human Rights",
+          "question": "Look at the slogans on the Red Square banners and the KGB’s immediate reaction within three minutes: how did the Brezhnev regime treat peaceful dissent after the Prague Spring?",
+          "model_answer": "Raising banners reading \"For Your Freedom and Ours\" in Moscow’s most heavily guarded square proved small circles of Soviet citizens were willing to risk everything in solidarity with Czechoslovakia. The speed and brutality of the arrest—plain-clothes agents shouting antisemitic abuse before locking sane protesters into psychiatric wards—exposes how ruthlessly Brezhnev’s KGB crushed dissent.",
+          "context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
+          "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
+          "teacher_notes": {
+            "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses. **Class Discussion:** Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?",
+            "class_discussion": "Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?"
+          },
+          "quote": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
+          "text": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
+          "content": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sA.mp3",
+          "studio_voice_label": "Poet Natalya Gorbanevskaya’s Acc…"
+        },
+        {
+          "id": "aqa_cold_war_l12_source_b",
+          "letter": "B",
           "title": "Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate)",
           "type": "image",
           "provenance": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel Prize in Literature.",
@@ -16253,31 +16276,30 @@
           "caption": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain)."
         },
         {
-          "id": "aqa_cold_war_l12_source_b",
-          "letter": "B",
-          "title": "Poet Natalya Gorbanevskaya’s Account of the Red Square Protest (25 August 1968)",
-          "type": "text",
-          "provenance": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25 August 1968.",
-          "citation": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25 August 1968.",
-          "question_badge": "Soviet Human Rights",
-          "question_type": "Soviet Human Rights",
-          "question": "Look at the slogans on the Red Square banners and the KGB’s immediate reaction within three minutes: how did the Brezhnev regime treat peaceful dissent after the Prague Spring?",
-          "model_answer": "Raising banners reading \"For Your Freedom and Ours\" in Moscow’s most heavily guarded square proved small circles of Soviet citizens were willing to risk everything in solidarity with Czechoslovakia. The speed and brutality of the arrest—plain-clothes agents shouting antisemitic abuse before locking sane protesters into psychiatric wards—exposes how ruthlessly Brezhnev’s KGB crushed dissent.",
-          "context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
-          "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
-          "teacher_notes": {
-            "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses. **Class Discussion:** Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?",
-            "class_discussion": "Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?"
-          },
-          "quote": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
-          "text": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
-          "content": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sB.mp3",
-          "studio_voice_label": "Poet Natalya Gorbanevskaya’s Acc…"
-        },
-        {
           "id": "aqa_cold_war_l12_source_c",
           "letter": "C",
+          "title": "President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972)",
+          "type": "image",
+          "provenance": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
+          "citation": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
+          "question_badge": "Realist Diplomacy",
+          "question_type": "Realist Diplomacy",
+          "question": "What does Source C illustrate about how President Nixon approached the Soviet Union by 1972?",
+          "model_answer": "Source C reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow.",
+          "context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks.",
+          "source_context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks.",
+          "teacher_notes": {
+            "source_context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks. **Class Discussion:** What were the strengths and moral compromises of Nixon and Kissinger’s \"realist\" approach to Cold War diplomacy?",
+            "class_discussion": "What were the strengths and moral compromises of Nixon and Kissinger’s \"realist\" approach to Cold War diplomacy?"
+          },
+          "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+          "src": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+          "image_alt": "President Richard Nixon and National Security Adviser Henry Kissinger reviewing papers together at Camp David in 1972",
+          "caption": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain)."
+        },
+        {
+          "id": "aqa_cold_war_l12_source_d",
+          "letter": "D",
           "title": "Apollo 8 \"Earthrise\" Photograph From Lunar Orbit (24 December 1968)",
           "type": "image",
           "provenance": "Official NASA photograph taken by astronaut William Anders aboard Apollo 8 orbiting the Moon, 24 December 1968.",
@@ -16296,28 +16318,6 @@
           "src": "/images/aqa_cold_war/l12_s3_apollo_8_earthrise_1968.jpg",
           "image_alt": "Apollo 8 photograph showing the fragile blue and white Earth rising above the barren grey lunar horizon in December 1968",
           "caption": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain)."
-        },
-        {
-          "id": "aqa_cold_war_l12_source_d",
-          "letter": "D",
-          "title": "President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972)",
-          "type": "image",
-          "provenance": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
-          "citation": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
-          "question_badge": "Realist Diplomacy",
-          "question_type": "Realist Diplomacy",
-          "question": "What does Source D illustrate about how President Nixon approached the Soviet Union by 1972?",
-          "model_answer": "Source D reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow.",
-          "context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks.",
-          "source_context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks.",
-          "teacher_notes": {
-            "source_context": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks. **Class Discussion:** What were the strengths and moral compromises of Nixon and Kissinger’s \"realist\" approach to Cold War diplomacy?",
-            "class_discussion": "What were the strengths and moral compromises of Nixon and Kissinger’s \"realist\" approach to Cold War diplomacy?"
-          },
-          "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
-          "src": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
-          "image_alt": "President Richard Nixon and National Security Adviser Henry Kissinger reviewing papers together at Camp David in 1972",
-          "caption": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain)."
         },
         {
           "id": "aqa_cold_war_l12_source_e",

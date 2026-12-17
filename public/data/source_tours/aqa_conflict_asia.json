@@ -459,7 +459,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.2 (Jun–Oct 1950)",
       "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l02_banner.mp3",
-      "credit": "Four LSTs Unloading Supplies on Red Beach at Inchon (16 September 1950) • Wikimedia Commons / Archival Collection",
+      "credit": "First Lieutenant Baldomero Lopez Leading US Marines Over the Inchon Seawall (15 September 1950) • Wikimedia Commons / U.S. Marine Corps (Public Domain)",
       "durationSec": 22.1,
       "beats": [
         {
@@ -639,7 +639,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1951–1953)",
       "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
       "audio": "/audio/source_tours/aqaca_l04_banner.mp3",
-      "credit": "US Soldiers in Bunker and Trench Line Along the 38th Parallel Stalemate Front (1952) • Wikimedia Commons / Archival Collection",
+      "credit": "US M4A3E8 Sherman Tank Firing Near Napalm Ridge During the Korean Stalemate (11 May 1952) • U.S. Army Signal Corps 111-SC-398704 / Wikimedia Commons (Public Domain)",
       "durationSec": 22.7,
       "beats": [
         {
@@ -856,7 +856,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_conflict_asia_l6_source_a"
+        "aqa_conflict_asia_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_s1_cable_243_1963.jpg"
@@ -1771,7 +1771,7 @@
       "mode": "cameo_intro",
       "voice": "British Male Historian",
       "tone": "solemn",
-      "ctaLabel": "Archival Context (0:36)",
+      "ctaLabel": "Archival Context (0:30)",
       "matchSourceIds": [
         "aqa_conflict_asia_lesson_8_cameo"
       ],
@@ -1783,7 +1783,7 @@
       "image": "/images/aqa_conflict_asia/ki_hugh_thompson.jpg",
       "audio": "/audio/source_tours/aqaca_l08_cameo.mp3",
       "credit": "Official U.S. Army portrait of Chief Warrant Officer Hugh Thompson Jr (U.S. Army / Public Domain).",
-      "durationSec": 35.9,
+      "durationSec": 30.4,
       "beats": [
         {
           "id": "b1",
@@ -1792,12 +1792,12 @@
           "scale": 2,
           "originX": 68,
           "originY": 75,
-          "subtitle": "Look closely at the embroidered silver pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
+          "subtitle": "Look closely at the dark embroidered pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
         },
         {
           "id": "b2",
           "label": "2. Landing Between Gunfire & Civilians",
-          "startSec": 11.1,
+          "startSec": 8.9,
           "scale": 2.05,
           "originX": 26,
           "originY": 74,
@@ -1806,14 +1806,14 @@
         {
           "id": "b3",
           "label": "3. Ordering Door Gunners Ready",
-          "startSec": 23.6,
+          "startSec": 20.4,
           "scale": 1.65,
           "originX": 50,
           "originY": 44,
           "subtitle": "He told his crew to protect surviving women and children even from fellow American soldiers—proving atrocities at My Lai were a choice, not inevitable."
         }
       ],
-      "audioHash": "543473e4d910"
+      "audioHash": "6ae24b2b8bfa"
     },
     "aqaca_l09_cameo": {
       "mode": "cameo_intro",

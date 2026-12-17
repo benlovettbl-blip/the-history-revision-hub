@@ -628,7 +628,8 @@ export default {
           "trigger": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
           "desc": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
           "connective": "Initially",
-          "prose_hash": "1e892d52fa"
+          "prose_hash": "1e892d52fa",
+          "heading": "How did Japan’s defeat split Korea in 1945?"
         },
         {
           "stage": 2,
@@ -643,7 +644,8 @@ export default {
           "trigger": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
           "desc": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
           "connective": "Consequently",
-          "prose_hash": "337034ba41"
+          "prose_hash": "337034ba41",
+          "heading": "Why did Kim Il Sung and Syngman Rhee clash before 1950?"
         },
         {
           "stage": 3,
@@ -658,7 +660,8 @@ export default {
           "trigger": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
           "desc": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
           "connective": "Crucially",
-          "prose_hash": "2780d84524"
+          "prose_hash": "2780d84524",
+          "heading": "How did 1949 events in China reshape US policy in Asia?"
         },
         {
           "stage": 4,
@@ -673,7 +676,8 @@ export default {
           "trigger": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
           "desc": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
           "connective": "Therefore",
-          "prose_hash": "269ea648a2"
+          "prose_hash": "269ea648a2",
+          "heading": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?"
         },
         {
           "stage": 5,
@@ -688,7 +692,8 @@ export default {
           "trigger": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
           "desc": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
           "connective": "Ultimately",
-          "prose_hash": "7f7be5dc1b"
+          "prose_hash": "7f7be5dc1b",
+          "heading": "What happened when North Korea invaded South Korea on 25 June 1950?"
         }
       ],
       "causal_domino_spine": {
@@ -788,6 +793,28 @@ export default {
         {
           "id": "aqa_conflict_asia_l1_source_b",
           "letter": "B",
+          "title": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
+          "type": "Archival Portrait",
+          "provenance": "Archival photograph of Kim Il Sung in Pyongyang during early post-war division.",
+          "citation": "Archival photograph of Kim Il Sung in Pyongyang during early post-war division.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does pairing this image with Source D explain North Korea’s confidence before June 1950?",
+          "model_answer": "The portrait shows Kim Il Sung projecting himself as an authentic Korean nationalist leader backed by local rallies, not just a Moscow puppet. Paired with Source D, it explains why he pressed Stalin to let him unify Korea.",
+          "context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945.",
+          "source_context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945.",
+          "teacher_notes": {
+            "source_context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945. **Class Discussion:** Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?",
+            "class_discussion": "Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?"
+          },
+          "image": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
+          "src": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
+          "image_alt": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
+          "caption": "North Korean photograph of former anti-Japanese fighter Kim Il Sung speaking beneath Korean banners in the northern zone."
+        },
+        {
+          "id": "aqa_conflict_asia_l1_source_c",
+          "letter": "C",
           "title": "President Harry S. Truman’s “Truman Doctrine” Address to Congress (12 March 1947)",
           "type": "Official Policy Speech",
           "provenance": "Official printed House Document No. 171 of President Truman’s address to Congress, 12 March 1947.",
@@ -809,12 +836,12 @@ export default {
           "quote": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "text": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "content": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
-          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sC.mp3",
           "studio_voice_label": "President Harry S. Truman’s “Tru…"
         },
         {
-          "id": "aqa_conflict_asia_l1_source_c",
-          "letter": "C",
+          "id": "aqa_conflict_asia_l1_source_d",
+          "letter": "D",
           "title": "Soviet Ambassador Shtykov’s Coded Cable to Stalin Reporting Kim Il Sung’s Pleas (19 January 1950)",
           "type": "Diplomatic Telegram",
           "provenance": "Declassified Russian Presidential Archive record from Soviet envoy Terentii Shtykov in Pyongyang.",
@@ -832,30 +859,8 @@ export default {
           "quote": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
           "text": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
           "content": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
-          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sD.mp3",
           "studio_voice_label": "Soviet Ambassador Shtykov’s Code…"
-        },
-        {
-          "id": "aqa_conflict_asia_l1_source_d",
-          "letter": "D",
-          "title": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
-          "type": "Archival Portrait",
-          "provenance": "Archival photograph of Kim Il Sung in Pyongyang during early post-war division.",
-          "citation": "Archival photograph of Kim Il Sung in Pyongyang during early post-war division.",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does pairing this image with Source C explain North Korea’s confidence before June 1950?",
-          "model_answer": "The portrait shows Kim Il Sung projecting himself as an authentic Korean nationalist leader backed by local rallies, not just a Moscow puppet. Paired with Source C, it explains why he pressed Stalin to let him unify Korea.",
-          "context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945.",
-          "source_context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945.",
-          "teacher_notes": {
-            "source_context": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945. **Class Discussion:** Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?",
-            "class_discussion": "Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?"
-          },
-          "image": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
-          "src": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
-          "image_alt": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
-          "caption": "North Korean photograph of former anti-Japanese fighter Kim Il Sung speaking beneath Korean banners in the northern zone."
         },
         {
           "id": "aqa_conflict_asia_l1_source_e",
@@ -2120,7 +2125,8 @@ export default {
           "trigger": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
           "desc": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
           "connective": "Initially",
-          "prose_hash": "e1b67d0aba"
+          "prose_hash": "e1b67d0aba",
+          "heading": "How did Truman send a UN force to Korea in June 1950?"
         },
         {
           "stage": 2,
@@ -2135,7 +2141,8 @@ export default {
           "trigger": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
           "desc": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
           "connective": "Consequently",
-          "prose_hash": "4fda2798e8"
+          "prose_hash": "4fda2798e8",
+          "heading": "How did the US-led UN coalition defend Pusan in 1950?"
         },
         {
           "stage": 3,
@@ -2150,7 +2157,8 @@ export default {
           "trigger": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
           "desc": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
           "connective": "Crucially",
-          "prose_hash": "bfb8302687"
+          "prose_hash": "bfb8302687",
+          "heading": "Why was MacArthur’s landing at Inchon in September 1950 decisive?"
         },
         {
           "stage": 4,
@@ -2165,7 +2173,8 @@ export default {
           "trigger": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
           "desc": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
           "connective": "Therefore",
-          "prose_hash": "8337b15010"
+          "prose_hash": "8337b15010",
+          "heading": "How did 1950 fighting bring severe hardship to Korean civilians?"
         },
         {
           "stage": 5,
@@ -2180,7 +2189,8 @@ export default {
           "trigger": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
           "desc": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
           "connective": "Ultimately",
-          "prose_hash": "5d1794eb43"
+          "prose_hash": "5d1794eb43",
+          "heading": "Why were UN troops exposed near the Yalu River in October 1950?"
         }
       ],
       "causal_domino_spine": {
@@ -2446,29 +2456,77 @@ export default {
       "vocab_cloze_text": "Because of the [Soviet boycott] of the Security Council, the UN passed [Resolution 83] to back South Korea. Outnumbered Allied troops held the [Pusan Perimeter] until General [Douglas MacArthur] stunned North Korea with the [Inchon landings] in September 1950. Buoyed by success, Washington switched from containment to [Rollback] and pushed UN columns to the [Yalu River], brushing aside warnings from Chinese Premier [Zhou Enlai].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l2_dn1",
             "stage": 1,
-            "question": "Which two rival leaders ruled Pyongyang and Seoul when Korea split in 1948?",
-            "answer": "Kim Il Sung ruled North Korea; Syngman Rhee ruled South Korea.",
-            "explanation": "Kim Il Sung ruled North Korea; Syngman Rhee ruled South Korea. (Last Lesson • KT 1.1)"
+            "tier": "anchor",
+            "question": "Which line of latitude split North and South Korea in 1945?",
+            "answer": "38th parallel",
+            "explanation": "US and Soviet planners drew the border along the 38th parallel in August 1945."
           },
           {
-            "id": "aqa_conflict_asia_l2_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Which empire’s defeat in August 1945 ended colonial rule in Korea?",
+            "answer": "Japan",
+            "explanation": "Japan’s surrender in August 1945 ended harsh colonial rule across Korea."
+          },
+          {
             "stage": 2,
-            "question": "Why did Stalin send Kim Il Sung T-34 tanks and back an invasion in early 1950?",
-            "answer": "China’s pact and Acheson omitting Korea from US lines lowered Moscow’s fear.",
-            "explanation": "China’s pact and Acheson omitting Korea from US lines lowered Moscow’s fear. (Last Lesson • KT 1.1)"
+            "tier": "anchor",
+            "question": "Who ruled communist North Korea from Pyongyang with Soviet backing?",
+            "answer": "Kim Il Sung",
+            "explanation": "Soviet officers backed former rebel Kim Il Sung in Pyongyang."
           },
           {
-            "id": "aqa_conflict_asia_l2_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "Who led anti-communist South Korea from Seoul before 1950?",
+            "answer": "Syngman Rhee",
+            "explanation": "Syngman Rhee led South Korea and jailed political rivals."
+          },
+          {
             "stage": 3,
-            "question": "What did the US “Domino Theory” warn would follow if South Korea fell?",
-            "answer": "Neighbouring Asian states would topple to communism one by one.",
-            "explanation": "Neighbouring Asian states would topple to communism one by one. (Last Lesson • KT 1.1)"
+            "tier": "anchor",
+            "question": "Which 1949 event in China deeply alarmed US leaders?",
+            "answer": "Mao Zedong’s Communist Revolution",
+            "explanation": "Mao’s October 1949 Communist Revolution formed the People’s Republic of China."
+          },
+          {
+            "stage": 3,
+            "tier": "anchor",
+            "question": "What did the US “Domino Theory” warn about communism in Asia?",
+            "answer": "If one Asian nation fell, neighbours would topple next",
+            "explanation": "Washington feared one communist victory in Asia would pull neighbours down like dominoes."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Which heavy Soviet tanks did Stalin supply to North Korea before June 1950?",
+            "answer": "T-34 tanks",
+            "explanation": "Stalin sent heavy T-34 tanks, big guns and Soviet advisers to Pyongyang."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "How many North Korean troops smashed across the border on 25 June 1950?",
+            "answer": "90,000 soldiers",
+            "explanation": "90,000 troops and 150 T-34 tanks invaded in heavy rain at dawn."
+          },
+          {
+            "stage": 1,
+            "tier": "causal",
+            "question": "Why did two separate Korean states emerge in Pyongyang and Seoul by 1948?",
+            "answer": "Cold War mistrust blocked joint UN elections",
+            "explanation": "Cold War mistrust blocked nationwide polls, creating rival governments by 1948."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the 1945 occupation line harden into an armed crisis by 1950?",
+            "answer": "Rival states in Pyongyang and Seoul armed for forced unity",
+            "explanation": "Cold War partition produced hostile states under Kim and Rhee fighting border clashes."
           }
         ]
       },
@@ -3557,7 +3615,8 @@ export default {
           "trigger": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
           "desc": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
           "connective": "Initially",
-          "prose_hash": "a1ad7ae7b8"
+          "prose_hash": "a1ad7ae7b8",
+          "heading": "Why did Mao Zedong send China’s troops to Korea in 1950?"
         },
         {
           "stage": 2,
@@ -3572,7 +3631,8 @@ export default {
           "trigger": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
           "desc": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
           "connective": "Consequently",
-          "prose_hash": "09c7464aa9"
+          "prose_hash": "09c7464aa9",
+          "heading": "How did Chinese forces break UN lines at Chosin Reservoir?"
         },
         {
           "stage": 3,
@@ -3587,7 +3647,8 @@ export default {
           "trigger": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
           "desc": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
           "connective": "Crucially",
-          "prose_hash": "caaf4f1e17"
+          "prose_hash": "caaf4f1e17",
+          "heading": "Why did Truman and MacArthur clash over war aims in 1951?"
         },
         {
           "stage": 4,
@@ -3602,7 +3663,8 @@ export default {
           "trigger": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
           "desc": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
           "connective": "Therefore",
-          "prose_hash": "ed751c134c"
+          "prose_hash": "ed751c134c",
+          "heading": "How did MacArthur’s public letters spark a crisis in 1951?"
         },
         {
           "stage": 5,
@@ -3617,7 +3679,8 @@ export default {
           "trigger": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
           "desc": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
           "connective": "Ultimately",
-          "prose_hash": "c4e7f08fae"
+          "prose_hash": "c4e7f08fae",
+          "heading": "Why did President Truman sack General MacArthur in April 1951?"
         }
       ],
       "causal_domino_spine": {
@@ -3740,29 +3803,6 @@ export default {
         {
           "id": "aqa_conflict_asia_l3_source_c",
           "letter": "C",
-          "title": "Account of a Chinese People’s Volunteer Army Scout at Chosin (November 1950)",
-          "type": "Chinese Soldier Memoir",
-          "provenance": "Edited oral history of a 20th Army Group PVA scout, Chosin sector, November 1950.",
-          "citation": "Edited oral history of a 20th Army Group PVA scout, Chosin sector, November 1950.",
-          "question_badge": "Participant Voice",
-          "question_type": "Participant Voice",
-          "question": "How does Source C explain how lightly equipped Chinese soldiers defeated better-armed UN forces in winter 1950?",
-          "model_answer": "Source C shows Chinese soldiers used strict silence, white snow camouflage, light rations and night attacks to dodge US planes. Striking at close quarters in darkness dulled American heavy guns and air power.",
-          "context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes.",
-          "source_context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes.",
-          "teacher_notes": {
-            "source_context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes. **Class Discussion:** Why did US commanders fail to spot 300,000 troops entering Korea?",
-            "class_discussion": "Why did US commanders fail to spot 300,000 troops entering Korea?"
-          },
-          "quote": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
-          "text": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
-          "content": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
-          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sC.mp3",
-          "studio_voice_label": "Account of a Chinese People’s Vo…"
-        },
-        {
-          "id": "aqa_conflict_asia_l3_source_d",
-          "letter": "D",
           "title": "Portrait of General Douglas MacArthur in Five-Star Command Uniform (Korea Sector, 1950–1951)",
           "type": "Archival Portrait",
           "provenance": "US Army archival portrait of General Douglas MacArthur with sunglasses and corncob pipe.",
@@ -3770,7 +3810,7 @@ export default {
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
           "question": "Why did General MacArthur’s public image make it politically dangerous for President Truman to sack him in April 1951?",
-          "model_answer": "Source D presents MacArthur as a fearless hero of WWII and Inchon, explaining his huge support among voters and Congress. Firing such a famous general brought harsh backlash down on Truman.",
+          "model_answer": "Source C presents MacArthur as a fearless hero of WWII and Inchon, explaining his huge support among voters and Congress. Firing such a famous general brought harsh backlash down on Truman.",
           "context": "Polls showed sixty-nine per cent of Americans backed MacArthur right after his dismissal, though Senate hearings shifted views later.",
           "source_context": "Polls showed sixty-nine per cent of Americans backed MacArthur right after his dismissal, though Senate hearings shifted views later.",
           "teacher_notes": {
@@ -3781,6 +3821,29 @@ export default {
           "src": "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
           "image_alt": "Portrait of General Douglas MacArthur in Five-Star Command Uniform (Korea Sector, 1950–1951)",
           "caption": "Official US portrait celebrating MacArthur’s battlefield image prior to his April 1951 dismissal."
+        },
+        {
+          "id": "aqa_conflict_asia_l3_source_d",
+          "letter": "D",
+          "title": "Account of a Chinese People’s Volunteer Army Scout at Chosin (November 1950)",
+          "type": "Chinese Soldier Memoir",
+          "provenance": "Edited oral history of a 20th Army Group PVA scout, Chosin sector, November 1950.",
+          "citation": "Edited oral history of a 20th Army Group PVA scout, Chosin sector, November 1950.",
+          "question_badge": "Participant Voice",
+          "question_type": "Participant Voice",
+          "question": "How does Source D explain how lightly equipped Chinese soldiers defeated better-armed UN forces in winter 1950?",
+          "model_answer": "Source D shows Chinese soldiers used strict silence, white snow camouflage, light rations and night attacks to dodge US planes. Striking at close quarters in darkness dulled American heavy guns and air power.",
+          "context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes.",
+          "source_context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes.",
+          "teacher_notes": {
+            "source_context": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes. **Class Discussion:** Why did US commanders fail to spot 300,000 troops entering Korea?",
+            "class_discussion": "Why did US commanders fail to spot 300,000 troops entering Korea?"
+          },
+          "quote": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
+          "text": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
+          "content": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sD.mp3",
+          "studio_voice_label": "Account of a Chinese People’s Vo…"
         },
         {
           "id": "aqa_conflict_asia_l3_source_e",
@@ -3883,29 +3946,77 @@ export default {
       "vocab_cloze_text": "Fearing an attack on China’s industrial belt of [Manchuria], Mao Zedong sent the [People’s Volunteer Army] under Marshal [Peng Dehuai] across the Yalu River. After trapping UN troops at the [Chosin Reservoir] and upsetting MacArthur’s [Wake Island] boasts, China drove Allies south. When MacArthur demanded bombing China and preparing [Atomic weapons], President Truman defended [Limited war] and upheld [Civilian supremacy] by sacking his general in April 1951.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l3_dn1",
             "stage": 1,
-            "question": "How did Moscow’s UN boycott in June 1950 assist President Truman?",
-            "answer": "It stopped a Soviet veto, letting Resolution 83 pass.",
-            "explanation": "It stopped a Soviet veto, letting Resolution 83 pass. (Last Lesson • KT 1.2)"
+            "tier": "anchor",
+            "question": "Why could the USSR not veto UN Resolution 83 in June 1950?",
+            "answer": "Soviet envoys were boycotting the UN over China’s seat",
+            "explanation": "Because Moscow boycotted the Security Council over seating Mao’s China, Resolution 83 passed."
           },
           {
-            "id": "aqa_conflict_asia_l3_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Which US president sent American forces to Korea in June 1950?",
+            "answer": "Harry S. Truman",
+            "explanation": "Truman acted in June 1950 to stop appeasement repeating."
+          },
+          {
             "stage": 2,
-            "question": "Why was General MacArthur’s September 1950 landing at Inchon so effective?",
-            "answer": "It severed enemy supply lines behind Pusan and freed Seoul.",
-            "explanation": "It severed enemy supply lines behind Pusan and freed Seoul. (Last Lesson • KT 1.2)"
+            "tier": "anchor",
+            "question": "Which southeastern port pocket did the UN coalition hold in summer 1950?",
+            "answer": "Pusan Perimeter",
+            "explanation": "US and southern forces clung to the Pusan Perimeter behind the Naktong River."
           },
           {
-            "id": "aqa_conflict_asia_l3_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "What share of foreign troops, guns and funds in Korea came from the USA?",
+            "answer": "90 per cent",
+            "explanation": "America supplied 90 per cent of foreign troops, arms and funds."
+          },
+          {
             "stage": 3,
-            "question": "What warning did Chinese Premier Zhou Enlai send via India on 3 October 1950?",
-            "answer": "China would intervene if US troops crossed into North Korea.",
-            "explanation": "China would intervene if US troops crossed into North Korea. (Last Lesson • KT 1.1–1.2)"
+            "tier": "anchor",
+            "question": "Where did MacArthur land US Marines on 15 September 1950?",
+            "answer": "Inchon",
+            "explanation": "MacArthur landed Marines behind enemy lines at Inchon on 15 September 1950."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "What policy shift occurred after Seoul was freed in 1950?",
+            "answer": "Truman switched from containment to rollback across North Korea",
+            "explanation": "Triumph at Seoul tempted Washington from containment to rollback."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Which northern city did UN troops seize in October 1950?",
+            "answer": "Pyongyang",
+            "explanation": "UN and southern troops crossed north and captured Pyongyang in October."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "Which river marked North Korea’s border with China?",
+            "answer": "Yalu River",
+            "explanation": "The Yalu River lay on China’s border."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Resolution 83 shape the fighting around Pusan in summer 1950?",
+            "answer": "UN backing let the USA lead a sixteen-state coalition defending Pusan",
+            "explanation": "Resolution 83 let Truman assemble sixteen UN states to reinforce Pusan."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why was Truman’s rollback drive to the Yalu so perilous by late October?",
+            "answer": "300,000 Chinese soldiers had already crossed secretly into the hills",
+            "explanation": "Brushing off Zhou Enlai’s warning walked UN columns into 300,000 Chinese troops."
           }
         ]
       },
@@ -4822,7 +4933,7 @@ export default {
       "card_position": "center center",
       "banner": {
         "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
-        "caption": "UN tank and gun crews firing across rugged hillside trenches near the 38th parallel during the 1951–1953 stalemate."
+        "caption": "A US Army M4A3E8 Sherman tank firing from a rugged mountain ridge road near Napalm Ridge during the 1951–1953 Korean stalemate (11 May 1952)."
       },
       "banner_image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
       "hero_image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
@@ -4958,7 +5069,8 @@ export default {
           "trigger": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "desc": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "connective": "Initially",
-          "prose_hash": "63dea23535"
+          "prose_hash": "63dea23535",
+          "heading": "Why did Korea freeze into stalemate near the 38th parallel?"
         },
         {
           "stage": 2,
@@ -4973,7 +5085,8 @@ export default {
           "trigger": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
           "desc": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
           "connective": "Consequently",
-          "prose_hash": "778e0b048e"
+          "prose_hash": "778e0b048e",
+          "heading": "Why did peace talks at Panmunjom stall for two years?"
         },
         {
           "stage": 3,
@@ -4988,7 +5101,8 @@ export default {
           "trigger": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
           "desc": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
           "connective": "Crucially",
-          "prose_hash": "96406cda24"
+          "prose_hash": "96406cda24",
+          "heading": "How did Eisenhower and Stalin’s death unlock peace in 1953?"
         },
         {
           "stage": 4,
@@ -5003,7 +5117,8 @@ export default {
           "trigger": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
           "desc": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
           "connective": "Therefore",
-          "prose_hash": "d1c9606eee"
+          "prose_hash": "d1c9606eee",
+          "heading": "What did the July 1953 Armistice agree along the DMZ?"
         },
         {
           "stage": 5,
@@ -5018,7 +5133,8 @@ export default {
           "trigger": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
           "desc": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
           "connective": "Ultimately",
-          "prose_hash": "22520e356b"
+          "prose_hash": "22520e356b",
+          "heading": "How did the Korean War affect Korea, China and the USA?"
         }
       ],
       "causal_domino_spine": {
@@ -5285,29 +5401,77 @@ export default {
       "vocab_cloze_text": "From 1951 Korea froze into trench [Stalemate] near the 38th parallel while envoys argued at [Panmunjom]. Talks stalled because the USA demanded [Voluntary repatriation] for captives. After [Dwight D. Eisenhower] won the 1952 vote and Soviet dictator [Joseph Stalin] died in March 1953, commanders signed the July 1953 [Armistice] setting up the [Demilitarised Zone]. Shaken by war, Washington later backed Asian pacts like [SEATO].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l4_dn1",
             "stage": 1,
-            "question": "Why did Mao send Peng Dehuai’s People’s Volunteer Army into Korea in October 1950?",
-            "answer": "To protect Manchuria’s industrial belt and stop US forces reaching the Yalu.",
-            "explanation": "To protect Manchuria’s industrial belt and stop US forces reaching the Yalu. (Last Lesson • KT 1.3)"
+            "tier": "anchor",
+            "question": "Who led the Chinese People’s Volunteer Army into Korea in October 1950?",
+            "answer": "Peng Dehuai",
+            "explanation": "Marshal Peng Dehuai led the PVA across the Yalu in October 1950."
           },
           {
-            "id": "aqa_conflict_asia_l4_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Why did Mao name Chinese troops the “People’s Volunteer Army”?",
+            "answer": "To avoid formal war with the USA",
+            "explanation": "Using “volunteer” helped avoid a formal war declaration with Washington."
+          },
+          {
             "stage": 2,
-            "question": "Why did President Truman sack General Douglas MacArthur in April 1951?",
-            "answer": "MacArthur defied limited war, risked nuclear war and broke civilian command.",
-            "explanation": "MacArthur defied limited war, risked nuclear war and broke civilian command. (Last Lesson • KT 1.3)"
+            "tier": "anchor",
+            "question": "Where were US Marines surrounded by Chinese troops in November 1950?",
+            "answer": "Chosin Reservoir",
+            "explanation": "At the Chosin Reservoir, surrounded Marines fought sixty miles to the coast."
           },
           {
-            "id": "aqa_conflict_asia_l4_dn3",
             "stage": 3,
-            "question": "How did Moscow’s UN boycott help South Korea in June 1950?",
-            "answer": "It let Washington pass Resolution 83 and build a 16-nation UN coalition.",
-            "explanation": "It let Washington pass Resolution 83 and build a 16-nation UN coalition. (Earlier in Unit • KT 1.2)"
+            "tier": "anchor",
+            "question": "Which US general rallied UN troops to retake Seoul in March 1951?",
+            "answer": "Matthew Ridgway",
+            "explanation": "General Matthew Ridgway held the front near the 38th parallel in March 1951."
+          },
+          {
+            "stage": 3,
+            "tier": "anchor",
+            "question": "What did Truman’s policy of “limited war” require?",
+            "answer": "Keeping fighting inside Korea without attacking China",
+            "explanation": "Truman insisted on limited war inside Korea to avoid Soviet entry."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Where had MacArthur promised Truman in October 1950 that China would stay out?",
+            "answer": "Wake Island",
+            "explanation": "They met at Wake Island, where MacArthur promised China would stay out."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "On what exact date did Truman dismiss General MacArthur?",
+            "answer": "11 April 1951",
+            "explanation": "Truman sacked MacArthur on 11 April 1951."
+          },
+          {
+            "stage": 2,
+            "tier": "causal",
+            "question": "How did 300,000 Chinese soldiers avoid US planes as they encircled UN lines?",
+            "answer": "Marching only at night and hiding under snow sheets by day",
+            "explanation": "Night marches along icy tracks and white sheets hid PVA armies from US planes."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did the Chosin retreat sharpen disagreements between Truman and MacArthur?",
+            "answer": "Truman returned to limited war while MacArthur urged bombing China",
+            "explanation": "Stalemate near 38°N exposed deep disagreement over limited war vs attacking China."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did MacArthur act after Ridgway held near the 38th parallel in March 1951?",
+            "answer": "He issued threats against Beijing and wrote public letters slamming Truman",
+            "explanation": "MacArthur went over Truman’s head with public letters attacking White House caution."
           }
         ]
       },
@@ -6388,7 +6552,8 @@ export default {
           "trigger": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
           "desc": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
           "connective": "Initially",
-          "prose_hash": "d1abf58256"
+          "prose_hash": "d1abf58256",
+          "heading": "How did the Viet Minh beat France at Dien Bien Phu in 1954?"
         },
         {
           "stage": 2,
@@ -6403,7 +6568,8 @@ export default {
           "trigger": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
           "desc": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
           "connective": "Consequently",
-          "prose_hash": "21bf888013"
+          "prose_hash": "21bf888013",
+          "heading": "What did the 1954 Geneva Accords agree for Vietnam?"
         },
         {
           "stage": 3,
@@ -6418,7 +6584,8 @@ export default {
           "trigger": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
           "desc": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
           "connective": "Crucially",
-          "prose_hash": "05b4accacd"
+          "prose_hash": "05b4accacd",
+          "heading": "Why did Eisenhower and Diem block the 1956 national vote?"
         },
         {
           "stage": 4,
@@ -6433,7 +6600,8 @@ export default {
           "trigger": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
           "desc": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
           "connective": "Therefore",
-          "prose_hash": "32fed535bc"
+          "prose_hash": "32fed535bc",
+          "heading": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?"
         },
         {
           "stage": 5,
@@ -6448,7 +6616,8 @@ export default {
           "trigger": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
           "desc": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
           "connective": "Ultimately",
-          "prose_hash": "4fab13205a"
+          "prose_hash": "4fab13205a",
+          "heading": "Why did southern resistance grow into the Vietcong in 1960?"
         }
       ],
       "causal_domino_spine": {
@@ -6718,29 +6887,77 @@ export default {
       "vocab_cloze_text": "Under [Ho Chi Minh] and General [Vo Nguyen Giap], the Viet Minh beat French forces at [Dien Bien Phu] in May 1954. Later, the [Geneva Accords] split Vietnam at the [17th parallel]. Guided by Domino Theory, Eisenhower backed [Ngo Dinh Diem] with cash and US [Advisers] to block the 1956 votes. Diem’s harsh police state pushed angry villagers to form the [Vietcong] in December 1960.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l5_dn1",
             "stage": 1,
-            "question": "Which line divided North and South Korea under the July 1953 Armistice?",
-            "answer": "A Demilitarised Zone (DMZ) close to the 38th parallel.",
-            "explanation": "A Demilitarised Zone (DMZ) close to the 38th parallel. (Last Lesson • KT 1.4)"
+            "tier": "anchor",
+            "question": "Roughly how many tons of bombs did US planes drop on North Korea?",
+            "answer": "Over 600,000 tons",
+            "explanation": "US B-29s dropped over 600,000 tons of bombs across North Korea."
           },
           {
-            "id": "aqa_conflict_asia_l5_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "How did North Korean and Chinese troops survive heavy US bombing?",
+            "answer": "They held out inside deep tunnels",
+            "explanation": "Northern and Chinese units held deep tunnels across rocky ridges."
+          },
+          {
             "stage": 2,
-            "question": "Why did US arms budgets and SEATO grow right after the Korean War?",
-            "answer": "Containment held South Korea, encouraging US aid to French Indochina.",
-            "explanation": "Containment held South Korea, encouraging US aid to French Indochina. (Last Lesson • KT 1.4)"
+            "tier": "anchor",
+            "question": "Where did Korean peace talks stall for two years?",
+            "answer": "Panmunjom",
+            "explanation": "Peace talks dragged on inside tents at Panmunjom."
           },
           {
-            "id": "aqa_conflict_asia_l5_dn3",
             "stage": 3,
-            "question": "Why did President Truman dismiss General MacArthur in April 1951?",
-            "answer": "MacArthur broke civilian supremacy and urged bombing China.",
-            "explanation": "MacArthur broke civilian supremacy and urged bombing China. (Earlier in Unit • KT 1.3)"
+            "tier": "anchor",
+            "question": "Which US war hero won the November 1952 presidential election?",
+            "answer": "Dwight D. Eisenhower",
+            "explanation": "Voters elected Dwight D. Eisenhower in November 1952."
+          },
+          {
+            "stage": 3,
+            "tier": "anchor",
+            "question": "Whose death on 5 March 1953 broke the Korean deadlock?",
+            "answer": "Joseph Stalin",
+            "explanation": "The death of Stalin on 5 March 1953 pushed Moscow towards peace."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "On what exact date was the Korean Armistice signed?",
+            "answer": "27 July 1953",
+            "explanation": "Commanders signed the July 1953 Armistice on 27 July 1953."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "Roughly how many Koreans died during the 1950–1953 war?",
+            "answer": "Three million",
+            "explanation": "Roughly three million died, mostly Korean civilians."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "Roughly how many US troops were killed in the Korean War?",
+            "answer": "36,000",
+            "explanation": "Around 36,000 US troops died alongside over 1,000 British soldiers."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the POW deadlock affect troops near the 38th parallel?",
+            "answer": "Soldiers kept fighting in stalemate while peace talks dragged on",
+            "explanation": "While envoys argued over POWs at Panmunjom, trench fighting raged on."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Korea’s outcome pull the USA closer to war in Vietnam?",
+            "answer": "Quadrupled US defence budgets funded French troops in Vietnam",
+            "explanation": "Quadrupled defence budgets backed French forces fighting in Vietnam."
           }
         ]
       },
@@ -7840,7 +8057,8 @@ export default {
           "trigger": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
           "desc": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
           "connective": "Initially",
-          "prose_hash": "2edfa5e64e"
+          "prose_hash": "2edfa5e64e",
+          "heading": "Why did Kennedy expand US advisers and Strategic Hamlets?"
         },
         {
           "stage": 2,
@@ -7855,7 +8073,8 @@ export default {
           "trigger": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
           "desc": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
           "connective": "Consequently",
-          "prose_hash": "8863e3304f"
+          "prose_hash": "8863e3304f",
+          "heading": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?"
         },
         {
           "stage": 3,
@@ -7870,7 +8089,8 @@ export default {
           "trigger": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
           "desc": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
           "connective": "Crucially",
-          "prose_hash": "840db68b6c"
+          "prose_hash": "840db68b6c",
+          "heading": "What happened in the Gulf of Tonkin in August 1964?"
         },
         {
           "stage": 4,
@@ -7885,7 +8105,8 @@ export default {
           "trigger": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
           "desc": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
           "connective": "Therefore",
-          "prose_hash": "aa02f4cf2a"
+          "prose_hash": "aa02f4cf2a",
+          "heading": "Why was the 1964 Gulf of Tonkin Resolution a turning point?"
         },
         {
           "stage": 5,
@@ -7900,7 +8121,8 @@ export default {
           "trigger": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
           "desc": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
           "connective": "Ultimately",
-          "prose_hash": "4d78f7d27b"
+          "prose_hash": "4d78f7d27b",
+          "heading": "How did US forces escalate sharply at Da Nang in March 1965?"
         }
       ],
       "causal_domino_spine": {
@@ -7978,6 +8200,29 @@ export default {
         {
           "id": "aqa_conflict_asia_l6_source_a",
           "letter": "A",
+          "title": "Statement From the Buddhist Committee in Hue Protesting Diem’s Pagoda Repression (May 1963)",
+          "type": "Vietnamese Buddhist Testimony",
+          "provenance": "Adapted from petitions issued by Buddhist monks and students in Hue after the 8 May 1963 Vesak shootings.",
+          "citation": "Adapted from petitions issued by Buddhist monks and students in Hue after the 8 May 1963 Vesak shootings.",
+          "question_badge": "Civilian Perspective",
+          "question_type": "Civilian Perspective",
+          "question": "How does Source A challenge American claims that South Vietnam was defending religious freedom in 1963?",
+          "model_answer": "Source A exposes the sharp clash between US talk of a free South Vietnam and Diem’s violent crackdown on seventy per cent Buddhist citizens in Hue. It explains why Buddhist protests shattered Diem’s standing overnight.",
+          "context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations.",
+          "source_context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations.",
+          "teacher_notes": {
+            "source_context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations. **Class Discussion:** Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?",
+            "class_discussion": "Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?"
+          },
+          "quote": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
+          "text": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
+          "content": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sA.mp3",
+          "studio_voice_label": "Statement From the Buddhist Comm…"
+        },
+        {
+          "id": "aqa_conflict_asia_l6_source_b",
+          "letter": "B",
           "title": "US State Department Telegram No. 243 to Ambassador Lodge in Saigon (24 August 1963)",
           "type": "State Department Cable",
           "provenance": "Declassified Department of State telegram, Record Group 59, 24 August 1963.",
@@ -7999,12 +8244,12 @@ export default {
           "quote": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "text": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "content": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
-          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sA.mp3",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sB.mp3",
           "studio_voice_label": "US State Department Telegram No.…"
         },
         {
-          "id": "aqa_conflict_asia_l6_source_b",
-          "letter": "B",
+          "id": "aqa_conflict_asia_l6_source_c",
+          "letter": "C",
           "title": "Robert McNamara and General Wheeler Briefing on the Gulf of Tonkin (August 1964)",
           "type": "Press Briefing Photograph",
           "provenance": "NARA archival photograph of Secretary of Defense Robert McNamara briefing reporters, August 1964.",
@@ -8025,16 +8270,16 @@ export default {
           "caption": "Pentagon chief Robert McNamara and General Earle Wheeler seated intently during tense Gulf of Tonkin briefings in August 1964."
         },
         {
-          "id": "aqa_conflict_asia_l6_source_c",
-          "letter": "C",
+          "id": "aqa_conflict_asia_l6_source_d",
+          "letter": "D",
           "title": "The Gulf of Tonkin Resolution — Public Law 88-408 (10 August 1964)",
           "type": "Congressional Statute",
           "provenance": "Joint resolution of the 88th US Congress approved by President Johnson on 10 August 1964.",
           "citation": "Joint resolution of the 88th US Congress approved by President Johnson on 10 August 1964.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source C for explaining why President Johnson could escalate the Vietnam War in 1965 without a formal declaration of war?",
-          "model_answer": "Source C is direct legal proof because “all necessary measures” handed Johnson open-ended war powers. Knowing only two senators voted no shows why Congress later regretted giving up control until the 1973 War Powers Act.",
+          "question": "How useful is Source D for explaining why President Johnson could escalate the Vietnam War in 1965 without a formal declaration of war?",
+          "model_answer": "Source D is direct legal proof because “all necessary measures” handed Johnson open-ended war powers. Knowing only two senators voted no shows why Congress later regretted giving up control until the 1973 War Powers Act.",
           "context": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.”",
           "source_context": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.”",
           "teacher_notes": {
@@ -8048,31 +8293,8 @@ export default {
           "quote": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "text": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "content": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
-          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sC.mp3",
-          "studio_voice_label": "The Gulf of Tonkin Resolution —…"
-        },
-        {
-          "id": "aqa_conflict_asia_l6_source_d",
-          "letter": "D",
-          "title": "Statement From the Buddhist Committee in Hue Protesting Diem’s Pagoda Repression (May 1963)",
-          "type": "Vietnamese Buddhist Testimony",
-          "provenance": "Adapted from petitions issued by Buddhist monks and students in Hue after the 8 May 1963 Vesak shootings.",
-          "citation": "Adapted from petitions issued by Buddhist monks and students in Hue after the 8 May 1963 Vesak shootings.",
-          "question_badge": "Civilian Perspective",
-          "question_type": "Civilian Perspective",
-          "question": "How does Source D challenge American claims that South Vietnam was defending religious freedom in 1963?",
-          "model_answer": "Source D exposes the sharp clash between US talk of a free South Vietnam and Diem’s violent crackdown on seventy per cent Buddhist citizens in Hue. It explains why Buddhist protests shattered Diem’s standing overnight.",
-          "context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations.",
-          "source_context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations.",
-          "teacher_notes": {
-            "source_context": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations. **Class Discussion:** Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?",
-            "class_discussion": "Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?"
-          },
-          "quote": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
-          "text": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
-          "content": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sD.mp3",
-          "studio_voice_label": "Statement From the Buddhist Comm…"
+          "studio_voice_label": "The Gulf of Tonkin Resolution —…"
         },
         {
           "id": "aqa_conflict_asia_l6_source_e",
@@ -8084,7 +8306,7 @@ export default {
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
           "question": "How does Source E highlight the false optimism at the start of American ground combat in March 1965?",
-          "model_answer": "Expecting brief airbase guard duty and floral welcomes, young Marines had no clue half a million troops would fight there by 1968. Paired with Source C, it shows how Tonkin powers let Johnson build a massive ground war step by step.",
+          "model_answer": "Expecting brief airbase guard duty and floral welcomes, young Marines had no clue half a million troops would fight there by 1968. Paired with Source D, it shows how Tonkin powers let Johnson build a massive ground war step by step.",
           "context": "Saigon commanders had not even been warned beforehand that 3,500 Marines would storm Da Nang beach in full combat gear.",
           "source_context": "Saigon commanders had not even been warned beforehand that 3,500 Marines would storm Da Nang beach in full combat gear.",
           "teacher_notes": {
@@ -8175,29 +8397,77 @@ export default {
       "vocab_cloze_text": "President [John F. Kennedy] grew US advisers to 16,000 and backed the [Strategic Hamlet Program], forcing villagers into fenced camps. After the 1963 [Buddhist Crisis], Washington sent [Cable 243] and generals killed Diem. His successor [Lyndon B. Johnson] used sea clashes to win the [Gulf of Tonkin Resolution] in August 1964. In March 1965, Johnson started [Operation Rolling Thunder] and landed Marines at [Da Nang].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l6_dn1",
             "stage": 1,
-            "question": "Why were the 1956 Vietnamese national elections never held?",
-            "answer": "Diem and Eisenhower blocked them because Ho Chi Minh would win.",
-            "explanation": "Diem and Eisenhower blocked them because Ho Chi Minh would win. (Last Lesson • KT 2.1)"
+            "tier": "anchor",
+            "question": "Who led the Viet Minh struggle against French colonial rule?",
+            "answer": "Ho Chi Minh",
+            "explanation": "Ho Chi Minh led Viet Minh efforts to end French colonial rule."
           },
           {
-            "id": "aqa_conflict_asia_l6_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Which Viet Minh general won at Dien Bien Phu on 7 May 1954?",
+            "answer": "Vo Nguyen Giap",
+            "explanation": "General Vo Nguyen Giap trapped the French garrison at Dien Bien Phu."
+          },
+          {
             "stage": 2,
-            "question": "Which rebel front formed in South Vietnam in December 1960?",
-            "answer": "The National Liberation Front (NLF), called the Vietcong.",
-            "explanation": "The National Liberation Front (NLF), called the Vietcong. (Last Lesson • KT 2.1)"
+            "tier": "anchor",
+            "question": "Which latitude divided North and South Vietnam in July 1954?",
+            "answer": "17th parallel",
+            "explanation": "The Geneva Accords drew a temporary line at the 17th parallel."
           },
           {
-            "id": "aqa_conflict_asia_l6_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "When did the Geneva Accords promise free national unity elections?",
+            "answer": "July 1956",
+            "explanation": "Free national votes were set for July 1956 to unite Vietnam."
+          },
+          {
             "stage": 3,
-            "question": "How did General Giap win Dien Bien Phu in May 1954?",
-            "answer": "Porters hauled heavy guns up hills to trap French forces.",
-            "explanation": "Porters hauled heavy guns up hills to trap French forces. (Last Lesson • KT 2.1)"
+            "tier": "anchor",
+            "question": "Which southern leader did Washington back from Saigon?",
+            "answer": "Ngo Dinh Diem",
+            "explanation": "Washington backed Ngo Dinh Diem in South Vietnam."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "How much US financial aid and how many US advisers backed Diem in Saigon?",
+            "answer": "One billion dollars and nine hundred advisers",
+            "explanation": "One billion dollars and 900 US advisers propped up Diem’s unpopular regime."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "What was the formal name of the Vietcong formed in December 1960?",
+            "answer": "National Liberation Front (NLF)",
+            "explanation": "Southern rebels formed the National Liberation Front (NLF) in December 1960."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Domino Theory break the 1954 Geneva Accords?",
+            "answer": "Eisenhower backed Diem cancelling 1956 votes to block communism",
+            "explanation": "Fearing falling dominoes, Washington helped Diem cancel the 1956 elections."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did US cash fail to secure popularity for Diem’s government?",
+            "answer": "Rigged votes, secret police arrests, religious bias and landlordism bred hatred",
+            "explanation": "Corruption, police terror, anti-Buddhist bias and landlords ruined Diem’s standing."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Diem’s crackdown fuel the 1960 birth of the Vietcong?",
+            "answer": "Jailing critics pushed survivors underground onto northern trails into NLF ranks",
+            "explanation": "Jailing critics drove survivors underground into the National Liberation Front."
           }
         ]
       },
@@ -9306,7 +9576,8 @@ export default {
           "trigger": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
           "desc": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
           "connective": "Initially",
-          "prose_hash": "d9a08d55b1"
+          "prose_hash": "d9a08d55b1",
+          "heading": "How did Vietcong guerrillas use tunnels and booby traps?"
         },
         {
           "stage": 2,
@@ -9321,7 +9592,8 @@ export default {
           "trigger": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
           "desc": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
           "connective": "Consequently",
-          "prose_hash": "6f2227062a"
+          "prose_hash": "6f2227062a",
+          "heading": "Why could US bombs never close the Ho Chi Minh Trail?"
         },
         {
           "stage": 3,
@@ -9336,7 +9608,8 @@ export default {
           "trigger": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
           "desc": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
           "connective": "Crucially",
-          "prose_hash": "11be735c6b"
+          "prose_hash": "11be735c6b",
+          "heading": "Why did Search and Destroy anger South Vietnamese civilians?"
         },
         {
           "stage": 4,
@@ -9351,7 +9624,8 @@ export default {
           "trigger": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
           "desc": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
           "connective": "Therefore",
-          "prose_hash": "1de8073516"
+          "prose_hash": "1de8073516",
+          "heading": "Why did Rolling Thunder, napalm and Agent Orange fail?"
         },
         {
           "stage": 5,
@@ -9366,7 +9640,8 @@ export default {
           "trigger": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
           "desc": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
           "connective": "Ultimately",
-          "prose_hash": "698fc289e7"
+          "prose_hash": "698fc289e7",
+          "heading": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?"
         }
       ],
       "causal_domino_spine": {
@@ -9632,29 +9907,77 @@ export default {
       "vocab_cloze_text": "Outgunned in open fights, the Vietcong relied on [Guerrilla warfare], hidden [Booby traps], peasant scouts and deep [Cu Chi tunnels]. Arms travelled nightly down the [Ho Chi Minh Trail] on tough bicycles. US forces launched chopper [Search and Destroy] sweeps and cruel [Zippo raids], while planes dropped burning [Napalm] and toxic [Agent Orange] over rural hills.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l7_dn1",
             "stage": 1,
-            "question": "Why did the Strategic Hamlet Program help Vietcong recruitment?",
-            "answer": "Forcing peasants from village graves into fenced camps angered villagers.",
-            "explanation": "Forcing peasants from village graves into fenced camps angered villagers. (Last Lesson • KT 2.2)"
+            "tier": "anchor",
+            "question": "How many US advisers were in South Vietnam by 1963?",
+            "answer": "16,000",
+            "explanation": "Kennedy ordered an expansion of US advisers from 900 to 16,000."
           },
           {
-            "id": "aqa_conflict_asia_l7_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "What did the 1962 Strategic Hamlet Program force farmers to do?",
+            "answer": "Move into fenced, barbed-wire camps",
+            "explanation": "Strategic Hamlets forced farmers into barbed-wire camps."
+          },
+          {
             "stage": 2,
-            "question": "What legal power did the August 1964 Gulf of Tonkin Resolution give Johnson?",
-            "answer": "Broad power to take all necessary measures without declaring war.",
-            "explanation": "Broad power to take all necessary measures without declaring war. (Last Lesson • KT 2.2)"
+            "tier": "anchor",
+            "question": "Which 1963 protest by monk Thich Quang Duc shocked US voters?",
+            "answer": "He burned himself to death in Saigon",
+            "explanation": "Thich Quang Duc’s death on camera during the 1963 Buddhist Crisis shocked America."
           },
           {
-            "id": "aqa_conflict_asia_l7_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "What did US telegram Cable 243 tell Saigon generals in August 1963?",
+            "answer": "Washington backed plotters if Diem kept Nhu",
+            "explanation": "Cable 243 signalled US support for generals removing Diem."
+          },
+          {
             "stage": 3,
-            "question": "How did General Giap get heavy cannon into position at Dien Bien Phu in 1954?",
-            "answer": "Porters hauled dismantled guns up steep hills by hand.",
-            "explanation": "Porters hauled dismantled guns up steep hills by hand. (Earlier in Unit • KT 2.1)"
+            "tier": "anchor",
+            "question": "Which US ship clashed in the Gulf of Tonkin on 2 August 1964?",
+            "answer": "USS Maddox",
+            "explanation": "North Vietnamese boats fired on USS Maddox on 2 August 1964."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "What power did the August 1964 Gulf of Tonkin Resolution grant Johnson?",
+            "answer": "“All necessary measures” to repel attacks without declaring war",
+            "explanation": "The resolution let Johnson take “all necessary measures” without formal war."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "What was Operation Rolling Thunder, started in March 1965?",
+            "answer": "Three and a half years of heavy air raids on North Vietnam",
+            "explanation": "Operation Rolling Thunder began heavy air raids across North Vietnam in March 1965."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Diem’s overthrow in 1963 deepen US involvement?",
+            "answer": "Endless coups in Saigon left Washington tied to weak generals",
+            "explanation": "Removing Diem sparked unstable coups, pulling Johnson deeper into Saigon."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Lyndon B. Johnson escalate after Kennedy died in late 1963?",
+            "answer": "Johnson vowed not to lose Vietnam amid Saigon coups and sea clashes",
+            "explanation": "Johnson vowed he would not lose Vietnam and used Tonkin to act."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How far did US troop levels climb after the 1964 Tonkin Resolution?",
+            "answer": "From 16,000 advisers to 184,000 in 1965 and 536,000 in 1968",
+            "explanation": "Blank-cheque powers drove US troops to 184,000 in 1965 and 536,000 by 1968."
           }
         ]
       },
@@ -10733,7 +11056,8 @@ export default {
           "trigger": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "desc": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "connective": "Initially",
-          "prose_hash": "7f54dec2c8"
+          "prose_hash": "7f54dec2c8",
+          "heading": "What happened when the Tet Offensive began in January 1968?"
         },
         {
           "stage": 2,
@@ -10748,7 +11072,8 @@ export default {
           "trigger": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
           "desc": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
           "connective": "Consequently",
-          "prose_hash": "2589a32590"
+          "prose_hash": "2589a32590",
+          "heading": "Why did the Tet Offensive shock the USA despite NLF losses?"
         },
         {
           "stage": 3,
@@ -10763,7 +11088,8 @@ export default {
           "trigger": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
           "desc": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
           "connective": "Crucially",
-          "prose_hash": "164f28b5f5"
+          "prose_hash": "164f28b5f5",
+          "heading": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?"
         },
         {
           "stage": 4,
@@ -10778,7 +11104,8 @@ export default {
           "trigger": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "desc": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "connective": "Therefore",
-          "prose_hash": "13ae773f41"
+          "prose_hash": "13ae773f41",
+          "heading": "What happened at the village of My Lai in March 1968?"
         },
         {
           "stage": 5,
@@ -10793,7 +11120,8 @@ export default {
           "trigger": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
           "desc": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
           "connective": "Ultimately",
-          "prose_hash": "d789a650a5"
+          "prose_hash": "d789a650a5",
+          "heading": "How did Hugh Thompson stop My Lai and how was it exposed?"
         }
       ],
       "causal_domino_spine": {
@@ -10962,14 +11290,14 @@ export default {
         {
           "id": "aqa_conflict_asia_l8_source_e",
           "letter": "E",
-          "title": "Evidence Map From the Peers Commission Inquiry Into the My Lai Cover-Up (1970)",
-          "type": "Inquiry Evidence",
-          "provenance": "Declassified US Army / Peers Inquiry photo examining how My Lai reports were hidden.",
-          "citation": "Declassified US Army / Peers Inquiry photo examining how My Lai reports were hidden.",
+          "title": "Aerial Helicopter Evidence Photograph From the Peers Inquiry Into My Lai (March 1968 / 1970 Inquiry)",
+          "type": "Inquiry Evidence Photograph",
+          "provenance": "Declassified US Army / Peers Commission Inquiry aerial photograph from 16 March 1968 examining the My Lai assault and cover-up (NARA).",
+          "citation": "Declassified US Army / Peers Commission Inquiry aerial photograph from 16 March 1968 examining the My Lai assault and cover-up (NARA).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
           "question": "How does comparing Source E with Source B help explain why the My Lai scandal damaged the USA internationally by 1970?",
-          "model_answer": "Paired with Pham Thi Thuan’s memory, this Peers Inquiry photo shows US troops wrecked peaceful farm homes holding rice baskets, not enemy bunkers. Because it took whistleblower Ronald Ridenhour and reporter Seymour Hersh until 1969 to force exposure, critics saw both war crimes and Army deceit.",
+          "model_answer": "Paired with Pham Thi Thuan’s testimony, this Peers Inquiry aerial photograph shows smoke rising from burning peasant homes beside flooded rice paddies while US Army helicopters flew low overhead, with no enemy army fortifications visible. Because it took whistleblower Ronald Ridenhour and journalist Seymour Hersh until 1969 to force exposure, critics saw both war crimes and official Army cover-up.",
           "context": "The 1970 Peers Inquiry charged fourteen officers with hiding My Lai, though only Calley served house arrest.",
           "source_context": "The 1970 Peers Inquiry charged fourteen officers with hiding My Lai, though only Calley served house arrest.",
           "teacher_notes": {
@@ -10978,8 +11306,8 @@ export default {
           },
           "image": "/images/aqa_conflict_asia/l08_b5_peers_inquiry_my_lai_1970.jpg",
           "src": "/images/aqa_conflict_asia/l08_b5_peers_inquiry_my_lai_1970.jpg",
-          "image_alt": "Evidence Map From the Peers Commission Inquiry Into the My Lai Cover-Up (1970)",
-          "caption": "Peers Inquiry photo showing soldier SP4 Justin standing beside a wrecked peasant hut and empty rice winnowing basket."
+          "image_alt": "Aerial colour photograph taken from a US Army helicopter looking across green flooded rice paddies toward white smoke rising from burning homes at My Lai with another US Huey helicopter in flight",
+          "caption": "Colour aerial photograph entered in the 1970 Peers Commission Inquiry, viewed from inside a US Army helicopter looking over flooded paddies toward smoke rising from burning My Lai hamlet."
         }
       ],
       "vocab": [
@@ -11059,29 +11387,77 @@ export default {
       "vocab_cloze_text": "On 31 January 1968, 70,000 fighters launched the [Tet Offensive], striking Saigon’s US Embassy and [Hue]. Though the NLF lost 40,000 fighters, TV scenes opened a huge [Credibility gap], leading anchor [Walter Cronkite] to call stalemate and Johnson to step aside. Soon after, troops under Lieutenant [William Calley] committed the [My Lai Massacre], halted by pilot [Hugh Thompson] before reporter [Seymour Hersh] exposed the cover-up in 1969.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l8_dn1",
             "stage": 1,
-            "question": "Why did General Westmoreland’s body counts miss Vietcong survival before 1968?",
-            "answer": "Zippo raids angered villagers while Cu Chi tunnels and Trail bikes fed NLF strength.",
-            "explanation": "Zippo raids angered villagers while Cu Chi tunnels and Trail bikes fed NLF strength. (Last Lesson • KT 2.3)"
+            "tier": "anchor",
+            "question": "What underground site near Saigon hid Vietcong clinics and workshops?",
+            "answer": "Cu Chi tunnels",
+            "explanation": "The Cu Chi tunnels held underground bunk rooms, workshops and clinics."
           },
           {
-            "id": "aqa_conflict_asia_l8_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "How did Vietcong fighters dress to blend into southern fields?",
+            "answer": "Peasant black clothes without uniforms",
+            "explanation": "Fighters wore everyday peasant black clothes and melted back into fields."
+          },
+          {
             "stage": 2,
-            "question": "Why is Dr Đặng Thùy Trâm’s diary vital evidence of Vietnamese resilience?",
-            "answer": "It shows doctors and villagers kept clinics open under fierce US raids.",
-            "explanation": "It shows doctors and villagers kept clinics open under fierce US raids. (Last Lesson • KT 2.3)"
+            "tier": "anchor",
+            "question": "Through which two neighbours did the Ho Chi Minh Trail wind south?",
+            "answer": "Laos and Cambodia",
+            "explanation": "Mountain tracks wound through Laos and Cambodia."
           },
           {
-            "id": "aqa_conflict_asia_l8_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "How did young crews carry Soviet guns and Chinese rice along narrow bombed paths?",
+            "answer": "On tough bicycles",
+            "explanation": "Workers pushed heavy supplies on tough bicycles under thick tree cover."
+          },
+          {
             "stage": 3,
-            "question": "How did the 1964 Gulf of Tonkin Resolution let Johnson expand the war?",
-            "answer": "It gave blank-cheque power to act without formally declaring war.",
-            "explanation": "It gave blank-cheque power to act without formally declaring war. (Earlier in Unit • KT 2.2)"
+            "tier": "anchor",
+            "question": "Which US general chased enemy “body counts” with Search and Destroy?",
+            "answer": "William Westmoreland",
+            "explanation": "General William Westmoreland measured gains through body counts."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "What toxic spray did US aircraft drop across twenty million gallons to strip forest leaves?",
+            "answer": "Agent Orange",
+            "explanation": "Toxic Agent Orange stripped forest leaves and caused cancers."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "Who kept a moving wartime diary while running a hidden clinic in Quang Ngai?",
+            "answer": "Dr Đặng Thùy Trâm",
+            "explanation": "Hanoi doctor Dr Đặng Thùy Trâm kept a famous wartime field diary."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did peasant support and the Ho Chi Minh Trail sustain NLF guerrillas?",
+            "answer": "Trail bikes brought guns while villagers gave food, scouts and shelter",
+            "explanation": "Trail arms met village food, scouts and shelter inside South Vietnam."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why could chopper sweeps not defeat fighters backed by villagers and the Trail?",
+            "answer": "Guerrillas vanished or resupplied while Zippo raids angered farmers",
+            "explanation": "Chopper sweeps burned trust while NLF fighters sheltered with farmers and Trail supplies."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did heavy air power and chemicals miss Vietnam’s real strength?",
+            "answer": "Bombs could never break deep courage kept in her wartime notebooks",
+            "explanation": "No bomb load could break the deep personal courage recorded along the Trail."
           }
         ]
       },
@@ -12201,7 +12577,8 @@ export default {
           "trigger": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
           "desc": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
           "connective": "Initially",
-          "prose_hash": "3106b660a5"
+          "prose_hash": "3106b660a5",
+          "heading": "What did Nixon and Kissinger mean by Peace with Honour?"
         },
         {
           "stage": 2,
@@ -12216,7 +12593,8 @@ export default {
           "trigger": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
           "desc": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
           "connective": "Consequently",
-          "prose_hash": "6d1380238f"
+          "prose_hash": "6d1380238f",
+          "heading": "How did Vietnamisation change US troop numbers and ARVN?"
         },
         {
           "stage": 3,
@@ -12231,7 +12609,8 @@ export default {
           "trigger": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
           "desc": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
           "connective": "Crucially",
-          "prose_hash": "33e5dae19b"
+          "prose_hash": "33e5dae19b",
+          "heading": "Why did Nixon bomb Cambodia in secret from 1969?"
         },
         {
           "stage": 4,
@@ -12246,7 +12625,8 @@ export default {
           "trigger": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
           "desc": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
           "connective": "Therefore",
-          "prose_hash": "a8076d5221"
+          "prose_hash": "a8076d5221",
+          "heading": "Why did the 1970 Cambodia and 1971 Laos incursions fail?"
         },
         {
           "stage": 5,
@@ -12261,7 +12641,8 @@ export default {
           "trigger": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
           "desc": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
           "connective": "Ultimately",
-          "prose_hash": "5737191926"
+          "prose_hash": "5737191926",
+          "heading": "How did 1972 diplomacy and Linebacker bombing force talks?"
         }
       ],
       "causal_domino_spine": {
@@ -12527,29 +12908,77 @@ export default {
       "vocab_cloze_text": "Promising [Peace with Honour], President Nixon used [Vietnamisation] to bring US troops home while rebuilding [ARVN]. In secret, he followed [Madman Theory] via [Operation Menu] B-52 raids in Cambodia, then launched the 1970 [Cambodia incursion] and failed 1971 [Lam Son 719] raid into Laos. After Beijing and Moscow talks, fierce [Operation Linebacker] bombing in 1972 forced envoys back to Paris.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l9_dn1",
             "stage": 1,
-            "question": "Why did Walter Cronkite’s February 1968 broadcast shake President Johnson?",
-            "answer": "Trusted by Middle America, Cronkite called the war a stalemate.",
-            "explanation": "Trusted by Middle America, Cronkite called the war a stalemate. (Last Lesson • KT 2.4)"
+            "tier": "anchor",
+            "question": "How many fighters launched the Tet Offensive on 31 January 1968?",
+            "answer": "70,000 fighters",
+            "explanation": "70,000 Vietcong and North Vietnamese troops attacked over 100 targets."
           },
           {
-            "id": "aqa_conflict_asia_l9_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Which US compound in Saigon did nineteen fighters storm on TV?",
+            "answer": "US Embassy",
+            "explanation": "Nineteen fighters blasted into Saigon’s US Embassy yard on live TV."
+          },
+          {
             "stage": 2,
-            "question": "Who stopped killings at My Lai in 1968 and who exposed the cover-up in 1969?",
-            "answer": "Hugh Thompson rescued villagers; Ronald Ridenhour and Seymour Hersh exposed it.",
-            "explanation": "Hugh Thompson rescued villagers; Ronald Ridenhour and Seymour Hersh exposed it. (Last Lesson • KT 2.4)"
+            "tier": "anchor",
+            "question": "What was the US “credibility gap” in 1968?",
+            "answer": "The gulf between official boasts and bloody TV news film",
+            "explanation": "Live Embassy footage exposed a wide gap between official boasts and bloody news."
           },
           {
-            "id": "aqa_conflict_asia_l9_dn3",
             "stage": 3,
-            "question": "Why could US bombers never close the Ho Chi Minh Trail?",
-            "answer": "Porters repaired jungle paths through Laos and Cambodia every night.",
-            "explanation": "Porters repaired jungle paths through Laos and Cambodia every night. (Earlier in Unit • KT 2.3)"
+            "tier": "anchor",
+            "question": "What did trusted CBS anchor Walter Cronkite say in February 1968?",
+            "answer": "The war was mired in stalemate",
+            "explanation": "Walter Cronkite broadcast on 27 February 1968 that Vietnam was a stalemate."
+          },
+          {
+            "stage": 3,
+            "tier": "anchor",
+            "question": "What did President Johnson announce on TV on 31 March 1968?",
+            "answer": "Peace talks and his decision not to seek re-election",
+            "explanation": "Johnson opened peace talks and withdrew from seeking re-election."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Roughly how many unarmed villagers died at My Lai on 16 March 1968?",
+            "answer": "500 unarmed civilians",
+            "explanation": "Charlie Company killed roughly 500 unarmed civilians at My Lai."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Which platoon leader ordered troops forward to kill villagers at My Lai?",
+            "answer": "Lieutenant William Calley",
+            "explanation": "Lieutenant William Calley ordered troops forward at My Lai."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "How did Warrant Officer Hugh Thompson halt killing at My Lai?",
+            "answer": "He landed his chopper between US troops and villagers in rescue",
+            "explanation": "Hugh Thompson landed between Americans and villagers to rescue ten lives."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Tet and Cronkite trigger Johnson’s March 1968 decision?",
+            "answer": "Credibility loss plus requests for 206,000 more troops ended his re-election bid",
+            "explanation": "With 206,000 more troops requested after Tet, Cronkite’s verdict pushed LBJ out."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Thompson’s rescue and Hersh’s 1969 report expose My Lai?",
+            "answer": "Thompson saved survivors while 1969 reports broke Army officers’ cover-up",
+            "explanation": "Thompson’s rescue saved ten lives before 1969 exposure broke senior officers’ cover-up."
           }
         ]
       },
@@ -13636,7 +14065,8 @@ export default {
           "trigger": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
           "desc": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
           "connective": "Initially",
-          "prose_hash": "eca5358a65"
+          "prose_hash": "eca5358a65",
+          "heading": "How did television and the Fulbright Hearings weaken war support?"
         },
         {
           "stage": 2,
@@ -13651,7 +14081,8 @@ export default {
           "trigger": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
           "desc": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
           "connective": "Consequently",
-          "prose_hash": "135494f1a4"
+          "prose_hash": "135494f1a4",
+          "heading": "Why did the US draft spark protest from students and Black youth?"
         },
         {
           "stage": 3,
@@ -13666,7 +14097,8 @@ export default {
           "trigger": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "desc": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "connective": "Crucially",
-          "prose_hash": "264e8a8f40"
+          "prose_hash": "264e8a8f40",
+          "heading": "What happened at Kent State University on 4 May 1970?"
         },
         {
           "stage": 4,
@@ -13681,7 +14113,8 @@ export default {
           "trigger": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
           "desc": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
           "connective": "Therefore",
-          "prose_hash": "bc4deb60c4"
+          "prose_hash": "bc4deb60c4",
+          "heading": "Why did the 1971 Pentagon Papers shock US voters?"
         },
         {
           "stage": 5,
@@ -13696,7 +14129,8 @@ export default {
           "trigger": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
           "desc": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
           "connective": "Ultimately",
-          "prose_hash": "465a4e936e"
+          "prose_hash": "465a4e936e",
+          "heading": "How well did Nixon’s Silent Majority counter protests?"
         }
       ],
       "causal_domino_spine": {
@@ -13796,24 +14230,24 @@ export default {
         {
           "id": "aqa_conflict_asia_l10_source_b",
           "letter": "B",
-          "title": "Construction Workers Greeting President Nixon at the White House After the 1970 “Hard Hat” Marches",
+          "title": "Hard-Hat Shipyard Workers Greeting President Nixon in San Diego (4 January 1972)",
           "type": "Photograph",
-          "provenance": "NARA White House photo showing construction workers greeting Nixon, 1970.",
-          "citation": "NARA White House photo showing construction workers greeting Nixon, 1970.",
+          "provenance": "NARA White House Photo Office photograph (NAID 194751) by Ollie Atkins showing President Nixon shaking hands with workers at National Steel and Shipbuilding in San Diego, 4 January 1972.",
+          "citation": "NARA White House Photo Office photograph (NAID 194751), San Diego, 4 January 1972.",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does Source B challenge the idea that most Americans supported anti-war student protests in 1970?",
-          "model_answer": "Source B shows smiling union builders cheering Nixon right after 1970 New York clashes against student anti-war marchers. It proves deep class friction among older blue-collar workers towards campus demonstrators, helping Nixon hold Silent Majority support despite Kent State.",
-          "context": "Union leaders handed Nixon a white hard hat at the White House days after Kent State.",
-          "source_context": "Union leaders handed Nixon a white hard hat at the White House days after Kent State.",
+          "question": "How does Source B challenge the idea that most Americans united behind student anti-war protests between 1970 and 1972?",
+          "model_answer": "Source B shows smiling hard-hat shipyard workers leaning down from steel scaffolding to shake hands warmly with President Nixon in January 1972. Echoing earlier union rallies backing Nixon after Kent State in May 1970, it proves deep class divisions between blue-collar workers and campus demonstrators that helped Nixon rally his Silent Majority.",
+          "context": "After New York construction workers staged pro-Nixon 'Hard Hat' rallies in May 1970, Nixon courted blue-collar support on industrial visits such as this January 1972 San Diego shipyard stop.",
+          "source_context": "After New York construction workers staged pro-Nixon 'Hard Hat' rallies in May 1970, Nixon courted blue-collar support on industrial visits such as this January 1972 San Diego shipyard stop.",
           "teacher_notes": {
-            "source_context": "Union leaders handed Nixon a white hard hat at the White House days after Kent State. **Class Discussion:** Why did class anger divide builders from student protesters?",
+            "source_context": "After New York construction workers staged pro-Nixon 'Hard Hat' rallies in May 1970, Nixon courted blue-collar support on industrial visits such as this January 1972 San Diego shipyard stop. **Class Discussion:** Why did class anger divide builders from student protesters?",
             "class_discussion": "Why did class anger divide builders from student protesters?"
           },
           "image": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
           "src": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
-          "image_alt": "Construction Workers Greeting President Nixon at the White House After the 1970 “Hard Hat” Marches",
-          "caption": "Steel-helmeted construction workers shaking hands warmly with Richard Nixon after New York rallies."
+          "image_alt": "President Richard Nixon standing outdoors beside naval and security aides reaching up to shake hands with a hard-hat worker leaning down from shipyard scaffolding in San Diego on 4 January 1972",
+          "caption": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751)."
         },
         {
           "id": "aqa_conflict_asia_l10_source_c",
@@ -13959,29 +14393,77 @@ export default {
       "vocab_cloze_text": "Uncensored nightly news created a [Living-room war], echoed by televised Senate [Fulbright Hearings]. Anger over [Draft inequality] drove boxer [Muhammad Ali] to refuse call-up while civil rights leaders marched. Tragedy struck in May 1970 when Guardsmen killed four students at [Kent State], before [Daniel Ellsberg] leaked the [Pentagon Papers] in 1971. Yet Nixon kept his [Silent Majority] through 1972.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l10_dn1",
             "stage": 1,
-            "question": "Why did Nixon’s April 1970 Cambodia announcement spark fury on US campuses?",
-            "answer": "Students saw invading Cambodia as widening war instead of ending it.",
-            "explanation": "Students saw invading Cambodia as widening war instead of ending it. (Last Lesson • KT 3.1)"
+            "tier": "anchor",
+            "question": "Who helped Nixon direct secret Paris talks and Cold War strategy?",
+            "answer": "Henry Kissinger",
+            "explanation": "Adviser Henry Kissinger held secret Paris talks with Le Duc Tho."
           },
           {
-            "id": "aqa_conflict_asia_l10_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "What slogan summed up Nixon’s plan to leave Vietnam without defeat?",
+            "answer": "Peace with Honour",
+            "explanation": "Nixon won in November 1968 promising “Peace with Honour”."
+          },
+          {
             "stage": 2,
-            "question": "What did the 1971 Laos incursions (Lam Son 719) reveal about ARVN?",
-            "answer": "ARVN retreated in panic without US ground troops beside them.",
-            "explanation": "ARVN retreated in panic without US ground troops beside them. (Last Lesson • KT 3.1)"
+            "tier": "anchor",
+            "question": "What did Nixon’s policy of Vietnamisation aim to achieve?",
+            "answer": "Pull US troops home while training ARVN to fight alone",
+            "explanation": "Vietnamisation pulled US troops home while equipping ARVN to fight alone."
           },
           {
-            "id": "aqa_conflict_asia_l10_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "How far did US troop levels drop by late 1972?",
+            "answer": "Under 30,000",
+            "explanation": "US numbers fell from 536,000 in 1968 to under 30,000 by late 1972."
+          },
+          {
             "stage": 3,
-            "question": "What did CBS anchor Walter Cronkite tell US TV viewers in February 1968?",
-            "answer": "He said Vietnam was mired in stalemate and urged peace talks.",
-            "explanation": "He said Vietnam was mired in stalemate and urged peace talks. (Earlier in Unit • KT 2.4)"
+            "tier": "anchor",
+            "question": "What was Operation Menu, launched secretly in March 1969?",
+            "answer": "Secret US B-52 bombing raids on Cambodia",
+            "explanation": "Operation Menu sent B-52s across into neutral Cambodia from March 1969."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "How did the 1971 Laos incursions (Lam Son 719) turn out for ARVN?",
+            "answer": "ARVN divisions suffered heavy losses and fled in panic",
+            "explanation": "Lacking US infantry, ARVN took heavy losses and fled in panic."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "What was Nixon’s “Madman Theory” in 1969–1972?",
+            "answer": "Making Hanoi wonder if Nixon might strike with extreme force",
+            "explanation": "Nixon practised Madman Theory so Hanoi feared wild, extreme force."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why could US tanks and choppers not cure ARVN under Vietnamisation?",
+            "answer": "Corrupt officers, low pay and high desertion rates crippled ARVN",
+            "explanation": "Arms could not fix ARVN’s corrupt officers, low pay and high desertion."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Nixon keep Operation Menu secret while pulling ground troops home?",
+            "answer": "To scare Hanoi without letting voters and Congress stop wider bombing",
+            "explanation": "Nixon used secret bombing to scare Hanoi while publicising US troop cuts."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did 1970 Cambodia and 1971 Laos raids expose limits in Nixon’s policy?",
+            "answer": "Border raids failed to seal the Trail and proved ARVN fragile without US troops",
+            "explanation": "Even widening fighting across borders left ARVN unable to hold without US infantry."
           }
         ]
       },
@@ -14416,15 +14898,15 @@ export default {
             "spag_marks": 0,
             "time_minutes": 5,
             "provenance_pill": "★ Extension Forecast",
-            "question": "Source B opposes the claim that American working-class citizens united behind anti-war student protests in 1970. How do you know? [4 marks]",
+            "question": "Source B opposes the claim that American working-class citizens united behind anti-war student protests in 1970–1972. How do you know? [4 marks]",
             "source_stimuli": [
               {
                 "label": "Source B",
-                "title": "Hard Hat Construction Workers Meeting President Nixon (1970)",
-                "provenance": "White House NARA photograph, 1970.",
+                "title": "Hard-Hat Shipyard Workers Greeting President Nixon in San Diego (4 January 1972)",
+                "provenance": "NARA White House Photo Office photograph (NAID 194751) by Ollie Atkins, San Diego, 4 January 1972.",
                 "type": "image",
                 "image": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
-                "caption": "Construction workers smiling and shaking hands with President Nixon after New York rallies.",
+                "caption": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751).",
                 "quote": null
               }
             ],
@@ -14435,24 +14917,24 @@ export default {
               "tier_2m": {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
-                "text": "<p>Source B shows construction workers smiling and reaching out to shake hands with President Nixon because many workers supported him against student marchers.</p>",
+                "text": "<p>Source B shows hard-hat shipyard workers smiling and leaning down from scaffolding to shake hands with President Nixon because many workers supported him against student marchers.</p>",
                 "verdict": "Correct observation; needs Silent Majority/1970 context."
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
-                "text": "<p>Source B shows helmeted construction workers eagerly shaking President Nixon’s hand at the White House in 1970. New York Hard Hat rallies clashed directly with anti-war students after Kent State, backing Nixon’s Silent Majority promise of “Peace with Honour” against protesters.</p>",
+                "text": "<p>Source B shows hard-hat shipyard workers leaning from scaffolding to shake President Nixon’s hand in San Diego on 4 January 1972. Echoing 1970 New York Hard Hat rallies against anti-war students after Kent State, it proves blue-collar workers backed Nixon’s Silent Majority pledge of “Peace with Honour”.</p>",
                 "verdict": "Solid link between greeting, Hard Hat rallies, and Silent Majority."
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
-                "text": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted builders are crowding enthusiastically to shake President Nixon’s hand inside the White House. After May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, union Hard Hats rallied behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
+                "text": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted shipyard workers are leaning down from scaffolding to shake President Nixon’s hand warmly in San Diego on 4 January 1972. Following May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, blue-collar workers continued rallying behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
                 "verdict": "Visual proof grounded firmly in May 1970 Hard Hat vs student conflict."
               }
             },
-            "model_answer": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted builders are crowding enthusiastically to shake President Nixon’s hand inside the White House. After May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, union Hard Hats rallied behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
-            "model": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted builders are crowding enthusiastically to shake President Nixon’s hand inside the White House. After May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, union Hard Hats rallied behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
+            "model_answer": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted shipyard workers are leaning down from scaffolding to shake President Nixon’s hand warmly in San Diego on 4 January 1972. Following May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, blue-collar workers continued rallying behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
+            "model": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted shipyard workers are leaning down from scaffolding to shake President Nixon’s hand warmly in San Diego on 4 January 1972. Following May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, blue-collar workers continued rallying behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
             "inWorkbook": false,
             "workbook_badge": "Extension Practice • App Only",
             "scaffolding": {
@@ -15022,7 +15504,8 @@ export default {
           "trigger": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
           "desc": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
           "connective": "Initially",
-          "prose_hash": "23db4cc38c"
+          "prose_hash": "23db4cc38c",
+          "heading": "What did the 1973 Paris Peace Accords agree?"
         },
         {
           "stage": 2,
@@ -15037,7 +15520,8 @@ export default {
           "trigger": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
           "desc": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
           "connective": "Consequently",
-          "prose_hash": "c83bd0d272"
+          "prose_hash": "c83bd0d272",
+          "heading": "How did direct US combat involvement end in March 1973?"
         },
         {
           "stage": 3,
@@ -15052,7 +15536,8 @@ export default {
           "trigger": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
           "desc": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
           "connective": "Crucially",
-          "prose_hash": "1f3655a49e"
+          "prose_hash": "1f3655a49e",
+          "heading": "Why could the US not rescue South Vietnam in 1973–1975?"
         },
         {
           "stage": 4,
@@ -15067,7 +15552,8 @@ export default {
           "trigger": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
           "desc": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
           "connective": "Therefore",
-          "prose_hash": "5d4372c379"
+          "prose_hash": "5d4372c379",
+          "heading": "Why did ARVN collapse inside eight weeks in spring 1975?"
         },
         {
           "stage": 5,
@@ -15082,7 +15568,8 @@ export default {
           "trigger": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
           "desc": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
           "connective": "Ultimately",
-          "prose_hash": "5c66c8bd0b"
+          "prose_hash": "5c66c8bd0b",
+          "heading": "What happened during the April 1975 Fall of Saigon?"
         }
       ],
       "causal_domino_spine": {
@@ -15351,29 +15838,77 @@ export default {
       "vocab_cloze_text": "On 27 January 1973, Kissinger, [Le Duc Tho] and [Nguyễn Thị Bình] signed the [Paris Peace Accords], pulling US troops home and freeing 591 POWs in [Operation Homecoming]. Soon the [Watergate scandal] ended Nixon’s rule while Congress passed the [War Powers Act] and cut funds. During Hanoi’s 1975 [Spring Offensive], choppers flew [Operation Frequent Wind] before Saigon fell on 30 April 1975.",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l11_dn1",
             "stage": 1,
-            "question": "What did Daniel Ellsberg’s 1971 Pentagon Papers reveal to voters?",
-            "answer": "Four US presidents planned wider escalation while promising peace.",
-            "explanation": "Four US presidents planned wider escalation while promising peace. (Last Lesson • KT 3.2)"
+            "tier": "anchor",
+            "question": "Why was Vietnam called America’s first “living-room war”?",
+            "answer": "Uncensored reporters filmed burning huts and wounded troops for nightly television",
+            "explanation": "Reporters faced no censorship and sent nightly TV footage straight into family homes."
           },
           {
-            "id": "aqa_conflict_asia_l11_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Which Senator ran televised hearings full of sharp Vietnam criticism?",
+            "answer": "J. William Fulbright",
+            "explanation": "Senator J. William Fulbright aired televised hearings questioning official boasts."
+          },
+          {
             "stage": 2,
-            "question": "Why did the May 1970 Kent State shootings split the USA deeply?",
-            "answer": "400 colleges struck over Cambodia while conservative voters backed Nixon.",
-            "explanation": "400 colleges struck over Cambodia while conservative voters backed Nixon. (Last Lesson • KT 3.2)"
+            "tier": "anchor",
+            "question": "Who suffered most under US draft inequality before 1970?",
+            "answer": "Working-class and Black youth",
+            "explanation": "College rules shielded richer youths while working-class and Black youth died at higher rates."
           },
           {
-            "id": "aqa_conflict_asia_l11_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "Why did boxing champion Muhammad Ali lose his world title in 1967?",
+            "answer": "He refused army call-up on moral grounds",
+            "explanation": "Muhammad Ali refused army call-up on moral grounds and lost his crown."
+          },
+          {
             "stage": 3,
-            "question": "What did Nixon’s December 1972 Linebacker II bombing aim to force?",
-            "answer": "It pushed Hanoi envoys back to sign peace terms in Paris.",
-            "explanation": "It pushed Hanoi envoys back to sign peace terms in Paris. (Earlier in Unit • KT 3.1)"
+            "tier": "anchor",
+            "question": "How many unarmed students died in the Kent State shootings on 4 May 1970?",
+            "answer": "Four unarmed students",
+            "explanation": "Ohio National Guard troops shot dead four unarmed students at Kent State University."
+          },
+          {
+            "stage": 3,
+            "tier": "anchor",
+            "question": "What event sparked the student strikes leading to Kent State?",
+            "answer": "Nixon’s April 1970 Cambodia raid",
+            "explanation": "Anger over Nixon’s April 1970 Cambodia raid triggered nationwide college strikes."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "Who leaked the secret Pentagon Papers in June 1971?",
+            "answer": "Daniel Ellsberg",
+            "explanation": "Analyst Daniel Ellsberg leaked the 47-volume Pentagon Papers in 1971."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "Who made up Nixon’s “Silent Majority” in 1969?",
+            "answer": "Blue-collar families and Hard Hat workers angered when groups insulted drafted soldiers",
+            "explanation": "Blue-collar families and patriots dismayed by militant flags backed Nixon’s Silent Majority."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Martin Luther King Jr oppose the war alongside youth and TV critics?",
+            "answer": "Billions spent on war starved poor towns while Black youth died in Vietnam",
+            "explanation": "Martin Luther King Jr linked war spending and draft inequality to poverty at home."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Kent State (1970) and the Pentagon Papers (1971) work together?",
+            "answer": "Campus shootings and leaked official lies shattered congressional trust in presidents",
+            "explanation": "Dead students on campus plus leaked presidential deceit ended congressional trust."
           }
         ]
       },
@@ -16494,7 +17029,8 @@ export default {
           "trigger": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "desc": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "connective": "Initially",
-          "prose_hash": "09079caa64"
+          "prose_hash": "09079caa64",
+          "heading": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?"
         },
         {
           "stage": 2,
@@ -16509,7 +17045,8 @@ export default {
           "trigger": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
           "desc": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
           "connective": "Consequently",
-          "prose_hash": "9fd9d4be7b"
+          "prose_hash": "9fd9d4be7b",
+          "heading": "How did US tactics and weak South Vietnamese allies reinforce failure?"
         },
         {
           "stage": 3,
@@ -16524,7 +17061,8 @@ export default {
           "trigger": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
           "desc": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
           "connective": "Crucially",
-          "prose_hash": "a2b7ecce97"
+          "prose_hash": "a2b7ecce97",
+          "heading": "How did US TV, protest and cost weaken the war effort?"
         },
         {
           "stage": 4,
@@ -16539,7 +17077,8 @@ export default {
           "trigger": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
           "desc": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
           "connective": "Therefore",
-          "prose_hash": "187ecd8a07"
+          "prose_hash": "187ecd8a07",
+          "heading": "Which factor best explains why US policy failed in Vietnam?"
         },
         {
           "stage": 5,
@@ -16554,7 +17093,8 @@ export default {
           "trigger": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
           "desc": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
           "connective": "Ultimately",
-          "prose_hash": "c9386578c3"
+          "prose_hash": "c9386578c3",
+          "heading": "What lasting human and political legacy did Vietnam leave?"
         }
       ],
       "causal_domino_spine": {
@@ -16820,29 +17360,77 @@ export default {
       "vocab_cloze_text": "Washington misread a [Nationalist revolution] purely as Soviet expansion, fighting a costly war of [Attrition] costing [$168 billion] and [58,000 US dead]. Tactical flaws, [ARVN desertion], protests and Hanoi’s resolve hurt US Cold War [Credibility]. After 1975, shattered Indochina saw desperate [Boat people] refugees while America entered decades of [Vietnam Syndrome].",
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_conflict_asia_l12_dn1",
             "stage": 1,
-            "question": "Why could President Ford not send US bombers back to save Saigon in March 1975?",
-            "answer": "Watergate, the 1973 War Powers Act and aid cuts blocked US return.",
-            "explanation": "Watergate, the 1973 War Powers Act and aid cuts blocked US return. (Last Lesson • KT 3.3)"
+            "tier": "anchor",
+            "question": "Who spoke for the southern PRG beside Kissinger and Le Duc Tho at Paris?",
+            "answer": "Nguyễn Thị Bình",
+            "explanation": "PRG diplomat Nguyễn Thị Bình signed the January 1973 Paris Peace Accords."
           },
           {
-            "id": "aqa_conflict_asia_l12_dn2",
+            "stage": 1,
+            "tier": "anchor",
+            "question": "Who negotiated the Paris deal for the USA and North Vietnam?",
+            "answer": "Henry Kissinger and Le Duc Tho",
+            "explanation": "Henry Kissinger and Le Duc Tho negotiated the 27 January 1973 treaty."
+          },
+          {
             "stage": 2,
-            "question": "What happened during Operation Frequent Wind on 29–30 April 1975?",
-            "answer": "US choppers lifted 7,000+ evacuees offshore before Saigon fell.",
-            "explanation": "US choppers lifted 7,000+ evacuees offshore before Saigon fell. (Last Lesson • KT 3.3)"
+            "tier": "anchor",
+            "question": "What was Operation Homecoming in early 1973?",
+            "answer": "Hanoi freeing 591 US prisoners of war",
+            "explanation": "Operation Homecoming brought 591 US POWs home to cheering crowds."
           },
           {
-            "id": "aqa_conflict_asia_l12_dn3",
+            "stage": 2,
+            "tier": "anchor",
+            "question": "When did the last US combat units finish withdrawing from Saigon?",
+            "answer": "29 March 1973",
+            "explanation": "Withdrawal of US forces finished on 29 March 1973."
+          },
+          {
             "stage": 3,
-            "question": "Why did Tet 1968 weaken US support despite heavy Vietcong losses?",
-            "answer": "TV scenes at Saigon’s Embassy blew open the credibility gap.",
-            "explanation": "TV scenes at Saigon’s Embassy blew open the credibility gap. (Earlier in Unit • KT 2.4)"
+            "tier": "anchor",
+            "question": "What did the November 1973 War Powers Act require?",
+            "answer": "Congress approval within sixty days of US troop moves",
+            "explanation": "Passed over Nixon’s veto, it required congressional approval within 60 days."
+          },
+          {
+            "stage": 4,
+            "tier": "anchor",
+            "question": "How fast did Hanoi’s 1975 Spring Offensive reach Saigon?",
+            "answer": "Fifty-five days (March–April)",
+            "explanation": "Starting in March 1975, Hanoi crushed ARVN in fifty-five days."
+          },
+          {
+            "stage": 5,
+            "tier": "anchor",
+            "question": "What was Operation Frequent Wind in April 1975?",
+            "answer": "US choppers lifting seven thousand evacuees out to ships",
+            "explanation": "Choppers airlifted 7,000+ Americans and Vietnamese offshore to ships like USS Midway."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Operation Homecoming reduce US interest in guarding Saigon?",
+            "answer": "Once 591 POWs and US troops left by March, war seemed finished",
+            "explanation": "With US troops out and POWs home, families treated Vietnam as finished."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Watergate and the War Powers Act break Nixon’s promise to Saigon?",
+            "answer": "With Nixon gone and funds cut, Ford could not return US air support",
+            "explanation": "Watergate, War Powers Act and aid cuts blocked any US bombing return."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Hue and Da Nang fall so fast in March 1975?",
+            "answer": "Short of fuel and parts, ARVN fled under panicked retreat orders",
+            "explanation": "Starved of US aid and air support, panicked ARVN units crumbled rapidly."
           }
         ]
       },

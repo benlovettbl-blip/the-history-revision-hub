@@ -96,7 +96,7 @@
       "title": "KT 1.2: UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)",
       "eyebrow": "LESSON SCENE SETTER • KT 1.2 (Jun–Oct 1950)",
       "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
-      "credit": "Four LSTs Unloading Supplies on Red Beach at Inchon (16 September 1950) • Wikimedia Commons / Archival Collection",
+      "credit": "First Lieutenant Baldomero Lopez Leading US Marines Over the Inchon Seawall (15 September 1950) • Wikimedia Commons / U.S. Marine Corps (Public Domain)",
       "styleSuffix": "speaking with atmospheric historical clarity",
       "beats": [
         {
@@ -260,7 +260,7 @@
       "title": "KT 1.4: Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)",
       "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1951–1953)",
       "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
-      "credit": "US Soldiers in Bunker and Trench Line Along the 38th Parallel Stalemate Front (1952) • Wikimedia Commons / Archival Collection",
+      "credit": "US M4A3E8 Sherman Tank Firing Near Napalm Ridge During the Korean Stalemate (11 May 1952) • U.S. Army Signal Corps 111-SC-398704 / Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with atmospheric historical clarity",
       "beats": [
         {
@@ -458,7 +458,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_conflict_asia_l6_source_a"
+        "aqa_conflict_asia_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_s1_cable_243_1963.jpg"
@@ -1319,7 +1319,7 @@
           "scale": 2.0,
           "originX": 68,
           "originY": 75,
-          "text": "Look closely at the embroidered silver pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
+          "text": "Look closely at the dark embroidered pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
         },
         {
           "id": "b2",
