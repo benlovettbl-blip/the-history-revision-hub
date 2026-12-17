@@ -429,7 +429,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "monarchy_religion_power_l1_src_d"
+        "monarchy_religion_power_l1_src_c"
       ],
       "matchImageSubstrings": [
         "mrp_l1_s3_great_bible_frontispiece_1539.jpg"
@@ -989,7 +989,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "monarchy_religion_power_l5_src_d"
+        "monarchy_religion_power_l5_src_c"
       ],
       "matchImageSubstrings": [
         "hobbes_leviathan_frontispiece_1651.jpg"

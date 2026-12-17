@@ -85,41 +85,6 @@
       "badge": "Governor-General Lord William Be…",
       "updatedAt": "2026-11-23T23:07:23.742Z"
     },
-    "lesson_3_sA": {
-      "hash": "e994cbdc98736e54",
-      "bytes": 104588,
-      "voiceKey": "female_historian",
-      "badge": "Reference Map",
-      "updatedAt": "2026-11-23T23:12:33.709Z"
-    },
-    "lesson_3_sB": {
-      "hash": "75b5297164425e58",
-      "bytes": 93740,
-      "voiceKey": "male_historian",
-      "badge": "Sepoy Grievance over the Greased…",
-      "updatedAt": "2026-11-23T23:07:24.709Z"
-    },
-    "lesson_3_sC": {
-      "hash": "b4b0a47f02393a60",
-      "bytes": 132620,
-      "voiceKey": "male_historian",
-      "badge": "The Azamgarh Proclamation",
-      "updatedAt": "2026-11-23T23:07:25.101Z"
-    },
-    "lesson_3_sD": {
-      "hash": "f2a60c98f656c0a9",
-      "bytes": 107468,
-      "voiceKey": "female_historian",
-      "badge": "Contemporary Portrait of Rani La…",
-      "updatedAt": "2026-12-15T15:04:57.963Z"
-    },
-    "lesson_3_sE": {
-      "hash": "ed4288c94dea9031",
-      "bytes": 173996,
-      "voiceKey": "female_historian",
-      "badge": "Begum Hazrat Mahal’s Reply to Qu…",
-      "updatedAt": "2026-12-06T07:20:29.046Z"
-    },
     "lesson_4_sB": {
       "hash": "88565f56845d6cbe",
       "bytes": 264908,
@@ -161,6 +126,41 @@
       "voiceKey": "male_historian",
       "badge": "Harold Macmillan",
       "updatedAt": "2026-12-13T13:34:18.223Z"
+    },
+    "lesson_3_sA": {
+      "hash": "75b5297164425e58",
+      "bytes": 93740,
+      "voiceKey": "male_historian",
+      "badge": "Sepoy Grievance over the Greased…",
+      "updatedAt": "2026-11-23T23:07:24.709Z"
+    },
+    "lesson_3_sB": {
+      "hash": "e994cbdc98736e54",
+      "bytes": 104588,
+      "voiceKey": "female_historian",
+      "badge": "Reference Map",
+      "updatedAt": "2026-11-23T23:12:33.709Z"
+    },
+    "lesson_3_sC": {
+      "hash": "b4b0a47f02393a60",
+      "bytes": 132620,
+      "voiceKey": "male_historian",
+      "badge": "The Azamgarh Proclamation",
+      "updatedAt": "2026-11-23T23:07:25.101Z"
+    },
+    "lesson_3_sD": {
+      "hash": "f2a60c98f656c0a9",
+      "bytes": 107468,
+      "voiceKey": "female_historian",
+      "badge": "Contemporary Portrait of Rani La…",
+      "updatedAt": "2026-12-15T15:04:57.963Z"
+    },
+    "lesson_3_sE": {
+      "hash": "ed4288c94dea9031",
+      "bytes": 173996,
+      "voiceKey": "female_historian",
+      "badge": "Begum Hazrat Mahal’s Reply to Qu…",
+      "updatedAt": "2026-12-06T07:20:29.046Z"
     }
   }
 }

@@ -627,30 +627,6 @@ export default {
             "discussion_prompt": "Who gained the most from the Navigation Acts, and why did colonial merchants resent them?",
             "prose_hash": "7ef53e1621e3"
           },
-          "source": {
-            "letter": "A",
-            "title": "Source A (Parliamentary Statute): The Navigation Act (1660)",
-            "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
-            "text": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
-            "caption": "Statutory text of the Navigation Act compelling all colonial raw materials to travel in English-owned, English-crewed merchant vessels.",
-            "id": "sbe_l1_src_a",
-            "question": "Why did Parliament pass the Navigation Acts to restrict how colonial goods could be transported?",
-            "question_badge": "Author’s Purpose",
-            "question_type": "Author’s Purpose",
-            "model_answer": "Parliament passed the Navigation Acts to lock out rival Dutch and French shipping, ensuring raw materials like sugar and cotton flowed exclusively through British ports to enrich domestic shipbuilders, merchants, and Crown customs revenues.",
-            "citation": "Statutes of the Realm, Parliamentary Archives, Westminster.",
-            "source_context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade.",
-            "teacher_notes": {
-              "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
-              "hinge_question": "How did forcing colonies to use only British ships help fund the growth of the Royal Navy?"
-            },
-            "type": "written",
-            "provenance": "Statutes of the Realm, 12 Cha. II c. 18 (Parliament of England, 1660; enforced across the Atlantic Empire until 1849).",
-            "content": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
-            "badge": "Author’s Purpose",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_1_sA.mp3",
-            "studio_voice_label": "The Navigation Act (1660)"
-          },
           "sources": [
             {
               "letter": "A",
@@ -674,7 +650,10 @@ export default {
               "content": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
               "badge": "Author’s Purpose",
               "studio_audio": "/audio/sources/second_british_empire/lesson_1_sA.mp3",
-              "studio_voice_label": "The Navigation Act (1660)"
+              "studio_voice_label": "The Navigation Act (1660)",
+              "target_stage": 1,
+              "evidential_move": "Enforces Closed Colonial Trade by Law",
+              "story_bridge": "Setting out the legal engine of mercantilism, Parliament’s Navigation Act barred foreign vessels from colonial ports so sugar, cotton, and customs profits flowed exclusively to Britain."
             }
           ]
         },
@@ -688,30 +667,6 @@ export default {
           "image": "/images/battle_of_trafalgar_turner.jpg",
           "caption": "J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (1822–1824, National Maritime Museum BHC0565): Admiral Lord Nelson’s flagship HMS Victory pierces the Franco-Spanish battle line, securing over a century of Royal Navy mastery across global trade routes.",
           "image_alt": "J. M. W. Turner’s oil painting The Battle of Trafalgar, 21 October 1805 showing Admiral Lord Nelson’s three-deck flagship HMS Victory towering amid cannon smoke, torn sails, and sailors in lifeboats",
-          "source": {
-            "letter": "B",
-            "title": "Source B (Official Naval Dispatch): Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)",
-            "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
-            "text": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
-            "caption": "Official Admiralty battle report written the day after Trafalgar recording Nelson’s two-column breakthrough against the combined Franco-Spanish fleet.",
-            "id": "sbe_l1_src_b",
-            "question": "What can you infer from Source B about why the Battle of Trafalgar was a decisive turning point for British sea power?",
-            "question_badge": "Source Inference",
-            "question_type": "Source Inference",
-            "model_answer": "Source B shows that Nelson’s aggressive two-column tactic shattered the combined fleets of Britain’s two main naval rivals—capturing nineteen warships in a single afternoon—leaving the Royal Navy unchallenged across global sea lanes for the next century.",
-            "citation": "The National Archives, Kew (ADM 1/509) / The London Gazette.",
-            "source_context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet.",
-            "teacher_notes": {
-              "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
-              "hinge_question": "Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?"
-            },
-            "type": "written",
-            "provenance": "Vice-Admiral Cuthbert Collingwood aboard HMS Euryalus off Cape Trafalgar, Official Dispatch to the Admiralty, published in The London Gazette Extraordinary (6 November 1805).",
-            "content": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
-            "badge": "Source Inference",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_1_sB.mp3",
-            "studio_voice_label": "Vice-Admiral Cuthbert Collingwoo…"
-          },
           "sources": [
             {
               "letter": "B",
@@ -735,7 +690,10 @@ export default {
               "content": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
               "badge": "Source Inference",
               "studio_audio": "/audio/sources/second_british_empire/lesson_1_sB.mp3",
-              "studio_voice_label": "Vice-Admiral Cuthbert Collingwoo…"
+              "studio_voice_label": "Vice-Admiral Cuthbert Collingwoo…",
+              "target_stage": 2,
+              "evidential_move": "Reports Nelson’s Tactical Breakthrough at Sea",
+              "story_bridge": "Written the morning after Nelson fell aboard HMS Victory, Admiral Collingwood’s official report confirms how splitting the Franco-Spanish line in two columns secured British ocean dominance."
             }
           ]
         },
@@ -749,27 +707,18 @@ export default {
           "image": "/images/portsmouth_map.jpg",
           "caption": "Admiralty Survey Plan: 'A Plan of His Majesty’s Dock Yard at Portsmouth, 1774' (British Library Maps K.Top.14.42): Mapping the Great Basin, dry docks, Double Rope House, and slipways of the vast naval base where Marc Brunel installed steam-powered block mills in 1803.",
           "image_alt": "Hand-coloured 1774 Admiralty survey map titled A Plan of His Majesty’s Dock Yard at Portsmouth, 1774 showing the Great Basin, dry docks, building slips, Double Rope House, and timber yards",
-          "source": {
-            "letter": "C",
-            "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-            "context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
-            "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
-            "caption": "Source C: Walter Crane, Imperial Federation Map of the World Showing the Extent of the British Empire in 1886 (Supplement to The Graphic, 24 July 1886, statistical data by Capt. J. C. R. Colomb MP), placing Britain at the centre of global steamship lanes.",
-            "id": "sbe_l1_src_c",
-            "question": "What does this world map suggest about how Victorians felt about Britain's place in the world?",
-            "question_badge": "Source Inference",
-            "question_type": "Source Inference",
-            "model_answer": "By placing Britain right in the centre of the world and colouring its colonies bright pink, the map suggests Victorians believed Britain was the natural ruler and leader of the entire globe.",
-            "citation": "Walter Crane • Published in The Graphic, 1886 / British Library.",
-            "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
-            "teacher_notes": {
-              "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
-              "hinge_question": "Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?"
-            },
-            "type": "visual",
-            "src": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
-            "image_alt": "Walter Crane’s colour 1886 Imperial Federation Map of the World published in The Graphic showing British territories shaded red across five continents framed by Britannia seated on a globe above Atlas with allegorical figures under banners reading FREEDOM, FRATERNITY, FEDERATION"
-          },
+          "sources": []
+        },
+        {
+          "theme_heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
+          "title": "HMS Warrior & The Ironclad Revolution (1860–1861)",
+          "heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
+          "image": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
+          "image_alt": "Archival 1860s Royal Navy broadside photograph of the iron-hulled steam frigate HMS Warrior afloat showing her long black hull pierced with gunports, twin steam funnels, and three tall square-rigged masts",
+          "caption": "Archival Broadside Photograph of Ironclad Warship HMS Warrior (c. 1861–1867, Royal Navy): Built with 4.5-inch wrought-iron armour backed by eighteen inches of solid teak and twin steam engines, Warrior rendered traditional wooden battleships obsolete overnight.",
           "sources": [
             {
               "letter": "C",
@@ -790,42 +739,11 @@ export default {
               },
               "type": "visual",
               "src": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
-              "image_alt": "Walter Crane’s colour 1886 Imperial Federation Map of the World published in The Graphic showing British territories shaded red across five continents framed by Britannia seated on a globe above Atlas with allegorical figures under banners reading FREEDOM, FRATERNITY, FEDERATION"
-            }
-          ]
-        },
-        {
-          "theme_heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
-          "title": "HMS Warrior & The Ironclad Revolution (1860–1861)",
-          "heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching <strong>HMS <em>Warrior</em></strong> on the River Thames in 1860. She paired tall sailing masts with twin steam engines and four-inch iron armour bolted over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">Heavy cannon shells bounced harmlessly off her black hull during gunnery tests. Faster than any wooden vessel and too tough to pierce, she could outrun anything she could not outgun. Proud oak ships like Nelson’s <em>Victory</em> became relics at a stroke.</p>",
-          "image": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
-          "image_alt": "Archival 1860s Royal Navy broadside photograph of the iron-hulled steam frigate HMS Warrior afloat showing her long black hull pierced with gunports, twin steam funnels, and three tall square-rigged masts",
-          "caption": "Archival Broadside Photograph of Ironclad Warship HMS Warrior (c. 1861–1867, Royal Navy): Built with 4.5-inch wrought-iron armour backed by eighteen inches of solid teak and twin steam engines, Warrior rendered traditional wooden battleships obsolete overnight.",
-          "source": {
-            "letter": "D",
-            "title": "Source D (Visual Record): HMS Warrior at Portsmouth Royal Dockyard (1860)",
-            "context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
-            "image": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
-            "caption": "Source D: HMS Warrior (launched 1860), Britain’s revolutionary iron-hulled, steam-powered armoured frigate permanently berthed at Portsmouth Historic Dockyard.",
-            "id": "sbe_l1_src_d",
-            "question": "How did iron-hulled steam warships like HMS Warrior help Britain control its global empire?",
-            "question_badge": "Technology & Power",
-            "question_type": "Technology & Power",
-            "model_answer": "Its thick iron armour and powerful steam engine allowed it to crush enemy wooden fleets and travel anywhere in the world regardless of the wind, making British naval power unbeatable.",
-            "citation": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
-            "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
-            "teacher_notes": {
-              "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
-              "hinge_question": "How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?"
+              "image_alt": "Walter Crane’s colour 1886 Imperial Federation Map of the World published in The Graphic showing British territories shaded red across five continents framed by Britannia seated on a globe above Atlas with allegorical figures under banners reading FREEDOM, FRATERNITY, FEDERATION",
+              "target_stage": 4,
+              "evidential_move": "Critiques Global Sea Power From Below",
+              "story_bridge": "Published as steamships and ironclads linked pink-shaded colonies across the globe, Walter Crane’s 1886 map places Britain centre stage while quietly showing straining workers holding up empire."
             },
-            "type": "visual",
-            "src": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
-            "image_alt": "Full-resolution harbour photograph of Britain’s 1860 iron-hulled, three-masted steam warship HMS Warrior berthed alongside the HMS Warrior jetty at Portsmouth Historic Dockyard"
-          },
-          "sources": [
             {
               "letter": "D",
               "title": "Source D (Visual Record): HMS Warrior at Portsmouth Royal Dockyard (1860)",
@@ -845,9 +763,13 @@ export default {
               },
               "type": "visual",
               "src": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
-              "image_alt": "Full-resolution harbour photograph of Britain’s 1860 iron-hulled, three-masted steam warship HMS Warrior berthed alongside the HMS Warrior jetty at Portsmouth Historic Dockyard"
+              "image_alt": "Full-resolution harbour photograph of Britain’s 1860 iron-hulled, three-masted steam warship HMS Warrior berthed alongside the HMS Warrior jetty at Portsmouth Historic Dockyard",
+              "target_stage": 4,
+              "evidential_move": "Evidences Steam and Iron Naval Revolution",
+              "story_bridge": "Launched in 1860 with thick iron plates and twin steam engines, HMS Warrior shows the industrial firepower that protected global Victorian trade routes and rendered wooden hulls obsolete."
             }
-          ]
+          ],
+          "pair_bridge": "Global steamship world map vs ironclad steam warship"
         },
         {
           "theme_heading": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
@@ -859,30 +781,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l1_b4_royal_navy_spithead_fleet.jpg",
           "caption": "'Steam Tactics of the Reserve Squadron' — Royal Navy Armoured Warships HMS Thunderer, HMS Warspite, and HMS Galatea (Charles de Lacy, Illustrated London News, July 1897): Expanded under the £21.5 million Naval Defence Act of 1889 to uphold Britain’s Two-Power Standard.",
           "image_alt": "Illustrated London News engraving by Charles de Lacy titled THE NAVAL MANOEUVRES — STEAM TACTICS OF THE RESERVE SQUADRON showing Victorian armoured warships HMS Thunderer, HMS Warspite, and HMS Galatea ploughing through heavy seas",
-          "source": {
-            "letter": "E",
-            "title": "Source E (Sailor Memoir): William Robinson (\"Jack Nastyface\"), Nautical Economy (1836)",
-            "context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline experienced by lower-deck sailors during the Napoleonic Wars.",
-            "text": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
-            "caption": "Ordinary Royal Navy lower-deck sailor William Robinson recalling the loss of personal freedom aboard a Napoleonic-era warship.",
-            "id": "sbe_l1_src_e",
-            "question": "How does William Robinson use shipboard metaphors like 'the hold of his mind' and 'the hatchway of utterance' to contrast Britain’s 'boasted land of liberty' with naval life, and how does writing in 1836 as 'Jack Nastyface' shape the reliability of his account?",
-            "question_badge": "Reliability & Provenance",
-            "question_type": "Reliability & Provenance",
-            "model_answer": "Robinson’s metaphors of locking thoughts in the ship’s 'hold' show that ordinary sailors faced strict silencing and punishment the moment they boarded, directly undercutting claims of British liberty. Writing decades later in 1836 under a pen name freed him from naval retribution to expose lower-deck hardship, though hindsight and personal regret may sharpen his tone.",
-            "citation": "William Robinson (\"Jack Nastyface\"), Nautical Economy; or, Forecastle Recollections of Events during the Last War (London, 1836).",
-            "source_context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline experienced by lower-deck sailors during the Napoleonic Wars.",
-            "teacher_notes": {
-              "source_context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline endured by lower-deck sailors during the Napoleonic Wars. **Class Discussion:** Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source B?",
-              "hinge_question": "Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source B?"
-            },
-            "type": "written",
-            "provenance": "Published in London in 1836 by former Royal Navy lower-deck sailor William Robinson.",
-            "content": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
-            "badge": "Reliability & Provenance",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_1_sE.mp3",
-            "studio_voice_label": "William Robinson (1836)"
-          },
           "sources": [
             {
               "letter": "E",
@@ -906,7 +804,10 @@ export default {
               "content": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
               "badge": "Reliability & Provenance",
               "studio_audio": "/audio/sources/second_british_empire/lesson_1_sE.mp3",
-              "studio_voice_label": "William Robinson (1836)"
+              "studio_voice_label": "William Robinson (1836)",
+              "target_stage": 5,
+              "evidential_move": "Exposes Harsh Discipline Beneath Naval Power",
+              "story_bridge": "While Parliament poured £21.5 million into rival-beating battleships in 1889, ordinary sailor William Robinson’s 1836 memoir exposes the harsh lower-deck discipline that kept British fleets manned."
             }
           ]
         }
@@ -1267,7 +1168,10 @@ export default {
           "content": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
           "badge": "Author’s Purpose",
           "studio_audio": "/audio/sources/second_british_empire/lesson_1_sA.mp3",
-          "studio_voice_label": "The Navigation Act (1660)"
+          "studio_voice_label": "The Navigation Act (1660)",
+          "target_stage": 1,
+          "evidential_move": "Enforces Closed Colonial Trade by Law",
+          "story_bridge": "Setting out the legal engine of mercantilism, Parliament’s Navigation Act barred foreign vessels from colonial ports so sugar, cotton, and customs profits flowed exclusively to Britain."
         },
         {
           "letter": "B",
@@ -1291,7 +1195,10 @@ export default {
           "content": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
           "badge": "Source Inference",
           "studio_audio": "/audio/sources/second_british_empire/lesson_1_sB.mp3",
-          "studio_voice_label": "Vice-Admiral Cuthbert Collingwoo…"
+          "studio_voice_label": "Vice-Admiral Cuthbert Collingwoo…",
+          "target_stage": 2,
+          "evidential_move": "Reports Nelson’s Tactical Breakthrough at Sea",
+          "story_bridge": "Written the morning after Nelson fell aboard HMS Victory, Admiral Collingwood’s official report confirms how splitting the Franco-Spanish line in two columns secured British ocean dominance."
         },
         {
           "letter": "C",
@@ -1312,7 +1219,10 @@ export default {
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
-          "image_alt": "Walter Crane’s colour 1886 Imperial Federation Map of the World published in The Graphic showing British territories shaded red across five continents framed by Britannia seated on a globe above Atlas with allegorical figures under banners reading FREEDOM, FRATERNITY, FEDERATION"
+          "image_alt": "Walter Crane’s colour 1886 Imperial Federation Map of the World published in The Graphic showing British territories shaded red across five continents framed by Britannia seated on a globe above Atlas with allegorical figures under banners reading FREEDOM, FRATERNITY, FEDERATION",
+          "target_stage": 4,
+          "evidential_move": "Critiques Global Sea Power From Below",
+          "story_bridge": "Published as steamships and ironclads linked pink-shaded colonies across the globe, Walter Crane’s 1886 map places Britain centre stage while quietly showing straining workers holding up empire."
         },
         {
           "letter": "D",
@@ -1333,7 +1243,10 @@ export default {
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
-          "image_alt": "Full-resolution harbour photograph of Britain’s 1860 iron-hulled, three-masted steam warship HMS Warrior berthed alongside the HMS Warrior jetty at Portsmouth Historic Dockyard"
+          "image_alt": "Full-resolution harbour photograph of Britain’s 1860 iron-hulled, three-masted steam warship HMS Warrior berthed alongside the HMS Warrior jetty at Portsmouth Historic Dockyard",
+          "target_stage": 4,
+          "evidential_move": "Evidences Steam and Iron Naval Revolution",
+          "story_bridge": "Launched in 1860 with thick iron plates and twin steam engines, HMS Warrior shows the industrial firepower that protected global Victorian trade routes and rendered wooden hulls obsolete."
         },
         {
           "letter": "E",
@@ -1357,7 +1270,10 @@ export default {
           "content": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
           "badge": "Reliability & Provenance",
           "studio_audio": "/audio/sources/second_british_empire/lesson_1_sE.mp3",
-          "studio_voice_label": "William Robinson (1836)"
+          "studio_voice_label": "William Robinson (1836)",
+          "target_stage": 5,
+          "evidential_move": "Exposes Harsh Discipline Beneath Naval Power",
+          "story_bridge": "While Parliament poured £21.5 million into rival-beating battleships in 1889, ordinary sailor William Robinson’s 1836 memoir exposes the harsh lower-deck discipline that kept British fleets manned."
         }
       ],
       "tasks": [
@@ -2191,32 +2107,6 @@ export default {
           "image": "/images/bengal_weaver.jpg",
           "caption": "Nineteenth-Century Indian Company School Gouache, 'Weaver at his Loom' (Wellcome Collection): Before colonial tariff walls and factory imports, skilled Indian artisans operating village handlooms produced over a quarter of the world’s cotton and silk textiles.",
           "image_alt": "Nineteenth-century Indian Company School gouache painting inscribed Weaver at his Loom showing an Indian handloom weaver in a white dhoti and turban seated at a pit-treadle loom working bright red warp threads with wooden shuttles",
-          "source": {
-            "id": "sbe_l2_src_a",
-            "label": "Source B",
-            "title": "Source A (Material Culture): Dhaka Muslin Jamdani Sari (19th–Early 20th Century, Met Museum)",
-            "author": "Anonymous Dhaka Jamdani Weavers (Bangladesh)",
-            "date": "19th–early 20th century",
-            "type": "visual",
-            "image": "/images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg",
-            "caption": "Handwoven Dhaka muslin jamdani sari (523.2 × 108 cm) in sheer undyed cotton with deep indigo supplementary-weft borders and kalka corner motifs (Metropolitan Museum of Art, 2019.452.4, CC0).",
-            "provenance": "Handwoven in Dhaka (Dacca), Bengal; Metropolitan Museum of Art, New York (Acc. 2019.452.4, CC0 Open Access).",
-            "question": "What does the extreme length and intricate handwoven detail of this Dhaka muslin sari tell us about the skill of Bengali artisans before British factory competition?",
-            "letter": "A",
-            "model_answer": "The sheer cotton weave and intricate indigo-woven corner motifs show that Dhaka artisans were world-leading textile specialists—proving India’s industry did not fail through lack of skill, but through unequal colonial tariffs and mechanised competition.",
-            "context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs.",
-            "source_context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs.",
-            "src": "/images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg",
-            "image_alt": "Dhaka muslin jamdani sari held at the Metropolitan Museum of Art (Acc. 2019.452.4), showing sheer undyed cotton muslin woven with delicate indigo floral patterns and bold kalka mango corner medallions.",
-            "teacher_notes": {
-              "source_context": "Before British tariffs and Lancashire powerlooms undercut Indian textiles, Dhaka jamdani weavers produced extraordinarily fine handwoven muslin fabrics with intricate indigo-dyed floral motifs (Met Museum Acc. 2019.452.4, CC0). **Class Discussion:** How does inspecting real Dhaka muslin change how pupils understand the phrase \"de-industrialisation\"?",
-              "hinge_question": "How does inspecting real Dhaka muslin change how pupils understand the phrase \"de-industrialisation\"?"
-            },
-            "citation": "The Metropolitan Museum of Art, New York, Acc. 2019.452.4 (CC0 1.0 Public Domain Dedication).",
-            "question_badge": "Material Culture",
-            "question_type": "Material Culture",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3"
-          },
           "sources": [
             {
               "id": "sbe_l2_src_a",
@@ -2242,7 +2132,10 @@ export default {
               "citation": "The Metropolitan Museum of Art, New York, Acc. 2019.452.4 (CC0 1.0 Public Domain Dedication).",
               "question_badge": "Material Culture",
               "question_type": "Material Culture",
-              "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3"
+              "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3",
+              "target_stage": 1,
+              "evidential_move": "Demonstrates Bengali Master Craft Before Tariffs",
+              "story_bridge": "Woven from sheer cotton with delicate indigo borders, this surviving Dhaka jamdani sari proves Bengali handloom artisans led the world in skill before British machine competition."
             }
           ]
         },
@@ -2286,27 +2179,6 @@ export default {
             "discussion_prompt": "Was India’s textile collapse caused mainly by British steam machines or one-way tax laws?",
             "prose_hash": "b1dfe9ac474e"
           },
-          "source": {
-            "id": "sbe_l2_src_b",
-            "label": "Source C",
-            "title": "Source B (Parliamentary Statute): The British Calico Act (1721)",
-            "author": "Parliament of Great Britain (1721)",
-            "date": "1721",
-            "type": "written",
-            "text": "\"An Act to preserve and encourage the woollen and silk manufactures of this kingdom... Be it enacted, that from and after the twenty-fifth day of December 1722, it shall not be lawful for any person whatsoever to use or wear in Great Britain, in any garment or apparel whatsoever, any printed, painted, stained, or dyed calico... upon penalty of forfeiting to the informer the sum of five pounds.\"",
-            "provenance": "Enacted by the British Parliament in 1721 following violent riots by Spitalfields silk and woollen weavers against Indian imports.",
-            "question": "Why did the British Parliament pass strict laws forbidding the wearing of Indian calico in 1721?",
-            "letter": "B",
-            "model_answer": "Parliament passed the 1721 Calico Act to shield British wool and silk makers from superior, popular Indian cottons, proving that Britain relied on strict legal protectionism at home long before preaching 'free trade' to India.",
-            "context": "Passed under fierce lobbying from English woollen and silk weavers, the 1721 Calico Act outlawed wearing or selling printed Indian cotton cloth in Britain, imposing heavy £5 fines on wearers and £20 fines on merchants to shut Indian textiles out of the British market.",
-            "source_context": "Passed under fierce lobbying from English woollen and silk weavers, the 1721 Calico Act outlawed wearing or selling printed Indian cotton cloth in Britain, imposing heavy £5 fines on wearers and £20 fines on merchants to shut Indian textiles out of the British market.",
-            "teacher_notes": {
-              "hinge_question": "Why is the 1721 Calico Act crucial evidence against the claim that Lancashire cotton triumphed over Indian textiles purely through fair free-market competition?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_2_sB.mp3",
-            "studio_voice_label": "The British Calico Act (1721)",
-            "question_badge": "Cause & Consequence"
-          },
           "sources": [
             {
               "id": "sbe_l2_src_b",
@@ -2327,7 +2199,10 @@ export default {
               },
               "studio_audio": "/audio/sources/second_british_empire/lesson_2_sB.mp3",
               "studio_voice_label": "The British Calico Act (1721)",
-              "question_badge": "Cause & Consequence"
+              "question_badge": "Cause & Consequence",
+              "target_stage": 2,
+              "evidential_move": "Proves Britain Shielded Domestic Cloth Makers",
+              "story_bridge": "Enacted after angry London weavers protested cheap imports, the 1721 Calico Act proves Britain used strict legal bans at home before demanding open Indian markets later."
             }
           ]
         },
@@ -2341,31 +2216,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l2_b2_east_offering_riches_britannia_1778.jpg",
           "image_alt": "Spiridione Roma’s 1778 oval ceiling painting The East Offering its Riches to Britannia showing dark-skinned female personifications of India and China kneeling before enthroned white-robed Britannia with trays of pearls, jewels, and porcelain while an East Indiaman ship waits offshore",
           "caption": "Spiridione Roma, The East Offering its Riches to Britannia (1778, British Library Foster 245): Commissioned for the Revenue Committee Room at East India House in London shortly after the 1765 Bengal Diwani inverted trade into colonial wealth extraction.",
-          "source": {
-            "id": "sbe_l2_src_c",
-            "label": "Source A",
-            "title": "Source C (Historical Painting): Benjamin West, Shah Alam Conveying the Grant of the Diwani to Lord Clive (1795)",
-            "author": "Benjamin West (1795)",
-            "date": "1795",
-            "type": "painting",
-            "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
-            "caption": "Source C: Benjamin West, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive, August 1765 (c. 1818, British Library Foster 29), transferring tax-collection rights across Bengal, Bihar, and Orissa to the East India Company.",
-            "text": "The painting depicts Emperor Shah Alam II seated on an imperial dais inside an ornate tent at Allahabad, handing a royal scroll (the Diwani) to Robert Clive. British officers surround Clive in formal uniforms, while Indian courtiers bow in submission.",
-            "provenance": "Commissioned by Robert Clive's son and painted by Anglo-American historical artist Benjamin West in 1795.",
-            "question": "How does Benjamin West portray the relationship between Robert Clive and Emperor Shah Alam II in this official portrait?",
-            "letter": "C",
-            "model_answer": "Benjamin West portrays the 1765 transfer of tax-collecting power as a calm, respectful ceremony beneath an imperial canopy, disguising the reality that Mughal Emperor Shah Alam II had been defeated at the Battle of Buxar and forced to hand Bengal's revenues to a private armed company.",
-            "context": "Commissioned decades later in 1795, Benjamin West's oil painting depicts Mughal Emperor Shah Alam II at Allahabad in August 1765 handing Robert Clive the Diwani—the legal right to collect land taxes from roughly twenty million people across Bengal, Bihar, and Orissa.",
-            "source_context": "Commissioned decades later in 1795, Benjamin West's oil painting depicts Mughal Emperor Shah Alam II at Allahabad in August 1765 handing Robert Clive the Diwani—the legal right to collect land taxes from roughly twenty million people across Bengal, Bihar, and Orissa.",
-            "src": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
-            "image_alt": "Benjamin West’s oil painting showing Mughal Emperor Shah Alam II seated beneath a gilded canopy handing the rolled 1765 Diwani scroll to red-coated Robert Clive surrounded by Mughal courtiers, elephants, and British officers",
-            "teacher_notes": {
-              "hinge_question": "Why did East India Company patrons commission a grand ceremonial painting of the 1765 Diwani rather than showing the battlefield violence at Plassey and Buxar that forced the Emperor to sign it?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_2_sC.mp3",
-            "studio_voice_label": "Benjamin West (1795)",
-            "question_badge": "Author’s Purpose"
-          },
           "sources": [
             {
               "id": "sbe_l2_src_c",
@@ -2390,46 +2240,11 @@ export default {
               },
               "studio_audio": "/audio/sources/second_british_empire/lesson_2_sC.mp3",
               "studio_voice_label": "Benjamin West (1795)",
-              "question_badge": "Author’s Purpose"
-            }
-          ]
-        },
-        {
-          "theme_heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
-          "title": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
-          "heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
-          "image": "/images/ks3_sbe/sbe_l2_b3_lancashire_power_loom_mill_1835.jpg",
-          "caption": "Thomas Allom, Power-Loom Weaving in a Lancashire Steam Mill (from Edward Baines, History of the Cotton Manufacture in Great Britain, 1835): Protected by 70% British import tariffs against Indian cloth, steam-spun Manchester cotton flooded Indian bazaars duty-free.",
-          "image_alt": "Thomas Allom’s 1835 steel engraving Power-Loom Weaving showing rows of cast-iron steam-driven power looms linked by overhead leather drive belts tended by female factory workers and a male overlooker inside a Lancashire cotton mill",
-          "source": {
-            "id": "sbe_l2_src_d",
-            "label": "Source D",
-            "title": "Source D (Weaver Petition): Petition from the Weavers of Dacca and Santipore to the East India Company (1775)",
-            "author": "Weavers of Dacca and Santipore",
-            "date": "1775",
-            "type": "written",
-            "text": "...having dismissed the Dellols and Pycars [brokers]... Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances and give receipts for them and obligations were demanded from us that we would furnish no other merchants with goods. To this, we made great objections but were forced to comply. We complained of this, but were driven out of this Factory.",
-            "provenance": "Submitted in 1775 by Bengali weavers of Dacca and Santipore; recorded in Parliamentary Select Committee papers on the East India Company.",
-            "question": "According to this petition, how did the East India Company use both money (\"advances\") and physical force (\"peons\") to trap Indian weavers?",
-            "letter": "D",
-            "model_answer": "The Company placed armed guards (peons) over weavers and forced them to accept cash advances at cut-price rates (8 to 10 annas per rupee’s worth), legally blocking them from selling cloth to rival merchants.",
-            "context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts.",
-            "source_context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts.",
-            "teacher_notes": {
-              "source_context": "After gaining the Diwani in 1765, East India Company officials eliminated independent local brokers and used armed guards (peons) to force Bengali weavers into exclusive, underpaid contracts. **Class Discussion:** Why did the Company need armed guards and forced contracts if British cloth was simply better or cheaper?",
-              "hinge_question": "Why did the Company need armed guards and forced contracts if British cloth was simply better or cheaper?"
+              "question_badge": "Author’s Purpose",
+              "target_stage": 3,
+              "evidential_move": "Stages Coerced Tax Takeover as Ceremony",
+              "story_bridge": "Commissioned in London decades later, Benjamin West turns Robert Clive’s forced seizure of Bengal’s taxes into a calm palace ceremony that hides military defeat."
             },
-            "caption": "Verbatim extract from the 1775 petition submitted by Bengali handloom weavers protesting East India Company forced advances and armed coercion.",
-            "citation": "Reports of the Select Committee of the House of Commons on the Affairs of the East India Company (1775).",
-            "question_badge": "Source Inference",
-            "question_type": "Source Inference",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_2_sD.mp3",
-            "studio_voice_label": "Petition from the Weavers of Dac…"
-          },
-          "sources": [
             {
               "id": "sbe_l2_src_d",
               "label": "Source D",
@@ -2453,9 +2268,25 @@ export default {
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
               "studio_audio": "/audio/sources/second_british_empire/lesson_2_sD.mp3",
-              "studio_voice_label": "Petition from the Weavers of Dac…"
+              "studio_voice_label": "Petition from the Weavers of Dac…",
+              "target_stage": 3,
+              "evidential_move": "Exposes Armed Company Coercion of Weavers",
+              "story_bridge": "Submitted ten years after the 1765 Diwani, Bengali weavers refute West’s peaceful painting by detailing armed Company guards forcing them into underpaid cloth contracts."
             }
-          ]
+          ],
+          "pair_bridge": "London palace painting vs Bengali weavers’ coercion petition"
+        },
+        {
+          "theme_heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
+          "title": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
+          "heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>\n<p class=\"prose-p\">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>",
+          "image": "/images/ks3_sbe/sbe_l2_b3_lancashire_power_loom_mill_1835.jpg",
+          "caption": "Thomas Allom, Power-Loom Weaving in a Lancashire Steam Mill (from Edward Baines, History of the Cotton Manufacture in Great Britain, 1835): Protected by 70% British import tariffs against Indian cloth, steam-spun Manchester cotton flooded Indian bazaars duty-free.",
+          "image_alt": "Thomas Allom’s 1835 steel engraving Power-Loom Weaving showing rows of cast-iron steam-driven power looms linked by overhead leather drive belts tended by female factory workers and a male overlooker inside a Lancashire cotton mill",
+          "sources": []
         },
         {
           "theme_heading": "The Devastation of Handloom Weavers & Bentinck’s Lament (1834–1850)",
@@ -2467,28 +2298,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l2_b4_dacca_muslin_manufacture.jpg",
           "image_alt": "1866 eight-panel archival engraving titled PROCESSES IN THE MANUFACTURE OF DACCA MUSLINS illustrating Bengali artisans spinning fine yarn, warping, applying the reed, pit-loom weaving, and steaming bleached cloth",
           "caption": "'Processes in the Manufacture of Dacca Muslins' (John Forbes Watson, The Textile Manufactures and the Costumes of the People of India, 1866): Recording the intricate Bengali handloom craft devastated by unequal colonial tariffs during Governor-General Bentinck’s era.",
-          "source": {
-            "id": "sbe_l2_src_e",
-            "label": "Source E",
-            "title": "Source E (Official Dispatch): Governor-General Lord William Bentinck's Minute (1834)",
-            "author": "Lord William Bentinck, Governor-General of India (1834)",
-            "date": "1834",
-            "type": "written",
-            "caption": "Administrative minute attributed to Governor-General Lord William Bentinck (1834), warning of the acute distress inflicted on Indian handloom weavers by cheap British cotton imports.",
-            "text": "\"The misery hardly finds a parallel in the history of commerce. The bones of the cotton-weavers are bleaching the plains of India. The cotton-weaving of India, which for centuries clothed the world, has been utterly broken by the steam looms of Great Britain.\"",
-            "provenance": "Official administrative minute submitted to the Board of Directors of the East India Company, Calcutta, 1834.",
-            "question": "How does Governor-General Bentinck describe the human consequences of British industrial competition on Indian cotton weavers?",
-            "letter": "E",
-            "model_answer": "Governor-General Bentinck describes the human cost in stark, haunting language, warning that Indian weavers faced misery without parallel in commercial history and that 'the bones of the cotton-weavers are bleaching the plains of India'.",
-            "context": "Attributed to Governor-General Lord William Bentinck's 1834 administrative minute, this famous warning came from the very top of British rule in India—making it especially striking evidence because a colonial governor had no motive to exaggerate British-caused suffering.",
-            "source_context": "Attributed to Governor-General Lord William Bentinck's 1834 administrative minute, this famous warning came from the very top of British rule in India—making it especially striking evidence because a colonial governor had no motive to exaggerate British-caused suffering.",
-            "teacher_notes": {
-              "hinge_question": "Why does this bleak verdict carry particular weight coming from Britain's own Governor-General of India rather than from an opponent of British rule?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_2_sE.mp3",
-            "studio_voice_label": "Governor-General Lord William Be…",
-            "question_badge": "Change & Continuity"
-          },
           "sources": [
             {
               "id": "sbe_l2_src_e",
@@ -2510,7 +2319,10 @@ export default {
               },
               "studio_audio": "/audio/sources/second_british_empire/lesson_2_sE.mp3",
               "studio_voice_label": "Governor-General Lord William Be…",
-              "question_badge": "Change & Continuity"
+              "question_badge": "Change & Continuity",
+              "target_stage": 5,
+              "evidential_move": "Admits Ruin From Top of Raj",
+              "story_bridge": "Coming from Britain’s own Governor-General in 1834, Bentinck’s stark warning confirms how skewed colonial tariffs and British steam looms devastated Indian handloom towns like Dhaka."
             }
           ]
         }
@@ -2899,7 +2711,10 @@ export default {
           "citation": "The Metropolitan Museum of Art, New York, Acc. 2019.452.4 (CC0 1.0 Public Domain Dedication).",
           "question_badge": "Material Culture",
           "question_type": "Material Culture",
-          "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3"
+          "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3",
+          "target_stage": 1,
+          "evidential_move": "Demonstrates Bengali Master Craft Before Tariffs",
+          "story_bridge": "Woven from sheer cotton with delicate indigo borders, this surviving Dhaka jamdani sari proves Bengali handloom artisans led the world in skill before British machine competition."
         },
         {
           "id": "sbe_l2_src_b",
@@ -2920,7 +2735,10 @@ export default {
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sB.mp3",
           "studio_voice_label": "The British Calico Act (1721)",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 2,
+          "evidential_move": "Proves Britain Shielded Domestic Cloth Makers",
+          "story_bridge": "Enacted after angry London weavers protested cheap imports, the 1721 Calico Act proves Britain used strict legal bans at home before demanding open Indian markets later."
         },
         {
           "id": "sbe_l2_src_c",
@@ -2945,7 +2763,10 @@ export default {
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sC.mp3",
           "studio_voice_label": "Benjamin West (1795)",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 3,
+          "evidential_move": "Stages Coerced Tax Takeover as Ceremony",
+          "story_bridge": "Commissioned in London decades later, Benjamin West turns Robert Clive’s forced seizure of Bengal’s taxes into a calm palace ceremony that hides military defeat."
         },
         {
           "id": "sbe_l2_src_d",
@@ -2970,7 +2791,10 @@ export default {
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sD.mp3",
-          "studio_voice_label": "Petition from the Weavers of Dac…"
+          "studio_voice_label": "Petition from the Weavers of Dac…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Armed Company Coercion of Weavers",
+          "story_bridge": "Submitted ten years after the 1765 Diwani, Bengali weavers refute West’s peaceful painting by detailing armed Company guards forcing them into underpaid cloth contracts."
         },
         {
           "id": "sbe_l2_src_e",
@@ -2992,7 +2816,10 @@ export default {
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sE.mp3",
           "studio_voice_label": "Governor-General Lord William Be…",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 5,
+          "evidential_move": "Admits Ruin From Top of Raj",
+          "story_bridge": "Coming from Britain’s own Governor-General in 1834, Bentinck’s stark warning confirms how skewed colonial tariffs and British steam looms devastated Indian handloom towns like Dhaka."
         }
       ],
       "tasks": [
@@ -3512,7 +3339,7 @@ export default {
           },
           {
             "objective": "Evaluate whether the events of 1857–58 were a narrow military mutiny or a wider popular rebellion",
-            "primer": "Weigh the civilian breadth of the Azamgarh Proclamation (Source C) and Rani Lakshmibai’s leadership at Jhansi (Source D) against the regional limits shown on the Northern India campaign map (Reference Map / Source A).",
+            "primer": "Weigh the civilian breadth of the Azamgarh Proclamation (Source C) and Rani Lakshmibai’s leadership at Jhansi (Source D) against the regional limits shown on the Northern India campaign map (Reference Map / Source B).",
             "question": "Why did nineteenth-century British officials insist on calling 1857 the \"Sepoy Mutiny\", whereas Indian nationalist historians such as V. D. Savarkar named it the \"First War of Independence\"?"
           },
           {
@@ -3545,8 +3372,8 @@ export default {
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source B (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source D (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source B (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source D (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source A (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source D (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source D (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -3572,8 +3399,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook p. 6 and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source A (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)).",
-                "activity": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook p. 6 and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source A (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858))."
+                "instruction": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook p. 6 and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source B (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)).",
+                "activity": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook p. 6 and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source B (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858))."
               },
               {
                 "phase": "Phase 3: Primary Source Comparison (p. 7) (10 mins)",
@@ -3593,19 +3420,19 @@ export default {
           }
         },
         "source_context": {
-          "Source A": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen. **Class Discussion:** Why did the greased Enfield cartridges become the immediate spark of the 1857 uprising rather than its only underlying cause?",
-          "Source B": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858. **Class Discussion:** How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?",
+          "Source B": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen. **Class Discussion:** Why did the greased Enfield cartridges become the immediate spark of the 1857 uprising rather than its only underlying cause?",
+          "Source A": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858. **Class Discussion:** How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?",
           "Source C": "Issued in August 1857 in the name of Mughal Emperor Bahadur Shah Zafar’s court, the Azamgarh Manifesto deliberately reached beyond army barracks—calling on Hindu and Muslim landowners, merchants, civil servants, and weavers to overthrow East India Company rule together. **Class Discussion:** How does the Azamgarh Proclamation challenge the Victorian British label that 1857 was merely a narrow military 'Sepoy Mutiny'?",
           "Source D": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives. **Class Discussion:** Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?",
           "Source E": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory. **Class Discussion:** How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?"
         },
         "curriculum_link": "KS3 Empire & Resistance in India (1848–1858): Distinguishing long-term political/economic grievances from immediate religious triggers in the 1857 Indian Rebellion and birth of the British Raj.",
         "hinge_question": "Were the greased Pattern 1853 Enfield rifle cartridges the REAL cause of the 1857 Indian Rebellion, or merely the spark that lit a barrel of gunpowder stacked up by Lord Dalhousie?",
-        "hinge_guidance": "Look for pupils separating preconditions from trigger: Lord Dalhousie's Doctrine of Lapse seizing Satara, Nagpur, and Jhansi, the 1856 annexation of Awadh (homeland of thousands of Bengal sepoys), heavy land taxes, and missionary fears stacked the gunpowder; biting Enfield cartridges rumoured to hold cow and pig fat (Source B) lit the fuse at Meerut in May 1857—uniting Hindu and Muslim rebels behind Bahadur Shah II (Azamgarh Proclamation, Source C) and Rani Lakshmibai (Source D) and forcing Parliament to replace Company rule with the Crown's Raj in 1858.",
+        "hinge_guidance": "Look for pupils separating preconditions from trigger: Lord Dalhousie's Doctrine of Lapse seizing Satara, Nagpur, and Jhansi, the 1856 annexation of Awadh (homeland of thousands of Bengal sepoys), heavy land taxes, and missionary fears stacked the gunpowder; biting Enfield cartridges rumoured to hold cow and pig fat (Source A) lit the fuse at Meerut in May 1857—uniting Hindu and Muslim rebels behind Bahadur Shah II (Azamgarh Proclamation, Source C) and Rani Lakshmibai (Source D) and forcing Parliament to replace Company rule with the Crown's Raj in 1858.",
         "misconceptions": [
           {
             "misconception": "The 1857 uprising was just a brief, minor soldiers' strike over rifle grease.",
-            "correction": "While greased Enfield cartridges triggered the May 1857 Meerut mutiny (Source B), rebellion engulfed northern and central India—uniting dispossessed rulers like Rani Lakshmibai of Jhansi (Source D), Mughal Delhi, landowners, and overtaxed peasants (Source C)."
+            "correction": "While greased Enfield cartridges triggered the May 1857 Meerut mutiny (Source A), rebellion engulfed northern and central India—uniting dispossessed rulers like Rani Lakshmibai of Jhansi (Source D), Mughal Delhi, landowners, and overtaxed peasants (Source C)."
           },
           {
             "misconception": "Hindu and Muslim soldiers refused to unite during 1857 because of religious differences.",
@@ -3618,7 +3445,7 @@ export default {
         ],
         "send_adaptation": "Pre-teach Doctrine of Lapse (Company seizure of any Hindu princely state without a biological male heir) and sepoys (Indian soldiers serving in the East India Company army). Sort the Verso 5-Stage Spine into 'Long-Term Anger' (Stage 1), 'Immediate Spark' (Stage 2), 'Rebellion Spreads' (Stages 3–4), and 'Result: The Raj' (Stage 5) before tackling the causal essay.",
         "stretch_challenge": "Challenge higher-attaining pupils to analyse why naming matters in history: why did Victorian British textbooks call 1857 'The Sepoy Mutiny', whereas Indian nationalist historians called it 'The First War of Independence'—and which label fits the Azamgarh Proclamation (Source C) better?",
-        "safeguarding_impartiality": "Explain Hindu reverence for cattle and Islamic prohibition of pork respectfully as deeply held sacred obligations violated by Company military carelessness (Source B), and teach the contested terminology ('Mutiny' vs '1857 Rebellion') impartially through primary evidence."
+        "safeguarding_impartiality": "Explain Hindu reverence for cattle and Islamic prohibition of pork respectfully as deeply held sacred obligations violated by Company military carelessness (Source A), and teach the contested terminology ('Mutiny' vs '1857 Rebellion') impartially through primary evidence."
       },
       "learning_objectives": {
         "overarching": "Why did corporate military rule spark the 1857 Indian Rebellion, and how did it establish the British Raj?",
@@ -3844,58 +3671,7 @@ export default {
           "image": "/images/ks3_sbe/sbe_l3_b0_lord_dalhousie_watson_gordon.jpg",
           "caption": "James Andrew Broun-Ramsay, 1st Marquess of Dalhousie (1847, by Sir John Watson-Gordon, National Portrait Gallery NPG 188): As Governor-General of India (1848–1856), Dalhousie’s 'Doctrine of Lapse' and 1856 annexation of Awadh outraged princely families and Bengal sepoys.",
           "image_alt": "Sir John Watson-Gordon’s 1847 full-length oil portrait of James Andrew Broun-Ramsay, 1st Marquess of Dalhousie standing in a dark frock coat beside gold-embroidered ceremonial robes",
-          "source": {
-            "id": "sbe_l3_src_a",
-            "label": "Source D",
-            "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
-            "author": "British Army Field Dispatch (1857)",
-            "date": "1857",
-            "type": "map",
-            "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
-            "caption": "Reference Map: 'Northern India: The Mutiny 1857–9' (Cambridge Modern History Atlas, Map 123, Cambridge University Press), underlining principal centres of rebellion across the Gangetic plain alongside the Grand Trunk Road and 1857–58 railway lines.",
-            "text": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and early British railway sections.",
-            "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by Stanford's Geographical Establishment.",
-            "question": "Examining the red-underlined towns and the 1857–58 railway notes in the legend, how did northern India’s road and rail network assist British forces, and why must historians note that this map was published by Cambridge University Press in 1912 under the title 'The Mutiny'?",
-            "letter": "A",
-            "model_answer": "The map shows that rebel centres clustered tightly along the Ganges–Jumna corridor and central India, enabling British forces to move troops rapidly up the Grand Trunk Road and newly opened Bengal railway lines from Calcutta. Published in Britain in 1912 under the title 'The Mutiny', the atlas charts military logistics from an imperial viewpoint, framing a broad anti-colonial uprising as an internal army mutiny.",
-            "context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
-            "source_context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
-            "src": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
-            "image_alt": "Cambridge Modern History Atlas Map 123 titled NORTHERN INDIA — THE MUTINY 1857–9 underlining rebellion centres including Meerut, Delhi, Lucknow, Cawnpore, Jhansi, and Gwalior along the Grand Trunk Road and early railway lines",
-            "teacher_notes": {
-              "hinge_question": "Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
-            "studio_voice_label": "Reference Map",
-            "question_badge": "Reliability & Provenance"
-          },
-          "sources": [
-            {
-              "id": "sbe_l3_src_a",
-              "label": "Source D",
-              "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
-              "author": "British Army Field Dispatch (1857)",
-              "date": "1857",
-              "type": "map",
-              "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
-              "caption": "Reference Map: 'Northern India: The Mutiny 1857–9' (Cambridge Modern History Atlas, Map 123, Cambridge University Press), underlining principal centres of rebellion across the Gangetic plain alongside the Grand Trunk Road and 1857–58 railway lines.",
-              "text": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and early British railway sections.",
-              "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by Stanford's Geographical Establishment.",
-              "question": "Examining the red-underlined towns and the 1857–58 railway notes in the legend, how did northern India’s road and rail network assist British forces, and why must historians note that this map was published by Cambridge University Press in 1912 under the title 'The Mutiny'?",
-              "letter": "A",
-              "model_answer": "The map shows that rebel centres clustered tightly along the Ganges–Jumna corridor and central India, enabling British forces to move troops rapidly up the Grand Trunk Road and newly opened Bengal railway lines from Calcutta. Published in Britain in 1912 under the title 'The Mutiny', the atlas charts military logistics from an imperial viewpoint, framing a broad anti-colonial uprising as an internal army mutiny.",
-              "context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
-              "source_context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
-              "src": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
-              "image_alt": "Cambridge Modern History Atlas Map 123 titled NORTHERN INDIA — THE MUTINY 1857–9 underlining rebellion centres including Meerut, Delhi, Lucknow, Cawnpore, Jhansi, and Gwalior along the Grand Trunk Road and early railway lines",
-              "teacher_notes": {
-                "hinge_question": "Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?"
-              },
-              "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
-              "studio_voice_label": "Reference Map",
-              "question_badge": "Reliability & Provenance"
-            }
-          ]
+          "sources": []
         },
         {
           "theme_heading": "The Greased Enfield Cartridges & Religious Alarm (April–May 1857)",
@@ -3937,33 +3713,11 @@ export default {
             "discussion_prompt": "Were the Enfield cartridges the root cause of 1857 or the spark on dry kindling?",
             "prose_hash": "d4057977154c"
           },
-          "source": {
-            "id": "sbe_l3_src_b",
-            "label": "Source A",
-            "title": "Source B (Official Deposition): Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)",
-            "author": "Bengal Native Infantry Sepoy Testimony (1857)",
-            "date": "March 1857",
-            "type": "written",
-            "caption": "March 1857 Barrackpore court-of-inquiry deposition recording Indian sepoys’ refusal to bite greased Pattern 1853 Enfield rifle cartridges amidst wider religious and political grievances.",
-            "text": "\"A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.\"",
-            "provenance": "Recorded during the court of inquiry at Barrackpore cantonment, Bengal, March 1857, following the refusal of sepoys to handle the new ammunition.",
-            "question": "Looking closely at the sepoys’ warning that biting the greased cartridge would 'lose our caste and destroy our religion', why did they interpret the new Enfield rifle as 'a deliberate design' rather than a simple military mistake?",
-            "letter": "B",
-            "model_answer": "Because soldiers had to bite open cartridges rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), sepoys viewed the issue as a calculated British plot to destroy both faiths and force conversion to Christianity.",
-            "context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
-            "source_context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
-            "teacher_notes": {
-              "hinge_question": "Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_3_sB.mp3",
-            "studio_voice_label": "Sepoy Grievance over the Greased…",
-            "question_badge": "Cause & Consequence"
-          },
           "sources": [
             {
-              "id": "sbe_l3_src_b",
+              "id": "sbe_l3_src_a",
               "label": "Source A",
-              "title": "Source B (Official Deposition): Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)",
+              "title": "Source A (Official Deposition): Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)",
               "author": "Bengal Native Infantry Sepoy Testimony (1857)",
               "date": "March 1857",
               "type": "written",
@@ -3971,16 +3725,19 @@ export default {
               "text": "\"A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.\"",
               "provenance": "Recorded during the court of inquiry at Barrackpore cantonment, Bengal, March 1857, following the refusal of sepoys to handle the new ammunition.",
               "question": "Looking closely at the sepoys’ warning that biting the greased cartridge would 'lose our caste and destroy our religion', why did they interpret the new Enfield rifle as 'a deliberate design' rather than a simple military mistake?",
-              "letter": "B",
+              "letter": "A",
               "model_answer": "Because soldiers had to bite open cartridges rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), sepoys viewed the issue as a calculated British plot to destroy both faiths and force conversion to Christianity.",
               "context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
               "source_context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
               "teacher_notes": {
                 "hinge_question": "Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?"
               },
-              "studio_audio": "/audio/sources/second_british_empire/lesson_3_sB.mp3",
+              "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
               "studio_voice_label": "Sepoy Grievance over the Greased…",
-              "question_badge": "Cause & Consequence"
+              "question_badge": "Cause & Consequence",
+              "target_stage": 2,
+              "evidential_move": "Records Religious Fear Over Enfield Cartridges",
+              "story_bridge": "Given at Barrackpore weeks before Meerut erupted, this sepoy deposition explains why greased Pattern 1853 cartridges convinced Hindu and Muslim regiments that Britain plotted forced conversion."
             }
           ]
         },
@@ -4144,28 +3901,35 @@ export default {
               }
             ]
           },
-          "source": {
-            "id": "sbe_l3_src_c",
-            "label": "Source C",
-            "title": "Source C (Rebel Manifesto): The Azamgarh Proclamation (August 1857)",
-            "author": "Firoz Shah, Mughal Prince and Rebel Leader (August 1857)",
-            "date": "August 1857",
-            "type": "written",
-            "text": "\"It is well known to all that in this age the people of Hindostan, both Hindoos and Mohammedans, are being ruined under the tyranny and the oppression of the infidel and treacherous English... The British Government has dispossessed the ancient landlords, ruined our artisans by importing cheap foreign cloth, and excluded native gentlemen from all honourable posts in the civil and military service. Rise together to re-establish our ancient honour!\"",
-            "provenance": "Published in the Delhi Urdu Akhbar in August 1857 on behalf of the insurgent leadership seeking to unite all social classes against British rule.",
-            "question": "What distinct grievances does the Azamgarh Proclamation list to persuade different sections of Indian society to join the rebellion?",
-            "letter": "C",
-            "model_answer": "The Azamgarh Proclamation unites Hindus and Muslims by appealing specifically to dispossessed landowners (zamindars) crushed by heavy Company land taxes, Indian merchants shut out of trade, ruined artisans, and sepoys facing religious disrespect.",
-            "context": "Issued in August 1857 in the name of Mughal Emperor Bahadur Shah Zafar’s court, the Azamgarh Manifesto deliberately reached beyond army barracks—calling on Hindu and Muslim landowners, merchants, civil servants, and weavers to overthrow East India Company rule together.",
-            "source_context": "Issued in August 1857 in the name of Mughal Emperor Bahadur Shah Zafar’s court, the Azamgarh Manifesto deliberately reached beyond army barracks—calling on Hindu and Muslim landowners, merchants, civil servants, and weavers to overthrow East India Company rule together.",
-            "teacher_notes": {
-              "hinge_question": "How does the Azamgarh Proclamation challenge the Victorian British label that 1857 was merely a narrow military 'Sepoy Mutiny'?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_3_sC.mp3",
-            "studio_voice_label": "The Azamgarh Proclamation",
-            "question_badge": "Source Inference"
-          },
           "sources": [
+            {
+              "id": "sbe_l3_src_b",
+              "label": "Source D",
+              "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
+              "author": "British Army Field Dispatch (1857)",
+              "date": "1857",
+              "type": "map",
+              "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
+              "caption": "Reference Map: 'Northern India: The Mutiny 1857–9' (Cambridge Modern History Atlas, Map 123, Cambridge University Press), underlining principal centres of rebellion across the Gangetic plain alongside the Grand Trunk Road and 1857–58 railway lines.",
+              "text": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and early British railway sections.",
+              "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by Stanford's Geographical Establishment.",
+              "question": "Examining the red-underlined towns and the 1857–58 railway notes in the legend, how did northern India’s road and rail network assist British forces, and why must historians note that this map was published by Cambridge University Press in 1912 under the title 'The Mutiny'?",
+              "letter": "B",
+              "model_answer": "The map shows that rebel centres clustered tightly along the Ganges–Jumna corridor and central India, enabling British forces to move troops rapidly up the Grand Trunk Road and newly opened Bengal railway lines from Calcutta. Published in Britain in 1912 under the title 'The Mutiny', the atlas charts military logistics from an imperial viewpoint, framing a broad anti-colonial uprising as an internal army mutiny.",
+              "context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
+              "source_context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
+              "src": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
+              "image_alt": "Cambridge Modern History Atlas Map 123 titled NORTHERN INDIA — THE MUTINY 1857–9 underlining rebellion centres including Meerut, Delhi, Lucknow, Cawnpore, Jhansi, and Gwalior along the Grand Trunk Road and early railway lines",
+              "teacher_notes": {
+                "hinge_question": "Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?"
+              },
+              "studio_audio": "/audio/sources/second_british_empire/lesson_3_sB.mp3",
+              "studio_voice_label": "Reference Map",
+              "question_badge": "Reliability & Provenance",
+              "target_stage": 3,
+              "evidential_move": "Maps Rebel Heartland and Rail Arteries",
+              "story_bridge": "Charting rebel strongholds from Meerut and Delhi across the Gangetic plain, this British atlas also reveals how roads and railways shaped military counter-attacks while labelling revolt a mutiny."
+            },
             {
               "id": "sbe_l3_src_c",
               "label": "Source C",
@@ -4185,9 +3949,13 @@ export default {
               },
               "studio_audio": "/audio/sources/second_british_empire/lesson_3_sC.mp3",
               "studio_voice_label": "The Azamgarh Proclamation",
-              "question_badge": "Source Inference"
+              "question_badge": "Source Inference",
+              "target_stage": 3,
+              "evidential_move": "Unites Cross-Society Grievances Against Company",
+              "story_bridge": "Issued from the restored Delhi court in August 1857, the Azamgarh Proclamation reaches beyond barracks to rally Hindu and Muslim landlords, merchants, and ruined weavers together."
             }
-          ]
+          ],
+          "pair_bridge": "British campaign map vs Indian unity manifesto"
         },
         {
           "theme_heading": "Rani Lakshmibai & The Heroic Stand at Jhansi (1857–1858)",
@@ -4199,31 +3967,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
           "image_alt": "Nineteenth-century Indian gouache battle painting showing Rani Lakshmibai of Jhansi mounted on a brown warhorse with her young adopted son seated in front of her, raising a curved talwar sword against white-helmeted British cavalrymen and redcoat infantry",
           "caption": "Rani Lakshmibai Leading Her Troops Against British Forces (19th-Century Indian Gouache, Wellcome Collection): Depicting the warrior queen of Jhansi riding into battle with her young adopted son strapped before her and wielding a curved talwar sword.",
-          "source": {
-            "id": "sbe_l3_src_d",
-            "label": "Source B",
-            "title": "Source D (Historical Portrait): Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)",
-            "author": "Indian Court Artist (c. 1857)",
-            "date": "c. 1857",
-            "type": "painting",
-            "image": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
-            "caption": "Nineteenth-century Indian portrait of Rani Lakshmibai of Jhansi armed with a Maratha gauntlet-sword (pata), a waistband pistol, and a scalloped four-bossed dhal shield; British commander Sir Hugh Rose called her 'the bravest and best military leader of the rebels'.",
-            "text": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised Maratha gauntlet-sword (pata) in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India Company annexed Jhansi under the Doctrine of Lapse.",
-            "provenance": "Preserved in the Central Museum, Gwalior; contemporary portrait celebrating the legendary leader of the Central Indian rebellion.",
-            "question": "How does this portrait portray Rani Lakshmibai's leadership and defiance during the siege of Jhansi?",
-            "letter": "D",
-            "model_answer": "The portrait presents Rani Lakshmibai as a composed, regal warrior-queen bearing a raised sword and battle shield, celebrating her refusal to surrender Jhansi after Lord Dalhousie annexed her kingdom under the Doctrine of Lapse.",
-            "context": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858.",
-            "source_context": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858.",
-            "src": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
-            "image_alt": "Monochrome nineteenth-century Indian half-length portrait of Rani Lakshmibai of Jhansi wearing a tied headscarf and sari, wielding a decorated gauntlet-sword (pata) in her right hand, a pistol tucked in her sash, and a scalloped four-bossed dhal shield in her left",
-            "teacher_notes": {
-              "hinge_question": "How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?"
-            },
-            "studio_audio": "/audio/sources/second_british_empire/lesson_3_sD.mp3",
-            "studio_voice_label": "Contemporary Portrait of Rani La…",
-            "question_badge": "Author’s Purpose"
-          },
           "sources": [
             {
               "id": "sbe_l3_src_d",
@@ -4248,7 +3991,10 @@ export default {
               },
               "studio_audio": "/audio/sources/second_british_empire/lesson_3_sD.mp3",
               "studio_voice_label": "Contemporary Portrait of Rani La…",
-              "question_badge": "Author’s Purpose"
+              "question_badge": "Author’s Purpose",
+              "target_stage": 4,
+              "evidential_move": "Celebrates Sovereign Defiance at Jhansi",
+              "story_bridge": "Painted by an Indian artist with sword and shield raised, this portrait celebrates Rani Lakshmibai’s refusal to surrender annexed Jhansi without armed resistance."
             }
           ]
         },
@@ -4262,31 +4008,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l3_b4_queen_victoria_empress_bassano.jpg",
           "caption": "Queen Victoria, Proclaimed Empress of India (Kaisar-i-Hind) (1882 portrait by Alexander Bassano): Following the Government of India Act 1858 that dissolved the East India Company, India was ruled directly by the Crown through a Viceroy under the British Raj.",
           "image_alt": "Alexander Bassano’s 1882 formal portrait photograph of Queen Victoria wearing her small diamond crown, white lace veil, diamond necklace, and royal sash as Queen-Empress of India",
-          "source": {
-            "id": "sbe_l3_src_e",
-            "label": "Source E",
-            "title": "Source E (Counter-Proclamation): Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)",
-            "author": "Begum Hazrat Mahal, Regent of Awadh",
-            "date": "December 1858",
-            "type": "written",
-            "caption": "Counter-proclamation issued by Begum Hazrat Mahal of Awadh challenging Queen Victoria’s November 1858 Proclamation.",
-            "text": "In the Proclamation it is written, that the Christian religion is true, but no other creed will suffer oppression, and that the laws will be observed towards all. What has the administration of justice to do with the truth or falsehood of a religion? That religion is true which acknowledges one God, and knows no other. ... In the Proclamation it is written that all contracts and agreements entered into by the Company will be accepted by the Queen. Let the people carefully observe this artifice. The Company has seized on the whole of Hindoostan and if this arrangement be accepted, what is then new in it?",
-            "provenance": "National Archives of India, Foreign Political Consultations (December 1858); contemporary English translation in Charles Ball, The History of the Indian Mutiny, Vol. 2.",
-            "question": "Why does Begum Hazrat Mahal warn the people of India not to trust Queen Victoria’s promise to honour old East India Company agreements?",
-            "letter": "E",
-            "model_answer": "She argues that Queen Victoria’s promise is a trick (\"artifice\") because the Company had already used those agreements to seize land across India—meaning Crown rule simply locked in the Company’s conquests under a new name.",
-            "context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory.",
-            "source_context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory.",
-            "teacher_notes": {
-              "source_context": "When Queen Victoria promised in November 1858 that the British Crown would honour all East India Company treaties, Begum Hazrat Mahal—leader of the resistance in Awadh—exposed the promise as an \"artifice\" because the Company had already seized Indian territory. **Class Discussion:** How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?",
-              "hinge_question": "How does reading Begum Hazrat Mahal’s reply change how we judge the 1858 transition from Company rule to the British Raj?"
-            },
-            "citation": "Foreign Political Consultations, National Archives of India / Charles Ball, The History of the Indian Mutiny, Vol. 2 (c. 1859).",
-            "question_badge": "Cross-Referencing & Bias",
-            "question_type": "Cross-Referencing & Bias",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_3_sE.mp3",
-            "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…"
-          },
           "sources": [
             {
               "id": "sbe_l3_src_e",
@@ -4311,7 +4032,10 @@ export default {
               "question_badge": "Cross-Referencing & Bias",
               "question_type": "Cross-Referencing & Bias",
               "studio_audio": "/audio/sources/second_british_empire/lesson_3_sE.mp3",
-              "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…"
+              "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…",
+              "target_stage": 5,
+              "evidential_move": "Challenges Queen Victoria’s Promises as Artifice",
+              "story_bridge": "Responding directly to Queen Victoria’s November 1858 pledge, Awadh leader Begum Hazrat Mahal warns Indians that Crown rule simply locked in the Company’s stolen conquests."
             }
           ]
         }
@@ -4663,6 +4387,31 @@ export default {
       "sources": [
         {
           "id": "sbe_l3_src_a",
+          "label": "Source A",
+          "title": "Source A (Official Deposition): Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)",
+          "author": "Bengal Native Infantry Sepoy Testimony (1857)",
+          "date": "March 1857",
+          "type": "written",
+          "caption": "March 1857 Barrackpore court-of-inquiry deposition recording Indian sepoys’ refusal to bite greased Pattern 1853 Enfield rifle cartridges amidst wider religious and political grievances.",
+          "text": "\"A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.\"",
+          "provenance": "Recorded during the court of inquiry at Barrackpore cantonment, Bengal, March 1857, following the refusal of sepoys to handle the new ammunition.",
+          "question": "Looking closely at the sepoys’ warning that biting the greased cartridge would 'lose our caste and destroy our religion', why did they interpret the new Enfield rifle as 'a deliberate design' rather than a simple military mistake?",
+          "letter": "A",
+          "model_answer": "Because soldiers had to bite open cartridges rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), sepoys viewed the issue as a calculated British plot to destroy both faiths and force conversion to Christianity.",
+          "context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
+          "source_context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
+          "teacher_notes": {
+            "hinge_question": "Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?"
+          },
+          "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
+          "studio_voice_label": "Sepoy Grievance over the Greased…",
+          "question_badge": "Cause & Consequence",
+          "target_stage": 2,
+          "evidential_move": "Records Religious Fear Over Enfield Cartridges",
+          "story_bridge": "Given at Barrackpore weeks before Meerut erupted, this sepoy deposition explains why greased Pattern 1853 cartridges convinced Hindu and Muslim regiments that Britain plotted forced conversion."
+        },
+        {
+          "id": "sbe_l3_src_b",
           "label": "Source D",
           "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
           "author": "British Army Field Dispatch (1857)",
@@ -4673,7 +4422,7 @@ export default {
           "text": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and early British railway sections.",
           "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by Stanford's Geographical Establishment.",
           "question": "Examining the red-underlined towns and the 1857–58 railway notes in the legend, how did northern India’s road and rail network assist British forces, and why must historians note that this map was published by Cambridge University Press in 1912 under the title 'The Mutiny'?",
-          "letter": "A",
+          "letter": "B",
           "model_answer": "The map shows that rebel centres clustered tightly along the Ganges–Jumna corridor and central India, enabling British forces to move troops rapidly up the Grand Trunk Road and newly opened Bengal railway lines from Calcutta. Published in Britain in 1912 under the title 'The Mutiny', the atlas charts military logistics from an imperial viewpoint, framing a broad anti-colonial uprising as an internal army mutiny.",
           "context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
           "source_context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
@@ -4682,31 +4431,12 @@ export default {
           "teacher_notes": {
             "hinge_question": "Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?"
           },
-          "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
-          "studio_voice_label": "Reference Map",
-          "question_badge": "Reliability & Provenance"
-        },
-        {
-          "id": "sbe_l3_src_b",
-          "label": "Source A",
-          "title": "Source B (Official Deposition): Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)",
-          "author": "Bengal Native Infantry Sepoy Testimony (1857)",
-          "date": "March 1857",
-          "type": "written",
-          "caption": "March 1857 Barrackpore court-of-inquiry deposition recording Indian sepoys’ refusal to bite greased Pattern 1853 Enfield rifle cartridges amidst wider religious and political grievances.",
-          "text": "\"A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.\"",
-          "provenance": "Recorded during the court of inquiry at Barrackpore cantonment, Bengal, March 1857, following the refusal of sepoys to handle the new ammunition.",
-          "question": "Looking closely at the sepoys’ warning that biting the greased cartridge would 'lose our caste and destroy our religion', why did they interpret the new Enfield rifle as 'a deliberate design' rather than a simple military mistake?",
-          "letter": "B",
-          "model_answer": "Because soldiers had to bite open cartridges rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), sepoys viewed the issue as a calculated British plot to destroy both faiths and force conversion to Christianity.",
-          "context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
-          "source_context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
-          "teacher_notes": {
-            "hinge_question": "Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?"
-          },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sB.mp3",
-          "studio_voice_label": "Sepoy Grievance over the Greased…",
-          "question_badge": "Cause & Consequence"
+          "studio_voice_label": "Reference Map",
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 3,
+          "evidential_move": "Maps Rebel Heartland and Rail Arteries",
+          "story_bridge": "Charting rebel strongholds from Meerut and Delhi across the Gangetic plain, this British atlas also reveals how roads and railways shaped military counter-attacks while labelling revolt a mutiny."
         },
         {
           "id": "sbe_l3_src_c",
@@ -4727,7 +4457,10 @@ export default {
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sC.mp3",
           "studio_voice_label": "The Azamgarh Proclamation",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 3,
+          "evidential_move": "Unites Cross-Society Grievances Against Company",
+          "story_bridge": "Issued from the restored Delhi court in August 1857, the Azamgarh Proclamation reaches beyond barracks to rally Hindu and Muslim landlords, merchants, and ruined weavers together."
         },
         {
           "id": "sbe_l3_src_d",
@@ -4752,7 +4485,10 @@ export default {
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sD.mp3",
           "studio_voice_label": "Contemporary Portrait of Rani La…",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 4,
+          "evidential_move": "Celebrates Sovereign Defiance at Jhansi",
+          "story_bridge": "Painted by an Indian artist with sword and shield raised, this portrait celebrates Rani Lakshmibai’s refusal to surrender annexed Jhansi without armed resistance."
         },
         {
           "id": "sbe_l3_src_e",
@@ -4777,7 +4513,10 @@ export default {
           "question_badge": "Cross-Referencing & Bias",
           "question_type": "Cross-Referencing & Bias",
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sE.mp3",
-          "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…"
+          "studio_voice_label": "Begum Hazrat Mahal’s Reply to Qu…",
+          "target_stage": 5,
+          "evidential_move": "Challenges Queen Victoria’s Promises as Artifice",
+          "story_bridge": "Responding directly to Queen Victoria’s November 1858 pledge, Awadh leader Begum Hazrat Mahal warns Indians that Crown rule simply locked in the Company’s stolen conquests."
         }
       ],
       "tasks": [
@@ -5613,27 +5352,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l4_b0_berlin_conference_cartoon_1884.jpg",
           "image_alt": "December 1884 Belgian satirical cartoon by François Maréchal showing King Leopold II standing at a table covered with a map labelled AFRIQUE slicing a large pumpkin inscribed CONGO with a knife flanked by crowned Emperor Wilhelm I of Germany and the Russian bear",
           "caption": "Satirical Cartoon on the Berlin Conference: King Leopold II Carving the 'Congo' Above a Map of 'Afrique' Flanked by Crowned European Powers (François Maréchal, Le Frondeur, 20 December 1884): Fourteen Western nations partitioned Africa with zero African leaders invited.",
-          "source": {
-            "letter": "A",
-            "title": "Source A (Historical Painting): Adalbert von Rößler: The Berlin Conference (1884)",
-            "context": "Contemporary 1884–1885 German illustration by Adalbert von Rößler showing Imperial Chancellor Otto von Bismarck inside the Radziwill Palace in Berlin addressing plenipotentiaries from fourteen Western powers gathered before a wall map of Central Africa.",
-            "image": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
-            "caption": "Source A: Adalbert von Rößler, The Berlin Conference (Über Land und Meer / Die Gartenlaube, 1884), showing Chancellor Otto von Bismarck and Western ambassadors partitioning Africa beneath a giant wall map.",
-            "id": "sbe_l4_src_a",
-            "question": "What is the most shocking fact about who is present in this picture of the Berlin Conference, and who was left out?",
-            "question_badge": "Author’s Purpose & Exclusion",
-            "question_type": "Author’s Purpose & Exclusion",
-            "model_answer": "The painting shows European diplomats carving up Africa around a giant map, while not a single African leader or representative was invited to have a say about their own continent.",
-            "citation": "Adalbert von Rößler (1884) • Bundesarchiv, Koblenz.",
-            "source_context": "Contemporary 1884–1885 German illustration by Adalbert von Rößler showing Imperial Chancellor Otto von Bismarck inside the Radziwill Palace in Berlin addressing plenipotentiaries from fourteen Western powers gathered before a wall map of Central Africa.",
-            "teacher_notes": {
-              "source_context": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Hinge Question:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
-              "hinge_question": "How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?"
-            },
-            "type": "visual",
-            "src": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
-            "image_alt": "Adalbert von Rößler’s detailed 1884 wood engraving of the Berlin West Africa Conference showing German Chancellor Prince Otto von Bismarck seated at a horseshoe diplomatic table beneath a giant wall map of Africa surrounded by named European ambassadors"
-          },
           "sources": [
             {
               "letter": "A",
@@ -5654,7 +5372,10 @@ export default {
               },
               "type": "visual",
               "src": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
-              "image_alt": "Adalbert von Rößler’s detailed 1884 wood engraving of the Berlin West Africa Conference showing German Chancellor Prince Otto von Bismarck seated at a horseshoe diplomatic table beneath a giant wall map of Africa surrounded by named European ambassadors"
+              "image_alt": "Adalbert von Rößler’s detailed 1884 wood engraving of the Berlin West Africa Conference showing German Chancellor Prince Otto von Bismarck seated at a horseshoe diplomatic table beneath a giant wall map of Africa surrounded by named European ambassadors",
+              "target_stage": 1,
+              "evidential_move": "Exposes Exclusion of African Voices",
+              "story_bridge": "Showing Bismarck addressing fourteen Western envoys beneath a huge wall map of Africa, this 1884 print confirms that not one African leader was invited to the table."
             }
           ]
         },
@@ -5818,29 +5539,6 @@ export default {
               }
             ]
           },
-          "source": {
-            "letter": "B",
-            "title": "Source B (Diplomatic Protest): King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888)",
-            "context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria.",
-            "text": "“Some time ago a party of men came into my country, the principal one appearing to be a man called Rudd. They asked me for a place to dig for gold, and said they would give me certain things for the right to do so. I told them to bring what they could give and I would show them what to do. A document was written and presented to me for signature. I asked what it contained, and was told that in it were my words and the words of those men. I put my hand to it. Some months afterwards, I heard from other sources that I had given by that document the right to all the minerals of my country... I now write to you that you may know that I have been deceived. Did you ever see a chameleon catch a fly? The chameleon gets behind the fly and remains motionless for some time, then he advances very slowly and gently, one step at a time. At last, when well within reach, he darts his tongue and the fly disappears. England is the chameleon and my country is that fly.”",
-            "caption": "Source B: Diplomatic letter sent by King Lobengula of the Matabele nation to Queen Victoria in November 1888, protesting the fraudulent Rudd Concession orchestrated by Cecil Rhodes.",
-            "id": "sbe_l4_src_b",
-            "question": "How does King Lobengula use the metaphor of the chameleon and the fly to explain how British imperialists took over his country?",
-            "question_badge": "Author’s Purpose & Deception",
-            "question_type": "Author’s Purpose & Deception",
-            "model_answer": "Lobengula compares Britain to a patient chameleon that moves quietly and deceptively towards its target before suddenly striking to swallow the fly whole, showing how imperialists used false treaties to conquer his land.",
-            "citation": "Letter dictated by King Lobengula of the Matabele to Queen Victoria, Bulawayo, November 1888 / National Archives of Zimbabwe.",
-            "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria.",
-            "teacher_notes": {
-              "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Hinge Question:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?",
-              "hinge_question": "Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?"
-            },
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_4_sB.mp3",
-            "studio_voice_label": "King Lobengula of Matabeleland…"
-          },
           "sources": [
             {
               "letter": "B",
@@ -5863,7 +5561,10 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/second_british_empire/lesson_4_sB.mp3",
-              "studio_voice_label": "King Lobengula of Matabeleland…"
+              "studio_voice_label": "King Lobengula of Matabeleland…",
+              "target_stage": 2,
+              "evidential_move": "Indicts Deceptive Colonial Mining Contracts",
+              "story_bridge": "Writing to Queen Victoria as Rhodes’s agents claimed his kingdom under Berlin’s Effective Occupation rules, King Lobengula compares British treaty tricks to a patient chameleon."
             }
           ]
         },
@@ -5877,27 +5578,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l4_b2_battle_of_omdurman_1898.jpg",
           "image_alt": "1898 colour chromolithograph by A. Sutherland titled OMDURMAN — THE FIRST BATTLE — 6.30 a.m. SEPTEMBER 2nd, 1898 showing ranks of British, Sudanese, and Egyptian infantry and Maxim machine-gun batteries firing across open desert against thousands of charging Mahdist warriors",
           "caption": "'Omdurman — The First Battle, 2 September 1898' (A. Sutherland chromolithograph, Wellcome Collection V0041182): Numbered key 20–21 marks General Kitchener’s belt-fed Maxim machine-gun batteries, whose devastating firepower left over 10,000 Mahdist fighters dead.",
-          "source": {
-            "letter": "C",
-            "title": "Source C (Material Warfare): The Maxim Machine Gun (Invented 1884; 1895 Photograph)",
-            "context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898.",
-            "image": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
-            "caption": "Inventor Hiram S. Maxim seated at his wheeled, belt-fed automatic machine gun (invented 1884; photographed in Cassier’s Magazine, April 1895, \"Special Automatic Maxim Gun, Made for the Sultan of Turkey; 770 Shots a Minute\")—the decisive weapon of European colonial conquest in Africa.",
-            "id": "sbe_l4_src_c",
-            "question": "How did automatic machine guns like the Maxim gun change the way Europeans conquered African kingdoms?",
-            "question_badge": "Technology & Conquest",
-            "question_type": "Technology & Conquest",
-            "model_answer": "It gave tiny European armies terrifying firepower that could fire 600 rounds a minute, slaughtering thousands of bravely charging African warriors armed only with spears and old muskets.",
-            "citation": "Imperial War Museums / Royal Armouries, Leeds.",
-            "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898.",
-            "teacher_notes": {
-              "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
-              "hinge_question": "Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?"
-            },
-            "type": "visual",
-            "src": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
-            "image_alt": "1895 Cassier’s Magazine archival photograph showing white-haired inventor Hiram Maxim seated on the trail seat of his wheeled belt-fed automatic Maxim machine gun behind a steel gun shield beside spent brass cartridge cases"
-          },
           "sources": [
             {
               "letter": "C",
@@ -5918,7 +5598,10 @@ export default {
               },
               "type": "visual",
               "src": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
-              "image_alt": "1895 Cassier’s Magazine archival photograph showing white-haired inventor Hiram Maxim seated on the trail seat of his wheeled belt-fed automatic Maxim machine gun behind a steel gun shield beside spent brass cartridge cases"
+              "image_alt": "1895 Cassier’s Magazine archival photograph showing white-haired inventor Hiram Maxim seated on the trail seat of his wheeled belt-fed automatic Maxim machine gun behind a steel gun shield beside spent brass cartridge cases",
+              "target_stage": 3,
+              "evidential_move": "Evidences Firepower Behind Rapid Conquest",
+              "story_bridge": "Photographed beside inventor Hiram Maxim, this belt-fed automatic gun shows the lethal mechanical firepower that let small European columns shatter massed African armies at Omdurman."
             }
           ]
         },
@@ -5932,29 +5615,6 @@ export default {
           "image": "/images/ks3_sbe/sbe_l4_b3_rudyard_kipling_portrait.jpg",
           "caption": "Author and Poet Rudyard Kipling (photographed by Elliott & Fry, June 1895): His February 1899 poem 'The White Man’s Burden' used paternalistic racial stereotypes to frame violent colonial conquest as a moral 'civilising mission'.",
           "image_alt": "Elliott & Fry half-length studio portrait photograph of author Rudyard Kipling wearing wire-rimmed spectacles, a thick dark moustache, and a dark tweed suit",
-          "source": {
-            "letter": "D",
-            "title": "Source D (Imperial Poetry): Rudyard Kipling, The White Man’s Burden (1899)",
-            "context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
-            "text": "“Take up the White Man’s burden—\nSend forth the best ye breed—\nGo bind your sons to exile\nTo serve your captives’ need;\n\nTo wait in heavy harness,\nOn fluttered folk and wild—\nYour new-caught, sullen peoples,\nHalf-devil and half-child.”",
-            "caption": "Source D: Excerpt from Rudyard Kipling’s famous poem, published in McClure’s Magazine in February 1899.",
-            "id": "sbe_l4_src_d",
-            "question": "How did Kipling use racist ideas to justify conquering foreign lands?",
-            "question_badge": "Propaganda & Ideology",
-            "question_type": "Propaganda & Ideology",
-            "model_answer": "Kipling claimed that Europeans had a noble moral duty to govern non-white peoples, insultingly describing colonised people as child-like and uncivilized to disguise ruthless imperial robbery.",
-            "citation": "Rudyard Kipling • McClure's Magazine, February 1899.",
-            "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
-            "teacher_notes": {
-              "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
-              "hinge_question": "What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?"
-            },
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_4_sD.mp3",
-            "studio_voice_label": "Rudyard Kipling (1899)"
-          },
           "sources": [
             {
               "letter": "D",
@@ -5977,7 +5637,10 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/second_british_empire/lesson_4_sD.mp3",
-              "studio_voice_label": "Rudyard Kipling (1899)"
+              "studio_voice_label": "Rudyard Kipling (1899)",
+              "target_stage": 4,
+              "evidential_move": "Reveals Racist Justification for Empire",
+              "story_bridge": "Published in 1899, Rudyard Kipling’s famous verse disguises violent land seizure as selfless duty while insulting colonised peoples as helpless children needing Western control."
             }
           ]
         },
@@ -6021,30 +5684,6 @@ export default {
             "discussion_prompt": "Which mattered more in colonising 90% of Africa by 1914: the Maxim gun and quinine, or European treaty rules at Berlin?",
             "prose_hash": "f8fddc38b636"
           },
-          "source": {
-            "letter": "E",
-            "title": "Source E (Eyewitness Testimony): Testimony of Epondo in the Casement Report (Congo Free State, 1904)",
-            "context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report.",
-            "text": "...a boy of about 15 years of age appeared, whose left arm was wrapped up in a dirty rag. Removing this, I found the left hand had been hacked off by the wrist, and that a shot hole appeared in the fleshy part of the forearm. The boy, who gave his name as Epondo, in answer to my inquiry, said that a sentry of the La Lulanga Company now in the town had cut off his hand. I proceeded to look for this man, who at first could not be found, the natives to a considerable number gathering behind me as I walked through the town.",
-            "caption": "Witness statement recorded by British Consul Roger Casement in Parliamentary Command Paper Cd. 1933 regarding a mutilated Congolese teenager.",
-            "id": "sbe_l4_src_e",
-            "question": "How does the testimony of 15-year-old Epondo directly contradict Rudyard Kipling’s claim in Source D of an imperial \"civilising mission\"?",
-            "question_badge": "Eyewitness Evidence",
-            "question_type": "Eyewitness Evidence",
-            "model_answer": "Epondo’s severed hand and gunshot wound prove that European rubber companies ruled through terror and mutilation to extract profit—exposing Kipling’s claim of selfless civilisation as propaganda.",
-            "citation": "Roger Casement, Correspondence and Report from His Majesty’s Consul at Boma respecting the Administration of the Independent State of the Congo, Cd. 1933 (London, 1904).",
-            "source_context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report.",
-            "teacher_notes": {
-              "source_context": "In King Leopold II’s Congo Free State, rubber companies used armed sentries to terrorise villages that missed rubber quotas. British Consul Roger Casement interviewed Congolese survivors like 15-year-old Epondo in his 1904 Parliamentary Report. **Class Discussion:** Why is Epondo’s direct testimony more powerful evidence of colonial violence than European speeches alone?",
-              "hinge_question": "Why is Epondo’s direct testimony more powerful evidence of colonial violence than European speeches alone?"
-            },
-            "type": "written",
-            "src": "",
-            "image": "",
-            "provenance": "UK Parliamentary Command Paper Cd. 1933 (1904), recording eyewitness interviews in the Congo Free State.",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_4_sE.mp3",
-            "studio_voice_label": "Testimony of Epondo in the Casem…"
-          },
           "sources": [
             {
               "letter": "E",
@@ -6068,7 +5707,10 @@ export default {
               "image": "",
               "provenance": "UK Parliamentary Command Paper Cd. 1933 (1904), recording eyewitness interviews in the Congo Free State.",
               "studio_audio": "/audio/sources/second_british_empire/lesson_4_sE.mp3",
-              "studio_voice_label": "Testimony of Epondo in the Casem…"
+              "studio_voice_label": "Testimony of Epondo in the Casem…",
+              "target_stage": 5,
+              "evidential_move": "Refutes Civilising Myth With Survivor Proof",
+              "story_bridge": "Recorded by British Consul Roger Casement in 1904, fifteen-year-old Epondo’s account of rubber-quota mutilation exposes the human terror behind Europe’s talk of civilising Africa."
             }
           ]
         }
@@ -6421,7 +6063,10 @@ export default {
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
-          "image_alt": "Adalbert von Rößler’s detailed 1884 wood engraving of the Berlin West Africa Conference showing German Chancellor Prince Otto von Bismarck seated at a horseshoe diplomatic table beneath a giant wall map of Africa surrounded by named European ambassadors"
+          "image_alt": "Adalbert von Rößler’s detailed 1884 wood engraving of the Berlin West Africa Conference showing German Chancellor Prince Otto von Bismarck seated at a horseshoe diplomatic table beneath a giant wall map of Africa surrounded by named European ambassadors",
+          "target_stage": 1,
+          "evidential_move": "Exposes Exclusion of African Voices",
+          "story_bridge": "Showing Bismarck addressing fourteen Western envoys beneath a huge wall map of Africa, this 1884 print confirms that not one African leader was invited to the table."
         },
         {
           "letter": "B",
@@ -6444,7 +6089,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_4_sB.mp3",
-          "studio_voice_label": "King Lobengula of Matabeleland…"
+          "studio_voice_label": "King Lobengula of Matabeleland…",
+          "target_stage": 2,
+          "evidential_move": "Indicts Deceptive Colonial Mining Contracts",
+          "story_bridge": "Writing to Queen Victoria as Rhodes’s agents claimed his kingdom under Berlin’s Effective Occupation rules, King Lobengula compares British treaty tricks to a patient chameleon."
         },
         {
           "letter": "C",
@@ -6465,7 +6113,10 @@ export default {
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
-          "image_alt": "1895 Cassier’s Magazine archival photograph showing white-haired inventor Hiram Maxim seated on the trail seat of his wheeled belt-fed automatic Maxim machine gun behind a steel gun shield beside spent brass cartridge cases"
+          "image_alt": "1895 Cassier’s Magazine archival photograph showing white-haired inventor Hiram Maxim seated on the trail seat of his wheeled belt-fed automatic Maxim machine gun behind a steel gun shield beside spent brass cartridge cases",
+          "target_stage": 3,
+          "evidential_move": "Evidences Firepower Behind Rapid Conquest",
+          "story_bridge": "Photographed beside inventor Hiram Maxim, this belt-fed automatic gun shows the lethal mechanical firepower that let small European columns shatter massed African armies at Omdurman."
         },
         {
           "letter": "D",
@@ -6488,7 +6139,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_4_sD.mp3",
-          "studio_voice_label": "Rudyard Kipling (1899)"
+          "studio_voice_label": "Rudyard Kipling (1899)",
+          "target_stage": 4,
+          "evidential_move": "Reveals Racist Justification for Empire",
+          "story_bridge": "Published in 1899, Rudyard Kipling’s famous verse disguises violent land seizure as selfless duty while insulting colonised peoples as helpless children needing Western control."
         },
         {
           "letter": "E",
@@ -6512,7 +6166,10 @@ export default {
           "image": "",
           "provenance": "UK Parliamentary Command Paper Cd. 1933 (1904), recording eyewitness interviews in the Congo Free State.",
           "studio_audio": "/audio/sources/second_british_empire/lesson_4_sE.mp3",
-          "studio_voice_label": "Testimony of Epondo in the Casem…"
+          "studio_voice_label": "Testimony of Epondo in the Casem…",
+          "target_stage": 5,
+          "evidential_move": "Refutes Civilising Myth With Survivor Proof",
+          "story_bridge": "Recorded by British Consul Roger Casement in 1904, fifteen-year-old Epondo’s account of rubber-quota mutilation exposes the human terror behind Europe’s talk of civilising Africa."
         }
       ],
       "tasks": [
@@ -7360,7 +7017,8 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
           "image": "/images/great_exhibition_1851.jpg",
           "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond.",
-          "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park"
+          "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park",
+          "pair_bridge": "Rising national wage data vs matchgirls’ sweatshop letter"
         },
         {
           "theme_heading": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
@@ -7802,7 +7460,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_5_sA.mp3",
-          "studio_voice_label": "Historical Data on Real Wages &…"
+          "studio_voice_label": "Historical Data on Real Wages &…",
+          "target_stage": 1,
+          "evidential_move": "Quantifies Rising British Wages and Imports",
+          "story_bridge": "Tracking rising British wages alongside surging tea and sugar consumption after 1850, these figures back Great Exhibition claims that industrial empire raised everyday living standards."
         },
         {
           "letter": "B",
@@ -7826,7 +7487,10 @@ export default {
           "image": "",
           "provenance": "Published in The Link on 14 July 1888 during the Bryant & May Matchgirls’ Strike in East London.",
           "studio_audio": "/audio/sources/second_british_empire/lesson_5_sB.mp3",
-          "studio_voice_label": "Letter from the Bryant & May Mat…"
+          "studio_voice_label": "Letter from the Bryant & May Mat…",
+          "target_stage": 1,
+          "evidential_move": "Challenges Prosperity Myths With Sweatshop Testimony",
+          "story_bridge": "Testing those upbeat national wage tables in East London, Bryant and May’s matchgirls expose low pay, toxic phosphorus illness, and boss intimidation inside Britain’s industrial workshop."
         },
         {
           "letter": "C",
@@ -7847,7 +7511,10 @@ export default {
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
-          "image_alt": "1843 Punch magazine Cartoon No. V titled Capital and Labour contrasting wealthy Victorian aristocrats lounging with servants and lapdogs in the top register against ragged, stooped men, women, and children toiling in underground coal seams beside bags marked GOLD below"
+          "image_alt": "1843 Punch magazine Cartoon No. V titled Capital and Labour contrasting wealthy Victorian aristocrats lounging with servants and lapdogs in the top register against ragged, stooped men, women, and children toiling in underground coal seams beside bags marked GOLD below",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Elite Luxury With Hidden Toil",
+          "story_bridge": "Splitting Victorian life into sunlit comfort above and cramped mine tunnels below, this 1843 Punch cartoon asks whose unseen labour funded Britain’s gleaming imperial projects and infrastructure."
         },
         {
           "letter": "D",
@@ -7870,7 +7537,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_5_sD.mp3",
-          "studio_voice_label": "Dadabhai Naoroji (1901)"
+          "studio_voice_label": "Dadabhai Naoroji (1901)",
+          "target_stage": 4,
+          "evidential_move": "Proves Systemic Tax Drain From India",
+          "story_bridge": "Drawing directly on official treasury figures, India’s first British MP Dadabhai Naoroji argues that annual tax transfers to London starved Indian towns and triggered fatal famines."
         },
         {
           "letter": "E",
@@ -7893,7 +7563,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_5_sE.mp3",
-          "studio_voice_label": "Lord Curzon (1901)"
+          "studio_voice_label": "Lord Curzon (1901)",
+          "target_stage": 5,
+          "evidential_move": "Defends Raj Railways and Courts Directly",
+          "story_bridge": "Speaking as Viceroy just before Bengal’s 1905 Swadeshi boycotts erupted, Lord Curzon champions British railways and impartial courts, sharpening the fierce historical debate over empire’s balance sheet."
         }
       ],
       "tasks": [
@@ -8519,30 +8192,6 @@ export default {
           "image_alt": "Archival 1930 photograph showing Mahatma Gandhi bending down at Dandi beach to pick up salt surrounded by white-clad followers including Sarojini Naidu",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On Dandi beach in April 1930, <strong>Mahatma Gandhi</strong> bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass <strong>non-violent protest</strong> across India. Millions boycotted British cloth and marched with the Indian National Congress.</p>\n<p class=\"prose-p\">Fifteen years later, Britain won the Second World War yet stood nearly bankrupt. Over 2.5 million Indian troops had served the Crown, sharpening calls for home rule. In 1945, Prime Minister <strong>Clement Attlee</strong> took power with no money left to police an unwilling empire.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On Dandi beach in April 1930, <strong>Mahatma Gandhi</strong> bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass <strong>non-violent protest</strong> across India. Millions boycotted British cloth and marched with the Indian National Congress.</p>\n<p class=\"prose-p\">Fifteen years later, Britain won the Second World War yet stood nearly bankrupt. Over 2.5 million Indian troops had served the Crown, sharpening calls for home rule. In 1945, Prime Minister <strong>Clement Attlee</strong> took power with no money left to police an unwilling empire.</p>",
-          "source": {
-            "id": "sbe_l6_src_a",
-            "letter": "A",
-            "type": "written",
-            "title": "Source A (Independence Speech): Kwame Nkrumah at the Old Polo Ground, Accra (6 March 1957)",
-            "context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana.",
-            "text": "“At long last, the battle has ended! And thus, Ghana, your beloved country is free forever! ... We are going to demonstrate to the world, to the other nations, that we are prepared to lay our own foundation. Our own African personality. From now on, today, we must change our attitudes, our minds. We must realise that from now on we are no more a colonial, but a free and independent people.”",
-            "caption": "Source A: Prime Minister Kwame Nkrumah addressing crowds in Accra on Ghana’s Independence Day, 6 March 1957.",
-            "question": "Why did Nkrumah insist that winning independence meant changing “our attitudes, our minds” as well as flags?",
-            "question_badge": "Author's Purpose",
-            "question_type": "Author's Purpose",
-            "model_answer": "Nkrumah wanted Ghanaians to reject decades of colonial rule that treated Africans as subjects, inspiring confidence to build self-governing African nations across the continent.",
-            "citation": "Kwame Nkrumah, Old Polo Ground, Accra, 6 March 1957.",
-            "provenance": "Speech by Prime Minister Kwame Nkrumah in Accra on 6 March 1957.",
-            "source_context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana.",
-            "teacher_notes": {
-              "source_context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana. **Class Discussion:** Why did Ghana’s peaceful independence in 1957 alarm colonial governments elsewhere in Africa?",
-              "hinge_question": "Why did Ghana’s peaceful independence in 1957 alarm colonial governments elsewhere in Africa?"
-            },
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_6_sA.mp3",
-            "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…"
-          },
           "sources": [
             {
               "id": "sbe_l6_src_a",
@@ -8566,7 +8215,10 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/second_british_empire/lesson_6_sA.mp3",
-              "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…"
+              "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…",
+              "target_stage": 1,
+              "evidential_move": "Celebrates Anti-Colonial Awakening Beyond South Asia",
+              "story_bridge": "Building on the mass anti-colonial momentum sparked by Gandhi’s campaigns, Kwame Nkrumah declared Ghana’s freedom in March 1957 as the first Black African colony to end British rule."
             }
           ]
         },
@@ -8580,30 +8232,6 @@ export default {
           "image_alt": "Archival 1947 black-and-white photograph of hundreds of Partition refugees packing every doorway and sitting across the entire roof of a Punjab railway carriage",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Viceroy <strong>Lord Mountbatten</strong> moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the <strong>Partition of India</strong> in just five weeks without visiting the land. At midnight, <strong>Jawaharlal Nehru</strong> led free India while <strong>Muhammad Ali Jinnah</strong> founded Pakistan.</p>\n<p class=\"prose-p\">Rushed borders split shared towns and farms across Punjab and Bengal overnight. Around fourteen million Hindus, Sikhs, and Muslims fled along packed roads and train roofs. Brutal riots killed roughly one million people while British soldiers stood by.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Viceroy <strong>Lord Mountbatten</strong> moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the <strong>Partition of India</strong> in just five weeks without visiting the land. At midnight, <strong>Jawaharlal Nehru</strong> led free India while <strong>Muhammad Ali Jinnah</strong> founded Pakistan.</p>\n<p class=\"prose-p\">Rushed borders split shared towns and farms across Punjab and Bengal overnight. Around fourteen million Hindus, Sikhs, and Muslims fled along packed roads and train roofs. Brutal riots killed roughly one million people while British soldiers stood by.</p>",
-          "source": {
-            "id": "sbe_l6_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Independence Speech): Jawaharlal Nehru, “Tryst with Destiny” (14–15 August 1947)",
-            "context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended.",
-            "text": "“Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially. At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom. A moment comes, which comes but rarely in history, when we step out from the old to the new, when an age ends, and when the soul of a nation, long suppressed, finds utterance.”",
-            "caption": "Source B: Prime Minister Jawaharlal Nehru addressing India’s Constituent Assembly at midnight, 14–15 August 1947.",
-            "question": "What does Nehru’s phrase “when the soul of a nation, long suppressed, finds utterance” suggest about how Indian leaders viewed British rule?",
-            "question_badge": "Historical Significance",
-            "question_type": "Historical Significance",
-            "model_answer": "Nehru presents British rule as a long period of silencing India’s true voice, framing independence not as a British gift but as a hard-won historic awakening.",
-            "citation": "Jawaharlal Nehru, Constituent Assembly of India, New Delhi, 14–15 August 1947.",
-            "provenance": "Speech delivered by Prime Minister Jawaharlal Nehru at midnight in New Delhi, 14–15 August 1947.",
-            "source_context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended.",
-            "teacher_notes": {
-              "source_context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended. **Class Discussion:** Why was Nehru’s triumphant tone in Delhi bittersweet across Punjab and Bengal at the exact same moment?",
-              "hinge_question": "Why was Nehru’s triumphant tone in Delhi bittersweet across Punjab and Bengal at the exact same moment?"
-            },
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_6_sB.mp3",
-            "studio_voice_label": "Jawaharlal Nehru"
-          },
           "sources": [
             {
               "id": "sbe_l6_src_b",
@@ -8627,7 +8255,10 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/second_british_empire/lesson_6_sB.mp3",
-              "studio_voice_label": "Jawaharlal Nehru"
+              "studio_voice_label": "Jawaharlal Nehru",
+              "target_stage": 2,
+              "evidential_move": "Frames Independence as Hard-Won National Awakening",
+              "story_bridge": "Broadcast at midnight on 14 August 1947 as Cyril Radcliffe’s hurried border tore Punjab and Bengal apart, Nehru’s landmark speech hails India’s long struggle for freedom."
             }
           ]
         },
@@ -8638,28 +8269,6 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>",
-          "source": {
-            "id": "sbe_l6_src_c",
-            "letter": "C",
-            "type": "visual",
-            "title": "Source C (Aerial Photograph): Burning Oil Tanks at Port Said During the Suez Invasion (November 1956)",
-            "context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal.",
-            "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
-            "src": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
-            "image_alt": "Royal Navy aerial photograph showing thick black smoke billowing across Port Said harbour and warships offshore during the November 1956 Suez invasion",
-            "caption": "Source C: Royal Navy Fleet Air Arm aerial photograph of burning oil depots at Port Said, Egypt, 5 November 1956 (IWM MH 23509, Crown Copyright Expired).",
-            "question": "Why did this military operation at Port Said end in a political defeat for Britain rather than restoring imperial control?",
-            "question_badge": "Source Inference",
-            "question_type": "Source Inference",
-            "model_answer": "Although British and French forces bombarded Port Said, US President Eisenhower threatened to block loans and crash the pound, forcing Britain to retreat in humiliation.",
-            "citation": "Imperial War Museums, IWM MH 23509 (5 November 1956, Public Domain).",
-            "provenance": "Official Royal Navy Fleet Air Arm aerial photograph taken over Port Said, 5 November 1956.",
-            "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal.",
-            "teacher_notes": {
-              "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal. **Class Discussion:** How does this photo show the difference between tactical military firepower and real superpower strength in 1956?",
-              "hinge_question": "How does this photo show the difference between tactical military firepower and real superpower strength in 1956?"
-            }
-          },
           "sources": [
             {
               "id": "sbe_l6_src_c",
@@ -8681,7 +8290,10 @@ export default {
               "teacher_notes": {
                 "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal. **Class Discussion:** How does this photo show the difference between tactical military firepower and real superpower strength in 1956?",
                 "hinge_question": "How does this photo show the difference between tactical military firepower and real superpower strength in 1956?"
-              }
+              },
+              "target_stage": 3,
+              "evidential_move": "Contrasts Tactical Firepower With Political Defeat",
+              "story_bridge": "Captured from a Royal Navy aircraft above Port Said, this stark photograph shows Britain still held military punch in November 1956 yet folded within days under US financial pressure."
             }
           ]
         },
@@ -8695,28 +8307,6 @@ export default {
           "image_alt": "Archival black-and-white portrait photograph of Ghanaian leader Kwame Nkrumah wearing a dark suit, patterned tie, and white pocket square",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, <strong>Kwame Nkrumah</strong> led the Gold Coast to become free <strong>Ghana</strong>, the first Black African colony to win self-rule. Elsewhere, retreat turned harsh: during the 1952 to 1960 Kenya Emergency, British troops jailed tens of thousands fighting the Mau Mau rising.</p>\n<p class=\"prose-p\">Prime Minister <strong>Harold Macmillan</strong> spoke in Cape Town in February 1960 and warned that a <strong>wind of change</strong> was sweeping Africa. Britain could no longer hold colonies once local peoples demanded freedom. In December 1963, former prisoner <strong>Jomo Kenyatta</strong> led an independent Kenya.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, <strong>Kwame Nkrumah</strong> led the Gold Coast to become free <strong>Ghana</strong>, the first Black African colony to win self-rule. Elsewhere, retreat turned harsh: during the 1952 to 1960 Kenya Emergency, British troops jailed tens of thousands fighting the Mau Mau rising.</p>\n<p class=\"prose-p\">Prime Minister <strong>Harold Macmillan</strong> spoke in Cape Town in February 1960 and warned that a <strong>wind of change</strong> was sweeping Africa. Britain could no longer hold colonies once local peoples demanded freedom. In December 1963, former prisoner <strong>Jomo Kenyatta</strong> led an independent Kenya.</p>",
-          "source": {
-            "id": "sbe_l6_src_d",
-            "letter": "D",
-            "type": "visual",
-            "title": "Source D (Archival Photograph): Jomo Kenyatta of Kenya (c. 1966)",
-            "context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963.",
-            "image": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
-            "src": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
-            "image_alt": "Archival black-and-white photograph of Kenyan leader Jomo Kenyatta wearing a dark suit and striped tie",
-            "caption": "Source D: Jomo Kenyatta, imprisoned by British authorities during the 1952–1960 Kenya Emergency before becoming independent Kenya’s first Prime Minister in 1963.",
-            "question": "How does Kenyatta’s journey from colonial prisoner to Prime Minister challenge claims that Britain calmly planned African independence?",
-            "question_badge": "Reliability & Provenance",
-            "question_type": "Reliability & Provenance",
-            "model_answer": "British authorities locked Kenyatta away for years and detained tens of thousands during the Mau Mau Emergency, proving London only agreed to Kenyan self-rule after bitter resistance made empire unworkable.",
-            "citation": "Nationaal Archief / Anefo Historical Photograph Collection (Public Domain).",
-            "provenance": "Archival press photograph of President Jomo Kenyatta of Kenya.",
-            "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963.",
-            "teacher_notes": {
-              "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963. **Class Discussion:** Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?",
-              "hinge_question": "Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?"
-            }
-          },
           "sources": [
             {
               "id": "sbe_l6_src_d",
@@ -8738,7 +8328,10 @@ export default {
               "teacher_notes": {
                 "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963. **Class Discussion:** Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?",
                 "hinge_question": "Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?"
-              }
+              },
+              "target_stage": 4,
+              "evidential_move": "Disputes Peaceful Handover Myth Through Kenyatta",
+              "story_bridge": "Jailed for years during the brutal Kenya Emergency before taking office in 1963, Jomo Kenyatta’s trajectory proves Britain retreated from settler colonies only after fierce resistance."
             }
           ]
         },
@@ -8774,30 +8367,6 @@ export default {
             "discussion_prompt": "Did Britain jump out of empire voluntarily, or was it pushed out by colonial resistance and post-war bankruptcy?",
             "prose_hash": "f6de6de18179"
           },
-          "source": {
-            "id": "sbe_l6_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Parliamentary Speech): Harold Macmillan, “The Wind of Change” (3 February 1960)",
-            "context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960.",
-            "text": "“The wind of change is blowing through this continent, and whether we like it or not, this growth of national consciousness is a political fact. We must all accept it as a fact, and our national policies must take account of it.”",
-            "caption": "Source E: Prime Minister Harold Macmillan addressing the South African Parliament in Cape Town, 3 February 1960.",
-            "question": "Compare Source E with Source A: how does Macmillan’s tone differ from Nkrumah’s triumph three years earlier?",
-            "question_badge": "Cross-Referencing",
-            "question_type": "Cross-Referencing",
-            "model_answer": "Whereas Nkrumah celebrates freedom won from below, Macmillan speaks cautiously to white rulers, treating African independence as an unavoidable “political fact” Britain must accept rather than an enthusiastic ideal.",
-            "citation": "Harold Macmillan, Address to the Parliament of South Africa, Cape Town, 3 February 1960.",
-            "provenance": "Speech by UK Prime Minister Harold Macmillan in Cape Town, 3 February 1960.",
-            "source_context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960.",
-            "teacher_notes": {
-              "source_context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960. **Class Discussion:** Why did Macmillan deliver this warning in Cape Town rather than London?",
-              "hinge_question": "Why did Macmillan deliver this warning in Cape Town rather than London?"
-            },
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/second_british_empire/lesson_6_sE.mp3",
-            "studio_voice_label": "Harold Macmillan"
-          },
           "sources": [
             {
               "id": "sbe_l6_src_e",
@@ -8821,7 +8390,10 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/second_british_empire/lesson_6_sE.mp3",
-              "studio_voice_label": "Harold Macmillan"
+              "studio_voice_label": "Harold Macmillan",
+              "target_stage": 5,
+              "evidential_move": "Acknowledges Irreversible End of Colonial Rule",
+              "story_bridge": "Warning South Africa’s white parliament in 1960 that African nationalism could no longer be stopped, Harold Macmillan explains why Britain pivoted rapidly from empire toward the modern Commonwealth."
             }
           ]
         }
@@ -9480,7 +9052,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_6_sA.mp3",
-          "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…"
+          "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…",
+          "target_stage": 1,
+          "evidential_move": "Celebrates Anti-Colonial Awakening Beyond South Asia",
+          "story_bridge": "Building on the mass anti-colonial momentum sparked by Gandhi’s campaigns, Kwame Nkrumah declared Ghana’s freedom in March 1957 as the first Black African colony to end British rule."
         },
         {
           "id": "sbe_l6_src_b",
@@ -9504,7 +9079,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_6_sB.mp3",
-          "studio_voice_label": "Jawaharlal Nehru"
+          "studio_voice_label": "Jawaharlal Nehru",
+          "target_stage": 2,
+          "evidential_move": "Frames Independence as Hard-Won National Awakening",
+          "story_bridge": "Broadcast at midnight on 14 August 1947 as Cyril Radcliffe’s hurried border tore Punjab and Bengal apart, Nehru’s landmark speech hails India’s long struggle for freedom."
         },
         {
           "id": "sbe_l6_src_c",
@@ -9526,7 +9104,10 @@ export default {
           "teacher_notes": {
             "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal. **Class Discussion:** How does this photo show the difference between tactical military firepower and real superpower strength in 1956?",
             "hinge_question": "How does this photo show the difference between tactical military firepower and real superpower strength in 1956?"
-          }
+          },
+          "target_stage": 3,
+          "evidential_move": "Contrasts Tactical Firepower With Political Defeat",
+          "story_bridge": "Captured from a Royal Navy aircraft above Port Said, this stark photograph shows Britain still held military punch in November 1956 yet folded within days under US financial pressure."
         },
         {
           "id": "sbe_l6_src_d",
@@ -9548,7 +9129,10 @@ export default {
           "teacher_notes": {
             "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963. **Class Discussion:** Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?",
             "hinge_question": "Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Disputes Peaceful Handover Myth Through Kenyatta",
+          "story_bridge": "Jailed for years during the brutal Kenya Emergency before taking office in 1963, Jomo Kenyatta’s trajectory proves Britain retreated from settler colonies only after fierce resistance."
         },
         {
           "id": "sbe_l6_src_e",
@@ -9572,7 +9156,10 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/second_british_empire/lesson_6_sE.mp3",
-          "studio_voice_label": "Harold Macmillan"
+          "studio_voice_label": "Harold Macmillan",
+          "target_stage": 5,
+          "evidential_move": "Acknowledges Irreversible End of Colonial Rule",
+          "story_bridge": "Warning South Africa’s white parliament in 1960 that African nationalism could no longer be stopped, Harold Macmillan explains why Britain pivoted rapidly from empire toward the modern Commonwealth."
         }
       ],
       "tasks": [

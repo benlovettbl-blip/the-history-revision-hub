@@ -43,34 +43,6 @@
       "badge": "The Disability Discrimination Ac…",
       "updatedAt": "2026-12-12T21:55:57.244Z"
     },
-    "lesson_2_sB": {
-      "hash": "1195de2181299d7f",
-      "bytes": 83084,
-      "voiceKey": "female_historian",
-      "badge": "Vernesta Camilla Cyril OBE",
-      "updatedAt": "2026-12-06T11:30:41.296Z"
-    },
-    "lesson_2_sC": {
-      "hash": "b82f763c44e5ff95",
-      "bytes": 191372,
-      "voiceKey": "male_historian",
-      "badge": "Prime Minister Clement Attlee Fo…",
-      "updatedAt": "2026-11-23T23:07:51.976Z"
-    },
-    "lesson_2_sD": {
-      "hash": "53b3954b76cb15f4",
-      "bytes": 118412,
-      "voiceKey": "male_historian",
-      "badge": "Aneurin Bevan on the Moral Found…",
-      "updatedAt": "2026-11-23T23:07:52.390Z"
-    },
-    "lesson_2_sE": {
-      "hash": "bdc8c33783fe61ce",
-      "bytes": 85772,
-      "voiceKey": "male_historian",
-      "badge": "Sylvia Diggory",
-      "updatedAt": "2026-12-06T11:30:42.683Z"
-    },
     "lesson_3_sB": {
       "hash": "4d7315ad4f6df5d1",
       "bytes": 131180,
@@ -92,6 +64,34 @@
       "badge": "Claudia Jones Launches the Carib…",
       "updatedAt": "2026-11-23T23:12:03.931Z"
     },
+    "lesson_2_sA": {
+      "hash": "b82f763c44e5ff95",
+      "bytes": 191372,
+      "voiceKey": "male_historian",
+      "badge": "Prime Minister Clement Attlee Fo…",
+      "updatedAt": "2026-11-23T23:07:51.976Z"
+    },
+    "lesson_2_sC": {
+      "hash": "53b3954b76cb15f4",
+      "bytes": 118412,
+      "voiceKey": "male_historian",
+      "badge": "Aneurin Bevan on the Moral Found…",
+      "updatedAt": "2026-11-23T23:07:52.390Z"
+    },
+    "lesson_2_sD": {
+      "hash": "1195de2181299d7f",
+      "bytes": 83084,
+      "voiceKey": "female_historian",
+      "badge": "Vernesta Camilla Cyril OBE",
+      "updatedAt": "2026-12-06T11:30:41.296Z"
+    },
+    "lesson_2_sE": {
+      "hash": "bdc8c33783fe61ce",
+      "bytes": 85772,
+      "voiceKey": "male_historian",
+      "badge": "Sylvia Diggory",
+      "updatedAt": "2026-12-06T11:30:42.683Z"
+    },
     "lesson_4_sA": {
       "hash": "9b2c7c43debd37e4",
       "bytes": 103820,
@@ -100,18 +100,18 @@
       "updatedAt": "2026-11-23T23:12:04.679Z"
     },
     "lesson_4_sB": {
-      "hash": "346c9ee7239e5880",
-      "bytes": 149420,
-      "voiceKey": "male_historian",
-      "badge": "Paul Stephenson on Launching the…",
-      "updatedAt": "2026-11-23T23:07:53.360Z"
-    },
-    "lesson_4_sC": {
       "hash": "30b719ad21a9b686",
       "bytes": 96140,
       "voiceKey": "male_historian",
       "badge": "Roy Hackett Confronts the Bristo…",
       "updatedAt": "2026-12-06T11:30:43.036Z"
+    },
+    "lesson_4_sC": {
+      "hash": "346c9ee7239e5880",
+      "bytes": 149420,
+      "voiceKey": "male_historian",
+      "badge": "Paul Stephenson on Launching the…",
+      "updatedAt": "2026-11-23T23:07:53.360Z"
     },
     "lesson_4_sE": {
       "hash": "e67483e70973abe9",
@@ -127,7 +127,7 @@
       "badge": "Sui Kiritome",
       "updatedAt": "2026-12-06T11:30:41.690Z"
     },
-    "lesson_5_sC": {
+    "lesson_5_sD": {
       "hash": "9dc9eb70cec0d56b",
       "bytes": 68108,
       "voiceKey": "female_historian",

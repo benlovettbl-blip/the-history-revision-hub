@@ -1,75 +1,12 @@
 {
   "version": 1,
   "clips": {
-    "lesson_2_sC": {
-      "hash": "dd0042db8033e200",
-      "bytes": 83468,
-      "voiceKey": "male_historian",
-      "badge": "The Book of Common Prayer (1559)",
-      "updatedAt": "2026-11-23T23:07:18.470Z"
-    },
-    "lesson_5_sA": {
-      "hash": "3055e56bac149756",
-      "bytes": 112172,
-      "voiceKey": "male_historian",
-      "badge": "The Act of Supremacy 1534",
-      "updatedAt": "2026-11-23T23:07:20.609Z"
-    },
-    "lesson_5_sC": {
-      "hash": "9529b9b27108a4e3",
-      "bytes": 103820,
-      "voiceKey": "male_historian",
-      "badge": "King James I",
-      "updatedAt": "2026-11-23T23:07:20.994Z"
-    },
     "lesson_3_sA": {
       "hash": "e168eb9710eed71c",
       "bytes": 107660,
       "voiceKey": "female_historian",
       "badge": "Pope Sixtus V Promises 1 (1587)",
       "updatedAt": "2026-11-23T23:12:17.125Z"
-    },
-    "lesson_2_sB": {
-      "hash": "1f3cd33ed1aa8e14",
-      "bytes": 135020,
-      "voiceKey": "female_historian",
-      "badge": "The Act of Supremacy 1559 (1 Eli…",
-      "updatedAt": "2026-11-23T23:12:29.740Z"
-    },
-    "lesson_2_sD": {
-      "hash": "b517f804244488b2",
-      "bytes": 120908,
-      "voiceKey": "female_historian",
-      "badge": "Pope Pius V",
-      "updatedAt": "2026-11-23T23:12:30.154Z"
-    },
-    "lesson_5_sB": {
-      "hash": "05717048e2ffe3f1",
-      "bytes": 145100,
-      "voiceKey": "male_historian",
-      "badge": "Mary Astell",
-      "updatedAt": "2026-12-12T22:46:39.931Z"
-    },
-    "lesson_2_sA": {
-      "hash": "011288af11b4748c",
-      "bytes": 141356,
-      "voiceKey": "female_historian",
-      "badge": "The Execution of Margaret Clithe…",
-      "updatedAt": "2026-12-12T22:46:41.650Z"
-    },
-    "lesson_1_sB": {
-      "hash": "fe7356479a77d909",
-      "bytes": 114956,
-      "voiceKey": "male_historian",
-      "badge": "The Latter Examination of Anne A…",
-      "updatedAt": "2026-12-12T22:46:45.974Z"
-    },
-    "lesson_1_sC": {
-      "hash": "3723974640c373bf",
-      "bytes": 123980,
-      "voiceKey": "male_historian",
-      "badge": "The Pilgrimage of Grace Oath",
-      "updatedAt": "2026-12-12T22:46:47.479Z"
     },
     "lesson_3_sE": {
       "hash": "05dfa2ef4cfc20e9",
@@ -78,26 +15,89 @@
       "badge": "Lord Howard of Effingham on Star…",
       "updatedAt": "2026-12-12T22:46:49.236Z"
     },
-    "lesson_4_sA": {
-      "hash": "668a6d5f8d48c4c6",
-      "bytes": 140300,
-      "voiceKey": "female_historian",
-      "badge": "The Leveller Women’s Petition to…",
-      "updatedAt": "2026-12-12T22:46:42.506Z"
+    "lesson_1_sB": {
+      "hash": "3723974640c373bf",
+      "bytes": 123980,
+      "voiceKey": "male_historian",
+      "badge": "The Pilgrimage of Grace Oath",
+      "updatedAt": "2026-12-12T22:46:47.479Z"
     },
-    "lesson_4_sB": {
+    "lesson_1_sD": {
+      "hash": "fe7356479a77d909",
+      "bytes": 114956,
+      "voiceKey": "male_historian",
+      "badge": "The Latter Examination of Anne A…",
+      "updatedAt": "2026-12-12T22:46:45.974Z"
+    },
+    "lesson_2_sA": {
+      "hash": "1f3cd33ed1aa8e14",
+      "bytes": 135020,
+      "voiceKey": "female_historian",
+      "badge": "The Act of Supremacy 1559 (1 Eli…",
+      "updatedAt": "2026-11-23T23:12:29.740Z"
+    },
+    "lesson_2_sB": {
+      "hash": "dd0042db8033e200",
+      "bytes": 83468,
+      "voiceKey": "male_historian",
+      "badge": "The Book of Common Prayer (1559)",
+      "updatedAt": "2026-11-23T23:07:18.470Z"
+    },
+    "lesson_2_sC": {
+      "hash": "b517f804244488b2",
+      "bytes": 120908,
+      "voiceKey": "female_historian",
+      "badge": "Pope Pius V",
+      "updatedAt": "2026-11-23T23:12:30.154Z"
+    },
+    "lesson_2_sD": {
+      "hash": "011288af11b4748c",
+      "bytes": 141356,
+      "voiceKey": "female_historian",
+      "badge": "The Execution of Margaret Clithe…",
+      "updatedAt": "2026-12-12T22:46:41.650Z"
+    },
+    "lesson_4_sA": {
       "hash": "a66b2136fab5d5f2",
       "bytes": 121100,
       "voiceKey": "male_historian",
       "badge": "The Grand Remonstrance",
       "updatedAt": "2026-11-23T23:07:19.773Z"
     },
-    "lesson_4_sC": {
+    "lesson_4_sB": {
       "hash": "5115172df718dae8",
       "bytes": 112268,
       "voiceKey": "male_historian",
       "badge": "Colonel Thomas Rainsborough on E…",
       "updatedAt": "2026-12-12T22:46:50.659Z"
+    },
+    "lesson_4_sC": {
+      "hash": "668a6d5f8d48c4c6",
+      "bytes": 140300,
+      "voiceKey": "female_historian",
+      "badge": "The Leveller Women’s Petition to…",
+      "updatedAt": "2026-12-12T22:46:42.506Z"
+    },
+    "lesson_5_sA": {
+      "hash": "3055e56bac149756",
+      "bytes": 112172,
+      "voiceKey": "male_historian",
+      "badge": "The Act of Supremacy 1534",
+      "updatedAt": "2026-11-23T23:07:20.609Z"
+    },
+    "lesson_5_sB": {
+      "hash": "9529b9b27108a4e3",
+      "bytes": 103820,
+      "voiceKey": "male_historian",
+      "badge": "King James I",
+      "updatedAt": "2026-11-23T23:07:20.994Z"
+    },
+    "lesson_5_sD": {
+      "hash": "05717048e2ffe3f1",
+      "bytes": 145100,
+      "voiceKey": "male_historian",
+      "badge": "Mary Astell",
+      "updatedAt": "2026-12-12T22:46:39.931Z"
     }
   }
 }

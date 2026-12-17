@@ -574,7 +574,7 @@
         "question": "Why can an ordinary pair of free NHS glasses show the real-world impact of the welfare state better than an Act of Parliament alone?"
       },
       "matchSourceIds": [
-        "pwb_l2_src_e"
+        "pwb_l2_src_b"
       ],
       "matchImageSubstrings": [
         "nhs_spectacles_wellcome.jpg"
@@ -713,7 +713,7 @@
         "question": "Why did official Tilbury documents record these arrivals as ‘British Passengers’ in 1948, even though many later faced hostility and legal challenges?"
       },
       "matchSourceIds": [
-        "pwb_l3_src_b"
+        "pwb_l3_src_a"
       ],
       "matchImageSubstrings": [
         "windrush_passenger_manifest_1948.jpg"
@@ -852,7 +852,7 @@
         "question": "Why did combining a passenger boycott with visible street marches succeed in ending Bristol’s bus colour bar before national race laws existed?"
       },
       "matchSourceIds": [
-        "pwb_l4_src_c"
+        "pwb_l4_src_d"
       ],
       "matchImageSubstrings": [
         "bristol_bus_boycott_student_march_1963.jpg"
@@ -1094,7 +1094,7 @@
       },
       "matchSourceIds": [
         "pwb_cf_bristol_march_1963",
-        "pwb_l4_src_c"
+        "pwb_l4_src_d"
       ],
       "matchImageSubstrings": [
         "bristol_bus_boycott_student_march_1963.jpg"

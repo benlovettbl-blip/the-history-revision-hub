@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "pwb_l2_src_e"
+        "pwb_l2_src_b"
       ],
       "matchImageSubstrings": [
         "nhs_spectacles_wellcome.jpg"
@@ -330,7 +330,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "pwb_l3_src_b"
+        "pwb_l3_src_a"
       ],
       "matchImageSubstrings": [
         "windrush_passenger_manifest_1948.jpg"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "pwb_l4_src_c"
+        "pwb_l4_src_d"
       ],
       "matchImageSubstrings": [
         "bristol_bus_boycott_student_march_1963.jpg"
@@ -665,7 +665,7 @@
       "ctaLabel": "Audio Guide (Bristol 1963)",
       "matchSourceIds": [
         "pwb_cf_bristol_march_1963",
-        "pwb_l4_src_c"
+        "pwb_l4_src_d"
       ],
       "matchImageSubstrings": [
         "bristol_bus_boycott_student_march_1963.jpg"

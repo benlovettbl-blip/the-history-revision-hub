@@ -90,13 +90,13 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "sbe_l1_src_a"
+        "sbe_l1_src_c"
       ],
       "matchImageSubstrings": [
         "sbe_l1_s0_imperial_federation_map_1886.jpg"
       ],
       "title": "Walter Crane’s Imperial Federation Map (1886)",
-      "eyebrow": "SOURCE A • IMPERIAL CARTOGRAPHY & HIDDEN CRITIQUE",
+      "eyebrow": "SOURCE C • IMPERIAL CARTOGRAPHY & HIDDEN CRITIQUE",
       "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
       "credit": "Boston Public Library, Norman B. Leventhal Map Center • Walter Crane, Imperial Federation Map, The Graphic, 24 July 1886 (Public Domain)",
       "styleSuffix": "speaking with sharp visual analysis as if guiding pupils through a hidden political clue",
@@ -215,13 +215,13 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "sbe_l2_src_a"
+        "sbe_l2_src_c"
       ],
       "matchImageSubstrings": [
         "sbe_l2_s0_shah_alam_clive_diwani_1765.jpg"
       ],
       "title": "Staging the 1765 Diwani Treaty — Benjamin West",
-      "eyebrow": "SOURCE A • INTERROGATING THE IMPERIAL GAZE",
+      "eyebrow": "SOURCE C • INTERROGATING THE IMPERIAL GAZE",
       "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
       "credit": "British Library, Asia, Pacific and Africa Collections (Foster 29) • Benjamin West, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive, c. 1818 (Public Domain)",
       "styleSuffix": "speaking with forensic source criticism, exposing staged visual propaganda",
@@ -340,13 +340,13 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "sbe_l3_src_d"
+        "sbe_l3_src_b"
       ],
       "matchImageSubstrings": [
         "sbe_l3_s3_indian_rebellion_1857_map.jpg"
       ],
       "title": "Mapping the 1857 Uprising — Roads, Rivers & Rail",
-      "eyebrow": "SOURCE D • STRATEGIC CARTOGRAPHY & IMPERIAL NAMING",
+      "eyebrow": "SOURCE B • STRATEGIC CARTOGRAPHY & IMPERIAL NAMING",
       "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
       "credit": "Cambridge University Press • Cambridge Modern History Atlas, Map 123: Northern India, 1857–1859 (Public Domain)",
       "styleSuffix": "speaking with crisp cartographic precision and analytical clarity",
@@ -807,7 +807,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "sbe_l6_src_b"
+        "sbe_l6_src_c"
       ],
       "matchImageSubstrings": [
         "cw_l4_b4_suez_port_said_nov_1956"

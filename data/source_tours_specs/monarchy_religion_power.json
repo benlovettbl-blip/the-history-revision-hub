@@ -34,7 +34,7 @@
         {
           "id": "b3",
           "label": "3. Defying Catholic Europe",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 43,
           "originY": 46,
           "text": "With St George banners snapping above bristling bronze cannon, England’s king was ready to defy the Pope, whatever the cost."
@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "monarchy_religion_power_l1_src_d"
+        "monarchy_religion_power_l1_src_c"
       ],
       "matchImageSubstrings": [
         "mrp_l1_s3_great_bible_frontispiece_1539.jpg"
@@ -156,7 +156,7 @@
         {
           "id": "b3",
           "label": "3. Robert Dudley Behind",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 16,
           "originY": 66,
           "text": "Riding close behind on the left is her favourite, Lord Robert Dudley. Tomorrow she will be crowned in a kingdom torn by faith."
@@ -310,7 +310,7 @@
         {
           "id": "b2",
           "label": "2. Copied From His Coffin",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 87,
           "text": "Read the remarkable text underneath: the engraver copied the exact words hammered onto Howard’s lead coffin inside Reigate Church when he died aged eighty-seven."
@@ -360,7 +360,7 @@
         {
           "id": "b3",
           "label": "3. Deadly Shoals",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 35,
           "originY": 21,
           "text": "And notice the pale yellow sandbanks mapped beside Elizabeth’s royal coat of arms: trapped between shallow Flanders shoals and English cannon, invasion died here."
@@ -562,7 +562,7 @@
         {
           "id": "b3",
           "label": "3. Consent of the People",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 28,
           "text": "Published in 1689, his books argued a revolutionary truth: governments rule only by the people’s consent, and citizens may remove a tyrant."
@@ -574,7 +574,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "monarchy_religion_power_l5_src_d"
+        "monarchy_religion_power_l5_src_c"
       ],
       "matchImageSubstrings": [
         "hobbes_leviathan_frontispiece_1651.jpg"
