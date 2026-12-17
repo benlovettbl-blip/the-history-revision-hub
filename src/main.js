@@ -91,10 +91,21 @@ if (typeof window !== 'undefined') {
     return mod.openUnifiedTeacherGuidance(...args);
   };
   window.hhOpenMuseumCabinet = async (...args) => {
+    const isV1 =
+      typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('museum') === 'v1';
+    if (!isV1 && typeof window.switchView === 'function') {
+      return window.switchView('museum', args[0] || 'ALL');
+    }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumCabinetModal(...args);
   };
   window.hhOpenMuseumExhibit = async (...args) => {
+    const isV1 =
+      typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('museum') === 'v1';
+    if (!isV1) {
+      const mod = await import('./engine/museum_v2.js');
+      return mod.openMuseumV2Exhibit(args[0]);
+    }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);
   };

@@ -18,6 +18,7 @@
     "sync:audio:r2": "node scripts/sync_audio_to_r2.mjs",
     "sync:pdfs:r2": "node scripts/sync_pdfs_to_r2.mjs",
     "sync:pdfs:r2:clean": "node scripts/sync_pdfs_to_r2.mjs --clean-after-sync",
+    "audit:museum-v2": "node scripts/audit_museum_v2.cjs",
     "build-unit": "node scripts/build_unit.cjs",
     "create-unit": "node scripts/create_unit.js",
     "test:content": "node scripts/test_content.mjs && node scripts/verify_vault_answers.cjs",

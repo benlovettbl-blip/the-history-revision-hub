@@ -2483,19 +2483,33 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       const museumNavEl = document.getElementById('nav-unit-museum');
       if (museumNavEl) museumNavEl.classList.add('active');
     }
-    const { renderMuseumArchiveView, openMuseumExhibitLightbox } = await import('./engine/museum_archive.js');
-    renderMuseumArchiveView(param || 'ALL');
-    const exhibitParam =
-      typeof window !== 'undefined'
-        ? new URLSearchParams(window.location.search).get('exhibit')
-        : null;
-    if (exhibitParam && typeof openMuseumExhibitLightbox === 'function') {
-      try {
-        const cleanUrl = new URL(window.location.href);
-        cleanUrl.searchParams.delete('exhibit');
-        window.history.replaceState(window.history.state || {}, '', cleanUrl);
-      } catch (_) {}
-      setTimeout(() => openMuseumExhibitLightbox(exhibitParam, false, false), 60);
+    const urlParams =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const isClassicV1Fallback = urlParams?.get('museum') === 'v1';
+    const exhibitParam = urlParams?.get('exhibit') || null;
+
+    if (!isClassicV1Fallback) {
+      const { renderMuseumV2View, openMuseumV2Exhibit } = await import('./engine/museum_v2.js');
+      renderMuseumV2View(param || 'ALL');
+      if (exhibitParam && typeof openMuseumV2Exhibit === 'function') {
+        try {
+          const cleanUrl = new URL(window.location.href);
+          cleanUrl.searchParams.delete('exhibit');
+          window.history.replaceState(window.history.state || {}, '', cleanUrl);
+        } catch (_) {}
+        setTimeout(() => openMuseumV2Exhibit(exhibitParam), 60);
+      }
+    } else {
+      const { renderMuseumArchiveView, openMuseumExhibitLightbox } = await import('./engine/museum_archive.js');
+      renderMuseumArchiveView(param || 'ALL');
+      if (exhibitParam && typeof openMuseumExhibitLightbox === 'function') {
+        try {
+          const cleanUrl = new URL(window.location.href);
+          cleanUrl.searchParams.delete('exhibit');
+          window.history.replaceState(window.history.state || {}, '', cleanUrl);
+        } catch (_) {}
+        setTimeout(() => openMuseumExhibitLightbox(exhibitParam, false, false), 60);
+      }
     }
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await renderMasterpieceView();
@@ -3191,16 +3205,31 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navUnitResearchLabs.style.display = showUnitResearchLabs ? 'flex' : 'none';
   }
   const navUnitMuseum = document.getElementById('nav-unit-museum');
+  const urlParamsMuseum =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  const isClassicMuseumV1 = urlParamsMuseum?.get('museum') === 'v1';
   const showUnitMuseum = Boolean(
-    !isLocked && unitId && !isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId),
+    !isLocked &&
+      unitId &&
+      ((!isClassicMuseumV1 && unitId === 'the_shoah') ||
+        (!isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId))),
   );
   if (navUnitMuseum) {
     if (showUnitMuseum) {
-      const mProg = getUnitCabinetProgress(unitId);
       const countEl = document.getElementById('nav-unit-museum-count');
-      if (countEl && mProg.collection) {
-        countEl.setAttribute('data-museum-unit', unitId);
-        countEl.textContent = `(${mProg.unlockedCount}/${mProg.total})`;
+      if (unitId === 'the_shoah') {
+        if (countEl) {
+          countEl.setAttribute('data-museum-unit', 'the_shoah');
+          countEl.textContent = '';
+        }
+      } else {
+        const mProg = getUnitCabinetProgress(unitId);
+        if (countEl && mProg.collection) {
+          countEl.setAttribute('data-museum-unit', unitId);
+          countEl.textContent = isClassicMuseumV1
+            ? `(${mProg.unlockedCount}/${mProg.total})`
+            : `(${mProg.total})`;
+        }
       }
       navUnitMuseum.style.display = 'flex';
       navUnitMuseum.onclick = (e) => {
