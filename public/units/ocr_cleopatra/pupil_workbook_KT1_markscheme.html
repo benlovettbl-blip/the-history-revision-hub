@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 1: Egypt, Ptolemy XII and Cleopatra’s Accession
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 1: Egypt, Ptolemy XII and Cleopatra’s Accession
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Nile Mosaic of Palestrina (Praeneste) (c. 100 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How did the Nile flood make Ptolemaic Egypt both fabulously wealthy and dangerously attractive to ambitious Roman generals?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Nile Mosaic of Palestrina (Praeneste) (c. 100 BC)) — Class Discussion:</strong> <em>How did the Nile flood make Ptolemaic Egypt both fabulously wealthy and dangerously attractive to ambitious Roman generals?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Family, Education, Character and Roman Clientage, 69–51 BC</td>
+          <td>General Ptolemy I seized Egypt in <strong>305 BC</strong> → founded Cleopatra&#39;s Greek-speaking Macedonian royal family</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Accession, Civil War with Ptolemy XIII and Sibling Rivalry, 51–48 BC</td>
+          <td>Taking the title <strong>Thea Philopator</strong> in <strong>51 BC</strong> → Cleopatra dropped brother Ptolemy XIII from coins and decrees</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Meeting Caesar, Alexandrian War and Birth of Caesarion, 48–47 BC</td>
+          <td>Cleopatra sailed at dusk with <strong>Apollodorus of Sicily</strong> → slipped past guards strapped inside a linen bed-sack</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dynastic Roots</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Macedonian and Egyptian traditions combine inside Cleopatra’s family?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>General Ptolemy I seized Egypt in <strong>305 BC</strong> → founded Cleopatra&#39;s Greek-speaking Macedonian royal family</li><li>Ptolemies spoke Greek, wore the white <strong>diadem</strong>, and married siblings → kept Macedonian bloodline intact</li><li>Cleopatra&#39;s father <strong>Ptolemy XII Auletes</strong> funded Nile temples → bridged Greek kingship and Egyptian pharaohs</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Royal Upbringing</div></td>
+        <td style="width: 32%; font-weight: 700;">What evidence shows Cleopatra received an exceptional education in Alexandria?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Beside the <strong>Mouseion</strong> and Great Library, princesses studied rhetoric and medicine → trained for royal rule</li><li>Plutarch Antony 27 records Cleopatra spoke nine languages → answered foreign envoys without an interpreter</li><li>Cleopatra was the first Ptolemy in three centuries to learn Egyptian → won lasting priestly loyalty</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Character Traits</div></td>
+        <td style="width: 32%; font-weight: 700;">Which three character traits of Cleopatra stand out across ancient sources?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plutarch stresses Cleopatra&#39;s charm came from clever talk → mattered far more than physical beauty</li><li>She played dice, walked streets in disguise, and tricked Antony → put a salted fish on his hook</li><li>Both Plutarch and Roman poet Horace praise her courage → from meeting Caesar to facing death</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Rome &amp; Egypt</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Egypt vital to Rome economically and politically as a client state?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rome used client monarchs called friends and allies → gave cash and obedience to keep local rule</li><li>Traditional Romans scorned kingship and foreigners → painted eastern courts as soft and deceitful</li><li>Nile wheat fed Rome while senators blocked direct takeover → feared one governor seizing Egypt’s treasury</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">60s &amp; 50s Crisis</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Ptolemy XII borrow heavily and hire Aulus Gabinius in 55 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ptolemy XII borrowed heavily in <strong>59 BC</strong> → paid Caesar and Pompey <strong>6,000</strong> talents for Roman recognition</li><li>Rome seized Cyprus in <strong>58 BC</strong> → angry Alexandrians expelled Auletes and crowned Berenice IV</li><li>Auletes promised <strong>Aulus Gabinius</strong> <strong>10,000</strong> talents in <strong>55 BC</strong> → Gabinian troops restored him and stayed behind</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the dynasty of Macedonian heritage into which Cleopatra VII was born in 69 BC. [1]<br>(b) State two languages or diplomatic skills attributed to Cleopatra in Plutarch’s Life of Antony 27. [2]<br>(c) Give two ways in which Rome became involved in Egypt’s affairs during the 50s BC. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the dynasty of Macedonian heritage into which Cleopatra VII was born in 69 BC. [1]<br>(b) State two languages or diplomatic skills attributed to Cleopatra in Plutarch’s Life of Antony 27. [2]<br>(c) Give two ways in which Rome became involved in Egypt’s affairs during the 50s BC. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Spend under 5 minutes on Q11(a)–(c): crisp factual phrases earn full AO1 marks with zero long introductions needed. On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> The Ptolemaic Dynasty.</p><p><strong>(b)</strong> She was the first Ptolemy to learn the Egyptian language, and addressed Ethiopian, Hebrew, Arab, Syrian, Median, and Parthian envoys without an interpreter.</p><p><strong>(c)</strong> In 59 BC Caesar recognised Ptolemy XII for 6,000 talents, and in 55 BC Aulus Gabinius invaded for 10,000 talents to restore him.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> The Ptolemaic Dynasty.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> She was the first Ptolemy to learn the Egyptian language, and addressed Ethiopian, Hebrew, Arab, Syrian, Median, and Parthian envoys without an interpreter.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> In 59 BC Caesar recognised Ptolemy XII for 6,000 talents, and in 55 BC Aulus Gabinius invaded for 10,000 talents to restore him.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Egypt was so important to Rome both economically and politically in the 60s and 50s BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Egypt was so important to Rome both economically and politically in the 60s and 50s BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Q14 assesses 5 AO1 + 5 AO2 ONLY (zero AO3 source evaluation required!). Develop 2–3 clear analytical paragraphs covering economic AND political factors. Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Egypt was vital to Rome’s food supply and eastern trade. Annual Nile floods produced massive wheat surpluses needed to feed Rome’s crowded urban population and prevent grain riots, while Alexandria’s Great Harbour controlled profitable exports of papyrus, glass, and Red Sea luxury goods toward Arabia and India.</p><p>Second, Egypt’s royal wealth directly bankrolled ambitious Roman politicians during the late Republic. In 59 BC, Ptolemy XII Auletes borrowed heavily from Roman financiers to pay Julius Caesar and Pompey 6,000 talents for recognition as a client king, and in 55 BC he promised Syrian governor Aulus Gabinius 10,000 talents to restore his throne.</p><p>Third, Egypt held huge political sensitivity inside the Roman Senate. When Marcus Crassus proposed annexing Egypt in 65 BC, rival senators blocked him, fearing one Roman governor might seize Nile grain and gold to overthrow the Republic. Keeping Egypt a dependent client state—annexing Cyprus in 58 BC and stationing Gabinian troops in 55 BC—gave Rome control without empowering a rival.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Egypt was vital to Rome’s food supply and eastern trade. Annual Nile floods produced massive wheat surpluses needed to feed Rome’s crowded urban population and prevent grain riots, while Alexandria’s Great Harbour controlled profitable exports of papyrus, glass, and Red Sea luxury goods toward Arabia and India.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Egypt’s royal wealth directly bankrolled ambitious Roman politicians during the late Republic. In 59 BC, Ptolemy XII Auletes borrowed heavily from Roman financiers to pay Julius Caesar and Pompey 6,000 talents for recognition as a client king, and in 55 BC he promised Syrian governor Aulus Gabinius 10,000 talents to restore his throne.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, Egypt held huge political sensitivity inside the Roman Senate. When Marcus Crassus proposed annexing Egypt in 65 BC, rival senators blocked him, fearing one Roman governor might seize Nile grain and gold to overthrow the Republic. Keeping Egypt a dependent client state—annexing Cyprus in 58 BC and stationing Gabinian troops in 55 BC—gave Rome control without empowering a rival.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
@@ -112,37 +249,106 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 51 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra sideline young Ptolemy XIII right after 51 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Taking the title <strong>Thea Philopator</strong> in <strong>51 BC</strong> → Cleopatra dropped brother <strong>Ptolemy XIII</strong> from coins and decrees</li><li>Ptolemy XII&#39;s sealed will named Rome guardian → made Roman backing vital for Egyptian joint rule</li><li>Cleopatra sailed south to Thebes for the Buchis bull → won loyalty from Upper Egyptian priests</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">50 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did arresting the Gabinian killers weaken Cleopatra inside Alexandria?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mutinous Gabinians killed Syrian governor Bibulus&#39; two sons in <strong>50 BC</strong> → refused orders to fight Parthia</li><li>Cleopatra chained the killers and sent them to Bibulus → kept peace with Rome but angered local troops</li><li>A low Nile flood ruined <strong>50 BC</strong> harvests → Cleopatra ordered all grain shipped straight to Alexandria</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">49–48 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Pothinus, Achillas, and Theodotus spark civil war by 48 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Pothinus, Achillas, and Theodotus put <strong>Ptolemy XIII</strong> first in <strong>49 BC</strong> → drove Cleopatra out by <strong>48 BC</strong></li><li>Refusing to yield her crown, Cleopatra fled to Ascalon and Syria → hired Arab and mercenary troops</li><li>By summer <strong>48 BC</strong> Cleopatra marched back to Pelusium → faced <strong>Achillas</strong> and <strong>Ptolemy XIII</strong> in open civil war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept–Oct 48 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did murdering Pompey backfire when Julius Caesar reached Alexandria?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Pothinus</strong> and <strong>Achillas</strong> followed Theodotus&#39; cold advice → had defeated Pompey stabbed in a small boat</li><li>Caesar landed in October <strong>48 BC</strong> and wept over Pompey&#39;s ring → rejected the severed head in anger</li><li>Caesar occupied the palace demanding 17.<strong>5 million</strong> drachmas → <strong>Pothinus</strong> served mouldy grain to stir anger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">51–41 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened to Ptolemy XIII, Arsinoe IV, and young Ptolemy XIV?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexandrian Greeks expected a queen beside a male relative → turned younger siblings into tools for plotters</li><li><strong>Ptolemy XIII</strong> drowned in the Nile in <strong>47 BC</strong> → rival queen Arsinoe IV was executed at Ephesus in <strong>41 BC</strong></li><li>Youngest brother Ptolemy XIV served as boy co-ruler from <strong>47 BC</strong> → died suddenly in <strong>44 BC</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q12 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q12 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Caesar 48 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about the causes of tension between Julius Caesar and Ptolemy XIII’s court in 48 BC? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Caesar 48 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about the causes of tension between Julius Caesar and Ptolemy XIII’s court in 48 BC? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote specific triggers from Passage A (debt figure, mouldy grain, wooden dishes, secret summons) and explain what each shows. On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>First, Passage A shows that heavy unpaid royal debt lay at the heart of the clash: Ptolemy XII owed Caesar <mark class="ocr-quote-green">"seventeen million five hundred thousand drachmas"</mark>, and Caesar urgently demanded ten million to feed his soldiers in Alexandria.</p><p>Second, it reveals that eunuch regent Pothinus deliberately stirred anti-Roman resentment and insulted Roman dignity by giving legionaries <mark class="ocr-quote-green">"the oldest and worst grain"</mark>, setting out <mark class="ocr-quote-green">"wooden and earthenware dishes"</mark>, and telling Caesar to leave Egypt—provoking Caesar to reject Egyptian advice and <mark class="ocr-quote-green">"secretly summoned Cleopatra"</mark>.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Passage A shows that heavy unpaid royal debt lay at the heart of the clash: Ptolemy XII owed Caesar <mark class="ocr-quote-green">&quot;seventeen million five hundred thousand drachmas&quot;</mark>, and Caesar urgently demanded ten million to feed his soldiers in Alexandria.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, it reveals that eunuch regent Pothinus deliberately stirred anti-Roman resentment and insulted Roman dignity by giving legionaries <mark class="ocr-quote-green">&quot;the oldest and worst grain&quot;</mark>, setting out <mark class="ocr-quote-green">&quot;wooden and earthenware dishes&quot;</mark>, and telling Caesar to leave Egypt—provoking Caesar to reject Egyptian advice and <mark class="ocr-quote-green">&quot;secretly summoned Cleopatra&quot;</mark>.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Caesar 48 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Plutarch’s account of why Caesar intervened in Egypt is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Caesar 48 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Plutarch’s account of why Caesar intervened in Egypt is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Praise Plutarch’s balanced &quot;some say... others blame&quot; method AND corroborate the 17.5m-drachma debt against Auletes’ 59 BC bribe! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Plutarch gives a balanced and historically credible account: rather than blaming romance alone, he weighs competing views (<mark class="ocr-quote-green">"some say... out of passion... others cast the blame upon the king’s ministers"</mark>) and provides exact debt figures (<mark class="ocr-quote-green">"seventeen million five hundred thousand drachmas"</mark>) that match Ptolemy XII’s 59 BC Roman loans.</p><p>Noting Caesar <mark class="ocr-quote-green">"secretly summoned Cleopatra"</mark> only after clashing with Pothinus confirms his political motives, though Plutarch dramatises <mark class="ocr-quote-green">"the eunuch Pothinus"</mark> as a stereotypical scheming courtier. Overall, his political explanation is highly accurate despite moralising colour.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Plutarch gives a balanced and historically credible account: rather than blaming romance alone, he weighs competing views (<mark class="ocr-quote-green">&quot;some say... out of passion... others cast the blame upon the king’s ministers&quot;</mark>) and provides exact debt figures (<mark class="ocr-quote-green">&quot;seventeen million five hundred thousand drachmas&quot;</mark>) that match Ptolemy XII’s 59 BC Roman loans.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Noting Caesar <mark class="ocr-quote-green">&quot;secretly summoned Cleopatra&quot;</mark> only after clashing with Pothinus confirms his political motives, though Plutarch dramatises <mark class="ocr-quote-green">&quot;the eunuch Pothinus&quot;</mark> as a stereotypical scheming courtier. Overall, his political explanation is highly accurate despite moralising colour.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 1 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -168,8 +374,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">51–49 BC<br><span style="color:#0369a1;">Accession, Famine &amp; Exile</span> (KT 1.2)</td>
-        <td>After Ptolemy XII’s spring 51 BC death, eighteen-year-old Cleopatra sidelined ten-year-old Ptolemy XIII, minting solo Thea Philopator coins and visiting Thebes.</td>
-        <td>Refusing defeat, Cleopatra raised Arab and Levantine mercenaries near Ascalon and marched back to confront Ptolemy XIII at Pelusium.</td>
+        <td>After Ptolemy XII’s 51 BC death, eighteen-year-old Cleopatra sidelined Ptolemy XIII, minting solo Thea Philopator coins and visiting Thebes.</td>
+        <td>Recruiting Arab and Levantine mercenaries near Ascalon, Cleopatra marched back to face Ptolemy XIII at Pelusium.</td>
       </tr>
 
       <tr>
@@ -182,20 +388,20 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">48–47 BC<br><span style="color:#0369a1;">Bed-Sack &amp; Alexandrian War</span> (KT 1.3)</td>
-        <td>Carried indoors inside Apollodorus of Sicily’s linen bed-sack (Plutarch Caesar 49), Cleopatra captivated Caesar, who read out Auletes’ will and restored Cyprus.</td>
-        <td>Ptolemy XIII drowned in the Nile and Arsinoe IV was captured, leaving Cleopatra reigning beside nominal boy brother Ptolemy XIV (Cassius Dio 42.44).</td>
+        <td>Smuggled indoors in Apollodorus of Sicily’s linen bed-sack (Plutarch Caesar 49), Cleopatra won Caesar, who read Auletes’ will and restored Cyprus.</td>
+        <td>Ptolemy XIII drowned and Arsinoe IV fell captive, leaving Cleopatra ruling beside Ptolemy XIV (Cassius Dio 42.44).</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">Summer 47 BC<br><span style="color:#0369a1;">Nile Barge &amp; Birth of Caesarion</span> (KT 1.3)</td>
-        <td>Refusing to hand rich Egypt to a rival Roman senator, Caesar left three Roman legions and sailed up the Nile with Cleopatra on her state barge (Suetonius 52).</td>
-        <td>Cleopatra gained a male Ptolemaic heir of her own body (never 'heir to the Roman throne'!), while Romans gossiped over Caesar’s eastern stay.</td>
+        <td>Refusing Egypt to a rival senator, Caesar stationed three Roman legions and cruised the Nile on Cleopatra’s state barge (Suetonius 52).</td>
+        <td>Cleopatra gained a male Ptolemaic heir (not a Roman one), while Romans resented Caesar’s eastern delay.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
@@ -205,37 +411,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 48 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra slip past Pothinus’ guards to meet Julius Caesar?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cleopatra sailed at dusk with <strong>Apollodorus of Sicily</strong> → slipped past guards strapped inside a linen bed-sack</li><li>Plutarch Life of Caesar 49 says the bold trick captivated Caesar → witty conversation sealed their bond</li><li>Cassius Dio adds she dressed as a wronged queen → appealed to Caesar as guardian of Auletes&#39; will</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Late 48 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Caesar back Cleopatra, and how did Pothinus respond?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Caesar backed Cleopatra for charm and steady grain → Pothinus had disgusted him and stalled on debt</li><li>Ptolemy XIII tore off his diadem shouting betrayal → Caesar calmed crowds by reading Auletes&#39; royal will</li><li>Pothinus summoned Achillas with <strong>20,000</strong> soldiers from Pelusium → trapped Caesar&#39;s <strong>4,000</strong> men in the <strong>Alexandrian War</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Winter 48–47 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Julius Caesar win the four-month Alexandrian War by 47 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Caesar&#39;s barber uncovered a plot and Pothinus was executed → burning docked warships damaged the Great Library</li><li>Pinned on the Pharos mole, Caesar swam to safety → held important papers dry above the waves</li><li>Mithridates of Pergamum marched in from Syria → crushed the Egyptian army as Ptolemy XIII drowned</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 47 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra and Caesar’s partnership affect Egypt and Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Caesar left three legions instead of turning Egypt into a province → gave Cleopatra sole power beside Ptolemy XIV</li><li>Suetonius records dawn banquets and a grand Nile barge voyage → halted only when Caesar&#39;s army refused</li><li>The cruise showed Cleopatra&#39;s pharaonic power across Egypt → made suspicious Roman senators grumble back home</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 47 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Gaius Oppius and Mark Antony clash over Caesarion’s birth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In summer <strong>47 BC</strong> Cleopatra bore Ptolemy Caesar, nicknamed Caesarion → gave her a male heir of her own</li><li>Raising a direct son secured Cleopatra&#39;s line → freed her long-term from scheming younger brothers</li><li>Antony said Caesar acknowledged Caesarion while Oppius denied it → foreign mothers&#39; sons could never inherit in Rome</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Suetonius, Life of Julius Caesar 52 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Suetonius’ account of these events is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Suetonius, Life of Julius Caesar 52 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Suetonius’ account of these events is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Credit Suetonius’ archival access to Senate debates &amp; Oppius’ book, while testing the Nile cruise and Antony/Oppius’ partisan agendas! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>As Emperor Hadrian’s archivist, Suetonius is highly credible on the political battle over Caesarion: he cites named witnesses—<mark class="ocr-quote-green">"Mark Antony"</mark> in the Senate and <mark class="ocr-quote-green">"Gaius Oppius"</mark>’s rebuttal—proving paternity was hotly contested, corroborated by Cleopatra’s Cyprus coins and Dendera reliefs.</p><p>However, Suetonius relished court scandal, and neither Plutarch nor Cassius Dio mentions sailing <mark class="ocr-quote-green">"almost to Ethiopia"</mark>; framing Caesar’s stay purely as <mark class="ocr-quote-green">"feasts right through to dawn"</mark> hides his strategic need to secure Egypt with three legions. Overall, Suetonius accurately preserves the Roman paternity dispute while dramatising Caesar’s private indulgence.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>As Emperor Hadrian’s archivist, Suetonius is highly credible on the political battle over Caesarion: he cites named witnesses—<mark class="ocr-quote-green">&quot;Mark Antony&quot;</mark> in the Senate and <mark class="ocr-quote-green">&quot;Gaius Oppius&quot;</mark>’s rebuttal—proving paternity was hotly contested, corroborated by Cleopatra’s Cyprus coins and Dendera reliefs.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, Suetonius relished court scandal, and neither Plutarch nor Cassius Dio mentions sailing <mark class="ocr-quote-green">&quot;almost to Ethiopia&quot;</mark>; framing Caesar’s stay purely as <mark class="ocr-quote-green">&quot;feasts right through to dawn&quot;</mark> hides his strategic need to secure Egypt with three legions. Overall, Suetonius accurately preserves the Roman paternity dispute while dramatising Caesar’s private indulgence.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Julius Caesar decided to support Cleopatra in 48–47 BC rather than annexing Egypt or backing Ptolemy XIII. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Julius Caesar decided to support Cleopatra in 48–47 BC rather than annexing Egypt or backing Ptolemy XIII. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> 10m AO1 + AO2: organise into 3 clear causal strands (Pothinus’ hostility/debt, senatorial annexation danger, and Cleopatra’s personal &amp; political appeal). Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Ptolemy XIII’s regency council thoroughly alienated Caesar before Cleopatra ever met him. Pothinus, Achillas, and Theodotus murdered Pompey off Pelusium—robbing Caesar of displaying Roman clemency—insulted Caesar’s 4,000 legionaries with mouldy grain while stalling over Auletes’ 17.5-million-drachma debt, and then trapped him with 20,000 soldiers in the Alexandrian War.</p><p>Second, annexing Egypt as a direct Roman province threatened Caesar’s own survival during an unfinished Roman civil war. Because Egyptians resented foreign governors and Egypt’s Nile grain and gold were immense, appointing a Roman senatorial proconsul risked creating a dangerous rival commander; leaving three Roman legions behind a loyal client monarch kept Egypt’s wealth under Caesar’s control.</p><p>Third, twenty-one-year-old Cleopatra proved a far stronger and legally defensible partner. Smuggling herself past palace guards with Apollodorus showed bold nerve and sharp Greek diplomacy, while Ptolemy XII’s sealed will in Rome gave Caesar full legal cover to install her beside young Ptolemy XIV and return Cyprus.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Ptolemy XIII’s regency council thoroughly alienated Caesar before Cleopatra ever met him. Pothinus, Achillas, and Theodotus murdered Pompey off Pelusium—robbing Caesar of displaying Roman clemency—insulted Caesar’s 4,000 legionaries with mouldy grain while stalling over Auletes’ 17.5-million-drachma debt, and then trapped him with 20,000 soldiers in the Alexandrian War.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, annexing Egypt as a direct Roman province threatened Caesar’s own survival during an unfinished Roman civil war. Because Egyptians resented foreign governors and Egypt’s Nile grain and gold were immense, appointing a Roman senatorial proconsul risked creating a dangerous rival commander; leaving three Roman legions behind a loyal client monarch kept Egypt’s wealth under Caesar’s control.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, twenty-one-year-old Cleopatra proved a far stronger and legally defensible partner. Smuggling herself past palace guards with Apollodorus showed bold nerve and sharp Greek diplomacy, while Ptolemy XII’s sealed will in Rome gave Caesar full legal cover to install her beside young Ptolemy XIV and return Cyprus.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -298,17 +578,17 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">51–49 BC: Accession as Thea Philopator, Bibulus’ Sons &amp; Expulsion by Pothinus</td>
-        <td>When mutinous Gabinians killed Syrian governor Bibulus’ two sons amid 50 BC’s failed Nile flood, Cleopatra sent the killers to Bibulus—letting regents Pothinus, Achillas, and Theodotus expel her. → Refusing defeat, Cleopatra raised Arab and Levantine mercenaries near Ascalon and marched back to confront Ptolemy XIII at Pelusium.</td>
+        <td>When Gabinians killed Bibulus’ two sons amid 50 BC’s failed Nile flood, Cleopatra extradited them—letting regents Pothinus, Achillas, and Theodotus expel her. → Recruiting Arab and Levantine mercenaries near Ascalon, Cleopatra marched back to face Ptolemy XIII at Pelusium.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">48–47 BC: Apollodorus’ Linen Bed-Sack, Harbour Fire &amp; Victory on the Nile</td>
-        <td>Besieged four months by Achillas and rival queen Arsinoe IV, Caesar executed Pothinus, burned harbour ships near the Great Library, swam at Pharos, and won the Battle of the Nile. → Ptolemy XIII drowned in the Nile and Arsinoe IV was captured, leaving Cleopatra reigning beside nominal boy brother Ptolemy XIV (Cassius Dio 42.44).</td>
+        <td>Besieged by Achillas and Arsinoe IV, Caesar executed Pothinus, burned ships near the Great Library, swam Pharos, and won the Battle of the Nile. → Ptolemy XIII drowned and Arsinoe IV fell captive, leaving Cleopatra ruling beside Ptolemy XIV (Cassius Dio 42.44).</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +598,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Test BOTH halves of the quotation! Did Egypt ONLY benefit? Did Caesar suffer ONLY damage? Quote Plutarch Caesar 48–49, Dio 42.44–45, and Suetonius 52. Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20).</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p><span class="ocr-ao2-span">Cleopatra’s alliance with Julius Caesar rescued her throne and restored Egyptian territory, yet both halves of the statement oversimplify the evidence: Alexandria suffered destructive urban war and Roman occupation first, while Caesar won vital money and grain security alongside damaging gossip in Rome.</span></p><p><span class="ocr-ao2-span">First, Cleopatra secured transformative dynastic and territorial gains, though at a sharp initial cost.</span> <mark class="ocr-quote-green">Cassius Dio 42.44</mark> confirms Caesar <mark class="ocr-quote-green">"did not make Egypt subject to the Romans"</mark> and placed <mark class="ocr-quote-green">"all power alone"</mark> in Cleopatra’s hands beside nominal boy-king Ptolemy XIV, corroborated by her <mark class="ocr-quote-green">Cyprus bronze coin</mark> celebrating Caesar’s return of Cyprus and infant Caesarion. Yet <mark class="ocr-quote-green">Plutarch, Caesar 49</mark> reveals the immediate price: four months of Alexandrian War siege burned docked warships and part of the <mark class="ocr-quote-green">"great Library"</mark>, while three Roman legions stayed behind to police the palace.</p><p><span class="ocr-ao2-span">Second, Caesar gained decisive strategic and financial rewards, disproving the claim of "only political damage".</span> <mark class="ocr-quote-green">Plutarch, Caesar 48</mark> highlights Caesar’s urgent need to recover Auletes’ <mark class="ocr-quote-green">"seventeen million five hundred thousand drachmas"</mark> debt to feed and pay his armies, while <mark class="ocr-quote-green">Cassius Dio 42.44</mark>—writing from a senatorial perspective—astutely explains why leaving Cleopatra as client queen kept Egypt’s grain and treasury safe from <mark class="ocr-quote-green">"some Roman senator"</mark> turning rebellious in an unfinished civil war.</p><p><span class="ocr-ao2-span">Third, Caesar’s real political damage lay in Roman Republican perception of eastern monarchy.</span> <mark class="ocr-quote-green">Suetonius, Julius Caesar 52</mark> records dawn feasts, sailing <mark class="ocr-quote-green">"almost to Ethiopia"</mark> on her state barge Thalamegos, and Gaius Oppius’ defensive pamphlet denying Caesarion’s paternity, while <mark class="ocr-quote-green">Dio 42.45</mark> criticises Caesar’s delay before marching against Pharnaces. Even allowing for Suetonius’ appetite for imperial scandal and Dio’s hindsight, contemporary <mark class="ocr-quote-green">Cicero, Ad Atticum 15.15</mark> proves Roman nobles genuinely resented eastern royal pride.</p><p><span class="ocr-ao2-span">Overall, therefore, 48–47 BC was a shrewd mutual bargain: Egypt endured brief war damage to regain independence, Cyprus, and an heir, while Caesar secured indispensable cash and grain despite damaging his Republican image in Italy.</span></p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Cleopatra’s alliance with Julius Caesar rescued her throne and restored Egyptian territory, yet both halves of the statement oversimplify the evidence: Alexandria suffered destructive urban war and Roman occupation first, while Caesar won vital money and grain security alongside damaging gossip in Rome.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>First, Cleopatra secured transformative dynastic and territorial gains, though at a sharp initial cost.</span> <mark class="ocr-quote-green">Cassius Dio 42.44</mark> confirms Caesar <mark class="ocr-quote-green">&quot;did not make Egypt subject to the Romans&quot;</mark> and placed <mark class="ocr-quote-green">&quot;all power alone&quot;</mark> in Cleopatra’s hands beside nominal boy-king Ptolemy XIV, corroborated by her <mark class="ocr-quote-green">Cyprus bronze coin</mark> celebrating Caesar’s return of Cyprus and infant Caesarion. Yet <mark class="ocr-quote-green">Plutarch, Caesar 49</mark> reveals the immediate price: four months of Alexandrian War siege burned docked warships and part of the <mark class="ocr-quote-green">&quot;great Library&quot;</mark>, while three Roman legions stayed behind to police the palace.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Second, Caesar gained decisive strategic and financial rewards, disproving the claim of &quot;only political damage&quot;.</span> <mark class="ocr-quote-green">Plutarch, Caesar 48</mark> highlights Caesar’s urgent need to recover Auletes’ <mark class="ocr-quote-green">&quot;seventeen million five hundred thousand drachmas&quot;</mark> debt to feed and pay his armies, while <mark class="ocr-quote-green">Cassius Dio 42.44</mark>—writing from a senatorial perspective—astutely explains why leaving Cleopatra as client queen kept Egypt’s grain and treasury safe from <mark class="ocr-quote-green">&quot;some Roman senator&quot;</mark> turning rebellious in an unfinished civil war.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Third, Caesar’s real political damage lay in Roman Republican perception of eastern monarchy.</span> <mark class="ocr-quote-green">Suetonius, Julius Caesar 52</mark> records dawn feasts, sailing <mark class="ocr-quote-green">&quot;almost to Ethiopia&quot;</mark> on her state barge Thalamegos, and Gaius Oppius’ defensive pamphlet denying Caesarion’s paternity, while <mark class="ocr-quote-green">Dio 42.45</mark> criticises Caesar’s delay before marching against Pharnaces. Even allowing for Suetonius’ appetite for imperial scandal and Dio’s hindsight, contemporary <mark class="ocr-quote-green">Cicero, Ad Atticum 15.15</mark> proves Roman nobles genuinely resented eastern royal pride.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, 48–47 BC was a shrewd mutual bargain: Egypt endured brief war damage to regain independence, Cyprus, and an heir, while Caesar secured indispensable cash and grain despite damaging his Republican image in Italy.</span></p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

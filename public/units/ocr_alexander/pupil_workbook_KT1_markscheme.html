@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Alexander the Great, 356–323 BC — Key Topic 1: Upbringing, Character, Beliefs and Philip’s Legacy
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Alexander the Great, 356–323 BC — Key Topic 1: Upbringing, Character, Beliefs and Philip’s Legacy
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Golden Larnax &amp; Oak Wreath from Royal Tomb II at Aigai (Vergina) (c. 336 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How far did Philip II’s wealth, court culture, and reformed army make Alexander’s Asian conquests possible before 334 BC?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Golden Larnax &amp; Oak Wreath from Royal Tomb II at Aigai (Vergina) (c. 336 BC)) — Class Discussion:</strong> <em>How far did Philip II’s wealth, court culture, and reformed army make Alexander’s Asian conquests possible before 334 BC?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Alexander’s Youth, Olympias, Philip II and Accession, 356–336 BC</td>
+          <td>Philip II built an eighteen-foot sarissa army with Pangaeum gold → turned Macedon into a major power</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Murder of Philip II and the Expedition Against Persia, 336–334 BC</td>
+          <td>Philip paraded his gilded statue beside twelve gods → sent his bodyguards back to show Greek trust</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Alexander’s Character, Religious Beliefs and Macedonian Warfare</td>
+          <td>Alexander sacrificed every morning with seer <strong>Aristander</strong> → checked the gods&#39; will before rivers and battles</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">356 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Philip II marry Olympias, and how did royal polygamy affect Pella?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Philip II built an eighteen-foot sarissa army with Pangaeum gold → turned Macedon into a major power</li><li>Philip married Molossian princess <strong>Olympias</strong> around <strong>357 BC</strong> → sealed a western border alliance with Epirus</li><li>Macedon had seven queens and no eldest-son rule → <strong>Olympias</strong> fought fiercely to protect Alexander&#39;s claim</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">356 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Olympias’ Dionysian rites and Achilles lineage shape Alexander?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Olympias</strong> claimed descent from Trojan hero Achilles while Philip claimed Heracles → gave Alexander huge role models</li><li><strong>Olympias</strong> led ecstatic Dionysian dances with tame serpents → awed and unsettled Macedonian men at court</li><li>Thunderbolt dreams and a giant serpent in Plutarch → sparked rumours that <strong>Zeus Ammon</strong> fathered Alexander</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 344 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What did taming Bucephalas reveal about Alexander’s character and ambition?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander groaned that Philip&#39;s victories would leave nothing great → showed his hunger for glory over wealth</li><li>Seeing wild <strong>Bucephalas</strong> feared his own moving shadow → Alexander turned the horse toward the sun</li><li>Weeping Philip told Alexander Macedonia was too small → showed deep pride alongside fierce father-son rivalry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">343–337 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Which wedding banquet quarrel in 337 BC drove Alexander into self-exile?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Aristotle taught Alexander at <strong>Mieza</strong> before Chaeronea in <strong>338 BC</strong> → proved his skill as teen commander</li><li><strong>Attalus</strong> prayed for a legitimate heir at Philip&#39;s <strong>337 BC</strong> wedding → branded Alexander a half-foreign bastard</li><li>Alexander hurled his cup and mocked tripping Philip → fled with <strong>Olympias</strong> to Epirus and Illyria</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">336 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Demaratus brought Alexander home, yet the Pixodarus marriage offer → showed father-son trust stayed broken</li><li>Bodyguard Pausanias stabbed unarmed Philip inside Aegae&#39;s theatre in <strong>336 BC</strong> → threw Macedon into sudden crisis</li><li>General Antipater presented twenty-year-old Alexander to the army → troops hailed him king and rivals died</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the Greek philosopher hired by Philip II to tutor Alexander during his youth. [1]<br>(b) Name the Macedonian general whose toast at Philip’s 337 BC wedding feast provoked a violent quarrel with Alexander. [1]<br>(c) Identify three omens connected with Alexander’s conception and birth in Plutarch’s Life of Alexander. [3]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the Greek philosopher hired by Philip II to tutor Alexander during his youth. [1]<br>(b) Name the Macedonian general whose toast at Philip’s 337 BC wedding feast provoked a violent quarrel with Alexander. [1]<br>(c) Identify three omens connected with Alexander’s conception and birth in Plutarch’s Life of Alexander. [3]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Rapid 5-mark starter on Section D: keep answers crisp and specific so you save 25+ minutes for Question 20*!</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> Aristotle. [1]</p><p><strong>(b)</strong> Attalus. [1]</p><p><strong>(c)</strong> Olympias dreamed a lightning bolt struck her womb [1]; Philip dreamed he sealed her womb with a lion [1]; and the Temple of Artemis at Ephesus burned down on his birthday [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Aristotle. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Attalus. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Olympias dreamed a lightning bolt struck her womb [1]; Philip dreamed he sealed her womb with a lion [1]; and the Temple of Artemis at Ephesus burned down on his birthday [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Alexander’s relationship with Philip II became increasingly strained by 337 BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Alexander’s relationship with Philip II became increasingly strained by 337 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Q19 tests 5 AO1 + 5 AO2 ONLY (zero AO3 source evaluation needed!). Write 2 analytical paragraphs explaining WHY tensions escalated. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Alexander’s relationship with Philip II became strained because Macedon’s polygamous court had no fixed rule making the eldest son heir. When Philip married Macedonian noblewoman Cleopatra Eurydice in 337 BC, General Attalus’ drunken toast for a "legitimate heir" threatened to push eighteen-year-old Alexander aside despite his victories as Maedi regent and Chaeronea cavalry commander (338 BC), triggering the cup-throwing brawl and Philip’s drawn sword.</p><p>Second, Queen Olympias’ non-Macedonian Molossian background sharpened this dynastic split. Knowing a pure Macedonian son would threaten both her survival and Alexander’s crown, Olympias fiercely defended his status, fleeing with him into exile in Epirus and Illyria in 337 BC until Demaratus of Corinth arranged a fragile reconciliation.</p><p>Third, intense personal ambition divided father and son. Educated by Aristotle on Homer’s Iliad, Alexander feared Philip’s victories would leave him nothing great to conquer, and his secret 336 BC marriage offer to Pixodarus’ daughter proved mutual suspicion remained unresolved.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Alexander’s relationship with Philip II became strained because Macedon’s polygamous court had no fixed rule making the eldest son heir. When Philip married Macedonian noblewoman Cleopatra Eurydice in 337 BC, General Attalus’ drunken toast for a &quot;legitimate heir&quot; threatened to push eighteen-year-old Alexander aside despite his victories as Maedi regent and Chaeronea cavalry commander (338 BC), triggering the cup-throwing brawl and Philip’s drawn sword.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Queen Olympias’ non-Macedonian Molossian background sharpened this dynastic split. Knowing a pure Macedonian son would threaten both her survival and Alexander’s crown, Olympias fiercely defended his status, fleeing with him into exile in Epirus and Illyria in 337 BC until Demaratus of Corinth arranged a fragile reconciliation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, intense personal ambition divided father and son. Educated by Aristotle on Homer’s Iliad, Alexander feared Philip’s victories would leave him nothing great to conquer, and his secret 336 BC marriage offer to Pixodarus’ daughter proved mutual suspicion remained unresolved.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
@@ -112,37 +249,97 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 336 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did royal bodyguard Pausanias stab Philip II in Aegae’s theatre?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Philip paraded his gilded statue beside twelve gods → sent his bodyguards back to show Greek trust</li><li>General Attalus had abused <strong>Pausanias</strong> at a banquet → Philip shielded and promoted Attalus instead of punishing him</li><li><strong>Pausanias</strong> stabbed Philip through the ribs with a Celtic dagger → tripped on a vine root fleeing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">336 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What differing interpretations surrounded the murder of Philip at Aegae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Diodorus Siculus</strong> argued <strong>Pausanias</strong> acted alone in personal fury → because Philip protected Attalus from justice</li><li>Plutarch noted rumours against Olympias and Alexander → both feared Cleopatra Eurydice bearing a rival son</li><li>Rumours claimed Alexander quoted revenge lines → later Alexander blamed Persian gold to justify invading Asia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">336–335 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander secure his throne and punish rebellious Thebes in 335 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Backed by <strong>Antipater</strong>, twenty-year-old Alexander took the crown → executed rival princes and killed Attalus in Asia</li><li>Alexander marched south at speed → forced the <strong>League of Corinth</strong> to confirm him as supreme commander</li><li>When <strong>Thebes</strong> revolted in <strong>335 BC</strong> → Alexander stormed the city, enslaved thirty thousand people, and flattened it</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the initial reasons for Alexander’s expedition against Persia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander led a <strong>League of Corinth</strong> crusade → promised to avenge Xerxes burning Greek temples in <strong>480 BC</strong></li><li>Philip&#39;s wars left Macedon deeply in debt → Persian treasure was urgently needed to pay the army</li><li>Young Alexander burned to outdo his father → winning Asian glory also kept proud generals loyal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander leave Antipater behind before crossing the Hellespont?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander made sixty-year-old <strong>Antipater</strong> regent with <strong>13,500</strong> troops → kept rebellious Greek cities and northern tribes checked</li><li>Parmenio and <strong>Antipater</strong> urged Alexander to father an heir first → he refused to delay while Darius rallied</li><li>Leading thirty-five thousand men across the <strong>Hellespont</strong> in <strong>334 BC</strong> → Alexander hurled his spear into Asian soil</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q17 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q17 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Diodorus Siculus, Library of History 16.92–94 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about Philip II’s confidence and the circumstances of his assassination in 336 BC? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Diodorus Siculus, Library of History 16.92–94 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about Philip II’s confidence and the circumstances of his assassination in 336 BC? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote two specific phrases from Passage A and explain what each reveals.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A reveals Philip II projected extraordinary political and near-divine self-confidence before Greek envoys: parading <mark class="ocr-quote-green">"a thirteenth god-fit statue of himself"</mark> alongside the Olympians and <mark class="ocr-quote-green">"ordering his bodyguards to follow far behind"</mark> advertised that his leadership over Greece rested on goodwill rather than armed spears. Ironically, this very display gave a lone insider a fatal security opening, while Pausanias’ hidden <mark class="ocr-quote-green">"Celtic dagger"</mark> and <mark class="ocr-quote-green">"horses waiting at the gates"</mark> prove the assassination was carefully planned in advance.</p>
+            <p class="wagoll-single-p">Passage A reveals Philip II projected extraordinary political and near-divine self-confidence before Greek envoys: parading <mark class="ocr-quote-green">&quot;a thirteenth god-fit statue of himself&quot;</mark> alongside the Olympians and <mark class="ocr-quote-green">&quot;ordering his bodyguards to follow far behind&quot;</mark> advertised that his leadership over Greece rested on goodwill rather than armed spears. Ironically, this very display gave a lone insider a fatal security opening, while Pausanias’ hidden <mark class="ocr-quote-green">&quot;Celtic dagger&quot;</mark> and <mark class="ocr-quote-green">&quot;horses waiting at the gates&quot;</mark> prove the assassination was carefully planned in advance.</p>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Diodorus Siculus, Library of History 16.92–94 (Same Prescribed Source)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Diodorus’ account of Philip II’s murder is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Diodorus Siculus, Library of History 16.92–94 (Same Prescribed Source)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Diodorus’ account of Philip II’s murder is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Balance Diodorus’ credible 4th-century BC court details (corroborated by Aristotle) against his theatrical Vulgate love of divine irony. Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Diodorus’ core narrative of the murder carries strong accuracy: though writing ~270 years later, he drew on 4th-century BC writers like Cleitarchus, and Pausanias stabbing unguarded Philip with a <mark class="ocr-quote-green">"Celtic dagger"</mark> over Attalus’ insult is backed by contemporary philosopher Aristotle.</p><p>However, Diodorus follows the sensationalist "Vulgate" tradition that loved tragic irony—spotlighting Philip’s <mark class="ocr-quote-green">"thirteenth god-fit statue"</mark> as arrogance punished by the gods—while overlooking political suspicions in Plutarch 9–10 that Olympias and Alexander gained from Pausanias’ death. Overall, Diodorus is reliable on the physical assassination, but overly theatrical on Philip’s pride.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Diodorus’ core narrative of the murder carries strong accuracy: though writing ~270 years later, he drew on 4th-century BC writers like Cleitarchus, and Pausanias stabbing unguarded Philip with a <mark class="ocr-quote-green">&quot;Celtic dagger&quot;</mark> over Attalus’ insult is backed by contemporary philosopher Aristotle.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, Diodorus follows the sensationalist &quot;Vulgate&quot; tradition that loved tragic irony—spotlighting Philip’s <mark class="ocr-quote-green">&quot;thirteenth god-fit statue&quot;</mark> as arrogance punished by the gods—while overlooking political suspicions in Plutarch 9–10 that Olympias and Alexander gained from Pausanias’ death. Overall, Diodorus is reliable on the physical assassination, but overly theatrical on Philip’s pride.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 1 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -195,7 +392,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
@@ -205,37 +402,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Homeric Piety</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander express his religious beliefs and Achilles rivalry at Troy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander sacrificed every morning with seer <strong>Aristander</strong> → checked the gods&#39; will before rivers and battles</li><li>Driven by <strong>pothos</strong>, a fierce inner longing → Alexander burned to outdo mythic heroes Achilles and Heracles</li><li>At Troy in <strong>334 BC</strong>, Alexander took sacred weapons → crowned Achilles&#39; tomb while Hephaestion honoured Patroclus</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Character Balance</div></td>
+        <td style="width: 32%; font-weight: 700;">What strengths and flaws defined Alexander’s character in Arrian’s verdict?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Charging first across rivers and up ladders → Alexander shared danger and scars to inspire fierce loyalty</li><li>Visiting injured soldiers and cutting taxes for fallen families → bound the Macedonian army personally to him</li><li>Arrian notes Alexander&#39;s hot temper, heavy drinking, and love of flattery → yet praises his rare bitter remorse</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Phalanx Anvil</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Macedonian phalanx pin enemy armies using the sarissa?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Six brigades of Foot Companions stood sixteen ranks deep → gripped eighteen-foot <strong>sarissa</strong> pikes with both hands</li><li>Five front rows pushed iron spear-tips ahead → rear pikes slanted upward to knock down incoming arrows</li><li>Light linen armour let the phalanx march fast → yet rough ground or open flanks could split it</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Cavalry Hammer</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Companion and Thessalian cavalry combine in pitched battle?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eighteen hundred noble Companion horsemen rode on the right wing → punched into gaps using a wedge shape</li><li>Riding without stirrups, Companions thrust cornel-wood <strong>xyston</strong> lances at enemy faces → reversed shafts if points snapped</li><li>Under Parmenio on the left wing → agile Thessalian horsemen used diamond formations to hold back Persian cavalry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Specialist Troops</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were specialist troops like the hypaspists and Agrianes vital in battle?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Three thousand fast <strong>hypaspists</strong> guarded the gap beside the phalanx → led daring siege climbs over city walls</li><li>Agile <strong>Agrianes</strong> javelin-men and Cretan archers fought on rocky slopes → broke up Persian chariots and cavalry</li><li>Soldiers wore glued-linen linothorax armour with kopis swords → engineer Diades brought powerful torsion catapults</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage B: Arrian, Campaigns of Alexander 7.29 (Prescribed Set Source)</div>
+            <div class="stem-line">Using details from Passage B, evaluate how accurate you think Arrian’s assessment of Alexander’s character is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage B: Arrian, Campaigns of Alexander 7.29 (Prescribed Set Source)</div>
-          <div class="stem-line">Using details from Passage B, evaluate how accurate you think Arrian’s assessment of Alexander’s character is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Test Arrian’s defence against specific events (like Cleitus and Callisthenes) AND connect to Arrian’s stated goal in 1.12. Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage B is notably candid on Alexander’s flaws: Arrian openly acknowledges his <mark class="ocr-quote-green">"haste or anger"</mark> and <mark class="ocr-quote-green">"barbarian arrogance"</mark>, while his claim of <mark class="ocr-quote-green">"genuine remorse"</mark> is corroborated by three days of fasting after Cleitus’ murder.</p><p>However, Arrian’s verdict reflects apologetic bias: having declared in 1.12 that he wrote as a "second Homer" using admirers Ptolemy and Aristobulus, blaming <mark class="ocr-quote-green">"his youth"</mark> and <mark class="ocr-quote-green">"court flatterers"</mark> excuses calculated acts such as Parmenio’s assassination and Callisthenes’ arrest. Overall, Passage B records real character flaws accurately, but Arrian’s moral defence softens Alexander’s ruthlessness.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Passage B is notably candid on Alexander’s flaws: Arrian openly acknowledges his <mark class="ocr-quote-green">&quot;haste or anger&quot;</mark> and <mark class="ocr-quote-green">&quot;barbarian arrogance&quot;</mark>, while his claim of <mark class="ocr-quote-green">&quot;genuine remorse&quot;</mark> is corroborated by three days of fasting after Cleitus’ murder.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, Arrian’s verdict reflects apologetic bias: having declared in 1.12 that he wrote as a &quot;second Homer&quot; using admirers Ptolemy and Aristobulus, blaming <mark class="ocr-quote-green">&quot;his youth&quot;</mark> and <mark class="ocr-quote-green">&quot;court flatterers&quot;</mark> excuses calculated acts such as Parmenio’s assassination and Callisthenes’ arrest. Overall, Passage B records real character flaws accurately, but Arrian’s moral defence softens Alexander’s ruthlessness.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why the structure, weapons, and armour of the Macedonian army made it such an effective fighting force. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why the structure, weapons, and armour of the Macedonian army made it such an effective fighting force. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Cover ALL spec strands in 2 analytical paragraphs: phalanx + cavalry (hammer &amp; anvil) AND specialist troops + weapons/armour. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, the Macedonian phalanx formed an unbreakable pinning anvil through its structure and pike design. Organised into six regional brigades sixteen ranks deep, Foot Companions gripped eighteen-foot iron-tipped sarissas so five rows of spearheads projected forward while rear pikes knocked down incoming arrows, and light linen linothorax armour with small bronze <em>pelte</em> shields permitted rapid forced marches.</p><p>Second, Alexander’s cavalry delivered the decisive hammer blow through specialised formation and weaponry. Eighteen hundred Companion horsemen charged in a triangular wedge wearing wide-vision bronze Boeotian helmets and thrusting double-ended xyston lances at enemy faces, while diamond-formation Thessalian cavalry shielded Parmenio’s left wing.</p><p>Third, tailored specialist units, close-combat weapons, and siege engineering prevented any enemy from exploiting terrain or gaps. Three thousand elite hypaspists linked fast cavalry to slower pikes, unarmoured Agrianes javelin-men and Cretan archers disrupted chariots on rocky slopes, slashing <em>kopis</em> swords settled brawls, and Diades’ torsion catapults broke fortified walls.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, the Macedonian phalanx formed an unbreakable pinning anvil through its structure and pike design. Organised into six regional brigades sixteen ranks deep, Foot Companions gripped eighteen-foot iron-tipped sarissas so five rows of spearheads projected forward while rear pikes knocked down incoming arrows, and light linen linothorax armour with small bronze <em>pelte</em> shields permitted rapid forced marches.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Alexander’s cavalry delivered the decisive hammer blow through specialised formation and weaponry. Eighteen hundred Companion horsemen charged in a triangular wedge wearing wide-vision bronze Boeotian helmets and thrusting double-ended xyston lances at enemy faces, while diamond-formation Thessalian cavalry shielded Parmenio’s left wing.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, tailored specialist units, close-combat weapons, and siege engineering prevented any enemy from exploiting terrain or gaps. Three thousand elite hypaspists linked fast cavalry to slower pikes, unarmoured Agrianes javelin-men and Cretan archers disrupted chariots on rocky slopes, slashing <em>kopis</em> swords settled brawls, and Diades’ torsion catapults broke fortified walls.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -308,7 +579,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +589,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Contrast Arrian’s overt hero-worship in 1.11–12 &amp; 7.28–30 against the real criticisms Arrian STILL admits—and cross-check with Plutarch or Lysimachus’ coin! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p>Arrian writes as an avowed admirer who frames Alexander heroically and excuses his worst crimes, yet calling his portrait "completely uncritical" goes too far because Arrian openly records—and sometimes condemns—Alexander’s temper, vanity, and Eastern arrogance.</p><p>Arrian’s heroic ideals clearly tilt his narrative toward celebration. In <mark class="ocr-quote-green">Arrian 1.12</mark>, after narrating Alexander honouring Achilles at Troy alongside daily sacrifices with seer Aristander, he declares no mortal matched Alexander’s deeds and <mark class="ocr-quote-green">"that is why I myself set out on writing this history"</mark> as a second Homer. Likewise, <mark class="ocr-quote-green">Arrian 7.28</mark> praises him as <mark class="ocr-quote-green">"most scrupulous in his care for the divine"</mark>, echoes <mark class="ocr-quote-green">Arrian 1.16’s</mark> care for wounded men, and cites Aristobulus to soften heavy drinking as sociable comradeship. Yet comparing <mark class="ocr-quote-green">Lysimachus’ Tetradrachm</mark> (depicting <mark class="ocr-quote-green">Ammon’s horn</mark>) with Arrian’s caution on divine birth shows Arrian did not invent Alexander’s religious aura—even if Ptolemy and Aristobulus polished it.</p><p>Nevertheless, Arrian refuses to whitewash Alexander’s brutal temper completely. In <mark class="ocr-quote-green">Arrian 7.29</mark>, he concedes errors of <mark class="ocr-quote-green">"haste or anger"</mark> and <mark class="ocr-quote-green">"barbarian arrogance"</mark>, praising Alexander’s <mark class="ocr-quote-green">"genuine remorse"</mark> only because he already narrated tragedies like Cleitus’ murder (<mark class="ocr-quote-green">Arrian 4.8–9</mark>). Comparing <mark class="ocr-quote-green">Plutarch 9</mark> and <mark class="ocr-quote-green">50–51</mark> proves this volatility was real from the Attalus brawl onwards, though Arrian’s Roman senatorial respect for order makes him blame <mark class="ocr-quote-green">"court flatterers"</mark> more than Alexander himself.</p><p>On politics and Eastern customs, Arrian also shows selective independence. While <mark class="ocr-quote-green">Arrian 7.29</mark> defends Persian dress as smart statecraft to appease subjects, <mark class="ocr-quote-green">Arrian 3.18</mark> explicitly rebukes burning Persepolis—stating <mark class="ocr-quote-green">"Alexander seems not to have acted sensibly"</mark>—and <mark class="ocr-quote-green">Arrian 4.9–12</mark> condemns forcing <em>proskynesis</em>, contrasting sharply with <mark class="ocr-quote-green">Plutarch 38’s</mark> moralistic banquet gossip.</p><p>Overall, Arrian is far from neutral: relying on Ptolemy and Aristobulus and acting as a "second Homer" produces a generous apology. Yet by admitting anger, arrogance, and policy blunders alongside Plutarch’s more critical anecdotes, Arrian delivers a sympathetic defence rather than blind propaganda.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Arrian writes as an avowed admirer who frames Alexander heroically and excuses his worst crimes, yet calling his portrait &quot;completely uncritical&quot; goes too far because Arrian openly records—and sometimes condemns—Alexander’s temper, vanity, and Eastern arrogance.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Arrian’s heroic ideals clearly tilt his narrative toward celebration. In <mark class="ocr-quote-green">Arrian 1.12</mark>, after narrating Alexander honouring Achilles at Troy alongside daily sacrifices with seer Aristander, he declares no mortal matched Alexander’s deeds and <mark class="ocr-quote-green">&quot;that is why I myself set out on writing this history&quot;</mark> as a second Homer. Likewise, <mark class="ocr-quote-green">Arrian 7.28</mark> praises him as <mark class="ocr-quote-green">&quot;most scrupulous in his care for the divine&quot;</mark>, echoes <mark class="ocr-quote-green">Arrian 1.16’s</mark> care for wounded men, and cites Aristobulus to soften heavy drinking as sociable comradeship. Yet comparing <mark class="ocr-quote-green">Lysimachus’ Tetradrachm</mark> (depicting <mark class="ocr-quote-green">Ammon’s horn</mark>) with Arrian’s caution on divine birth shows Arrian did not invent Alexander’s religious aura—even if Ptolemy and Aristobulus polished it.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, Arrian refuses to whitewash Alexander’s brutal temper completely. In <mark class="ocr-quote-green">Arrian 7.29</mark>, he concedes errors of <mark class="ocr-quote-green">&quot;haste or anger&quot;</mark> and <mark class="ocr-quote-green">&quot;barbarian arrogance&quot;</mark>, praising Alexander’s <mark class="ocr-quote-green">&quot;genuine remorse&quot;</mark> only because he already narrated tragedies like Cleitus’ murder (<mark class="ocr-quote-green">Arrian 4.8–9</mark>). Comparing <mark class="ocr-quote-green">Plutarch 9</mark> and <mark class="ocr-quote-green">50–51</mark> proves this volatility was real from the Attalus brawl onwards, though Arrian’s Roman senatorial respect for order makes him blame <mark class="ocr-quote-green">&quot;court flatterers&quot;</mark> more than Alexander himself.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>On politics and Eastern customs, Arrian also shows selective independence. While <mark class="ocr-quote-green">Arrian 7.29</mark> defends Persian dress as smart statecraft to appease subjects, <mark class="ocr-quote-green">Arrian 3.18</mark> explicitly rebukes burning Persepolis—stating <mark class="ocr-quote-green">&quot;Alexander seems not to have acted sensibly&quot;</mark>—and <mark class="ocr-quote-green">Arrian 4.9–12</mark> condemns forcing <em>proskynesis</em>, contrasting sharply with <mark class="ocr-quote-green">Plutarch 38’s</mark> moralistic banquet gossip.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, Arrian is far from neutral: relying on Ptolemy and Aristobulus and acting as a &quot;second Homer&quot; produces a generous apology. Yet by admitting anger, arrogance, and policy blunders alongside Plutarch’s more critical anecdotes, Arrian delivers a sympathetic defence rather than blind propaganda.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

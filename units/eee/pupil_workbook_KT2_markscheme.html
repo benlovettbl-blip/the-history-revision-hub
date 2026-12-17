@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,29 +70,60 @@
     <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Armada Portrait of Queen Elizabeth I (c. 1588) (Woburn Abbey Collection, Bedfordshire)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • Edexcel 1HI0/B4 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>How did the Armada Portrait turn England’s narrow naval survival in August 1588 into a powerful myth of Protestant triumph and global reach?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Armada Portrait of Queen Elizabeth I (c. 1588) (Woburn Abbey Collection, Bedfordshire)) — Class Discussion:</strong> <em>How did the Armada Portrait turn England’s narrow naval survival in August 1588 into a powerful myth of Protestant triumph and global reach?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Essay Blueprints &amp; Feature Drills (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Plots and Revolts at Home, 1569–87</td>
+          <td>Northumberland and Westmorland marched <strong>4,600</strong> men into Durham Cathedral → celebrated Mass but lacked strategy</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Relations with Spain, 1569–85</td>
+          <td><strong>Antwerp</strong> handled most English woollen cloth exports → Spanish rule gave Philip II leverage over England</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Outbreak of War with Spain, 1585–88</td>
+          <td><strong>August 1585</strong> Treaty of Nonsuch pledged <strong>7,400</strong> English soldiers → began direct involvement in the Netherlands</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Armada, 1588</td>
+          <td>Medina Sidonia’s <strong>130 ships</strong> sailed to join Parma’s <strong>27,000</strong> Flanders troops → planned barge crossing to Kent</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 4–5</span>
@@ -70,41 +132,106 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 2):</strong> Why did Catholic rebellions and plots finally persuade Elizabeth to execute Mary in 1587?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 2 Word Bank (10 Core Terms):</strong> Babington Plot &bull; Regnans in Excelsis &bull; Durham Cathedral &bull; Francis Walsingham &bull; Ridolfi Plot &bull; Fotheringhay &bull; Bond of Association &bull; Northern Earls &bull; Thomas Phelippes &bull; Throckmorton Plot
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">NOV 1569–JAN 1570</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Revolt of the Northern Earls fail to depose Elizabeth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Northumberland and Westmorland marched <strong>4,600</strong> men into Durham Cathedral → celebrated Mass but lacked strategy</li><li>Promised Spanish troops under Alba never landed at Hartlepool → left rebels without foreign reinforcement</li><li>Most northern gentry and Lancashire Catholics stayed loyal → refused to risk lands for treason</li><li>Elizabeth moved Mary to Coventry and sent Sussex’s royal army → crushed revolt and executed 450</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1570–1572</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Pope Pius V’s Regnans in Excelsis excommunicated Elizabeth in <strong>February 1570</strong> → ordered Catholics to abandon loyalty</li><li>Parliament passed the <strong>1571</strong> Treasons Act → made publishing papal bulls or denying Elizabeth’s title high treason</li><li>Florentine banker Roberto Ridolfi linked Mary, Norfolk, Alba, and Philip II → sought <strong>10,000</strong> Spanish invasion troops</li><li>Cecil’s men caught Ridolfi’s courier at Dover with coded letters → Duke of Norfolk executed in <strong>June 1572</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1583–1584</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Throckmorton Plot produce the Bond of Association?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Walsingham uncovered plans for French Duke of Guise to invade Sussex funded by Spanish gold</li><li>Spanish envoy Bernardino de Mendoza financed the plot → expelled from London, severing Madrid ties</li><li><strong>1584</strong> <strong>Bond of Association</strong> pledged death for anyone benefiting from an assassination attempt on Elizabeth</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">JULY 1586</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Walsingham’s beer-barrel cipher trap expose Babington and Mary?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Anthony Babington planned to murder Elizabeth, rescue Mary, and welcome <strong>60,000</strong> Franco-Spanish invasion troops</li><li>Double agent Gilbert Gifford smuggled Chartley Hall letters in beer barrels → routed copies to Walsingham</li><li>Codebreaker Thomas Phelippes decoded Mary’s <strong>17 July 1586</strong> letter → proved she endorsed Elizabeth’s assassination</li><li>Phelippes added a postscript requesting the six assassins’ names → trapped the entire conspiracy ring</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">8 FEB 1587</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Mary’s 1587 execution at Fotheringhay Castle so significant?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Thirty-six royal commissioners tried Mary at Fotheringhay in <strong>October 1586</strong> → convicted under the <strong>1585</strong> Safety Act</li><li>Elizabeth feared executing an anointed queen and triggering foreign war → councillors dispatched the signed warrant quietly</li><li>Mary died in Fotheringhay’s Great Hall wearing scarlet martyrdom petticoats → ended domestic Catholic succession plots</li><li>James VI kept Scotland peaceful, yet Mary left her English claim to Philip II → accelerated Spanish invasion</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 3: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Walsingham and the use of spies.</div>
         </div>
-        <div class="stem-line">Describe one feature of Walsingham and the use of spies.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Walsingham’s use of spies was an extensive network of double agents and expert codebreakers across England and Europe. In the 1586 Babington Plot, double agent Gilbert Gifford smuggled Mary Stuart’s secret letters inside Chartley Manor beer barrels straight to Walsingham’s cryptographer Thomas Phelippes to decipher.</p>
+          <p class="wagoll-single-p">One feature of Walsingham’s use of spies was an extensive network of double agents and expert codebreakers across England and Europe. In the 1586 Babington Plot, double agent Gilbert Gifford smuggled Mary Stuart’s secret letters inside Chartley Manor beer barrels straight to Walsingham’s cryptographer Thomas Phelippes to decipher.</p>
         </div>
       </div>
 
       <!-- Page 3: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2: Explain Why [12 Marks]</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2: Explain Why [12 Marks]</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Mary, Queen of Scots was executed in 1587.</div>
         </div>
-        <div class="stem-line">Explain why Mary, Queen of Scots was executed in 1587.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The Babington Plot &bull; Walsingham’s spies <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements • Level 2 (4–6m): Descriptive or capped at 6m if confined to stimulus • Level 3 (7–9m): Explained causation with specific detail &amp; own knowledge • <strong>Level 4 (10–12m): Sustained analytical explanation across 3 coherent reasons integrating accurate own knowledge beyond the two stimulus bullets.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the immediate trigger for Mary, Queen of Scots’ execution in February 1587 was her proven personal treason in the 1586 Babington Plot. Unlike the Ridolfi (1571) and Throckmorton (1583) plots where Mary’s personal guilt remained deniable, Anthony Babington planned for six gentlemen to assassinate Elizabeth alongside a foreign Catholic invasion. On 17 July 1586 Mary wrote back explicitly approving Elizabeth’s murder; under the 1584 Bond of Association and 1585 Act for the Queen’s Safety, endorsing regicide made her legally liable to trial and execution at Fotheringhay Castle.</p>
-<p style="margin: 0 0 8px 0;">Second, Sir Francis Walsingham’s intelligence network and spies manufactured the irrefutable proof needed to overcome Elizabeth’s reluctance to execute an anointed sovereign. Walsingham used double agent Gilbert Gifford to intercept ciphered letters smuggled inside waterproof beer barrels at Chartley Manor and passed them to cryptographer Thomas Phelippes. Once Phelippes decoded Mary’s consent and forged a postscript exposing Babington’s accomplices, Cecil and Parliament held unassailable evidence pressuring Elizabeth to sign the death warrant.</p>
-<p style="margin: 0 0 8px 0;">Finally, open war with Spain from August 1585 made sparing Mary an intolerable national security risk. Since Pope Pius V’s 1570 bull Regnans in Excelsis had excommunicated Elizabeth, Philip II was assembling an invasion Armada by 1586–87. Councillors warned that while Mary lived, Spanish invaders and domestic plotters possessed a legitimate Catholic replacement queen; executing her removed that Catholic figurehead before Spanish fleets could sail.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, the immediate trigger for Mary, Queen of Scots’ execution in February 1587 was her proven personal treason in the 1586 Babington Plot. Unlike the Ridolfi (1571) and Throckmorton (1583) plots where Mary’s personal guilt remained deniable, Anthony Babington planned for six gentlemen to assassinate Elizabeth alongside a foreign Catholic invasion. On 17 July 1586 Mary wrote back explicitly approving Elizabeth’s murder; under the 1584 Bond of Association and 1585 Act for the Queen’s Safety, endorsing regicide made her legally liable to trial and execution at Fotheringhay Castle.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, Sir Francis Walsingham’s intelligence network and spies manufactured the irrefutable proof needed to overcome Elizabeth’s reluctance to execute an anointed sovereign. Walsingham used double agent Gilbert Gifford to intercept ciphered letters smuggled inside waterproof beer barrels at Chartley Manor and passed them to cryptographer Thomas Phelippes. Once Phelippes decoded Mary’s consent and forged a postscript exposing Babington’s accomplices, Cecil and Parliament held unassailable evidence pressuring Elizabeth to sign the death warrant.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, open war with Spain from August 1585 made sparing Mary an intolerable national security risk. Since Pope Pius V’s 1570 bull Regnans in Excelsis had excommunicated Elizabeth, Philip II was assembling an invasion Armada by 1586–87. Councillors warned that while Mary lived, Spanish invaders and domestic plotters possessed a legitimate Catholic replacement queen; executing her removed that Catholic figurehead before Spanish fleets could sail.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 6–7</span>
@@ -113,43 +240,116 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 4):</strong> Why did rivalry with Spain slide toward open war between 1569 and 1585?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 4 Word Bank (10 Core Terms):</strong> Spanish Netherlands &bull; Antwerp &bull; Sea Beggars &bull; Golden Hind &bull; Philip II &bull; Portugal &bull; knighthood &bull; William of Orange &bull; £400,000 &bull; privateering
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1569–1572</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Spanish rule in the Netherlands threaten English security?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Antwerp</strong> handled most English woollen cloth exports → Spanish rule gave Philip II leverage over England</li><li>Elizabeth feared a permanent Catholic army in the <strong>Spanish Netherlands</strong> → risked direct Channel invasion</li><li>Elizabeth sent quiet loans and expelled <strong>Sea Beggars</strong> in <strong>1572</strong> → deepened Spanish distrust without open war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1569–1577</div></td>
+        <td style="width: 32%; font-weight: 700;">How did English privateering challenge Spain’s New World trade?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Spain barred foreign merchants without a royal licence → sparked commercial rivalry in the New World</li><li>Spanish warships ambushed John Hawkins and Francis Drake in <strong>1568</strong> → turned English captains to privateering</li><li>Drake raided Spanish silver in Panama while Elizabeth apologised publicly → drained Philip II’s silver quietly</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1577–1580</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1577</strong> Elizabeth secretly backed Francis Drake aboard <strong>Golden Hind</strong> → reached Spain’s unguarded Pacific coast</li><li>No English warship had ever sailed the Pacific → Drake surprised Spanish ports and treasure galleons</li><li>Drake returned in <strong>1580</strong> with <strong>£400,000</strong> in plunder → cleared royal debts and proved global reach</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1580–1581</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Philip II seized Portugal in <strong>1580</strong> → gained Lisbon’s Atlantic port and ocean warships</li><li>Furious over Pacific raids, Philip II demanded stolen silver back → insisted Drake be executed as a pirate</li><li>Elizabeth publicly knighted Drake aboard <strong>Golden Hind</strong> in <strong>1581</strong> → turned commercial rivalry into royal insult</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1581–1585</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had rivalry with Spain reached the brink of open war by 1585?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Spanish ambassadors backed Mary Stuart plots while Duke of Parma retook Dutch towns → threatened total Spanish control</li><li>William of Orange was assassinated in <strong>1584</strong> → left Dutch Protestant resistance faltering</li><li><strong>Antwerp</strong> fell to Parma in <strong>1585</strong> → indirect English aid collapsed and left Elizabeth facing direct war</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 5: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of privateering and the activities of Drake.</div>
         </div>
-        <div class="stem-line">Describe one feature of privateering and the activities of Drake.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake raided Spanish Pacific shipping and returned with £400,000 of silver and gold, before Elizabeth publicly knighted him in 1581.</p>
+          <p class="wagoll-single-p">One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake raided Spanish Pacific shipping and returned with £400,000 of silver and gold, before Elizabeth publicly knighted him in 1581.</p>
         </div>
       </div>
 
       <!-- Page 5: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
-          <span class="tariff-chip">16 Marks (0 SPaG)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
+            <span class="tariff-chip">16 Marks (0 SPaG)</span>
+          </div>
+          <div class="stem-line">‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? Explain your answer.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Privateering and the activities of Drake &bull; Political and religious rivalry <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed toward war by 1585.</p>
-<p style="margin: 0 0 8px 0;">Commercial rivalry certainly poisoned relations between 1569 and 1581. Following the 1568 Spanish ambush of John Hawkins and Francis Drake, English merchants sought to break Philip II’s strict trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake raided Spanish silver trains in Panama and sailed into the unguarded Pacific during his 1577–80 voyage, returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish protests by boarding the Golden Hind to knight Drake in 1581, Philip II viewed Elizabeth as a state sponsor of piracy.</p>
-<p style="margin: 0 0 8px 0;">However, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising troops in the 1571 Ridolfi Plot and money in the 1583 Throckmorton Plot—while Elizabeth sheltered Dutch Protestant ‘Sea Beggars’ and sent quiet loans to Dutch rebels.</p>
-<p style="margin: 0 0 8px 0;">Above all, geopolitical security in the Netherlands proved decisive in pushing both countries to the brink of open war. England could never tolerate a hostile Spanish army controlling deep-water Channel ports and the Antwerp cloth market just across from southern England. By 1584–85, Dutch resistance faltered after William of Orange was assassinated and Spain’s skilled commander, the Duke of Parma, captured Antwerp—leaving indirect English aid broken and forcing Elizabeth to choose direct intervention under the 1585 Treaty of Nonsuch.</p>
-<p style="margin: 0 0 8px 0;">Overall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands by 1585 that compelled England and Spain toward open war.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed toward war by 1585.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Commercial rivalry certainly poisoned relations between 1569 and 1581. Following the 1568 Spanish ambush of John Hawkins and Francis Drake, English merchants sought to break Philip II’s strict trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake raided Spanish silver trains in Panama and sailed into the unguarded Pacific during his 1577–80 voyage, returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish protests by boarding the Golden Hind to knight Drake in 1581, Philip II viewed Elizabeth as a state sponsor of piracy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising troops in the 1571 Ridolfi Plot and money in the 1583 Throckmorton Plot—while Elizabeth sheltered Dutch Protestant ‘Sea Beggars’ and sent quiet loans to Dutch rebels.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Above all, geopolitical security in the Netherlands proved decisive in pushing both countries to the brink of open war. England could never tolerate a hostile Spanish army controlling deep-water Channel ports and the Antwerp cloth market just across from southern England. By 1584–85, Dutch resistance faltered after William of Orange was assassinated and Spain’s skilled commander, the Duke of Parma, captured Antwerp—leaving indirect English aid broken and forcing Elizabeth to choose direct intervention under the 1585 Treaty of Nonsuch.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands by 1585 that compelled England and Spain toward open war.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 8–9</span>
@@ -158,43 +358,116 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 6):</strong> How did war in the Netherlands and Drake’s raid on Cadiz trigger the Armada?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 6 Word Bank (10 Core Terms):</strong> Treaty of Nonsuch &bull; Robert Dudley &bull; Governor-General &bull; different aims &bull; Ostend &bull; Duke of Parma &bull; Cadiz &bull; 30 ships &bull; Singeing the beard &bull; 1-year delay
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">AUG–DEC 1585</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Elizabeth send Robert Dudley to the Netherlands in 1585?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>August 1585</strong> <strong>Treaty of Nonsuch</strong> pledged <strong>7,400</strong> English soldiers → began direct involvement in the Netherlands</li><li>Elizabeth sent <strong>Robert Dudley</strong>, Earl of Leicester, later in <strong>1585</strong> → commanded England’s Dutch expedition</li><li>Spain treated Nonsuch as an open act of war → seized English merchant ships in Spanish ports</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1586</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dudley accepted <strong>Governor-General</strong> in <strong>1586</strong> without permission → implied Elizabeth claimed Spanish territory</li><li>Dudley wanted full Dutch independence while Elizabeth wanted Dutch freedoms under Spain → split English policy</li><li>Hoping for peace talks, Elizabeth withheld money and supplies → left unpaid English troops demoralised</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1586–1587</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did English involvement in the Netherlands achieve limited military success?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Underfunded and outnumbered by the Duke of Parma → Dudley could only disrupt rather than defeat Spain</li><li>Quarrels between English commanders and Dutch leaders weakened campaigns → Dudley resigned in <strong>1587</strong></li><li>English garrisons kept Spain out of deep-water <strong>Ostend</strong> → denied Philip II a vital Channel invasion harbour</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">APRIL 1587</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Learning Philip II was building an Armada, Elizabeth ordered Francis Drake to attack Spain in spring <strong>1587</strong></li><li>Sailing into fortified <strong>Cadiz</strong> harbour, Drake destroyed 30 Spanish ships and vast naval stores</li><li>Leaving <strong>Cadiz</strong>, Drake raided Spanish coastal ports and treasure ships → struck inside Philip II’s home waters</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1587–1588</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was delaying the Armada by a year so important for England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Destroying warships, timber, and supplies forced Spain to halt Armada building → defended its own coast</li><li>Rebuilding ruined ships and provisions delayed the Spanish Armada by one full year until <strong>1588</strong></li><li>Twelve extra months let Elizabeth build faster warships and train sailors → combined with Dudley’s Dutch campaign</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 7: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Drake and the raid on Cadiz (1587).</div>
         </div>
-        <div class="stem-line">Describe one feature of Drake and the raid on Cadiz (1587).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the pre-emptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 ships and vital naval stores, delaying the Armada’s launch by a crucial year.</p>
+          <p class="wagoll-single-p">One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the pre-emptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 ships and vital naval stores, delaying the Armada’s launch by a crucial year.</p>
         </div>
       </div>
 
       <!-- Page 7: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
-          <span class="tariff-chip">16 Marks (0 SPaG)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
+            <span class="tariff-chip">16 Marks (0 SPaG)</span>
+          </div>
+          <div class="stem-line">‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? Explain your answer.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; English direct involvement in the Netherlands &bull; Drake and the raid on Cadiz <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General’, implying England intended to replace Spanish rule permanently rather than broker a compromise peace. Although Dudley’s campaign suffered from underfunding, clashing aims with Elizabeth, and quarrels with Dutch leaders, his garrisons stopped the Duke of Parma from capturing deep-water Ostend—convincing Philip II that he could never crush the Dutch rebels until England itself was neutralised.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return. Financing 7,400 English soldiers to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the Armada.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting papal backing for a crusade against England. Soon after, in spring 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 ships and vital naval supplies—nicknamed ‘singeing the King of Spain’s beard’—delaying the Armada to 1588 while locking Spain onto invasion.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship and his defence of Ostend angered Spain, but they were a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General’, implying England intended to replace Spanish rule permanently rather than broker a compromise peace. Although Dudley’s campaign suffered from underfunding, clashing aims with Elizabeth, and quarrels with Dutch leaders, his garrisons stopped the Duke of Parma from capturing deep-water Ostend—convincing Philip II that he could never crush the Dutch rebels until England itself was neutralised.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return. Financing 7,400 English soldiers to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the Armada.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Furthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting papal backing for a crusade against England. Soon after, in spring 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 ships and vital naval supplies—nicknamed ‘singeing the King of Spain’s beard’—delaying the Armada to 1588 while locking Spain onto invasion.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship and his defence of Ostend angered Spain, but they were a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 2 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -295,7 +568,7 @@
         </tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 2.4 &bull; Textbook pp. 10–11</span>
@@ -304,41 +577,106 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Philip II’s Spanish Armada fail to conquer England in 1588?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 10 Word Bank (10 Core Terms):</strong> Gravelines &bull; crescent formation &bull; Tilbury &bull; fireships &bull; Lord Howard &bull; Protestant Wind &bull; race-built &bull; Isle of Wight &bull; broadsides &bull; Calais
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">MAY–6 AUG 1588</div></td>
+        <td style="width: 32%; font-weight: 700;">What were Philip II’s Spanish invasion plans and why were they flawed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Medina Sidonia’s <strong>130 ships</strong> sailed to join Parma’s <strong>27,000</strong> Flanders troops → planned barge crossing to Kent</li><li>Parma held no deep-water port in Flanders → fatal flaw blocking heavy Spanish galleons from meeting invasion barges</li><li>Spain’s tight crescent formation sailed up the Channel → harried by Lord Howard and Drake toward Calais</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">7–8 AUG 1588</div></td>
+        <td style="width: 32%; font-weight: 700;">How did eight midnight fireships at Calais shatter the Spanish fleet?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Anchored in open Calais roads on 6 August, Medina Sidonia learned Parma needed another week to embark troops</li><li>Around midnight on 7 August, Howard and Drake drifted eight pitch-and-gunpowder <strong>fireships</strong> on the tide toward Spain</li><li>Fearing Antwerp-style floating bombs, panicked Spanish captains cut anchor cables → scattered blindly into the North Sea</li><li>No Spanish <strong>galleon</strong> burned that night, yet losing main anchors and breaking formation left ships exposed at dawn</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">8 AUG 1588</div></td>
+        <td style="width: 32%; font-weight: 700;">How did race-built galleons and broadsides win at Gravelines?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At dawn on 8 August, English squadrons closed on scattered Spanish ships → prevented them rejoining Parma’s army</li><li>Hawkins’s low, fast race-built warships turned sharply → poured devastating broadsides while avoiding Spanish boarding hooks</li><li>Bronze culverins on compact four-wheeled carriages recoiled smoothly for fast reloading → outgunned Spain’s clumsy two-wheeled carts</li><li>Eight hours of gunfire sank or wrecked five Spanish warships and killed over <strong>1,000</strong> men → drove Spain north</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">AUG–SEPT 1588</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did gales and cut anchors wreck retreating ships off Ireland?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Driven north past Calais and Dunkirk, Medina Sidonia missed Parma’s <strong>27,000</strong> troops → invasion plan collapsed</li><li>Stiff south-westerly gales blocked any Channel return → forced battered, thirsty crews round Scotland and western Ireland</li><li>Missing anchors cut off Calais and using faulty charts → over 25 Spanish ships smashed onto Irish rocks</li><li>Starvation, dysentery, and autumn storms killed thousands of Spanish sailors → barely <strong>67 ships</strong> limped home</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Oct 1588</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tilbury and the Armada victory secure Elizabeth’s prestige?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>18 August 1588</strong>, Elizabeth rode in silver armour before <strong>4,000</strong> militia at Tilbury → rallied English resistance</li><li>Declared she held ‘the heart and stomach of a king’ → turned female-rule doubts into triumphant patriotic pride</li><li>Medals proclaimed ‘God blew, and they were scattered’ → credited Protestant providence alongside English naval tactics</li><li>Defeating the Great <strong>Armada</strong> saved Protestant England from conquest → boosted Elizabeth’s fame across Europe</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 11: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Spanish invasion plans in 1588.</div>
         </div>
-        <div class="stem-line">Describe one feature of Spanish invasion plans in 1588.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Spanish invasion plans in 1588 was the combined naval-and-land rendezvous in the English Channel. Philip II ordered the Duke of Medina Sidonia to sail 130 ships up the Channel to link up with the Duke of Parma’s 27,000 veteran soldiers in the Netherlands and escort their invasion barges across to Kent.</p>
+          <p class="wagoll-single-p">One feature of Spanish invasion plans in 1588 was the combined naval-and-land rendezvous in the English Channel. Philip II ordered the Duke of Medina Sidonia to sail 130 ships up the Channel to link up with the Duke of Parma’s 27,000 veteran soldiers in the Netherlands and escort their invasion barges across to Kent.</p>
         </div>
       </div>
 
       <!-- Page 11: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 2: Explain Why [12 Marks]</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 2: Explain Why [12 Marks]</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why the English achieved victory over the Spanish Armada in 1588.</div>
         </div>
-        <div class="stem-line">Explain why the English achieved victory over the Spanish Armada in 1588.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Spanish invasion plans &bull; English ship design and tactics <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements • Level 2 (4–6m): Descriptive or capped at 6m if confined to stimulus • Level 3 (7–9m): Explained causation with specific detail &amp; own knowledge • <strong>Level 4 (10–12m): Sustained analytical explanation across 3 coherent reasons integrating accurate own knowledge beyond the two stimulus bullets.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, fatal flaws in Philip II’s Spanish invasion plans undermined the Armada before battle even began. Philip ordered the Duke of Medina Sidonia’s 130-ship fleet to rendezvous off Flanders with the Duke of Parma’s 27,000 soldiers, yet Parma controlled no deep-water port in the Netherlands for heavy galleons to dock, while week-long message delays prevented coordination. Furthermore, inexperienced Medina Sidonia suffered severe seasickness and lacked naval combat experience, while Drake’s 1587 Cadiz raid had delayed the fleet and crippled Spanish supplies.</p>
-<p style="margin: 0 0 8px 0;">Second, superior English ship design and naval tactics shattered the fleet off Calais. John Hawkins’ fast, low-castled ‘race-built’ galleons outsailed high-sided Spanish warships built for grappling and boarding, while English gunners fired rapid broadsides. On the night of 7 August 1588, Lord Howard and Francis Drake sent eight burning fireships toward Calais, panicking Spanish captains into cutting their anchors and breaking their defensive crescent formation before close-range English broadsides battered them at the Battle of Gravelines on 8 August.</p>
-<p style="margin: 0 0 8px 0;">Finally, fierce weather—celebrated in England as the ‘Protestant Wind’—turned defeat at Gravelines into total catastrophe. Strong south-westerly winds blocked retreat to Parma, driving crippled, anchorless Spanish galleons north around Scotland and western Ireland into violent Atlantic gales that wrecked dozens on rocky reefs, leaving only 67 shattered ships to reach Spain.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, fatal flaws in Philip II’s Spanish invasion plans undermined the Armada before battle even began. Philip ordered the Duke of Medina Sidonia’s 130-ship fleet to rendezvous off Flanders with the Duke of Parma’s 27,000 soldiers, yet Parma controlled no deep-water port in the Netherlands for heavy galleons to dock, while week-long message delays prevented coordination. Furthermore, inexperienced Medina Sidonia suffered severe seasickness and lacked naval combat experience, while Drake’s 1587 Cadiz raid had delayed the fleet and crippled Spanish supplies.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, superior English ship design and naval tactics shattered the fleet off Calais. John Hawkins’ fast, low-castled ‘race-built’ galleons outsailed high-sided Spanish warships built for grappling and boarding, while English gunners fired rapid broadsides. On the night of 7 August 1588, Lord Howard and Francis Drake sent eight burning fireships toward Calais, panicking Spanish captains into cutting their anchors and breaking their defensive crescent formation before close-range English broadsides battered them at the Battle of Gravelines on 8 August.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, fierce weather—celebrated in England as the ‘Protestant Wind’—turned defeat at Gravelines into total catastrophe. Strong south-westerly winds blocked retreat to Parma, driving crippled, anchorless Spanish galleons north around Scotland and western Ireland into violent Atlantic gales that wrecked dozens on rocky reefs, leaving only 67 shattered ships to reach Spain.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #4f46e5;">
+    <div class="q-card break-page" style="border-color: #4f46e5;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #4f46e5;">Printed Workbook Pages 12–13 &bull; Rapid Essay Blueprints &amp; Feature Workout</span>
         <span class="spec-pill">Blueprint A [6m] + Blueprint B [6m] + 6 &times; Q1 Feature Drills [12m] = 24 Marks</span>
@@ -422,7 +760,7 @@
         <div class="stem-line">Describe one feature of the Revolt of the Northern Earls, 1569–70.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>
+          <p class="wagoll-single-p">One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>
         </div>
       </div>
 
@@ -434,7 +772,7 @@
         <div class="stem-line">Describe one feature of the Ridolfi Plot (1571).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the 1571 Ridolfi Plot was its plan for a coordinated foreign Catholic invasion and domestic coup. Italian banker Roberto Ridolfi arranged for 10,000 Spanish troops from the Netherlands to land in England while the Duke of Norfolk married Mary, Queen of Scots and deposed Elizabeth.</p>
+          <p class="wagoll-single-p">One feature of the 1571 Ridolfi Plot was its plan for a coordinated foreign Catholic invasion and domestic coup. Italian banker Roberto Ridolfi arranged for 10,000 Spanish troops from the Netherlands to land in England while the Duke of Norfolk married Mary, Queen of Scots and deposed Elizabeth.</p>
         </div>
       </div>
 
@@ -446,7 +784,7 @@
         <div class="stem-line">Describe one feature of the Throckmorton Plot (1583).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the 1583 Throckmorton Plot was joint Franco-Spanish Catholic involvement. Uncovered when Walsingham’s agents tortured courier Francis Throckmorton, the plot planned for the French Duke of Guise to invade Sussex financed by Spanish gold, leading to ambassador Mendoza’s expulsion.</p>
+          <p class="wagoll-single-p">One feature of the 1583 Throckmorton Plot was joint Franco-Spanish Catholic involvement. Uncovered when Walsingham’s agents tortured courier Francis Throckmorton, the plot planned for the French Duke of Guise to invade Sussex financed by Spanish gold, leading to ambassador Mendoza’s expulsion.</p>
         </div>
       </div>
 
@@ -458,7 +796,7 @@
         <div class="stem-line">Describe one feature of the key events of the Spanish Armada.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.</p>
+          <p class="wagoll-single-p">One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.</p>
         </div>
       </div>
 
@@ -470,7 +808,7 @@
         <div class="stem-line">Describe one feature of the Babington Plot (1586).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the 1586 Babington Plot was Walsingham’s interception of coded letters smuggled inside Chartley Hall beer barrels. Codebreaker Thomas Phelippes deciphered Mary Stuart’s 17 July reply explicitly endorsing Elizabeth’s assassination, providing the treason evidence that sealed Mary’s execution.</p>
+          <p class="wagoll-single-p">One feature of the 1586 Babington Plot was Walsingham’s interception of coded letters smuggled inside Chartley Hall beer barrels. Codebreaker Thomas Phelippes deciphered Mary Stuart’s 17 July reply explicitly endorsing Elizabeth’s assassination, providing the treason evidence that sealed Mary’s execution.</p>
         </div>
       </div>
 
@@ -482,11 +820,11 @@
         <div class="stem-line">Describe one feature of political and religious rivalry between England and Spain.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>
+          <p class="wagoll-single-p">One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -504,12 +842,12 @@
         <div class="stem-line">1 (a) &nbsp;Describe one feature of English direct involvement in the Netherlands.</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>
+          <p class="wagoll-single-p">One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>
         </div>
         <div class="stem-line">1 (b) &nbsp;Describe one feature of the significance of Mary, Queen of Scots’ execution in 1587.</div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(b) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the significance of Mary’s execution in February 1587 was that it removed the main Catholic figurehead for domestic plots inside England while provoking international fury from Philip II of Spain, who accelerated preparations for the 1588 Armada to claim the English crown himself.</p>
+          <p class="wagoll-single-p">One feature of the significance of Mary’s execution in February 1587 was that it removed the main Catholic figurehead for domestic plots inside England while provoking international fury from Philip II of Spain, who accelerated preparations for the 1588 Armada to claim the English crown himself.</p>
         </div>
       </div>
 
@@ -527,14 +865,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General’ in January 1586, Philip saw an intolerable challenge to Spanish rule, seizing English ships and preparing invasion.</p>
-<p style="margin: 0 0 8px 0;">Second, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After attacking Spanish ports in the Caribbean, Drake sailed into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish ships and vital naval stores before raiding coastal shipping. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush England.</p>
-<p style="margin: 0 0 8px 0;">Finally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary left her English claim to Philip II, locking Spain onto launching the 130-ship Spanish Armada in May 1588.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General’ in January 1586, Philip saw an intolerable challenge to Spanish rule, seizing English ships and preparing invasion.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After attacking Spanish ports in the Caribbean, Drake sailed into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish ships and vital naval stores before raiding coastal shipping. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush England.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary left her English claim to Philip II, locking Spain onto launching the 130-ship Spanish Armada in May 1588.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
     <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

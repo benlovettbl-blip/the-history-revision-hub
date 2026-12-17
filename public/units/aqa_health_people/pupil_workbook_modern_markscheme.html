@@ -5,227 +5,444 @@
   <title>Teacher Mark Scheme — Britain: Health &amp; the People Part 4: Modern Medicine &amp; the NHS</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
   <style>
-    @page { size: A4 portrait; margin: 12mm 11mm 14mm 11mm; }
     * { box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.38; color: #0f172a; margin: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-    .ms-header { border-bottom: 2.5px solid #0f284e; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
-    .ms-kicker { font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.9px; color: #b91c1c; }
+    body { font-family: 'Inter', sans-serif; font-size: 9.2pt; line-height: 1.44; color: #0f172a; margin: 0 auto; padding: 20px; max-width: 940px; background: #f8fafc; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .ms-header { border-bottom: 2.5px solid #0f284e; padding-bottom: 6px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+    .ms-kicker { font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.9px; color: #b91c1c; }
     .ms-title { font-family: 'Playfair Display', serif; font-size: 16pt; font-weight: 900; color: #0f284e; margin: 2px 0; }
-    .ms-sub { font-size: 7.8pt; color: #475569; font-weight: 600; }
-    .ms-notice { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #b91c1c; padding: 5px 8px; font-size: 7.2pt; margin-bottom: 10px; }
-    .ms-card { border: 1.2px solid #cbd5e1; border-radius: 4px; margin-bottom: 11px; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
-    .ms-card-head { background: #0f284e; color: #ffffff; padding: 5px 9px; font-weight: 900; font-size: 8.4pt; display: flex; justify-content: space-between; }
-    .ms-subhead { background: #f1f5f9; color: #0f284e; font-weight: 900; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.35px; padding: 3.5px 9px; border-bottom: 1px solid #cbd5e1; }
-    .ms-table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
-    .ms-table th { background: #e2e8f0; color: #0f172a; text-align: left; padding: 3.5px 6px; font-size: 6.9pt; text-transform: uppercase; border-bottom: 1px solid #94a3b8; }
-    .ms-table td { padding: 4px 6px; border-bottom: 0.8px solid #e2e8f0; line-height: 1.32; }
-    .ms-q-stem { padding: 5px 9px 2px 9px; font-size: 8.0pt; }
-    .ms-wagoll { padding: 5px 9px 7px 9px; font-family: 'Georgia', serif; font-size: 8.3pt; line-height: 1.42; color: #1e293b; }
-    .ms-wagoll p { margin: 0 0 5px 0; }
-    .ms-wagoll p:last-child { margin-bottom: 0; }
-    .ms-wagoll-badge { font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.4px; }
-    .page-break { page-break-before: always; break-before: page; }
+    .ms-sub { font-size: 8.2pt; color: #475569; font-weight: 600; }
+    .ms-notice { background: #ffffff; border: 1px solid #cbd5e1; border-left: 3.5px solid #b91c1c; padding: 6px 9px; font-size: 8.1pt; margin-bottom: 8px; border-radius: 4px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .page-pill { background: #0f284e; color: #ffffff; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 8px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 9px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; font-weight: 800; color: #0f284e; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #e0f2fe; color: #0f284e; border: 1px solid #bae6fd; padding: 1px 7px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.5pt; color: #0f172a; margin-bottom: 7px; }
+    .clue-box { background: #f0f9ff; border-left: 4px solid #0f284e; padding: 7px 11px; border-radius: 4px; font-size: 8.4pt; line-height: 1.42; margin-bottom: 8px; color: #1e293b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 12px; border-radius: 6px; font-size: 9.15pt; line-height: 1.45; color: #0f172a; }
+    .wagoll-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 8.95pt; line-height: 1.36; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #0f284e; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f284e; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
+    @page { size: A4 portrait; margin: 12mm 11mm 15mm 11mm; }
   </style>
 </head>
 <body>
-  <div class="ms-header">
-    <div>
-      <div class="ms-kicker">Teacher Mark Scheme &amp; Level 4 WAGOLL Companion &bull; AQA GCSE 8145/2A/A</div>
-      <h1 class="ms-title">Part 4: Modern Medicine &amp; the NHS (c1900–Present)</h1>
-      <div class="ms-sub">Page-Matched to the 16-Page Pupil Workbook &bull; Britain: Health and the People, c1000&ndash;Present</div>
+  <div class="gcse-p1-wrap" data-p1-max-h="960">
+    <div class="ms-header" data-department-name="The History Department">
+      <div>
+        <div class="ms-kicker">Teacher Mark Scheme &amp; Level 4 WAGOLL Companion &bull; AQA GCSE 8145/2A/A</div>
+        <h1 class="ms-title">Part 4: Modern Medicine &amp; the NHS (c1900–Present)</h1>
+        <div class="ms-sub">Page-Matched to the 16-Page Pupil Workbook &bull; Britain: Health and the People, c1000&ndash;Present</div>
+      </div>
+      <div style="text-align: right;">
+        <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;"><span class="school-brand-target">The History Department</span></div>
+        <div style="font-size: 7.4pt; color: #475569; font-weight: 700;">HistoryStep</div>
+      </div>
     </div>
-    <div style="text-align: right;">
-      <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;"><span class="school-brand-target">The History Department</span></div>
-      <div style="font-size: 7.0pt; color: #475569; font-weight: 700;">The History Revision Hub</div>
-    </div>
-  </div>
 
-  <div class="ms-notice">
-    <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong> Aligned to AQA GCSE (9&ndash;1) History Paper 2 Section A Option AA (8145/2A/A). Award marks using AQA&rsquo;s 4-level best-fit bands: Q1 Utility (8m), Q2 Significance (8m), Q3 Comparison (8m), Q4 Factor Essay (16m + 4 SPaG).
+    <div class="ms-notice">
+      <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong> Aligned to AQA GCSE (9&ndash;1) History Paper 2 Section A Option AA (8145/2A/A). Award marks using AQA&rsquo;s 4-level best-fit bands: Q1 Utility (8m), Q2 Significance (8m), Q3 Comparison (8m), Q4 Factor Essay (16m + 4 SPaG).
+    </div>
+
+    
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">16p Era Booklet • AQA 8145/2A/A &bull; 4 Enquiries</span>
+      </div>
+      
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each enquiry begins on a fresh printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, followed by the <strong>Workout Key (p. 12)</strong>, <strong>Factor Essay Key (pp. 13–14)</strong>, and <strong>Cross-Era Check (p. 15)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</td>
+          <td>Returning from holiday in <strong>September 1928</strong>, <strong>Alexander Fleming</strong> spotted blue-green mould → dissolved deadly Staphylococcus bacteria on his dish</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery</td>
+          <td>Mobile X-ray lorries helped WWI surgeons spot deep shrapnel → the Thomas Splint cut broken thigh deaths from <strong>80%</strong> to <strong>20%</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Welfare State Origins: Booth &amp; Rowntree, Liberal Social Reforms (1906–11) &amp; Beveridge Report (1942)</td>
+          <td>Charles Booth found <strong>30%</strong> poverty in London → Seebohm Rowntree&#39;s <strong>1901</strong> York survey blamed low pay and illness, not laziness</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Creation of the NHS (1948), Modern Public Health Debates &amp; Weighing AQA’s 7 Factors</td>
+          <td>Health Minister Aneurin Bevan drafted the <strong>1946</strong> NHS Act to nationalise <strong>2,600</strong> hospitals → 90% of BMA doctors voted against it</td>
+        </tr></tbody>
+      </table>
+    </div>
   </div>
 
   
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 4.1: Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</span>
-          <span>Workbook pp. 4&ndash;5</span>
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 4&ndash;5</span>
+          <span class="spec-pill">KT 4.1 &bull; Part 4 Enquiry</span>
         </div>
-        <div class="ms-subhead">Page 4 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">Sep 1928</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did Fleming find penicillin in 1928, and why was it ignored for ten years?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1938–1941</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did Howard Florey, Ernst Chain, and their Oxford team prove penicillin worked?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">1941–1945</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why was US wartime mass production essential to penicillin’s success?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1932–1990</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did the pharmaceutical industry grow, and what changed after thalidomide?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">1980–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why are antibiotic resistance and alternative treatments modern health debates?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 5 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source B to a historian studying the development of penicillin between 1928 and 1945? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p><p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>
+        <div class="q-title">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-      </section>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sep 1928</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Fleming find penicillin in 1928, and why was it ignored for ten years?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Returning from holiday in <strong>September 1928</strong>, <strong>Alexander Fleming</strong> spotted blue-green mould → dissolved deadly Staphylococcus bacteria on his dish</li><li>Fleming named the mould juice <strong>penicillin</strong> and published in <strong>1929</strong> → hoped his natural germ-killer could stop wound infection</li><li>Not a chemist, Fleming could not purify <strong>penicillin</strong> or test animals → lacked funding for ten years</li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 4.2: Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery</span>
-          <span>Workbook pp. 6&ndash;7</span>
-        </div>
-        <div class="ms-subhead">Page 6 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">1914–1918</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What medical advances did WWI spark in X-rays, blood, and shell shock?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1917–1945</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did Gillies and McIndoe pioneer plastic surgery in WWI and WWII?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">1953–2003</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did DNA and modern genetics change understanding and prevention of disease?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1950–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How have CT/MRI scanners and radiation therapy transformed diagnosis and care?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">1967–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How have transplants and keyhole operations transformed modern surgery?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 7 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source C to a historian studying how the Second World War advanced British surgery? Explain your answer using Source C and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p><p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1938–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Howard Florey, Ernst Chain, and their Oxford team prove penicillin worked?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1938</strong> Howard Florey, Ernst Chain, and Norman Heatley revived Fleming&#39;s paper → brewed mould inside milk churns and bedpans</li><li>In <strong>May 1940</strong>, four untreated mice died of lethal bacteria → all four mice given pure brown <strong>penicillin</strong> survived</li><li>Policeman Albert Alexander recovered fast after <strong>1941</strong> <strong>penicillin</strong> injections → died only when their tiny handmade supply ran dry</li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 4.3: Welfare State Origins: Booth &amp; Rowntree, Liberal Social Reforms (1906–11) &amp; Beveridge Report (1942)</span>
-          <span>Workbook pp. 8&ndash;9</span>
-        </div>
-        <div class="ms-subhead">Page 8 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">1889–1902</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1906–1909</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did the 1906–1909 Liberal Reforms help poor children and older Britons?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">1911</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What did 1911 National Insurance achieve, and who did it still exclude?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1939–1945</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did the Second World War transform British attitudes towards state welfare?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">Dec 1942</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What did the 1942 Beveridge Report propose, and why did voters welcome it?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 9 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source B to a historian studying why the Liberal government introduced social reforms between 1906 and 1911? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1941–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was US wartime mass production essential to penicillin’s success?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under Blitz bombing, Florey flew to America in <strong>1941</strong> → the US government lent $<strong>80 million</strong> to Pfizer, Merck, and Squibb</li><li>Engineers bred mould in huge fermentation tanks fed corn-steep liquor → found a super-strain on a rotten Peoria cantaloupe melon</li><li>Medics carried 2.<strong>3 million</strong> doses to D-Day, saving <strong>15%</strong> of wounded → Fleming, Florey, and Chain won the Nobel</li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 4.4: Creation of the NHS (1948), Modern Public Health Debates &amp; Weighing AQA’s 7 Factors</span>
-          <span>Workbook pp. 10&ndash;11</span>
-        </div>
-        <div class="ms-subhead">Page 10 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">1945–1948</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why did the BMA oppose Bevan’s NHS plans before July 1948?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1948–1970</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did the creation of the NHS immediately transform everyday British health?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">1970–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why do rising healthcare costs and an ageing population strain the modern NHS?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1950–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How have modern public health campaigns fought smoking, obesity, and epidemics?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">c1000–Present</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How have AQA’s seven factors interacted to transform British health since c1000?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 11 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source C to a historian studying modern public health challenges in Britain since 1948? Explain your answer using Source C and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved "More Doctors Smoke Camels Than Any Other Cigarette." Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p><p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1932–1990</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the pharmaceutical industry grow, and what changed after thalidomide?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Building on <strong>1932</strong> Prontosil and <strong>penicillin</strong> → drug firms created streptomycin, insulin, and mass childhood vaccines</li><li>Weakly tested morning-sickness pill <strong>thalidomide</strong> → caused over <strong>10,000</strong> babies worldwide to be born with missing limbs</li><li>Public outrage forced Britain&#39;s <strong>1968</strong> Medicines Act → legally required years of strict clinical trials before any drug reaches pharmacies</li></ul></td>
+      </tr>
 
-  <section class="ms-card page-break">
-    <div class="ms-card-head">
-      <span>Page 12 Consolidation Workout &mdash; Exact Chronology &amp; Factor Answer Key</span>
-      <span>Workbook p. 12</span>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1980–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why are antibiotic resistance and alternative treatments modern health debates?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Over-prescribing for viral colds, farm animal use, and unfinished pill courses let tough bacteria survive → spawned MRSA superbugs</li><li>Hospital superbugs forced strict NHS hand-washing and careful prescribing → echoing Fleming&#39;s <strong>1945</strong> Nobel speech warning</li><li>Worried by drug side-effects, millions tried acupuncture, herbalism, and homeopathy → NHS clinics use proven pain relief alongside antibiotics</li></ul></td>
+      </tr></tbody>
+      </table>
     </div>
-    <div class="ms-subhead">Task 1: Exact Chronological Order (1 Earliest &rarr; 8 Latest)</div>
-    <table class="ms-table">
-      <thead><tr><th style="text-align:center;">Order</th><th style="text-align:center;">Ref</th><th>Date / Year</th><th>Key Medical / Public Health Milestone</th></tr></thead>
-      <tbody>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source B to a historian studying the development of penicillin between 1928 and 1945? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 6&ndash;7</span>
+          <span class="spec-pill">KT 4.2 &bull; Part 4 Enquiry</span>
+        </div>
+        <div class="q-title">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">What medical advances did WWI spark in X-rays, blood, and shell shock?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mobile X-ray lorries helped WWI surgeons spot deep shrapnel → the Thomas Splint cut broken thigh deaths from <strong>80%</strong> to <strong>20%</strong></li><li>Using Landsteiner&#39;s blood groups and sodium citrate → Oswald Robertson built the first chilled blood bank in <strong>1917</strong></li><li>Reluctant generals began treating traumatised <strong>shell shock</strong> soldiers at hospitals like Craiglockhart → moved slowly beyond accusing cowardice</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1917–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gillies and McIndoe pioneer plastic surgery in WWI and WWII?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Sidcup in <strong>1917</strong>, <strong>Harold Gillies</strong> rebuilt faces using living tubed pedicle skin grafts → performed over <strong>11,000</strong> WWI operations</li><li>At East Grinstead, <strong>Archibald McIndoe</strong> treated burned RAF pilots with gentle saline baths → replaced painful tannic acid dressings</li><li>McIndoe rebuilt eyelids and hands, let pilots wear uniforms in town → backed their Guinea Pig Club to restore confidence</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1953–2003</div></td>
+        <td style="width: 32%; font-weight: 700;">How did DNA and modern genetics change understanding and prevention of disease?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1953</strong> Crick and Watson uncovered DNA&#39;s double-helix structure → relied crucially on Rosalind Franklin&#39;s X-ray Photograph 51</li><li>Fast computers mapped all three billion DNA letters in the <strong>1990–2003</strong> Human Genome Project → unlocked causes of inherited disease</li><li>Doctors screen embryos for cystic fibrosis and test high-risk BRCA cancer genes → design targeted therapies for exact DNA</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have CT/MRI scanners and radiation therapy transformed diagnosis and care?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Godfrey Hounsfield&#39;s <strong>1971</strong> CT scanner built 3D X-ray slices → MRI used magnets without radiation alongside ultrasound and flexible endoscopes</li><li>Crisp internal scans ended blind exploratory cuts → doctors no longer opened bodies just to see inside</li><li>Building on Marie Curie&#39;s radium work, computer-guided linear accelerators target tumours cleanly → paired with chemotherapy and immunotherapy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1967–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have transplants and keyhole operations transformed modern surgery?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Christiaan Barnard did the first human heart transplant in <strong>1967</strong> → 1980s drug cyclosporine stopped organ rejection to save thousands</li><li>Fibre-optic cameras let surgeons thread slender keyhole tools through tiny cuts → slashed blood loss, infection risk, and pain</li><li>Laser eye surgery and tremor-free robotic arms cut scarring sharply → patients leave hospital in days instead of weeks</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 7 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source C to a historian studying how the Second World War advanced British surgery? Explain your answer using Source C and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 8&ndash;9</span>
+          <span class="spec-pill">KT 4.3 &bull; Part 4 Enquiry</span>
+        </div>
+        <div class="q-title">Welfare State Origins: Booth &amp; Rowntree, Liberal Social Reforms (1906–11) &amp; Beveridge Report (1942)</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1889–1902</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Charles Booth found <strong>30%</strong> poverty in London → <strong>Seebohm Rowntree</strong>&#39;s <strong>1901</strong> York survey blamed low pay and illness, not laziness</li><li>In the <strong>1899–1902</strong> Boer War, army doctors rejected <strong>40%</strong> of British recruits → rickets, bad teeth, and poor diet alarmed MPs</li><li>Fearing Britain could not defend its empire against Germany → politicians accepted the state had to fight hunger and illness</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1906–1909</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1906–1909 Liberal Reforms help poor children and older Britons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1906</strong> Free School Meals Act served 14 million meals by <strong>1914</strong> → <strong>1907</strong> checks spotted childhood illness early</li><li>The <strong>1908</strong> <strong>Old Age Pensions Act</strong> paid five shillings weekly to poor over-70s → rescued elderly Britons from hated workhouses</li><li>Lloyd George&#39;s <strong>1909</strong> People&#39;s Budget raised land taxes to pay pensions → broke laissez-faire even though over-70 was high</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1911</div></td>
+        <td style="width: 32%; font-weight: 700;">What did 1911 National Insurance achieve, and who did it still exclude?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1911</strong> National Insurance Act took 4d from workers, 3d from employers, 2d state → paid sick pay and GP visits</li><li>Insurance covered only wage-earners under <strong>£160</strong> → left wives, children, and elderly relatives paying doctors&#39; fees or going untreated</li><li>Benefits excluded operations, spectacles, and dentists → millions suffered untreated illness during the 1930s Great Depression</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Second World War transform British attitudes towards state welfare?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1939</strong>, 1.<strong>5 million</strong> evacuated city children arrived barefoot with lice and rickets → shocked rural hosts saw slum poverty firsthand</li><li>Food rationing with free cod-liver oil and orange juice → made working-class children taller and healthier</li><li>The government&#39;s <strong>Emergency Medical Service</strong> ran hospitals free for Blitz victims → united classes demanded a fairer post-war Britain</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dec 1942</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1942 Beveridge Report propose, and why did voters welcome it?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sir William Beveridge&#39;s <strong>1942</strong> Report sold <strong>600,000</strong> copies → urged slaying Five Giants: Want, Disease, Ignorance, Squalor, and Idleness</li><li>Beveridge proposed cradle-to-grave insurance → funded pensions, allowances, homes, jobs, and a free National Health Service</li><li>Vowing to build Beveridge&#39;s vision immediately → Clement Attlee&#39;s Labour Party won a huge <strong>1945</strong> general election landslide</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source B to a historian studying why the Liberal government introduced social reforms between 1906 and 1911? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 10&ndash;11</span>
+          <span class="spec-pill">KT 4.4 &bull; Part 4 Enquiry</span>
+        </div>
+        <div class="q-title">Creation of the NHS (1948), Modern Public Health Debates &amp; Weighing AQA’s 7 Factors</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1948</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the BMA oppose Bevan’s NHS plans before July 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Health Minister Aneurin Bevan drafted the <strong>1946</strong> NHS Act to nationalise <strong>2,600</strong> hospitals → <strong>90%</strong> of BMA doctors voted against it</li><li>Doctors feared losing private fees and becoming state employees → Bevan allowed private hospital beds, merit awards, and GP fees</li><li>Resistance crumbled after Bevan stuffed mouths with gold → launched the NHS on <strong>5 July 1948</strong> in Manchester</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the creation of the NHS immediately transform everyday British health?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Women and children visited doctors freely for the first time → year one saw <strong>5 million</strong> spectacles and <strong>187 million</strong> prescriptions</li><li>Windrush nurses strengthened NHS wards → free maternity care and vaccines pushed life expectancy past eighty</li><li>Soaring demand forced dental and spectacle charges in <strong>1951</strong> and prescriptions in <strong>1952</strong> → Bevan resigned in protest</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1970–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do rising healthcare costs and an ageing population strain the modern NHS?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Vaccines and antibiotics created an <strong>ageing population</strong> → millions living past eighty need costly dementia, arthritis, and heart care</li><li>Simple <strong>1948</strong> GP bags → gave way to costly CT/MRI scanners, robotic theatres, and targeted cancer drugs</li><li>Annual UK health spending soared from <strong>£437 million</strong> in <strong>1948</strong> to <strong>£180 billion</strong> → sparked debates over taxes and waiting lists</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have modern public health campaigns fought smoking, obesity, and epidemics?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Doll proved smoking caused lung cancer in <strong>1950</strong> → warnings, <strong>2007</strong> bans, and plain packs cut smoking below <strong>15%</strong></li><li>To cut rising obesity rates → governments launched Change4Life, food labels, and the <strong>2018</strong> Soft Drinks <strong>Sugar Tax</strong></li><li>Britain tackled HIV/AIDS with <strong>1987</strong> household leaflets → fought <strong>2020</strong> COVID-19 using lockdowns, Test and Trace, and rapid NHS vaccines</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1000–Present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have AQA’s seven factors interacted to transform British health since c1000?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Religion preserved books yet locked Galen in → individuals like Vesalius, Jenner, and Lister spread discoveries via print and journals</li><li>Chance sparks like Paré&#39;s oil and Fleming&#39;s mould met war&#39;s urgency → WWI blood banks and WWII mass penicillin</li><li>Science unlocked Germ Theory and DNA → government laws like <strong>1875</strong> and <strong>1948</strong> NHS delivered healthcare to all</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 11 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source C to a historian studying modern public health challenges in Britain since 1948? Explain your answer using Source C and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved &quot;More Doctors Smoke Camels Than Any Other Cigarette.&quot; Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Page 12 &bull; Consolidation Workout</span>
+      <span class="spec-pill">Exact Chronology &amp; AQA 7-Factor Key</span>
+    </div>
+    <div class="q-title">Page 12 Consolidation Workout &mdash; Exact Chronology &amp; Factor Answer Key</div>
+    <div class="sub-q-block">
+      <div class="sub-q-header"><span>Task 1: Exact Chronological Order (1 Earliest &rarr; 8 Latest)</span><span class="tariff-chip">8 Marks</span></div>
+      <table class="level-table" style="margin-bottom: 10px;">
+        <thead><tr><th style="text-align:center;">Order</th><th style="text-align:center;">Ref</th><th>Date / Year</th><th>Key Medical / Public Health Milestone</th></tr></thead>
+        <tbody>
       <tr>
         <td style="width: 12mm; text-align: center; font-weight: 900;">1</td>
         <td style="width: 12mm; text-align: center; font-weight: 800;">D</td>
@@ -274,37 +491,95 @@
         <td style="width: 24mm; font-weight: 800; color: #0f284e;">1971</td>
         <td>Sir Godfrey Hounsfield builds the world’s first clinical CT brain scanner</td>
       </tr></tbody>
-    </table>
-    <div class="ms-subhead" style="margin-top: 6px;">Task 2: AQA 7-Factor Causal Prompts (1–2 Marks per Developed Factor Point)</div>
-    <table class="ms-table">
-      <tbody>
-        <tr><td style="width:36mm; font-weight:800; color:#0f284e;">1. War</td><td>How did WWI and WWII accelerate blood banks, plastic surgery, penicillin, and support for the NHS? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">2. Chance &amp; Teamwork</td><td>Why was Alexander Fleming’s 1928 luck useless without Florey, Chain, Heatley, and US factories? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">3. Science &amp; Technology</td><td>How did DNA (1953), CT/MRI scanners (1971), and keyhole robotics transform diagnosis and care? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">4. Government</td><td>Trace state growth from 1906 School Meals and the 1948 NHS to the 2007 smoking ban and 2018 sugar tax. <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section class="ms-card">
-    <div class="ms-card-head">
-      <span>Pages 13&ndash;14 Dedicated Essay Spread &mdash; Q4 Factor Evaluation Essay [16m + 4 SPaG]</span>
-      <span>Workbook pp. 13&ndash;14</span>
+      </table>
     </div>
-    <div class="ms-q-stem"><strong>Question:</strong> Q4. Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors. [16 marks + 4 SPaG]</div>
-    <div class="ms-wagoll">
-      <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (16/16 + 4/4 SPaG)</div>
-      <p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>
+    <div class="sub-q-block">
+      <div class="sub-q-header"><span>Task 2: AQA 7-Factor Causal Prompts</span><span class="tariff-chip">1–2m per Factor</span></div>
+      <table class="level-table">
+        <tbody>
+          <tr><td style="width:36mm; font-weight:800; color:#0f284e;">1. War</td><td>How did WWI and WWII accelerate blood banks, plastic surgery, penicillin, and support for the NHS? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">2. Chance &amp; Teamwork</td><td>Why was Alexander Fleming’s 1928 luck useless without Florey, Chain, Heatley, and US factories? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">3. Science &amp; Technology</td><td>How did DNA (1953), CT/MRI scanners (1971), and keyhole robotics transform diagnosis and care? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">4. Government</td><td>Trace state growth from 1906 School Meals and the 1948 NHS to the 2007 smoking ban and 2018 sugar tax. <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1900–Present.)</em></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section class="ms-card">
-    <div class="ms-card-head">
-      <span>Page 15 Closed-Book Check &mdash; Q3 Cross-Era Comparison [8 Marks]</span>
-      <span>Workbook p. 15</span>
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Pages 13&ndash;14 &bull; Dedicated Factor Essay Spread</span>
+      <span class="spec-pill">16 Marks + 4 SPaG = 20 Marks</span>
     </div>
-    <div class="ms-q-stem"><strong>Question:</strong> Q3. Explain two ways in which the 1911 National Insurance Act and the 1948 National Health Service were different. [8 marks]</div>
-    <div class="ms-wagoll">
-      <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks)</div>
-      <p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act ("ninepence for fourpence": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local "panel" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>
+    <div class="q-title">Pages 13&ndash;14 &bull; Q4 Factor Evaluation Essay</div>
+    <div class="stem-line">Q4. Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors. [16 marks + 4 SPaG]</div>
+    <div class="model-box">
+      <div class="wagoll-label">Level 4 Top-Band WAGOLL (16/16 + 4/4 SPaG):</div>
+      
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Introduction — Line of Argument</div>
+        <p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Stated Factor</div>
+        <p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Competing Factor</div>
+        <p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>
+      </div>
     </div>
   </section>
+
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Page 15 &bull; Closed-Book Check</span>
+      <span class="spec-pill">8 Marks &bull; Q3 Cross-Era Comparison</span>
+    </div>
+    <div class="q-title">Page 15 Closed-Book Check &mdash; Q3 Cross-Era Comparison</div>
+    <div class="stem-line">Q3. Explain two ways in which the 1911 National Insurance Act and the 1948 National Health Service were different. [8 marks]</div>
+    <div class="model-box">
+      <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks):</div>
+      
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (&quot;ninepence for fourpence&quot;: 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local &quot;panel&quot; GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>
+      </div>
+    </div>
+  </section>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Alexander the Great, 356–323 BC — Key Topic 2: Asia Minor, Issus, Tyre and Egypt
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Alexander the Great, 356–323 BC — Key Topic 2: Asia Minor, Issus, Tyre and Egypt
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Alexander Mosaic (House of the Faun, Pompeii) (c. 100 BC (after 4th-c. BC Greek painting))</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Does the Pompeii Mosaic portray Darius III as a coward fleeing Issus, or as a tragic ruler trying to save his shattered army?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Alexander Mosaic (House of the Faun, Pompeii) (c. 100 BC (after 4th-c. BC Greek painting))) — Class Discussion:</strong> <em>Does the Pompeii Mosaic portray Darius III as a coward fleeing Issus, or as a tragic ruler trying to save his shattered army?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Battle of the Granicus and the Gordian Knot, 334–333 BC</td>
+          <td>Greek general Memnon urged burning crops to starve Alexander → satrap Arsites refused to burn one house</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Siege of Tyre, Issus Artefacts and Foundation Cities, 333–331 BC</td>
+          <td>Narrow land between sea and mountains cancelled Persian numbers → Alexander&#39;s cavalry charge forced Darius III to flee</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Battle of Gaugamela, Persian Gates and Burning of Persepolis, 331–330 BC</td>
+          <td>Darius III flattened <strong>Gaugamela</strong>&#39;s plain for two hundred <strong>scythed chariots</strong> → tried to trap Alexander&#39;s smaller force</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 10–11</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Persian satraps reject Memnon’s plan at the River Granicus?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Greek general Memnon urged burning crops to starve Alexander → satrap Arsites refused to burn one house</li><li>Persians lined horsemen along the steep muddy Granicus bank → left twenty thousand Greek mercenaries idle behind</li><li>Parmenio advised waiting until dawn → Alexander mocked the Granicus as a small stream and attacked immediately</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander’s river tactics overcome the steep Granicus bank?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Amyntas charged across first to draw elite Persian horsemen → cleared space for Alexander&#39;s main strike</li><li>Alexander led Companions diagonally with the current → climbed the steep bank in a solid front</li><li>Thrusting stout xyston lances at Persian faces alongside light infantry → Macedonians broke the uphill javelin storm</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleitus the Black save Alexander’s life in the Granicus melee?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Easy to spot by his twin white helmet plumes → Alexander fought hand-to-hand against Persian royal leaders</li><li>Taking a spare lance from Demaratus → Alexander killed Mithridates and speared Rhoesaces after his helmet cracked</li><li>As <strong>Spithridates</strong> raised his sword behind Alexander → <strong>Cleitus the Black</strong> hacked the satrap&#39;s arm off</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 334 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander punish captured Greek mercenaries yet honour Athens?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander surrounded twenty thousand Greek mercenaries on the ridge → killed most and enslaved two thousand survivors</li><li>Alexander ordered bronze statues by Lysippos for twenty-five dead Companions → visited wounded and cut family taxes</li><li>Sending three hundred Persian <strong>panoplies</strong> to Athens → reminded Greeks he fought Persia while mocking absent Spartans</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 333 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did solving the Gordian Knot at Gordium boost Alexander’s campaign?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Granicus opened western Asia Minor → Sardis surrendered its gold and Ionian cities received democracies</li><li>Prophecy at <strong>Gordium</strong> promised Asia&#39;s throne to whoever undid the knot → failing risked hurting army morale</li><li>Popular stories say Alexander sliced the knot, Aristobulus says he pulled a pin → thunder confirmed Zeus&#39; blessing</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the Greek mercenary general who advised the Persian satraps to burn their crops before the Battle of the Granicus. [1]<br>(b) Name the Macedonian officer who saved Alexander’s life during the Battle of the Granicus. [1]<br>(c) State three actions Alexander took immediately after winning the Battle of the Granicus. [3]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the Greek mercenary general who advised the Persian satraps to burn their crops before the Battle of the Granicus. [1]<br>(b) Name the Macedonian officer who saved Alexander’s life during the Battle of the Granicus. [1]<br>(c) State three actions Alexander took immediately after winning the Battle of the Granicus. [3]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Distinguish how Alexander treated enemy Greek mercenaries, his own dead/wounded, and Athens. Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> Memnon of Rhodes. [1]</p><p><strong>(b)</strong> Cleitus the Black. [1]</p><p><strong>(c)</strong> He massacred most Greek mercenaries and enslaved 2,000 survivors [1]; commissioned Lysippos statues for the 25 fallen Companions with family tax relief [1]; and dedicated 300 Persian panoplies in Athens [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Memnon of Rhodes. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Cleitus the Black. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> He massacred most Greek mercenaries and enslaved 2,000 survivors [1]; commissioned Lysippos statues for the 25 fallen Companions with family tax relief [1]; and dedicated 300 Persian panoplies in Athens [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why the Battle of the Granicus (334 BC) was so significant for Alexander’s conquest of the Persian Empire. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why the Battle of the Granicus (334 BC) was so significant for Alexander’s conquest of the Persian Empire. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Explain BOTH military/strategic impact in Asia Minor AND political/propaganda consequences. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles). Keep Granicus River (334 BC) commanders and river-crossing terrain strictly separate from Issus and Gaugamela.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, the Battle of the Granicus was strategically decisive because it shattered Persia’s western field army and solved Alexander’s urgent money crisis. By rejecting Parmenio’s delay, using Amyntas’ vanguard feint, and driving his Companion cavalry diagonally across the river with light infantry, Alexander routed the satraps—driving Arsites to suicide—so Sardis’ rich citadel treasury and Ionian Greek cities surrendered swiftly.</p><p>Second, the victory transformed Alexander’s political standing across Greece and Asia Minor. Surrounding and massacring most of Darius’ 20,000 Greek mercenaries—and chaining 2,000 survivors for Macedonian slave labour—terrified Greeks out of serving Persia, while dedicating 300 captured Persian panoplies at Athens pointedly snubbed Sparta and advertised Alexander’s League of Corinth leadership.</p><p>Third, the aftermath cemented deep personal loyalty inside his Macedonian army. Commissioning Lysippos to cast bronze statues for the twenty-five fallen Companions, visiting every wounded soldier personally, and freeing bereaved families from royal taxes bound the army tightly to Alexander’s Asian campaign.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, the Battle of the Granicus was strategically decisive because it shattered Persia’s western field army and solved Alexander’s urgent money crisis. By rejecting Parmenio’s delay, using Amyntas’ vanguard feint, and driving his Companion cavalry diagonally across the river with light infantry, Alexander routed the satraps—driving Arsites to suicide—so Sardis’ rich citadel treasury and Ionian Greek cities surrendered swiftly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, the victory transformed Alexander’s political standing across Greece and Asia Minor. Surrounding and massacring most of Darius’ 20,000 Greek mercenaries—and chaining 2,000 survivors for Macedonian slave labour—terrified Greeks out of serving Persia, while dedicating 300 captured Persian panoplies at Athens pointedly snubbed Sparta and advertised Alexander’s League of Corinth leadership.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, the aftermath cemented deep personal loyalty inside his Macedonian army. Commissioning Lysippos to cast bronze statues for the twenty-five fallen Companions, visiting every wounded soldier personally, and freeing bereaved families from royal taxes bound the army tightly to Alexander’s Asian campaign.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 12–13</span>
@@ -112,37 +249,97 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 333 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How do the Pompeii Mosaic and Sidon Sarcophagus depict Alexander at Issus?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Narrow land between sea and mountains cancelled Persian numbers → Alexander&#39;s cavalry charge forced Darius III to flee</li><li>Pompeii&#39;s House of the Faun Mosaic → shows bare-headed Alexander lunging his xyston toward shocked Darius</li><li>The Alexander Sarcophagus was carved for Sidon&#39;s king <strong>Abdalonymus</strong> → shows Alexander wearing Heracles&#39; lion-skin helmet</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan–Jul 332 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander use siege warfare to overcome Tyre’s island defences?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Island Tyre barred Alexander from Heracles&#39; temple → he attacked to deny Persian fleets any friendly harbour</li><li>Macedonians built a stone mole across the sea → Tyrians burned two giant towers with a fire-ship</li><li>Alexander widened the mole and used defecting Phoenician fleets → ship-mounted battering rams finally cracked Tyre&#39;s walls</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">July 332 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander and his army act during the final capture of Tyre?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Commander Admetus died scaling the breach first → Alexander and his hypaspists poured inside as ships forced harbours</li><li>Furious over seven harsh months and executed prisoners → troops killed eight thousand and enslaved thirty thousand people</li><li>Inside Heracles&#39; temple, Alexander spared King Azemilcus and Carthaginian envoys → dedicated Tyre&#39;s sacred ship to the god</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">332–331 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Egyptians welcome Alexander, and what happened at Siwah Oasis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Egyptians hated Persian rule → hailed Alexander as Pharaoh after he honoured priests and the sacred Apis bull</li><li>Longing to match Perseus and Heracles → Alexander crossed the Libyan desert guided by rain, crows, or serpents</li><li>Siwah&#39;s chief priest greeted Alexander as Zeus Ammon&#39;s son → deepened his belief in his divine birth</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">331 BC onwards</div></td>
+        <td style="width: 32%; font-weight: 700;">What strategic and cultural roles did Alexander’s foundation cities play?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Soldiers marked <strong>Alexandria</strong>&#39;s streets with barley meal → Aristander declared the new city would feed and enrich nations</li><li><strong>Alexandria</strong> led around twenty real foundation cities → though later writers exaggerated the count to seventy</li><li>Coastal <strong>Alexandria</strong> replaced ruined Tyre in trade → eastern posts like Alexandria Eschate guarded dangerous mountain passes</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q17 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q17 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 2.24 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about the behaviour of Alexander and his army during the final capture of Tyre? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 2.24 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about the behaviour of Alexander and his army during the final capture of Tyre? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Contrast the army’s retaliatory brutality with Alexander’s calculated religious clemency. Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A reveals that Alexander’s army unleashed merciless retaliatory terror after seven gruelling months: worn down by siege losses and enraged that Tyrians slaughtered captives <mark class="ocr-quote-green">"in plain view of the camp"</mark>, Macedonians killed <mark class="ocr-quote-green">"Around 8,000 Tyrians"</mark> while Alexander deliberately sold <mark class="ocr-quote-green">"roughly 30,000"</mark> into slavery to deter coastal resistance. Yet sparing King Azemilcus and pilgrims inside the <mark class="ocr-quote-green">"temple of Heracles"</mark> with a <mark class="ocr-quote-green">"complete pardon"</mark> proves Alexander maintained strict religious self-control even amid carnage, honouring his divine ancestor.</p>
+            <p class="wagoll-single-p">Passage A reveals that Alexander’s army unleashed merciless retaliatory terror after seven gruelling months: worn down by siege losses and enraged that Tyrians slaughtered captives <mark class="ocr-quote-green">&quot;in plain view of the camp&quot;</mark>, Macedonians killed <mark class="ocr-quote-green">&quot;Around 8,000 Tyrians&quot;</mark> while Alexander deliberately sold <mark class="ocr-quote-green">&quot;roughly 30,000&quot;</mark> into slavery to deter coastal resistance. Yet sparing King Azemilcus and pilgrims inside the <mark class="ocr-quote-green">&quot;temple of Heracles&quot;</mark> with a <mark class="ocr-quote-green">&quot;complete pardon&quot;</mark> proves Alexander maintained strict religious self-control even amid carnage, honouring his divine ancestor.</p>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Source C: The Alexander Sarcophagus from Sidon (Prescribed Set Artefact)</div>
+            <div class="stem-line">Using details from Source C, evaluate how accurate you think this carving is as a portrayal of Alexander in battle. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Source C: The Alexander Sarcophagus from Sidon (Prescribed Set Artefact)</div>
-          <div class="stem-line">Using details from Source C, evaluate how accurate you think this carving is as a portrayal of Alexander in battle. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Explain BOTH its contemporary 4th-century BC accuracy on cavalry equipment AND its idealised Heracles propaganda for King Abdalonymus. Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;). Distinguish Issus (333 BC) narrow coastal pass tactics cleanly from Granicus (334 BC) and Gaugamela (331 BC).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Carved in the late 4th century BC within living memory of Issus (333 BC), Source C accurately reflects Alexander’s frontline cavalry leadership and equipment, showing Macedonians in authentic <mark class="ocr-quote-green">"Boeotian helmets"</mark> charging Persian horsemen—corroborated by the Pompeii Mosaic and Arrian’s battle accounts.</p><p>However, commissioned for Sidon’s client king Abdalonymus (not Alexander’s own tomb), the marble relief idealises reality: crowning Alexander in <mark class="ocr-quote-green">"Heracles’ lion-skin helmet"</mark> presents him as a demi-god so Abdalonymus could advertise Macedonian patronage. Overall, Source C is reliable on military equipment and frontline energy, but mythologised as royal tribute.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Carved in the late 4th century BC within living memory of Issus (333 BC), Source C accurately reflects Alexander’s frontline cavalry leadership and equipment, showing Macedonians in authentic <mark class="ocr-quote-green">&quot;Boeotian helmets&quot;</mark> charging Persian horsemen—corroborated by the Pompeii Mosaic and Arrian’s battle accounts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, commissioned for Sidon’s client king Abdalonymus (not Alexander’s own tomb), the marble relief idealises reality: crowning Alexander in <mark class="ocr-quote-green">&quot;Heracles’ lion-skin helmet&quot;</mark> presents him as a demi-god so Abdalonymus could advertise Macedonian patronage. Overall, Source C is reliable on military equipment and frontline energy, but mythologised as royal tribute.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 2 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -168,7 +365,7 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">333–332 BC<br><span style="color:#0369a1;">Issus &amp; Seven-Month Tyre Siege</span> (KT 2.2)</td>
-        <td>After routing Darius III at Issus (celebrated on the Pompeii Mosaic and Abdalonymus’ Sidon Sarcophagus), island Tyre barred Alexander from Melqart-Heracles’ shrine.</td>
+        <td>Routing Darius III at Issus (Pompeii Mosaic; Abdalonymus’ Sidon Sarcophagus), Alexander saw island Tyre bar him from Melqart-Heracles’ shrine.</td>
         <td>Stripping Persia of its last Mediterranean naval base secured Greece’s rear before marching into Egypt.</td>
       </tr>
 
@@ -195,7 +392,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 14–15</span>
@@ -205,37 +402,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 331 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander reject Parmenio’s night attack before Gaugamela?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Darius III flattened <strong>Gaugamela</strong>&#39;s plain for two hundred <strong>scythed chariots</strong> → tried to trap Alexander&#39;s smaller force</li><li>Refusing Parmenio&#39;s night raid, Alexander slept soundly → Darius kept his nervous army standing awake all night</li><li>Expecting enemy horsemen to circle round → Alexander placed a second reserve line to form a defensive box</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 Oct 331 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander win Gaugamela, and how does Babylonian clay differ?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Agrianes shot chariot drivers while phalanx ranks opened lanes → rendered Darius&#39; <strong>scythed chariots</strong> harmless</li><li>Riding rightward stretched Bessus&#39; cavalry thin → Alexander drove his Companion wedge straight into the gap</li><li>Greek writers say Darius fled first → contemporary Babylonian clay tablets report that Darius&#39; own troops deserted him</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan 330 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander defeat Ariobarzanes at the snow-bound Persian Gates?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Satrap <strong>Ariobarzanes</strong> walled the snowy <strong>Persian Gates</strong> and rolled boulders → forced Alexander into a rare retreat</li><li>Leaving Craterus burning decoy campfires below → Alexander followed prisoners overnight along a snowy trail behind the wall</li><li>Crushing <strong>Ariobarzanes</strong> from front and rear at dawn → Alexander raced ahead to seize <strong>Persepolis</strong>&#39; huge silver treasury</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 330 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Parmenio warn Alexander against burning Xerxes’ Persepolis palace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mules and camels hauled vast gold from Xerxes&#39; palace → while Macedonian troops plundered noble homes in <strong>Persepolis</strong></li><li>After resting four months, Alexander proposed burning Xerxes&#39; palace → claimed it punished Persia for Athens in <strong>480 BC</strong></li><li>Parmenio warned burning <strong>Persepolis</strong> destroyed Alexander&#39;s own property → would make Asians see him as a passing raider</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 330 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How do Arrian and Plutarch differ on why Persepolis burned in 330 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Arrian says Alexander burned <strong>Persepolis</strong> deliberately to satisfy Greek allies → though Arrian still calls it bad policy</li><li>Plutarch blames a drunken feast where Athenian woman <strong>Thais</strong> → urged garlanded Alexander to torch Xerxes&#39; palace</li><li>Writers say Alexander soon regretted the blaze → ordered the fire put out before riding north after Darius</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage C: Plutarch, Life of Alexander 38 (Prescribed Set Source)</div>
+            <div class="stem-line">Using details from Passage C, evaluate how accurate you think Plutarch’s account of the burning of Persepolis is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage C: Plutarch, Life of Alexander 38 (Prescribed Set Source)</div>
-          <div class="stem-line">Using details from Passage C, evaluate how accurate you think Plutarch’s account of the burning of Persepolis is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Compare Plutarch’s Vulgate/Cleitarchus banquet story with Arrian 3.18 AND archaeological ash layers at Persepolis! Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;). Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage C plausibly preserves real banquet theatre and pan-Hellenic hatred of <mark class="ocr-quote-green">"Xerxes who burned Athens"</mark>, while explaining why Ptolemy’s sober account in Arrian 3.18 omitted his own mistress <mark class="ocr-quote-green">"the Athenian courtesan Thais"</mark>.</p><p>However, drawing on sensationalist Vulgate writers, Plutarch’s claim that Alexander <mark class="ocr-quote-green">"quickly repented and ordered the fire put out"</mark> is undermined by Arrian 3.18’s premeditated debate with Parmenio and thick archaeological ash showing Persepolis burned thoroughly after treasury removal. Overall, Passage C captures genuine Macedonian drinking culture, but exaggerates impulsive regret over calculated policy.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Passage C plausibly preserves real banquet theatre and pan-Hellenic hatred of <mark class="ocr-quote-green">&quot;Xerxes who burned Athens&quot;</mark>, while explaining why Ptolemy’s sober account in Arrian 3.18 omitted his own mistress <mark class="ocr-quote-green">&quot;the Athenian courtesan Thais&quot;</mark>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, drawing on sensationalist Vulgate writers, Plutarch’s claim that Alexander <mark class="ocr-quote-green">&quot;quickly repented and ordered the fire put out&quot;</mark> is undermined by Arrian 3.18’s premeditated debate with Parmenio and thick archaeological ash showing Persepolis burned thoroughly after treasury removal. Overall, Passage C captures genuine Macedonian drinking culture, but exaggerates impulsive regret over calculated policy.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain how Alexander’s tactical decisions won both the Battle of Gaugamela (331 BC) and the Battle of the Persian Gates (330 BC). [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain how Alexander’s tactical decisions won both the Battle of Gaugamela (331 BC) and the Battle of the Persian Gates (330 BC). [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Dedicate Paragraph 1 to Gaugamela (open plain encirclement + chariots + wedge) and Paragraph 2 to the Persian Gates (mountain gorge). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles). Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, psychological and defensive planning gave Alexander an edge before Gaugamela (1 October 331 BC) even began. Rejecting Parmenio’s risky night raid kept Macedonians rested while Darius III’s unfortified army stood awake in armour all night, and deploying a second reserve infantry line ready to wheel backward prevented Persian encirclement.</p><p>Second, disciplined battlefield geometry broke Darius’ huge numbers at Gaugamela. Agrianes javelin-men and parted phalanx lanes neutralised two hundred scythed chariots, while marching obliquely rightward stretched Bessus’ cavalry until a gap opened in Persia’s left-centre—allowing Alexander’s Companion wedge to strike Darius before turning back to rescue Parmenio’s hard-pressed left wing.</p><p>Third, rapid tactical adaptation overcame harsh mountain terrain at the Persian Gates (January 330 BC). When satrap Ariobarzanes’ stone wall and rolling boulders repulsed frontal assault, Alexander left Craterus burning decoy campfires below, marched overnight through snow along a prisoner-guided trail, and crushed the pass from front and rear at dawn to seize Persepolis’ treasury.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, psychological and defensive planning gave Alexander an edge before Gaugamela (1 October 331 BC) even began. Rejecting Parmenio’s risky night raid kept Macedonians rested while Darius III’s unfortified army stood awake in armour all night, and deploying a second reserve infantry line ready to wheel backward prevented Persian encirclement.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, disciplined battlefield geometry broke Darius’ huge numbers at Gaugamela. Agrianes javelin-men and parted phalanx lanes neutralised two hundred scythed chariots, while marching obliquely rightward stretched Bessus’ cavalry until a gap opened in Persia’s left-centre—allowing Alexander’s Companion wedge to strike Darius before turning back to rescue Parmenio’s hard-pressed left wing.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, rapid tactical adaptation overcame harsh mountain terrain at the Persian Gates (January 330 BC). When satrap Ariobarzanes’ stone wall and rolling boulders repulsed frontal assault, Alexander left Craterus burning decoy campfires below, marched overnight through snow along a prisoner-guided trail, and crushed the pass from front and rear at dawn to seize Persepolis’ treasury.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -298,7 +569,7 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">333–332 BC: Routing Darius at Issus and Storming Island Tyre via the Stone Mole</td>
-        <td>Building a 1km stone mole with 50m towers and bringing defecting Phoenician-Cypriot ram-ships (Arrian 2.24), furious Macedonians killed 8,000 and enslaved 30,000 while sparing Azemilcus in Heracles’ temple. → Stripping Persia of its last Mediterranean naval base secured Greece’s rear before marching into Egypt.</td>
+        <td>With a 1km stone mole, 50m towers, and Cypriot-Phoenician ram-ships (Arrian 2.24), Macedonians killed 8,000 and enslaved 30,000, sparing Azemilcus inside Heracles’ temple. → Stripping Persia of its last Mediterranean naval base secured Greece’s rear before marching into Egypt.</td>
       </tr>
 
       <tr>
@@ -308,7 +579,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +589,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Play Plutarch 38 directly off against Arrian 3.18 (plus Plutarch 9 / Arrian 7.29 character patterns), using Ptolemy’s link to Thais for top-level AO3! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes. Never confuse Persepolis (xerxes’ burnt palace) with Susa (winter capital) or Babylon; keep Gaugamela tactics separate from Granicus/Issus.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p>Athenian courtesan Thais’ wine-soaked banquet very likely provided the theatrical spark that lit Persepolis’ cedar roofs in 330 BC, yet behind the spectacle lay a calculated political decision to close Alexander’s Greek crusade.</p><p>Plutarch offers strong backing for drunken impulsiveness fitting Alexander’s wider temper. In <mark class="ocr-quote-green">Plutarch 38</mark>, Thais excites guests to burn <mark class="ocr-quote-green">"the house of Xerxes who burned Athens"</mark>, prompting garlanded Alexander to hurl a torch before he <mark class="ocr-quote-green">"quickly repented and ordered the fire put out"</mark>. This echoes the wine-fuelled outbursts in <mark class="ocr-quote-green">Plutarch 9</mark> and <mark class="ocr-quote-green">Arrian 7.29</mark>, which admits errors of <mark class="ocr-quote-green">"haste or anger"</mark>. Crucially, because Thais later became King Ptolemy’s mistress, Ptolemy had a personal motive to omit her from <mark class="ocr-quote-green">Arrian 3.18</mark>—explaining why Plutarch’s Vulgate source Cleitarchus cannot simply be dismissed.</p><p>Nevertheless, reducing Persepolis to a mere drunken accident ignores compelling evidence of premeditation. In <mark class="ocr-quote-green">Arrian 3.18</mark>, Parmenio urges Alexander not to <mark class="ocr-quote-green">"destroy what was now his own property"</mark>, yet Alexander deliberately chooses to <mark class="ocr-quote-green">"punish the Persians for razing Athens"</mark>. Here <mark class="ocr-quote-green">Arrian’s</mark> testimony carries exceptional weight because he openly breaks his usual hero-worship to criticise Alexander (<mark class="ocr-quote-green">"Alexander seems not to have acted sensibly"</mark>), contrasting with <mark class="ocr-quote-green">Plutarch 38’s</mark> excuse of instant repentance.</p><p>Wider political strategy and logistics confirm deliberate calculation. Unlike Babylon, where the contemporary <mark class="ocr-quote-green">Babylonian Astronomical Diary</mark> records Alexander protecting citizens (<mark class="ocr-quote-green">"I shall not enter your houses"</mark>) and restoring Esagila, at Persepolis Alexander methodically evacuated 120,000 talents of treasure before the fire, and <mark class="ocr-quote-green">Arrian 3.19</mark> shows he immediately dismissed League of Corinth Greeks home while Agis III’s Spartan revolt threatened Greece.</p><p>Overall, Plutarch’s banquet story and Arrian’s policy debate complement rather than cancel each other. Wine and Thais’ theatre dramatised the moment, as Ptolemy’s silence hints, yet emptying the treasury and timing the arson before dismissing Greek allies prove Persepolis burned as calculated pan-Hellenic propaganda.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Athenian courtesan Thais’ wine-soaked banquet very likely provided the theatrical spark that lit Persepolis’ cedar roofs in 330 BC, yet behind the spectacle lay a calculated political decision to close Alexander’s Greek crusade.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Plutarch offers strong backing for drunken impulsiveness fitting Alexander’s wider temper. In <mark class="ocr-quote-green">Plutarch 38</mark>, Thais excites guests to burn <mark class="ocr-quote-green">&quot;the house of Xerxes who burned Athens&quot;</mark>, prompting garlanded Alexander to hurl a torch before he <mark class="ocr-quote-green">&quot;quickly repented and ordered the fire put out&quot;</mark>. This echoes the wine-fuelled outbursts in <mark class="ocr-quote-green">Plutarch 9</mark> and <mark class="ocr-quote-green">Arrian 7.29</mark>, which admits errors of <mark class="ocr-quote-green">&quot;haste or anger&quot;</mark>. Crucially, because Thais later became King Ptolemy’s mistress, Ptolemy had a personal motive to omit her from <mark class="ocr-quote-green">Arrian 3.18</mark>—explaining why Plutarch’s Vulgate source Cleitarchus cannot simply be dismissed.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, reducing Persepolis to a mere drunken accident ignores compelling evidence of premeditation. In <mark class="ocr-quote-green">Arrian 3.18</mark>, Parmenio urges Alexander not to <mark class="ocr-quote-green">&quot;destroy what was now his own property&quot;</mark>, yet Alexander deliberately chooses to <mark class="ocr-quote-green">&quot;punish the Persians for razing Athens&quot;</mark>. Here <mark class="ocr-quote-green">Arrian’s</mark> testimony carries exceptional weight because he openly breaks his usual hero-worship to criticise Alexander (<mark class="ocr-quote-green">&quot;Alexander seems not to have acted sensibly&quot;</mark>), contrasting with <mark class="ocr-quote-green">Plutarch 38’s</mark> excuse of instant repentance.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Wider political strategy and logistics confirm deliberate calculation. Unlike Babylon, where the contemporary <mark class="ocr-quote-green">Babylonian Astronomical Diary</mark> records Alexander protecting citizens (<mark class="ocr-quote-green">&quot;I shall not enter your houses&quot;</mark>) and restoring Esagila, at Persepolis Alexander methodically evacuated 120,000 talents of treasure before the fire, and <mark class="ocr-quote-green">Arrian 3.19</mark> shows he immediately dismissed League of Corinth Greeks home while Agis III’s Spartan revolt threatened Greece.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, Plutarch’s banquet story and Arrian’s policy debate complement rather than cancel each other. Wine and Thais’ theatre dramatised the moment, as Ptolemy’s silence hints, yet emptying the treasury and timing the arson before dismissing Greek allies prove Persepolis burned as calculated pan-Hellenic propaganda.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

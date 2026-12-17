@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,142 +70,392 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
+          Key Topic 1: Life and Government in England, 1189–1216
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1&ndash;16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B2 / 1HI0/B2)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
-        Key Topic 1: Life and Government in England, 1189–1216
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1&ndash;16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B2 / 1HI0/B2)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Li Livres dou Sante (BL Sloane MS 2435, c. 13th century): Three Estates</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • Edexcel 1HI0/B2 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>What does the medieval division into those who pray, fight, and work reveal about why peasant labour and baronial knight service kept Angevin England functioning during Richard’s absence?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Li Livres dou Sante (BL Sloane MS 2435, c. 13th century): Three Estates) — Class Discussion:</strong> <em>What does the medieval division into those who pray, fight, and work reveal about why peasant labour and baronial knight service kept Angevin England functioning during Richard’s absence?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Feudal System &amp; Role of the Church, 1189–1216</td>
+          <td>Every acre in England belonged in law to the Crown → monarch kept a fifth and granted blocks to barons</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Kingship, Richard I &amp; King John’s Succession, 1189–1203</td>
+          <td>A medieval king had three strict duties → defend the realm in war, protect the Church, and give justice</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Royal Government, Sheriffs &amp; Crown Finances, 1189–1216</td>
+          <td>Richard first trusted arrogant William Longchamp → Prince John and angry barons drove Longchamp out in <strong>1191</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Countryside, Towns &amp; Jews in Medieval England, 1189–1216</td>
+          <td>Nine out of ten people farmed open hedgeless strips → rotated wheat, barley or oats, and <strong>fallow</strong> rest fields</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2&ndash;3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">The Feudal System & Role of the Church, 1189–1216</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Feudal System &amp; Role of the Church, 1189–1216</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of the English feudal system between 1189 and 1216. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did landholding and homage structure England’s feudal hierarchy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Every acre in England belonged in law to the Crown → monarch kept a fifth and granted blocks to barons</li><li>Around two hundred barons and bishops knelt bareheaded for <strong>homage</strong> → swore to be loyal vassals for life</li><li>Barons split land among local knights and peasants → built a strict <strong>feudal hierarchy</strong> down every shire</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did barons split their royal estates among local sub-tenants?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Monarchs attached strict warrior quotas to barons&#39; estates → often thirty, fifty, or even a hundred armed knights</li><li>One lord could not fight in fifty saddles → barons carved estates into roughly five thousand knight&#39;s fees</li><li>Manors paid for costly armour and warhorses → later kings took cash payments to hire trained mercenaries</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">What did knight service and peasant manor work require each year?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under <strong>knight service</strong>, a mounted soldier owed forty days of unpaid combat → plus castle-guard at Dover or Windsor</li><li>Campaigns lasting beyond forty days forced the Crown to pay daily wages → quickly strained royal coffers</li><li>Unfree villeins owed two or three unpaid days weekly plus harvest boon-work → paid for knights&#39; horses and armour</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did forfeiture give kings powerful control over barons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>If a baron rebelled, refused a summons, or betrayed a castle → the king seized every acre through <strong>forfeiture</strong></li><li>Kings took rebel lands under treason law → handed confiscated estates straight to loyal followers</li><li>Kings took profits from underage heirs and sold noble marriages → abusing these controls bred baronial anger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the medieval Church so influential across English life and government?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Every English person feared Hell and sought salvation → parish priests, prayers, and pilgrimages shaped daily life</li><li>Monasteries and cathedrals owned a fifth of England&#39;s farmland → bishops and abbots owed <strong>knight service</strong> like earls</li><li>Few outside the Church could read Latin → archbishops like Hubert Walter ran England&#39;s treasury and law courts</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the English feudal system between 1189 and 1216. [2 marks] 1(b) Describe one feature of the English feudal system between 1189 and 1216. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the feudal system was the personal ceremony of homage. Roughly two hundred tenants-in-chief knelt bareheaded, placed their clasped hands inside the king’s palms, and swore lifelong loyalty in return for vast estates.</p>
-<p style="margin: 0 0 8px 0;">A second feature was reciprocal service across every rank. Knights owed forty days of unpaid military service or castle guard each year, while unfree villeins owed weekly unpaid labour service on the lord’s land.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of the feudal system was the personal ceremony of homage. Roughly two hundred tenants-in-chief knelt bareheaded, placed their clasped hands inside the king’s palms, and swore lifelong loyalty in return for vast estates.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was reciprocal service across every rank. Knights owed forty days of unpaid military service or castle guard each year, while unfree villeins owed weekly unpaid labour service on the lord’s land.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why the medieval Church exercised great influence over life and government in England between 1189 and 1216. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why the medieval Church exercised great influence over life and government in England between 1189 and 1216. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Ownership of land and feudal wealth &bull; Spiritual authority over Heaven and Hell</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the medieval Church exercised great influence over life and government in England because of its vast landholding and feudal wealth. Monasteries and cathedrals owned roughly one-fifth of all English farmland, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief alongside secular barons. Like lay earls, they knelt to perform homage, owed quotas of armed knights for royal service, and ran local manor courts controlling thousands of peasant villeins. Therefore, owning so much land gave the Church great influence over both everyday rural life and royal power.</p>
-<p style="margin: 0 0 8px 0;">Second, the Church exercised great influence because of its deep spiritual authority over Heaven, Hell, and human salvation. From birth until burial, every English person feared eternal damnation and believed salvation depended upon parish priests, regular prayers, confession, and pilgrimages. Even stubborn monarchs like Richard I and King John risked losing noble obedience if Rome closed churches under an interdict or excommunicated a ruler. Consequently, control over Christian salvation gave the Church immense influence over ordinary lives and royal obedience alike.</p>
-<p style="margin: 0 0 8px 0;">Finally, the Church exercised great influence over royal government because almost everyone who could read and write Latin belonged to the clergy. Monarchs relied on cathedral-educated clerics to draft royal writs, manage Westminster Exchequer records, and serve as royal judges, with Archbishop Hubert Walter serving Richard I as Chief Justiciar and King John as Chancellor. Yet churchmen still answered ultimately to the Pope in Rome rather than Westminster alone. As a result, this monopoly on literacy gave the Church decisive influence inside royal government.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, the medieval Church exercised great influence over life and government in England because of its vast landholding and feudal wealth. Monasteries and cathedrals owned roughly one-fifth of all English farmland, placing senior bishops and abbots among the kingdom’s two hundred wealthiest tenants-in-chief alongside secular barons. Like lay earls, they knelt to perform homage, owed quotas of armed knights for royal service, and ran local manor courts controlling thousands of peasant villeins. Therefore, owning so much land gave the Church great influence over both everyday rural life and royal power.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, the Church exercised great influence because of its deep spiritual authority over Heaven, Hell, and human salvation. From birth until burial, every English person feared eternal damnation and believed salvation depended upon parish priests, regular prayers, confession, and pilgrimages. Even stubborn monarchs like Richard I and King John risked losing noble obedience if Rome closed churches under an interdict or excommunicated a ruler. Consequently, control over Christian salvation gave the Church immense influence over ordinary lives and royal obedience alike.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the Church exercised great influence over royal government because almost everyone who could read and write Latin belonged to the clergy. Monarchs relied on cathedral-educated clerics to draft royal writs, manage Westminster Exchequer records, and serve as royal judges, with Archbishop Hubert Walter serving Richard I as Chief Justiciar and King John as Chancellor. Yet churchmen still answered ultimately to the Pope in Rome rather than Westminster alone. As a result, this monopoly on literacy gave the Church decisive influence inside royal government.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4&ndash;5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Kingship, Richard I & King John’s Succession, 1189–1203</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Kingship, Richard I &amp; King John’s Succession, 1189–1203</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of medieval English kingship between 1189 and 1216. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1189</div></td>
+        <td style="width: 32%; font-weight: 700;">What duties, rights, and rituals defined medieval kingship?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A medieval king had three strict duties → defend the realm in war, protect the Church, and give justice</li><li>In return, kings held clear rights → could levy taxes, summon barons, and command royal courts</li><li>Bishops anointed the king with chrism oil → threefold oath made royal rule seem chosen by God</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1190</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Richard I press his claim and secure the throne in 1189?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Henry II died in <strong>July 1189</strong>, thirty-one-year-old Richard was eldest surviving son → barons backed his claim</li><li>Richard freed Eleanor of <strong>Aquitaine</strong> from house arrest → she travelled England gathering loyalty oaths before his arrival</li><li>Richard kept loyal officials like William Marshal and gave John six counties → crowned smoothly in <strong>September 1189</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1199</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did barons admire Richard’s character despite his ten-year absence?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Richard combined fierce battlefield courage, piety, and cold ruthlessness → embodied the medieval knightly ideal</li><li>He spared loyal William Marshal, yet executed three thousand Muslim prisoners outside Acre → mixed <strong>chivalry</strong> with hard terror</li><li>Richard spent barely six months in England → barons forgave war taxes because he won glory and held France</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1199</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was John’s claim to the throne weaker than his brother Richard’s?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Richard died in <strong>April 1199</strong>, Anjou and French nobles backed twelve-year-old Arthur → son of older brother Geoffrey</li><li>Eighty-year-old Eleanor rallied southern France for John → Richard&#39;s deathbed wish also named John his heir</li><li>Hubert Walter and William Marshal persuaded barons at Northampton → adult John beat young Arthur and was crowned</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1202–1203</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the murder of Prince Arthur and John’s character damage his kingship?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>John mastered law courts and tax rolls → yet was moody, deeply suspicious of earls, and dangerously cruel</li><li>Captured at Mirebeau and held at <strong>Rouen</strong> in <strong>April 1203</strong> → teenage <strong>Prince Arthur</strong> vanished completely from the world</li><li>Chroniclers accused drunken John of stabbing Arthur and dumping him in the Seine → French and Norman lords deserted</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of medieval English kingship between 1189 and 1216. [2 marks] 1(b) Describe one feature of medieval English kingship between 1189 and 1216. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was the sacred coronation ritual at Westminster Abbey. Archbishops anointed the new king with holy chrism oil before crowning him, marking him as God’s chosen ruler above secular earls.</p>
-<p style="margin: 0 0 8px 0;">A second feature was the monarch’s threefold coronation oath of duty. Every king promised to protect the Church, deliver fair justice, and defend the realm from enemies in exchange for royal taxes and baronial loyalty.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was the sacred coronation ritual at Westminster Abbey. Archbishops anointed the new king with holy chrism oil before crowning him, marking him as God’s chosen ruler above secular earls.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was the monarch’s threefold coronation oath of duty. Every king promised to protect the Church, deliver fair justice, and defend the realm from enemies in exchange for royal taxes and baronial loyalty.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The disputed succession of 1199 and Prince Arthur &bull; Contrasting royal characters</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, King John faced far deeper distrust from English and French nobles than Richard I had done because of his disputed 1199 succession and the murder of Prince Arthur. While Richard had succeeded cleanly in 1189 as Henry II’s eldest surviving son, John faced a strong rival claim from his twelve-year-old nephew, Arthur of Brittany, whom Anjou and French nobles backed as rightful heir. After capturing sixteen-year-old Arthur at Mirebeau, John locked him in Falaise and Rouen before Arthur vanished in April 1203, with chroniclers accusing John of stabbing him and dumping his body in the Seine. Therefore, breaking royal kinship convinced English and French nobles to distrust John far more deeply than Richard.</p>
-<p style="margin: 0 0 8px 0;">Second, John faced deeper distrust than Richard I because of their sharply contrasting royal characters. Richard won lasting admiration for battlefield bravery, chivalric mercy toward loyal William Marshal, genuine piety, and glorious victories abroad, meaning barons willingly forgave his six-month stay in England and crushing war taxes. Although John worked tirelessly in law courts and tax rolls, he was wildly moody, petty in personal grudges, and terrifyingly cruel toward anyone he suspected. Consequently, John’s suspicious character bred deeper distrust among barons than Richard’s absent chivalry ever caused.</p>
-<p style="margin: 0 0 8px 0;">Finally, John faced deeper distrust than Richard because he failed to protect Angevin lands and alienated loyal supporters. Richard held every Continental province firm and trusted strong leaders like Eleanor of Aquitaine and William Marshal, whereas John’s 1204 military collapse exposed England and left barons facing royal suspicion alone. As a result, military humiliation and broken trust meant John faced far deeper noble distrust than Richard I had done.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, King John faced far deeper distrust from English and French nobles than Richard I had done because of his disputed 1199 succession and the murder of Prince Arthur. While Richard had succeeded cleanly in 1189 as Henry II’s eldest surviving son, John faced a strong rival claim from his twelve-year-old nephew, Arthur of Brittany, whom Anjou and French nobles backed as rightful heir. After capturing sixteen-year-old Arthur at Mirebeau, John locked him in Falaise and Rouen before Arthur vanished in April 1203, with chroniclers accusing John of stabbing him and dumping his body in the Seine. Therefore, breaking royal kinship convinced English and French nobles to distrust John far more deeply than Richard.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, John faced deeper distrust than Richard I because of their sharply contrasting royal characters. Richard won lasting admiration for battlefield bravery, chivalric mercy toward loyal William Marshal, genuine piety, and glorious victories abroad, meaning barons willingly forgave his six-month stay in England and crushing war taxes. Although John worked tirelessly in law courts and tax rolls, he was wildly moody, petty in personal grudges, and terrifyingly cruel toward anyone he suspected. Consequently, John’s suspicious character bred deeper distrust among barons than Richard’s absent chivalry ever caused.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, John faced deeper distrust than Richard because he failed to protect Angevin lands and alienated loyal supporters. Richard held every Continental province firm and trusted strong leaders like Eleanor of Aquitaine and William Marshal, whereas John’s 1204 military collapse exposed England and left barons facing royal suspicion alone. As a result, military humiliation and broken trust meant John faced far deeper noble distrust than Richard I had done.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6&ndash;7</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Royal Government, Sheriffs & Crown Finances, 1189–1216</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Royal Government, Sheriffs &amp; Crown Finances, 1189–1216</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did Richard’s absence and John’s presence shape royal government and Crown revenues?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of how England was governed while King Richard I was absent, 1189–99. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1199</div></td>
+        <td style="width: 32%; font-weight: 700;">How was England governed while Richard I stayed absent in 1189–99?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Richard first trusted arrogant William Longchamp → Prince John and angry barons drove Longchamp out in <strong>1191</strong></li><li><strong>Hubert Walter</strong> in <strong>1193</strong> and Geoffrey fitz Peter in <strong>1198</strong> → governed England smoothly while Richard fought abroad</li><li>Clerks sealed Latin writs, judges toured shires, and coroners checked deaths → funded Richard&#39;s wars and ransom safely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1199–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did King John’s continued presence in England after 1204 alter rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Once France took Normandy in <strong>1204</strong>, John stayed in Britain → rode thirty miles daily auditing every shire</li><li>Royal clerks copied every king&#39;s letter onto parchment Chancery Rolls → built a strict written record of rule</li><li>Townsfolk liked royal courts, yet great earls felt suffocated → blamed John personally for every unpopular tax</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the royal demesne and sheriffs generate ordinary Crown revenues?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kings drew regular income from the <strong>royal demesne</strong> → villagers paid rents and forest courts fined poachers heavily</li><li>Sheriffs brought silver bags to Westminster&#39;s <strong>Exchequer</strong> twice yearly → balanced county accounts using notched wooden tally sticks</li><li>Richard and John sold <strong>sheriff</strong> offices to foreign captains → sheriffs squeezed villagers hard to make a profit</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did feudal incidents and scutage turn noble obligations into royal income?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heirs paid a <strong>relief</strong> to inherit land, plus wardship and marriage fees → John turned traditional sums into crushing penalties</li><li><strong>Scutage</strong> let barons pay cash per knight&#39;s fee instead of fighting → paid for trained mercenary soldiers</li><li>John demanded eleven brutal scutages in sixteen years → even charged barons when no army sailed abroad</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1207</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the 1207 tax on moveables and income such a decisive breakthrough?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Following the <strong>1188</strong> Saladin Tithe, John won a <strong>1207</strong> tax on moveables → taxed personal goods and yearly pay</li><li>Assessors took one shilling in thirteen on cattle, ploughs, and grain → raised a record sixty thousand pounds</li><li>John spent the fortune on home security rather than invading France → English taxpayers never forgave the deceit</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks] 1(b) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was delegation to strong Chief Justiciars after Longchamp’s fall. From 1193, Archbishop Hubert Walter—followed by Geoffrey fitz Peter in 1198—exercised full royal authority through sealed writs and county courts.</p>
-<p style="margin: 0 0 8px 0;">A second feature was the steady twice-yearly accounting of the Westminster Exchequer. Sheriffs answered before Treasury barons over Pipe Rolls and tally sticks, raising steady revenues and Richard’s ransom without England collapsing.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was delegation to strong Chief Justiciars after Longchamp’s fall. From 1193, Archbishop Hubert Walter—followed by Geoffrey fitz Peter in 1198—exercised full royal authority through sealed writs and county courts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was the steady twice-yearly accounting of the Westminster Exchequer. Sheriffs answered before Treasury barons over Pipe Rolls and tally sticks, raising steady revenues and Richard’s ransom without England collapsing.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why King John succeeded in raising huge royal revenues in England between 1199 and 1214. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why King John succeeded in raising huge royal revenues in England between 1199 and 1214. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Royal demesne, sheriffs and feudal incidents &bull; Taxes on moveables and income in 1207</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, King John succeeded in raising huge royal revenues between 1199 and 1214 by maximising traditional income from the royal demesne, sheriffs, and feudal incidents. He drew steady silver and grain rents from Crown farms, ports, and castles alongside steep forest court fines for poaching deer or timber, while auctioning county sheriffdoms to greedy captains who squeezed shires before answering at Westminster’s Exchequer with tally sticks. He also turned inheritance reliefs from modest sums into crushing penalties, sold wardships and noble marriages for thousands of marks, and demanded eleven brutal scutages even when no army sailed abroad. Therefore, exploiting existing feudal rights allowed John to raise huge royal revenues.</p>
-<p style="margin: 0 0 8px 0;">Second, John succeeded in raising huge royal revenues through an innovative national tax on moveables and income in 1207. Following the 1188 Saladin Tithe model, John persuaded an Oxford council to grant the Thirteenth. Sworn royal assessments valued every layman’s cows, ploughs, stored grain, and annual wages at one shilling in thirteen, bringing in roughly £60,000—dwarfing normal yearly income. Consequently, taxing moveable wealth rather than land alone enabled John to raise huge royal revenues.</p>
-<p style="margin: 0 0 8px 0;">Finally, John succeeded in raising huge royal revenues because of his relentless personal presence in England, especially after losing Normandy in 1204. Riding thirty miles a day across counties and tracking every royal order on new Chancery Rolls, he sat in courts and audited sheriffs and debtors face-to-face, leaving barons zero buffer from royal demands. As a result, personal supervision and written records ensured John raised huge royal revenues between 1199 and 1214.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, King John succeeded in raising huge royal revenues between 1199 and 1214 by maximising traditional income from the royal demesne, sheriffs, and feudal incidents. He drew steady silver and grain rents from Crown farms, ports, and castles alongside steep forest court fines for poaching deer or timber, while auctioning county sheriffdoms to greedy captains who squeezed shires before answering at Westminster’s Exchequer with tally sticks. He also turned inheritance reliefs from modest sums into crushing penalties, sold wardships and noble marriages for thousands of marks, and demanded eleven brutal scutages even when no army sailed abroad. Therefore, exploiting existing feudal rights allowed John to raise huge royal revenues.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, John succeeded in raising huge royal revenues through an innovative national tax on moveables and income in 1207. Following the 1188 Saladin Tithe model, John persuaded an Oxford council to grant the Thirteenth. Sworn royal assessments valued every layman’s cows, ploughs, stored grain, and annual wages at one shilling in thirteen, bringing in roughly £60,000—dwarfing normal yearly income. Consequently, taxing moveable wealth rather than land alone enabled John to raise huge royal revenues.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, John succeeded in raising huge royal revenues because of his relentless personal presence in England, especially after losing Normandy in 1204. Riding thirty miles a day across counties and tracking every royal order on new Chancery Rolls, he sat in courts and audited sheriffs and debtors face-to-face, leaving barons zero buffer from royal demands. As a result, personal supervision and written records ensured John raised huge royal revenues between 1199 and 1214.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -251,46 +532,119 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10&ndash;11</span>
         <span class="spec-pill">KT 1.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Countryside, Towns & Jews in Medieval England, 1189–1216</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Countryside, Towns &amp; Jews in Medieval England, 1189–1216</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of peasant life in the English countryside between 1189 and 1216. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">What shaped agriculture and peasant life in the English countryside?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nine out of ten people farmed open hedgeless strips → rotated wheat, barley or oats, and <strong>fallow</strong> rest fields</li><li>Villein families ploughed the lord&#39;s fields → paid extra fees to grind corn at his mill or bake bread</li><li>One wet summer could ruin village grain → forced poor families onto bean pottage and coarse black rye bread</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did life in towns differ from villages, and what was their economic role?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Any runaway villein living unclaimed in a chartered town for a year and a day → legally won freedom</li><li>Craft guilds checked weights and wages while Flemish looms bought English wool → filled towns with silver coin</li><li>Richard and John sold dozens of town charters for cash → swapped local self-government for ready royal money</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the legal status and moneylending role of Jews in Medieval England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Barred from guilds and landholding, England&#39;s four thousand Jews belonged to the king → relied on royal castle protection</li><li>Church law forbade Christians from charging loan interest → forced knights and abbots to borrow from Jewish lenders</li><li>Creditors like Aaron of Lincoln funded stone abbeys → indebted barons grew bitter and looked to wipe out debts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1189–March 1190</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused the antisemitic pogroms of 1189–90, and how far did they spread?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Preachers accused Jews of killing Christ while indebted nobles sought to burn bonds → sparked violent antisemitic attacks</li><li>Guards barred Jewish elders at Richard&#39;s <strong>September 1189</strong> coronation → false rumours led London crowds to kill thirty</li><li>Mobs hit Norwich, Stamford, and Lynn → 150 Jews died at York Castle while rioters burned debt records</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1194–1216</div></td>
+        <td style="width: 32%; font-weight: 700;">How did monarchs financially exploit Jewish communities after 1194?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1194</strong>, Hubert Walter locked Jewish loan copies inside town archae → built a special Exchequer of the Jews</li><li>Recording every loan let the Crown tax debts cleanly → protecting Jewish townsfolk meant protecting royal silver</li><li>John slapped sudden tallages on Jews → arrested them in <strong>1210</strong> and pulled one merchant&#39;s tooth daily for coin</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of peasant life in the English countryside between 1189 and 1216. [2 marks] 1(b) Describe one feature of peasant life in the English countryside between 1189 and 1216. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was farming scattered village strips under the open-field system. Using three-field crop rotation—winter wheat, spring barley, and rested fallow—villagers worked together with wooden ploughs pulled by oxen.</p>
-<p style="margin: 0 0 8px 0;">A second feature was unfree villeins performing heavy labour service and estate monopolies. Peasants worked unpaid days on the lord’s fields and paid fines to grind flour at the manor watermill or bake in his oven.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was farming scattered village strips under the open-field system. Using three-field crop rotation—winter wheat, spring barley, and rested fallow—villagers worked together with wooden ploughs pulled by oxen.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was unfree villeins performing heavy labour service and estate monopolies. Peasants worked unpaid days on the lord’s fields and paid fines to grind flour at the manor watermill or bake in his oven.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Crusading zeal and the coronation of Richard I (1189) &bull; Debt and the role of Jews in moneylending</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, antisemitic pogroms broke out across England between 1189 and 1190 because Third Crusade zeal inflamed religious hatred, starting at Richard I’s coronation. Preachers stirred up crusading anger by falsely accusing Jews of killing Christ right as knights prepared to fight non-Christians in Jerusalem. When Westminster guards turned away Jewish elders such as Benedict of York from Richard’s 3 September 1189 coronation feast, false rumours spread that the new king wanted Jews killed, causing angry London crowds to slaughter thirty residents. Therefore, crusading fanaticism sparked the deadly 1189–90 pogroms.</p>
-<p style="margin: 0 0 8px 0;">Second, pogroms broke out because Jewish exclusion into moneylending created explosive financial resentment among indebted nobles. Barred from feudal landholding and Christian guilds while Christians were forbidden from lending at interest, Jewish financiers like Aaron of Lincoln lent vital silver to knights, townsfolk, and abbeys. Once Richard departed, heavily indebted Yorkshire knight Richard Malebisse led the March 1190 attack on York Castle’s Clifford’s Hill, where roughly 150 Jewish men, women, and children died before rioters burned mortgage bonds inside York Minster. Consequently, destroying debt records motivated murderous pogroms in 1190.</p>
-<p style="margin: 0 0 8px 0;">Finally, pogroms spread across England in 1189–90 because active royal protection collapsed once Richard crossed the Channel for France. Normally England’s roughly four thousand Jews belonged directly to the Crown and expected shelter inside royal castles, yet absent royal authority left local sheriffs unable or unwilling to restrain mobs across King’s Lynn, Norwich, Stamford, and Bury St Edmunds. As a result, weak local protection allowed antisemitic pogroms to spread widely between 1189 and 1190.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, antisemitic pogroms broke out across England between 1189 and 1190 because Third Crusade zeal inflamed religious hatred, starting at Richard I’s coronation. Preachers stirred up crusading anger by falsely accusing Jews of killing Christ right as knights prepared to fight non-Christians in Jerusalem. When Westminster guards turned away Jewish elders such as Benedict of York from Richard’s 3 September 1189 coronation feast, false rumours spread that the new king wanted Jews killed, causing angry London crowds to slaughter thirty residents. Therefore, crusading fanaticism sparked the deadly 1189–90 pogroms.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, pogroms broke out because Jewish exclusion into moneylending created explosive financial resentment among indebted nobles. Barred from feudal landholding and Christian guilds while Christians were forbidden from lending at interest, Jewish financiers like Aaron of Lincoln lent vital silver to knights, townsfolk, and abbeys. Once Richard departed, heavily indebted Yorkshire knight Richard Malebisse led the March 1190 attack on York Castle’s Clifford’s Hill, where roughly 150 Jewish men, women, and children died before rioters burned mortgage bonds inside York Minster. Consequently, destroying debt records motivated murderous pogroms in 1190.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, pogroms spread across England in 1189–90 because active royal protection collapsed once Richard crossed the Channel for France. Normally England’s roughly four thousand Jews belonged directly to the Crown and expected shelter inside royal castles, yet absent royal authority left local sheriffs unable or unwilling to restrain mobs across King’s Lynn, Norwich, Stamford, and Bury St Edmunds. As a result, weak local protection allowed antisemitic pogroms to spread widely between 1189 and 1190.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12&ndash;13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q1(a)/(b) Drills: 8m)</span>
@@ -396,8 +750,16 @@
         <div class="stem-line">Describe two features of the role of sheriffs in English government, 1189–1216. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p>
-<p style="margin: 0 0 8px 0;">A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was financial extraction: county sheriffs collected royal demesne farm rents, Eyre court fines, and scutage arrears—paying increasing fixed annual profits (‘increments’) straight into the Winchester Exchequer.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was law enforcement and castle custody: sheriffs summoned the shire court twice yearly, impounded rebel estates under royal forfeiture, and garrisoned Crown fortresses such as Dover and Scarborough.</p>
+      </div>
         </div>
 
         <div class="sub-q-header">
@@ -407,12 +769,20 @@
         <div class="stem-line">Describe two features of medieval towns and their role in England, 1189–1216. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p>
-<p style="margin: 0 0 8px 0;">A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was chartered self-government: towns such as London and Lincoln paid lump sums for royal charters freeing burgesses from sheriff taxes and granting local mayors and borough courts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was regulated economic trade via merchant and craft guilds, which fixed fair weights and prices at weekly markets while attracting runaway villeins seeking freedom after living inside town walls for a year and a day.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14&ndash;15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 24 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -430,9 +800,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Feature 1 &mdash; Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p>
+          <p class="wagoll-single-p">One feature was the aggressive exploitation of feudal incidents: John demanded massive inheritance reliefs—such as 7,000 marks from Nicholas de Stuteville—alongside selling wardships and widowed heiresses to the highest bidder.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Feature 2 &mdash; Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>
+          <p class="wagoll-single-p">A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which levied one shilling per pound on every layperson’s goods and crops to raise roughly £60,000.</p>
         </div>
       </div>
 
@@ -448,14 +818,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p>
-<p style="margin: 0 0 8px 0;">Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p>
-<p style="margin: 0 0 8px 0;">Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

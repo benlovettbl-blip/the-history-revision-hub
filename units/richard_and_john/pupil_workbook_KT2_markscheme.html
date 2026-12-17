@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,144 +70,402 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
+          Key Topic 2: Involvements Overseas, 1189–1204
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1&ndash;16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B2 / 1HI0/B2)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
-        Key Topic 2: Involvements Overseas, 1189–1204
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1&ndash;16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B2 / 1HI0/B2)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Château Gaillard above the River Seine (built 1196–98): Key fortress of Normandy</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • Edexcel 1HI0/B2 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did building the most scientifically advanced concentric castle in twelfth-century Europe still fail to save Normandy once baronial loyalty collapsed under King John?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Château Gaillard above the River Seine (built 1196–98): Key fortress of Normandy) — Class Discussion:</strong> <em>Why did building the most scientifically advanced concentric castle in twelfth-century Europe still fail to save Normandy once baronial loyalty collapsed under King John?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Concept of Crusade &amp; England’s Crusading Army, 1187–90</td>
+          <td>Knights sewed woollen crosses on shoulders → crusade combined a devout <strong>pilgrimage</strong> to Jerusalem with papal holy war</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Richard I, Saladin &amp; the Third Crusade, 1189–92</td>
+          <td><strong>Saladin</strong> trapped Christians without water at Hattin in <strong>July 1187</strong> → seized Jerusalem in October, leaving only Tyre</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Richard’s Capture, 150,000-Mark Ransom &amp; Aftermath, 1192–94</td>
+          <td>Sailing from Acre in <strong>October 1192</strong>, Richard avoided Marseille → vengeful Philip II and southern lords waited to trap him</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Richard, John, Chateau Gaillard &amp; the Loss of Normandy, 1194–1204</td>
+          <td>French King Philip II felt boxed into Paris by Angevin lands → aimed to conquer Normandy and the Seine Valley</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2&ndash;3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 12–13</span>
       </div>
-      <div class="q-title">The Concept of Crusade & England’s Crusading Army, 1187–90</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Concept of Crusade &amp; England’s Crusading Army, 1187–90</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of the English crusading army that left for the Third Crusade in 1190. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1187–1189</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the medieval concept of crusade by the late twelfth century?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Knights sewed woollen crosses on shoulders → crusade combined a devout <strong>pilgrimage</strong> to Jerusalem with papal holy war</li><li>Pope Gregory VIII promised a full <strong>indulgence</strong> wiping out sin penance → dying crusaders believed souls reached Heaven</li><li>While crusaders marched east → the Church promised to protect their English manors, wives, and journey home</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1188–1189</div></td>
+        <td style="width: 32%; font-weight: 700;">What were attitudes in England toward taking the cross in 1188–90?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Jerusalem fell in <strong>1187</strong>, Archbishop Baldwin and Gerald of Wales preached → three thousand Welshmen took the cross</li><li>Older barons and wealthy London merchants hesitated → worried about sailing three thousand miles over stormy seas</li><li>Non-crusaders paid the steep <strong>1188</strong> <strong>Saladin Tithe</strong> → taking a tenth of income sparked bitter tax complaints</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1190</div></td>
+        <td style="width: 32%; font-weight: 700;">Who made up the English crusading army sailing in 1190?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Earls like Robert of Leicester and bishops sailed alongside household knights → brought warhorses and fine chainmail</li><li>Thousands of archers, crossbowmen, siege miners, and carpenters → formed the practical backbone of the <strong>1190</strong> army</li><li>Coastal sailors steered over a hundred ships → women sailed as pilgrims, water carriers, and licensed camp laundresses</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1189–1190</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did English lords, knights, and ordinary sailors join the crusade?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Above all stood sincere religious faith → papal indulgences offered priceless soul protection against Hell</li><li>Feudal ties pulled knights, squires, and grooms east → followed their earl or bishop into battle</li><li>Crusader vows froze interest on mortgaged English debts → sailors and archers joined for steady wages and glory</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1190</div></td>
+        <td style="width: 32%; font-weight: 700;">How did naval discipline and military orders strengthen Richard’s army?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Richard issued strict naval laws at Chinon → tied killers to corpses and tarred thieves to prevent mutiny</li><li><strong>Knights Templar</strong> and Hospitaller acted as warrior-monks and international bankers → safely guarded English crusade silver</li><li>Military orders built stone desert castles and knew Syria&#39;s coast → guided Richard toward his clash with Saladin</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the English crusading army that left for the Third Crusade in 1190. [2 marks] 1(b) Describe one feature of the English crusading army that left for the Third Crusade in 1190. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was its wide social diversity beyond mounted knights. Alongside nobles and bishops like Baldwin of Canterbury sailed thousands of English archers, crossbowmen, siege miners, coastal mariners manning over a hundred ships, and camp laundresses.</p>
-<p style="margin: 0 0 8px 0;">A second feature was strict naval discipline enforced under Richard I’s Chinon ordinances. To prevent sea mutinies, murderers were lashed to corpses and thrown overboard while thieves were shaved, tarred, and feathered.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was its wide social diversity beyond mounted knights. Alongside nobles and bishops like Baldwin of Canterbury sailed thousands of English archers, crossbowmen, siege miners, coastal mariners manning over a hundred ships, and camp laundresses.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was strict naval discipline enforced under Richard I’s Chinon ordinances. To prevent sea mutinies, murderers were lashed to corpses and thrown overboard while thieves were shaved, tarred, and feathered.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why people in England joined or supported the Third Crusade between 1188 and 1190. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why people in England joined or supported the Third Crusade between 1188 and 1190. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Religious devotion and papal indulgences &bull; Social duty and economic pressures</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, people in England joined or supported the Third Crusade between 1188 and 1190 because of sincere religious devotion and papal indulgences. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled and Pope Gregory VIII promised a full indulgence wiping away penance for past sins, assuring fallen crusaders immediate entry to Heaven. Preaching tours by Archbishop Baldwin and Gerald of Wales in 1188 converted fear of Hell into three thousand vows in Wales alone. Therefore, spiritual faith and papal rewards persuaded many English people to join the Third Crusade.</p>
-<p style="margin: 0 0 8px 0;">Second, people joined or supported the Third Crusade because of feudal duty and strong economic pressures. Household knights, squires, and grooms felt bound to follow earls like Robert of Leicester and bishops taking the cross, while Church vows guarded every crusader’s English manor and froze interest on mortgaged debts. Moreover, citizens who stayed behind faced the steep 1188 Saladin Tithe taking one-tenth of all goods and income. Consequently, social obligation and financial pressure pushed knights and taxpayers to support the Third Crusade.</p>
-<p style="margin: 0 0 8px 0;">Finally, people joined the Third Crusade for steady royal wages, military honour, and practical opportunity. Over a hundred supply ships from ports like Dartmouth and Southampton needed tough coastal mariners, while thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses marched for reliable silver pay and renown under a great warrior king. As a result, economic wages and earthly glory also led ordinary English people to join the Third Crusade.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, people in England joined or supported the Third Crusade between 1188 and 1190 because of sincere religious devotion and papal indulgences. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled and Pope Gregory VIII promised a full indulgence wiping away penance for past sins, assuring fallen crusaders immediate entry to Heaven. Preaching tours by Archbishop Baldwin and Gerald of Wales in 1188 converted fear of Hell into three thousand vows in Wales alone. Therefore, spiritual faith and papal rewards persuaded many English people to join the Third Crusade.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, people joined or supported the Third Crusade because of feudal duty and strong economic pressures. Household knights, squires, and grooms felt bound to follow earls like Robert of Leicester and bishops taking the cross, while Church vows guarded every crusader’s English manor and froze interest on mortgaged debts. Moreover, citizens who stayed behind faced the steep 1188 Saladin Tithe taking one-tenth of all goods and income. Consequently, social obligation and financial pressure pushed knights and taxpayers to support the Third Crusade.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, people joined the Third Crusade for steady royal wages, military honour, and practical opportunity. Over a hundred supply ships from ports like Dartmouth and Southampton needed tough coastal mariners, while thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses marched for reliable silver pay and renown under a great warrior king. As a result, economic wages and earthly glory also led ordinary English people to join the Third Crusade.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4&ndash;5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 14–15</span>
       </div>
-      <div class="q-title">Richard I, Saladin & the Third Crusade, 1189–92</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Richard I, Saladin &amp; the Third Crusade, 1189–92</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of Richard I’s military victory at Arsuf (1191). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1187–1191</div></td>
+        <td style="width: 32%; font-weight: 700;">What sparked the Third Crusade immediately, and what were Richard’s motives?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Saladin</strong> trapped Christians without water at Hattin in <strong>July 1187</strong> → seized Jerusalem in October, leaving only Tyre</li><li>Richard was first to take the cross → revered relics and shared blood ties to Jerusalem&#39;s royal family</li><li>Seeking glory beyond Philip II, Richard conquered Cyprus in <strong>May 1191</strong> → gained grain and married Berengaria</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1191</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Richard quarrel with Philip II while capturing Acre in July 1191?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Richard jilted Philip&#39;s sister Alice, boasted twice the troops, kept Cyprus alone → backed rival Guy for Jerusalem</li><li>Paying miners with Sicilian gold, Richard shattered Acre&#39;s Cursed Tower → the city surrendered on <strong>12 July 1191</strong></li><li>Insulted Philip sailed home while Leopold fumed over his torn banner → Richard executed <strong>2,700</strong> prisoners when ransom stalled</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">7 Sept 1191</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Richard achieve decisive military victory at the Battle of Arsuf?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Supply ships hugged the coast while knights rode inside padded crossbowmen → blocked <strong>Saladin</strong>&#39;s fast horse-archers</li><li>At Arsuf on <strong>7 September 1191</strong>, Hospitallers charged early → Richard unleashed the full cavalry wedge to smash <strong>Saladin</strong></li><li>Scattering <strong>Saladin</strong>&#39;s centre won Jaffa → proved Richard&#39;s tactical skill and cemented his fearsome military fame</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1191–1192</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Richard turn back twice from Jerusalem despite beating Saladin?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Twice in <strong>1192</strong>, English troops stood twelve miles from Jerusalem at <strong>Beit Nuba</strong> → Richard ordered painful retreats</li><li><strong>Saladin</strong> poisoned wells and burned pastures while freezing rain rotted biscuits → Templars warned summer sieges would fail</li><li>Homesick crusaders would sail home by winter, leaving too few defenders → plus John and Philip threatened Normandy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Sept 1192</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When <strong>Saladin</strong> retook Jaffa in <strong>July 1192</strong>, feverish Richard waded ashore → drove Muslim troops out in shock</li><li>Worsening fever forced Richard home while <strong>Saladin</strong>&#39;s tired emirs demanded rest → signed the <strong>2 September 1192</strong> <strong>Treaty of Jaffa</strong></li><li>Three-year truce gave Christians the coast from Tyre to Jaffa → unarmed pilgrims gained safe entry to Jerusalem</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Richard I’s military victory at Arsuf (1191). [2 marks] 1(b) Describe one feature of Richard I’s military victory at Arsuf (1191). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.</p>
-<p style="margin: 0 0 8px 0;">A second feature was Richard’s decisive counter-charge when Hospitallers broke rank early on 7 September 1191. Sounding trumpets immediately, Richard unleashed his heavy cavalry line to break Saladin’s tired centre and secure Jaffa.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was Richard’s decisive counter-charge when Hospitallers broke rank early on 7 September 1191. Sounding trumpets immediately, Richard unleashed his heavy cavalry line to break Saladin’s tired centre and secure Jaffa.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; How Far Do You Agree? (25 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • How Far Do You Agree? (25 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘The main reason Richard I failed to recapture Jerusalem in 1191–92 was the quarrel with King Philip II.’ How far do you agree? [16 marks]</div>
         </div>
-        <div class="stem-line">‘The main reason Richard I failed to recapture Jerusalem in 1191–92 was the quarrel with King Philip II.’ How far do you agree? [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Richard’s quarrel with Philip II &bull; Logistics, water supplies and Saladin’s strategy</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (stimulus cap removed 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I largely disagree with the statement. While the quarrel with King Philip II damaged Christian unity, it was not the main reason Richard failed to recapture Jerusalem. Judging by practical military feasibility—whether an army could actually reach, besiege, and hold an inland city—harsher geographical logistics, Saladin’s scorched-earth defence, and the strategic impossibility of keeping Jerusalem proved far more decisive.</p>
-<p style="margin: 0 0 8px 0;">First, the quarrel with Philip II certainly weakened Richard’s campaign. Bitter tensions grew after Richard rejected Philip’s sister Alice to marry Berengaria of Navarre, conquered Cyprus alone in May 1191, boasted twice Philip’s numbers, and backed Guy of Lusignan for Jerusalem’s throne. After Acre fell on 12 July 1191, Philip sailed home, draining manpower and creating ongoing anxiety over French attacks on Normandy. Therefore, the French quarrel hindered Richard’s campaign, though it did not make victory impossible, as Richard still crushed Saladin at Arsuf in September 1191.</p>
-<p style="margin: 0 0 8px 0;">However, brutal logistics, water shortages, and Saladin’s scorched-earth strategy stopped Richard outside Jerusalem itself. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of Jerusalem, yet freezing storms rotted biscuits and rusted armour. Saladin had poisoned wells, burned pastures, and fortified Jerusalem’s walls while leaving English supply lines dangerously stretched from coastal Jaffa. Consequently, harsh Syrian geography and Saladin’s tactics made a summer siege practically unworkable.</p>
-<p style="margin: 0 0 8px 0;">Finally, long-term strategic warnings and threats back in Normandy settled the retreat. Experienced Templars and Hospitallers warned Richard bluntly that even if he stormed Jerusalem, homesick European crusaders would sail home by winter, leaving far too few defenders against Saladin’s unbroken army. Urgent news that Prince John and Philip II threatened Normandy forced Richard to sign the pragmatic three-year Treaty of Jaffa in September 1192. As a result, strategic survival outweighed any desire to risk everything on a hopeless siege.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, measured by military feasibility, Philip II’s quarrel was only a secondary political handicap. Saladin’s scorched-earth water blockade, severe winter supply problems, and the impossibility of holding Jerusalem once crusaders sailed home were far more decisive reasons why Richard failed to recapture the city.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I largely disagree with the statement. While the quarrel with King Philip II damaged Christian unity, it was not the main reason Richard failed to recapture Jerusalem. Judging by practical military feasibility—whether an army could actually reach, besiege, and hold an inland city—harsher geographical logistics, Saladin’s scorched-earth defence, and the strategic impossibility of keeping Jerusalem proved far more decisive.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, the quarrel with Philip II certainly weakened Richard’s campaign. Bitter tensions grew after Richard rejected Philip’s sister Alice to marry Berengaria of Navarre, conquered Cyprus alone in May 1191, boasted twice Philip’s numbers, and backed Guy of Lusignan for Jerusalem’s throne. After Acre fell on 12 July 1191, Philip sailed home, draining manpower and creating ongoing anxiety over French attacks on Normandy. Therefore, the French quarrel hindered Richard’s campaign, though it did not make victory impossible, as Richard still crushed Saladin at Arsuf in September 1191.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, brutal logistics, water shortages, and Saladin’s scorched-earth strategy stopped Richard outside Jerusalem itself. Twice—at Beit Nuba in January and June 1192—Richard stood within twelve miles of Jerusalem, yet freezing storms rotted biscuits and rusted armour. Saladin had poisoned wells, burned pastures, and fortified Jerusalem’s walls while leaving English supply lines dangerously stretched from coastal Jaffa. Consequently, harsh Syrian geography and Saladin’s tactics made a summer siege practically unworkable.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, long-term strategic warnings and threats back in Normandy settled the retreat. Experienced Templars and Hospitallers warned Richard bluntly that even if he stormed Jerusalem, homesick European crusaders would sail home by winter, leaving far too few defenders against Saladin’s unbroken army. Urgent news that Prince John and Philip II threatened Normandy forced Richard to sign the pragmatic three-year Treaty of Jaffa in September 1192. As a result, strategic survival outweighed any desire to risk everything on a hopeless siege.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, measured by military feasibility, Philip II’s quarrel was only a secondary political handicap. Saladin’s scorched-earth water blockade, severe winter supply problems, and the impossibility of holding Jerusalem once crusaders sailed home were far more decisive reasons why Richard failed to recapture the city.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6&ndash;7</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 16–17</span>
       </div>
-      <div class="q-title">Richard’s Capture, 150,000-Mark Ransom & Aftermath, 1192–94</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Richard’s Capture, 150,000-Mark Ransom &amp; Aftermath, 1192–94</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of how England raised the 150,000-mark ransom for Richard I in 1193–94. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct–Dec 1192</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Richard I’s return from the Holy Land turn perilous in late 1192?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sailing from Acre in <strong>October 1192</strong>, Richard avoided Marseille → vengeful Philip II and southern lords waited to trap him</li><li>Richard sailed up the stormy Adriatic Sea instead → wrecked near <strong>Aquileia</strong> and crept north disguised as a pilgrim</li><li>Fever and winter snow slowed Richard and two companions → headed straight into angry Austrian Duke Leopold&#39;s duchy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dec 1192–Feb 1193</div></td>
+        <td style="width: 32%; font-weight: 700;">How and why was Richard I captured near Vienna in December 1192?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At an <strong>Erdberg</strong> inn near Vienna, Richard&#39;s servant flashed eastern gold coins and royal gloves → guards caught Richard</li><li>Ignoring Pope Celestine III&#39;s excommunication threat, Duke Leopold avenged his Acre banner → locked Richard in <strong>Dürnstein</strong> Castle</li><li>In <strong>February 1193</strong>, Leopold sold Richard to Emperor <strong>Henry VI</strong> → held at <strong>Trifels</strong> while Philip II offered bribes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1193–1194</div></td>
+        <td style="width: 32%; font-weight: 700;">How huge was the ransom and what terms did Emperor Henry VI demand?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Speyer in spring <strong>1193</strong>, Philip II and Prince John offered bribes → wanted Richard kept locked past Michaelmas</li><li><strong>Henry VI</strong> demanded <strong>150,000</strong> silver marks, or <strong>£100,000</strong> → more than twice England&#39;s entire yearly Crown income</li><li>England gave two hundred noble hostages → proud Richard had to do homage as an imperial German vassal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1193–1194</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the ransom collected, and what burden fell on England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eleanor and Hubert Walter ran four tax waves across <strong>1193–94</strong> → took twenty-five per cent of rents and goods</li><li>Knights paid scutage and churches melted altar crosses → Cistercian abbeys like Rievaulx gave a whole year&#39;s wool</li><li>Treasure piled inside St Paul&#39;s Cathedral → London even squeezed five thousand marks from tiny scarred Jewish communities</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb–April 1194</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Richard re-establish power in England after his 1194 release?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eleanor delivered silver and hostages in <strong>February 1194</strong> → Richard landed in March and took rebel Nottingham within days</li><li>Eleanor begged mercy for treacherous John → Richard scoffed John was a child misled by wicked advisers and spared him</li><li>Richard wore his crown at Winchester and sold sheriffdoms for cash → sailed to France in <strong>May 1194</strong> forever</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [2 marks] 1(b) Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was an unprecedented 25% (one-quarter) tax charged across every layman’s goods and annual revenue, paired with 20-shilling scutage on every knight’s fee and heavy town tallages.</p>
-<p style="margin: 0 0 8px 0;">A second feature was sacrificing Church treasure: bishops and abbots melted down sacred gold and silver altar plate while Cistercian monasteries gave an entire year’s sheep wool harvest for European sale.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was an unprecedented 25% (one-quarter) tax charged across every layman’s goods and annual revenue, paired with 20-shilling scutage on every knight’s fee and heavy town tallages.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was sacrificing Church treasure: bishops and abbots melted down sacred gold and silver altar plate while Cistercian monasteries gave an entire year’s sheep wool harvest for European sale.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Quarrels and dangers on his return voyage &bull; The 150,000-mark ransom demands in 1193–94</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, King Richard I was captured in 1192 because bitter crusade quarrels made his return voyage dangerously exposed. Fearing ambush by vengeful King Philip II and southern lords at Marseille after sailing from Acre in October 1192, Richard risked the storm-lashed Adriatic Sea, suffered shipwreck near Aquileia, and crept north disguised as a plain pilgrim-merchant. When his servant spent eastern gold coins and flaunted royal-stitched gloves at an inn in Erdberg outside Vienna, Duke Leopold V seized him on 21 December 1192 to avenge his trampled Acre banner. Therefore, hostile rivalries forced Richard onto an exposed route that caused his capture in 1192.</p>
-<p style="margin: 0 0 8px 0;">Second, releasing Richard placed a severe burden on England because Emperor Henry VI named an astronomical ransom price. Purchased from Leopold in February 1193 and held at Trifels Castle, Henry demanded 150,000 silver marks—roughly £100,000, or more than double the Crown’s entire annual income—alongside two hundred English noble hostages, while Philip II and Prince John offered rival bribes to delay his release. Consequently, Henry’s massive demand and rival bribes placed an extraordinary financial burden on England.</p>
-<p style="margin: 0 0 8px 0;">Finally, releasing him placed a severe burden on England because collecting the silver drained every social rank across 1193–94. Queen Eleanor and Chief Justiciar Hubert Walter organised four relentless tax waves: a staggering 25% levy on free men’s rents and goods, 20-shilling scutage, plough-land carucage, melted cathedral crosses and chalices, entire Cistercian wool clips like Rievaulx’s, and 5,000 marks from Jewish communities. As a result, nationwide extraction across every class made releasing Richard a severe burden on England.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, King Richard I was captured in 1192 because bitter crusade quarrels made his return voyage dangerously exposed. Fearing ambush by vengeful King Philip II and southern lords at Marseille after sailing from Acre in October 1192, Richard risked the storm-lashed Adriatic Sea, suffered shipwreck near Aquileia, and crept north disguised as a plain pilgrim-merchant. When his servant spent eastern gold coins and flaunted royal-stitched gloves at an inn in Erdberg outside Vienna, Duke Leopold V seized him on 21 December 1192 to avenge his trampled Acre banner. Therefore, hostile rivalries forced Richard onto an exposed route that caused his capture in 1192.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, releasing Richard placed a severe burden on England because Emperor Henry VI named an astronomical ransom price. Purchased from Leopold in February 1193 and held at Trifels Castle, Henry demanded 150,000 silver marks—roughly £100,000, or more than double the Crown’s entire annual income—alongside two hundred English noble hostages, while Philip II and Prince John offered rival bribes to delay his release. Consequently, Henry’s massive demand and rival bribes placed an extraordinary financial burden on England.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, releasing him placed a severe burden on England because collecting the silver drained every social rank across 1193–94. Queen Eleanor and Chief Justiciar Hubert Walter organised four relentless tax waves: a staggering 25% levy on free men’s rents and goods, 20-shilling scutage, plough-land carucage, melted cathedral crosses and chalices, entire Cistercian wool clips like Rievaulx’s, and 5,000 marks from Jewish communities. As a result, nationwide extraction across every class made releasing Richard a severe burden on England.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -253,48 +542,129 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10&ndash;11</span>
         <span class="spec-pill">KT 2.4 &bull; Textbook pp. 18–19</span>
       </div>
-      <div class="q-title">Richard, John, Chateau Gaillard & the Loss of Normandy, 1194–1204</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Richard, John, Chateau Gaillard &amp; the Loss of Normandy, 1194–1204</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of Richard I’s fortress of Chateau Gaillard (1196–98). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1194–1200</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the competing aims of Richard, John, and Philip II in Normandy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>French King Philip II felt boxed into Paris by Angevin lands → aimed to conquer Normandy and the Seine Valley</li><li>Richard vowed to yield not one inch → beat Philip at Fréteval in <strong>1194</strong> and Gisors in <strong>1198</strong></li><li>John paid twenty thousand marks at Le Goulet in <strong>1200</strong> → rashly marrying Isabella gave Philip an excuse to invade</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1196–1198</div></td>
+        <td style="width: 32%; font-weight: 700;">How much did Chateau Gaillard cost, and why was its design revolutionary?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After yielding Gisors, Richard directed masons from <strong>1196</strong> to <strong>1198</strong> → built <strong>Chateau Gaillard</strong> high above a Seine cliff</li><li>Pipe Rolls show twelve thousand pounds spent in twenty-four months → twice England&#39;s normal castle budget for ten years</li><li>Concentric baileys, curved scalloped towers, and rock-dropping galleries → deflected catapult stones and crushed siege miners</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1198–1203</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Chateau Gaillard strategically important for defending Normandy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Towering three hundred feet above a tight Seine bend → cliff towers linked to river bridges and sunken stakes</li><li>River stockades and chains blocked French warships → stopped Philip II sailing downstream toward Normandy&#39;s capital, Rouen</li><li>Stocked beside a walled town forty miles from Paris → brave constable <strong>Roger de Lacy</strong> threatened Philip&#39;s rear</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1203–March 1204</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Chateau Gaillard fall to Philip II in March 1204?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Roger de Lacy</strong> held out through winter <strong>1203</strong> → John mistimed a night rescue, stranding William Marshal and losing seventy boats</li><li>John returned to England in <strong>December 1203</strong> promising help that never came → starving refugees died in the ditch</li><li>French swimmers burned river barriers and mined walls → climbers entered a chapel latrine chute on <strong>6 March 1204</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1204</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did John lose Normandy in 1204, and how did its loss reshape English politics?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Once <strong>Chateau Gaillard</strong> fell, Falaise, Caen, and Rouen opened gates by <strong>June 1204</strong> → ended <strong>138 years</strong> of union</li><li>Mocked as John Lackland and Softsword, John lost half his continental income → never stopped planning costly invasions</li><li>Forced to live in England and tax barons sharply for mercenaries → <strong>1204</strong> lit the fuse toward <strong>1215</strong> revolt</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Richard I’s fortress of Chateau Gaillard (1196–98). [2 marks] 1(b) Describe one feature of Richard I’s fortress of Chateau Gaillard (1196–98). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was its pioneering concentric stone design overlooking the Seine at Les Andelys. Built for roughly £12,000 in two years, curved scalloped towers deflected catapult missiles while eliminating blind spots for miners.</p>
-<p style="margin: 0 0 8px 0;">A second feature was its strategic blockade protecting Rouen. Overhanging stone machicolations rained stones downward while river stakes and chains stopped French warships forty miles outside Paris.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was its pioneering concentric stone design overlooking the Seine at Les Andelys. Built for roughly £12,000 in two years, curved scalloped towers deflected catapult missiles while eliminating blind spots for miners.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was its strategic blockade protecting Rouen. Overhanging stone machicolations rained stones downward while river stakes and chains stopped French warships forty miles outside Paris.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; How Far Do You Agree? (25 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • How Far Do You Agree? (25 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘King John lost Normandy in 1204 mainly because of his own military mistakes.’ How far do you agree? [16 marks]</div>
         </div>
-        <div class="stem-line">‘King John lost Normandy in 1204 mainly because of his own military mistakes.’ How far do you agree? [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; John’s failure to relieve Chateau Gaillard (1203–04) &bull; The strengths of King Philip II of France</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B2 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (stimulus cap removed 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I partly agree with the statement. King John’s military mistakes—especially abandoning Chateau Gaillard—deeply damaged Normandy’s defence, yet they were not the sole main cause. Judging by what broke Norman resistance most fatally—military leadership, French Capetian strength, or political loyalty—John’s political blunders and Philip II’s superior resources worked together with his military failures to bring down Normandy in 1204.</p>
-<p style="margin: 0 0 8px 0;">First, John’s own military mistakes crippled the defence of Richard’s £12,000 fortress, Chateau Gaillard. Despite Constable Roger de Lacy holding out bravely from September 1203, John’s night relief mission of knights and seventy boats mistimed the Seine tide, stranding William Marshal and losing his ships. Worse, John sailed home to England in December 1203, promising relief that never came and leaving starving garrisons hopeless until French climbers breached a chapel latrine chute on 6 March 1204. Therefore, John’s military failures directly doomed the fortress protecting Rouen.</p>
-<p style="margin: 0 0 8px 0;">However, the long-term strengths of King Philip II of France posed a threat even skilled commanders struggled to beat. Having built strong Capetian finances around Paris, Philip funded professional mercenaries, heavy catapults, and skilled miners able to burn river barriers and fill Chateau Gaillard’s moat during a six-month winter siege. Once the castle fell, Philip offered generous trade terms so Falaise, Caen, and Rouen opened their gates by June 1204. Consequently, French wealth and siegecraft were equally vital in conquering Normandy.</p>
-<p style="margin: 0 0 8px 0;">Finally, John’s own political mistakes shattered Norman loyalty before Philip’s final assault. After paying 20,000 marks relief under the 1200 Treaty of Le Goulet, John rashly married Isabella of Angoulême, giving Philip a legal pretext to confiscate Angevin lands. Most fatally, the April 1203 murder of his teenage nephew Prince Arthur at Rouen disgusted Breton and Norman barons, pushing them to swear homage to Philip instead. As a result, political alienation hollowed out Normandy from within.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, measured across military action, resources, and loyalty, John’s military failure at Chateau Gaillard was only half the story. Philip II’s growing wealth and siege mastery created overwhelming pressure, while John’s political blunders—especially murdering Arthur and retreating to England—caused Normandy’s total collapse in 1204.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I partly agree with the statement. King John’s military mistakes—especially abandoning Chateau Gaillard—deeply damaged Normandy’s defence, yet they were not the sole main cause. Judging by what broke Norman resistance most fatally—military leadership, French Capetian strength, or political loyalty—John’s political blunders and Philip II’s superior resources worked together with his military failures to bring down Normandy in 1204.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, John’s own military mistakes crippled the defence of Richard’s £12,000 fortress, Chateau Gaillard. Despite Constable Roger de Lacy holding out bravely from September 1203, John’s night relief mission of knights and seventy boats mistimed the Seine tide, stranding William Marshal and losing his ships. Worse, John sailed home to England in December 1203, promising relief that never came and leaving starving garrisons hopeless until French climbers breached a chapel latrine chute on 6 March 1204. Therefore, John’s military failures directly doomed the fortress protecting Rouen.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, the long-term strengths of King Philip II of France posed a threat even skilled commanders struggled to beat. Having built strong Capetian finances around Paris, Philip funded professional mercenaries, heavy catapults, and skilled miners able to burn river barriers and fill Chateau Gaillard’s moat during a six-month winter siege. Once the castle fell, Philip offered generous trade terms so Falaise, Caen, and Rouen opened their gates by June 1204. Consequently, French wealth and siegecraft were equally vital in conquering Normandy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, John’s own political mistakes shattered Norman loyalty before Philip’s final assault. After paying 20,000 marks relief under the 1200 Treaty of Le Goulet, John rashly married Isabella of Angoulême, giving Philip a legal pretext to confiscate Angevin lands. Most fatally, the April 1203 murder of his teenage nephew Prince Arthur at Rouen disgusted Breton and Norman barons, pushing them to swear homage to Philip instead. As a result, political alienation hollowed out Normandy from within.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, measured across military action, resources, and loyalty, John’s military failure at Chateau Gaillard was only half the story. Philip II’s growing wealth and siege mastery created overwhelming pressure, while John’s political blunders—especially murdering Arthur and retreating to England—caused Normandy’s total collapse in 1204.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12&ndash;13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q1(a)/(b) Drills: 8m)</span>
@@ -400,8 +770,16 @@
         <div class="stem-line">Describe two features of how England raised Richard I’s ransom in 1193–94. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p>
-<p style="margin: 0 0 8px 0;">A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside confiscating a year’s sheep wool from Cistercian monasteries.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee to build the 100,000-mark down payment sent to Germany in February 1194.</p>
+      </div>
         </div>
 
         <div class="sub-q-header">
@@ -411,12 +789,20 @@
         <div class="stem-line">Describe two features of how Chateau Gaillard was defended during the siege of 1203–04. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p>
-<p style="margin: 0 0 8px 0;">A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a sheer drop to the River Seine, angled fluted inner walls that deflected missiles, and stone machicolations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was de Lacy’s ruthless endurance across an eight-month French river blockade: turning out 400 non-combatant civilians into the freezing ditches to preserve rations until sappers breached the weakened outworks in March 1204.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14&ndash;15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 24 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -434,9 +820,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Feature 1 &mdash; Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p>
+          <p class="wagoll-single-p">One feature was its broad social and multi-regional composition: heavy Anglo-Norman knights marched alongside English infantrymen, fierce Welsh longbowmen, expert siege miners, and crossbowmen financed by the 1188 Saladin Tithe.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Feature 2 &mdash; Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>
+          <p class="wagoll-single-p">A second feature was strict royal discipline and dedicated fleet support: Richard’s Mediterranean ships hauled food, horses, and felt-and-mail armour south along the coast while religious Knights Templar guarded the rear.</p>
         </div>
       </div>
 
@@ -452,14 +838,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p>
-<p style="margin: 0 0 8px 0;">Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p>
-<p style="margin: 0 0 8px 0;">Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, Sultan Saladin’s shrewd scorched-earth defence turned Jerusalem’s barren hills into a deadly trap for any besieging Christian army. After his cavalry defeat at Arsuf in September 1191, Saladin poisoned rural wells, burned crops, dismantled Ascalon’s walls, and fortified Jerusalem’s Tower of David—meaning Richard’s supply lines from coastal Jaffa stretched across parched hills vulnerable to guerrilla ambushes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, bitter divisions among the crusading leaders left Richard with neither the unity nor the winter numbers to hold the city. Having quarrelled openly over Conrad of Montferrat and Cyprus, Philip II Augustus abandoned the crusade after Acre in July 1191, taking French knights home, while Leopold of Austria left soon after—exposing harsh tensions between the remaining French duke of Burgundy and English troops.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, beyond the prompts, Richard recognised a crucial strategic problem: winning Jerusalem would fail as soon as crusaders sailed home. As Knights Templar and Hospitaller advisors warned in June 1192, once pilgrim knights returned to Europe—and with brother John plotting in England—a tiny Christian garrison inside inland Jerusalem would be starved out by Saladin’s intact Egyptian and Syrian armies, leading Richard to secure coastal Jaffa instead.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

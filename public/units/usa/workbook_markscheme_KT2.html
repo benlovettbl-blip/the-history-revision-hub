@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1d4ed8; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1d4ed8; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1d4ed8; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -42,7 +65,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 2: The Protest Movement and Civil Rights Resurgence, 1960–75
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
         <span class="spec-pill">Key Topic 2: The Protest Movement and Civil Rights Resurgence, 1960–75 (1960–1975)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 2.1 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -172,31 +195,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">February 1960</div></td>
           <td style="width: 34%; font-weight: 700;">How did the 1960 Greensboro sit-ins spark youth protests across the South?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Four North Carolina A&amp;T students sat at Woolworth’s whites-only counter on 1 February 1960 → returned with dozens more</li><li>Sit-ins spread to 55 cities in 13 states → trained students endured insults, ketchup, burns, and jail peacefully</li><li>Over 70,000 protesters disrupted store profits by August 1960 → forced lunch counters in more than 100 Southern towns to desegregate</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Four North Carolina A&amp;T students sat at Woolworth’s whites-only counter on <strong>1 February 1960</strong> → returned with dozens more</li><li>Sit-ins spread to <strong>55 cities</strong> in <strong>13 states</strong> → trained students endured insults, ketchup, burns, and jail peacefully</li><li>Over <strong>70,000</strong> protesters disrupted store profits by <strong>August 1960</strong> → forced lunch counters in more than 100 Southern towns to desegregate</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">April 1960</div></td>
           <td style="width: 34%; font-weight: 700;">Why was Ella Baker’s founding of SNCC in April 1960 so important?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>SCLC organiser Ella Baker gathered 200 student leaders at Shaw University in April 1960 → urged full independence</li><li>Delegates founded SNCC on collective teamwork rather than one famous preacher → empowered young activists and local people to organise together</li><li>SNCC field secretaries left college to live beside poor sharecroppers in Mississippi, Alabama, and Georgia → built a permanent rural movement</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>SCLC organiser Ella Baker gathered 200 student leaders at Shaw University in <strong>April 1960</strong> → urged full independence</li><li>Delegates founded SNCC on collective teamwork rather than one famous preacher → empowered young activists and local people to organise together</li><li>SNCC field secretaries left college to live beside poor sharecroppers in Mississippi, Alabama, and Georgia → built a permanent rural movement</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">May 1961</div></td>
           <td style="width: 34%; font-weight: 700;">What did CORE’s 1961 Freedom Rides aim to test across the Deep South?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>CORE launched Freedom Rides in May 1961 to test Boynton v. Virginia → challenged segregated interstate bus terminals</li><li>Thirteen Black and white riders boarded commercial buses from Washington D.C. → defied waiting-room colour bars together</li><li>Expected violent Deep South backlash → aimed to force the reluctant Kennedy administration to enforce federal rulings</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>CORE launched Freedom Rides in <strong>May 1961</strong> to test Boynton v. Virginia → challenged segregated interstate bus terminals</li><li>Thirteen Black and white riders boarded commercial buses from Washington D.C. → defied waiting-room colour bars together</li><li>Expected violent Deep South backlash → aimed to force the reluctant Kennedy administration to enforce federal rulings</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">May 1961</div></td>
           <td style="width: 34%; font-weight: 700;">How did mob violence in Anniston and Montgomery force Robert Kennedy to act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Outside Anniston on Mother’s Day 1961, a Klan mob slashed Greyhound tyres and threw a firebomb inside</li><li>Klan mobs with iron bars beat SNCC activist John Lewis unconscious in Montgomery → local police deliberately stayed away</li><li>Global photos shamed Washington before Kennedy’s Vienna summit → President Kennedy and Robert Kennedy rushed 600 armed federal marshals to Montgomery</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Outside Anniston on Mother’s Day <strong>1961</strong>, a Klan mob slashed Greyhound tyres and threw a firebomb inside</li><li>Klan mobs with iron bars beat SNCC activist John Lewis unconscious in Montgomery → local police deliberately stayed away</li><li>Global photos shamed Washington before Kennedy’s Vienna summit → President Kennedy and Robert Kennedy rushed 600 armed federal marshals to Montgomery</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">November 1961</div></td>
           <td style="width: 34%; font-weight: 700;">What did the ICC’s 1961 transit desegregation order achieve for riders?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Diane Nash led over 400 Freedom Riders into Jackson, filling Mississippi jails → proved Klan terror could not stop non-violent protest</li><li>Pressed by Robert Kennedy, the ICC ordered all interstate bus and rail terminals to remove Jim Crow signs</li><li>When Governor Ross Barnett barred James Meredith from Ole Miss in 1962 → Kennedy sent troops after riots</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Diane Nash led over 400 Freedom Riders into Jackson, filling Mississippi jails → proved Klan terror could not stop non-violent protest</li><li>Pressed by Robert Kennedy, the ICC ordered all interstate bus and rail terminals to remove Jim Crow signs</li><li>When Governor Ross Barnett barred James Meredith from Ole Miss in <strong>1962</strong> → Kennedy sent troops after riots</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -219,7 +242,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason peaceful direct action succeeded was <strong>economic pressure and disciplined student organisation during the 1960 sit-ins</strong>. Starting on 1 February 1960 when the 'Greensboro Four' sat politely at F.W. Woolworth's whites-only lunch counter, the protest spread across fifty-five cities in thirteen states, coordinated by Ella Baker and two hundred delegates who founded SNCC in April 1960. Over seventy thousand disciplined protesters endured poured ketchup, insults, and arrests without striking back, starving stores of business. Therefore, sustained commercial disruption and non-violent sit-ins succeeded in desegregating lunch counters in over one hundred Southern towns by August 1960.</p><p>A second crucial factor was <strong>the televised white mob violence provoked by the 1961 Freedom Rides</strong>. Organised by CORE director James Farmer in May 1961 to test the Supreme Court's <em>Boynton v. Virginia</em> ban on terminal segregation, interracial riders crossed into Alabama where Klansmen firebombed a Greyhound bus in Anniston and beat SNCC activist John Lewis unconscious while police stayed away. Graphic images shocked global television audiences ahead of President Kennedy's Vienna summit. Consequently, exposed mob brutality won national sympathy and helped peaceful direct action succeed in forcing change.</p><p>Finally, direct action succeeded because <strong>student persistence compelled federal enforcement by the Kennedy administration and the ICC</strong>. When Diane Nash led over four hundred replacement Freedom Riders into Jackson jails rather than surrender to Klan terror, President Kennedy and Attorney General Robert Kennedy sent six hundred federal marshals to Montgomery and pressed the Interstate Commerce Commission (ICC) to order all interstate bus and rail Jim Crow signs removed from November 1961. As a result, relentless non-violent pressure compelled federal action that succeeded in desegregating public facilities between 1960 and 1961.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason peaceful direct action succeeded was <strong>economic pressure and disciplined student organisation during the 1960 sit-ins</strong>. Starting on 1 February 1960 when the &#39;Greensboro Four&#39; sat politely at F.W. Woolworth&#39;s whites-only lunch counter, the protest spread across fifty-five cities in thirteen states, coordinated by Ella Baker and two hundred delegates who founded SNCC in April 1960. Over seventy thousand disciplined protesters endured poured ketchup, insults, and arrests without striking back, starving stores of business. Therefore, sustained commercial disruption and non-violent sit-ins succeeded in desegregating lunch counters in over one hundred Southern towns by August 1960.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second crucial factor was <strong>the televised white mob violence provoked by the 1961 Freedom Rides</strong>. Organised by CORE director James Farmer in May 1961 to test the Supreme Court&#39;s <em>Boynton v. Virginia</em> ban on terminal segregation, interracial riders crossed into Alabama where Klansmen firebombed a Greyhound bus in Anniston and beat SNCC activist John Lewis unconscious while police stayed away. Graphic images shocked global television audiences ahead of President Kennedy&#39;s Vienna summit. Consequently, exposed mob brutality won national sympathy and helped peaceful direct action succeed in forcing change.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, direct action succeeded because <strong>student persistence compelled federal enforcement by the Kennedy administration and the ICC</strong>. When Diane Nash led over four hundred replacement Freedom Riders into Jackson jails rather than surrender to Klan terror, President Kennedy and Attorney General Robert Kennedy sent six hundred federal marshals to Montgomery and pressed the Interstate Commerce Commission (ICC) to order all interstate bus and rail Jim Crow signs removed from November 1961. As a result, relentless non-violent pressure compelled federal action that succeeded in desegregating public facilities between 1960 and 1961.</p>
+      </div>
         </div>
       </div>
 
@@ -238,11 +275,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Student protesters showed strict non-violent self-control by refusing to retaliate against physical abuse.<br><strong>Details in the source that tell me this:</strong> "pouring hot coffee down their collars... not a single demonstrator raised a fist".</p><p><strong>(ii) What I can infer:</strong> The sit-ins were planned in trained shifts beforehand so arrests could not stop them.<br><strong>Details in the source that tell me this:</strong> "As soon as police arrested the first row... a second trained wave calmly stepped forward".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Student protesters showed strict non-violent self-control by refusing to retaliate against physical abuse.<br><strong>Details in the source that tell me this:</strong> &quot;pouring hot coffee down their collars... not a single demonstrator raised a fist&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> The sit-ins were planned in trained shifts beforehand so arrests could not stop them.<br><strong>Details in the source that tell me this:</strong> &quot;As soon as police arrested the first row... a second trained wave calmly stepped forward&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 2.2 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -270,31 +316,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">April–May 1963</div></td>
           <td style="width: 34%; font-weight: 700;">How did Bull Connor’s brutality against Birmingham children shift opinion?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After polite Albany talks failed, King launched Project C → knew hot-tempered police chief Bull Connor would react</li><li>With adult bail drained in May 1963, James Bevel trained pupils → Connor unleashed police dogs and fire hoses</li><li>Televised dogs attacking schoolchildren sparked global outrage → pushed Kennedy to propose a Civil Rights Bill</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After polite Albany talks failed, King launched Project C → knew hot-tempered police chief Bull Connor would react</li><li>With adult bail drained in <strong>May 1963</strong>, James Bevel trained pupils → Connor unleashed police dogs and fire hoses</li><li>Televised dogs attacking schoolchildren sparked global outrage → pushed Kennedy to propose a Civil Rights Bill</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">28 August 1963</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the August 1963 March on Washington build pressure on Congress?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 250,000 Black and white citizens gathered peacefully at the Lincoln Memorial → silenced warnings of disorder</li><li>Big Six leaders united NAACP, SCLC, SNCC, CORE, and unions → showed Congress broad national consensus</li><li>King’s live &#39;I Have a Dream&#39; speech framed equal rights as America’s core promise → swayed moderate voters</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over <strong>250,000</strong> Black and white citizens gathered peacefully at the Lincoln Memorial → silenced warnings of disorder</li><li>Big Six leaders united NAACP, SCLC, SNCC, CORE, and unions → showed Congress broad national consensus</li><li>King’s live &#39;I Have a Dream&#39; speech framed equal rights as America’s core promise → swayed moderate voters</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">2 July 1964</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Civil Rights Act of 1964 outlaw Jim Crow segregation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Kennedy’s assassination, Lyndon B. Johnson rallied lobbyists and northern Republicans → broke a 54-day Southern Senate filibuster</li><li>Signed on 2 July 1964, the Civil Rights Act banned public Jim Crow → created the EEOC</li><li>The 1964 Klan murders of three Freedom Summer workers in Mississippi → proved ballot boxes still needed federal protection</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After Kennedy’s assassination, Lyndon B. Johnson rallied lobbyists and northern Republicans → broke a 54-day Southern Senate filibuster</li><li>Signed on <strong>2 July 1964</strong>, the Civil Rights Act banned public Jim Crow → created the EEOC</li><li>The <strong>1964</strong> Klan murders of three Freedom Summer workers in Mississippi → proved ballot boxes still needed federal protection</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">7 March 1965</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Bloody Sunday at Selma’s Edmund Pettus Bridge shock the nation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Only two percent of Selma’s Black adults were registered to vote → exposed persistent disenfranchisement after 1964</li><li>Alabama troopers and sheriff’s posses attacked 600 peaceful marchers with tear gas, whips, and clubs → fractured John Interpretation 2’s skull</li><li>Networks broadcast Bloody Sunday violence into millions of homes → drew clergy and citizens nationwide to Selma</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Only two percent of Selma’s Black adults were registered to vote → exposed persistent disenfranchisement after <strong>1964</strong></li><li>Alabama troopers and sheriff’s posses attacked 600 peaceful marchers with tear gas, whips, and clubs → fractured John Lewis’s skull</li><li>Networks broadcast Bloody Sunday violence into millions of homes → drew clergy and citizens nationwide to Selma</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">6 August 1965</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Voting Rights Act of 1965 transform Southern Black voting?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Voting Rights Act of August 1965 outlawed literacy tests → stripped southern registrars of their main exclusionary tool</li><li>Authorised federal voting examiners to register citizens directly in discriminatory counties → bypassed obstructive local officials</li><li>Confederate-state Black registration surged past 60 percent within four years → elected thousands of Black sheriffs and lawmakers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Voting Rights Act of <strong>August 1965</strong> outlawed literacy tests → stripped southern registrars of their main exclusionary tool</li><li>Authorised federal voting examiners to register citizens directly in discriminatory counties → bypassed obstructive local officials</li><li>Confederate-state Black registration surged past 60 percent within four years → elected thousands of Black sheriffs and lawmakers</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -317,7 +363,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the Civil Rights Act was passed in 1964 was <strong>televised outrage over the May 1963 Birmingham Campaign</strong>. Targeting Birmingham's volatile police chief Eugene 'Bull' Connor during Project C, Martin Luther King and SCLC organiser James Bevel launched the Children's Crusade when adult arrests drained bail funds. Connor unleashed police dogs and high-pressure fire hoses on unarmed pupils, sparking global revulsion. Shaken by the images, President Kennedy addressed the nation in June 1963 to propose a sweeping federal Civil Rights Bill. Therefore, Birmingham's televised brutality made passing the Civil Rights Act politically urgent in 1964.</p><p>A second vital factor was <strong>the peaceful mass pressure of the August 1963 March on Washington</strong>. Planned by A. Philip Randolph and Bayard Rustin across six civil rights groups, the march brought over 250,000 Black and white citizens peacefully before the Lincoln Memorial on 28 August 1963. Broadcast live nationwide, Dr King's 'I Have a Dream' speech called on America to honour equality and showed huge public backing for reform. Consequently, the March on Washington built broad moral momentum that helped ensure the Civil Rights Act was passed in 1964.</p><p>Finally, the bill became law due to <strong>President Lyndon B. Johnson's determination after John F. Kennedy's assassination</strong>. Following Kennedy's murder in Dallas in November 1963, Johnson urged Congress to pass the stalled bill as a memorial to the slain president. Working with moderate northern Republicans, Johnson used relentless Senate persuasion to break a record fifty-four-day Southern filibuster, signing the Act on 2 July 1964 to outlaw Jim Crow in hotels, restaurants, and theatres. As a result, Johnson's political skill overcame Senate obstruction so the Civil Rights Act was passed in 1964.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the Civil Rights Act was passed in 1964 was <strong>televised outrage over the May 1963 Birmingham Campaign</strong>. Targeting Birmingham&#39;s volatile police chief Eugene &#39;Bull&#39; Connor during Project C, Martin Luther King and SCLC organiser James Bevel launched the Children&#39;s Crusade when adult arrests drained bail funds. Connor unleashed police dogs and high-pressure fire hoses on unarmed pupils, sparking global revulsion. Shaken by the images, President Kennedy addressed the nation in June 1963 to propose a sweeping federal Civil Rights Bill. Therefore, Birmingham&#39;s televised brutality made passing the Civil Rights Act politically urgent in 1964.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second vital factor was <strong>the peaceful mass pressure of the August 1963 March on Washington</strong>. Planned by A. Philip Randolph and Bayard Rustin across six civil rights groups, the march brought over 250,000 Black and white citizens peacefully before the Lincoln Memorial on 28 August 1963. Broadcast live nationwide, Dr King&#39;s &#39;I Have a Dream&#39; speech called on America to honour equality and showed huge public backing for reform. Consequently, the March on Washington built broad moral momentum that helped ensure the Civil Rights Act was passed in 1964.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the bill became law due to <strong>President Lyndon B. Johnson&#39;s determination after John F. Kennedy&#39;s assassination</strong>. Following Kennedy&#39;s murder in Dallas in November 1963, Johnson urged Congress to pass the stalled bill as a memorial to the slain president. Working with moderate northern Republicans, Johnson used relentless Senate persuasion to break a record fifty-four-day Southern filibuster, signing the Act on 2 July 1964 to outlaw Jim Crow in hotels, restaurants, and theatres. As a result, Johnson&#39;s political skill overcame Senate obstruction so the Civil Rights Act was passed in 1964.</p>
+      </div>
         </div>
       </div>
 
@@ -336,11 +396,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Campaigners wanted economic fairness and higher wages alongside laws ending segregation.<br><strong>Details in the source that tell me this:</strong> "placards demanding 'Civil Rights Plus Full Employment' and a federal two-dollar minimum wage".</p><p><strong>(ii) What I can infer:</strong> The crowd's peaceful discipline disproved warnings of riots and won respect in Congress.<br><strong>Details in the source that tell me this:</strong> "sceptics in Congress who had predicted street riots were forced to acknowledge the moral dignity".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Campaigners wanted economic fairness and higher wages alongside laws ending segregation.<br><strong>Details in the source that tell me this:</strong> &quot;placards demanding &#39;Civil Rights Plus Full Employment&#39; and a federal two-dollar minimum wage&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> The crowd&#39;s peaceful discipline disproved warnings of riots and won respect in Congress.<br><strong>Details in the source that tell me this:</strong> &quot;sceptics in Congress who had predicted street riots were forced to acknowledge the moral dignity&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 2.3 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -368,19 +437,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1952–1964</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Malcolm X reject non-violence for Black nationalism and self-defence?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Converting in prison to the Nation of Islam → Malcolm X voiced northern Black anger, nationalism, and pride</li><li>Dismissing King’s peaceful marches as defenceless → Malcolm urged Black families to use self-defence by any means necessary when attacked</li><li>After breaking with Elijah Muhammad and visiting Mecca in 1964 → softened separatism before his 1965 murder</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Converting in prison to the Nation of Islam → Malcolm X voiced northern Black anger, nationalism, and pride</li><li>Dismissing King’s peaceful marches as defenceless → Malcolm urged Black families to use self-defence by any means necessary when attacked</li><li>After breaking with Elijah Muhammad and visiting Mecca in <strong>1964</strong> → softened separatism before his <strong>1965</strong> murder</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">June 1966</div></td>
           <td style="width: 34%; font-weight: 700;">How did Stokely Carmichael’s 1966 &quot;Black Power&quot; call split the movement?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Continuing wounded James Meredith’s 1966 Mississippi march → exposed open ideological conflict between SCLC and SNCC</li><li>Newly elected SNCC chair Stokely Carmichael championed &#39;Black Power&#39; → demanded self-determination, pride, and economic control</li><li>Captivated frustrated young radicals while alienating NAACP moderates and white liberals → ended unified civil rights activism</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Continuing wounded James Meredith’s <strong>1966</strong> Mississippi march → exposed open ideological conflict between SCLC and SNCC</li><li>Newly elected SNCC chair Stokely Carmichael championed &#39;Black Power&#39; → demanded self-determination, pride, and economic control</li><li>Captivated frustrated young radicals while alienating NAACP moderates and white liberals → ended unified civil rights activism</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">October 1966</div></td>
           <td style="width: 34%; font-weight: 700;">What did the Black Panthers demand in their 1966 Ten-Point Program?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Huey Newton and Bobby Seale organised armed citizen patrols in October 1966 → shadowed police to deter brutality</li><li>Ten-Point Program demanded full employment, decent housing, and fair education → targeted northern urban deprivation</li><li>Called for freeing Black prisoners and exempting Black men from military service → linked ghetto policing to Vietnam</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Huey Newton and Bobby Seale organised armed citizen patrols in <strong>October 1966</strong> → shadowed police to deter brutality</li><li>Ten-Point Program demanded full employment, decent housing, and fair education → targeted northern urban deprivation</li><li>Called for freeing Black prisoners and exempting Black men from military service → linked ghetto policing to Vietnam</li></ul></td>
         </tr>
 
         <tr>
@@ -392,7 +461,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1968–1969</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Black Panther survival programmes still draw FBI COINTELPRO raids?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Across nearly fifty cities, Panthers ran Free Breakfasts, free clinics, and sickle-cell checks → fed 20,000 pupils daily</li><li>J. Edgar Hoover called the Panthers America’s top threat → used COINTELPRO spies, fake letters, and police raids</li><li>Chicago police shot 21-year-old Panther leader Fred Hampton dead in December 1969 → marked peak state repression</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Across nearly fifty cities, Panthers ran Free Breakfasts, free clinics, and sickle-cell checks → fed <strong>20,000</strong> pupils daily</li><li>J. Edgar Hoover called the Panthers America’s top threat → used COINTELPRO spies, fake letters, and police raids</li><li>Chicago police shot 21-year-old Panther leader Fred Hampton dead in <strong>December 1969</strong> → marked peak state repression</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -415,7 +484,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the Voting Rights Act was passed in 1965 was <strong>the televised brutality of 'Bloody Sunday' in Selma, Alabama</strong>. In January 1965, Martin Luther King's SCLC joined SNCC organisers in Selma to demand federal protection for Black voters. On 7 March 1965, six hundred peaceful marchers led by John Lewis and Hosea Williams crossed the Edmund Pettus Bridge, where Alabama state troopers and mounted deputies attacked them with tear gas, whips, and clubs. Evening television broadcasts horrified millions of citizens and drew clergy rushing south to Alabama. Therefore, televised outrage at 'Bloody Sunday' made passing the Voting Rights Act politically urgent in 1965.</p><p>A second crucial reason was <strong>the failure of the 1964 Civil Rights Act to end Southern voter suppression</strong>. Although the 1964 law ended public segregation, it left local voting traps intact: white registrars in Selma kept Black citizens down to two percent of voter rolls through rigged literacy tests and job sackings. Moreover, the Ku Klux Klan murders of three Freedom Summer voter-registration workers in Mississippi in 1964 proved Southern authorities would not reform voluntarily. Consequently, ongoing voter suppression and Klan violence proved only a strong Voting Rights Act could guarantee voting rights in 1965.</p><p>Finally, the law succeeded because of <strong>President Lyndon B. Johnson's decisive intervention in Congress</strong>. On 15 March 1965, Johnson addressed a televised joint session of Congress demanding immediate voting reform and echoing the movement's anthem by declaring, 'We shall overcome'. Signed on 6 August 1965, the Act abolished literacy tests and sent federal voting examiners into Deep South counties, lifting Black registration past sixty percent within four years. As a result, Johnson's leadership rapidly turned public outrage into the Voting Rights Act of 1965.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the Voting Rights Act was passed in 1965 was <strong>the televised brutality of &#39;Bloody Sunday&#39; in Selma, Alabama</strong>. In January 1965, Martin Luther King&#39;s SCLC joined SNCC organisers in Selma to demand federal protection for Black voters. On 7 March 1965, six hundred peaceful marchers led by John Lewis and Hosea Williams crossed the Edmund Pettus Bridge, where Alabama state troopers and mounted deputies attacked them with tear gas, whips, and clubs. Evening television broadcasts horrified millions of citizens and drew clergy rushing south to Alabama. Therefore, televised outrage at &#39;Bloody Sunday&#39; made passing the Voting Rights Act politically urgent in 1965.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second crucial reason was <strong>the failure of the 1964 Civil Rights Act to end Southern voter suppression</strong>. Although the 1964 law ended public segregation, it left local voting traps intact: white registrars in Selma kept Black citizens down to two percent of voter rolls through rigged literacy tests and job sackings. Moreover, the Ku Klux Klan murders of three Freedom Summer voter-registration workers in Mississippi in 1964 proved Southern authorities would not reform voluntarily. Consequently, ongoing voter suppression and Klan violence proved only a strong Voting Rights Act could guarantee voting rights in 1965.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the law succeeded because of <strong>President Lyndon B. Johnson&#39;s decisive intervention in Congress</strong>. On 15 March 1965, Johnson addressed a televised joint session of Congress demanding immediate voting reform and echoing the movement&#39;s anthem by declaring, &#39;We shall overcome&#39;. Signed on 6 August 1965, the Act abolished literacy tests and sent federal voting examiners into Deep South counties, lifting Black registration past sixty percent within four years. As a result, Johnson&#39;s leadership rapidly turned public outrage into the Voting Rights Act of 1965.</p>
+      </div>
         </div>
       </div>
 
@@ -434,11 +517,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Smith and Carlos designed their podium protest to highlight poverty and racist murders before a world audience.<br><strong>Details in the source that tell me this:</strong> "black socks without shoes to represent Black poverty... Carlos wore beads... to mourn Black victims lynched".</p><p><strong>(ii) What I can infer:</strong> Olympic officials saw Black Power gestures as unacceptable and moved swiftly to punish the athletes.<br><strong>Details in the source that tell me this:</strong> "Within forty-eight hours, Olympic officials stripped both athletes of their team credentials".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Smith and Carlos designed their podium protest to highlight poverty and racist murders before a world audience.<br><strong>Details in the source that tell me this:</strong> &quot;black socks without shoes to represent Black poverty... Carlos wore beads... to mourn Black victims lynched&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Olympic officials saw Black Power gestures as unacceptable and moved swiftly to punish the athletes.<br><strong>Details in the source that tell me this:</strong> &quot;Within forty-eight hours, Olympic officials stripped both athletes of their team credentials&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 2.4 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -466,31 +558,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">11–17 August 1965</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Marquette Frye’s 1965 arrest ignite six days of Watts riots?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Days after the Voting Rights Act, white police roughly arrested Marquette Frye in Watts → sparked six days of riots</li><li>14,000 National Guardsmen entered Los Angeles to restore order → left 34 dead, 4,000 arrested, and 40 million dollars in damage</li><li>California had no Jim Crow signs yet Watts burned → exposed anger over jobs, policing, and slum housing</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Days after the Voting Rights Act, white police roughly arrested Marquette Frye in Watts → sparked six days of riots</li><li><strong>14,000</strong> National Guardsmen entered Los Angeles to restore order → left 34 dead, <strong>4,000</strong> arrested, and <strong>40 million</strong> dollars in damage</li><li>California had no Jim Crow signs yet Watts burned → exposed anger over jobs, policing, and slum housing</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1966</div></td>
           <td style="width: 34%; font-weight: 700;">What did King’s 1966 Chicago campaign reveal about northern segregation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>King moved into a West Side flat in 1966 → challenged slum landlords, job bias, and racist bank redlining</li><li>Thousands of white residents pelted open-housing marchers with bricks and bottles, hitting King → exposed fierce northern racism</li><li>Mayor Richard Daley offered vague housing promises without enforcement → revealed how stubbornly northern de facto segregation persisted</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>King moved into a West Side flat in <strong>1966</strong> → challenged slum landlords, job bias, and racist bank redlining</li><li>Thousands of white residents pelted open-housing marchers with bricks and bottles, hitting King → exposed fierce northern racism</li><li>Mayor Richard Daley offered vague housing promises without enforcement → revealed how stubbornly northern de facto segregation persisted</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">July 1967</div></td>
           <td style="width: 34%; font-weight: 700;">What did the deadly 1967 Newark and Detroit riots reveal about urban life?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Unrest hit over 150 US cities in summer 1967 → police beating rumours sparked five deadly days in Newark</li><li>A pre-dawn bar raid sparked five days of arson and gunfire in Detroit → left 43 dead and 2,000 hurt</li><li>When local police and state guardsmen lost control → President Johnson sent federal airborne paratroopers and army tanks onto Detroit’s streets</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Unrest hit over 150 US cities in summer <strong>1967</strong> → police beating rumours sparked five deadly days in Newark</li><li>A pre-dawn bar raid sparked five days of arson and gunfire in Detroit → left 43 dead and <strong>2,000</strong> hurt</li><li>When local police and state guardsmen lost control → President Johnson sent federal airborne paratroopers and army tanks onto Detroit’s streets</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">February–March 1968</div></td>
           <td style="width: 34%; font-weight: 700;">What did the 1968 Kerner Report blame for dividing America in two?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Published in February 1968, Governor Otto Kerner’s inquiry rejected conspiracy theories → warned America was splitting into two separate, unequal societies</li><li>Commissioners blamed slum housing, underfunded ghetto schools, joblessness, and harsh white policing → identified white racism as the root cause</li><li>Kerner urged billions for city jobs and homes → Johnson shelved the report because Vietnam drained funds</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Published in <strong>February 1968</strong>, Governor Otto Kerner’s inquiry rejected conspiracy theories → warned America was splitting into two separate, unequal societies</li><li>Commissioners blamed slum housing, underfunded ghetto schools, joblessness, and harsh white policing → identified white racism as the root cause</li><li>Kerner urged billions for city jobs and homes → Johnson shelved the report because Vietnam drained funds</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">4–11 April 1968</div></td>
           <td style="width: 34%; font-weight: 700;">How did King’s April 1968 murder hasten the Fair Housing Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Backing Memphis sanitation workers on 4 April 1968, James Earl Ray shot King dead → sparked riots in 100 cities</li><li>Shaken by national grief and riots days later → Congress quickly passed the 1968 Fair Housing Act</li><li>Legal Jim Crow vanished, affirmative action grew, and Black officials multiplied → yet busing protests, ghetto poverty, and high unemployment persisted</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Backing Memphis sanitation workers on <strong>4 April 1968</strong>, James Earl Ray shot King dead → sparked riots in <strong>100 cities</strong></li><li>Shaken by national grief and riots days later → Congress quickly passed the <strong>1968</strong> Fair Housing Act</li><li>Legal Jim Crow vanished, affirmative action grew, and Black officials multiplied → yet busing protests, ghetto poverty, and high unemployment persisted</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -513,7 +605,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One fundamental reason the Black Power movement grew in popularity was <strong>frustration with northern ghetto poverty and the limits of civil rights laws</strong>. Although the 1964 Civil Rights Act and 1965 Voting Rights Act dismantled Southern Jim Crow, they left untouched the unemployment, overcrowded slum housing, and harsh white policing that triggered the August 1965 Watts riot (leaving 34 dead) and 1967 uprisings across over 150 cities including Newark and Detroit. When Martin Luther King's 1966 Chicago Freedom Movement met bricks and won only a shelved paper deal from Mayor Richard Daley, urban youth concluded peaceful Southern tactics could not solve northern hardship. Therefore, persistent urban deprivation drove growing support for Black Power in the late 1960s.</p><p>A second major driver was <strong>the inspiring nationalist message of Malcolm X and Stokely Carmichael</strong>. Before his February 1965 assassination, Malcolm X and the Black Muslims (Nation of Islam) had preached Black pride and self-defence 'by any means necessary'. Following the June 1966 ambush of James Meredith in Mississippi, SNCC chairman Stokely Carmichael rejected endless beatings and launched chants of 'Black Power', inspiring cultural pride seen globally when Tommie Smith and John Carlos raised black-gloved fists at the 1968 Mexico Olympics. Consequently, militant nationalist leadership widened Black Power's popularity among frustrated youth.</p><p>Finally, Black Power won deep loyalty through <strong>the self-defence patrols and community survival programmes of the Black Panther Party</strong>. Founded in Oakland in October 1966 by Huey Newton and Bobby Seale around their Ten-Point Program, Panthers carried legal firearms to monitor Oakland police while running Free Breakfast for Children schemes feeding twenty thousand pupils across nearly fifty cities, plus free medical clinics. As a result, practical neighbourhood aid and protection against police brutality sharply boosted the Black Power movement's popularity in the late 1960s.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One fundamental reason the Black Power movement grew in popularity was <strong>frustration with northern ghetto poverty and the limits of civil rights laws</strong>. Although the 1964 Civil Rights Act and 1965 Voting Rights Act dismantled Southern Jim Crow, they left untouched the unemployment, overcrowded slum housing, and harsh white policing that triggered the August 1965 Watts riot (leaving 34 dead) and 1967 uprisings across over 150 cities including Newark and Detroit. When Martin Luther King&#39;s 1966 Chicago Freedom Movement met bricks and won only a shelved paper deal from Mayor Richard Daley, urban youth concluded peaceful Southern tactics could not solve northern hardship. Therefore, persistent urban deprivation drove growing support for Black Power in the late 1960s.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second major driver was <strong>the inspiring nationalist message of Malcolm X and Stokely Carmichael</strong>. Before his February 1965 assassination, Malcolm X and the Black Muslims (Nation of Islam) had preached Black pride and self-defence &#39;by any means necessary&#39;. Following the June 1966 ambush of James Meredith in Mississippi, SNCC chairman Stokely Carmichael rejected endless beatings and launched chants of &#39;Black Power&#39;, inspiring cultural pride seen globally when Tommie Smith and John Carlos raised black-gloved fists at the 1968 Mexico Olympics. Consequently, militant nationalist leadership widened Black Power&#39;s popularity among frustrated youth.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Black Power won deep loyalty through <strong>the self-defence patrols and community survival programmes of the Black Panther Party</strong>. Founded in Oakland in October 1966 by Huey Newton and Bobby Seale around their Ten-Point Program, Panthers carried legal firearms to monitor Oakland police while running Free Breakfast for Children schemes feeding twenty thousand pupils across nearly fifty cities, plus free medical clinics. As a result, practical neighbourhood aid and protection against police brutality sharply boosted the Black Power movement&#39;s popularity in the late 1960s.</p>
+      </div>
         </div>
       </div>
 
@@ -522,9 +628,9 @@
           <span>Page 15 &bull; Question 1: Inference from Source</span>
           <span class="tariff-chip">4 Marks (AO3)</span>
         </div>
-        <div class="stem-line">1. Give two things you can infer from Source A about the causes of urban riots in American cities between 1965 and 1968. [4 marks]</div>
+        <div class="stem-line">1. Give two things you can infer from Source A about the riots in American cities between 1965 and 1967. [4 marks]</div>
         <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px; font-style: italic;">
-                 <strong>Printed Source (Contemporary Source):</strong> Since August 1965, where are we going? Where is Watts going? We didn&#39;t burn our own community; we burned the property of white slumlords and merchants who bled our people dry for generations. It was a revolt, not a ...
+                 <strong>Printed Source (Contemporary Source):</strong> Since August 1965, where are we going? Where is Watts going? We didn&#39;t burn our own community; we burned the property of white slumlords and merchants who bled our people dry for generations. It was a revolt, not a...
                </div>
         <div class="clue-box">
           <strong>Edexcel Paper 3 Q1 Tariff (4 Marks — 2 &times; (1m Valid Inference + 1m Supporting Detail)):</strong><br>
@@ -532,11 +638,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Rioters targeted businesses and landlords accused of exploiting residents rather than destroying at random.<br><strong>Details in the source that tell me this:</strong> "burned the property of white slumlords and merchants who bled our people dry".</p><p><strong>(ii) What I can infer:</strong> Routine police abuse and squalid housing drove young Black residents into violent rebellion.<br><strong>Details in the source that tell me this:</strong> "tired of being brutalized by the Los Angeles Police Department, tired of living in rat-infested tenements".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Rioters targeted businesses and landlords accused of exploiting residents rather than destroying at random.<br><strong>Details in the source that tell me this:</strong> &quot;burned the property of white slumlords and merchants who bled our people dry&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Routine police abuse and squalid housing drove young Black residents into violent rebellion.<br><strong>Details in the source that tell me this:</strong> &quot;tired of being brutalized by the Los Angeles Police Department, tired of living in rat-infested tenements&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 2 Assessment &bull; Linked Digital Capstone: lesson_2_4</span>
@@ -563,7 +678,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Source B is highly useful for an enquiry into the causes of the 1965–67 urban riots because it gives an official federal diagnosis of the deep social grievances behind the 'Long Hot Summers'. Warning that America was becoming 'two societies, one black, one white—separate and unequal', the report states 'White institutions created it' and concludes that 'Pervasive discrimination in employment and housing, coupled with routine police harassment' ignited Watts, Newark, and Detroit. From my own knowledge, overcrowded slum housing, chronic Black unemployment, and rough arrests—such as Marquette Frye's arrest in Watts (August 1965, 34 dead) and a police raid in Detroit (July 1967, 43 dead)—sparked disorders across 150 cities. Produced in February 1968 by President Johnson's Kerner Commission after investigating 1967 disorders, its official empirical purpose makes it strong evidence dismissing claims of secret political plots.</p><p>Source C is equally useful because it captures how militant Black Power rhetoric spoke directly to angry urban youth disillusioned with civil rights laws. Addressing young Chicagoans in 1966, Stokely Carmichael condemns 'singing "We Shall Overcome" while his police beat our heads', noting 'The Civil Rights Act did not give our brothers jobs; it did not tear down the rats and roaches' and urging Black Power self-defence. Context confirms that in 1966 Dr King's Chicago Freedom Movement faced bricks in Marquette Park and won only a shelved agreement from Mayor Daley, while Huey Newton and Bobby Seale formed the Black Panthers in October 1966. Spoken at a rally to mobilise urban youths, its fiery tone exaggerates the total failure of non-violence, yet reveals why young residents rejected patience.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for an enquiry into the causes of the 1965–67 urban riots because it gives an official federal diagnosis of the deep social grievances behind the &#39;Long Hot Summers&#39;. Warning that America was becoming &#39;two societies, one black, one white—separate and unequal&#39;, the report states &#39;White institutions created it&#39; and concludes that &#39;Pervasive discrimination in employment and housing, coupled with routine police harassment&#39; ignited Watts, Newark, and Detroit. From my own knowledge, overcrowded slum housing, chronic Black unemployment, and rough arrests—such as Marquette Frye&#39;s arrest in Watts (August 1965, 34 dead) and a police raid in Detroit (July 1967, 43 dead)—sparked disorders across 150 cities. Produced in February 1968 by President Johnson&#39;s Kerner Commission after investigating 1967 disorders, its official empirical purpose makes it strong evidence dismissing claims of secret political plots.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it captures how militant Black Power rhetoric spoke directly to angry urban youth disillusioned with civil rights laws. Addressing young Chicagoans in 1966, Stokely Carmichael condemns &#39;singing &quot;We Shall Overcome&quot; while his police beat our heads&#39;, noting &#39;The Civil Rights Act did not give our brothers jobs; it did not tear down the rats and roaches&#39; and urging Black Power self-defence. Context confirms that in 1966 Dr King&#39;s Chicago Freedom Movement faced bricks in Marquette Park and won only a shelved agreement from Mayor Daley, while Huey Newton and Bobby Seale formed the Black Panthers in October 1966. Spoken at a rally to mobilise urban youths, its fiery tone exaggerates the total failure of non-violence, yet reveals why young residents rejected patience.</p>
+      </div>
         </div>
       </div>
 
@@ -580,7 +704,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The main difference is that Interpretation 1 argues the 1965–67 riots were unpremeditated reactions to ghetto poverty and <em>de facto</em> discrimination, whereas Interpretation 2 argues they were driven by a conscious ideological shift toward militant Black Power. Interpretation 1 blames "intolerable economic despair and de facto segregation in northern ghettos", calling the outbreaks "spontaneous eruptions of economic rage" over slums, "30% youth unemployment", and white policing. Conversely, Interpretation 2 claims violence "was driven primarily by a profound ideological transformation: the rise of Black Power", arguing SNCC and Panther speeches gave "political legitimacy to rebellion".</p></p>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues the 1965–67 riots were unpremeditated reactions to ghetto poverty and <em>de facto</em> discrimination, whereas Interpretation 2 argues they were driven by a conscious ideological shift toward militant Black Power. Interpretation 1 blames &quot;intolerable economic despair and de facto segregation in northern ghettos&quot;, calling the outbreaks &quot;spontaneous eruptions of economic rage&quot; over slums, &quot;30% youth unemployment&quot;, and white policing. Conversely, Interpretation 2 claims violence &quot;was driven primarily by a profound ideological transformation: the rise of Black Power&quot;, arguing SNCC and Panther speeches gave &quot;political legitimacy to rebellion&quot;.</p>
         </div>
       </div>
 
@@ -596,7 +720,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Interpretations 1 and 2 give different views because the historians gave weight to different primary evidence when explaining the 1965–67 riots. Interpretation 1 relied on socio-economic investigations such as Source B, the Kerner Report warning of "Pervasive discrimination in employment and housing, coupled with routine police harassment", supporting his focus on "intolerable economic despair and de facto segregation". By contrast, Interpretation 2 focused on militant speeches like Source C, where Stokely Carmichael declares "Non-violence has failed" and urges youth to "defend themselves", corroborating Interpretation 2's emphasis on "Black Power and militant Black nationalism".</p></p>
+          <p class="wagoll-single-p">Interpretations 1 and 2 give different views because the historians gave weight to different primary evidence when explaining the 1965–67 riots. Interpretation 1 relied on socio-economic investigations such as Source B, the Kerner Report warning of &quot;Pervasive discrimination in employment and housing, coupled with routine police harassment&quot;, supporting his focus on &quot;intolerable economic despair and de facto segregation&quot;. By contrast, Interpretation 2 focused on militant speeches like Source C, where Stokely Carmichael declares &quot;Non-violence has failed&quot; and urges youth to &quot;defend themselves&quot;, corroborating Interpretation 2&#39;s emphasis on &quot;Black Power and militant Black nationalism&quot;.</p>
         </div>
       </div>
 
@@ -616,12 +740,31 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;"><p>I agree with Interpretation 2 only to a limited extent because, while Black Power rhetoric sharpened militant defiance after 1966, entrenched ghetto poverty, <em>de facto</em> discrimination, and police brutality were the deeper causes that sparked the urban riots in the first place.</p><p>Interpretation 2 offers a useful political insight by arguing the unrest "was driven primarily by a profound ideological transformation: the rise of Black Power and militant Black nationalism". Interpretation 2 conveys this view by using strong, active language—such as "profound ideological transformation" and "conscious acts of defiance"—to present urban rioters as politically motivated actors rejecting King's integrationism rather than merely reactive crowds. From my own knowledge, Malcolm X's calls for self-defence 'by any means necessary' resonated deeply across northern ghettos before his 1965 assassination. After Stokely Carmichael raised the 'Black Power' cry in June 1966, Huey Newton and Bobby Seale founded the Black Panther Party in Oakland in October 1966 to monitor white police and issue their Ten-Point Program, encouraging bolder street resistance during the 1967 Newark and Detroit clashes.</p><p>However, Interpretation 1 provides a much stronger explanation of root causes by showing the rebellions were "spontaneous eruptions of economic rage against living conditions that legislative civil rights acts had left untouched". Interpretation 1 conveys his argument through vivid socio-economic detail—highlighting "dilapidated tenement housing", "30% youth unemployment", "bank redlining", and "routine brutality"—and exposes a decisive timing flaw in Interpretation 2. Context confirms that the huge Watts uprising in Los Angeles (11–16 August 1965, leaving 34 dead, $40 million in damage, and 4,000 arrests) erupted five days after the Voting Rights Act and ten months <em>before</em> Carmichael even coined 'Black Power'. Moreover, the 1968 Kerner Commission warned America was moving toward "two societies" and concluded that across 150 cities in 1967—including Newark (26 dead) and Detroit (43 dead)—unrest stemmed from white institutional racism and rough police arrests, worsened by the failure of King's 1966 Chicago housing marches under Mayor Daley.</p><p>In conclusion, judged by both chronological timing and underlying causes, I agree with Interpretation 2 only to a limited extent. Militant Black Power ideas (Interpretation 2) gave angry urban youth political slogans and defiance from 1966 onwards, yet the primary cause of the 1965–67 riots was long-standing <em>de facto</em> ghetto poverty, slum housing, and routine police brutality (Interpretation 1).</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Introduction — Line of Argument</div>
+        <p>I agree with Interpretation 2 only to a limited extent because, while Black Power rhetoric sharpened militant defiance after 1966, entrenched ghetto poverty, <em>de facto</em> discrimination, and police brutality were the deeper causes that sparked the urban riots in the first place.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 offers a useful political insight by arguing the unrest &quot;was driven primarily by a profound ideological transformation: the rise of Black Power and militant Black nationalism&quot;. Interpretation 2 conveys this view by using strong, active language—such as &quot;profound ideological transformation&quot; and &quot;conscious acts of defiance&quot;—to present urban rioters as politically motivated actors rejecting King&#39;s integrationism rather than merely reactive crowds. From my own knowledge, Malcolm X&#39;s calls for self-defence &#39;by any means necessary&#39; resonated deeply across northern ghettos before his 1965 assassination. After Stokely Carmichael raised the &#39;Black Power&#39; cry in June 1966, Huey Newton and Bobby Seale founded the Black Panther Party in Oakland in October 1966 to monitor white police and issue their Ten-Point Program, encouraging bolder street resistance during the 1967 Newark and Detroit clashes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Competing Factor</div>
+        <p>However, Interpretation 1 provides a much stronger explanation of root causes by showing the rebellions were &quot;spontaneous eruptions of economic rage against living conditions that legislative civil rights acts had left untouched&quot;. Interpretation 1 conveys his argument through vivid socio-economic detail—highlighting &quot;dilapidated tenement housing&quot;, &quot;30% youth unemployment&quot;, &quot;bank redlining&quot;, and &quot;routine brutality&quot;—and exposes a decisive timing flaw in Interpretation 2. Context confirms that the huge Watts uprising in Los Angeles (11–16 August 1965, leaving 34 dead, $40 million in damage, and 4,000 arrests) erupted five days after the Voting Rights Act and ten months <em>before</em> Carmichael even coined &#39;Black Power&#39;. Moreover, the 1968 Kerner Commission warned America was moving toward &quot;two societies&quot; and concluded that across 150 cities in 1967—including Newark (26 dead) and Detroit (43 dead)—unrest stemmed from white institutional racism and rough police arrests, worsened by the failure of King&#39;s 1966 Chicago housing marches under Mayor Daley.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, judged by both chronological timing and underlying causes, I agree with Interpretation 2 only to a limited extent. Militant Black Power ideas (Interpretation 2) gave angry urban youth political slogans and defiance from 1966 onwards, yet the primary cause of the 1965–67 riots was long-standing <em>de facto</em> ghetto poverty, slum housing, and routine police brutality (Interpretation 1).</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

@@ -12,18 +12,24 @@
     @page { size: A4 portrait; margin: 0; }
     body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     .ms-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       overflow: hidden; page-break-after: always; break-after: page;
-      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: flex-start;
       background: #ffffff;
     }
     .ms-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     .ms-hdr { border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: baseline; }
     .ms-panel { border: 1.2px solid #cbd5e1; border-radius: 4px; overflow: hidden; margin-bottom: 5px; background: #ffffff; }
-    .ms-bar { background: #0f284e; color: #ffffff; padding: 2.5px 8px; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
+    .ms-bar { background: #0f284e; color: #ffffff; padding: calc(2.5px * var(--s)) 8px; font-size: calc(7.2pt * var(--s)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
     .ms-bar.red { background: #991b1b; }
-    .ms-body { padding: 5px 8px; font-size: 7.6pt; line-height: 1.32; color: #1e293b; }
-    .ms-footer { border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
+    .ms-body { padding: calc(5px * var(--s)) 8px; font-size: calc(7.6pt * var(--s)); line-height: 1.32; color: #1e293b; }
+    .ms-factor-table { width: 100%; border-collapse: collapse; font-size: calc(7.4pt * var(--s)); line-height: 1.28; }
+    .ms-factor-table th, .ms-factor-table td { padding: calc(3.5px * var(--s)) 6px; border: 1px solid #cbd5e1; text-align: left; }
+    .ms-exam-body { display: flex; flex-direction: column; gap: calc(4px * var(--s)); }
+    .ms-p6-essay { font-size: calc(7.0pt * var(--s)); line-height: 1.25; }
+    .ms-p6-recall { display: grid; grid-template-columns: 1fr 1fr; gap: calc(3px * var(--s)) 10px; font-size: calc(6.85pt * var(--s)); line-height: 1.22; }
+    .ms-footer { margin-top: auto; border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
   </style>
 
 </head>
@@ -31,9 +37,9 @@
   
   <div class="ms-page">
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
-      <div class="ms-hdr">
+      <div class="ms-hdr" data-department-name="The History Department">
         <div>
-          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Teacher Mark Scheme &amp; Model Solutions &bull; Part 3 (1789–1900)</div>
+          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;"><span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Model Solutions &bull; Part 3 (1789–1900)</div>
           <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">Reform and Reformers — Workbook Answer Key</h1>
         </div>
         <span style="background:#0f284e;color:#fff;font-size:7.4pt;font-weight:900;padding:2px 8px;border-radius:3px;">Matches 16p Pupil Workbook</span>
@@ -45,57 +51,57 @@
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;border-bottom:1px solid #cbd5e1;padding-bottom:5px;margin-bottom:5px;">
             <div><strong>1819:</strong> Peterloo Massacre (Manchester)</div><div><strong>1832:</strong> Great Reform Act drops boroughs</div><div><strong>1833:</strong> Slavery Abolition &amp; Factory Act</div><div><strong>1834:</strong> Six Tolpuddle Martyrs exiled</div><div><strong>1848:</strong> Third Chartist Petition rejected</div><div><strong>1888:</strong> Matchgirls spark New Unionism</div>
           </div>
-          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across 1789–1900 (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication & Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
+          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across 1789–1900 (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication &amp; Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar red"><span>Page 12 Answer Key &bull; 7-Factor Thematic Workout Exemplar Responses</span><span>Model Factor Examples</span></div>
         <div class="ms-body">
-          <table style="width:100%;border-collapse:collapse;font-size:7.4pt;">
+          <table class="ms-factor-table">
             <thead>
               <tr style="background:#f1f5f9;">
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:25mm;">Factor</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;">Core Part 3 Focus</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:54mm;">Accepted Student Example (Col. 3)</th>
+                <th style="width:25mm;">Factor</th>
+                <th>Core Part 3 Focus</th>
+                <th style="width:54mm;">Accepted Student Example (Col. 3)</th>
               </tr>
             </thead>
             <tbody>
               
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Communication</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Cobbett’s 2d Register, Northern Star, Penny Post leaflets, &amp; Annie Besant’s press exposés.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Northern Star weekly sales 50k+</td>
+                    <td style="font-weight:800;color:#0f284e;">Communication</td>
+                    <td>Cobbett’s 2d Register, Northern Star, Penny Post leaflets, &amp; Annie Besant’s press exposés.</td>
+                    <td style="font-weight:700;">Northern Star weekly sales 50k+</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">The Economy</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">1815 Corn Law bread prices, 1834 workhouse hardship, 7s wages, and phossy-jaw factory fines.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1834 Tolpuddle 7s wages &amp; 1888 Strike</td>
+                    <td style="font-weight:800;color:#0f284e;">The Economy</td>
+                    <td>1815 Corn Law bread prices, 1834 workhouse hardship, 7s wages, and phossy-jaw factory fines.</td>
+                    <td style="font-weight:700;">1834 Tolpuddle 7s wages &amp; 1888 Strike</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Government</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Six Acts repression vs Earl Grey (1832), Disraeli (1867), Gladstone (1872 Secret Ballot).</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1848 85,000 special constables</td>
+                    <td style="font-weight:800;color:#0f284e;">Government</td>
+                    <td>Six Acts repression vs Earl Grey (1832), Disraeli (1867), Gladstone (1872 Secret Ballot).</td>
+                    <td style="font-weight:700;">1848 85,000 special constables</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Ideas</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Charter Six Points, end of laissez-faire workplace indifference, and solidarity of unskilled unions.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1846 Corn Law repeal free trade</td>
+                    <td style="font-weight:800;color:#0f284e;">Ideas</td>
+                    <td>Charter Six Points, end of laissez-faire workplace indifference, and solidarity of unskilled unions.</td>
+                    <td style="font-weight:700;">1846 Corn Law repeal free trade</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Chance</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Cholera outbreaks &amp; Irish Famine (1845) pushed Peel’s sanitary and Corn Law repeals urgently.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1831 Paris revolution contagion fear</td>
+                    <td style="font-weight:800;color:#0f284e;">Chance</td>
+                    <td>Cholera outbreaks &amp; Irish Famine (1845) pushed Peel’s sanitary and Corn Law repeals urgently.</td>
+                    <td style="font-weight:700;">1831 Paris revolution contagion fear</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">War &amp; Peace</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Napoleonic demobilisation unemployment ignited post-1815 radical crowds at Spa Fields &amp; Peterloo.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Post-Waterloo soldier discharge</td>
+                    <td style="font-weight:800;color:#0f284e;">War &amp; Peace</td>
+                    <td>Napoleonic demobilisation unemployment ignited post-1815 radical crowds at Spa Fields &amp; Peterloo.</td>
+                    <td style="font-weight:700;">Post-Waterloo soldier discharge</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Individuals</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Wilberforce, Equiano, Lord Shaftesbury, Elizabeth Fry, William Lovett, O’Connor &amp; Sarah Chapman.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Mary Prince, Chadwick &amp; Ben Tillett</td>
+                    <td style="font-weight:800;color:#0f284e;">Individuals</td>
+                    <td>Wilberforce, Equiano, Lord Shaftesbury, Elizabeth Fry, William Lovett, O’Connor &amp; Sarah Chapman.</td>
+                    <td style="font-weight:700;">Mary Prince, Chadwick &amp; Ben Tillett</td>
                   </tr>
             </tbody>
           </table>
@@ -105,7 +111,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -121,7 +127,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 4 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1789–1815 &bull; Old Corruption &amp; War Fear):</strong> Uninhabited rotten boroughs like Old Sarum elected two MPs while Manchester had zero, and 1815 Corn Laws raised bread prices for hungry postwar families.</div><div style="margin-bottom:2.5px;"><strong>Q2 (16 Aug 1819 &bull; Peterloo Massacre):</strong> Cavalry charged 60,000 peaceful Manchester protesters killing eighteen at Peterloo in August 1819, followed swiftly by Tory Six Acts curbing papers and rallies.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1830–1832 &bull; Reform Crisis &amp; Bristol):</strong> Cross-class Political Unions, Francis Place’s bank-run threat, and burning buildings in 1831 Bristol Reform Riots terrified lords into passing Grey’s Reform Bill.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jun 1832 &bull; Great Reform Act Terms):</strong> The 1832 Act abolished 56 rotten boroughs and enfranchised Manchester, yet £10 property thresholds kept working men and all women barred without a secret ballot.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1832–1867 &bull; Further Reform &amp; 1867 Act):</strong> 1832 proved ancient voting laws could change, sparking Reform League protests until Disraeli’s 1867 Second Reform Act doubled voters to one in three men.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1789–1815 &bull; Old Corruption &amp; War Fear):</strong> Uninhabited <strong>rotten boroughs</strong> like Old Sarum elected two MPs while Manchester had zero, and <strong>1815</strong> Corn Laws raised bread prices for hungry postwar families.</div><div style="margin-bottom:2.5px;"><strong>Q2 (16 Aug 1819 &bull; Peterloo Massacre):</strong> Cavalry charged <strong>60,000</strong> peaceful Manchester protesters killing eighteen at Peterloo in <strong>August 1819</strong>, followed swiftly by Tory Six Acts curbing papers and rallies.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1830–1832 &bull; Reform Crisis &amp; Bristol):</strong> Cross-class Political Unions, Francis Place’s bank-run threat, and burning buildings in <strong>1831</strong> Bristol Reform Riots terrified lords into passing Grey’s Reform Bill.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jun 1832 &bull; Great Reform Act Terms):</strong> The <strong>1832</strong> Act abolished 56 rotten boroughs and enfranchised Manchester, yet <strong>£10</strong> property thresholds kept working men and all women barred without a secret ballot.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1832–1867 &bull; Further Reform &amp; 1867 Act):</strong> <strong>1832</strong> proved ancient voting laws could change, sparking Reform League protests until Disraeli’s <strong>1867</strong> Second Reform Act doubled voters to one in three men.</div>
         </div>
       </div>
 
@@ -135,7 +141,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 5 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Short-Term (1832): Ended notorious rotten boroughs like Old Sarum and enfranchised Manchester &amp; Birmingham—yet £10 property rules excluded working-class men, barred women legally, and kept open voting. &bull; Long-Term Significance (1832–1867+): Shattered the old aristocratic constitution’s permanence; worker anger sparked Chartism (1838), paving directly toward Disraeli’s 1867 Second Reform Act.
@@ -147,7 +153,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -163,7 +169,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 6 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1832–1838 &bull; Why Workers Turned Chartist):</strong> Betrayed by 1832’s £10 bar, shocked by prison-like 1834 Poor Law workhouses, and inspired by Tolpuddle, William Lovett drafted the 1838 People’s Charter.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1838–1842 &bull; Moral vs Physical Force):</strong> Chartists campaigned for Six Points (manhood vote, secret ballot, MP pay, equal seats, no property limit, annual polls) yet split between Moral and Physical Force.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1839–1842 &bull; Petitions &amp; Newport Rising):</strong> After Parliament rejected 1.28m signatures in 1839, troops killed 22 at Newport’s Westgate Hotel, and Peel’s railway-deployed police crushed 1842 strikes.</div><div style="margin-bottom:2.5px;"><strong>Q4 (10 Apr 1848 &bull; Kennington Common 1848):</strong> Blocked by Wellington’s 85,000 constables at Kennington Common (1848), O’Connor disbanded calmly and clerks mocked forged names before Cuffay was transported.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1850s–1918 &bull; Short &amp; Long-Term Impact):</strong> Short-term divisions and 1850s prosperity ended Chartist rallies, yet mass organising laid foundations for five of six Chartist Points becoming law by 1918.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1832–1838 &bull; Why Workers Turned Chartist):</strong> Betrayed by <strong>1832</strong>’s £10 bar, shocked by prison-like <strong>1834</strong> Poor Law workhouses, and inspired by Tolpuddle, William Lovett drafted the 1838 People’s Charter.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1838–1842 &bull; Moral vs Physical Force):</strong> Chartists campaigned for Six Points (manhood vote, <strong>secret ballot</strong>, MP pay, equal seats, no property limit, annual polls) yet split between Moral and <strong>Physical Force</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1839–1842 &bull; Petitions &amp; Newport Rising):</strong> After Parliament rejected 1.28m signatures in <strong>1839</strong>, troops killed 22 at Newport’s Westgate Hotel, and Peel’s railway-deployed police crushed <strong>1842</strong> strikes.</div><div style="margin-bottom:2.5px;"><strong>Q4 (10 Apr 1848 &bull; Kennington Common 1848):</strong> Blocked by Wellington’s <strong>85,000</strong> constables at Kennington Common (<strong>1848</strong>), O’Connor disbanded calmly and clerks mocked forged names before Cuffay was transported.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1850s–1918 &bull; Short &amp; Long-Term Impact):</strong> Short-term divisions and 1850s prosperity ended Chartist rallies, yet mass organising laid foundations for five of six Chartist Points becoming law by <strong>1918</strong>.</div>
         </div>
       </div>
 
@@ -177,7 +183,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 7 Exam Task (8 marks · 10 mins (AQA Paper 2A Q1)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source B to a historian studying the nature and scale of Chartism in 1848?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Content Utility: Live photograph confirms a huge, orderly, peaceful assembly gathered calmly around banner-draped speaker wagons rather than rioting with weapons. &bull; Provenance &amp; Context: Taken live on 10 April 1848 by William Kilburn for Queen Victoria’s royal curiosity; captures only part of the field cleanly and misses Wellington’s 85,000 constables sealing Westminster Bridge and the mocked 1848 petition rejection.
@@ -189,7 +195,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -205,7 +211,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 8 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1787–1833 &bull; Anti-Slavery Movement):</strong> Black survivors like Equiano and Mary Prince, Wedgwood medallions, Heyrick’s 300,000-family sugar boycott, and Wilberforce’s bills ended slavery in 1807 and 1833.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1838–1846 &bull; Anti-Corn Law League):</strong> Funded by factory owners, Cobden and Bright used railways, Penny Post leaflets, and rallies alongside the 1845 Irish Potato Famine to push Peel into 1846 repeal.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1830–1850 &bull; Factory Reformers):</strong> Oastler’s &quot;Yorkshire Slavery&quot; articles and Sadler’s 1832 child testimony backed Shaftesbury’s bills, winning paid inspectors (1833), Mines Act (1842), and Ten Hours (1847).</div><div style="margin-bottom:2.5px;"><strong>Q4 (1813–1875 &bull; Social Reformers):</strong> Elizabeth Fry introduced schools at Newgate leading to the 1823 Gaols Act, while Edwin Chadwick’s 1842 poverty report paved the way to the compulsory 1875 Health Act.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1787–1875 &bull; Why Campaigns Won):</strong> Narrow single-issue aims avoided scaring MPs over votes, pairing undeniable human testimony and boycotts with wealthy backers or sympathetic Westminster allies.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1787–1833 &bull; Anti-Slavery Movement):</strong> Black survivors like Equiano and Mary Prince, Wedgwood medallions, Heyrick’s 300,000-family sugar boycott, and Wilberforce’s bills ended slavery in <strong>1807</strong> and <strong>1833</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1838–1846 &bull; Anti-Corn Law League):</strong> Funded by factory owners, Cobden and Bright used railways, Penny Post leaflets, and rallies alongside the <strong>1845</strong> Irish Potato Famine to push Peel into <strong>1846</strong> repeal.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1830–1850 &bull; Factory Reformers):</strong> Oastler’s &quot;Yorkshire Slavery&quot; articles and Sadler’s <strong>1832</strong> child testimony backed Shaftesbury’s bills, winning paid inspectors (<strong>1833</strong>), Mines Act (1842), and Ten Hours (1847).</div><div style="margin-bottom:2.5px;"><strong>Q4 (1813–1875 &bull; Social Reformers):</strong> Elizabeth Fry introduced schools at Newgate leading to the <strong>1823</strong> Gaols Act, while Edwin Chadwick’s <strong>1842</strong> poverty report paved the way to the compulsory 1875 Health Act.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1787–1875 &bull; Why Campaigns Won):</strong> Narrow single-issue aims avoided scaring MPs over votes, pairing undeniable human testimony and boycotts with wealthy backers or sympathetic Westminster allies.</div>
         </div>
       </div>
 
@@ -219,7 +225,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 9 Exam Task (8 marks · 10 mins (AQA Paper 2A Q3)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain two ways in which the Anti-Slavery movement (1787–1833) and the Anti-Corn Law League (1838–1846) were similar.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Similarity 1 — Mass Persuasion &amp; Parliamentary Champions: Compare Equiano/Mary Prince memoirs, Wedgwood cameos + Wilberforce MPs with Cobden’s Penny Post pamphlets, Exeter Hall rallies + Peel’s repeal. &bull; Similarity 2 — Economic/Consumer Arguments &amp; Single-Issue Focus: Compare Anti-Slavery 300,000 sugar boycott hitting plantation profits with Anti-Corn Law uniting factory owners &amp; workers on cheap untaxed bread—winning statutory success peacefully.
@@ -231,7 +237,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -247,7 +253,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 10 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1824–1834 &bull; Early Unions &amp; GNCTU):</strong> After 1824 legalised unions, Robert Owen united 500,000 workers in the 1834 Grand National Consolidation Trades Union (GNCTU), before lockouts collapsed it quickly.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1834–1838 &bull; Tolpuddle Martyrs):</strong> Dorset labourers led by George Loveless got seven years’ exile under a 1797 oath law for forming a farm union, until 800,000 petitioners forced pardons.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1851–1875 &bull; New Model Unions):</strong> Respectable high-fee New Model Unions (ASE 1851) funded sickness benefits and avoided strikes, winning 1871–75 legal rights while shutting out low-paid casual hands.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1888–1889 &bull; Match Girls &amp; Dockers’ Strikes):</strong> Sarah Chapman and Annie Besant’s 1888 Matchgirls’ strike plus Ben Tillett’s 1889 Dockers’ Strike (&quot;Dockers’ Tanner&quot;) won outright using cheap dues and solidarity.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1890–1900 &bull; Impact of Trade Unionism):</strong> Union membership doubled toward two million as unskilled trades organised, prompting TUC delegates in 1900 to found the Labour Representation Committee inside Parliament.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1824–1834 &bull; Early Unions &amp; GNCTU):</strong> After <strong>1824</strong> legalised unions, Robert Owen united 500,000 workers in the <strong>1834</strong> Grand National Consolidation Trades Union (GNCTU), before lockouts collapsed it quickly.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1834–1838 &bull; Tolpuddle Martyrs):</strong> Dorset labourers led by George Loveless got seven years’ exile under a <strong>1797</strong> oath law for forming a farm union, until <strong>800,000</strong> petitioners forced pardons.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1851–1875 &bull; New Model Unions):</strong> Respectable high-fee New Model Unions (ASE <strong>1851</strong>) funded sickness benefits and avoided strikes, winning <strong>1871–75</strong> legal rights while shutting out low-paid casual hands.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1888–1889 &bull; Match Girls &amp; Dockers’ Strikes):</strong> Sarah Chapman and Annie Besant’s <strong>1888</strong> Matchgirls’ strike plus Ben Tillett’s <strong>1889</strong> Dockers’ Strike (&quot;Dockers’ Tanner&quot;) won outright using cheap dues and solidarity.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1890–1900 &bull; Impact of Trade Unionism):</strong> Union membership doubled toward two million as unskilled trades organised, prompting TUC delegates in <strong>1900</strong> to found the <strong>Labour Representation Committee</strong> inside Parliament.</div>
         </div>
       </div>
 
@@ -261,8 +267,8 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 11 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
-          <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of New Unionism (the match girls’ and dockers’ strikes) in the development of workers’ rights.</div>
+        <div class="ms-body ms-exam-body">
+          <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Short-Term Impact (1888–89): Proved low-paid unskilled women (Matchgirls, Sarah Chapman/Besant) and casual dockers (Ben Tillett’s 6d Tanner) could strike and win via public sympathy and cross-union funds. &bull; Long-Term Significance (1890s–1900s): Doubled national union membership toward two million, sparked gasworkers/women’s unions, and drove unions to found the 1900 Labour Representation Committee.
           </div>
@@ -273,7 +279,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -288,7 +294,7 @@
 
       <div class="ms-panel">
         <div class="ms-bar red"><span>Pages 13–14 Question 4 Model Essay (16 / 16 + 4 SPaG)</span><span>Multi-Factor + Multi-Part</span></div>
-        <div class="ms-body" style="font-size:7.0pt;line-height:1.25;">
+        <div class="ms-body ms-p6-essay">
           <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: Has communication been the main factor in the development of protest and workers’ rights between c1789 and 1900? Explain your answer with reference to communication and other factors.</div>
           <div>Communication acted as the decisive force multiplier transforming fragmented nineteenth-century protests into coordinated national movements—echoing how Thomas Paine’s 1776 Common Sense earlier united thirteen American colonies. From 1816, William Cobbett’s two-penny Political Register bypassed the Six Acts’ taxes to teach artisans why Old Sarum mocked unrepresented Manchester. Similarly, the Anti-Slavery movement weaponised Olaudah Equiano and Mary Prince’s published narratives, Josiah Wedgwood’s cameos, and Elizabeth Heyrick’s 1824 boycotts; the Anti-Corn Law League saturated electors through the 1840 Penny Post; Chartists rallied nationwide through Feargus O’Connor’s 50,000-circulation Northern Star; and Annie Besant’s investigative journalism in 1888 shamed Bryant and May into yielding to Sarah Chapman’s matchgirls inside two weeks. Even so, communication remained reactive without urgent economic grievances lighting public anger first. Just as 1381 peasants rose over the Poll Tax and 1765 colonists rebelled over Stamp Act debt, working Britons mobilised primarily around bread prices under the 1815 Corn Laws, 1834 Tolpuddle farm wage cuts down to seven shillings, 1834 Poor Law workhouses, and toxic &quot;phossy jaw&quot; conditions—while the 1845 Irish Potato Famine finally persuaded Sir Robert Peel to repeal the Corn Laws where pamphlets alone had stalled. Funding also proved vital: northern factory bosses financed Richard Cobden’s League into rapid 1846 victory while steep ASE dues bought 1871–75 trade-union laws years before poor casual dockers could sustain strikes. Crucially, government choices and fearless individuals decided when protest translated into lasting law. When Conservative governments deployed railways and 85,000 special constables at Kennington Common (1848) or transported William Cuffay and the Tolpuddle Martyrs, mass protest stalled short term. Yet persistent campaigners inside and outside Westminster—including Lord Shaftesbury, Elizabeth Fry, Ben Tillett, and Benjamin Disraeli in 1867—converted printed exposure into lasting reform statutes. Therefore, while economic hardship sparked resistance and individuals plus government shaped its speed, mass communication remained the essential bridge turning local workplace injustice into national British reform.</div>
         </div>
@@ -296,7 +302,7 @@
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar"><span>Page 15 Answer Key &bull; 16 Rapid Recall Check Answers</span><span>1 Mark Each</span></div>
-        <div class="ms-body" style="display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:6.8pt;line-height:1.22;">
+        <div class="ms-body ms-p6-recall">
           <div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>1. [KT 3.1]:</strong> Fewer than four hundred thousand landowners
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -312,7 +318,7 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>7. [KT 3.2]:</strong> Kennington Common (South London)
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>8. [KT 3.2]:</strong> 1872
+                <strong>8. [KT 3.2]:</strong> <strong>1872</strong>
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>9. [KT 3.3]:</strong> &quot;Am I Not a Man and a Brother?&quot;
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -320,11 +326,11 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>11. [KT 3.3]:</strong> Newgate Gaol
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>12. [KT 3.3]:</strong> Unlike 1839 Newport Chartists who threatened revolution
+                <strong>12. [KT 3.3]:</strong> Unlike <strong>1839</strong> Newport Chartists who threatened revolution
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>13. [KT 3.4]:</strong> Robert Owen
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>14. [KT 3.4]:</strong> Seven years’ transportation to Australia; overturned after 800,000 signatures and London marches
+                <strong>14. [KT 3.4]:</strong> Seven years’ transportation to Australia; overturned after <strong>800,000</strong> signatures and London marches
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>15. [KT 3.4]:</strong> &quot;Phossy jaw&quot; (rotting jawbone and chronic poisoning)
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -333,7 +339,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 3: 1789–1900) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
   </div>
 </body>
 </html>

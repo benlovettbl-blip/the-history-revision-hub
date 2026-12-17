@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,150 +70,376 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 1: The Origins of the Cold War, 1941–58
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P4 / 1HI0/P4)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 1: The Origins of the Cold War, 1941–58
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P4 / 1HI0/P4)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Operation Vittles — C-54 Skymaster Approaching Tempelhof, West Berlin (1948–1949)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • Edexcel 1HI0/P4 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>Why was Stalin unwilling to order Soviet fighter planes to shoot down unarmed Western cargo aircraft over East Germany?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Operation Vittles — C-54 Skymaster Approaching Tempelhof, West Berlin (1948–1949)) — Class Discussion:</strong> <em>Why was Stalin unwilling to order Soviet fighter planes to shoot down unarmed Western cargo aircraft over East Germany?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Grand Alliance &amp; Wartime Conferences, 1941–45</td>
+          <td>Multi-party <strong>capitalism</strong> clashed directly with Stalin’s one-party Communist dictatorship and command economy</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Telegrams, Satellite States, Truman Doctrine &amp; Marshall Plan, 1946–48</td>
+          <td>Stalin’s <strong>February 1946</strong> claim that capitalism made war inevitable alarmed leaders in Washington</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</td>
+          <td>Four-power Berlin sat 100 miles inside the Soviet zone, relying on Western transit routes</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Hungarian Uprising &amp; International Reaction, 1956</td>
+          <td>Mátyás Rákosi’s ÁVH arrested <strong>380,000</strong> citizens, executed thousands, censored newspapers, and jailed Cardinal Mindszenty</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">The Grand Alliance & Wartime Conferences, 1941–45</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Grand Alliance &amp; Wartime Conferences, 1941–45</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did the wartime Grand Alliance unravel between Tehran (1943) and Potsdam (1945)?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Potsdam Conference (1945). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1941–1943</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the 1941 Grand Alliance built on fragile foundations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Multi-party <strong>capitalism</strong> clashed directly with Stalin’s one-party Communist dictatorship and command economy</li><li><strong>1918</strong> Western Civil War intervention and Stalin’s <strong>1939</strong> Nazi-Soviet Pact bred deep mutual suspicion</li><li>Hitler’s <strong>June 1941</strong> invasion and Pearl Harbor forced a purely temporary marriage of convenience</li><li>Despite US Lend-Lease aid, Stalin suspected allies delayed invading France to bleed Russia dry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1943</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Roosevelt and Stalin reach agreement at Tehran in 1943?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Britain and America promised a <strong>Second Front</strong> into Nazi-occupied France by <strong>May 1944</strong></li><li>Roosevelt sided with Stalin to block Churchill’s rival proposal to invade through the Balkans</li><li>Stalin pledged Soviet war against Japan after Nazi defeat and backed Roosevelt’s United Nations</li><li>Allies let Moscow keep eastern Poland seized in <strong>1939</strong> → compensated Poland westward with German land</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Roosevelt, Churchill, and Stalin agree and dispute at Yalta in 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Defeated Germany and Berlin deep inside the Soviet zone split into four occupation zones</li><li>Set German <strong>reparations</strong> at $20 billion—half for Moscow—and confirmed Soviet entry against Japan</li><li>Stalin signed the <strong>Declaration on Liberated Europe</strong> → promised democratic free elections across Eastern Europe</li><li>Stalin backed Communist Lublin Poles for buffer security, clashing with Churchill’s exiled London Poles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">July 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused relations to sour at the Potsdam Conference in July 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazi Germany’s defeat removed the shared existential threat holding the rival superpowers together</li><li>Fiercely anti-communist Truman replaced Roosevelt, while Attlee defeated Churchill midway through the summit</li><li>Truman confronted Stalin for arresting non-communist Poles and installing a Communist regime in Warsaw</li><li>Truman blocked heavy western German <strong>reparations</strong> → restricted each power mainly to its own zone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did the US atomic bomb reshape superpower relations in 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Successful 16 July atomic test meant Washington no longer needed Red Army help against Japan</li><li>Truman boasted of unusual destructive force on 24 July, though Manhattan Project spies already briefed Stalin</li><li>Hiroshima and Nagasaki forced Japan’s surrender without Soviet mainland occupation → seen as atomic intimidation</li><li>US nuclear monopoly backfired → drove Stalin to tighten Eastern Europe and build a Soviet bomb</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Potsdam Conference (1945). [4 marks]</div>
+        </div>
         <div class="model-box">
           
           <div class="wagoll-label" style="">Option A (4/4): Divided Zones → Soviet Eastern Bloc Buffer (1945–48):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Potsdam Conference in July–August 1945 was a breakdown in superpower trust that led Stalin to tighten Communist control across Eastern Europe and divided Germany. After President Truman confronted Stalin over Poland following America’s atomic test and blocked heavy reparations from Western zones, Stalin accelerated one-party Soviet satellite takeovers across his buffer zone (1945–48), sparking the 1946 Long and Novikov Telegrams.</p>
+          <p class="wagoll-single-p">One consequence of the Potsdam Conference in July–August 1945 was a breakdown in superpower trust that led Stalin to tighten Communist control across Eastern Europe and divided Germany. After President Truman confronted Stalin over Poland following America’s atomic test and blocked heavy reparations from Western zones, Stalin accelerated one-party Soviet satellite takeovers across his buffer zone (1945–48), sparking the 1946 Long and Novikov Telegrams.</p>
 
           <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Economic Reparations Split Across Germany:</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Potsdam Conference in July–August 1945 was the economic division of occupied Germany along superpower lines. Because President Truman blocked Joseph Stalin’s demand for crippling reparations from Western Germany—fearing poverty would breed communism—each power extracted reparations mainly from its own zone, stripping the Soviet east of machinery while Western zones rebuilt separately.</p>
+          <p class="wagoll-single-p">One consequence of the Potsdam Conference in July–August 1945 was the economic division of occupied Germany along superpower lines. Because President Truman blocked Joseph Stalin’s demand for crippling reparations from Western Germany—fearing poverty would breed communism—each power extracted reparations mainly from its own zone, stripping the Soviet east of machinery while Western zones rebuilt separately.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of the Tehran, Yalta and Potsdam conferences in the years 1943–45. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of the Tehran, Yalta and Potsdam conferences in the years 1943–45. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the Tehran Conference (1943) &bull; the development of the atomic bomb (1945)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, at the Tehran Conference in November 1943, the shared urgent goal of defeating Nazi Germany drove Roosevelt, Churchill, and Stalin toward wartime compromise. Britain and the USA promised to launch a Second Front in Nazi-occupied France by May 1944 rather than Churchill’s Balkan plan; in return, Stalin pledged to declare war on Japan once Germany surrendered and backed a post-war United Nations, while securing Western acceptance that the USSR would keep eastern Poland.</p><p>This pragmatic unity carried into the Yalta Conference in February 1945, when Nazi defeat was imminent and the Red Army occupied Poland. The Big Three agreed to divide Germany and Berlin into four Allied occupation zones, set provisional reparations at $20 billion (half for Moscow), and sign the Declaration on Liberated Europe promising free elections. However, sharp division surfaced as Stalin backed the pro-Soviet Lublin Poles while Churchill supported the democratic London Poles.</p><p>Consequently, once Hitler fell and anti-communist Harry S. Truman replaced Roosevelt, cooperation unravelled at Potsdam in July–August 1945. Emboldened by the 16 July New Mexico atomic test—followed by Hiroshima and Nagasaki in August—Truman no longer needed Soviet troops against Japan. This meant Truman felt confident confronting Stalin over arrested non-communist Polish leaders and blocking heavy reparations from Western zones, which convinced Stalin of atomic intimidation and drove him to tighten his Eastern European buffer zone.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, at the Tehran Conference in November 1943, the shared urgent goal of defeating Nazi Germany drove Roosevelt, Churchill, and Stalin toward wartime compromise. Britain and the USA promised to launch a Second Front in Nazi-occupied France by May 1944 rather than Churchill’s Balkan plan; in return, Stalin pledged to declare war on Japan once Germany surrendered and backed a post-war United Nations, while securing Western acceptance that the USSR would keep eastern Poland.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>This pragmatic unity carried into the Yalta Conference in February 1945, when Nazi defeat was imminent and the Red Army occupied Poland. The Big Three agreed to divide Germany and Berlin into four Allied occupation zones, set provisional reparations at $20 billion (half for Moscow), and sign the Declaration on Liberated Europe promising free elections. However, sharp division surfaced as Stalin backed the pro-Soviet Lublin Poles while Churchill supported the democratic London Poles.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, once Hitler fell and anti-communist Harry S. Truman replaced Roosevelt, cooperation unravelled at Potsdam in July–August 1945. Emboldened by the 16 July New Mexico atomic test—followed by Hiroshima and Nagasaki in August—Truman no longer needed Soviet troops against Japan. This meant Truman felt confident confronting Stalin over arrested non-communist Polish leaders and blocking heavy reparations from Western zones, which convinced Stalin of atomic intimidation and drove him to tighten his Eastern European buffer zone.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Telegrams, Satellite States, Truman Doctrine &amp; Marshall Plan, 1946–48</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did mutual suspicion in 1946 harden into rival American and Soviet economic blocs by 1948?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Truman Doctrine (1947). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb–Sept 1946</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did secret diplomatic telegrams in 1946 harden superpower distrust?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin’s <strong>February 1946</strong> claim that capitalism made war inevitable alarmed leaders in Washington</li><li>Kennan’s Long Telegram warned insecure Soviets sought capitalism’s destruction → urged firm <strong>containment</strong> short of war</li><li>Novikov’s September telegram claimed post-Roosevelt America used overseas bases and atomic might for world dominance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Mar 1946–1947</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Stalin turn Eastern Europe into satellite states by 1947?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Churchill’s <strong>March 1946</strong> Iron Curtain speech warned that Moscow controlled Warsaw, Budapest, and Prague → Stalin called him a warmonger</li><li>Local Communists joined coalitions, seized police ministries, rigged elections, and arrested rivals → sliced away opposition step by step</li><li>By <strong>1947</strong>, one-party Communist governments ruled Poland, Romania, Bulgaria, and Hungary under tight Kremlin control</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 1947</div></td>
+        <td style="width: 32%; font-weight: 700;">What prompted Truman to announce the policy of containment in March 1947?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bankrupt Britain told Washington in <strong>February 1947</strong> it could no longer fund Greece or Turkey</li><li>Greek royalists fought Communist guerrillas while Soviet pressure threatened Turkey near the Dardanelles</li><li>Truman’s <strong>12 March 1947</strong> speech contrasted democratic majority rule against totalitarian terror and force</li><li>$<strong>400 million</strong> for Greece and Turkey → permanently ended US isolationism and made <strong>containment</strong> official policy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1947–48</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Stalin forbid Eastern Europe from accepting Marshall Plan aid?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>George Marshall targeted post-war hunger and ruin so desperate Europeans would reject Communist parties</li><li>Czechoslovak coup and Jan Masaryk’s death shocked Congress into approving over $13 billion in aid</li><li>Recipient states had to open national financial records and trade freely with the United States</li><li>Stalin condemned <strong>dollar imperialism</strong> → forbade Poland and Czechoslovakia from attending Paris aid talks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1947–Jan 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did Cominform and Comecon tighten Soviet control over Eastern Europe?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Cominform</strong> from <strong>September 1947</strong> enforced strict Kremlin ideological discipline across European Communist parties</li><li>Ordered French and Italian anti-Marshall strikes, and expelled Tito’s independent Yugoslavia in <strong>1948</strong></li><li><strong>Comecon</strong> launched in <strong>January 1949</strong> answered Marshall Aid without injecting massive Soviet cash grants</li><li>Specialised satellite production around Soviet priorities—like Czech heavy industry—while cutting Western trade</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Truman Doctrine (1947). [4 marks]</div>
+        </div>
         <div class="model-box">
           
           <div class="wagoll-label" style="">Option A (4/4): Containment Policy → Creation of Cominform (Sept 1947):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Truman Doctrine in March 1947 was Joseph Stalin’s decision to tighten ideological control across European communism through Cominform. Viewing Truman’s $400 million containment aid to Greece and Turkey as aggressive American encirclement, Stalin established Cominform in September 1947 to direct satellite Communist parties from Moscow and block them from accepting Western influence.</p>
+          <p class="wagoll-single-p">One consequence of the Truman Doctrine in March 1947 was Joseph Stalin’s decision to tighten ideological control across European communism through Cominform. Viewing Truman’s $400 million containment aid to Greece and Turkey as aggressive American encirclement, Stalin established Cominform in September 1947 to direct satellite Communist parties from Moscow and block them from accepting Western influence.</p>
 
           <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Containment Policy → Launch of the $13bn Marshall Plan (June 1947):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Truman Doctrine in March 1947 was America’s commitment to active containment, backed immediately by the June 1947 Marshall Plan. Having pledged $400 million to defeat communism in Greece and Turkey after Britain withdrew, Washington reinforced containment economically with over $13 billion in Marshall Aid to rebuild Western Europe and prevent Communist electoral gains.</p>
+          <p class="wagoll-single-p">One consequence of the Truman Doctrine in March 1947 was America’s commitment to active containment, backed immediately by the June 1947 Marshall Plan. Having pledged $400 million to defeat communism in Greece and Turkey after Britain withdrew, Washington reinforced containment economically with over $13 billion in Marshall Aid to rebuild Western Europe and prevent Communist electoral gains.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Marshall Plan (1947) for US-Soviet relations. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Marshall Plan (1947) for US-Soviet relations. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Marshall Plan was important for US-Soviet relations because it economically stabilised Western Europe into a prosperous pro-American bloc and halted communism’s westward appeal. Approved rapidly after the February 1948 Czechoslovak coup, Secretary of State George Marshall’s programme channelled over $13 billion in food, fuel, machinery, and loans across 16 Western European nations by 1952. Eliminating post-war hunger and unemployment undercut Communist parties in France and Italy while requiring recipients to trade freely with the United States, cementing American economic leadership and deepening ideological division in US-Soviet relations.</p>
-<p style="margin: 0 0 8px 0;">Second, the Marshall Plan was also important for US-Soviet relations because it provoked Joseph Stalin into sealing Eastern Europe inside a rival political and economic bloc. Viewing open financial records and American loans as "dollar imperialism" designed to pry satellite states out of Moscow’s buffer zone, Stalin forbade Poland and Czechoslovakia from attending the Paris talks. In direct retaliation, he founded Cominform in September 1947—expelling Tito’s Yugoslavia in 1948—and Comecon in January 1949, cutting East–West trade and locking Europe into two rival camps. Consequently, the Marshall Plan hardened US-Soviet relations by splitting Europe into mutually hostile economic and political spheres.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Marshall Plan was important for US-Soviet relations because it economically stabilised Western Europe into a prosperous pro-American bloc and halted communism’s westward appeal. Approved rapidly after the February 1948 Czechoslovak coup, Secretary of State George Marshall’s programme channelled over $13 billion in food, fuel, machinery, and loans across 16 Western European nations by 1952. Eliminating post-war hunger and unemployment undercut Communist parties in France and Italy while requiring recipients to trade freely with the United States, cementing American economic leadership and deepening ideological division in US-Soviet relations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the Marshall Plan was also important for US-Soviet relations because it provoked Joseph Stalin into sealing Eastern Europe inside a rival political and economic bloc. Viewing open financial records and American loans as &quot;dollar imperialism&quot; designed to pry satellite states out of Moscow’s buffer zone, Stalin forbade Poland and Czechoslovakia from attending the Paris talks. In direct retaliation, he founded Cominform in September 1947—expelling Tito’s Yugoslavia in 1948—and Comecon in January 1949, cutting East–West trade and locking Europe into two rival camps. Consequently, the Marshall Plan hardened US-Soviet relations by splitting Europe into mutually hostile economic and political spheres.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did the 1948–49 Berlin Crisis divide Germany and create rival military alliances?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Berlin Crisis of 1948–49. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1948</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Stalin blockade West Berlin in June 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Four-power Berlin sat 100 miles inside the Soviet zone, relying on Western transit routes</li><li>Britain, America, and France united their zones into Bizonia and Trizonia backed by Marshall Aid</li><li>Western Allies introduced the <strong>Deutschmark</strong> across Trizonia and West Berlin in <strong>June 1948</strong> without consent</li><li>Stalin cut road, rail, and canal routes on 24 June → aimed to starve 2.<strong>1 million</strong> West Berliners</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–May 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Truman and Britain sustain West Berlin without triggering war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Truman refused either to abandon containment in Berlin or risk war with armed tank convoys</li><li>Operation Vittles and Operation Plainfare flew unarmed planes along three 20-mile air corridors</li><li><strong>275,000</strong> flights into Tempelhof, Gatow, and Tegel delivered thousands of tons of coal and food daily</li><li>Shooting down unarmed planes risked war → Stalin reopened land routes on <strong>12 May 1949</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Berlin Blockade lead directly to the creation of NATO in 1949?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After the Czech coup and Berlin Blockade, Ernest Bevin feared Western Europe could not match Soviet troops</li><li>USA, Britain, France, Canada, and eight allies founded NATO on <strong>4 April 1949</strong> during the airlift</li><li>Collective security pledged that an armed attack on one member counted as an attack on all</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–Oct 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">What resulted for Germany’s political future when the blockade ended in 1949?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eleven months of confrontation destroyed any four-power prospect of reuniting Germany as one state</li><li>Western Allies merged Trizonia on <strong>23 May 1949</strong> into the Federal Republic under Konrad Adenauer</li><li>Stalin turned the Soviet zone in <strong>October 1949</strong> into the Communist German Democratic Republic under Ulbricht</li><li>West Berlin endured as a capitalist outpost deep inside East Germany → triggered future refugee exodus</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1949–May 1955</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did the arms race and Warsaw Pact intensify rivalry by 1955?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Successful Soviet atomic test in <strong>August 1949</strong> ended America’s four-year nuclear monopoly</li><li>US hydrogen bomb in <strong>November 1952</strong>—<strong>1,000</strong> times Hiroshima—was matched by Moscow in <strong>August 1953</strong></li><li>NATO’s admission of a rearmed West Germany in <strong>May 1955</strong> deeply alarmed Soviet leaders</li><li>Khrushchev founded the <strong>Warsaw Pact</strong> on <strong>14 May 1955</strong>, placing seven satellites under Soviet command</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Berlin Crisis of 1948–49. [4 marks]</div>
+        </div>
         <div class="model-box">
           
-          <div class="wagoll-label" style="">Option A (4/4): End of Four-Power Rule → Creation of FRG & GDR (1949):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Berlin Crisis of 1948–49 was the permanent division of Germany into two rival states. Because Stalin’s blockade destroyed any remaining prospect of four-power reunification, the Western Allies merged Trizonia into the democratic Federal Republic of Germany (FRG) in May 1949, prompting Stalin to turn the Soviet zone into the Communist German Democratic Republic (GDR) in October 1949.</p>
+          <div class="wagoll-label" style="">Option A (4/4): End of Four-Power Rule → Creation of FRG &amp; GDR (1949):</div>
+          <p class="wagoll-single-p">One consequence of the Berlin Crisis of 1948–49 was the permanent division of Germany into two rival states. Because Stalin’s blockade destroyed any remaining prospect of four-power reunification, the Western Allies merged Trizonia into the democratic Federal Republic of Germany (FRG) in May 1949, prompting Stalin to turn the Soviet zone into the Communist German Democratic Republic (GDR) in October 1949.</p>
 
           <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Blockade Alarm → Formation of NATO (April 1949):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Berlin Crisis of 1948–49 was the creation of NATO as a peacetime Western military alliance. Alarmed by Stalin’s blockade of West Berlin, the USA, Britain, France, and nine allies signed the North Atlantic Treaty on 4 April 1949 around Article 5 collective security, stationing American troops and bombers permanently in Western Europe.</p>
+          <p class="wagoll-single-p">One consequence of the Berlin Crisis of 1948–49 was the creation of NATO as a peacetime Western military alliance. Alarmed by Stalin’s blockade of West Berlin, the USA, Britain, France, and nine allies signed the North Atlantic Treaty on 4 April 1949 around Article 5 collective security, stationing American troops and bombers permanently in Western Europe.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of the Berlin Crisis in the years 1948–49. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of the Berlin Crisis in the years 1948–49. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the division of Berlin into zones &bull; the Berlin airlift (1948–49)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, the Yalta and Potsdam agreements divided both Germany and Berlin—lying 100 miles inside the Soviet zone—into four Allied occupation zones. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into Bizonia (January 1947) before France joined Trizonia in 1948 to channel Marshall Plan aid into western recovery. The crisis erupted in June 1948 when the Western Allies introduced a new currency, the Deutschmark, without Stalin’s consent; fearing a prosperous capitalist outpost inside his zone, Stalin severed all road, rail, and canal links on 24 June 1948 to starve West Berlin’s 2.1 million citizens into surrender.</p><p>Refusing either to abandon West Berlin—which would ruin containment—or risk World War Three by forcing armed convoys down Soviet-held roads, President Truman and Britain launched the Berlin Airlift (Operation Vittles and Operation Plainfare) on 26 June 1948. Unarmed aircraft flew along three agreed 20-mile air corridors, since Stalin dared not shoot them down. Over eleven months, crews flew over 275,000 flights into Tempelhof, Gatow, and newly built Tegel airports, landing every 90 seconds at the peak and delivering up to 13,000 tons of coal, flour, and fuel daily.</p><p>Consequently, seeing the blockade had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949. This meant the crisis hardened European division, spurring twelve Western nations to form NATO in April 1949 and splitting Germany into the FRG (May 1949) and GDR (October 1949).</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, the Yalta and Potsdam agreements divided both Germany and Berlin—lying 100 miles inside the Soviet zone—into four Allied occupation zones. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into Bizonia (January 1947) before France joined Trizonia in 1948 to channel Marshall Plan aid into western recovery. The crisis erupted in June 1948 when the Western Allies introduced a new currency, the Deutschmark, without Stalin’s consent; fearing a prosperous capitalist outpost inside his zone, Stalin severed all road, rail, and canal links on 24 June 1948 to starve West Berlin’s 2.1 million citizens into surrender.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Refusing either to abandon West Berlin—which would ruin containment—or risk World War Three by forcing armed convoys down Soviet-held roads, President Truman and Britain launched the Berlin Airlift (Operation Vittles and Operation Plainfare) on 26 June 1948. Unarmed aircraft flew along three agreed 20-mile air corridors, since Stalin dared not shoot them down. Over eleven months, crews flew over 275,000 flights into Tempelhof, Gatow, and newly built Tegel airports, landing every 90 seconds at the peak and delivering up to 13,000 tons of coal, flour, and fuel daily.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, seeing the blockade had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949. This meant the crisis hardened European division, spurring twelve Western nations to form NATO in April 1949 and splitting Germany into the FRG (May 1949) and GDR (October 1949).</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 1 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -255,48 +512,109 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">The Hungarian Uprising & International Reaction, 1956</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Hungarian Uprising &amp; International Reaction, 1956</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Khrushchev crush the 1956 Hungarian Uprising—and why didn’t the West help?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Soviet invasion of Hungary in 1956. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1949–Oct 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did discontent explode across Hungary in October 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mátyás Rákosi’s ÁVH arrested <strong>380,000</strong> citizens, executed thousands, censored newspapers, and jailed Cardinal Mindszenty</li><li>Comecon forced Hungary to ship cheap coal and machinery to Russia while living standards dropped</li><li>Khrushchev’s Secret Speech denounced Stalin’s purges and promised peaceful coexistence, raising hopes of reform</li><li>Inspired by Polish protests, Budapest students marched on 23 October demanding free elections and Soviet withdrawal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">24 Oct–1 Nov 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">What reforms did Imre Nagy announce between 24 October and 1 November 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Appointed Prime Minister on 24 October, <strong>Imre Nagy</strong> initially secured Red Army withdrawal from Budapest</li><li>Dissolved the hated ÁVH secret police and released imprisoned political dissidents</li><li>Ended one-party Communist rule, inviting non-communists into a coalition cabinet promising free elections</li><li>Declared Hungary would leave the Warsaw Pact, become neutral like Austria, and seek UN protection</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4 Nov 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">Why could Khrushchev not allow Hungary to leave the Warsaw Pact?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Allowing Hungarian neutrality risked shattering Moscow’s buffer across Poland, East Germany, and Czechoslovakia</li><li>Kremlin hardliners and China’s Mao Zedong demanded decisive force to defend Communist authority</li><li>Operation Whirlwind sent <strong>1,000</strong> Soviet tanks into Budapest → killed <strong>2,500</strong> Hungarians and drove <strong>200,000</strong> abroad</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the USA and UN take no military action to save Hungary in 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Budapest fighters listened to Radio Free Europe, trusting Western talk of rolling back communism</li><li>Rescue never arrived from the USA or Britain because Eisenhower dared not start nuclear war</li><li>Britain, France, and Israel invaded Egypt in the <strong>Suez Crisis</strong>, splitting NATO and stalling the UN</li><li>Western action stopped at UN protests, million aid, homing <strong>200,000</strong> refugees, and Melbourne boycotts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1956–June 1958</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Khrushchev re-establish Soviet control over Hungary in November 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Installed <strong>János Kádár</strong>, whose 15-point programme restored one-party Communist control and Warsaw Pact loyalty</li><li>Security forces arrested roughly <strong>35,000</strong> anti-Soviet Hungarians and executed around 300 uprising fighters</li><li>Soviet agents seized Nagy leaving the Yugoslav Embassy on 22 November despite written safe-conduct promises</li><li>Hanged Nagy after a secret <strong>June 1958</strong> trial as a deterrent lesson to socialist leaders</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Soviet invasion of Hungary in 1956. [4 marks]</div>
+        </div>
         <div class="model-box">
           
           <div class="wagoll-label" style="">Option A (4/4): Tightened Warsaw Pact Discipline:</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Soviet invasion of Hungary in November 1956 was the ruthless tightening of Soviet control across the Warsaw Pact. After over 1,000 tanks crushed Budapest, Khrushchev installed loyalist János Kádár, arrested 35,000 activists, and hanged Imre Nagy in June 1958, deterring any other Eastern European satellite state from attempting to leave the Soviet bloc.</p>
+          <p class="wagoll-single-p">One consequence of the Soviet invasion of Hungary in November 1956 was the ruthless tightening of Soviet control across the Warsaw Pact. After over 1,000 tanks crushed Budapest, Khrushchev installed loyalist János Kádár, arrested 35,000 activists, and hanged Imre Nagy in June 1958, deterring any other Eastern European satellite state from attempting to leave the Soviet bloc.</p>
 
-          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Refugee Crisis & Western Restraint:</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Soviet invasion of Hungary on 4 November 1956 was a major humanitarian crisis that exposed the limits of Western intervention. Two weeks of street fighting killed around 2,500 Hungarians and drove 200,000 refugees into Austria, while President Eisenhower restricted US support to $20 million in aid rather than risking nuclear war.</p>
+          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Refugee Crisis &amp; Western Restraint:</div>
+          <p class="wagoll-single-p">One consequence of the Soviet invasion of Hungary on 4 November 1956 was a major humanitarian crisis that exposed the limits of Western intervention. Two weeks of street fighting killed around 2,500 Hungarians and drove 200,000 refugees into Austria, while President Eisenhower restricted US support to $20 million in aid rather than risking nuclear war.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Hungarian Uprising (1956) for US-Soviet relations. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Hungarian Uprising (1956) for US-Soviet relations. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Hungarian Uprising in 1956 was important for US-Soviet relations because it exposed the practical limits of American containment inside Eastern Europe and emboldened Nikita Khrushchev. Although US-funded Radio Free Europe broadcasts and John Foster Dulles had spoken of "rolling back" communism, President Eisenhower refused to send troops to save Imre Nagy because intervening inside an existing Warsaw Pact state risked thermonuclear hydrogen-bomb war—especially while Britain and France distracted NATO in the Suez Crisis. Seeing Washington restrict itself to UN condemnation and $20 million in relief convinced Khrushchev that the West dared not challenge Soviet control militarily. Therefore, the Hungarian Uprising reshaped US-Soviet relations by proving Washington would not intervene militarily inside the Soviet sphere, emboldening Moscow.</p>
-<p style="margin: 0 0 8px 0;">Second, the Hungarian Uprising was also important for US-Soviet relations because its brutal suppression shattered the mid-1950s thaw and deepened Cold War hostility. Watching over 1,000 Soviet tanks kill around 2,500 Hungarians, drive 200,000 refugees into Austria, and install János Kádár exposed Khrushchev’s "peaceful coexistence" slogan as hollow. Western outrage—including 1956 Melbourne Olympics boycotts and mass resignations from Western Communist parties—poisoned diplomatic trust in US-Soviet relations and set up a sharper superpower confrontation over Berlin in 1958.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Hungarian Uprising in 1956 was important for US-Soviet relations because it exposed the practical limits of American containment inside Eastern Europe and emboldened Nikita Khrushchev. Although US-funded Radio Free Europe broadcasts and John Foster Dulles had spoken of &quot;rolling back&quot; communism, President Eisenhower refused to send troops to save Imre Nagy because intervening inside an existing Warsaw Pact state risked thermonuclear hydrogen-bomb war—especially while Britain and France distracted NATO in the Suez Crisis. Seeing Washington restrict itself to UN condemnation and $20 million in relief convinced Khrushchev that the West dared not challenge Soviet control militarily. Therefore, the Hungarian Uprising reshaped US-Soviet relations by proving Washington would not intervene militarily inside the Soviet sphere, emboldening Moscow.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the Hungarian Uprising was also important for US-Soviet relations because its brutal suppression shattered the mid-1950s thaw and deepened Cold War hostility. Watching over 1,000 Soviet tanks kill around 2,500 Hungarians, drive 200,000 refugees into Austria, and install János Kádár exposed Khrushchev’s &quot;peaceful coexistence&quot; slogan as hollow. Western outrage—including 1956 Melbourne Olympics boycotts and mass resignations from Western Communist parties—poisoned diplomatic trust in US-Soviet relations and set up a sharper superpower confrontation over Berlin in 1958.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; Consequence Drills: 8m)</span>
@@ -402,7 +720,7 @@
         <div class="stem-line">Explain one consequence of the Long and Novikov telegrams (1946). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought "world supremacy", accelerating Moscow’s creation of Eastern European satellite states.</p>
+          <p class="wagoll-single-p">One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought &quot;world supremacy&quot;, accelerating Moscow’s creation of Eastern European satellite states.</p>
         </div>
 
         <div class="sub-q-header">
@@ -412,11 +730,11 @@
         <div class="stem-line">Explain one consequence of Cominform (1947) and Comecon (1949). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>
+          <p class="wagoll-single-p">One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -434,9 +752,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p>
+          <p class="wagoll-single-p">One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>
+          <p class="wagoll-single-p">A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>
         </div>
       </div>
 
@@ -452,14 +770,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Following years of brutal Stalinist repression and falling living standards under Mátyás Rákosi and the hated ÁVH secret police, Nikita Khrushchev’s February 1956 "Secret Speech" denouncing Stalin’s tyranny raised Hungarian hopes for reform. When student protesters in Budapest demanded free elections, a free press, and the withdrawal of Soviet troops on 23 October 1956—toppling Stalin’s giant statue—clashes with ÁVH police escalated into a nationwide uprising that forced Moscow to appoint reformist Communist Imre Nagy as Prime Minister.</p>
-<p style="margin: 0 0 8px 0;">Initially, Khrushchev hoped concessions would calm Budapest and pulled Red Army tanks out of the capital while Nagy abolished one-party rule and released Cardinal Mindszenty. However, on 1 November 1956 Nagy crossed Moscow’s strategic red line by announcing that Hungary would leave the Warsaw Pact and appeal to the United Nations as a neutral state, prompting Mao Zedong and Warsaw Pact hardliners to warn Khrushchev that losing Hungary would shatter the entire Eastern Bloc.</p>
-<p style="margin: 0 0 8px 0;">Consequently, on 4 November 1956 Khrushchev launched Operation Whirlwind, sending over 1,000 Soviet tanks back into Budapest while Western powers were distracted by the Suez Crisis and unwilling to risk nuclear war. Around 2,500 Hungarians were killed and 200,000 fled west as refugees; Moscow installed pro-Soviet leader János Kádár, executed Nagy in 1958, and proved that de-Stalinisation would never permit leaving the Warsaw Pact.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — First Factor / Point</div>
+        <p>Following years of brutal Stalinist repression and falling living standards under Mátyás Rákosi and the hated ÁVH secret police, Nikita Khrushchev’s February 1956 &quot;Secret Speech&quot; denouncing Stalin’s tyranny raised Hungarian hopes for reform. When student protesters in Budapest demanded free elections, a free press, and the withdrawal of Soviet troops on 23 October 1956—toppling Stalin’s giant statue—clashes with ÁVH police escalated into a nationwide uprising that forced Moscow to appoint reformist Communist Imre Nagy as Prime Minister.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Initially, Khrushchev hoped concessions would calm Budapest and pulled Red Army tanks out of the capital while Nagy abolished one-party rule and released Cardinal Mindszenty. However, on 1 November 1956 Nagy crossed Moscow’s strategic red line by announcing that Hungary would leave the Warsaw Pact and appeal to the United Nations as a neutral state, prompting Mao Zedong and Warsaw Pact hardliners to warn Khrushchev that losing Hungary would shatter the entire Eastern Bloc.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, on 4 November 1956 Khrushchev launched Operation Whirlwind, sending over 1,000 Soviet tanks back into Budapest while Western powers were distracted by the Suez Crisis and unwilling to risk nuclear war. Around 2,500 Hungarians were killed and 200,000 fled west as refugees; Moscow installed pro-Soviet leader János Kádár, executed Nagy in 1958, and proved that de-Stalinisation would never permit leaving the Warsaw Pact.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

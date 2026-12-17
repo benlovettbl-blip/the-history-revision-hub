@@ -23,6 +23,12 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { PDFDocument } = require('pdf-lib');
+const {
+  cleanEsc,
+  highlightScanAnchors,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 const { buildBookletConfig } = require('./render_crime_punishment_workbooks.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -34,93 +40,10 @@ const STAGE_ANSWERS_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'stage_answers', 'crime_punishment.json'), 'utf8'),
 );
 
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function sanitizeInlineModelHtml(html) {
-  let s = String(html || '').trim();
-  if (!s) return '';
-  const tokens = [];
-  const keepTag = (tag) => {
-    const idx = tokens.length;
-    tokens.push(tag);
-    return `__SAFE_TAG_${idx}__`;
-  };
-  s = s.replace(/<\/?(strong|em|b|i)\s*>/gi, (m) => keepTag(m.toLowerCase()));
-  s = s.replace(/<br\s*\/?>/gi, () => keepTag('<br>'));
-  s = s.replace(/<[^>]+>/g, ' ');
-  s = s.replace(/\s+/g, ' ').trim();
-  s = s.replace(/\s+([.,;:!?])/g, '$1');
-  s = esc(s);
-  s = s.replace(/__SAFE_TAG_(\d+)__/g, (_, i) => tokens[Number(i)] || '');
-  return s.replace(/(?:\s*<br>\s*){3,}/g, '<br><br>').trim();
-}
-
-function getParagraphLabels(mode, count) {
-  if (mode === 'explain_why_12') {
-    const labels = [
-      'Paragraph 1 — Reason 1',
-      'Paragraph 2 — Reason 2',
-      'Paragraph 3 — Reason 3 (Own Knowledge)',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  if (mode === 'evaluative_essay_16m') {
-    const labels = [
-      'Introduction — Line of Argument',
-      'Paragraph 1 — Stated Factor',
-      'Paragraph 2 — Competing Factor',
-      'Paragraph 3 — Further Factor / Criteria',
-      'Conclusion — Sustained Verdict',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  if (mode === 'utility_8m') {
-    const labels = [
-      'Source A — Content, Provenance & Context',
-      'Source B — Content, Provenance & Context',
-      'Overall Comparison',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  return Array.from({ length: count }, (_, i) => `Paragraph ${i + 1}`);
-}
+const esc = cleanEsc;
 
 function formatModelProseHtml(text, mode = 'short') {
-  const raw = String(text || '').trim();
-  if (!raw) return '';
-  let paras = [];
-  if (/<p\b/i.test(raw)) {
-    const matches = [...raw.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => m[1]);
-    if (matches.length) {
-      paras = matches;
-    } else {
-      paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
-    }
-  } else {
-    paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
-  }
-  const cleanParas = paras.map(sanitizeInlineModelHtml).filter(Boolean);
-  if (!cleanParas.length) return '';
-  if (cleanParas.length === 1) {
-    return `<p class="wagoll-single-p">${cleanParas[0]}</p>`;
-  }
-  const labels = getParagraphLabels(mode, cleanParas.length);
-  return cleanParas
-    .map(
-      (p, idx) => `
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">${esc(labels[idx])}</div>
-        <p>${p}</p>
-      </div>`,
-    )
-    .join('\n');
+  return formatSpacedModelHtml(text, '#047857', mode);
 }
 
 function renderStageCribTable(lesson) {
@@ -128,7 +51,7 @@ function renderStageCribTable(lesson) {
   const rowsHtml = lesson.stages
     .map((st, idx) => {
       const cribObj = stageCribArr[idx] || {};
-      const bullets = (cribObj.passage || []).map((p) => `<li>${esc(p.bullet)}</li>`).join('');
+      const bullets = (cribObj.passage || []).map((p) => `<li>${highlightScanAnchors(p.bullet)}</li>`).join('');
       return `
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage ${st.step}<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">${esc(st.date)}</div></td>
@@ -183,7 +106,7 @@ function renderThematicLessonMarkScheme(lesson) {
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.`;
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook ${esc(lesson.pages)}</span>
         <span class="spec-pill">${esc(lesson.code)} &bull; Paper 1 Section B Thematic</span>
@@ -258,7 +181,7 @@ function renderWhitechapelLessonMarkScheme(lesson) {
   const fuD = lesson.followUpD || {};
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook ${esc(lesson.pages)}</span>
         <span class="spec-pill">${esc(lesson.code)} &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -328,7 +251,7 @@ function renderSynopticKeySection(booklet) {
 
   if (booklet.isHistoricEnv) {
     return `
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 5 Specification Turning Points (${esc(booklet.dateRange)})</span>
@@ -374,7 +297,7 @@ function renderSynopticKeySection(booklet) {
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic ${booklet.keyTopicNum} Specification Turning Points (${esc(booklet.dateRange)})</span>
@@ -393,7 +316,7 @@ function renderSynopticKeySection(booklet) {
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -482,13 +405,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
-    @media print {
-      .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
-    }
+    ${buildGcseNqtPrintCss('#047857')}
   </style>
 </head>
 <body>

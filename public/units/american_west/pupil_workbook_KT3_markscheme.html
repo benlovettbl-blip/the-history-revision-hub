@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,141 +70,359 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 3: Later Developments in the West, c1876–c1895
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 3: Later Developments in the West, c1876–c1895
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Black Homesteading Pioneers Outside Their Plains Sod House (c. 1880s)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • Edexcel 1HI0/P3 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>How did the 1879 Exoduster movement transform Plains settlement while exposing persistent racial and economic barriers in the West?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Black Homesteading Pioneers Outside Their Plains Sod House (c. 1880s)) — Class Discussion:</strong> <em>How did the 1879 Exoduster movement transform Plains settlement while exposing persistent racial and economic barriers in the West?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Farming Technology, the 1886–87 Winter &amp; Exodusters</td>
+          <td>Mass-produced steel wind pumps pulled deep groundwater day and night → cheaper double-strand barbed wire fenced vast prairie fields</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Sheriffs, Billy the Kid, OK Corral &amp; the Johnson County War</td>
+          <td>Murphy and Dolan controlled Lincoln County stores and cattle contracts → corrupt Sheriff Brady ordered rival John Tunstall killed</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Little Bighorn (1876), the Ghost Dance &amp; Wounded Knee (1890)</td>
+          <td>Deep winter snow kept Lakota and Cheyenne bands from agencies by <strong>January 1876</strong> → General Sheridan launched a three-pronged attack</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Extermination of the Buffalo, Reservations &amp; the Dawes Act (1887)</td>
+          <td>In <strong>1871</strong> tanners turned buffalo hides into factory drive-belts → Sharps-rifle hunters left millions of skinned carcasses rotting</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Farming Technology, the 1886–87 Winter & Exodusters</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Farming Technology, the 1886–87 Winter &amp; Exodusters</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Exoduster movement (1879). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1876–90</div></td>
+        <td style="width: 32%; font-weight: 700;">How did improved machines and methods transform Plains farming after 1876?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mass-produced steel wind pumps pulled deep groundwater day and night → cheaper double-strand barbed wire fenced vast prairie fields</li><li>Sulky ploughs, seed drills, and McCormick reaper-binders multiplied farm output → harvested wheat at five times hand speed</li><li>Dry farming, Turkey Red wheat, and the <strong>1877</strong> Desert Land Act → turned risky sod plots into huge wheat farms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1880–87</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the winter of 1886–87 end open-range cattle ranching?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Investors overstocked northern ranges between <strong>1880</strong> and <strong>1885</strong> → eroded pasture grass and pushed beef prices down</li><li>Scorching <strong>1886</strong> summer drought dried streams → left millions of skinny cattle weak before winter struck</li><li>Blizzards at -55°C buried grass under ice in <strong>1886–87</strong> → killed 15 to 50 percent of herds and broke barons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1887–95</div></td>
+        <td style="width: 32%; font-weight: 700;">How did ranching and cowboy work change on fenced ranches?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Surviving cattlemen enclosed smaller private ranches with barbed wire → used steel windmills to fill water troughs steadily</li><li>Ranchers replaced tough Longhorns with fewer Hereford and Aberdeen Angus cattle → raised tender beef needing barn hay</li><li>Trail drives vanished completely → salaried ranch hands mowed summer hay, de-horned calves, and fixed barbed-wire fences</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1879</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did 40,000 Black Exodusters migrate to Kansas in 1879?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Federal troops left the South in <strong>1877</strong> → Klan terror and sharecropping debt pushed Black families to seek Kansas</li><li>Benjamin Singleton founded Nicodemus in <strong>1877</strong> → biblical Exodus hopes and free-land rumours sparked <strong>40,000</strong> migrants in <strong>1879</strong></li><li>Governor St John Relief Association fed yellow-fever refugees → permanent Black towns and farms took root in Kansas</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1889–93</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Oklahoma land runs mark the closure of the Indian Frontier?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>White Boomers pressured Washington to open unassigned Indian Territory plots → lands had already been stripped from Native nations</li><li>Fifty thousand raced for claims in <strong>1889</strong> despite illegal Sooners → <strong>100,000</strong> stampeded across Cherokee Outlet in <strong>1893</strong></li><li>Continuous white settlement stretched coast to coast → the <strong>1890</strong> US Census Bureau declared the Indian Frontier closed</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Exoduster movement (1879). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the 1879 Exoduster movement was the growth of permanent Black farming communities in Kansas despite harsh early poverty. Inspired by Benjamin "Pap" Singleton’s 1877 Nicodemus colony and fleeing Southern KKK terror and sharecropping debt, over 40,000 Exodusters steamed up the Mississippi to Kansas. Although many arrived penniless needing help from Governor St. John’s Freedmen’s Relief Association, Black towns and farms endured.</p>
+          <p class="wagoll-single-p">One consequence of the 1879 Exoduster movement was the growth of permanent Black farming communities in Kansas despite harsh early poverty. Inspired by Benjamin &quot;Pap&quot; Singleton’s 1877 Nicodemus colony and fleeing Southern KKK terror and sharecropping debt, over 40,000 Exodusters steamed up the Mississippi to Kansas. Although many arrived penniless needing help from Governor St. John’s Freedmen’s Relief Association, Black towns and farms endured.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the winter of 1886–87 for the cattle industry. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the winter of 1886–87 for the cattle industry. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the freezing winter of 1886–87 was important for the cattle industry because it bankrupted speculative cattle barons and brought the era of the unfenced open range to a sudden end. Following years of reckless overstocking between 1880 and 1885 and a scorching 1886 summer drought, blizzards down to -55°C ("the Great Die-Up") killed between 15% and 50% of northern herds as starving steers froze against drift fences. Eastern and British investors pulled their capital out overnight, proving that leaving huge Longhorn herds unshielded on public grassland was financially unsustainable. Therefore, the winter of 1886–87 marked a decisive turning point for the cattle industry by destroying speculative open-range investment.</p>
-<p style="margin: 0 0 8px 0;">Second, the 1886–87 disaster was also important because it forced surviving ranchers to adopt smaller, fenced scientific ranching—permanently changing cowboys’ work. Instead of relying on massive open-range roundups, ranchers enclosed private pastures with barbed wire, pumped reliable water with all-metal windmills, grew summer hay to feed cattle indoors through winter, and selectively bred fewer, higher-value Hereford and Aberdeen Angus stock. Consequently, the 1886–87 disaster permanently reshaped the cattle industry around enclosed, fenced ranching and turned trail-driving cowboys into salaried ranch hands.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the freezing winter of 1886–87 was important for the cattle industry because it bankrupted speculative cattle barons and brought the era of the unfenced open range to a sudden end. Following years of reckless overstocking between 1880 and 1885 and a scorching 1886 summer drought, blizzards down to -55°C (&quot;the Great Die-Up&quot;) killed between 15% and 50% of northern herds as starving steers froze against drift fences. Eastern and British investors pulled their capital out overnight, proving that leaving huge Longhorn herds unshielded on public grassland was financially unsustainable. Therefore, the winter of 1886–87 marked a decisive turning point for the cattle industry by destroying speculative open-range investment.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the 1886–87 disaster was also important because it forced surviving ranchers to adopt smaller, fenced scientific ranching—permanently changing cowboys’ work. Instead of relying on massive open-range roundups, ranchers enclosed private pastures with barbed wire, pumped reliable water with all-metal windmills, grew summer hay to feed cattle indoors through winter, and selectively bred fewer, higher-value Hereford and Aberdeen Angus stock. Consequently, the 1886–87 disaster permanently reshaped the cattle industry around enclosed, fenced ranching and turned trail-driving cowboys into salaried ranch hands.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Sheriffs, Billy the Kid, OK Corral & the Johnson County War</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Sheriffs, Billy the Kid, OK Corral &amp; the Johnson County War</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the gunfight at the OK Corral (1881). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1878–81</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Billy the Kid’s career expose corrupt law in New Mexico?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Murphy and Dolan controlled Lincoln County stores and cattle contracts → corrupt Sheriff Brady ordered rival John Tunstall killed</li><li><strong>Billy the Kid</strong> joined Tunstall Regulators and ambushed Sheriff Brady → poor Mexican-American families sheltered him during the feud</li><li>Newly elected Sheriff Pat Garrett hunted Billy down → shot him dead at Fort Sumner in <strong>July 1881</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1881</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused the 1881 shootout at the OK Corral in Tombstone?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In silver-boom Tombstone, mine-owners backed the Earp marshals → Democrat Sheriff Behan backed the rustling Clanton and McLaury Cowboys</li><li>On <strong>26 October 1881</strong>, Earp brothers and Doc Holliday disarmed the Cowboys near the <strong>OK Corral</strong> → three Cowboys died</li><li>The gunfight did not bring peace → ambushers maimed Virgil, murdered Morgan, and drove Wyatt on an illegal vendetta</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1889–92</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did cattle barons launch a range war in Wyoming by 1892?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hurt by the <strong>1886–87</strong> die-up, WSGA cattle barons blamed Johnson County smallholders for rustling → local juries refused convictions</li><li>Cattlemen hanged Ella Watson and Jim Averell without trial in <strong>1889</strong> → seized grazing claims and silenced witnesses</li><li>Buffalo smallholders planned their own early <strong>1892</strong> roundup → WSGA barons plotted an armed invasion with state backing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April 1892</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Buffalo residents defeat the cattle barons’ invasion?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>WSGA barons raised $<strong>100,000</strong> to hire twenty-two Texas gunmen → rode a secret train north with a seventy-name kill list</li><li>Nate Champion held off fifty Invaders all day at KC Ranch on <strong>9 April 1892</strong> → diary delay warned Buffalo</li><li>Sheriff Red Angus led 300 citizens trapping Invaders at TA Ranch → President Harrison sent US Cavalry to rescue them</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1892–95</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the Johnson County War aftermath reveal about frontier law?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Politicians moved the Invaders trial to friendly Cheyenne and paid witnesses to leave → every killer walked free</li><li>Lawyers dragged out costly legal delays → small Johnson County ran out of tax money to hold fifty prisoners</li><li>Newspaper outrage over Watson hanging and Champion diary broke cattle barons grip → gun rule faded by <strong>1895</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the gunfight at the OK Corral (1881). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the gunfight at the OK Corral on 26 October 1881 was a cycle of revenge shootings that ruined the Earps’ standing as lawful marshals in Tombstone. After Virgil, Wyatt, Morgan, and Doc Holliday killed Billy Clanton and both McLaury brothers while enforcing Tombstone’s gun ban, Cowboy allies ambushed and maimed Virgil and murdered Morgan. Consequently, Wyatt Earp launched an illegal vendetta ride instead of trusting courts.</p>
+          <p class="wagoll-single-p">One consequence of the gunfight at the OK Corral on 26 October 1881 was a cycle of revenge shootings that ruined the Earps’ standing as lawful marshals in Tombstone. After Virgil, Wyatt, Morgan, and Doc Holliday killed Billy Clanton and both McLaury brothers while enforcing Tombstone’s gun ban, Cowboy allies ambushed and maimed Virgil and murdered Morgan. Consequently, Wyatt Earp launched an illegal vendetta ride instead of trusting courts.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of the Johnson County War (1892). [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of the Johnson County War (1892). [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Ella Watson and Jim Averell (1889) &bull; The siege at the TA Ranch (April 1892)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The Johnson County War grew out of bitter post-1887 range conflict in Wyoming as wealthy cattle barons of the Wyoming Stock Growers Association (WSGA) sought to crush small ranchers and homesteaders. Reeling from the 1886–87 winter die-up while local juries refused to convict smallholders accused of rustling, cattlemen lynched Sweetwater homesteaders Ella "Cattle Kate" Watson and Jim Averell without trial in July 1889 to seize their watered land. Instead of intimidating Buffalo’s small ranchers, this murder spurred them to form a rival association and announce an early spring 1892 roundup—prompting WSGA barons to raise $100,000 and hire twenty-two Texas gunmen armed with a seventy-name death list.</p>
-<p style="margin: 0 0 8px 0;">In April 1892, fifty WSGA "Invaders" rode north on a secret Union Pacific train cutting telegraph wires toward Buffalo, yet their surprise collapsed at the KC Ranch on 9 April. Stopping to surround small rancher Nate Champion and Nick Ray, the entire fifty-man force was pinned down all day while Champion wrote his famous pocket diary until the cabin was burned and he was shot dead—giving a passing rider crucial hours to gallop ahead and alert Buffalo.</p>
-<p style="margin: 0 0 8px 0;">Consequently, Sheriff Red Angus rapidly mobilised a 300-man citizen posse that trapped and besieged the outnumbered Invaders inside the TA Ranch. Saved from certain destruction only when Wyoming’s pro-WSGA senators persuaded President Harrison to send in the US Cavalry, the cattle barons used legal delays in Cheyenne to bankrupt Johnson County and walk free without conviction, yet nationwide outrage over Watson and Champion ended WSGA political dominance forever.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>The Johnson County War grew out of bitter post-1887 range conflict in Wyoming as wealthy cattle barons of the Wyoming Stock Growers Association (WSGA) sought to crush small ranchers and homesteaders. Reeling from the 1886–87 winter die-up while local juries refused to convict smallholders accused of rustling, cattlemen lynched Sweetwater homesteaders Ella &quot;Cattle Kate&quot; Watson and Jim Averell without trial in July 1889 to seize their watered land. Instead of intimidating Buffalo’s small ranchers, this murder spurred them to form a rival association and announce an early spring 1892 roundup—prompting WSGA barons to raise $100,000 and hire twenty-two Texas gunmen armed with a seventy-name death list.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>In April 1892, fifty WSGA &quot;Invaders&quot; rode north on a secret Union Pacific train cutting telegraph wires toward Buffalo, yet their surprise collapsed at the KC Ranch on 9 April. Stopping to surround small rancher Nate Champion and Nick Ray, the entire fifty-man force was pinned down all day while Champion wrote his famous pocket diary until the cabin was burned and he was shot dead—giving a passing rider crucial hours to gallop ahead and alert Buffalo.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, Sheriff Red Angus rapidly mobilised a 300-man citizen posse that trapped and besieged the outnumbered Invaders inside the TA Ranch. Saved from certain destruction only when Wyoming’s pro-WSGA senators persuaded President Harrison to send in the US Cavalry, the cattle barons used legal delays in Cheyenne to bankrupt Johnson County and walk free without conviction, yet nationwide outrage over Watson and Champion ended WSGA political dominance forever.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Little Bighorn (1876), the Ghost Dance &amp; Wounded Knee (1890)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Wounded Knee Massacre (1890). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan–June 1876</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the US Army’s three-pronged plan stumble in June 1876?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Deep winter snow kept Lakota and Cheyenne bands from agencies by <strong>January 1876</strong> → General Sheridan launched a three-pronged attack</li><li>Sitting Bull dreamed of soldiers falling upside down → <strong>2,000</strong> warriors gathered together in southern Montana</li><li>Crazy Horse led <strong>1,000</strong> warriors against General Crook at the Rosebud on 17 June → forced Crook back without warning Custer</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">25 June 1876</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Custer defeated at the Battle of the Little Bighorn?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Custer turned down Gatling guns and four companies → marched tired troopers to attack early on <strong>25 June 1876</strong></li><li>Ignoring Crow scouts warnings, Custer split 600 men into three groups → left Reno, Benteen, and himself isolated</li><li>Gall drove Reno back while Crazy Horse flanked Custer with Winchester rifles → killed Custer and all 210 men with him</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1876–81</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did victory at Little Bighorn prove disastrous for the Lakota?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>News of Custer defeat hit <strong>July 1876</strong> centenary celebrations → Congress funded <strong>2,500</strong> cavalrymen and military rule at agencies</li><li>General Miles hunted scattered bands through freezing winter snows → forced hungry families to surrender or flee</li><li>Cutting off rations in <strong>1877</strong> forced Lakota chiefs to give up Pahá Sápa → Crazy Horse died and Sitting Bull fled</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1889–Dec 1890</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Ghost Dance spread and alarm US officials in 1890?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1890</strong> Washington broke up the Great Sioux Reservation and cut beef → drought plunged Lakota families into hunger</li><li>Paiute prophet Wovoka preached the peaceful <strong>Ghost Dance</strong> → promised prayer would restore dead ancestors and buffalo herds</li><li>Agents panicked over bulletproof Ghost Shirts → agency police shot Sitting Bull dead at Standing Rock on <strong>15 December 1890</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Dec 1890</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at Wounded Knee on 29 December 1890?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sitting Bull was killed at Standing Rock → <strong>Spotted Elk</strong> led 350 Lakota families under a truce flag toward Pine Ridge</li><li>Custer old 7th Cavalry marched them to Wounded Knee Creek → aimed four rapid-fire Hotchkiss cannon down at camp</li><li>When Black Coyote rifle fired during disarmament on <strong>29 December 1890</strong> → soldiers slaughtered 250 to 300 Lakota</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Wounded Knee Massacre (1890). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Wounded Knee Massacre on 29 December 1890 was the final collapse of both the Ghost Dance movement and armed Indigenous resistance on the Plains. After the 7th Cavalry used rifles and Hotchkiss cannon at Čhaŋkpé Ópi to slaughter 250 to 300 Lakota—half of them women and infants—from Spotted Elk’s band, surviving Ghost Dancers gave up hope and submitted completely to reservation control.</p>
+          <p class="wagoll-single-p">One consequence of the Wounded Knee Massacre on 29 December 1890 was the final collapse of both the Ghost Dance movement and armed Indigenous resistance on the Plains. After the 7th Cavalry used rifles and Hotchkiss cannon at Čhaŋkpé Ópi to slaughter 250 to 300 Lakota—half of them women and infants—from Spotted Elk’s band, surviving Ghost Dancers gave up hope and submitted completely to reservation control.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Battle of the Little Bighorn (1876) for US government policy towards Indigenous peoples of the Plains. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Battle of the Little Bighorn (1876) for US government policy towards Indigenous peoples of the Plains. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Battle of the Little Bighorn on 25 June 1876 was important for US government policy because shock at Custer’s annihilation during America’s centenary celebrations ended eastern support for peaceful negotiation and unleashed overwhelming military force. Abandoning the restraint of Grant’s 1869 Peace Policy, Congress immediately voted funds for 2,500 extra cavalrymen, constructed two permanent forts in Yellowstone buffalo country, and backed General Nelson Miles’s relentless winter campaigns. Pursued through deep snow once their large summer camp dispersed for food, Crazy Horse and Cheyenne bands were systematically forced into surrender by spring 1877. Therefore, Little Bighorn permanently hardened US government policy towards Indigenous peoples of the Plains, replacing peace diplomacy with relentless winter military campaigns.</p>
-<p style="margin: 0 0 8px 0;">Second, Little Bighorn was also important because Washington used public fury to tear up the 1868 second Fort Laramie Treaty and seize Indigenous homelands permanently. Ignoring Article 12’s requirement that three-quarters of adult Sioux men approve any land sale, Congress imposed a brutal "sell or starve" ultimatum in 1877 that withheld agency food rations until Lakota leaders surrendered sacred Pahá Sápa (the Black Hills) and unceded Powder River hunting grounds. Reservations were placed under tight military supervision, locking surviving bands into ration dependency. As a result, the battle enabled US government policy to abandon treaty protections altogether in favour of coercive land seizures and strict military control.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Battle of the Little Bighorn on 25 June 1876 was important for US government policy because shock at Custer’s annihilation during America’s centenary celebrations ended eastern support for peaceful negotiation and unleashed overwhelming military force. Abandoning the restraint of Grant’s 1869 Peace Policy, Congress immediately voted funds for 2,500 extra cavalrymen, constructed two permanent forts in Yellowstone buffalo country, and backed General Nelson Miles’s relentless winter campaigns. Pursued through deep snow once their large summer camp dispersed for food, Crazy Horse and Cheyenne bands were systematically forced into surrender by spring 1877. Therefore, Little Bighorn permanently hardened US government policy towards Indigenous peoples of the Plains, replacing peace diplomacy with relentless winter military campaigns.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, Little Bighorn was also important because Washington used public fury to tear up the 1868 second Fort Laramie Treaty and seize Indigenous homelands permanently. Ignoring Article 12’s requirement that three-quarters of adult Sioux men approve any land sale, Congress imposed a brutal &quot;sell or starve&quot; ultimatum in 1877 that withheld agency food rations until Lakota leaders surrendered sacred Pahá Sápa (the Black Hills) and unceded Powder River hunting grounds. Reservations were placed under tight military supervision, locking surviving bands into ration dependency. As a result, the battle enabled US government policy to abandon treaty protections altogether in favour of coercive land seizures and strict military control.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 3 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -246,44 +495,105 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 3.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Extermination of the Buffalo, Reservations & the Dawes Act (1887)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Extermination of the Buffalo, Reservations &amp; the Dawes Act (1887)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1871–83</div></td>
+        <td style="width: 32%; font-weight: 700;">How and why were the Plains buffalo herds wiped out by 1883?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1871</strong> tanners turned buffalo hides into factory drive-belts → Sharps-rifle hunters left millions of skinned carcasses rotting</li><li>Railroads carried hides east and split herds → Dodge City wiped out southern buffalo by <strong>1875</strong> and northern by <strong>1883</strong></li><li>Generals Sheridan and Sherman praised hunters for destroying Plains food → <strong>25 million</strong> buffalo fell to a few hundred</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1876–85</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US officials break tribal leadership inside reservations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Indian agents handed poor rations directly to individual heads → stopped chiefs caring for widows or keeping loyal followers</li><li>Agents recruited uniformed <strong>Indian Agency Police</strong> → <strong>1883</strong> <strong>Courts of Indian Offences</strong> punished traditional Plains customs</li><li>Dry barren soil wrecked reservation crops → measles, tuberculosis, and maggoty flour caused sharp population decline</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1879–90</div></td>
+        <td style="width: 32%; font-weight: 700;">How did religious bans and boarding schools assault Plains culture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1883</strong> Code of Indian Offences banned spiritual practices → punished the Sun Dance and vision quests with jail</li><li>From <strong>1879</strong> children were sent east to Carlisle School → Pratt followed the harsh rule to erase Indigenous identity</li><li>Teachers sheared sacred braids and issued military uniforms → beat pupils for speaking Lakota, Cheyenne, or Navajo</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1887</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1887 Dawes Act aim to achieve—and what went wrong?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Westerners wanted land and eastern reformers backed private farms → united behind breaking up tribal reservations in <strong>1887</strong></li><li>The <strong>1887</strong> <strong>Dawes Act</strong> gave 160 acres per family head → promised US citizenship after twenty-five years</li><li>Remaining land was sold as surplus to white buyers → Indigenous landholdings dropped by over half from <strong>138 million</strong> acres</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">By 1895</div></td>
+        <td style="width: 32%; font-weight: 700;">What remained of Indigenous Plains life—and how did culture endure by 1895?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1895</strong> steel rails, barbed-wire ranches, and wheat farms spanned the Plains → replaced twenty-five million wild buffalo</li><li>Survivors endured deep poverty on fragmented reservations → yet elders kept oral histories, songs, and ceremonies alive in secret</li><li>Graduates like Zitkála-Šá and Luther Standing Bear mastered English → exposed reservation injustice in books across America</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One consequence of off-reservation boarding schools like Carlisle (from 1879) and the 1883 Courts of Indian Offences was systematic forced assimilation aimed at erasing Indigenous identity. Under Captain Pratt’s slogan "Kill the Indian in him, and save the man", staff cut pupils’ braids, assigned English names, and beat anyone speaking Lakota or Cheyenne, while Indian Agency Police and courts outlawed medicine men, vision quests, and the Sun Dance.</p></p>
+          <p class="wagoll-single-p">One consequence of off-reservation boarding schools like Carlisle (from 1879) and the 1883 Courts of Indian Offences was systematic forced assimilation aimed at erasing Indigenous identity. Under Captain Pratt’s slogan &quot;Kill the Indian in him, and save the man&quot;, staff cut pupils’ braids, assigned English names, and beat anyone speaking Lakota or Cheyenne, while Indian Agency Police and courts outlawed medicine men, vision quests, and the Sun Dance.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the extermination of the buffalo for the ways of life of Indigenous peoples of the Plains. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the extermination of the buffalo for the ways of life of Indigenous peoples of the Plains. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the extermination of the southern buffalo herd by 1875 and northern herd by 1883 was important for the ways of life of Indigenous peoples of the Plains because it destroyed their entire nomadic economy and forced starving bands onto government reservations. Driven by $3 factory leather belts, Sharps rifles, and railroads—and cheered by Generals Sheridan and Sherman as destroying the "Indians’ commissary"—hide hunters reduced ~25 million buffalo to a few hundred. Deprived overnight of pemmican winter food, waterproof tipi covers, warm robes, and dung fuel, independent bands could no longer survive off-reservation and became dependent on corrupt agency rations. Therefore, destroying the buffalo annihilated the economic foundation of Plains ways of life and left independent nations unable to survive outside reservations.</p>
-<p style="margin: 0 0 8px 0;">Second, wiping out the buffalo was also important because it hollowed out traditional Plains social roles and spiritual ceremonies. Without communal summer hunts, warrior societies lost their central purpose of policing the chase and winning honour, while women lost economic status earned through tanning hides and crafting tipis. Spiritually, the absence of buffalo skulls and uncut hearts severed sacred rituals such as the Sun Dance that bound bands to Wakan Tanka, leaving reservation communities vulnerable to cultural assimilation. Consequently, the extermination of the buffalo dismantled the social and spiritual ways of life of Indigenous peoples of the Plains, leaving communities exposed to forced assimilation.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the extermination of the southern buffalo herd by 1875 and northern herd by 1883 was important for the ways of life of Indigenous peoples of the Plains because it destroyed their entire nomadic economy and forced starving bands onto government reservations. Driven by $3 factory leather belts, Sharps rifles, and railroads—and cheered by Generals Sheridan and Sherman as destroying the &quot;Indians’ commissary&quot;—hide hunters reduced ~25 million buffalo to a few hundred. Deprived overnight of pemmican winter food, waterproof tipi covers, warm robes, and dung fuel, independent bands could no longer survive off-reservation and became dependent on corrupt agency rations. Therefore, destroying the buffalo annihilated the economic foundation of Plains ways of life and left independent nations unable to survive outside reservations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, wiping out the buffalo was also important because it hollowed out traditional Plains social roles and spiritual ceremonies. Without communal summer hunts, warrior societies lost their central purpose of policing the chase and winning honour, while women lost economic status earned through tanning hides and crafting tipis. Spiritually, the absence of buffalo skulls and uncut hearts severed sacred rituals such as the Sun Dance that bound bands to Wakan Tanka, leaving reservation communities vulnerable to cultural assimilation. Consequently, the extermination of the buffalo dismantled the social and spiritual ways of life of Indigenous peoples of the Plains, leaving communities exposed to forced assimilation.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; Consequence Drills: 8m)</span>
@@ -389,7 +699,7 @@
         <div class="stem-line">Explain one consequence of the Dawes Act (1887). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Dawes General Allotment Act (February 1887) was catastrophic land loss and poverty for Indigenous peoples of the Plains. By breaking communal tribal reservations into individual 160-acre family plots unsuited to dry farming—and declaring all remaining reservation territory "surplus" open for white purchase—Indigenous nations lost over half of their 138 million acres within thirteen years.</p>
+          <p class="wagoll-single-p">One consequence of the Dawes General Allotment Act (February 1887) was catastrophic land loss and poverty for Indigenous peoples of the Plains. By breaking communal tribal reservations into individual 160-acre family plots unsuited to dry farming—and declaring all remaining reservation territory &quot;surplus&quot; open for white purchase—Indigenous nations lost over half of their 138 million acres within thirteen years.</p>
         </div>
 
         <div class="sub-q-header">
@@ -399,11 +709,11 @@
         <div class="stem-line">Explain one consequence of the Oklahoma Land Rush of 1893. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Cherokee Outlet Oklahoma Land Rush on 16 September 1893—the largest single land run in US history—was the overnight transfer of over six million acres of former Indigenous territory into white farms and boomtowns. As 100,000 settlers raced for 42,000 plots, towns like Enid and Perry sprang up in a single afternoon, confirming the permanent closure of the "Indian Frontier".</p>
+          <p class="wagoll-single-p">One consequence of the Cherokee Outlet Oklahoma Land Rush on 16 September 1893—the largest single land run in US history—was the overnight transfer of over six million acres of former Indigenous territory into white farms and boomtowns. As 100,000 settlers raced for 42,000 plots, towns like Enid and Perry sprang up in a single afternoon, confirming the permanent closure of the &quot;Indian Frontier&quot;.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -421,9 +731,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the catastrophic winter of 1886–87 ("the Great Die-Up")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With millions of starving steers freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p>
+          <p class="wagoll-single-p">One consequence of the catastrophic winter of 1886–87 (&quot;the Great Die-Up&quot;)—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With millions of starving steers freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers fenced pastures with barbed wire, installed wind pumps, and grew winter hay for hardier Hereford stock, turning former trail cowboys into waged ranch hands who mended fences, harvested fodder, and patrolled boundaries.</p>
+          <p class="wagoll-single-p">A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers fenced pastures with barbed wire, installed wind pumps, and grew winter hay for hardier Hereford stock, turning former trail cowboys into waged ranch hands who mended fences, harvested fodder, and patrolled boundaries.</p>
         </div>
       </div>
 
@@ -439,14 +749,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Following severe financial losses in the 1886–87 winter, wealthy cattle barons in the Wyoming Stock Growers Association (WSGA) blamed small homesteaders and ranchers in Johnson County for cattle rustling. After the 1889 lynching of homesteaders Ella Watson and Jim Averell failed to intimidate settlers—who instead formed a rival association and scheduled their own spring 1892 round-up—WSGA leaders secretly hired 22 Texas gunmen ($5 a day plus $50 per kill) with a 70-name death list and a private Union Pacific train.</p>
-<p style="margin: 0 0 8px 0;">Cutting telegraph wires north of Casper in April 1892, the 50-strong WSGA "Invaders" marched toward Buffalo, but fatally lost the element of surprise at the KC Ranch on 9 April. Besieged inside his cabin, small rancher Nate Champion held off the entire force single-handedly all day before being burned out and shot—allowing passing witnesses to gallop ahead and warn Buffalo.</p>
-<p style="margin: 0 0 8px 0;">Consequently, Sheriff Red Angus mobilised nearly 300 armed Johnson County citizens who surrounded the Invaders inside the fortified TA Ranch for three days until Wyoming’s WSGA-backed governor persuaded President Harrison to send US Cavalry from Fort McKinney to rescue them. Although wealthy WSGA lawyers later bankrupted Johnson County’s prosecution so charges were dropped, public outrage permanently broke the cattle barons’ political grip on Wyoming.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — First Factor / Point</div>
+        <p>Following severe financial losses in the 1886–87 winter, wealthy cattle barons in the Wyoming Stock Growers Association (WSGA) blamed small homesteaders and ranchers in Johnson County for cattle rustling. After the 1889 lynching of homesteaders Ella Watson and Jim Averell failed to intimidate settlers—who instead formed a rival association and scheduled their own spring 1892 round-up—WSGA leaders secretly hired 22 Texas gunmen ($5 a day plus $50 per kill) with a 70-name death list and a private Union Pacific train.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Cutting telegraph wires north of Casper in April 1892, the 50-strong WSGA &quot;Invaders&quot; marched toward Buffalo, but fatally lost the element of surprise at the KC Ranch on 9 April. Besieged inside his cabin, small rancher Nate Champion held off the entire force single-handedly all day before being burned out and shot—allowing passing witnesses to gallop ahead and warn Buffalo.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, Sheriff Red Angus mobilised nearly 300 armed Johnson County citizens who surrounded the Invaders inside the fortified TA Ranch for three days until Wyoming’s WSGA-backed governor persuaded President Harrison to send US Cavalry from Fort McKinney to rescue them. Although wealthy WSGA lawyers later bankrupted Johnson County’s prosecution so charges were dropped, public outrage permanently broke the cattle barons’ political grip on Wyoming.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

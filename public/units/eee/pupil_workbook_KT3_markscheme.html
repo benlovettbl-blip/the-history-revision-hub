@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,29 +70,60 @@
     <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 3: Elizabethan Society in the Age of Exploration, 1558–88
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 3: Elizabethan Society in the Age of Exploration, 1558–88
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">‘A cheife Herowan’ — Algonquian Leader at Roanoke (1585) (The British Museum, London (1906,0509.1.21))</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • Edexcel 1HI0/B4 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>Why did English dependence on Algonquian food supplies rapidly turn initial curiosity—captured in John White’s 1585 watercolours—into fatal conflict at Roanoke?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (‘A cheife Herowan’ — Algonquian Leader at Roanoke (1585) (The British Museum, London (1906,0509.1.21))) — Class Discussion:</strong> <em>Why did English dependence on Algonquian food supplies rapidly turn initial curiosity—captured in John White’s 1585 watercolours—into fatal conflict at Roanoke?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Essay Blueprints &amp; Feature Drills (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Education and Leisure, 1558–88</td>
+          <td>By the 1580s, around <strong>30%</strong> of men and <strong>10%</strong> of women could read → mainly gentry, merchants, and yeomen</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The ‘Problem’ of the Poor, 1558–88</td>
+          <td>Population jumped <strong>35%</strong> from <strong>3 million</strong> to 4 million → outstripped sluggish farm output across England</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Exploration and Voyages of Discovery, 1558–88</td>
+          <td>Brass astrolabes and steadier marine quadrants measured sun or Polaris angles → fixed north-south latitude offshore</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Attempted Colonisation of Virginia, 1584–90</td>
+          <td>Elizabeth granted Sir Walter Raleigh a <strong>1584</strong> patent → authorised private funds to settle unclaimed American lands</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 4–5</span>
@@ -70,43 +132,116 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 2):</strong> How did educational expansion and popular theatrical culture reflect both social change and strict Tudor hierarchy?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 2 Word Bank (10 Core Terms):</strong> groundlings &bull; grammar schools &bull; Great Chain of Being &bull; The Theatre &bull; petty schools &bull; Inns of Court &bull; bear-baiting &bull; James Burbage &bull; dame schools &bull; Oxford
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Attitudes &amp; Literacy</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tudor hierarchy and gender shape basic literacy and schooling?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By the 1580s, around <strong>30%</strong> of men and <strong>10%</strong> of women could read → mainly gentry, merchants, and yeomen</li><li>Farm labourers’ children worked in fields from age six → received zero formal classroom schooling</li><li>Tradesmen’s and yeomen’s sons learned letters from wooden hornbooks at local petty schools → prepared for <strong>grammar school</strong></li><li>Girls taught outside home attended local dame schools → focused on reading, needlework, and obedient household roles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Grammar Schools</div></td>
+        <td style="width: 32%; font-weight: 700;">How did endowed grammar schools educate gentry and merchant sons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wealthy Protestants and guilds founded 72 grammar schools in the 1560s–70s → expanded urban male schooling</li><li>Fee-paying gentry, merchant, and scholarship boys aged 10–14 → studied strict 6 a.m. to 5 p.m. days</li><li>Lessons centred on Latin and Greek authors like Cicero and Virgil → trained rhetoric and governance</li><li>Craftsmen&#39;s and merchants&#39; sons alternatively entered apprenticeships → learned bookkeeping, arithmetic, and skilled urban trades</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Universities &amp; Tutors</div></td>
+        <td style="width: 32%; font-weight: 700;">How did noble home tutors differ from Oxford, Cambridge, and Law Inns?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nobility hired private humanist tutors at home → boys learned classics, French, fencing, and horsemanship</li><li>Noble girls studied languages, music, dancing, and estate management → remained completely barred from university</li><li>Sons aged 14–15 entered Oxford and Cambridge → new colleges like Emmanuel trained loyal Anglican clergy</li><li>London&#39;s Inns of Court taught common law → prepared gentry sons to serve as magistrates</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sports by Class</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Elizabethan sports and pastimes reflect sharp social class divides?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Only nobles and gentry owned deer parks → kept hunting and hawking exclusive to elites</li><li>Wealthy gentlemen fenced, played indoor real tennis, danced galliards, and played lute → displayed leisured status</li><li>Labourers and apprentices played violent village-wide folk football on holy days → lacked rules or equipment</li><li>Southwark bear-baiting and cock-fighting drew Privy Councillors and apprentices alike → united classes through gambling</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Rise of the Theatre</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did purpose-built London playhouses thrive despite Puritan anger?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1572</strong> Vagabonds Act required actors to hold noble licences → formed professional troupes like Queen&#39;s Men</li><li>James Burbage built <strong>The Theatre</strong> in Shoreditch in <strong>1576</strong> → escaped hostile City of London jurisdiction</li><li>One-penny yard tickets for groundlings alongside covered gentry galleries → attracted <strong>2,000</strong> spectators across classes</li><li>Puritans and aldermen condemned playhouses for plague, crime, and idleness → failed to curb royal support</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 3: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of sport and pastimes in early Elizabethan England.</div>
         </div>
-        <div class="stem-line">Describe one feature of sport and pastimes in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of sport and pastimes in early Elizabethan England was sharp division by social class alongside shared blood sports. While nobles practised expensive pursuits like hunting deer, hawking, and real tennis, all social ranks attended Southwark arenas such as the Paris Garden to gamble on bear-baiting and cockfighting.</p>
+          <p class="wagoll-single-p">One feature of sport and pastimes in early Elizabethan England was sharp division by social class alongside shared blood sports. While nobles practised expensive pursuits like hunting deer, hawking, and real tennis, all social ranks attended Southwark arenas such as the Paris Garden to gamble on bear-baiting and cockfighting.</p>
         </div>
       </div>
 
       <!-- Page 3: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
-          <span class="tariff-chip">16 Marks (0 SPaG)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
+            <span class="tariff-chip">16 Marks (0 SPaG)</span>
+          </div>
+          <div class="stem-line">‘The growth of the theatre was the most significant feature of sport, pastimes and the theatre in early Elizabethan England.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘The growth of the theatre was the most significant feature of sport, pastimes and the theatre in early Elizabethan England.’ How far do you agree? Explain your answer.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The theatre &bull; Pastimes of the nobility and lower classes <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The dramatic rise of permanent commercial playhouses after 1576 was indeed the most innovative and culturally significant feature of Elizabethan leisure, even though traditional class-divided sports and blood sports continued to occupy the everyday lives of far more rural English people.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, the transformation of the theatre between 1576 and 1588 revolutionized English entertainment. Whereas early Elizabethan strolling players performed in temporary inn-yards and risked arrest as vagabonds under the 1572 Act unless licensed by noble patrons such as the Earl of Leicester’s Men or the Queen’s Men (1583), actor James Burbage built England’s first purpose-built playhouse—‘The Theatre’ in Shoreditch—in 1576, swiftly followed by the Curtain (1577) and the Rose (1587). Uniquely, playhouses brought opposing social classes under one roof while preserving visible hierarchy: labourer ‘groundlings’ paid just one penny to stand in the open pit watching gripping secular dramas by Christopher Marlowe and Thomas Kyd, while gentry and nobles paid extra for cushioned seats in covered upper galleries, despite fierce Puritan opposition over plague and immorality.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, traditional pastimes of the nobility and lower classes remained central to reinforcing the social order across every county outside London. Aristocratic leisure intentionally displayed wealth and chivalric exclusivity: peers maintained private deer parks for hunting on horseback, practised hawking and fencing, and competed in royal Accession Day tilts. Conversely, working labourers played rough, rule-free parish folk football where whole villages brawled across fields, often resulting in broken bones or deaths.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, spectator blood sports and tavern pastimes were far more widespread nationally than London playgoing. Across towns and Southwark arenas like the Paris Garden, rich and poor alike gambled heavily on chained bear-baiting, bull-baiting, and cockfighting, while archery, dice, ballads, and alehouse drinking structured weekly parish life across rural shires.</p>
-<p style="margin: 0 0 8px 0;">Overall, I agree with the statement. Although blood sports and class-based country pastimes involved larger rural numbers and reinforced traditional hierarchy, they represented centuries-old continuity; the creation of permanent, affordable commercial theatres after 1576 was the defining new cultural breakthrough of Elizabeth’s reign.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>The dramatic rise of permanent commercial playhouses after 1576 was indeed the most innovative and culturally significant feature of Elizabethan leisure, even though traditional class-divided sports and blood sports continued to occupy the everyday lives of far more rural English people.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, the transformation of the theatre between 1576 and 1588 revolutionized English entertainment. Whereas early Elizabethan strolling players performed in temporary inn-yards and risked arrest as vagabonds under the 1572 Act unless licensed by noble patrons such as the Earl of Leicester’s Men or the Queen’s Men (1583), actor James Burbage built England’s first purpose-built playhouse—‘The Theatre’ in Shoreditch—in 1576, swiftly followed by the Curtain (1577) and the Rose (1587). Uniquely, playhouses brought opposing social classes under one roof while preserving visible hierarchy: labourer ‘groundlings’ paid just one penny to stand in the open pit watching gripping secular dramas by Christopher Marlowe and Thomas Kyd, while gentry and nobles paid extra for cushioned seats in covered upper galleries, despite fierce Puritan opposition over plague and immorality.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, traditional pastimes of the nobility and lower classes remained central to reinforcing the social order across every county outside London. Aristocratic leisure intentionally displayed wealth and chivalric exclusivity: peers maintained private deer parks for hunting on horseback, practised hawking and fencing, and competed in royal Accession Day tilts. Conversely, working labourers played rough, rule-free parish folk football where whole villages brawled across fields, often resulting in broken bones or deaths.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Furthermore, spectator blood sports and tavern pastimes were far more widespread nationally than London playgoing. Across towns and Southwark arenas like the Paris Garden, rich and poor alike gambled heavily on chained bear-baiting, bull-baiting, and cockfighting, while archery, dice, ballads, and alehouse drinking structured weekly parish life across rural shires.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, I agree with the statement. Although blood sports and class-based country pastimes involved larger rural numbers and reinforced traditional hierarchy, they represented centuries-old continuity; the creation of permanent, affordable commercial theatres after 1576 was the defining new cultural breakthrough of Elizabeth’s reign.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 6–7</span>
@@ -115,43 +250,116 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 4):</strong> Why did poverty rise in Elizabethan England, and how did laws toward the poor change?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 4 Word Bank (10 Core Terms):</strong> enclosure &bull; idle poor &bull; 1572 Vagabonds Act &bull; impotent poor &bull; bad harvests &bull; House of Correction &bull; sheep farming &bull; vagabondage &bull; poor rate &bull; inflation
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Population &amp; Inflation</div></td>
+        <td style="width: 32%; font-weight: 700;">How did rapid population growth and bad harvests fuel food inflation?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Population jumped <strong>35%</strong> from <strong>3 million</strong> to <strong>4 million</strong> → outstripped sluggish farm output across England</li><li>Fast-growing towns like London and Norwich → drove up bread prices and cottage rents everywhere</li><li>Wet summers in <strong>1573–77</strong> ruined consecutive grain crops → triggered acute shortages and food inflation</li><li>Surplus workers competed under the <strong>1563</strong> Statute of Artificers wage cap → real wages dropped sharply</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Enclosure &amp; Wool</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did enclosure and profitable sheep farming cause rural eviction?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>English woollen cloth formed over <strong>80%</strong> of exports → made commercial sheep rearing far richer than wheat</li><li>Midland landlords enclosed shared village strip-fields and common grazing → stripped cottagers of land and firewood</li><li>Enclosed sheep flocks needed barely one tenth the workers of grain crops → threw rural families out of work</li><li>Greedy landlords raised cottage rents and entry fees beyond peasant reach → drove evicted families toward towns</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Deserving vs Idle Poor</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Tudor authorities divide the impotent poor from the idle poor?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Parishes helped orphans, widows, sick, and elderly unable to work → supported as deserving poor through rates</li><li>Able-bodied wanderers were condemned as idle poor → feared for spreading crime, plague, and disorder</li><li>Pamphlets and ballads warned of wandering tricksters → pushed Parliament toward tougher national poor laws</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1572 Vagabonds Act</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1572 Vagabonds Act combine whipping with compulsory rates?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1572</strong> Vagabonds Act forced JPs to register deserving paupers and tax householders weekly → jailed refusers</li><li>New Overseers of the Poor collected local rates → distributed weekly relief to the <strong>impotent poor</strong></li><li>Unlicensed beggars aged over fourteen were whipped until bloody → burned through the ear with a hot iron</li><li>Any convicted vagrant caught begging again within sixty days → faced hanging as a felon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1576 Poor Relief Act</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1576 Poor Relief Act help the able-bodied poor find work?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1576</strong> Poor Relief Act recognised cloth-slump unemployment → ordered parishes to supply wool, hemp, flax, and iron</li><li>Stubborn vagrants refusing paid parish work → sent to county Houses of Correction for hard labour</li><li>Together with the <strong>1563</strong> and <strong>1572</strong> laws → <strong>1576</strong> Act built a national framework of parish relief</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 5: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of policies towards the poor in early Elizabethan England.</div>
         </div>
-        <div class="stem-line">Describe one feature of policies towards the poor in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed able-bodied vagrants to be whipped and burned with a hot iron.</p>
+          <p class="wagoll-single-p">One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed able-bodied vagrants to be whipped and burned with a hot iron.</p>
         </div>
       </div>
 
       <!-- Page 5: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
-          <span class="tariff-chip">16 Marks (0 SPaG)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
+            <span class="tariff-chip">16 Marks (0 SPaG)</span>
+          </div>
+          <div class="stem-line">‘Economic pressures were the main reason for the increase in poverty and vagabondage in the years 1558–88.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘Economic pressures were the main reason for the increase in poverty and vagabondage in the years 1558–88.’ How far do you agree? Explain your answer.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Sheep farming and enclosure &bull; Population growth <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Economic pressures—such as price inflation, falling real wages, cloth trade slumps, and agricultural enclosure for sheep farming—played a major role in impoverishing Elizabethan labourers, yet sustained demographic population growth was the underlying root catalyst that made every economic shock so severe between 1558 and 1588.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, economic and agricultural pressures directly destroyed rural jobs and purchasing power. Because raw wool and cloth accounted for roughly 80% of England’s exports, profit-seeking landowners enclosed open village strip-fields with hedges and converted arable crop land into pasture for sheep farming, which required a tiny fraction of the workforce. Evicted tenant farmers and landless cottagers lost common grazing rights while rack-renting landlords sharply raised entry fines and rents. Simultaneously, sudden foreign trade disruptions—such as the Duke of Alba’s 1568 Antwerp cloth embargo—threw thousands of East Anglian and West Country spinners and weavers out of work overnight, while earlier Tudor coin debasement fuelled price inflation as real wages stagnated.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, rapid population growth from roughly 3 million in 1551 to nearly 4 million by 1588 was the fundamental structural driver behind rising poverty and vagabondage. With hundreds of thousands more mouths to feed and stagnant farming yields, demand for grain and housing permanently outstripped supply—quadrupling bread prices whenever consecutive bad harvests struck in the mid-1550s, 1573–77, and 1586. Surplus rural youths unable to inherit land flooded into towns like London and Norwich looking for work, swelling the ranks of wandering ‘masterless men’ who terrified magistrates.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, long-term institutional changes left destitute families without a safety net: Henry VIII’s earlier Dissolution of the Monasteries had abolished traditional church charity and hospital alms, forcing jobless families onto the roads until Parliament introduced compulsory poor rates in 1572 and wool work-stocks in 1576.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, I agree to a large extent because inflation, rack-renting, cloth embargoes, and sheep enclosure were the immediate mechanisms that evicted tenants and crushed wages. However, those economic pressures were inseparable from relentless population growth: without a million extra people competing for scarce jobs, land, and grain, neither bad harvests nor enclosure would have produced mass vagabondage on such a national scale.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Economic pressures—such as price inflation, falling real wages, cloth trade slumps, and agricultural enclosure for sheep farming—played a major role in impoverishing Elizabethan labourers, yet sustained demographic population growth was the underlying root catalyst that made every economic shock so severe between 1558 and 1588.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, economic and agricultural pressures directly destroyed rural jobs and purchasing power. Because raw wool and cloth accounted for roughly 80% of England’s exports, profit-seeking landowners enclosed open village strip-fields with hedges and converted arable crop land into pasture for sheep farming, which required a tiny fraction of the workforce. Evicted tenant farmers and landless cottagers lost common grazing rights while rack-renting landlords sharply raised entry fines and rents. Simultaneously, sudden foreign trade disruptions—such as the Duke of Alba’s 1568 Antwerp cloth embargo—threw thousands of East Anglian and West Country spinners and weavers out of work overnight, while earlier Tudor coin debasement fuelled price inflation as real wages stagnated.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, rapid population growth from roughly 3 million in 1551 to nearly 4 million by 1588 was the fundamental structural driver behind rising poverty and vagabondage. With hundreds of thousands more mouths to feed and stagnant farming yields, demand for grain and housing permanently outstripped supply—quadrupling bread prices whenever consecutive bad harvests struck in the mid-1550s, 1573–77, and 1586. Surplus rural youths unable to inherit land flooded into towns like London and Norwich looking for work, swelling the ranks of wandering ‘masterless men’ who terrified magistrates.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Furthermore, long-term institutional changes left destitute families without a safety net: Henry VIII’s earlier Dissolution of the Monasteries had abolished traditional church charity and hospital alms, forcing jobless families onto the roads until Parliament introduced compulsory poor rates in 1572 and wool work-stocks in 1576.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I agree to a large extent because inflation, rack-renting, cloth embargoes, and sheep enclosure were the immediate mechanisms that evicted tenants and crushed wages. However, those economic pressures were inseparable from relentless population growth: without a million extra people competing for scarce jobs, land, and grain, neither bad harvests nor enclosure would have produced mass vagabondage on such a national scale.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 8–9</span>
@@ -160,41 +368,106 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 6):</strong> How did navigational science, galleon engineering, and Drake’s circumnavigation turn England into an oceanic sea power?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 6 Word Bank (10 Core Terms):</strong> Mercator &bull; race-built galleons &bull; astrolabe &bull; Nova Albion &bull; joint-stock companies &bull; lateen sails &bull; Golden Hind &bull; quadrant &bull; John Hawkins &bull; Antwerp
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1558–1575</div></td>
+        <td style="width: 32%; font-weight: 700;">How did astrolabes, quadrants, and Mercator maps transform navigation?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brass astrolabes and steadier marine quadrants measured sun or Polaris angles → fixed north-south latitude offshore</li><li>Martin Cortes&#39;s translated <strong>1561</strong> navigation manual → spread Spanish astronomical techniques to English sea captains</li><li>Mercator&#39;s <strong>1569</strong> flat grid map aligned latitude and longitude → allowed accurate straight-line compass plotting</li><li>Magnetic compasses paired with knotted log-and-line ropes → measured ship speed for safer Atlantic crossings</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1558–1577</div></td>
+        <td style="width: 32%; font-weight: 700;">How did race-built galleons and lateen sails improve ocean ships?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>John Hawkins replaced tall medieval carracks with lower race-built galleons → cut wind drag and added cargo space</li><li>Combining square mainsails with triangular lateen stern sails → gave ships downwind speed and agile windward steering</li><li>Full-length gun decks mounted heavy bronze culverins → battered enemy hulls safely from long range</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1560s–1570s</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Antwerp’s collapse drive English trade and Atlantic voyages?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Conflict with Spain disrupted Antwerp’s cloth market → forced English merchants to hunt new trade routes</li><li>Investors pooled money in joint-stock companies → shared high costs and risks of distant ocean voyages</li><li>John Hawkins captured enslaved Africans in the 1560s → sold them in Spanish America for silver and sugar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1577–1580</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Francis Drake complete his 1577–80 circumnavigation?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sailing from Plymouth in <strong>1577</strong> with five ships → only Drake’s <strong>Golden Hind</strong> survived the Strait of Magellan</li><li>Raiding unfortified Chile and Peru ports → captured the Spanish silver galleon Cacafuego in <strong>March 1579</strong></li><li>Repaired in California and claimed Nova Albion → crossed the Pacific and Africa back to Plymouth in <strong>1580</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1580–1588</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Drake’s circumnavigation so significant for England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>£400,000</strong> in captured Spanish treasure yielded <strong>4,700</strong>% returns → helped pay off Elizabeth’s royal debts</li><li>Drake claimed Nova Albion on North America’s coast → gathered vital charts of global winds and currents</li><li>Elizabeth’s <strong>1581</strong> knighthood boosted English naval prestige → inspired future voyages while sharpening Spanish anger</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 7: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the impact of new technology on ships and sailing.</div>
         </div>
-        <div class="stem-line">Describe one feature of the impact of new technology on ships and sailing.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the impact of new technology on sailing was accurate open-ocean navigation using brass astrolabes, quadrants, and Gerardus Mercator’s 1569 world map projection. By plotting true compass bearings as straight lines and measuring star latitude accurately, English captains could sail safely across vast oceans out of sight of coastlines.</p>
+          <p class="wagoll-single-p">One feature of the impact of new technology on sailing was accurate open-ocean navigation using brass astrolabes, quadrants, and Gerardus Mercator’s 1569 world map projection. By plotting true compass bearings as straight lines and measuring star latitude accurately, English captains could sail safely across vast oceans out of sight of coastlines.</p>
         </div>
       </div>
 
       <!-- Page 7: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2: Explain Why [12 Marks]</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2: Explain Why [12 Marks]</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Drake’s circumnavigation of the globe (1577–80) was significant.</div>
         </div>
-        <div class="stem-line">Explain why Drake’s circumnavigation of the globe (1577–80) was significant.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Spanish treasure &bull; England’s reputation as a sea power <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements • Level 2 (4–6m): Descriptive or capped at 6m if confined to stimulus • Level 3 (7–9m): Explained causation with specific detail &amp; own knowledge • <strong>Level 4 (10–12m): Sustained analytical explanation across 3 coherent reasons integrating accurate own knowledge beyond the two stimulus bullets.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Drake’s circumnavigation (1577–80) was financially and commercially transformative because of the vast haul of captured Spanish treasure brought back to Plymouth in September 1580. Having raided Spanish Pacific ports and captured Spanish treasure ships, the Golden Hind returned roughly £400,000 in bullion—delivering a staggering 4,700% profit to royal and noble investors. Elizabeth’s personal Crown share exceeded her entire annual income, enabling her to pay off England’s foreign debt while encouraging wealthy London merchants to fund joint-stock companies.</p>
-<p style="margin: 0 0 8px 0;">Second, the voyage dramatically elevated England’s reputation as a global sea power and inspired early colonial ambition. Despite losing four of his five ships and crossing the uncharted Pacific and Indian Oceans, Drake returned as the first Englishman to sail around the world. Furthermore, in June 1579 Drake landed on North America’s Pacific coast and claimed ‘Nova Albion’ for Queen Elizabeth, demonstrating that Philip II’s Pacific monopoly could be breached and inspiring Sir Walter Raleigh’s subsequent Virginia expeditions.</p>
-<p style="margin: 0 0 8px 0;">Finally, the circumnavigation had major diplomatic significance by sharply escalating Anglo-Spanish hostility toward war. Furious at English plunder in waters claimed exclusively by Spain, Philip II demanded Drake’s execution as a pirate; instead, Elizabeth publicly boarded the Golden Hind in April 1581 and knighted Drake on deck. This calculated royal defiance humiliated Philip II, proved Elizabeth backed maritime aggression against Spain’s empire, and deepened the strategic rivalry that culminated in war in 1585.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, Drake’s circumnavigation (1577–80) was financially and commercially transformative because of the vast haul of captured Spanish treasure brought back to Plymouth in September 1580. Having raided Spanish Pacific ports and captured Spanish treasure ships, the Golden Hind returned roughly £400,000 in bullion—delivering a staggering 4,700% profit to royal and noble investors. Elizabeth’s personal Crown share exceeded her entire annual income, enabling her to pay off England’s foreign debt while encouraging wealthy London merchants to fund joint-stock companies.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, the voyage dramatically elevated England’s reputation as a global sea power and inspired early colonial ambition. Despite losing four of his five ships and crossing the uncharted Pacific and Indian Oceans, Drake returned as the first Englishman to sail around the world. Furthermore, in June 1579 Drake landed on North America’s Pacific coast and claimed ‘Nova Albion’ for Queen Elizabeth, demonstrating that Philip II’s Pacific monopoly could be breached and inspiring Sir Walter Raleigh’s subsequent Virginia expeditions.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the circumnavigation had major diplomatic significance by sharply escalating Anglo-Spanish hostility toward war. Furious at English plunder in waters claimed exclusively by Spain, Philip II demanded Drake’s execution as a pirate; instead, Elizabeth publicly boarded the Golden Hind in April 1581 and knighted Drake on deck. This calculated royal defiance humiliated Philip II, proved Elizabeth backed maritime aggression against Spain’s empire, and deepened the strategic rivalry that culminated in war in 1585.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 3 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -295,7 +568,7 @@
         </tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 3.4 &bull; Textbook pp. 10–11</span>
@@ -304,43 +577,116 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Sir Walter Raleigh promote Virginia, and why did both the 1585 and 1587 Roanoke settlements fail?
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
         <strong>Page 10 Word Bank (10 Core Terms):</strong> Tiger &bull; Walter Raleigh &bull; Wingina &bull; CROATOAN &bull; Native Americans &bull; Ralph Lane &bull; Manteo &bull; John White &bull; Richard Grenville &bull; Roanoke
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1584</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Sir Walter Raleigh plan to colonise Virginia in 1584?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Elizabeth granted Sir Walter Raleigh a <strong>1584</strong> patent → authorised private funds to settle unclaimed American lands</li><li>Raleigh hoped <strong>Virginia</strong> would yield gold and raw materials → open new markets and privateering bases against Spain</li><li>Scouts praised <strong>Roanoke</strong>’s fertile soil and friendly Indigenous peoples → brought two men back to help plan</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">APRIL 1585</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Manteo and Wanchese</strong> taught <strong>Algonquian</strong> to scientist Thomas Harriot and artist John White → aided early contact</li><li>Raleigh sent 107 colonists in <strong>April 1585</strong> → sea commander Sir Richard Grenville clashed bitterly with governor Ralph Lane</li><li>Half the <strong>1585</strong> settlers were soldiers and gentlemen chasing quick gold → scorned tough frontier farm work</li><li>Too few skilled farmers, masons, and winter fishermen sailed → left the <strong>Roanoke</strong> fort unable to feed itself</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">JUNE 1585–1586</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the wreck of the Tiger ruin seed corn and force food reliance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sailing from Plymouth on <strong>9 April 1585</strong> → arrived too late to plant spring English crops</li><li>Flagship Tiger hit an Ocracoke sandbar → seawater ruined seed corn, salt, peas, and gunpowder</li><li>Settlers relied on Native maize and woven Secotan fish traps → lacked skills to mend them</li><li>Unfamiliar European diseases killed villagers across <strong>Roanoke</strong> → bred deep <strong>Algonquian</strong> suspicion toward English demands</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">JUNE 1586</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did killing Chief Wingina force Lane’s colonists to flee with Drake?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Grenville burned Aquascogoc village in <strong>July 1585</strong> over one silver cup → poisoned early Secotan goodwill</li><li>Spring <strong>1586</strong> drought left Secotan families hungry → Chief Wingina halted maize trade and rallied tribes</li><li>Lane staged a pre-emptive parley ambush on <strong>1 June 1586</strong> → killed Wingina but alienated neighbours</li><li>Algonquians severed all food supplies immediately → starving colonists evacuated on 18 June aboard Drake&#39;s fleet</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1587–1590</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1588 Spanish Armada leave John White’s Roanoke settlers stranded?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Governor John White led 118 men, women, and children in <strong>May 1587</strong> → granddaughter <strong>Virginia</strong> Dare born on <strong>Roanoke</strong></li><li>Dropped back on <strong>Roanoke</strong> instead of Chesapeake Bay, White sailed home days later for urgent fresh supplies</li><li>Elizabeth held every ocean-going ship against the <strong>1588</strong> Spanish Armada → blocked White’s relief voyages for three years</li><li>Returning in <strong>August 1590</strong>, White found the ‘<strong>Lost Colony</strong>’ vanished → only CROATOAN carved into a palisade post</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 11: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the significance of Raleigh in the attempted colonisation of Virginia.</div>
         </div>
-        <div class="stem-line">Describe one feature of the significance of Raleigh in the attempted colonisation of Virginia.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent an initial scouting voyage, named ‘Virginia’ to honour the Queen, and recruited court investors and colonists.</p>
+          <p class="wagoll-single-p">One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent an initial scouting voyage, named ‘Virginia’ to honour the Queen, and recruited court investors and colonists.</p>
         </div>
       </div>
 
       <!-- Page 11: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
-          <span class="tariff-chip">16 Marks (0 SPaG)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Evaluative Essay [16 Marks — Zero SPaG]</span>
+            <span class="tariff-chip">16 Marks (0 SPaG)</span>
+          </div>
+          <div class="stem-line">‘The drive to expand trade was the main reason for the attempted colonisation of Virginia.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘The drive to expand trade was the main reason for the attempted colonisation of Virginia.’ How far do you agree? Explain your answer.</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The significance of Raleigh &bull; Rivalry with Spain <em>(+ mandatory own knowledge)</em></div>
         <div class="clue-box"><strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The drive to expand trade and acquire raw materials untied to European rivals was a powerful economic motive behind the attempted colonisation of Virginia in the 1580s, yet strategic rivalry with Catholic Spain—championed by Sir Walter Raleigh—was equally crucial in winning royal backing from Queen Elizabeth.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, commercial pressures strongly encouraged English merchants and courtiers to establish an American colony. Since the disruption of the Antwerp cloth market and Spanish trade embargoes had exposed England’s dangerous over-reliance on European wool exports, North America offered both a new market for English woollens and a direct source of raw materials—such as timber, wine, and hoped-for gold—without paying duties to Spanish middlemen. Friendly Native American trade scouted in 1584 also suggested rich commercial rewards.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, geopolitical and religious rivalry with Philip II’s Spain gave Virginia urgent strategic purpose by 1584–85. As Anglo-Spanish tension slid toward open war under the Treaty of Nonsuch (1585), Elizabeth and her advisers backed Virginia primarily because Roanoke offered a permanent North American base from which English privateers could ambush Spanish treasure fleets sailing from the Caribbean—draining Philip II’s war chest while challenging Catholic domination of the New World.</p>
-<p style="margin: 0 0 8px 0;">Finally, neither commercial nor anti-Spanish motives would have produced an expedition in 1584–87 without the personal ambition and organisation of Sir Walter Raleigh. Granted a royal patent by Elizabeth in 1584, Raleigh raised private wealth, flattered Elizabeth by naming the territory ‘Virginia’, brought Manteo and Wanchese to London so English scholars could learn their language, and organised both the 1585 Grenville/Lane venture and John White’s 1587 family colony.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, I agree to a substantial extent, because long-term trade independence from Europe underpinned merchant investment. However, trade cannot be separated from anti-Spanish strategy: in the crisis years of 1584–88, Elizabeth approved Raleigh’s venture above all because Virginia promised to enrich English commerce while striking at Spain’s Atlantic treasure lifeline.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>The drive to expand trade and acquire raw materials untied to European rivals was a powerful economic motive behind the attempted colonisation of Virginia in the 1580s, yet strategic rivalry with Catholic Spain—championed by Sir Walter Raleigh—was equally crucial in winning royal backing from Queen Elizabeth.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, commercial pressures strongly encouraged English merchants and courtiers to establish an American colony. Since the disruption of the Antwerp cloth market and Spanish trade embargoes had exposed England’s dangerous over-reliance on European wool exports, North America offered both a new market for English woollens and a direct source of raw materials—such as timber, wine, and hoped-for gold—without paying duties to Spanish middlemen. Friendly Native American trade scouted in 1584 also suggested rich commercial rewards.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, geopolitical and religious rivalry with Philip II’s Spain gave Virginia urgent strategic purpose by 1584–85. As Anglo-Spanish tension slid toward open war under the Treaty of Nonsuch (1585), Elizabeth and her advisers backed Virginia primarily because Roanoke offered a permanent North American base from which English privateers could ambush Spanish treasure fleets sailing from the Caribbean—draining Philip II’s war chest while challenging Catholic domination of the New World.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, neither commercial nor anti-Spanish motives would have produced an expedition in 1584–87 without the personal ambition and organisation of Sir Walter Raleigh. Granted a royal patent by Elizabeth in 1584, Raleigh raised private wealth, flattered Elizabeth by naming the territory ‘Virginia’, brought Manteo and Wanchese to London so English scholars could learn their language, and organised both the 1585 Grenville/Lane venture and John White’s 1587 family colony.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I agree to a substantial extent, because long-term trade independence from Europe underpinned merchant investment. However, trade cannot be separated from anti-Spanish strategy: in the crisis years of 1584–88, Elizabeth approved Raleigh’s venture above all because Virginia promised to enrich English commerce while striking at Spain’s Atlantic treasure lifeline.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #4f46e5;">
+    <div class="q-card break-page" style="border-color: #4f46e5;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #4f46e5;">Printed Workbook Pages 12–13 &bull; Rapid Essay Blueprints &amp; Feature Workout</span>
         <span class="spec-pill">Blueprint A [6m] + Blueprint B [6m] + 6 &times; Q1 Feature Drills [12m] = 24 Marks</span>
@@ -424,7 +770,7 @@
         <div class="stem-line">Describe one feature of education in the home in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>
+          <p class="wagoll-single-p">One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>
         </div>
       </div>
 
@@ -436,7 +782,7 @@
         <div class="stem-line">Describe one feature of the theatre in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Elizabethan theatre was socially mixed yet physically tiered audiences inside open-air playhouses like The Theatre (1576). Poorer ‘groundlings’ paid just one penny to stand in the uncovered yard around the stage while wealthy gentry paid extra to sit in covered galleries.</p>
+          <p class="wagoll-single-p">One feature of the Elizabethan theatre was socially mixed yet physically tiered audiences inside open-air playhouses like The Theatre (1576). Poorer ‘groundlings’ paid just one penny to stand in the uncovered yard around the stage while wealthy gentry paid extra to sit in covered galleries.</p>
         </div>
       </div>
 
@@ -448,7 +794,7 @@
         <div class="stem-line">Describe one feature of changing attitudes towards the poor in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>
+          <p class="wagoll-single-p">One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>
         </div>
       </div>
 
@@ -460,7 +806,7 @@
         <div class="stem-line">Describe one feature of Drake’s circumnavigation of the globe.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>
+          <p class="wagoll-single-p">One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>
         </div>
       </div>
 
@@ -472,7 +818,7 @@
         <div class="stem-line">Describe one feature of education in schools in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of education in schools was the rapid expansion of fee-paying town grammar schools for boys aged 10 to 14. Over 70 grammar schools were founded in the 1560s and 1570s, teaching a strict classical curriculum of Latin, Greek, scripture, and rhetoric from 6 a.m. to 5 p.m.</p>
+          <p class="wagoll-single-p">One feature of education in schools was the rapid expansion of fee-paying town grammar schools for boys aged 10 to 14. Over 70 grammar schools were founded in the 1560s and 1570s, teaching a strict classical curriculum of Latin, Greek, scripture, and rhetoric from 6 a.m. to 5 p.m.</p>
         </div>
       </div>
 
@@ -484,11 +830,11 @@
         <div class="stem-line">Describe one feature of the increase in vagabondage in early Elizabethan England.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the increase in vagabondage was rural eviction caused by land enclosure for sheep farming. As landlords fenced village arable fields into low-labour pastures, displaced farmhands wandered toward towns seeking work, fuelling gentry fears of crime and rebellion.</p>
+          <p class="wagoll-single-p">One feature of the increase in vagabondage was rural eviction caused by land enclosure for sheep farming. As landlords fenced village arable fields into low-labour pastures, displaced farmhands wandered toward towns seeking work, fuelling gentry fears of crime and rebellion.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -506,12 +852,12 @@
         <div class="stem-line">1 (a) &nbsp;Describe one feature of the drive to expand trade in the Elizabethan era.</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the drive to expand trade was establishing royal chartered joint-stock companies to bypass Spanish and Antwerp markets. Merchants pooled capital in the Muscovy Company (Russia) and Levant Company (1581, Ottoman Empire) while explorers like Martin Frobisher searched for a Northwest Passage to Asia.</p>
+          <p class="wagoll-single-p">One feature of the drive to expand trade was establishing royal chartered joint-stock companies to bypass Spanish and Antwerp markets. Merchants pooled capital in the Muscovy Company (Russia) and Levant Company (1581, Ottoman Empire) while explorers like Martin Frobisher searched for a Northwest Passage to Asia.</p>
         </div>
         <div class="stem-line">1 (b) &nbsp;Describe one feature of the first settlement in Virginia.</div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(b) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the first Virginia settlement at Roanoke (1585–86) was its flawed recruitment of 107 all-male colonists under Ralph Lane and Richard Grenville. Roughly half were gentlemen soldiers seeking gold rather than skilled farmers capable of growing crops to make the colony self-sufficient.</p>
+          <p class="wagoll-single-p">One feature of the first Virginia settlement at Roanoke (1585–86) was its flawed recruitment of 107 all-male colonists under Ralph Lane and Richard Grenville. Roughly half were gentlemen soldiers seeking gold rather than skilled farmers capable of growing crops to make the colony self-sufficient.</p>
         </div>
       </div>
 
@@ -529,14 +875,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, disastrous problems with the 1585 voyage and lost supplies crippled the Roanoke settlement from the moment it reached North America. Setting sail from Plymouth in April 1585—already too late in the agricultural year to plant spring crops—flagship Tiger struck a shallow sandbar at Ocracoke Inlet on 29 June 1585. Flooding seawater ruined almost all the expedition’s seed corn, salt, and gunpowder, leaving the settlers unable to grow harvests for the coming winter or preserve meat and fish.</p>
-<p style="margin: 0 0 8px 0;">Second, flawed recruitment and weak colonial planning compounded these supply shortages. Sir Walter Raleigh’s 107 all-male colonists lacked essential farming families, stone-masons, and fishermen: roughly half were soldiers and status-conscious gentlemen expecting easy gold or Native labour rather than manual agricultural toil, while military governor Ralph Lane clashed bitterly with naval commander Sir Richard Grenville. Without seed grain or farming skills, the garrison could never achieve self-sufficiency before Grenville sailed back to England for resupply.</p>
-<p style="margin: 0 0 8px 0;">Finally, deteriorating relations with local Algonquian Native Americans destroyed the settlers’ only remaining source of food and forced total evacuation in June 1586. Initially reliant on Chief Wingina’s Secotan people for corn and fish traps, Grenville torched the village of Aquascogoc over a missing silver cup, and as winter hunger bit, Wingina (renamed Pemisapan) refused to hand over scarce tribal grain stores and planned resistance. When Ralph Lane launched a preemptive ambush on 1 June 1586 and beheaded Wingina, surrounding tribes cut off all food supplies; facing starvation and retaliation, the surviving colonists abandoned Virginia aboard Francis Drake’s passing fleet on 18 June 1586.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, disastrous problems with the 1585 voyage and lost supplies crippled the Roanoke settlement from the moment it reached North America. Setting sail from Plymouth in April 1585—already too late in the agricultural year to plant spring crops—flagship Tiger struck a shallow sandbar at Ocracoke Inlet on 29 June 1585. Flooding seawater ruined almost all the expedition’s seed corn, salt, and gunpowder, leaving the settlers unable to grow harvests for the coming winter or preserve meat and fish.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, flawed recruitment and weak colonial planning compounded these supply shortages. Sir Walter Raleigh’s 107 all-male colonists lacked essential farming families, stone-masons, and fishermen: roughly half were soldiers and status-conscious gentlemen expecting easy gold or Native labour rather than manual agricultural toil, while military governor Ralph Lane clashed bitterly with naval commander Sir Richard Grenville. Without seed grain or farming skills, the garrison could never achieve self-sufficiency before Grenville sailed back to England for resupply.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, deteriorating relations with local Algonquian Native Americans destroyed the settlers’ only remaining source of food and forced total evacuation in June 1586. Initially reliant on Chief Wingina’s Secotan people for corn and fish traps, Grenville torched the village of Aquascogoc over a missing silver cup, and as winter hunger bit, Wingina (renamed Pemisapan) refused to hand over scarce tribal grain stores and planned resistance. When Ralph Lane launched a preemptive ambush on 1 June 1586 and beheaded Wingina, surrounding tribes cut off all food supplies; facing starvation and retaliation, the surviving colonists abandoned Virginia aboard Francis Drake’s passing fleet on 18 June 1586.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
     <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

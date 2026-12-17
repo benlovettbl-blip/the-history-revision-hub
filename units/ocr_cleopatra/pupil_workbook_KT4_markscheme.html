@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 4: Propaganda War, Actium and the Fall of Alexandria
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 4: Propaganda War, Actium and the Fall of Alexandria
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Marble Warship Relief with Crocodile Emblem (Battle of Actium) (c. 30–20 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT4 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why was the crocodile symbol so useful to Octavian when celebrating victory over fellow Roman Mark Antony after Actium?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Marble Warship Relief with Crocodile Emblem (Battle of Actium) (c. 30–20 BC)) — Class Discussion:</strong> <em>Why was the crocodile symbol so useful to Octavian when celebrating victory over fellow Roman Mark Antony after Actium?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Causes of War and Preparations for Actium, 32–31 BC</td>
+          <td>After Donations, divorce, and the seized will shattered trust → Octavian organised the <strong>Oath of Italy</strong> behind him</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Battle of Actium: Roles, Outcome and Competing Views, 31 BC</td>
+          <td>Malaria left too few rowers so Antony burned spare hulls → kept 170 Roman galleys plus sixty Egyptian ships</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Fall of Alexandria, Suicides and Significance for Octavian, 31–30 BC</td>
+          <td>After Actium, King Herod led eastern kings to Octavian → Nabataeans burned Cleopatra&#39;s Red Sea fleet</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Textbook pp. 22–23</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Late 32 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Octavian declare war formally on Cleopatra alone in 32 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Donations, divorce, and the seized will shattered trust → Octavian organised the <strong>Oath of Italy</strong> behind him</li><li>Octavian declared war on Queen Cleopatra alone → avoided naming fellow citizen Mark Antony as enemy</li><li>Plutarch 60 says Octavian blamed Cleopatra&#39;s potions → rival swallows reportedly wrecked a nest on flagship Antonias</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Winter 32–31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What hidden weakness undermined Antony’s 500-ship fleet in Greece?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Antony gathered <strong>500 ships</strong>, <strong>100,000</strong> infantry, and <strong>12,000</strong> cavalry → Cleopatra funded 200 ships and 20,000 talents</li><li>Short of trained oarsmen, captains press-ganged mule-drivers and boys across Greece → hollowed out Antony&#39;s giant hulls</li><li>Octavian and Agrippa brought <strong>80,000</strong> troops and 250 nimble <strong>Liburnians</strong> → fully crewed and faster than Antony&#39;s ships</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Winter 32–31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cleopatra refuse Domitius’ plea for her to leave camp?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roman nobles led by <strong>Domitius Ahenobarbus</strong> begged Antony to dismiss Cleopatra → feared her presence split camp loyalties</li><li>Fearing generals might strike peace behind her back → Cleopatra bribed Canidius to stay with Egypt’s war chest</li><li>Ignoring nineteen strong land legions, Antony chose a sea battle for Cleopatra → sidelined veteran Roman commanders</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Admiral Agrippa trap Antony’s forces in spring 31 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sailing south in spring <strong>31 BC</strong>, Agrippa stormed <strong>Methone</strong> → cut off vital grain ships sailing from Egypt</li><li>Octavian crossed to Epirus and held fortified high ground → refused Antony&#39;s land challenge while trapping his fleet</li><li>Velleius 2.84 notes Agrippa seized Leucas, Patrae, and Corinth → starved Antony&#39;s camp by cutting sea and land routes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Canidius reverse his advice inside Actium camp by August 31 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Malaria, dysentery, and hunger ravaged Antony&#39;s trapped rowers through August <strong>31 BC</strong> → weakened crews before battle</li><li>King Amyntas, Dellius, and dying <strong>Domitius Ahenobarbus</strong> deserted to Octavian → shattered morale inside Antony&#39;s camp</li><li>General Canidius urged abandoning the sea to fight overland in Thrace → Cleopatra pushed through a naval breakout instead</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) How many warships and how many talents of silver did Cleopatra contribute to Antony’s war preparations in Plutarch’s Life of Antony 56? [2]<br>(b) Name the coastal harbour fortress stormed by Agrippa in early 31 BC to cut Antony’s supply lines before Actium. [1]<br>(c) Name two notable allies or commanders who defected from Antony to Octavian before the Battle of Actium. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) How many warships and how many talents of silver did Cleopatra contribute to Antony’s war preparations in Plutarch’s Life of Antony 56? [2]<br>(b) Name the coastal harbour fortress stormed by Agrippa in early 31 BC to cut Antony’s supply lines before Actium. [1]<br>(c) Name two notable allies or commanders who defected from Antony to Octavian before the Battle of Actium. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Exact numbers from Plutarch 56: 200 ships [1] and 20,000 talents [1]. On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> 200 warships and 20,000 talents of silver.</p><p><strong>(b)</strong> Methone.</p><p><strong>(c)</strong> Domitius Ahenobarbus and King Amyntas of Galatia (or Quintus Dellius, Munatius Plancus, Titius, Deiotarus).</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> 200 warships and 20,000 talents of silver.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Methone.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Domitius Ahenobarbus and King Amyntas of Galatia (or Quintus Dellius, Munatius Plancus, Titius, Deiotarus).</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why war broke out between Octavian and Mark Antony/Cleopatra in 32 BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why war broke out between Octavian and Mark Antony/Cleopatra in 32 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> 10m AO1 + AO2: balance long-term Triumviral power rivalry against short-term triggers (34 BC Donations/Caesarion, 32 BC divorce of Octavia, and Antony’s seized Vestal will). Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, long-term Triumviral power rivalry made a final struggle almost unavoidable. Since Julius Caesar’s murder in 44 BC, Antony and Octavian had clashed at Mutina (43 BC) and Perusia (40 BC); once Octavian crushed Sextus Pompeius, stripped Lepidus of his legions in 36 BC, and withheld 20,000 soldiers promised at Tarentum, only two rival warlords remained.</p><p>Second, the 34 BC Donations of Alexandria turned political rivalry into a direct dynastic threat. Crowning Cleopatra "Queen of Kings" and proclaiming thirteen-year-old Caesarion Julius Caesar’s biological son directly challenged Octavian’s adoptive claim to Caesar’s name and veteran loyalty across Rome.</p><p>Third, events in 32 BC gave Octavian the political pretext to rally Italy and declare war. Keeping Cleopatra at Ephesus drove senators like Munatius Plancus to defect; evicting loyal Octavia outraged Roman opinion; and seizing Antony’s secret Vestal will—requesting burial beside Cleopatra in Alexandria—let Octavian secure the Oath of Italy and have the Senate declare war on foreign Queen Cleopatra alone.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, long-term Triumviral power rivalry made a final struggle almost unavoidable. Since Julius Caesar’s murder in 44 BC, Antony and Octavian had clashed at Mutina (43 BC) and Perusia (40 BC); once Octavian crushed Sextus Pompeius, stripped Lepidus of his legions in 36 BC, and withheld 20,000 soldiers promised at Tarentum, only two rival warlords remained.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, the 34 BC Donations of Alexandria turned political rivalry into a direct dynastic threat. Crowning Cleopatra &quot;Queen of Kings&quot; and proclaiming thirteen-year-old Caesarion Julius Caesar’s biological son directly challenged Octavian’s adoptive claim to Caesar’s name and veteran loyalty across Rome.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, events in 32 BC gave Octavian the political pretext to rally Italy and declare war. Keeping Cleopatra at Ephesus drove senators like Munatius Plancus to defect; evicting loyal Octavia outraged Roman opinion; and seizing Antony’s secret Vestal will—requesting burial beside Cleopatra in Alexandria—let Octavian secure the Oath of Italy and have the Senate declare war on foreign Queen Cleopatra alone.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Textbook pp. 24–25</span>
@@ -112,37 +249,106 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Late Aug 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did loading full sails onto Antony’s warships shock his captains?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Malaria left too few rowers so Antony burned spare hulls → kept 170 Roman galleys plus sixty Egyptian ships</li><li>A scarred Roman centurion begged Antony to fight ashore → warned against trusting wooden planks over infantry</li><li>Warships normally left heavy sails ashore → Antony ordered full sails aboard to prepare a sea breakout with Cleopatra</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Morning, 2 Sept 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What positions did Antony, Cleopatra, Octavian, and Agrippa command?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Antony and <strong>Publicola</strong> held the right with Cleopatra behind → Octavian faced them right while Agrippa led seaward left</li><li>When Antony&#39;s restless left rowed forward at midday → Octavian backed water to pull giant galleys into open sea</li><li>Once Antony&#39;s tight line broke apart → three or four nimble Liburnians swarmed each slow turreted galley</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Afternoon, 2 Sept 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra’s sixty ships escape through the battle line?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Agrippa extended his left wing seaward around <strong>Publicola</strong> → stretched a wide gap across Antony&#39;s centre line</li><li>As the afternoon breeze blew south-east, Cleopatra&#39;s sixty ships hoisted purple sails → raced straight toward Egypt</li><li>Spotting Antonias break free, Antony boarded a five-oared galley → followed her south, sitting in silence for three days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the outcome at Actium for Antony’s remaining fleet and army?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plutarch 68 records <strong>5,000</strong> dead and <strong>300 ships</strong> taken → nineteen land legions held seven days before surrendering</li><li>Velleius 2.85 slams Antony for abandoning brave troops → blames Cleopatra&#39;s flight rather than starvation</li><li>Earlier chapters prove Agrippa&#39;s blockade, malaria, and nimble Liburnians → forced Antony&#39;s breakout before battle began</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Source Comparison</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Virgil’s Shield of Aeneas reshape the memory of Actium?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plutarch frames Actium as Antony ruined by passion → yet honestly records the pre-loaded ocean sails clue</li><li>Writing under Emperor Tiberius, Velleius praises Octavian&#39;s clemency and Agrippa → turns messy siege into heroic win</li><li>Virgil&#39;s Aeneid 8 sets Augustus and Apollo against barking <strong>Anubis</strong> → erased civil war into Roman myth</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q12 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q12 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Virgil, Aeneid 8.678–706 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about how Octavian wanted Rome to remember the Battle of Actium? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Virgil, Aeneid 8.678–706 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about how Octavian wanted Rome to remember the Battle of Actium? [5 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote how Virgil frames Augustus’ Roman unity &amp; divine backing versus Eastern 'barbaric' chaos! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote how Virgil frames Augustus’ Roman unity &amp; divine backing versus Eastern &#39;barbaric&#39; chaos! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>First, Passage A shows Augustus wanted Actium remembered not as a Roman civil war, but as a united Italian patriotic triumph: Augustus stands <mark class="ocr-quote-green">"leading the Italians into battle together with the Senate and People"</mark> alongside Agrippa and Roman Olympian gods (<mark class="ocr-quote-green">"Neptune, Venus, and Minerva"</mark>).</p><p>Second, it reveals how Augustus demonised Cleopatra and eastern cults to delegitimise Antony—refusing even to name her beyond <mark class="ocr-quote-green">"(shameful outrage!) his Egyptian wife"</mark> and crediting victory to <mark class="ocr-quote-green">"Actian Apollo"</mark> routing <mark class="ocr-quote-green">"barking Anubis"</mark> and foreign hordes.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Passage A shows Augustus wanted Actium remembered not as a Roman civil war, but as a united Italian patriotic triumph: Augustus stands <mark class="ocr-quote-green">&quot;leading the Italians into battle together with the Senate and People&quot;</mark> alongside Agrippa and Roman Olympian gods (<mark class="ocr-quote-green">&quot;Neptune, Venus, and Minerva&quot;</mark>).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, it reveals how Augustus demonised Cleopatra and eastern cults to delegitimise Antony—refusing even to name her beyond <mark class="ocr-quote-green">&quot;(shameful outrage!) his Egyptian wife&quot;</mark> and crediting victory to <mark class="ocr-quote-green">&quot;Actian Apollo&quot;</mark> routing <mark class="ocr-quote-green">&quot;barking Anubis&quot;</mark> and foreign hordes.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Virgil, Aeneid 8.678–706 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Virgil’s portrayal of the Battle of Actium is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Virgil, Aeneid 8.678–706 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Virgil’s portrayal of the Battle of Actium is. [5 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Separate epic poetic propaganda (Apollo’s bow, erasing Antony’s Roman senators/legions, calling Octavian 'Augustus' anachronistically) from the real facts underneath (Agrippa’s role, eastern client allies, Cleopatra sailing away)! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Separate epic poetic propaganda (Apollo’s bow, erasing Antony’s Roman senators/legions, calling Octavian &#39;Augustus&#39; anachronistically) from the real facts underneath (Agrippa’s role, eastern client allies, Cleopatra sailing away)! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Beneath its mythic surface, Virgil preserves real details of 31 BC: <mark class="ocr-quote-green">"Agrippa"</mark> led naval tactics, Antony brought eastern allies (confirmed in Plutarch 61), and Cleopatra’s squadron sailed away first.</p><p>However, as an Augustan foundation epic written via Maecenas, Passage A distorts the battle: it calls Octavian <mark class="ocr-quote-green">"Augustus"</mark> (a title granted only in 27 BC), pretends <mark class="ocr-quote-green">"the Senate"</mark> stood wholly behind him (erasing ~300 Antonian senators and 19 legions), and replaces Agrippa’s flanking and loaded-sails breakout (Plutarch 64–66) with <mark class="ocr-quote-green">"Actian Apollo"</mark>. Overall, it is reliable for Augustan commemoration, not tactical history.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Beneath its mythic surface, Virgil preserves real details of 31 BC: <mark class="ocr-quote-green">&quot;Agrippa&quot;</mark> led naval tactics, Antony brought eastern allies (confirmed in Plutarch 61), and Cleopatra’s squadron sailed away first.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, as an Augustan foundation epic written via Maecenas, Passage A distorts the battle: it calls Octavian <mark class="ocr-quote-green">&quot;Augustus&quot;</mark> (a title granted only in 27 BC), pretends <mark class="ocr-quote-green">&quot;the Senate&quot;</mark> stood wholly behind him (erasing ~300 Antonian senators and 19 legions), and replaces Agrippa’s flanking and loaded-sails breakout (Plutarch 64–66) with <mark class="ocr-quote-green">&quot;Actian Apollo&quot;</mark>. Overall, it is reliable for Augustan commemoration, not tactical history.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 4 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -154,22 +360,22 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 1</td>
         <td style="font-weight: 700;">Spring 31 BC<br><span style="color:#0369a1;">Agrippa Storms Methone &amp; Corinth</span> (KT 4.1)</td>
-        <td>Backed by the Oath of Italy and declaring war on Cleopatra (Plutarch 60), Octavian sent 250 nimble Liburnians against Antony’s undercrewed 500 heavy galleys (200 Egyptian).</td>
-        <td>Bottled up inside the swampy Ambracian Gulf at Actium, Antony’s huge force began starving before the main battle was even fought.</td>
+        <td>Backed by the Oath of Italy against Cleopatra (Plutarch 60), Octavian sent 250 nimble Liburnians against 500 heavy galleys (200 Egyptian).</td>
+        <td>Trapped inside the malarial Ambracian Gulf at Actium, Antony’s huge force starved before battle even began.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 2</td>
         <td style="font-weight: 700;">Aug 31 BC<br><span style="color:#0369a1;">Malaria, Defections &amp; Sails</span> (KT 4.1)</td>
-        <td>Malaria and hunger killed thousands at Actium as Domitius Ahenobarbus, Quintus Dellius, and Galatian kings Amyntas and Deiotarus defected with Antony’s war plans.</td>
-        <td>Loading heavy sails onto oar-driven warships proved both leaders prepared a naval breakout to save Egypt’s gold treasury.</td>
+        <td>Malaria and hunger killed thousands as Domitius Ahenobarbus, Quintus Dellius, and kings Amyntas and Deiotarus defected with Antony’s war plans.</td>
+        <td>Stowing heavy sails on oared warships proved both prepared a naval breakout to save Egypt’s gold.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">2 Sept 31 BC<br><span style="color:#0369a1;">Battle of Actium &amp; Purple Sails</span> (KT 4.2)</td>
-        <td>At midday Octavian backed water on the right while Agrippa extended his left wing seaward, drawing Publicola outward and opening a gap in Antony’s centre (Plutarch 65–66).</td>
-        <td>Cleopatra saved her fleet squadron and gold, yet abandoning nineteen undefeated Roman legions destroyed Antony’s military credibility forever.</td>
+        <td>At midday Octavian backed water while Agrippa stretched seaward, drawing Publicola out and opening Antony’s centre (Plutarch 65–66).</td>
+        <td>Cleopatra rescued her squadron and gold, yet abandoning nineteen undefeated legions ruined Antony’s prestige.</td>
       </tr>
 
       <tr>
@@ -182,20 +388,20 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">1 Aug 30 BC<br><span style="color:#0369a1;">Fall of Alexandria &amp; Antony Dies</span> (KT 4.3)</td>
-        <td>After client kings like Herod defected and Octavian rejected Antony’s Athens plea, Antony’s remaining fleet raised oars to join Octavian on 1 August 30 BC (Plutarch 76).</td>
-        <td>Dying in Cleopatra’s arms answered charges of cowardice (Velleius 2.87) and spared Octavian executing a fellow Roman Triumvir.</td>
+        <td>After Herod defected and Octavian spurned Antony’s plea, Antony’s fleet joined Octavian on 1 August 30 BC (Plutarch 76).</td>
+        <td>Dying in Cleopatra’s arms refuted cowardice (Velleius 2.87) and spared Octavian executing a fellow Triumvir.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">Aug 30 BC<br><span style="color:#0369a1;">Cleopatra’s Death &amp; Horace 1.37</span> (KT 4.3)</td>
         <td>Captured via Proculeius’ ladder and consulted by Physician Olympus (Plutarch 82), Cleopatra learned secretly from Dolabella that Octavian would ship her to Rome in three days.</td>
-        <td>Octavian executed Caesarion (Areius: 'too many Caesars'), seized Egypt’s gold intact (AEGYPTO CAPTA), avoided crowd pity, and became Emperor Augustus.</td>
+        <td>Octavian executed Caesarion (Areius: &#39;too many Caesars&#39;), seized Egypt’s gold intact (AEGYPTO CAPTA), avoided crowd pity, and became Emperor Augustus.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 4.3 &bull; Textbook pp. 26–27</span>
@@ -205,37 +411,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 31–Spring 30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did defeat at Actium reshape Antony’s and Cleopatra’s positions?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Actium, King Herod led eastern kings to Octavian → Nabataeans burned Cleopatra&#39;s Red Sea fleet</li><li>Back in Alexandria they replaced the Inimitable Livers → formed a grim pact called <strong>Companions in Death</strong></li><li>Octavian refused Antony&#39;s plea to live in Athens → Cleopatra piled gold, pearls, and torchwood in her <strong>mausoleum</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 August 30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What triggered Mark Antony’s suicide on 1 August 30 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On 1 August <strong>30 BC</strong> Antony&#39;s warships and cavalry defected → Cleopatra bolted her <strong>mausoleum</strong> and sent false death news</li><li>Freedman Eros killed himself rather than strike Antony → grief-stricken Antony stabbed his own belly</li><li>Learning Cleopatra lived, bleeding Antony was hauled up through a window → died in her arms inside the <strong>mausoleum</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">August 30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cleopatra commit suicide, and what two methods are recorded?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>While Gallus talked at the grille, Proculeius climbed a ladder inside → snatched Cleopatra&#39;s dagger to save her for triumph</li><li>Roman officer <strong>Cornelius Dolabella</strong> warned she would sail to Rome in three days → Cleopatra refused chains</li><li>Plutarch 85–86 gives two suicide accounts → an asp hidden in figs or poison in a hollow hairpin</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Octavian execute Caesarion while sparing Antony’s three children?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Guards found Cleopatra dead in royal robes as dying Charmion adjusted her diadem → worthy of so many kings</li><li>Warning against many Caesars, philosopher Areius pushed Octavian → executed seventeen-year-old Caesarion</li><li>Octavian spared Antony&#39;s three younger children for Octavia → ended Ptolemaic rule and claimed Egypt personally</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did both suicides benefit Octavian and shape Horace’s Odes 1.37?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Antony&#39;s suicide removed Octavian&#39;s rival cleanly → Cleopatra&#39;s death spared him public pity like Arsinoe IV&#39;s triumph</li><li>Capturing her <strong>mausoleum</strong> intact before torchwood burned → handed Octavian Egypt&#39;s vast wealth to rule Rome</li><li>Horace Odes 1.37 opens calling her a fatal monster → ends praising no humble woman who died unbeaten</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Horace, Odes 1.37 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Horace’s presentation of Cleopatra and her death is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Horace, Odes 1.37 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Horace’s presentation of Cleopatra and her death is. [5 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Contrast Horace’s propagandistic omissions/distortions in lines 1–21 (erasing Antony; 'ruin for the Capitol'; 'fierce serpents' treated as certain fact) against his accurate insight into her triumph motive! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Contrast Horace’s propagandistic omissions/distortions in lines 1–21 (erasing Antony; &#39;ruin for the Capitol&#39;; &#39;fierce serpents&#39; treated as certain fact) against his accurate insight into her triumph motive! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Horace accurately captures why Cleopatra took her life and Octavian’s aim: <mark class="ocr-quote-green">"scorning indeed to be led in proud triumph"</mark> matches Dolabella’s warning in Plutarch 84 and Cleopatra’s memory of chained Arsinoe IV in 46 BC, while Octavian truly sought to <mark class="ocr-quote-green">"clamp chains"</mark> on her.</p><p>However, writing Augustan lyric poetry in Maecenas’ circle, Horace erases Mark Antony entirely to paint a <mark class="ocr-quote-green">"crazed Queen"</mark> plotting <mark class="ocr-quote-green">"wild ruin for the Capitol"</mark>, and states <mark class="ocr-quote-green">"fierce serpents"</mark> as certain when Plutarch 86 (citing physician Olympus) admits nobody knew whether asp or hairpin poison killed her. Overall, it is reliable on her motive and Roman relief, not on Antony or medical detail.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Horace accurately captures why Cleopatra took her life and Octavian’s aim: <mark class="ocr-quote-green">&quot;scorning indeed to be led in proud triumph&quot;</mark> matches Dolabella’s warning in Plutarch 84 and Cleopatra’s memory of chained Arsinoe IV in 46 BC, while Octavian truly sought to <mark class="ocr-quote-green">&quot;clamp chains&quot;</mark> on her.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, writing Augustan lyric poetry in Maecenas’ circle, Horace erases Mark Antony entirely to paint a <mark class="ocr-quote-green">&quot;crazed Queen&quot;</mark> plotting <mark class="ocr-quote-green">&quot;wild ruin for the Capitol&quot;</mark>, and states <mark class="ocr-quote-green">&quot;fierce serpents&quot;</mark> as certain when Plutarch 86 (citing physician Olympus) admits nobody knew whether asp or hairpin poison killed her. Overall, it is reliable on her motive and Roman relief, not on Antony or medical detail.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why the suicides of Mark Antony and Cleopatra in 30 BC were so significant for Octavian. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why the suicides of Mark Antony and Cleopatra in 30 BC were so significant for Octavian. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> 10m AO1 + AO2: cover political PR benefits (avoiding executing Antony + avoiding Arsinoe-style crowd pity for Cleopatra), dynastic security (executing Caesarion), and economic/imperial power (Egypt’s treasury &amp; grain). Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, both suicides removed acute political embarrassment for Octavian as sole Roman master. Antony’s suicide after his fleet deserted on 1 August 30 BC eliminated Octavian’s last military rival without Octavian ordering a Roman ex-consul executed, while Cleopatra’s death saved Octavian’s 29 BC triumph from risking crowd pity for a dignified captive queen, just as happened to Arsinoe IV in 46 BC.</p><p>Second, Cleopatra’s death allowed Octavian to extinguish Julius Caesar’s rival bloodline permanently. With Cleopatra gone, Octavian swiftly executed seventeen-year-old Pharaoh Caesarion after philosopher Areius of Alexandria warned "it is not a good thing to have many Caesars", while sparing Antony’s younger children for Octavian’s sister Octavia to raise.</p><p>Third, securing Alexandria intact handed Octavian unmatched wealth and imperial authority. Capturing Cleopatra’s mausoleum gold unburned enabled him to pay off his veteran armies, while annexing Egypt as his personal province secured Rome’s vital grain supply forever and paved his path to becoming Emperor Augustus in 27 BC.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, both suicides removed acute political embarrassment for Octavian as sole Roman master. Antony’s suicide after his fleet deserted on 1 August 30 BC eliminated Octavian’s last military rival without Octavian ordering a Roman ex-consul executed, while Cleopatra’s death saved Octavian’s 29 BC triumph from risking crowd pity for a dignified captive queen, just as happened to Arsinoe IV in 46 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Cleopatra’s death allowed Octavian to extinguish Julius Caesar’s rival bloodline permanently. With Cleopatra gone, Octavian swiftly executed seventeen-year-old Pharaoh Caesarion after philosopher Areius of Alexandria warned &quot;it is not a good thing to have many Caesars&quot;, while sparing Antony’s younger children for Octavian’s sister Octavia to raise.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, securing Alexandria intact handed Octavian unmatched wealth and imperial authority. Capturing Cleopatra’s mausoleum gold unburned enabled him to pay off his veteran armies, while annexing Egypt as his personal province secured Rome’s vital grain supply forever and paved his path to becoming Emperor Augustus in 27 BC.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -293,22 +573,22 @@
         <tbody>
       <tr>
         <td style="font-weight: 700; width: 36%;">Spring 31 BC: War on Cleopatra and Marcus Agrippa’s Ionian Blockade</td>
-        <td>Striking south by surprise in spring 31 BC, Marcus Agrippa stormed Methone and captured Leucas, Patrae, and Corinth (Velleius 2.84), cutting Egyptian grain convoys. → Bottled up inside the swampy Ambracian Gulf at Actium, Antony’s huge force began starving before the main battle was even fought.</td>
+        <td>In spring 31 BC, Marcus Agrippa stormed Methone and took Leucas, Patrae, and Corinth (Velleius 2.84), severing Egyptian grain convoys. → Trapped inside the malarial Ambracian Gulf at Actium, Antony’s huge force starved before battle even began.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">2 Sept 31 BC: Agrippa’s Envelopment, Cleopatra’s 60 Purple Sails &amp; Surrender</td>
-        <td>Cleopatra’s 60 ships hoisted purple sails through the gap on a favourable wind with the treasury, and Antony boarded her flagship—leaving 300 ships (&lt;=5,000 dead) and 19 legions to surrender. → Cleopatra saved her fleet squadron and gold, yet abandoning nineteen undefeated Roman legions destroyed Antony’s military credibility forever.</td>
+        <td>Cleopatra’s 60 ships raised purple sails through the gap with the treasury, and Antony followed—leaving 300 ships (&lt;=5,000 dead) and 19 legions to surrender. → Cleopatra rescued her squadron and gold, yet abandoning nineteen undefeated legions ruined Antony’s prestige.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">1 Aug 30 BC: Fleet Defection, Eros’ Sword &amp; Mark Antony’s Suicide in the Mausoleum</td>
-        <td>Hearing Cleopatra’s false death message after locking her mausoleum, Antony stabbed his belly after freedman Eros killed himself, and was hoisted on ropes by Cleopatra, Charmion, and Iras (Plutarch 77). → Dying in Cleopatra’s arms answered charges of cowardice (Velleius 2.87) and spared Octavian executing a fellow Roman Triumvir.</td>
+        <td>Hearing Cleopatra’s false death inside her mausoleum, Antony fell on his sword after Eros’ suicide, and Cleopatra, Charmion, and Iras hoisted him by ropes (Plutarch 77). → Dying in Cleopatra’s arms refuted cowardice (Velleius 2.87) and spared Octavian executing a fellow Triumvir.</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +598,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Capstone 20m essay! Balance Cleopatra outwitting Octavian’s triumph &amp; dying crowned as Isis-queen (Plutarch 83–86; Horace 1.37; Velleius 2.87) against the hard reality that Octavian took her treasury, killed Caesarion, and annexed Egypt! Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20).</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p><span class="ocr-ao2-span">On the level of royal dignity and historical memory, Cleopatra’s suicide outwitted Octavian and denied him his supreme living captive, yet cross-checking our ancient sources proves her death was born partly of political ruin and left Octavian holding every real geopolitical prize in Egypt.</span></p><p><span class="ocr-ao2-span">First, Cleopatra staged her death inside her mausoleum as calculated defiance rather than panic.</span> In <mark class="ocr-quote-green">Plutarch, Antony 82–86</mark>—drawing directly on her physician <mark class="ocr-quote-green">Olympus</mark>—she misled Octavian about saving jewellery for Livia and Octavia before Dolabella warned she would sail <mark class="ocr-quote-green">"within three days"</mark>, dying crowned beside Charmion’s <mark class="ocr-quote-green">"descendant of so many kings"</mark>. Even <mark class="ocr-quote-green">Horace, Odes 1.37</mark>, though praising Augustus’ win over a <mark class="ocr-quote-green">"fatal monster"</mark>, salutes her <mark class="ocr-quote-green">"scorning indeed to be led in proud triumph... no humble woman"</mark>, corroborated by loyalist <mark class="ocr-quote-green">Velleius Paterculus 2.87</mark> noting she died <mark class="ocr-quote-green">"untouched by any womanly fear"</mark>.</p><p><span class="ocr-ao2-span">Second, despair and complete military collapse still boxed her in beforehand.</span> <mark class="ocr-quote-green">Plutarch 72–79</mark> reveals Herod’s desertion, Antony’s bloody suicide, Octavian’s refusal to leave Egypt to her children, and Proculeius’ ladder raid saving her treasure. Meanwhile, senatorial historian <mark class="ocr-quote-green">Cassius Dio 51.11–14</mark> stresses Octavian guarded her closely precisely because she still held Egypt’s gold, while Plutarch honestly admits <mark class="ocr-quote-green">"no one knows the truth"</mark> between asp and hairpin poison—challenging Horace’s confident claim of <mark class="ocr-quote-green">"fierce serpents"</mark>.</p><p><span class="ocr-ao2-span">Third, geopolitically, Octavian achieved total imperial victory across Egypt and Rome.</span> Though forced to parade a mere painted effigy in 29 BC, Octavian seized her mausoleum gold unburned to pay his legions, marched Alexander Helios and Cleopatra Selene, ended three centuries of Ptolemaic rule advertised on her <mark class="ocr-quote-green">Ascalon and Cyprus coins</mark>, and—exposing <mark class="ocr-quote-green">Velleius 2.87</mark>’s loyalist praise of clemency—executed seventeen-year-old Pharaoh Caesarion following Areius’ warning (<mark class="ocr-quote-green">Plutarch 81</mark>) before becoming Augustus.</p><p><span class="ocr-ao2-span">Overall, Cleopatra’s suicide won a lasting symbolic triumph of royal nerve over Roman chains, yet politically it sealed Octavian’s complete conquest of Ptolemaic Egypt.</span></p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>On the level of royal dignity and historical memory, Cleopatra’s suicide outwitted Octavian and denied him his supreme living captive, yet cross-checking our ancient sources proves her death was born partly of political ruin and left Octavian holding every real geopolitical prize in Egypt.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>First, Cleopatra staged her death inside her mausoleum as calculated defiance rather than panic.</span> In <mark class="ocr-quote-green">Plutarch, Antony 82–86</mark>—drawing directly on her physician <mark class="ocr-quote-green">Olympus</mark>—she misled Octavian about saving jewellery for Livia and Octavia before Dolabella warned she would sail <mark class="ocr-quote-green">&quot;within three days&quot;</mark>, dying crowned beside Charmion’s <mark class="ocr-quote-green">&quot;descendant of so many kings&quot;</mark>. Even <mark class="ocr-quote-green">Horace, Odes 1.37</mark>, though praising Augustus’ win over a <mark class="ocr-quote-green">&quot;fatal monster&quot;</mark>, salutes her <mark class="ocr-quote-green">&quot;scorning indeed to be led in proud triumph... no humble woman&quot;</mark>, corroborated by loyalist <mark class="ocr-quote-green">Velleius Paterculus 2.87</mark> noting she died <mark class="ocr-quote-green">&quot;untouched by any womanly fear&quot;</mark>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Second, despair and complete military collapse still boxed her in beforehand.</span> <mark class="ocr-quote-green">Plutarch 72–79</mark> reveals Herod’s desertion, Antony’s bloody suicide, Octavian’s refusal to leave Egypt to her children, and Proculeius’ ladder raid saving her treasure. Meanwhile, senatorial historian <mark class="ocr-quote-green">Cassius Dio 51.11–14</mark> stresses Octavian guarded her closely precisely because she still held Egypt’s gold, while Plutarch honestly admits <mark class="ocr-quote-green">&quot;no one knows the truth&quot;</mark> between asp and hairpin poison—challenging Horace’s confident claim of <mark class="ocr-quote-green">&quot;fierce serpents&quot;</mark>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Third, geopolitically, Octavian achieved total imperial victory across Egypt and Rome.</span> Though forced to parade a mere painted effigy in 29 BC, Octavian seized her mausoleum gold unburned to pay his legions, marched Alexander Helios and Cleopatra Selene, ended three centuries of Ptolemaic rule advertised on her <mark class="ocr-quote-green">Ascalon and Cyprus coins</mark>, and—exposing <mark class="ocr-quote-green">Velleius 2.87</mark>’s loyalist praise of clemency—executed seventeen-year-old Pharaoh Caesarion following Areius’ warning (<mark class="ocr-quote-green">Plutarch 81</mark>) before becoming Augustus.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, Cleopatra’s suicide won a lasting symbolic triumph of royal nerve over Roman chains, yet politically it sealed Octavian’s complete conquest of Ptolemaic Egypt.</span></p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

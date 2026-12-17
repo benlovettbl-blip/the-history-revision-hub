@@ -12,18 +12,24 @@
     @page { size: A4 portrait; margin: 0; }
     body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     .ms-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       overflow: hidden; page-break-after: always; break-after: page;
-      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: flex-start;
       background: #ffffff;
     }
     .ms-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     .ms-hdr { border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: baseline; }
     .ms-panel { border: 1.2px solid #cbd5e1; border-radius: 4px; overflow: hidden; margin-bottom: 5px; background: #ffffff; }
-    .ms-bar { background: #0f284e; color: #ffffff; padding: 2.5px 8px; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
+    .ms-bar { background: #0f284e; color: #ffffff; padding: calc(2.5px * var(--s)) 8px; font-size: calc(7.2pt * var(--s)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
     .ms-bar.red { background: #991b1b; }
-    .ms-body { padding: 5px 8px; font-size: 7.6pt; line-height: 1.32; color: #1e293b; }
-    .ms-footer { border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
+    .ms-body { padding: calc(5px * var(--s)) 8px; font-size: calc(7.6pt * var(--s)); line-height: 1.32; color: #1e293b; }
+    .ms-factor-table { width: 100%; border-collapse: collapse; font-size: calc(7.4pt * var(--s)); line-height: 1.28; }
+    .ms-factor-table th, .ms-factor-table td { padding: calc(3.5px * var(--s)) 6px; border: 1px solid #cbd5e1; text-align: left; }
+    .ms-exam-body { display: flex; flex-direction: column; gap: calc(4px * var(--s)); }
+    .ms-p6-essay { font-size: calc(7.0pt * var(--s)); line-height: 1.25; }
+    .ms-p6-recall { display: grid; grid-template-columns: 1fr 1fr; gap: calc(3px * var(--s)) 10px; font-size: calc(6.85pt * var(--s)); line-height: 1.22; }
+    .ms-footer { margin-top: auto; border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
   </style>
 
 </head>
@@ -31,9 +37,9 @@
   
   <div class="ms-page">
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
-      <div class="ms-hdr">
+      <div class="ms-hdr" data-department-name="The History Department">
         <div>
-          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Teacher Mark Scheme &amp; Model Solutions &bull; Part 4 (c1900–Present)</div>
+          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;"><span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Model Solutions &bull; Part 4 (c1900–Present)</div>
           <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">Equality and Rights — Workbook Answer Key</h1>
         </div>
         <span style="background:#0f284e;color:#fff;font-size:7.4pt;font-weight:900;padding:2px 8px;border-radius:3px;">Matches 16p Pupil Workbook</span>
@@ -45,57 +51,57 @@
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;border-bottom:1px solid #cbd5e1;padding-bottom:5px;margin-bottom:5px;">
             <div><strong>1918:</strong> Women 30+ win parliamentary vote</div><div><strong>1926:</strong> Nine-day General Strike collapses</div><div><strong>1948:</strong> Empire Windrush docks at Tilbury</div><div><strong>1963:</strong> Bristol Bus Boycott forces change</div><div><strong>1968:</strong> Ford strike sparks 1970 Equal Pay</div><div><strong>1981:</strong> Brixton Uprising &amp; Scarman Report</div>
           </div>
-          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across c1900–Present (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication & Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
+          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across c1900–Present (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication &amp; Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar red"><span>Page 12 Answer Key &bull; 7-Factor Thematic Workout Exemplar Responses</span><span>Model Factor Examples</span></div>
         <div class="ms-body">
-          <table style="width:100%;border-collapse:collapse;font-size:7.4pt;">
+          <table class="ms-factor-table">
             <thead>
               <tr style="background:#f1f5f9;">
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:25mm;">Factor</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;">Core Part 4 Focus</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:54mm;">Accepted Student Example (Col. 3)</th>
+                <th style="width:25mm;">Factor</th>
+                <th>Core Part 4 Focus</th>
+                <th style="width:54mm;">Accepted Student Example (Col. 3)</th>
               </tr>
             </thead>
             <tbody>
               
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">War</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">WWI munitions/nursing shattered female incapacity myths; WWII labour gaps brought Windrush arrivals.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1945 Labour reconstruction jobs</td>
+                    <td style="font-weight:800;color:#0f284e;">War</td>
+                    <td>WWI munitions/nursing shattered female incapacity myths; WWII labour gaps brought Windrush arrivals.</td>
+                    <td style="font-weight:700;">1945 Labour reconstruction jobs</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Government</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Cat &amp; Mouse Act, 1927 &amp; 1980–84 union curbs vs Castle (1970), Wilson (1965) &amp; 2010 Equality Act.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1970 Equal Pay &amp; 1999 Macpherson</td>
+                    <td style="font-weight:800;color:#0f284e;">Government</td>
+                    <td>Cat &amp; Mouse Act, 1927 &amp; 1980–84 union curbs vs Castle (1970), Wilson (1965) &amp; 2010 Equality Act.</td>
+                    <td style="font-weight:700;">1970 Equal Pay &amp; 1999 Macpherson</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Communication</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">WSPU spectacles, Churchill’s British Gazette, television coverage of 1968 Dagenham &amp; 1981 Brixton.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">BBC coverage of Brixton/Orgreave</td>
+                    <td style="font-weight:800;color:#0f284e;">Communication</td>
+                    <td>WSPU spectacles, Churchill’s British Gazette, television coverage of 1968 Dagenham &amp; 1981 Brixton.</td>
+                    <td style="font-weight:700;">BBC coverage of Brixton/Orgreave</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">The Economy</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">1926 coal wage cuts, 15% women’s pay gap at Ford (1968), pit closures (1984) &amp; 1981 youth recession.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1978–79 Winter of Discontent</td>
+                    <td style="font-weight:800;color:#0f284e;">The Economy</td>
+                    <td>1926 coal wage cuts, 15% women’s pay gap at Ford (1968), pit closures (1984) &amp; 1981 youth recession.</td>
+                    <td style="font-weight:700;">1978–79 Winter of Discontent</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Ideas</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Anti-racist civil rights inspired by US boycotts; second-wave feminism &amp; union ballot reforms.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1965–76 Race Relations Principles</td>
+                    <td style="font-weight:800;color:#0f284e;">Ideas</td>
+                    <td>Anti-racist civil rights inspired by US boycotts; second-wave feminism &amp; union ballot reforms.</td>
+                    <td style="font-weight:700;">1965–76 Race Relations Principles</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Chance</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Emily Davison’s 1913 Derby death; cold winter electricity reserves shaping 1979 vs 1984 outcomes.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Thatcher 1984 coal stockpiles</td>
+                    <td style="font-weight:800;color:#0f284e;">Chance</td>
+                    <td>Emily Davison’s 1913 Derby death; cold winter electricity reserves shaping 1979 vs 1984 outcomes.</td>
+                    <td style="font-weight:700;">Thatcher 1984 coal stockpiles</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Individuals</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Fawcett, Pankhursts, Rose Boland, Barbara Castle, Thatcher, Scargill, Stephenson &amp; Scarman.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Claudia Jones &amp; Jayaben Desai</td>
+                    <td style="font-weight:800;color:#0f284e;">Individuals</td>
+                    <td>Fawcett, Pankhursts, Rose Boland, Barbara Castle, Thatcher, Scargill, Stephenson &amp; Scarman.</td>
+                    <td style="font-weight:700;">Claudia Jones &amp; Jayaben Desai</td>
                   </tr>
             </tbody>
           </table>
@@ -105,7 +111,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -121,7 +127,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 4 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1867–1897 &bull; Why Women Wanted the Vote):</strong> Despite the 1882 Property Act, women remained excluded from voting, juries, and Westminster MPs while facing unequal wages and the &quot;separate sphere&quot; myth.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1897–1914 &bull; Peaceful NUWSS Suffragist Methods):</strong> Formed in 1897, Fawcett’s Suffragists grew to 50,000+ members using marches, monster petitions, and MPs’ lobbying to demonstrate responsible citizenship.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1903–1913 &bull; Pankhursts &amp; Militant Suffragettes):</strong> Founded in 1903, the WSPU moved from heckling ministers to smashing windows and arson after Conciliation Bills stalled, culminating in Emily Davison’s 1913 death.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1909–1914 &bull; Police Repression &amp; Hunger Strikes):</strong> Ministers met WSPU hunger strikes with brutal force-feeding and the 1913 Cat and Mouse Act, sparking outrage while Sylvia Pankhurst rallied East End working women.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1914–1928 &bull; War Effort, 1918 &amp; 1928 Acts):</strong> Close to a million women’s wartime munitions work shattered &quot;separate sphere&quot; myths, winning over-30 votes in 1918 and full parity at 21 via the 1928 Act.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1867–1897 &bull; Why Women Wanted the Vote):</strong> Despite the <strong>1882</strong> Property Act, women remained excluded from voting, juries, and Westminster MPs while facing unequal wages and the &quot;separate sphere&quot; myth.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1897–1914 &bull; Peaceful NUWSS Suffragist Methods):</strong> Formed in <strong>1897</strong>, Fawcett’s Suffragists grew to <strong>50,000</strong>+ members using marches, monster petitions, and MPs’ lobbying to demonstrate responsible citizenship.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1903–1913 &bull; Pankhursts &amp; Militant Suffragettes):</strong> Founded in <strong>1903</strong>, the WSPU moved from heckling ministers to smashing windows and arson after Conciliation Bills stalled, culminating in Emily Davison’s <strong>1913</strong> death.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1909–1914 &bull; Police Repression &amp; Hunger Strikes):</strong> Ministers met WSPU hunger strikes with brutal force-feeding and the <strong>1913</strong> <strong>Cat and Mouse Act</strong>, sparking outrage while Sylvia Pankhurst rallied East End working women.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1914–1928 &bull; War Effort, 1918 &amp; 1928 Acts):</strong> Close to a million women’s wartime munitions work shattered &quot;separate sphere&quot; myths, winning over-30 votes in <strong>1918</strong> and full parity at 21 via the <strong>1928</strong> Act.</div>
         </div>
       </div>
 
@@ -135,7 +141,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 5 Exam Task (8 marks · 10 mins (AQA Paper 2A Q1)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source A to a historian studying opposition and reactions to the campaign for women’s suffrage before 1914?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Content Utility: Shows WSPU training in defensive jiu-jitsu and calm defiance (&quot;Votes for Women&quot; sign) pitted against bewildered, clumsy police officers. &bull; Provenance + Knowledge: Drawn by Arthur Wallis Mills for Punch (July 1910) for conservative readers; useful for mocking stereotypes, though concealing Black Friday assaults months later.
@@ -147,7 +153,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -163,7 +169,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 6 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1945–1967 &bull; Post-War Legal &amp; Workplace Gaps):</strong> After 1945, nurseries closed and women earned barely half male pay while needing husbands’ signatures for mortgages despite the 1928 vote.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Jun 1968 &bull; Ford Dagenham Sewing Machinists Strike):</strong> Stripped of skilled grading, 187 sewing machinists halted Ford’s production in 1968, winning Barbara Castle’s direct backing for national pay legislation.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1970–1975 &bull; Landmark 1970s Equality Laws):</strong> The 1970 Equal Pay Act banned separate women’s wage scales while the 1975 Sex Discrimination Act outlawed hiring, mortgage, and university bias.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1970–1985 &bull; Grassroots Feminist Protest Movements):</strong> Feminists demanded 24-hour nurseries and equal schooling, opened Britain’s first refuges (leading to the 1976 Act), and ringed Greenham Common in 1982.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1979–Present &bull; Top Offices &amp; Remaining Gaps):</strong> Women reached Downing Street, the Speaker’s chair, and universities, yet re-graded female care work and expensive childcare left genuine pay gaps.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1945–1967 &bull; Post-War Legal &amp; Workplace Gaps):</strong> After <strong>1945</strong>, nurseries closed and women earned barely half male pay while needing husbands’ signatures for mortgages despite the <strong>1928</strong> vote.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Jun 1968 &bull; Ford Dagenham Sewing Machinists Strike):</strong> Stripped of skilled grading, 187 sewing machinists halted Ford’s production in <strong>1968</strong>, winning <strong>Barbara Castle</strong>’s direct backing for national pay legislation.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1970–1975 &bull; Landmark 1970s Equality Laws):</strong> The <strong>1970</strong> Equal Pay Act banned separate women’s wage scales while the <strong>1975</strong> Sex Discrimination Act outlawed hiring, mortgage, and university bias.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1970–1985 &bull; Grassroots Feminist Protest Movements):</strong> Feminists demanded 24-hour nurseries and equal schooling, opened Britain’s first refuges (leading to the <strong>1976</strong> Act), and ringed Greenham Common in <strong>1982</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1979–Present &bull; Top Offices &amp; Remaining Gaps):</strong> Women reached Downing Street, the Speaker’s chair, and universities, yet re-graded female care work and expensive childcare left genuine pay gaps.</div>
         </div>
       </div>
 
@@ -177,7 +183,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 7 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of the 1968 Ford strike in progress towards equality for women in Britain.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Short-Term Catalyst (1968–70): Halted Ford output, won 92% parity via Barbara Castle, and forced Parliament to pass the 1970 Equal Pay Act. &bull; Long-Term Significance &amp; Limits (1970–90s): Paved way for 1975 Sex Discrimination Act and 1984 Grade C equal-value rule, though low-paid job segregation persisted.
@@ -189,7 +195,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -205,7 +211,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 8 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1925–Apr 1926 &bull; Coal Crisis &amp; Red Friday):</strong> Mine owners pushed 13% wage cuts while Red Friday’s nine-month truce let Baldwin organise OMS volunteers before the 1926 Samuel Report revived conflict.</div><div style="margin-bottom:2.5px;"><strong>Q2 (4–12 May 1926 &bull; Nine Days of National Stoppage):</strong> Over 1.7 million workers halted rail and docks peacefully, yet OMS student drivers kept supplies flowing until cautious TUC chiefs surrendered on 12 May.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1926–1946 &bull; Propaganda &amp; 1927 Union Limits):</strong> Churchill’s British Gazette framed strikers as revolutionaries before Baldwin’s 1927 Trade Disputes Act outlawed sympathy strikes and Labour &quot;opt-in&quot; dues.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1945–1979 &bull; 1970s Militancy &amp; Grunwick Strike):</strong> Peak 13m membership saw 1974 miners and the 1978–79 Winter of Discontent divide voters, even while Jayaben Desai’s Grunwick strike rallied vital solidarity.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1979–1995 &bull; Thatcher Reforms &amp; 1984–85 Miners):</strong> Thatcher’s Employment Acts banned flying pickets and required secret ballots before defeating Scargill’s 1984–85 Miners’ Strike—halving union numbers.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1925–Apr 1926 &bull; Coal Crisis &amp; Red Friday):</strong> Mine owners pushed <strong>13%</strong> wage cuts while Red Friday’s nine-month truce let Baldwin organise OMS volunteers before the <strong>1926</strong> Samuel Report revived conflict.</div><div style="margin-bottom:2.5px;"><strong>Q2 (4–12 May 1926 &bull; Nine Days of National Stoppage):</strong> Over 1.<strong>7 million</strong> workers halted rail and docks peacefully, yet OMS student drivers kept supplies flowing until cautious TUC chiefs surrendered on 12 May.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1926–1946 &bull; Propaganda &amp; 1927 Union Limits):</strong> Churchill’s British Gazette framed strikers as revolutionaries before Baldwin’s <strong>1927</strong> Trade Disputes Act outlawed sympathy strikes and Labour &quot;opt-in&quot; dues.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1945–1979 &bull; 1970s Militancy &amp; Grunwick Strike):</strong> Peak 13m membership saw <strong>1974</strong> miners and the <strong>1978–79</strong> Winter of Discontent divide voters, even while Jayaben Desai’s Grunwick strike rallied vital solidarity.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1979–1995 &bull; Thatcher Reforms &amp; 1984–85 Miners):</strong> Thatcher’s <strong>Employment Acts</strong> banned flying pickets and required secret ballots before defeating Scargill’s <strong>1984–85</strong> Miners’ Strike—halving union numbers.</div>
         </div>
       </div>
 
@@ -219,7 +225,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 9 Exam Task (8 marks · 10 mins (AQA Paper 2A Q1)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source A to a historian studying why the 1926 General Strike failed?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Content Utility: Demonstrates LMS Railway kept essential locomotives and goods moving during May 1926 using middle-class volunteers. &bull; Provenance + Knowledge: Struck by railway management to honour strikebreakers; omits police-guarded tension and miners’ six-month starvation yet confirms Baldwin’s OMS won logistics.
@@ -231,7 +237,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -247,7 +253,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 10 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1948–1958 &bull; Windrush &amp; Multi-Racial Society):</strong> Invited under the 1948 Nationality Act to rebuild Britain, Windrush-era arrivals faced racist housing bans and 1958 Notting Hill riots, prompting Claudia Jones’s Carnival.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1963–1976 &bull; Boycotts &amp; Race Relations Acts):</strong> Dr Paul Stephenson’s 60-day 1963 Bristol Bus Boycott broke employer racism and pushed Westminster into passing the 1965, 1968, and 1976 Race Relations Acts.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1970–1980 &bull; Sus Law &amp; Mangrove Nine):</strong> Olive Morris resisted South London housing and Sus Law abuse while the 1971 Mangrove Nine trial forced an Old Bailey judge to recognise police racism.</div><div style="margin-bottom:2.5px;"><strong>Q4 (10–12 Apr 1981 &bull; Operation Swamp &amp; Brixton Riots):</strong> Over 50% Black youth joblessness plus Operation Swamp ’81 stop-and-search sweeps ignited Brixton’s Railton Road riots, spreading rapidly to Toxteth and Leeds.</div><div style="margin-bottom:2.5px;"><strong>Q5 (Nov 1981–Present &bull; Scarman Report &amp; Later Reform):</strong> Scarman condemned Swamp policing and led to PACE 1984 search controls, yet missed institutional racism until the 1999 Macpherson and 2010 Equality reforms.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1948–1958 &bull; Windrush &amp; Multi-Racial Society):</strong> Invited under the <strong>1948</strong> Nationality Act to rebuild Britain, Windrush-era arrivals faced racist housing bans and <strong>1958</strong> Notting Hill riots, prompting Claudia Jones’s Carnival.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1963–1976 &bull; Boycotts &amp; Race Relations Acts):</strong> Dr Paul Stephenson’s 60-day <strong>1963</strong> Bristol Bus Boycott broke employer racism and pushed Westminster into passing the <strong>1965</strong>, 1968, and 1976 Race Relations Acts.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1970–1980 &bull; Sus Law &amp; Mangrove Nine):</strong> Olive Morris resisted South London housing and Sus Law abuse while the <strong>1971</strong> <strong>Mangrove Nine</strong> trial forced an Old Bailey judge to recognise police racism.</div><div style="margin-bottom:2.5px;"><strong>Q4 (10–12 Apr 1981 &bull; Operation Swamp &amp; Brixton Riots):</strong> Over <strong>50%</strong> Black youth joblessness plus <strong>Operation Swamp ’81</strong> stop-and-search sweeps ignited Brixton’s Railton Road riots, spreading rapidly to Toxteth and Leeds.</div><div style="margin-bottom:2.5px;"><strong>Q5 (Nov 1981–Present &bull; Scarman Report &amp; Later Reform):</strong> Scarman condemned Swamp policing and led to PACE <strong>1984</strong> search controls, yet missed institutional racism until the <strong>1999</strong> Macpherson and 2010 Equality reforms.</div>
         </div>
       </div>
 
@@ -261,7 +267,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 11 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of the 1981 Brixton Riots and Scarman Report in the development of minority rights in Britain.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Short-Term Turning Point (1981–84): Forced Thatcher’s government to acknowledge deprivation and Swamp ’81 bias, ending the Sus Law and passing PACE 1984 search safeguards. &bull; Long-Term Limits (1981–2000s): Scarman rejected &quot;institutional racism&quot;, leaving community policing struggles unfinished until the 1999 Macpherson Report and 2000 Race Relations Amendment Act.
@@ -273,7 +279,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -288,7 +294,7 @@
 
       <div class="ms-panel">
         <div class="ms-bar red"><span>Pages 13–14 Question 4 Model Essay (16 / 16 + 4 SPaG)</span><span>Multi-Factor + Multi-Part</span></div>
-        <div class="ms-body" style="font-size:7.0pt;line-height:1.25;">
+        <div class="ms-body ms-p6-essay">
           <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: Has the role of the individual been the main factor in the development of democracy and rights in Britain since c1170? Explain your answer with reference to individuals and other factors.</div>
           <div>Courageous individuals repeatedly acted as indispensable sparks accelerating democracy and rights between c1170 and the present, yet they rarely succeeded through solo heroism alone. In Part 1, Simon de Montfort’s defiance against Henry III in 1265 summoned shire knights and town burgesses into Westminster for the first time, setting an enduring representation benchmark. In Part 3, William Wilberforce inside Parliament and Sarah Chapman leading Bow’s 1888 Matchgirls’ committee proved leaders could bridge protest and law. Likewise in Part 4, Emmeline and Sylvia Pankhurst forced women’s suffrage onto every front page, Barbara Castle steered the 1970 Equal Pay Act after meeting Dagenham machinists, and Dr Paul Stephenson’s 1963 Bristol Bus Boycott paved the way for the 1965 Race Relations Act. Even so, individual action remained powerless unless sustained by compelling ideas, modern communication, and collective movements. John Ball’s egalitarian radicalism in 1381 and John Lilburne’s Leveller &quot;Agreement of the People&quot; in 1647 failed instantly against swords, surviving only as printed ideas revived centuries later. Once printing presses and railways expanded in Parts 3 and 4, communication multiplied individual reach: Olaudah Equiano’s 1789 autobiography and Mary Prince’s 1831 narrative transformed abolitionism; Feargus O’Connor’s Northern Star united half a million Chartists; and Claudia Jones’s 1958 West Indian Gazette organised Black Britons amidst Notting Hill attacks. Crucially, economic hardship, warfare, and government calculation decided when individual and collective pressure actually produced lasting law. Economic anger—whether Richard II’s 1381 Poll Tax, George III’s 1765 Stamp Act, the 1845 Irish Famine forcing Corn Law repeal, or 1981 Brixton unemployment—mobilised ordinary crowds far faster than pamphlets alone. Above all, war and state authority served as the ultimate gatekeeper: English Civil War victories created Putney, 1914–18 munitions work by &quot;Canary Girls&quot; unlocked the 1918 Representation of the People Act, and prepared state stockpiles under Baldwin (1926) and Thatcher (1984–85) crushed union leaders despite massive followings. Therefore, individuals were vital catalysts who articulated grievances and forged campaigns—yet lasting reform since c1170 resulted from the interaction between individual courage, mass communication, economic crisis, and shifting government calculation.</div>
         </div>
@@ -296,7 +302,7 @@
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar"><span>Page 15 Answer Key &bull; 16 Rapid Recall Check Answers</span><span>1 Mark Each</span></div>
-        <div class="ms-body" style="display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:6.8pt;line-height:1.22;">
+        <div class="ms-body ms-p6-recall">
           <div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>1. [KT 4.1]:</strong> The &quot;separate sphere&quot; argument
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -306,7 +312,7 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>4. [KT 4.1]:</strong> Soldiers lost voting residency, so Lloyd George urgently updated rolls
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>5. [KT 4.2]:</strong> Around 53% of average male wages, reinforced by separate female job wage scales
+                <strong>5. [KT 4.2]:</strong> Around <strong>53%</strong> of average male wages, reinforced by separate female job wage scales
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>6. [KT 4.2]:</strong> Barbara Castle
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -322,7 +328,7 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>12. [KT 4.3]:</strong> Picket violence at Orgreave
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>13. [KT 4.4]:</strong> 22 June 1948
+                <strong>13. [KT 4.4]:</strong> <strong>22 June 1948</strong>
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>14. [KT 4.4]:</strong> Outlawed public hotels and buses bias, leaving housing untouched
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -333,7 +339,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 4: c1900–Present) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
   </div>
 </body>
 </html>

@@ -5,227 +5,444 @@
   <title>Teacher Mark Scheme — Britain: Health &amp; the People Part 1: Medicine Stands Still</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
   <style>
-    @page { size: A4 portrait; margin: 12mm 11mm 14mm 11mm; }
     * { box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.38; color: #0f172a; margin: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-    .ms-header { border-bottom: 2.5px solid #0f284e; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
-    .ms-kicker { font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.9px; color: #b91c1c; }
+    body { font-family: 'Inter', sans-serif; font-size: 9.2pt; line-height: 1.44; color: #0f172a; margin: 0 auto; padding: 20px; max-width: 940px; background: #f8fafc; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .ms-header { border-bottom: 2.5px solid #0f284e; padding-bottom: 6px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+    .ms-kicker { font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.9px; color: #b91c1c; }
     .ms-title { font-family: 'Playfair Display', serif; font-size: 16pt; font-weight: 900; color: #0f284e; margin: 2px 0; }
-    .ms-sub { font-size: 7.8pt; color: #475569; font-weight: 600; }
-    .ms-notice { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #b91c1c; padding: 5px 8px; font-size: 7.2pt; margin-bottom: 10px; }
-    .ms-card { border: 1.2px solid #cbd5e1; border-radius: 4px; margin-bottom: 11px; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
-    .ms-card-head { background: #0f284e; color: #ffffff; padding: 5px 9px; font-weight: 900; font-size: 8.4pt; display: flex; justify-content: space-between; }
-    .ms-subhead { background: #f1f5f9; color: #0f284e; font-weight: 900; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.35px; padding: 3.5px 9px; border-bottom: 1px solid #cbd5e1; }
-    .ms-table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
-    .ms-table th { background: #e2e8f0; color: #0f172a; text-align: left; padding: 3.5px 6px; font-size: 6.9pt; text-transform: uppercase; border-bottom: 1px solid #94a3b8; }
-    .ms-table td { padding: 4px 6px; border-bottom: 0.8px solid #e2e8f0; line-height: 1.32; }
-    .ms-q-stem { padding: 5px 9px 2px 9px; font-size: 8.0pt; }
-    .ms-wagoll { padding: 5px 9px 7px 9px; font-family: 'Georgia', serif; font-size: 8.3pt; line-height: 1.42; color: #1e293b; }
-    .ms-wagoll p { margin: 0 0 5px 0; }
-    .ms-wagoll p:last-child { margin-bottom: 0; }
-    .ms-wagoll-badge { font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.4px; }
-    .page-break { page-break-before: always; break-before: page; }
+    .ms-sub { font-size: 8.2pt; color: #475569; font-weight: 600; }
+    .ms-notice { background: #ffffff; border: 1px solid #cbd5e1; border-left: 3.5px solid #b91c1c; padding: 6px 9px; font-size: 8.1pt; margin-bottom: 8px; border-radius: 4px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .page-pill { background: #0f284e; color: #ffffff; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 8px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 9px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; font-weight: 800; color: #0f284e; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #e0f2fe; color: #0f284e; border: 1px solid #bae6fd; padding: 1px 7px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.5pt; color: #0f172a; margin-bottom: 7px; }
+    .clue-box { background: #f0f9ff; border-left: 4px solid #0f284e; padding: 7px 11px; border-radius: 4px; font-size: 8.4pt; line-height: 1.42; margin-bottom: 8px; color: #1e293b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 12px; border-radius: 6px; font-size: 9.15pt; line-height: 1.45; color: #0f172a; }
+    .wagoll-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 8.95pt; line-height: 1.36; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #0f284e; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f284e; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
+    @page { size: A4 portrait; margin: 12mm 11mm 15mm 11mm; }
   </style>
 </head>
 <body>
-  <div class="ms-header">
-    <div>
-      <div class="ms-kicker">Teacher Mark Scheme &amp; Level 4 WAGOLL Companion &bull; AQA GCSE 8145/2A/A</div>
-      <h1 class="ms-title">Part 1: Medicine Stands Still (c1000–c1500)</h1>
-      <div class="ms-sub">Page-Matched to the 16-Page Pupil Workbook &bull; Britain: Health and the People, c1000&ndash;Present</div>
+  <div class="gcse-p1-wrap" data-p1-max-h="960">
+    <div class="ms-header" data-department-name="The History Department">
+      <div>
+        <div class="ms-kicker">Teacher Mark Scheme &amp; Level 4 WAGOLL Companion &bull; AQA GCSE 8145/2A/A</div>
+        <h1 class="ms-title">Part 1: Medicine Stands Still (c1000–c1500)</h1>
+        <div class="ms-sub">Page-Matched to the 16-Page Pupil Workbook &bull; Britain: Health and the People, c1000&ndash;Present</div>
+      </div>
+      <div style="text-align: right;">
+        <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;"><span class="school-brand-target">The History Department</span></div>
+        <div style="font-size: 7.4pt; color: #475569; font-weight: 700;">HistoryStep</div>
+      </div>
     </div>
-    <div style="text-align: right;">
-      <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;"><span class="school-brand-target">The History Department</span></div>
-      <div style="font-size: 7.0pt; color: #475569; font-weight: 700;">The History Revision Hub</div>
-    </div>
-  </div>
 
-  <div class="ms-notice">
-    <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong> Aligned to AQA GCSE (9&ndash;1) History Paper 2 Section A Option AA (8145/2A/A). Award marks using AQA&rsquo;s 4-level best-fit bands: Q1 Utility (8m), Q2 Significance (8m), Q3 Comparison (8m), Q4 Factor Essay (16m + 4 SPaG).
+    <div class="ms-notice">
+      <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong> Aligned to AQA GCSE (9&ndash;1) History Paper 2 Section A Option AA (8145/2A/A). Award marks using AQA&rsquo;s 4-level best-fit bands: Q1 Utility (8m), Q2 Significance (8m), Q3 Comparison (8m), Q4 Factor Essay (16m + 4 SPaG).
+    </div>
+
+    
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">16p Era Booklet • AQA 8145/2A/A &bull; 4 Enquiries</span>
+      </div>
+      
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each enquiry begins on a fresh printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, followed by the <strong>Workout Key (p. 12)</strong>, <strong>Factor Essay Key (pp. 13–14)</strong>, and <strong>Cross-Era Check (p. 15)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</td>
+          <td>The Christian Church taught God sent disease to punish sin → sick pilgrims prayed, fasted, and visited shrines</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</td>
+          <td>Caliphs across Baghdad, Cairo, and Córdoba funded clean bimaristans → separated infectious wards and trained doctors at the bedside</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</td>
+          <td>Monks copied Greek and Arabic books and founded universities → taught caring for sick poor was a Christian duty</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</td>
+          <td>A French trading ship brought the Black Death to Melcombe Regis in <strong>June 1348</strong> → spread across Britain by <strong>1349</strong></td>
+        </tr></tbody>
+      </table>
+    </div>
   </div>
 
   
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 1.1: Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</span>
-          <span>Workbook pp. 4&ndash;5</span>
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 4&ndash;5</span>
+          <span class="spec-pill">KT 1.1 &bull; Part 1 Enquiry</span>
         </div>
-        <div class="ms-subhead">Page 4 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">c1000–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why did medieval people link illness to God and astrology?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">c460 BC–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did Hippocrates explain the natural causes of human illness?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">AD 129–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why did Galenic ideas and miasma remain unchallenged for centuries?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">c1100–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How were medieval doctors trained, and how did they diagnose illness?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">c1000–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What treatments did medieval doctors prescribe to rebalance humours?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 5 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source B to a historian studying medieval medical treatments? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p><p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>
+        <div class="q-title">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-      </section>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1000–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did medieval people link illness to God and astrology?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The Christian Church taught God sent disease to punish sin → sick pilgrims prayed, fasted, and visited shrines</li><li>Educated doctors studied <strong>astrology</strong> and planets → checked star positions before cutting a vein or mixing medicine</li><li>Physicians carried Zodiac Man folding charts → linked each star sign to a specific body part</li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 1.2: Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</span>
-          <span>Workbook pp. 6&ndash;7</span>
-        </div>
-        <div class="ms-subhead">Page 6 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">c850–1200</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why was Islamic medicine under Rhazes and Avicenna so important?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">c936–1250</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did Abulcasis advance surgery, and how did Islamic ideas reach Europe?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">c1100–1450</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What techniques and dangers shaped medieval barber-surgeons’ work?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1307–1392</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why was John of Arderne such an unusual and successful medieval surgeon?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">c1000–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did apothecaries and wise women care for ordinary medieval people?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 7 (Recto) &mdash; AQA Paper 2A Q2: Significance Over Time (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> Explain the significance of Islamic medicine and surgery in the development of medicine. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p><p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c460 BC–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Hippocrates explain the natural causes of human illness?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>400 BC</strong>, Hippocrates rejected <strong>supernatural</strong> myths → argued sickness came from physical changes inside the body</li><li>Hippocrates told doctors to record daily symptoms → created the Hippocratic Oath to protect patients from harm</li><li><strong>Four Humours</strong> theory listed blood, phlegm, yellow bile, and black bile → illness struck when one humour grew excessive</li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 1.3: Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</span>
-          <span>Workbook pp. 8&ndash;9</span>
-        </div>
-        <div class="ms-subhead">Page 8 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">c1000–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">In what ways did Christianity both help and hinder medieval medicine?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1123–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did medieval Christian hospitals care for the sick?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">c1150–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why were monastic hygiene systems so much cleaner than medieval towns?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">c1200–1500</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What sanitation problems did medieval towns face, and how did they respond?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">1349–1480</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">Why did medieval town councils and king’s ordinances achieve only limited success?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 9 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source E to a historian studying medieval public health? Explain your answer using Source E and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns "dung and other filth" corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming "infected" air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p><p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">AD 129–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Galenic ideas and miasma remain unchallenged for centuries?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roman physician Claudius Galen created the <strong>Theory of Opposites</strong> → treated cold phlegm with pepper and fever with cucumber</li><li>Galen dissected pigs and apes instead of humans → passed anatomical mistakes down for over a thousand years</li><li>The Christian Church approved Galen&#39;s belief in one Creator → Britons also blamed deadly fevers on foul-smelling <strong>miasma</strong></li></ul></td>
+      </tr>
 
-      <section class="ms-card">
-        <div class="ms-card-head">
-          <span>KT 1.4: The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</span>
-          <span>Workbook pp. 10&ndash;11</span>
-        </div>
-        <div class="ms-subhead">Page 10 (Verso) &mdash; Model Cornell Stage Answers (Q1&ndash;Q5)</div>
-        <table class="ms-table">
-          <thead><tr><th>Stage</th><th>Stage Question</th><th>Expected Pupil Answer (Grade 7&ndash;9 Standard)</th></tr></thead>
-          <tbody>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q1<br><span style="font-size: 6.5pt; color: #475569;">Jun 1348–1350</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did the Black Death reach Britain, and what symptoms terrified victims?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q2<br><span style="font-size: 6.5pt; color: #475569;">1348–1349</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What did medieval Britons believe caused the plague?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q3<br><span style="font-size: 6.5pt; color: #475569;">1348–1349</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">How did medieval people use religious actions to stop the plague?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q4<br><span style="font-size: 6.5pt; color: #475569;">1348–1349</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What medical treatments and prevention attempts were used against the plague?</td>
-            <td style="vertical-align: top;"></td>
-          </tr>
-          <tr>
-            <td style="width: 14mm; font-weight: 800; color: #0f284e; vertical-align: top;">Q5<br><span style="font-size: 6.5pt; color: #475569;">1349–1381</span></td>
-            <td style="width: 44mm; font-weight: 700; vertical-align: top;">What were the social, economic, and public health consequences of the Black Death?</td>
-            <td style="vertical-align: top;"></td>
-          </tr></tbody>
-        </table>
-        <div class="ms-subhead" style="margin-top: 7px;">Page 11 (Recto) &mdash; AQA Paper 2A Q1: Source Utility (8m) [8 Marks]</div>
-        <div class="ms-q-stem"><strong>Question:</strong> How useful is Source B to a historian studying the consequences of the Black Death in England? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
-        <div class="ms-wagoll">
-          <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks &bull; AQA 8145/2A/A)</div>
-          <p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding "double wages." Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers "proud and stubborn" increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>
-        </div>
-      </section>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1100–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How were medieval doctors trained, and how did they diagnose illness?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Licensed doctors studied seven to ten years at Oxford or Cambridge → memorised Latin texts with almost no practical training</li><li>During rare dissections, a barber cut the corpse → the university professor read Galen aloud from a high desk</li><li>Physicians examined a glass urine flask against a chart → felt the pulse and checked stars for rich patients</li></ul></td>
+      </tr>
 
-  <section class="ms-card page-break">
-    <div class="ms-card-head">
-      <span>Page 12 Consolidation Workout &mdash; Exact Chronology &amp; Factor Answer Key</span>
-      <span>Workbook p. 12</span>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1000–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">What treatments did medieval doctors prescribe to rebalance humours?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Doctors ordered <strong>bloodletting</strong> to drain excess humours → barber-surgeons used sharp lancets, live leeches, or heated glass cups</li><li>Patients swallowed bitter emetics, strong laxatives, or clyster-pipe enemas → emptied stomachs and bowels to restore balance</li><li>Wealthy families bought theriac made with seventy spices → trusted ancient rituals though bleeding weakened sick bodies further</li></ul></td>
+      </tr></tbody>
+      </table>
     </div>
-    <div class="ms-subhead">Task 1: Exact Chronological Order (1 Earliest &rarr; 8 Latest)</div>
-    <table class="ms-table">
-      <thead><tr><th style="text-align:center;">Order</th><th style="text-align:center;">Ref</th><th>Date / Year</th><th>Key Medical / Public Health Milestone</th></tr></thead>
-      <tbody>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source B to a historian studying medieval medical treatments? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 6&ndash;7</span>
+          <span class="spec-pill">KT 1.2 &bull; Part 1 Enquiry</span>
+        </div>
+        <div class="q-title">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c850–1200</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Islamic medicine under Rhazes and Avicenna so important?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Caliphs across Baghdad, Cairo, and Córdoba funded clean bimaristans → separated infectious wards and trained doctors at the bedside</li><li>Rhazes stressed clinical observation and wrote 150 books → first distinguished smallpox from measles and challenged Galen&#39;s errors</li><li>Avicenna wrote the million-word <strong>Canon of Medicine</strong> → listed 760 drugs and described conditions from diabetes to anorexia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c936–1250</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Abulcasis advance surgery, and how did Islamic ideas reach Europe?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Córdoba surgeon Abulcasis wrote thirty-volume Al-Tasrif → illustrated over two hundred instruments including forceps, scalpels, and bone saws</li><li>Abulcasis pioneered dissolving animal catgut stitches → tied bleeding arteries with silk thread centuries before Western Europe</li><li>Trade and Crusades carried Arabic books to Toledo and Salerno → Latin translations made Avicenna required Oxford reading</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1100–1450</div></td>
+        <td style="width: 32%; font-weight: 700;">What techniques and dangers shaped medieval barber-surgeons’ work?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Barber-surgeons</strong> learned through apprenticeships, not universities → pulled teeth, lanced boils, set bones, and cut soldiers&#39; wounds</li><li>Army surgeons used wound men diagrams and mild wine antiseptics → dulled pain with risky opium or hemlock sponges</li><li>Red-hot <strong>cauterisation</strong> irons and skull trepanning caused agonising pain → shock, bleeding, and infection made deep surgery fatal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1307–1392</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was John of Arderne such an unusual and successful medieval surgeon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Army surgeon <strong>John of Arderne</strong> treated saddle-caused anal fistulas → relied on steady hands and bedside experience over ancient books</li><li>Arderne built custom surgical probes and soothing herbal ointment → avoided harsh burning and saved over half his patients</li><li>In <strong>1376</strong> Arderne wrote Practica in English → urged cleanliness, charged rich nobles heavily, and treated poor patients free</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1000–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did apothecaries and wise women care for ordinary medieval people?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Townspeople bought syrups and ointments from guild-trained <strong>apothecaries</strong> → offered affordable remedies without seven years of Latin theory</li><li>Barred from universities, mothers and <strong>wise women</strong> ran rural healthcare → passed proven herbal remedies from mother to daughter</li><li>Bald&#39;s Leechbook garlic salve killed bacteria, honey slowed infection → willow bark eased fevers safer than aggressive bloodletting</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 7 (Recto) &bull; AQA Paper 2A Q2: Significance Over Time (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">Explain the significance of Islamic medicine and surgery in the development of medicine. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 8&ndash;9</span>
+          <span class="spec-pill">KT 1.3 &bull; Part 1 Enquiry</span>
+        </div>
+        <div class="q-title">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1000–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did Christianity both help and hinder medieval medicine?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Monks copied Greek and Arabic books and founded universities → taught caring for sick poor was a Christian duty</li><li>Church leaders endorsed Galen&#39;s single-Creator ideas as unchallengeable fact → slowed fresh questioning across European medical schools</li><li>The Church restricted human dissection for Judgement Day → imprisoned Roger Bacon in the 1260s for urging experiments</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1123–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did medieval Christian hospitals care for the sick?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The Church founded over <strong>1,100</strong> hospitals like St Bartholomew&#39;s → mostly tiny twelve-bed hospices run by monks and nuns</li><li>Hospitals offered care, not cure, with clean linen and herbal soups → placed beds facing an altar for daily Mass</li><li>Hospitals turned away pregnant women and infectious sufferers → sent leprosy victims to isolated <strong>leper houses</strong> outside town walls</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1150–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were monastic hygiene systems so much cleaner than medieval towns?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wealthy abbeys stood beside fast rivers away from towns → separated clean upstream drinking water from dirty waste downstream</li><li>Christ Church Priory&#39;s <strong>1165</strong> waterworks used lead pipes and settling tanks → filtered fresh water to kitchens and wash-basins</li><li>Underground channels flushed communal <strong>rere-dorter</strong> latrines → monastic herb gardens supplied fresh medicinal plants for infirmaries</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1200–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">What sanitation problems did medieval towns face, and how did they respond?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Growing London, York, and Bristol packed houses inside walls → butchers and tanners dumped blood, guts, and chemicals into streams</li><li>Stone-lined <strong>cesspits</strong> sat right beside shallow drinking wells → human sewage seeped invisibly into townspeople&#39;s water supplies</li><li>Town councils built river privies, paid night-time <strong>gong farmers</strong> → hired street <strong>rakers</strong> to cart dung outside town walls</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1349–1480</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did medieval town councils and king’s ordinances achieve only limited success?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Edward III&#39;s <strong>1349</strong> order and the <strong>1388</strong> Statute of Cambridge → fined people for dumping guts and rubbish into rivers</li><li>Councils lacked regular local taxes, police, or sanitary inspectors → fines went unpaid once an epidemic passed</li><li>Because rulers blamed miasma instead of invisible germs → laws chased bad smells while leaking <strong>cesspits</strong> kept poisoning wells</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source E to a historian studying medieval public health? Explain your answer using Source E and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns &quot;dung and other filth&quot; corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming &quot;infected&quot; air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="q-card lesson-card">
+        <div class="page-pill-row">
+          <span class="page-pill">Printed Workbook Pages 10&ndash;11</span>
+          <span class="spec-pill">KT 1.4 &bull; Part 1 Enquiry</span>
+        </div>
+        <div class="q-title">The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</div>
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f284e;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun 1348–1350</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Black Death reach Britain, and what symptoms terrified victims?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A French trading ship brought the <strong>Black Death</strong> to Melcombe Regis in <strong>June 1348</strong> → spread across Britain by <strong>1349</strong></li><li>Plague bacteria spread via fleas on black rats → airborne pneumonic coughs killed even faster between close neighbours</li><li>Victims suffered high fevers, vomiting, and apple-sized armpit <strong>buboes</strong> → black skin blotches preceded death within three to five days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1348–1349</div></td>
+        <td style="width: 32%; font-weight: 700;">What did medieval Britons believe caused the plague?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bishops and villagers blamed God&#39;s anger at human sin → Paris scholars blamed a <strong>1345</strong> alignment of three planets</li><li>Doctors blamed poisonous miasma from swamps and earthquakes → believed bad air corrupted humours into dark blood inside <strong>buboes</strong></li><li>Panic sparked violent attacks on Jewish communities across Europe → England had already expelled its Jewish population in <strong>1290</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1348–1349</div></td>
+        <td style="width: 32%; font-weight: 700;">How did medieval people use religious actions to stop the plague?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Archbishops ordered fasting, Masses, and barefoot relic processions → families lit tall candles and wore charms to beg God&#39;s mercy</li><li>Stripped-waist <strong>flagellants</strong> marched between towns whipping themselves with spiked leather → hoped self-punishment would turn away God&#39;s anger</li><li>Huge crowds gathered to watch flagellant processions → packed streets accidentally spread airborne <strong>pneumonic plague</strong> even faster</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1348–1349</div></td>
+        <td style="width: 32%; font-weight: 700;">What medical treatments and prevention attempts were used against the plague?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Doctors bled patients, lanced <strong>buboes</strong>, and strapped shaved chickens onto sores → bleeding and cutting only accelerated fatal infection</li><li>Citizens carried lavender posies and lit street fires against miasma → rich landowners fled cities for isolated country estates</li><li>Ports isolated ships and councils shut infected families inside for forty days → early <strong>quarantine</strong> genuinely slowed person-to-person spread</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1349–1381</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the social, economic, and public health consequences of the Black Death?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1350</strong> plague killed thirty to forty per cent of Britons → abandoned villages and rotting crops created labour shortages</li><li>Surviving workers demanded double wages despite the <strong>1351</strong> <strong>Statute of Labourers</strong> → anger helped spark the <strong>1381</strong> Peasants&#39; Revolt</li><li>Edward III and Parliament passed street-cleaning laws against miasma → yet medical beliefs stayed unchanged for three hundred years</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+        <div class="sub-q-block">
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 11 (Recto) &bull; AQA Paper 2A Q1: Source Utility (8m)</span>
+              <span class="tariff-chip">8 Marks</span>
+            </div>
+            <div class="stem-line">How useful is Source B to a historian studying the consequences of the Black Death in England? Explain your answer using Source B and your contextual knowledge. [8 marks]</div>
+          </div>
+          <div class="model-box">
+            <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks &bull; AQA 8145/2A/A):</div>
+            
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding &quot;double wages.&quot; Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers &quot;proud and stubborn&quot; increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Page 12 &bull; Consolidation Workout</span>
+      <span class="spec-pill">Exact Chronology &amp; AQA 7-Factor Key</span>
+    </div>
+    <div class="q-title">Page 12 Consolidation Workout &mdash; Exact Chronology &amp; Factor Answer Key</div>
+    <div class="sub-q-block">
+      <div class="sub-q-header"><span>Task 1: Exact Chronological Order (1 Earliest &rarr; 8 Latest)</span><span class="tariff-chip">8 Marks</span></div>
+      <table class="level-table" style="margin-bottom: 10px;">
+        <thead><tr><th style="text-align:center;">Order</th><th style="text-align:center;">Ref</th><th>Date / Year</th><th>Key Medical / Public Health Milestone</th></tr></thead>
+        <tbody>
       <tr>
         <td style="width: 12mm; text-align: center; font-weight: 900;">1</td>
         <td style="width: 12mm; text-align: center; font-weight: 800;">D</td>
@@ -274,37 +491,95 @@
         <td style="width: 24mm; font-weight: 800; color: #0f284e;">1381</td>
         <td>Anger over frozen post-plague wages helps ignite the Peasants’ Revolt</td>
       </tr></tbody>
-    </table>
-    <div class="ms-subhead" style="margin-top: 6px;">Task 2: AQA 7-Factor Causal Prompts (1–2 Marks per Developed Factor Point)</div>
-    <table class="ms-table">
-      <tbody>
-        <tr><td style="width:36mm; font-weight:800; color:#0f284e;">1. Superstition &amp; Religion</td><td>How did Christianity BOTH help (hospitals, libraries) and hinder (Galen, Bacon) medieval medicine? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">2. Communication &amp; Trade</td><td>How did trade, Spain, and the Crusades carry Rhazes, Avicenna, and Abulcasis into Oxford? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">3. War</td><td>How did the Hundred Years’ War shape barber-surgeons and John of Arderne’s Practica (1376)? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">4. Government</td><td>Why did Edward III’s 1349 writ and the 1388 Statute of Cambridge achieve only patchy urban hygiene? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section class="ms-card">
-    <div class="ms-card-head">
-      <span>Pages 13&ndash;14 Dedicated Essay Spread &mdash; Q4 Factor Evaluation Essay [16m + 4 SPaG]</span>
-      <span>Workbook pp. 13&ndash;14</span>
+      </table>
     </div>
-    <div class="ms-q-stem"><strong>Question:</strong> Q4. Has religion been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to religion and other factors. [16 marks + 4 SPaG]</div>
-    <div class="ms-wagoll">
-      <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (16/16 + 4/4 SPaG)</div>
-      <p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p><p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>
+    <div class="sub-q-block">
+      <div class="sub-q-header"><span>Task 2: AQA 7-Factor Causal Prompts</span><span class="tariff-chip">1–2m per Factor</span></div>
+      <table class="level-table">
+        <tbody>
+          <tr><td style="width:36mm; font-weight:800; color:#0f284e;">1. Superstition &amp; Religion</td><td>How did Christianity BOTH help (hospitals, libraries) and hinder (Galen, Bacon) medieval medicine? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">2. Communication &amp; Trade</td><td>How did trade, Spain, and the Crusades carry Rhazes, Avicenna, and Abulcasis into Oxford? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">3. War</td><td>How did the Hundred Years’ War shape barber-surgeons and John of Arderne’s Practica (1376)? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr><tr><td style="width:36mm; font-weight:800; color:#0f284e;">4. Government</td><td>Why did Edward III’s 1349 writ and the 1388 Statute of Cambridge achieve only patchy urban hygiene? <em>(Credit exact dates, named individuals, and explicit link to change or continuity in c1000–c1500.)</em></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section class="ms-card">
-    <div class="ms-card-head">
-      <span>Page 15 Closed-Book Check &mdash; Q3 Cross-Era Comparison [8 Marks]</span>
-      <span>Workbook p. 15</span>
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Pages 13&ndash;14 &bull; Dedicated Factor Essay Spread</span>
+      <span class="spec-pill">16 Marks + 4 SPaG = 20 Marks</span>
     </div>
-    <div class="ms-q-stem"><strong>Question:</strong> Q3. Explain two ways in which public health in medieval monasteries and medieval towns were different. [8 marks]</div>
-    <div class="ms-wagoll">
-      <div class="ms-wagoll-badge">Level 4 Top-Band WAGOLL (8/8 Marks)</div>
-      <p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p><p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>
+    <div class="q-title">Pages 13&ndash;14 &bull; Q4 Factor Evaluation Essay</div>
+    <div class="stem-line">Q4. Has religion been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to religion and other factors. [16 marks + 4 SPaG]</div>
+    <div class="model-box">
+      <div class="wagoll-label">Level 4 Top-Band WAGOLL (16/16 + 4/4 SPaG):</div>
+      
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Introduction — Line of Argument</div>
+        <p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Stated Factor</div>
+        <p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>
+      </div>
     </div>
   </section>
+
+  <section class="q-card break-page">
+    <div class="page-pill-row">
+      <span class="page-pill">Printed Workbook Page 15 &bull; Closed-Book Check</span>
+      <span class="spec-pill">8 Marks &bull; Q3 Cross-Era Comparison</span>
+    </div>
+    <div class="q-title">Page 15 Closed-Book Check &mdash; Q3 Cross-Era Comparison</div>
+    <div class="stem-line">Q3. Explain two ways in which public health in medieval monasteries and medieval towns were different. [8 marks]</div>
+    <div class="model-box">
+      <div class="wagoll-label">Level 4 Top-Band WAGOLL (8 / 8 Marks):</div>
+      
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f284e;">
+        <div class="wagoll-para-tag" style="color: #0f284e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>
+      </div>
+    </div>
+  </section>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

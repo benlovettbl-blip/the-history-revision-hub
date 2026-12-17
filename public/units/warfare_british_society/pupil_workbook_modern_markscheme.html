@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,145 +70,387 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Modern Warfare &amp; British Society, c1900–present</h1>
+        <div style="font-size: 0.9rem; color: #fff1f2;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Modern Warfare & British Society, c1900–present</h1>
-      <div style="font-size: 0.9rem; color: #fff1f2;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #991b1b;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">British Mark IV Lozenge Tank — Mechanised Western Front Combat (c1917–1918)</span>
+        <span class="page-pill" style="background: #991b1b;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>How did the arrival of uncensored television and digital reporting after 1960 alter politicians’ freedom to sustain unpopular wars?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (British Mark IV Lozenge Tank — Mechanised Western Front Combat (c1917–1918)) — Class Discussion:</strong> <em>How did the arrival of uncensored television and digital reporting after 1960 alter politicians’ freedom to sustain unpopular wars?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Modern Weapons, Specialised Corps &amp; 21st-Century Guerrilla Warfare, c1900–present</td>
+          <td>By <strong>1914</strong> Vickers machine guns fired ~500 bullets per minute → swept upright infantry off open battlefields</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Conscription, Women, Conscientious Objectors &amp; Home Fronts, c1900–present</td>
+          <td>After heavy <strong>1915</strong> losses shrank volunteers, Parliament brought in conscription in <strong>January 1916</strong> → kept armies full</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Western Front &amp; Battle of the Somme (1916)</td>
+          <td>Machine guns and artillery stopped open war by late <strong>1914</strong> → forced armies into 400 miles of trenches</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Iraq War (2003)</td>
+          <td>Bush and Blair invaded Iraq in <strong>March 2003</strong> over WMD fears → acted without a new UN vote</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Modern Weapons, Specialised Corps &amp; 21st-Century Guerrilla Warfare, c1900–present</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the composition of the British Army in c1900 was different from c2000. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did machine guns, tanks, gas, and aircraft reshape modern battles?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1914</strong> Vickers machine guns fired ~500 bullets per minute → swept upright infantry off open battlefields</li><li>From <strong>1915</strong> chlorine and mustard gas choked troops → shifting winds and fast gas masks limited its impact</li><li>Britain unveiled tanks in <strong>1916</strong> to crush wire → aircraft grew from scouts into fighters and bombers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did army composition shift to logistics corps and bomb disposal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Horse cavalry became tank regiments while support staff grew huge → today’s Royal <strong>logistics corps</strong> feeds high-tech armies</li><li>Motor convoys and giant airlift planes move troops and fuel worldwide → replaced slow horse-drawn supply wagons</li><li>During the <strong>1940–41</strong> Blitz, Britain formed specialist bomb disposal units → defused unexploded delayed-action German bombs beneath cities</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1935–1990</div></td>
+        <td style="width: 32%; font-weight: 700;">How did radar and nuclear weapons reshape military strategy after 1939?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Chain Home coastal <strong>radar</strong> spotted German bombers in <strong>1940</strong> → guided Spitfires cleanly to win air superiority</li><li>Nuclear bombs hit Hiroshima and Nagasaki in <strong>August 1945</strong> → ended World War Two in days</li><li>Once Britain in <strong>1952</strong> and the USSR built atomic bombs → mutual fear stopped direct all-out war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1991–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How has computerised high-tech warfare changed how Britain fights since 1990?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Since <strong>1990</strong> night-vision goggles, GPS maps, and digital links connect squads → stealth planes slip past enemy <strong>radar</strong></li><li>GPS and laser locks guide bombs onto exact targets → cut civilian misses compared with WWII carpet bombing</li><li>Unmanned drones like the MQ-9 Reaper watch targets for hours and fire missiles → risk zero onboard pilots</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">2001–present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did high-tech superpowers struggle with 21st-century guerrilla war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Open tank battles vanished → guerrilla fighters hid inside crowded towns where heavy airstrikes risked killing civilians</li><li>Insurgents buried roadside IEDs triggered by mobile phones → hit patrols across Iraqi and Afghan streets</li><li>Armies relied on foot patrols, local talks, EOD teams, and armour → aimed to win trust and spot bombs</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the composition of the British Army in c1900 was different from c2000. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The composition of the British Army changed from horse-and-infantry formations in c1900 to a specialist technical force by c2000. In c1900, foot riflemen made up three-quarters of British forces while mounted cavalry still operated as scouts in khaki during the Boer War. By c2000, horse cavalry had vanished into tanks, and non-combat specialists—including the Royal Logistic Corps, drone operators, and EOD bomb disposal units—outnumbered frontline fighters.</p>
+          <p class="wagoll-single-p">The composition of the British Army changed from horse-and-infantry formations in c1900 to a specialist technical force by c2000. In c1900, foot riflemen made up three-quarters of British forces while mounted cavalry still operated as scouts in khaki during the Boer War. By c2000, horse cavalry had vanished into tanks, and non-combat specialists—including the Royal Logistic Corps, drone operators, and EOD bomb disposal units—outnumbered frontline fighters.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘High-tech weaponry transformed warfare completely between 1900 and the present day.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘High-tech weaponry transformed warfare completely between 1900 and the present day.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; aircraft and radar &bull; twenty-first-century guerrilla warfare</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I only partly agree that high-tech weaponry transformed warfare completely between 1900 and the present day. Measured by state-versus-state conventional battle, electronics, airpower, and precision missiles created a total revolution, yet <strong>twenty-first-century guerrilla warfare</strong> proved that hidden insurgents still nullify expensive technology and force armies back onto human patrols and local trust-building.</p>
-<p style="margin: 0 0 8px 0;">First, <strong>aircraft and radar</strong>, followed by nuclear and computerised systems, completely overturned open battlefield warfare. After WWI Vickers machine guns, poison gas, and 1916 caterpillar-tracked tanks broke trench deadlock slowly, coastal Chain Home radar in 1940 let outnumbered RAF Spitfires intercept German bombers and seize air superiority, while 1945 nuclear bombs at Hiroshima and Nagasaki created Cold War deterrence once Britain (1952) and the USSR built atomic bombs. Since 1990, microprocessors, radar-evading Stealth bombers, GPS and laser-guided precision missiles, night-vision optics, and remote MQ-9 Reaper drones have struck exact targets across continents without risking onboard pilots. Therefore, high-tech weaponry transformed conventional combat almost completely.</p>
-<p style="margin: 0 0 8px 0;">Second, modern technology transformed <strong>army composition and specialist support</strong> just as radically. Horse cavalry vanished permanently into armoured tanks, while jets, motor convoys, giant military airlift planes, and live digital comms demanded massive technical support—such as the Royal Logistic Corps and specialised bomb disposal units born during the 1940–41 Blitz to defuse unexploded German bombs—until support branches outnumbered frontline fighters.</p>
-<p style="margin: 0 0 8px 0;">However, <strong>twenty-first-century guerrilla warfare</strong> exposes clear limits to high-tech dominance. In post-invasion Iraq and Afghanistan, un-uniformed insurgents avoided open mass formations—where jets and drones would wipe them out swiftly—and blended into crowded civilian streets. Heavy precision bombing risked killing innocents and breeding fresh anger, while cheap buried roadside IEDs triggered by mobile phones disabled patrols, forcing British troops onto slow foot patrols, local trust-building, armoured patrols, and manual Kevlar EOD bomb disposal. Consequently, asymmetric urban warfare prevented technology from transforming conflict completely.</p>
-<p style="margin: 0 0 8px 0;">Overall, high-tech weaponry completely transformed conventional warfare and army structure, yet enduring guerrilla tactics mean modern soldiers still rely on boots on the ground, intelligence specialists, and human judgement rather than machines alone.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I only partly agree that high-tech weaponry transformed warfare completely between 1900 and the present day. Measured by state-versus-state conventional battle, electronics, airpower, and precision missiles created a total revolution, yet <strong>twenty-first-century guerrilla warfare</strong> proved that hidden insurgents still nullify expensive technology and force armies back onto human patrols and local trust-building.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, <strong>aircraft and radar</strong>, followed by nuclear and computerised systems, completely overturned open battlefield warfare. After WWI Vickers machine guns, poison gas, and 1916 caterpillar-tracked tanks broke trench deadlock slowly, coastal Chain Home radar in 1940 let outnumbered RAF Spitfires intercept German bombers and seize air superiority, while 1945 nuclear bombs at Hiroshima and Nagasaki created Cold War deterrence once Britain (1952) and the USSR built atomic bombs. Since 1990, microprocessors, radar-evading Stealth bombers, GPS and laser-guided precision missiles, night-vision optics, and remote MQ-9 Reaper drones have struck exact targets across continents without risking onboard pilots. Therefore, high-tech weaponry transformed conventional combat almost completely.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, modern technology transformed <strong>army composition and specialist support</strong> just as radically. Horse cavalry vanished permanently into armoured tanks, while jets, motor convoys, giant military airlift planes, and live digital comms demanded massive technical support—such as the Royal Logistic Corps and specialised bomb disposal units born during the 1940–41 Blitz to defuse unexploded German bombs—until support branches outnumbered frontline fighters.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>However, <strong>twenty-first-century guerrilla warfare</strong> exposes clear limits to high-tech dominance. In post-invasion Iraq and Afghanistan, un-uniformed insurgents avoided open mass formations—where jets and drones would wipe them out swiftly—and blended into crowded civilian streets. Heavy precision bombing risked killing innocents and breeding fresh anger, while cheap buried roadside IEDs triggered by mobile phones disabled patrols, forcing British troops onto slow foot patrols, local trust-building, armoured patrols, and manual Kevlar EOD bomb disposal. Consequently, asymmetric urban warfare prevented technology from transforming conflict completely.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, high-tech weaponry completely transformed conventional warfare and army structure, yet enduring guerrilla tactics mean modern soldiers still rely on boots on the ground, intelligence specialists, and human judgement rather than machines alone.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
-        <strong>Enquiry Question (Page 4):</strong> Why did twentieth-century "Total War" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?
+      <div class="q-title">Conscription, Women, Conscientious Objectors &amp; Home Fronts, c1900–present</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
+        <strong>Enquiry Question (Page 4):</strong> Why did twentieth-century &quot;Total War&quot; pull all British civilians—including women and Conscientious Objectors—directly into wartime life?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which attitudes to Conscientious Objectors changed between the First World War and the Second World War. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Britain use conscription, National Service, and end it in 1960?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After heavy <strong>1915</strong> losses shrank volunteers, Parliament brought in <strong>conscription</strong> in <strong>January 1916</strong> → kept armies full</li><li>In <strong>1939</strong> ministers called up ages calmly → kept vital miners and farmers safe in reserved occupations</li><li>Compulsory National Service ran from <strong>1948</strong> to <strong>1960</strong> → high-tech jets needed career volunteers from <strong>1963</strong> onward</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–2018</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the recruitment of women change British warfare between 1914 and today?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In WWI over <strong>900,000</strong> munitionettes filled dangerous TNT shells → <strong>100,000</strong> women joined WAAC, WRNS, and WRAF support corps</li><li>In <strong>December 1941</strong> Britain conscripted unmarried women → ~<strong>640,000</strong> ran ATS, WAAF, and WRNS radar and gun posts</li><li>In <strong>2018</strong> Britain opened every front-line role → women qualified as combat pilots, tank crews, and infantry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How and why did attitudes to Conscientious Objectors change between WWI and WWII?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1916</strong> ~<strong>16,500</strong> objectors got white feathers and hostile military tribunals → absolutists faced Dartmoor hard labour</li><li>Britain treated WWI objectors as cowards → stripped jailed absolutists of voting rights until <strong>1926</strong></li><li>In <strong>1939</strong> Churchill protected sincere faith → civilian judges gave ~<strong>60,000</strong> objectors peaceful farm, ambulance, or hospital work</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1990</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Home Front rule and nuclear fear alter British life after 1914?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1914</strong> DORA controlled work and pubs → U-boat sinkings brought food rationing as bombers struck British cities</li><li>Superpower hydrogen bombs spread dread after <strong>1945</strong> → thousands marched with CND from Aldermaston starting in <strong>1958</strong></li><li>Advice leaflets like Protect and Survive in <strong>1980</strong> sparked anger → women camped at Greenham Common to protest</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have war reporting, propaganda, and censorship shaped attitudes?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1914</strong> to <strong>1945</strong> officials hid gloomy losses and staged upbeat films → prevented panic and kept recruits coming</li><li>Uncensored television footage from the Falklands, Baghdad, and Afghanistan → brought raw war deaths into living rooms</li><li>Rising horror over casualties broke official spin → over one million people marched against the <strong>2003</strong> Iraq War</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which attitudes to Conscientious Objectors changed between the First World War and the Second World War. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Public and legal attitudes toward Conscientious Objectors softened markedly between the First and Second World Wars. In 1916–18, around 16,500 objectors received public white feathers, faced hostile military tribunals, and saw absolutists sent to Dartmoor hard labour and stripped of votes until 1926. By 1939–45, Churchill insisted on respecting sincere conscience, so calm civilian judges placed most of ~60,000 objectors peacefully in ambulance, farm, or hospital work.</p>
+          <p class="wagoll-single-p">Public and legal attitudes toward Conscientious Objectors softened markedly between the First and Second World Wars. In 1916–18, around 16,500 objectors received public white feathers, faced hostile military tribunals, and saw absolutists sent to Dartmoor hard labour and stripped of votes until 1926. By 1939–45, Churchill insisted on respecting sincere conscience, so calm civilian judges placed most of ~60,000 objectors peacefully in ambulance, farm, or hospital work.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why British civilians felt the impact of warfare so strongly during the years c1900–present. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why British civilians felt the impact of warfare so strongly during the years c1900–present. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; conscription and Home Front organisation &bull; fear of nuclear war post-1945</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason why British civilians felt the impact of warfare so strongly between c1900 and the present was <strong>conscription and Home Front organisation</strong>. Military Service Acts in January 1916 and 1939—plus the December 1941 conscription of ~640,000 unmarried women into ATS, WAAF, and WRNS duties—pulled millions into uniform or dangerous TNT shell factories alongside ~900,000 WWI "munitionettes", while the 1914 Defence of the Realm Act (DORA) imposed blackouts and food rationing against U-boat sinkings and air raids. Therefore, conscription and Home Front organisation explain why British civilians felt the impact of warfare so strongly.</p>
-<p style="margin: 0 0 8px 0;">A second reason why British civilians felt the impact of warfare so strongly between c1900 and the present was acute <strong>fear of nuclear war post-1945</strong>. Cold War hydrogen bombs convinced ordinary families that peacetime cities faced instant destruction, reinforced by civil-defence booklets like <em>Protect and Survive</em> (1980). That widespread dread mobilised thousands onto Aldermaston CND marches from 1958 and Greenham Common peace camps. Consequently, post-1945 nuclear fear meant civilians continued feeling the impact of warfare deeply without fighting abroad.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why British civilians felt the impact of warfare so strongly during the years c1900–present was <strong>modern war reporting and Conscientious Objector battles</strong>. From ~16,500 WWI objectors facing white feathers and Dartmoor prison to uncensored television casualty coverage from the Falklands, Baghdad, and Afghanistan, media brought war directly into living rooms—provoking over one million London anti-war marchers in 2003. As a result, human casualties and media scrutiny made civilians feel warfare intensely.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason why British civilians felt the impact of warfare so strongly between c1900 and the present was <strong>conscription and Home Front organisation</strong>. Military Service Acts in January 1916 and 1939—plus the December 1941 conscription of ~640,000 unmarried women into ATS, WAAF, and WRNS duties—pulled millions into uniform or dangerous TNT shell factories alongside ~900,000 WWI &quot;munitionettes&quot;, while the 1914 Defence of the Realm Act (DORA) imposed blackouts and food rationing against U-boat sinkings and air raids. Therefore, conscription and Home Front organisation explain why British civilians felt the impact of warfare so strongly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why British civilians felt the impact of warfare so strongly between c1900 and the present was acute <strong>fear of nuclear war post-1945</strong>. Cold War hydrogen bombs convinced ordinary families that peacetime cities faced instant destruction, reinforced by civil-defence booklets like <em>Protect and Survive</em> (1980). That widespread dread mobilised thousands onto Aldermaston CND marches from 1958 and Greenham Common peace camps. Consequently, post-1945 nuclear fear meant civilians continued feeling the impact of warfare deeply without fighting abroad.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why British civilians felt the impact of warfare so strongly during the years c1900–present was <strong>modern war reporting and Conscientious Objector battles</strong>. From ~16,500 WWI objectors facing white feathers and Dartmoor prison to uncensored television casualty coverage from the Falklands, Baghdad, and Afghanistan, media brought war directly into living rooms—provoking over one million London anti-war marchers in 2003. As a result, human casualties and media scrutiny made civilians feel warfare intensely.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 4.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Case Study — The Western Front & Battle of the Somme (1916)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Case Study — The Western Front &amp; Battle of the Somme (1916)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the British experience of infantry battle at Waterloo (1815) was different from the Battle of the Somme (1916). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–June 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had Western Front trench warfare settled into a war of attrition by 1916?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Machine guns and artillery stopped open war by late <strong>1914</strong> → forced armies into 400 miles of trenches</li><li><strong>War of attrition</strong> meant wearing down enemy men and shells → launched on the Somme to relieve Verdun</li><li><strong>General Haig</strong> attacked on <strong>1 July 1916</strong> with lightly trained Pals civilians → carried heavy 66lb packs</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">24 June–1 July 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did 1 July 1916 become the bloodiest day in British military history?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Britain fired 1.<strong>7 million</strong> shells over seven days → <strong>30%</strong> duds and light shrapnel left thick barbed wire intact</li><li>Germans sheltered 30ft deep in chalk bunkers → Hawthorn Ridge mine at 7:20am warned gunners to climb up</li><li>Weighted with 66lb packs, Pals walked into machine guns at 7:30am → <strong>57,470</strong> casualties and <strong>19,240</strong> dead</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">July–Nov 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">How did British tactics and weaponry evolve during the later months of the Somme?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After July losses, troops swapped walking lines for small platoons → carried light Lewis guns and rifle grenades</li><li>Gunners fired a <strong>creeping barrage</strong> fifty yards ahead of infantry → kept German machine gunners pinned down underground</li><li>On <strong>15 September 1916</strong> Mark I tanks rolled out at Flers-Courcelette → broke down often yet terrified defenders</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–present</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do historians disagree fiercely over the role of General Haig at the Somme?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>420,000</strong> British casualties gained barely six miles → critics blame Haig’s rigid optimism and wasted autumn attacks</li><li>Haig relieved Verdun and bled <strong>450,000</strong> German veterans → defenders say Somme fighting forged modern <strong>1918</strong> tactics</li><li>Heavy <strong>1916</strong> Somme manpower losses weakened Germany badly → forced German armies onto the defensive Hindenburg Line</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Somme affect British civilians and later WWI warfare?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Single-street Pals losses shocked towns → <strong>20 million</strong> Britons watched real trench horror in The <strong>Battle of the Somme</strong> film</li><li>Germany lost around <strong>450,000</strong> troops across five months → never replaced its best pre-war veteran NCOs</li><li>Creeping barrages, reliable tanks, air support, and nimble platoons learned on the Somme → won victory in <strong>1918</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the British experience of infantry battle at Waterloo (1815) was different from the Battle of the Somme (1916). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Infantry combat shifted from short, visible, one-day battles at Waterloo (1815) to prolonged industrial attrition at the Somme (1916). At Waterloo, redcoats stood above ground in two-deep lines and squares firing 80-yard Brown Bess muskets across one afternoon of 18 June. By contrast, at the Somme, volunteer Pals battalions fought five months along 400 miles of subterranean trenches against deep chalk dugouts, barbed wire, Vickers machine guns, and Mark I tanks.</p>
+          <p class="wagoll-single-p">Infantry combat shifted from short, visible, one-day battles at Waterloo (1815) to prolonged industrial attrition at the Somme (1916). At Waterloo, redcoats stood above ground in two-deep lines and squares firing 80-yard Brown Bess muskets across one afternoon of 18 June. By contrast, at the Somme, volunteer Pals battalions fought five months along 400 miles of subterranean trenches against deep chalk dugouts, barbed wire, Vickers machine guns, and Mark I tanks.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘Failure to cut German barbed wire and dugouts was the main reason for the high British casualties on the first day of the Somme (1916).’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘Failure to cut German barbed wire and dugouts was the main reason for the high British casualties on the first day of the Somme (1916).’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the seven-day bombardment &bull; General Haig’s tactics</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I largely agree that failure to cut German barbed wire and dugouts was the immediate physical reason for 57,470 British casualties on 1 July 1916, though General Haig’s rigid tactical orders and wider strategic pressures ensured that artillery flaw produced an unprecedented one-day massacre.</p>
-<p style="margin: 0 0 8px 0;">First, <strong>the seven-day bombardment</strong> failed completely to clear the battlefield ahead of infantry waves. Haig trusted 1.7 million shells fired across a week to shatter German trenches across no-man’s-land, yet around 30% were faulty duds and most were light shrapnel incapable of slicing thick tangled barbed wire. Meanwhile, German bunkers dug thirty feet deep into chalk shielded enemy machine-gunners safely underground. When the barrage stopped at 7:30am, German gunners climbed out unscathed into intact positions facing uncrossed wire. Therefore, artillery failure directly created the deadly physical barrier on 1 July.</p>
-<p style="margin: 0 0 8px 0;">Second, <strong>General Haig’s tactics</strong> turned that artillery failure into catastrophic slaughter. Doubting the limited tactical training of recently recruited civilian Pals battalions, British orders burdened soldiers with 66-pound packs and ordered slow shoulder-to-shoulder walking waves instead of nimble platoon rushes using Lewis guns and rifle grenades, or the moving "creeping barrage" and Mark I tanks adopted later at Flers-Courcelette in September. Worse still, detonating the giant Hawthorn Ridge mine ten minutes early at 7:20am warned defenders cleanly to occupy crater rims before zero hour. Consequently, inflexible infantry orders trapped walking soldiers inside open machine-gun fire.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, the wider <strong>strategic urgency at Verdun</strong> clearly explains why Haig attacked prematurely with green troops and weak shells. Urgent French pleas in February 1916 forced Britain to launch the Somme offensive to pull German artillery pressure off bleeding Verdun before heavy munitions factories supplied enough reliable high-explosive shells or trained platoons—resulting in 19,240 British dead on Day One alone.</p>
-<p style="margin: 0 0 8px 0;">Overall, while Verdun urgency dictated premature timing and Haig’s rigid walking orders multiplied losses, the failure of the seven-day bombardment to cut German wire and crush thirty-foot dugouts remained the primary physical reason Pals waves were mowed down on 1 July 1916.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I largely agree that failure to cut German barbed wire and dugouts was the immediate physical reason for 57,470 British casualties on 1 July 1916, though General Haig’s rigid tactical orders and wider strategic pressures ensured that artillery flaw produced an unprecedented one-day massacre.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, <strong>the seven-day bombardment</strong> failed completely to clear the battlefield ahead of infantry waves. Haig trusted 1.7 million shells fired across a week to shatter German trenches across no-man’s-land, yet around 30% were faulty duds and most were light shrapnel incapable of slicing thick tangled barbed wire. Meanwhile, German bunkers dug thirty feet deep into chalk shielded enemy machine-gunners safely underground. When the barrage stopped at 7:30am, German gunners climbed out unscathed into intact positions facing uncrossed wire. Therefore, artillery failure directly created the deadly physical barrier on 1 July.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, <strong>General Haig’s tactics</strong> turned that artillery failure into catastrophic slaughter. Doubting the limited tactical training of recently recruited civilian Pals battalions, British orders burdened soldiers with 66-pound packs and ordered slow shoulder-to-shoulder walking waves instead of nimble platoon rushes using Lewis guns and rifle grenades, or the moving &quot;creeping barrage&quot; and Mark I tanks adopted later at Flers-Courcelette in September. Worse still, detonating the giant Hawthorn Ridge mine ten minutes early at 7:20am warned defenders cleanly to occupy crater rims before zero hour. Consequently, inflexible infantry orders trapped walking soldiers inside open machine-gun fire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>Furthermore, the wider <strong>strategic urgency at Verdun</strong> clearly explains why Haig attacked prematurely with green troops and weak shells. Urgent French pleas in February 1916 forced Britain to launch the Somme offensive to pull German artillery pressure off bleeding Verdun before heavy munitions factories supplied enough reliable high-explosive shells or trained platoons—resulting in 19,240 British dead on Day One alone.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while Verdun urgency dictated premature timing and Haig’s rigid walking orders multiplied losses, the failure of the seven-day bombardment to cut German wire and crush thirty-foot dugouts remained the primary physical reason Pals waves were mowed down on 1 July 1916.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Centre-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -250,45 +523,110 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 4.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study — The Iraq War (2003)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which British command and communications at Balaclava (1854) were different from the Iraq War (2003). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 2003</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Britain invade Iraq in 2003, and what role did British forces take?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bush and Blair invaded Iraq in <strong>March 2003</strong> over WMD fears → acted without a new UN vote</li><li>Britain sent <strong>46,000</strong> career professionals under <strong>Operation Telic</strong> alongside <strong>250,000</strong> US troops → zero wartime conscripts</li><li>UN sanctions left Saddam’s <strong>350,000</strong> troops with old 1970s Soviet kit → British forces targeted southern Basra</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">19–28 March 2003</div></td>
+        <td style="width: 32%; font-weight: 700;">How did high-tech weaponry produce &quot;Shock and Awe&quot; during March 2003?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On 20 March <strong>Shock and Awe</strong> used stealth planes and Tomahawk missiles → over <strong>65%</strong> of bombs were guided</li><li>Challenger 2 thermal computers saw through dark sandstorms → hit Iraqi tanks miles past their firing range</li><li>Backed by helicopter support, Coalition troops took Basra and Baghdad → crushed Iraq’s regular army in three weeks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March–April 2003</div></td>
+        <td style="width: 32%; font-weight: 700;">How did modern surveillance techniques secure Coalition dominance in 2003?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Radar and orbital sensors tracked Iraqi tank convoys straight through sandstorms → guided GPS bombs onto moving columns</li><li>Predator drones loitered silently above highways → beamed live video and fired precision missiles without risking pilots</li><li>Blue Force digital screens tracked allied positions live → cut friendly-fire crashes while jammers drowned Iraqi radios</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 2003–2009</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did high-tech victory turn into bitter post-war insurgency after May 2003?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Zero active WMD ruined trust → disbanding Iraq’s <strong>400,000</strong>-man army left angry trained fighters armed and jobless</li><li>Guerrilla fighters hid roadside IED bombs in streets → thin British Snatch Land Rovers gave almost no blast protection</li><li>179 British troops and <strong>100,000</strong>+ Iraqis died → bitter six-year occupation scarred southern Basra until <strong>2009</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">2003–present</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main outcomes and lasting lessons of the 2003 Iraq War?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A brilliant 21-day high-tech invasion victory → turned into a messy 6-year guerrilla occupation</li><li>Precision bombs beat regular tanks fast → failed against street roadside bombs and broken post-war planning</li><li>The <strong>2016</strong> <strong>Chilcot Inquiry</strong> criticised flawed WMD intelligence → distrust led MPs to block Syrian strikes in <strong>2013</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which British command and communications at Balaclava (1854) were different from the Iraq War (2003). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Command and communications changed from slow, error-prone handwritten messages at Balaclava (1854) to instant digital oversight in Iraq (2003). At Balaclava, Lord Raglan’s vague written order sent from Sapouné Ridge by horse courier caused blind generals in the valley below to charge into Russian crossfire. By contrast, during Operation Telic in 2003, spy satellites, Predator drones, and "Blue Force" digital screens tracked friendly and enemy units in real time.</p>
+          <p class="wagoll-single-p">Command and communications changed from slow, error-prone handwritten messages at Balaclava (1854) to instant digital oversight in Iraq (2003). At Balaclava, Lord Raglan’s vague written order sent from Sapouné Ridge by horse courier caused blind generals in the valley below to charge into Russian crossfire. By contrast, during Operation Telic in 2003, spy satellites, Predator drones, and &quot;Blue Force&quot; digital screens tracked friendly and enemy units in real time.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why British and allied forces achieved a rapid military outcome in the Iraq War (2003). [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why British and allied forces achieved a rapid military outcome in the Iraq War (2003). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; precision high-tech weaponry &bull; surveillance techniques</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One vital reason why British and allied Coalition forces achieved such a rapid military outcome against Saddam Hussein’s Iraqi forces in the Iraq War (2003) was <strong>precision high-tech weaponry</strong>. During "Shock and Awe" from 20 March, radar-evading stealth aircraft and Tomahawk cruise missiles crippled Baghdad’s command centres, with over 65% of munitions GPS- or laser-guided compared with under 10% in 1991. Meanwhile, Challenger 2 thermal sights let British crews smash outdated enemy tanks miles away through dark desert sandstorms alongside helicopter support. Therefore, precision high-tech weaponry explains why Coalition forces defeated Saddam’s regular army so rapidly.</p>
-<p style="margin: 0 0 8px 0;">A second reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was superior <strong>surveillance techniques</strong>. Orbital sensors, radar aircraft, and unmanned Predator drones hovered continuously above desert highways, tracking Iraqi columns straight through blinding dust storms and beaming live target video to bombers without risking pilots. Inside command tents, digital "Blue Force" screens prevented friendly fire while jammers drowned Iraqi radios and leaflets urged desertion. Consequently, surveillance techniques enabled Coalition forces to defeat Iraq’s regular army so rapidly.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was <strong>Iraqi military weakness after UN sanctions</strong>. Although Saddam held ~350,000 troops on paper, years of UN sanctions left rusty 1970s Soviet gear, broken supply lines, and collapsing morale—allowing career professional Coalition forces (~250,000 US and 46,000 British troops) to capture Basra and Baghdad by 9 April in twenty-one days. As a result, overwhelming tech against a hollowed-out army ensured rapid conventional defeat.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One vital reason why British and allied Coalition forces achieved such a rapid military outcome against Saddam Hussein’s Iraqi forces in the Iraq War (2003) was <strong>precision high-tech weaponry</strong>. During &quot;Shock and Awe&quot; from 20 March, radar-evading stealth aircraft and Tomahawk cruise missiles crippled Baghdad’s command centres, with over 65% of munitions GPS- or laser-guided compared with under 10% in 1991. Meanwhile, Challenger 2 thermal sights let British crews smash outdated enemy tanks miles away through dark desert sandstorms alongside helicopter support. Therefore, precision high-tech weaponry explains why Coalition forces defeated Saddam’s regular army so rapidly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was superior <strong>surveillance techniques</strong>. Orbital sensors, radar aircraft, and unmanned Predator drones hovered continuously above desert highways, tracking Iraqi columns straight through blinding dust storms and beaming live target video to bombers without risking pilots. Inside command tents, digital &quot;Blue Force&quot; screens prevented friendly fire while jammers drowned Iraqi radios and leaflets urged desertion. Consequently, surveillance techniques enabled Coalition forces to defeat Iraq’s regular army so rapidly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was <strong>Iraqi military weakness after UN sanctions</strong>. Although Saddam held ~350,000 troops on paper, years of UN sanctions left rusty 1970s Soviet gear, broken supply lines, and collapsing morale—allowing career professional Coalition forces (~250,000 US and 46,000 British troops) to capture Basra and Baghdad by 9 April in twenty-one days. As a result, overwhelming tech against a hollowed-out army ensured rapid conventional defeat.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -377,18 +715,18 @@
         <div class="stem-line">Explain one way in which fighting at Waterloo (1815) or Balaclava (1854) differed from fighting on the Somme (1916). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Waterloo (1815) lasted one compact day on open farmland where black-powder squares faced direct smoothbore fire and cavalry. By the Somme in 1916, armies endured months of subterranean stalemate across twenty-five-mile trench grids shaped by heavy artillery barrages, uncut wire, Vickers machine guns firing 600 rounds a minute, tanks, and aerial reconnaissance.</p>
+          <p class="wagoll-single-p">Waterloo (1815) lasted one compact day on open farmland where black-powder squares faced direct smoothbore fire and cavalry. By the Somme in 1916, armies endured months of subterranean stalemate across twenty-five-mile trench grids shaped by heavy artillery barrages, uncut wire, Vickers machine guns firing 600 rounds a minute, tanks, and aerial reconnaissance.</p>
         </div>
 
         <div class="sub-q-header"><span>Page 13 &bull; 4-Mark Exam Drill 2</span><span class="tariff-chip">4 Marks</span></div>
         <div class="stem-line">Explain one way in which attitudes toward Conscientious Objectors changed between 1916 and 1939–45. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">In 1916, ~16,500 WWI Conscientious Objectors faced white feathers in streets and hostile military tribunals that sent "absolutists" to brutal hard labour in Dartmoor Prison and revoked votes until 1926. By 1939–45, calm civilian judges replaced army officers, placing nearly 60,000 WWII COs cleanly into ambulance driving, farm labour, or bomb clearance.</p>
+          <p class="wagoll-single-p">In 1916, ~16,500 WWI Conscientious Objectors faced white feathers in streets and hostile military tribunals that sent &quot;absolutists&quot; to brutal hard labour in Dartmoor Prison and revoked votes until 1926. By 1939–45, calm civilian judges replaced army officers, placing nearly 60,000 WWII COs cleanly into ambulance driving, farm labour, or bomb clearance.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -398,21 +736,61 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 14 &bull; Question 3: Cross-Period Comparison [4 Marks]</span><span class="tariff-chip">AO1: 2m + AO2: 2m</span></div>
         <div class="stem-line">3 &nbsp;Explain one way in which the recruitment and role of British armies in 1916 was different from in the Iraq War (2003). [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">In 1916, massive Western Front casualties forced Parliament to pass compulsory conscription under the Military Service Act, dragging millions of civilian volunteers and drafted men into giant Pals and citizen armies. By the 2003 Iraq War, peacetime National Service had ended cleanly since 1960, so Britain deployed an all-volunteer professional force of ~46,000 career specialists backed by precision technology.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">In 1916, massive Western Front casualties forced Parliament to pass compulsory conscription under the Military Service Act, dragging millions of civilian volunteers and drafted men into giant Pals and citizen armies. By the 2003 Iraq War, peacetime National Service had ended cleanly since 1960, so Britain deployed an all-volunteer professional force of ~46,000 career specialists backed by precision technology.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 15 &bull; Question 4 • Explain Why (12 Marks) (Unscaffolded)</span><span class="tariff-chip">12 Marks (AO1: 6 + AO2: 6)</span></div>
         <div class="stem-line">4 &nbsp;Explain why British society was impacted so profoundly by warfare between 1914 and 1945. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; recruitment of women &bull; rationing and enemy air raids</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div><p style="margin: 0 0 8px 0;">Between 1914 and 1945, Total War reshaped everyday British civilian life beyond recognition through <strong>recruitment of women</strong>, strict state controls over food via <strong>rationing</strong>, and direct exposure to deadly <strong>enemy air raids</strong>.</p>
-<p style="margin: 0 0 8px 0;">First, sweeping <strong>recruitment of women</strong> overturned pre-war gender boundaries cleanly across both wars. Because millions of male workers fought abroad, ~900,000 WWI "munitionettes" risked toxic TNT filling artillery shells while 100,000 joined WAAC, WRNS, and WRAF support branches—followed by the 1941 conscription of unmarried women into ATS radar batteries, Land Army farms, and aircraft factories.</p>
-<p style="margin: 0 0 8px 0;">Second, Atlantic U-boat blockades enforced total economic state rule via DORA (1914) and compulsory <strong>rationing</strong> (1918 and 1940–54). Ration coupons regulated meat, butter, sugar, clothing, and petrol equally across classes, forcing citizens to "Dig for Victory" inside public parks and back gardens nationwide.</p>
-<p style="margin: 0 0 8px 0;">Third, long-range aircraft erased safety behind English Channel waves through direct <strong>enemy air raids</strong>. WWI Zeppelins and Gothas killed 1,400+ Britons, while the 1940–45 Blitz and V1/V2 rockets killed over 60,000 civilians, forced children into Operation Pied Piper evacuation, and normalised gas masks, blackout nights, and underground shelters nationwide.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>Between 1914 and 1945, Total War reshaped everyday British civilian life beyond recognition through <strong>recruitment of women</strong>, strict state controls over food via <strong>rationing</strong>, and direct exposure to deadly <strong>enemy air raids</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>First, sweeping <strong>recruitment of women</strong> overturned pre-war gender boundaries cleanly across both wars. Because millions of male workers fought abroad, ~900,000 WWI &quot;munitionettes&quot; risked toxic TNT filling artillery shells while 100,000 joined WAAC, WRNS, and WRAF support branches—followed by the 1941 conscription of unmarried women into ATS radar batteries, Land Army farms, and aircraft factories.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Second, Atlantic U-boat blockades enforced total economic state rule via DORA (1914) and compulsory <strong>rationing</strong> (1918 and 1940–54). Ration coupons regulated meat, butter, sugar, clothing, and petrol equally across classes, forcing citizens to &quot;Dig for Victory&quot; inside public parks and back gardens nationwide.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 4</div>
+        <p>Third, long-range aircraft erased safety behind English Channel waves through direct <strong>enemy air raids</strong>. WWI Zeppelins and Gothas killed 1,400+ Britons, while the 1940–45 Blitz and V1/V2 rockets killed over 60,000 civilians, forced children into Operation Pied Piper evacuation, and normalised gas masks, blackout nights, and underground shelters nationwide.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

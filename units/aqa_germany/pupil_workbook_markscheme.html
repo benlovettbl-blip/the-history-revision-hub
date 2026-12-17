@@ -29,6 +29,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a5f; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a5f; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -37,25 +68,104 @@
     <button onclick="window.print()" style="background: #1e3a5f; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;">Print Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Germany, 1890–1945: Democracy and Dictatorship (AQA 8145/1A/B)</h1>
+        <div style="font-size: 0.9rem; color: #e2e8f0;">
+          Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Germany, 1890–1945: Democracy and Dictatorship (AQA 8145/1A/B)</h1>
-      <div style="font-size: 0.9rem; color: #e2e8f0;">
-        Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
-      </div>
-    </div>
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #1e3a5f;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #1e3a5f;">Printed Front Cover Page 1</span>
-        <span class="spec-pill">Berlin Citizens’ Pro-Democracy Rally (December 1918)</span>
+        <span class="page-pill" style="background: #1e3a5f;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">32p Master Booklet • AQA 8145/1A/B &bull; 12 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did ordinary Germans embrace democratic reform in 1918–19, yet lose that democracy to dictatorship within fifteen years?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Front Cover Page 1 (Berlin Citizens’ Pro-Democracy Rally (December 1918)) — Class Discussion:</strong> <em>Why did ordinary Germans embrace democratic reform in 1918–19, yet lose that democracy to dictatorship within fifteen years?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Kaiser Wilhelm II, Industrialisation, Socialism &amp; the Navy Laws (1890–1914)</td>
+          <td>Wilhelm II dismissed Bismarck in <strong>1890</strong> → ruled directly with impulsive speeches and military display</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Impact of the First World War, Abdication &amp; Birth of the Weimar Republic (1914–1919)</td>
+          <td>Two million German soldiers died and four million were wounded → deep <strong>war weariness</strong> gripped factories and homes</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Weimar Democracy, Treaty of Versailles, Uprisings &amp; Hyperinflation (1919–1923)</td>
+          <td>Men and women aged twenty and over voted → gained free speech, religious freedom, and an elected President</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Stresemann’s Recovery, Dawes &amp; Young Plans, Diplomacy &amp; Weimar Culture (1924–1929)</td>
+          <td>Chancellor Gustav Stresemann halted Ruhr passive resistance in <strong>1923</strong> → resumed reparations talks to calm foreign anger</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Wall Street Crash, Mass Unemployment &amp; Collapse of Weimar Governments (1929–1932)</td>
+          <td>The <strong>October 1929</strong> <strong>Wall Street Crash</strong> sparked the Great Depression → panicked US banks demanded cash back fast</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Appeal of Hitler, Nazi Propaganda, SA Violence &amp; Fear of Communism (1929–1932)</td>
+          <td>As a First World War veteran, Hitler spoke with fierce emotion → blamed Versailles, Weimar, communists, and Jews</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Backstairs Intrigue: Von Papen, Hindenburg &amp; Hitler’s Appointment as Chancellor (Jan 1933)</td>
+          <td>Nazi seats leapt from 12 in <strong>1928</strong> to 107 in <strong>September 1930</strong> → Hitler won thirteen million presidential votes</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">Establishing Dictatorship: Reichstag Fire, Enabling Act, Night of the Long Knives &amp; Führer (1933–1934)</td>
+          <td>Fire gutted the Reichstag on <strong>27 February 1933</strong> → police caught lone Dutch communist Marinus van der Lubbe</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 18–19</td>
+          <td style="width: 34%; font-weight: 700;">Economic Changes &amp; the Impact of the Second World War (1933–1945)</td>
+          <td>The <strong>1933</strong> Reinhardt Programme built schools and autobahns → from <strong>1935</strong>, young men served six months in the RAD</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–21</td>
+          <td style="width: 34%; font-weight: 700;">Social Policy: Women, Youth, Education &amp; Religion (1933–1945)</td>
+          <td>Nazis dismissed female doctors and judges from <strong>1933</strong> → preached women&#39;s duty was children, kitchen, and church</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 22–23</td>
+          <td style="width: 34%; font-weight: 700;">Racial Policy &amp; Persecution: Eugenics, Nuremberg Laws, Kristallnacht &amp; the Final Solution (1933–1945)</td>
+          <td>Nazis claimed Germans were a superior <strong>Aryan</strong> master race → targeted disabled citizens first through <strong>1933</strong> forced sterilisations</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–25</td>
+          <td style="width: 34%; font-weight: 700;">Control, Propaganda, Terror &amp; Opposition (1933–1945)</td>
+          <td>Heinrich Himmler&#39;s SS grew to <strong>240,000</strong> men → ran Heydrich&#39;s SD intelligence and camps jailing <strong>225,000</strong> political prisoners</td>
+        </tr></tbody>
+      </table>
     </div>
-    <div class="q-card">
+    </div>
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">Part 1.1 &bull; Enquiry 01 &bull; Textbook pp. 4–5</span>
@@ -65,37 +175,105 @@
         <strong>Enquiry Question (Page 2):</strong> Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1888–1890</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the imperial constitution support Kaiser Wilhelm II’s personal rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wilhelm II dismissed Bismarck in <strong>1890</strong> → ruled directly with impulsive speeches and military display</li><li>The imperial constitution let Wilhelm choose the Chancellor and command troops → parliament could not pick ministers</li><li>Although men over twenty-five elected the <strong>Reichstag</strong> → conservative Prussia led the <strong>Bundesrat</strong> and could veto bills</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1890–1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did rapid industrialisation transform German society between 1890 and 1914?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Firms like Krupp and Siemens drove rapid <strong>industrialisation</strong> → Germany produced twice Britain&#39;s steel by <strong>1914</strong></li><li>Wealthy factory owners and Prussian Junkers guarded low taxes → blocked reforms that threatened their wealth</li><li>Workers endured twelve-hour shifts and cramped city flats → demanded fairer wages, shorter hours, and a political voice</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1890–1912</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Led by August Bebel, the SPD won union backing → campaigned for higher wages and parliamentary government</li><li>One in three voters backed the SPD in <strong>1912</strong> → won <strong>110 seats</strong> as the largest <strong>Reichstag</strong> party</li><li>Wilhelm II called socialists unpatriotic enemies → conservative elites feared Germany was sliding toward democracy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1890–1911</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Wilhelm II embrace Prussian militarism and Weltpolitik?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Prussian militarism</strong> let officers outrank politicians → the <strong>1913</strong> Zabern Affair proved the <strong>Kaiser</strong> shielded the army</li><li>Wilhelm demanded colonies under <strong>Weltpolitik</strong> → hoped patriotic pride would unite voters against socialism at home</li><li>Challenges over Morocco in <strong>1905</strong> and <strong>1911</strong> backfired → pushed Britain, France, and Russia into the Triple Entente</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1898–1912</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the domestic and foreign consequences of the Navy Laws?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Admiral Tirpitz passed five <strong>Navy Laws</strong> between <strong>1898</strong> and <strong>1912</strong> → built modern battleships backed by the Navy League</li><li>Britain launched HMS Dreadnought in <strong>1906</strong> and outbuilt Germany → turned London into a suspicious naval rival</li><li>Warship spending pushed debt to five billion marks by <strong>1913</strong> → forced Wilhelm to ask the SPD for taxes</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two problems faced by Kaiser Wilhelm II’s governments in ruling Germany between 1890 and 1914. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two problems faced by Kaiser Wilhelm II’s governments in ruling Germany between 1890 and 1914. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> One problem was the rise of the Social Democratic Party (SPD). By 1912, the SPD held 110 Reichstag seats as the largest party, opposing military budgets and demanding parliamentary government.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> A second problem was soaring debt from the five Navy Laws (1898–1912). Warship spending pushed debt to five billion marks by 1913, sparking bitter tax clashes in the Reichstag.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> One problem was the rise of the Social Democratic Party (SPD). By 1912, the SPD held 110 Reichstag seats as the largest party, opposing military budgets and demanding parliamentary government.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> A second problem was soaring debt from the five Navy Laws (1898–1912). Warship spending pushed debt to five billion marks by 1913, sparking bitter tax clashes in the Reichstag.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 5 &bull; In What Ways Were Lives Affected? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 5 • In What Ways Were Lives Affected? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">In what ways were the lives of people in Germany affected by rapid industrialisation between 1890 and 1914? [8 marks]</div>
         </div>
-        <div class="stem-line">In what ways were the lives of people in Germany affected by rapid industrialisation between 1890 and 1914? [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q5 Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple explanation of one change. Level 3 (5–6m): Developed explanation of multiple changes. <strong>Level 4 (7–8m): Complex explanation of how different groups or periods were affected across time with precise knowledge.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Rapid industrialisation between 1890 and 1914 reshaped German life unevenly, enriching elites while disrupting ordinary households. As Germany’s population passed sixty-five million, firms like Krupp in Essen and Siemens in Berlin led Europe in chemicals and electrical engineering, producing twice as much steel as Britain by 1914. Industrialists amassed vast fortunes and allied with conservative Prussian Junkers to guard low taxes and lobby for warship contracts.</p>
-<p style="margin: 0 0 8px 0;">For millions of industrial workers, however, rapid urban growth brought twelve-hour shifts and cramped tenement flats. Although earlier social reforms provided basic sickness insurance and pensions, workers felt shut out of power and resented indirect taxes raising food prices. Over time, this divide politicised working-class life: trade unions grew past three million members and August Bebel’s SPD surged to 110 Reichstag seats in 1912, alarming conservative elites who feared Germany was sliding toward democracy.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Rapid industrialisation between 1890 and 1914 reshaped German life unevenly, enriching elites while disrupting ordinary households. As Germany’s population passed sixty-five million, firms like Krupp in Essen and Siemens in Berlin led Europe in chemicals and electrical engineering, producing twice as much steel as Britain by 1914. Industrialists amassed vast fortunes and allied with conservative Prussian Junkers to guard low taxes and lobby for warship contracts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>For millions of industrial workers, however, rapid urban growth brought twelve-hour shifts and cramped tenement flats. Although earlier social reforms provided basic sickness insurance and pensions, workers felt shut out of power and resented indirect taxes raising food prices. Over time, this divide politicised working-class life: trade unions grew past three million members and August Bebel’s SPD surged to 110 Reichstag seats in 1912, alarming conservative elites who feared Germany was sliding toward democracy.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">Part 1.2 &bull; Enquiry 02 &bull; Textbook pp. 6–7</span>
@@ -104,6 +282,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the First World War and British naval blockade devastate Germany?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Two million German soldiers died and four million were wounded → deep <strong>war weariness</strong> gripped factories and homes</li><li>Britain&#39;s North Sea blockade cut food and fertiliser imports → caused the freezing <strong>1916–17</strong> Turnip Winter</li><li>Debt tripled to 150 billion marks → starvation and <strong>1918</strong> flu killed over four hundred thousand civilians</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October–November 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the October 1918 Kiel Mutiny spark a nationwide revolution?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Naval admirals ordered a hopeless final battle in <strong>October 1918</strong> → Wilhelmshaven sailors put out boilers and refused</li><li>Sailors launched the <strong>1918</strong> <strong>Kiel Mutiny</strong> → freed comrades, disarmed officers, and hoisted red flags</li><li>Workers&#39; and soldiers&#39; councils took Hamburg, Cologne, and Munich → Bavaria declared a republic on 7 November</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">9 November 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hundreds of thousands of strikers and mutinous troops filled Berlin on 9 November → generals refused to fight them</li><li>Chancellor Prince Max announced Wilhelm II&#39;s <strong>abdication</strong> → the Kaiser fled by train to lifelong exile in Holland</li><li>SPD politician Philipp Scheidemann proclaimed a German Republic → beat communist Karl Liebknecht by just two hours</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11 November 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the November 1918 armistice fuel the &quot;stab in the back&quot; myth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Civilian Matthias Erzberger signed the <strong>armistice</strong> on <strong>11 November 1918</strong> → starving armies could no longer hold the front</li><li>Because Allied troops had not entered Germany → Hindenburg and Ludendorff invented the stab in the back myth</li><li>Right-wing nationalists mocked Ebert&#39;s ministers as <strong>November Criminals</strong> → claimed socialists and Jews betrayed an undefeated army</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">January–February 1919</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the Weimar Republic created amidst the chaos of early 1919?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>General Groener promised army backing against communists → Ebert agreed to protect traditional army officers&#39; authority</li><li>Ebert promised trade unions an eight-hour working day → calmed factory unrest before <strong>January 1919</strong> elections</li><li>Women voted nationally for the first time → moderate parties won three-quarters and met safely in Weimar</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 5):</strong><br>
           &bull; <strong>Interpretation A (Field Marshal Paul von Hindenburg):</strong> <em>Adapted from Hindenburg’s testimony to a German parliamentary inquiry into the causes of the 1918 defeat (November 1919).</em><br>
@@ -111,35 +337,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 &bull; How Do Interpretations Differ? (Content Only &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 • How Do Interpretations Differ? (Content Only • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">How does Interpretation B differ from Interpretation A about why Imperial Germany collapsed in 1918? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         </div>
-        <div class="stem-line">How does Interpretation B differ from Interpretation A about why Imperial Germany collapsed in 1918? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q1 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple analysis of difference based on content. <strong>Level 2 (3–4m): Developed analysis of how Interpretation B differs from Interpretation A using explicit content detail from BOTH (zero provenance credited here).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A blames internal political betrayal, claiming the army stood "unbroken on enemy soil" until "socialists and mutineers behind the lines" stabbed it in the back. By contrast, Interpretation B blames "unmistakable military defeat and economic exhaustion", arguing Allied Western Front breakthroughs and the British blockade broke Germany’s fighting capacity before Kiel, forcing generals to seek an armistice in September 1918.</p>
+          <p class="wagoll-single-p">Interpretation A blames internal political betrayal, claiming the army stood &quot;unbroken on enemy soil&quot; until &quot;socialists and mutineers behind the lines&quot; stabbed it in the back. By contrast, Interpretation B blames &quot;unmistakable military defeat and economic exhaustion&quot;, arguing Allied Western Front breakthroughs and the British blockade broke Germany’s fighting capacity before Kiel, forcing generals to seek an armistice in September 1918.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about why Imperial Germany collapsed in 1918? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about why Imperial Germany collapsed in 1918? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A is unconvincing as an explanation of defeat, even though it reflects why shocked citizens—never having seen Allied armies invade German soil—believed the <em>Dolchstoss</em> myth. Far from standing unbroken, German troops were pushed back in autumn 1918 by Allied tanks and fresh American armies while allies Austria-Hungary and Turkey collapsed, prompting General Ludendorff himself to admit defeat and urge civilian peace talks.</p>
-<p style="margin: 0 0 8px 0;">Interpretation B is far more convincing because its claims match both military and economic records. Over two million soldiers died, national debt tripled to 150 billion marks, and the British naval blockade triggered the 1916–17 Turnip Winter, killing over 400,000 civilians alongside influenza before exhausted sailors launched the October 1918 Kiel Mutiny.</p>
-<p style="margin: 0 0 8px 0;">Together, these views show that revolution followed military and economic collapse rather than causing it, making Interpretation B decisively more convincing.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A is unconvincing as an explanation of defeat, even though it reflects why shocked citizens—never having seen Allied armies invade German soil—believed the <em>Dolchstoss</em> myth. Far from standing unbroken, German troops were pushed back in autumn 1918 by Allied tanks and fresh American armies while allies Austria-Hungary and Turkey collapsed, prompting General Ludendorff himself to admit defeat and urge civilian peace talks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Interpretation B is far more convincing because its claims match both military and economic records. Over two million soldiers died, national debt tripled to 150 billion marks, and the British naval blockade triggered the 1916–17 Turnip Winter, killing over 400,000 civilians alongside influenza before exhausted sailors launched the October 1918 Kiel Mutiny.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Together, these views show that revolution followed military and economic collapse rather than causing it, making Interpretation B decisively more convincing.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">Part 1.3 &bull; Enquiry 03 &bull; Textbook pp. 8–9</span>
@@ -149,38 +391,110 @@
         <strong>Enquiry Question (Page 6):</strong> Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">August 1919</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main strengths and weaknesses of the Weimar Constitution?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Men and women aged twenty and over voted → gained free speech, religious freedom, and an elected President</li><li>Seats matched exact vote shares → tiny extremist groups forced nine weak coalitions between <strong>1919</strong> and <strong>1923</strong></li><li><strong>Article 48</strong> allowed the President to suspend democracy → let leaders pass laws without Reichstag votes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1919</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the terms of the Treaty of Versailles outrage Germans in 1919?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Germans called Versailles a Diktat signed without talks → lost thirteen per cent of land and all colonies</li><li>The army fell to <strong>100,000</strong> men with zero tanks or planes → the Rhineland border was demilitarised</li><li>Article 231 forced sole war guilt onto Germany → justified huge <strong>£6.6 billion</strong> <strong>reparations</strong> set in <strong>1921</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1919–1920</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Spartacist Uprising and Kapp Putsch threaten the republic?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Luxemburg and Liebknecht seized Berlin&#39;s press district in <strong>January 1919</strong> → right-wing <strong>Freikorps</strong> crushed and murdered them</li><li>Five thousand armed veterans seized Berlin under Wolfgang Kapp in <strong>March 1920</strong> → army generals refused to fire</li><li>A massive Berlin workers&#39; general strike cut power and water → collapsed Kapp&#39;s rebellion in four days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">January–November 1923</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sixty thousand French and Belgian troops seized the Ruhr in <strong>January 1923</strong> → Germany had missed coal payments</li><li>Berlin paid striking Ruhr workers by printing trillions of paper marks → sparked runaway <strong>1923</strong> <strong>hyperinflation</strong></li><li>Bread hit 200 billion marks by November → pensioners and middle-class savers lost everything and blamed Weimar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">8–9 November 1923</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hitler and Ludendorff stormed a Munich beer hall on <strong>8 November 1923</strong> → forced Bavarian leaders at gunpoint</li><li>Released leaders alerted police → Bavarian police fired on marching Nazis, killing sixteen rebels and jailing Hitler</li><li>Sympathetic judges gave Hitler a national platform and light nine-month term → he wrote Mein Kampf and turned to votes</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two weaknesses of the Weimar Constitution of 1919. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two weaknesses of the Weimar Constitution of 1919. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> One weakness was proportional representation, which awarded seats strictly according to each party’s vote share. This enabled dozens of tiny extremist parties to enter the Reichstag and forced unstable coalitions, causing nine governments to collapse between 1919 and 1923.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> A second weakness was Article 48, which allowed the President to suspend fundamental civil rights and rule by emergency decree without Reichstag approval. This created a constitutional loophole that later undermined parliamentary democracy.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> One weakness was proportional representation, which awarded seats strictly according to each party’s vote share. This enabled dozens of tiny extremist parties to enter the Reichstag and forced unstable coalitions, causing nine governments to collapse between 1919 and 1923.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> A second weakness was Article 48, which allowed the President to suspend fundamental civil rights and rule by emergency decree without Reichstag approval. This created a constitutional loophole that later undermined parliamentary democracy.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 6 &bull; Which Reason Was More Important? (15 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 6 • Which Reason Was More Important? (15 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Which of the following was the more important reason why the Weimar Republic faced severe crisis between 1919 and 1923? [12 marks]</div>
         </div>
-        <div class="stem-line">Which of the following was the more important reason why the Weimar Republic faced severe crisis between 1919 and 1923? [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Printed AQA Bullets:</strong> &bull; the Treaty of Versailles &bull; political uprisings from left and right</div>
         <div class="clue-box"><strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 2 (4–6m): Explains one bullet clearly. Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH bullets, explicit explanation of how they interacted, and a decisive sustained judgement on which was more important (0 SPaG).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The Treaty of Versailles (June 1919) inflicted lasting political and economic damage on Weimar democracy. Condemned as a humiliating <em>Diktat</em>, it stripped 13 per cent of German land—including Alsace-Lorraine and the Polish Corridor—cut the army to 100,000 men, and imposed Article 231 war guilt to justify £6.6 billion in reparations (1921). When Germany missed timber and coal deliveries in January 1923, 60,000 French and Belgian troops occupied the Ruhr, triggering passive resistance and catastrophic hyperinflation where bread cost 200 billion marks and middle-class savers lost everything.</p>
-<p style="margin: 0 0 8px 0;">Political uprisings posed a more immediate physical danger and exposed how weak Weimar’s authority was. In January 1919, Ebert used right-wing <em>Freikorps</em> to crush Luxemburg and Liebknecht’s Spartacist Uprising, permanently dividing the left. In March 1920, 5,000 <em>Freikorps</em> veterans under Wolfgang Kapp seized Berlin for four days after generals refused to fire on them, defeated only by a workers’ strike. Hitler’s November 1923 Munich Putsch—where sympathetic judges gave him nine months in Landsberg Prison—further exposed anti-democratic sympathy.</p>
-<p style="margin: 0 0 8px 0;">Crucially, these threats were directly connected: Versailles provoked the major right-wing putsches. Ebert’s attempt to meet Versailles’s 100,000-man army cap triggered the 1920 Kapp Putsch, while hyperinflation from Ruhr reparations fuelled Hitler’s 1923 Munich Putsch. Therefore, the Treaty of Versailles was the more important root cause, poisoning moderate support and feeding violent extremism throughout 1919–23.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Reason 1</div>
+        <p>The Treaty of Versailles (June 1919) inflicted lasting political and economic damage on Weimar democracy. Condemned as a humiliating <em>Diktat</em>, it stripped 13 per cent of German land—including Alsace-Lorraine and the Polish Corridor—cut the army to 100,000 men, and imposed Article 231 war guilt to justify £6.6 billion in reparations (1921). When Germany missed timber and coal deliveries in January 1923, 60,000 French and Belgian troops occupied the Ruhr, triggering passive resistance and catastrophic hyperinflation where bread cost 200 billion marks and middle-class savers lost everything.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Reason 2</div>
+        <p>Political uprisings posed a more immediate physical danger and exposed how weak Weimar’s authority was. In January 1919, Ebert used right-wing <em>Freikorps</em> to crush Luxemburg and Liebknecht’s Spartacist Uprising, permanently dividing the left. In March 1920, 5,000 <em>Freikorps</em> veterans under Wolfgang Kapp seized Berlin for four days after generals refused to fire on them, defeated only by a workers’ strike. Hitler’s November 1923 Munich Putsch—where sympathetic judges gave him nine months in Landsberg Prison—further exposed anti-democratic sympathy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Crucially, these threats were directly connected: Versailles provoked the major right-wing putsches. Ebert’s attempt to meet Versailles’s 100,000-man army cap triggered the 1920 Kapp Putsch, while hyperinflation from Ruhr reparations fuelled Hitler’s 1923 Munich Putsch. Therefore, the Treaty of Versailles was the more important root cause, poisoning moderate support and feeding violent extremism throughout 1919–23.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">Part 1.4 &bull; Enquiry 04 &bull; Textbook pp. 10–11</span>
@@ -189,6 +503,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 8):</strong> How far were the years 1924 to 1929 a genuine &quot;Golden Age&quot; for the Weimar Republic?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 1923</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gustav Stresemann end hyperinflation in late 1923?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Chancellor Gustav Stresemann halted Ruhr passive resistance in <strong>1923</strong> → resumed reparations talks to calm foreign anger</li><li>Stresemann and Hjalmar Schacht scrapped paper marks in <strong>November 1923</strong> → issued the strictly limited <strong>Rentenmark</strong></li><li>Replaced by the Reichsmark in <strong>1924</strong> → halted hyperinflation instantly, though wiped-out savings stayed lost</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1924 &amp; 1929</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were the Dawes and Young Plans both a triumph and a risk?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1924</strong> <strong>Dawes Plan</strong> cut yearly bills and cleared French troops → brought <strong>800 million</strong> gold marks in US loans</li><li>The <strong>1929</strong> Young Plan cut total reparations from <strong>£6.6 billion</strong> to £2 billion → stretched payments until <strong>1988</strong></li><li>Foreign loans lifted industry past <strong>1913</strong> output → yet Stresemann warned short-term US loans could vanish overnight</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1925–1928</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Stresemann achieve international rehabilitation from 1925 to 1928?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Germany voluntarily accepted western borders with France and Belgium at Locarno → earned Stresemann the <strong>1926</strong> Nobel Peace Prize</li><li>Germany joined the <strong>League of Nations</strong> in <strong>September 1926</strong> → won a permanent seat on its top Council</li><li>Sixty-one nations signed the <strong>1928</strong> <strong>Kellogg-Briand Pact</strong> rejecting war → Nazi Reichstag seats shrank to just twelve</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1924–1929</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Weimar culture transform architecture, cinema, and nightlife?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Freed from strict censorship, Walter Gropius&#39;s <strong>Bauhaus</strong> → created clean glass, steel, and concrete designs worldwide</li><li>German UFA studios stunned audiences worldwide → directors like Fritz Lang created Metropolis in <strong>1927</strong></li><li>Berlin <strong>cabaret</strong> clubs played jazz and satire → urban New Women bobbed hair, worked offices, and lived independently</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1925–1929</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did traditionalist opposition and economic cracks threaten Weimar by 1929?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Churches and the DNVP condemned jazz, <strong>cabaret</strong>, and <strong>Bauhaus</strong> as un-German decay → wanted women kept at home</li><li>Voters elected monarchist Field Marshal Hindenburg President in <strong>1925</strong> → kept a leader who disliked democracy</li><li>Falling food prices indebted farmers from <strong>1927</strong> → Stresemann&#39;s <strong>October 1929</strong> death left Weimar exposed to crisis</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 9):</strong><br>
           &bull; <strong>Interpretation A (British Newspaper Correspondent (1928)):</strong> <em>Adapted from an article published in a London liberal newspaper following a visit to Berlin in summer 1928.</em><br>
@@ -196,35 +558,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Question 2 &bull; Why Do Interpretations Differ? (Provenance &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Question 2 • Why Do Interpretations Differ? (Provenance • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q2 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple provenance comment. <strong>Level 2 (3–4m): Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Their views differ because of time, location, and hindsight. Visiting thriving Berlin in summer 1928—just after pro-democracy parties won and the Nazis held only twelve seats—the British correspondent saw urban recovery at its peak without knowing Wall Street would crash in 1929. Writing in 2016 with hindsight and full economic records, the modern historian looked beyond Berlin to rural farm debts and fragile US credit.</p>
+          <p class="wagoll-single-p">Their views differ because of time, location, and hindsight. Visiting thriving Berlin in summer 1928—just after pro-democracy parties won and the Nazis held only twelve seats—the British correspondent saw urban recovery at its peak without knowing Wall Street would crash in 1929. Writing in 2016 with hindsight and full economic records, the modern historian looked beyond Berlin to rural farm debts and fragile US credit.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A accurately reflects real achievements under Stresemann. Stopping hyperinflation with the 1923 Rentenmark and negotiating the 1924 Dawes Plan brought over 25 billion marks in foreign loans by 1928, pushing industry past 1913 output. Diplomatic breakthroughs at Locarno (1925) and League of Nations entry (1926), alongside Bauhaus design and Fritz Lang’s <em>Metropolis</em>, helped shrink Nazi support to twelve seats by 1928.</p>
-<p style="margin: 0 0 8px 0;">However, Interpretation B is more convincing on underlying weaknesses. Stresemann warned privately that relying on short-term US loans meant "dancing on a volcano". Meanwhile, falling food prices plunged farmers into debt from 1927, traditionalists like the DNVP despised Berlin cabaret and "New Women", and monarchist Hindenburg’s 1925 election put Article 48 in anti-democratic hands.</p>
-<p style="margin: 0 0 8px 0;">Overall, A describes Weimar’s genuine surface boom while B exposes the structural faults that shattered it after October 1929, making B more convincing.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A accurately reflects real achievements under Stresemann. Stopping hyperinflation with the 1923 Rentenmark and negotiating the 1924 Dawes Plan brought over 25 billion marks in foreign loans by 1928, pushing industry past 1913 output. Diplomatic breakthroughs at Locarno (1925) and League of Nations entry (1926), alongside Bauhaus design and Fritz Lang’s <em>Metropolis</em>, helped shrink Nazi support to twelve seats by 1928.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>However, Interpretation B is more convincing on underlying weaknesses. Stresemann warned privately that relying on short-term US loans meant &quot;dancing on a volcano&quot;. Meanwhile, falling food prices plunged farmers into debt from 1927, traditionalists like the DNVP despised Berlin cabaret and &quot;New Women&quot;, and monarchist Hindenburg’s 1925 election put Article 48 in anti-democratic hands.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Overall, A describes Weimar’s genuine surface boom while B exposes the structural faults that shattered it after October 1929, making B more convincing.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">Part 2.1 &bull; Enquiry 05 &bull; Textbook pp. 12–13</span>
@@ -234,37 +612,105 @@
         <strong>Enquiry Question (Page 10):</strong> How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October 1929</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the October 1929 Wall Street Crash hit Germany harder than most nations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>October 1929</strong> <strong>Wall Street Crash</strong> sparked the <strong>Great Depression</strong> → panicked US banks demanded cash back fast</li><li>US banks gave German firms ninety days to repay Dawes loans → hit loan-dependent Germany hardest in Europe</li><li>Foreign tariff walls blocked German steel and chemicals → industrial production fell over forty per cent by <strong>1932</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">How did bank failures and mass unemployment affect German families by 1932?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The giant Danat Bank collapsed in <strong>July 1931</strong> → panicked queues wiped out small shops and middle-class savings again</li><li>Factory closures pushed unemployment to <strong>6 million</strong> by early <strong>1932</strong> → nearly one in three workers lost jobs</li><li>Unpaid rent forced families into parks and makeshift shantytowns → thousands queued hours at charity soup kitchens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 1930–May 1932</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the governments of Müller and Brüning fail to solve the Depression?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>SPD Chancellor Hermann Müller resigned in <strong>March 1930</strong> → partners split over cutting or funding jobless benefits</li><li>Without a Reichstag majority, Chancellor Heinrich Brüning raised taxes and slashed benefits → feared repeating <strong>1923</strong> inflation</li><li>Brüning&#39;s cuts shrank spending and worsened unemployment → earned him public hatred as the <strong>Hunger Chancellor</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">How did reliance on Article 48 weaken democracy from 1930 to 1932?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When parliament rejected Brüning&#39;s <strong>1930</strong> budget → Hindenburg passed laws using Article 48 emergency decrees</li><li>Article 48 decrees soared from five in <strong>1930</strong> to sixty-six in <strong>1932</strong> → parliament met only thirteen days</li><li>Hindenburg sacked Brüning in <strong>May 1932</strong> → appointed unelected insiders Franz von Papen and Kurt von Schleicher</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the failure of Weimar governments push voters toward extreme parties?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Four failed cabinets lost middle-class and worker trust → voters saw moderate parties as helpless talking shops</li><li>Nazi SA stormtroopers and communist Red Front fighters fought weekly → turned German towns into violent battlegrounds</li><li>Nazi seats jumped from 12 to 107 in <strong>1930</strong> → by <strong>July 1932</strong> Nazis and Communists held over half</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two ways in which the Great Depression affected German people between 1929 and 1932. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two ways in which the Great Depression affected German people between 1929 and 1932. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> First, sudden US loan recalls and collapsing exports drove mass unemployment up to six million by early 1932—leaving roughly one in three German workers jobless and reliant on charity soup kitchens.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> Second, major bank failures such as the July 1931 Danat Bank collapse wiped out savings again while benefit cuts left evicted families facing severe homelessness in makeshift city shantytowns.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> First, sudden US loan recalls and collapsing exports drove mass unemployment up to six million by early 1932—leaving roughly one in three German workers jobless and reliant on charity soup kitchens.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> Second, major bank failures such as the July 1931 Danat Bank collapse wiped out savings again while benefit cuts left evicted families facing severe homelessness in makeshift city shantytowns.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 5 &bull; In What Ways Were Lives Affected? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 5 • In What Ways Were Lives Affected? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">In what ways was German politics affected by the Great Depression between 1929 and 1932? [8 marks]</div>
         </div>
-        <div class="stem-line">In what ways was German politics affected by the Great Depression between 1929 and 1932? [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q5 Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple explanation of one change. Level 3 (5–6m): Developed explanation of multiple changes. <strong>Level 4 (7–8m): Complex explanation of how different groups or periods were affected across time with precise knowledge.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between 1929 and 1932, the Great Depression transformed German politics both at the top of government and among everyday voters. At the top, Weimar shifted from parliamentary coalitions to authoritarian presidential rule. After SPD Chancellor Hermann Müller’s majority cabinet split in March 1930 over funding unemployment insurance, Hindenburg governed through unelected Chancellors—Brüning, Papen’s “Cabinet of Barons”, and General Schleicher. Emergency Article 48 decrees soared from 5 in 1930 to 44 in 1931 and 66 in 1932, while Reichstag laws collapsed from 98 to 5 and parliament sat on just 13 days in 1932.</p>
-<p style="margin: 0 0 8px 0;">Simultaneously, economic despair polarised voters across different social groups. Furious at Brüning’s “Hunger Chancellor” tax rises and benefit cuts, jobless workers turned toward the Communists (reaching 77 seats in 1930), while middle-class savers ruined by the 1931 Danat Bank failure and indebted farmers pushed Nazi seats from 12 to 107 in 1930. By July 1932, anti-democratic Nazis and Communists held over half the Reichstag amid weekly street battles.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between 1929 and 1932, the Great Depression transformed German politics both at the top of government and among everyday voters. At the top, Weimar shifted from parliamentary coalitions to authoritarian presidential rule. After SPD Chancellor Hermann Müller’s majority cabinet split in March 1930 over funding unemployment insurance, Hindenburg governed through unelected Chancellors—Brüning, Papen’s “Cabinet of Barons”, and General Schleicher. Emergency Article 48 decrees soared from 5 in 1930 to 44 in 1931 and 66 in 1932, while Reichstag laws collapsed from 98 to 5 and parliament sat on just 13 days in 1932.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Simultaneously, economic despair polarised voters across different social groups. Furious at Brüning’s “Hunger Chancellor” tax rises and benefit cuts, jobless workers turned toward the Communists (reaching 77 seats in 1930), while middle-class savers ruined by the 1931 Danat Bank failure and indebted farmers pushed Nazi seats from 12 to 107 in 1930. By July 1932, anti-democratic Nazis and Communists held over half the Reichstag amid weekly street battles.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">Part 2.2 &bull; Enquiry 06 &bull; Textbook pp. 14–15</span>
@@ -273,6 +719,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 12):</strong> Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1920–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">What made Adolf Hitler and the 25-Point Programme appealing to angry voters?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>As a First World War veteran, Hitler spoke with fierce emotion → blamed Versailles, Weimar, communists, and Jews</li><li>The <strong>1920</strong> <strong>25-Point Programme</strong> mixed nationalism and social aid → vowed to scrap Versailles and boost pensions</li><li>Hitler softened anti-business points in <strong>1928</strong> to win donors → promised Work and Bread to almost everyone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1929–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Joseph Goebbels modernise Nazi propaganda after 1929?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Appointed in <strong>1929</strong>, <strong>Joseph Goebbels</strong> replaced dense manifestos → flooded towns with swastika posters and newsreels</li><li>Goebbels tailored messages to each group → promised jobs to workers, family values in towns, farm relief in villages</li><li>Goebbels chartered a plane for <strong>Hitler Over Germany</strong> → visited fifty cities in fifteen days to show modern energy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the SA help the Nazis win support and silence rivals?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ernst Röhm&#39;s SA grew to <strong>400,000</strong> brownshirts by <strong>1932</strong> → gave jobless youths free uniforms, beds, and hot soup</li><li>Crisp marches with brass bands showed strength and discipline → impressed fearful conservatives craving order</li><li>Armed SA thugs smashed rival SPD and KPD meetings → killed nearly one hundred Germans in <strong>July 1932</strong> alone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did different social groups back the Nazis by 1932?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Shopkeepers, teachers, and clerks formed core Nazi support → feared poverty and hated Berlin&#39;s modern cabaret</li><li>Indebted farmers backed Blood and Soil promises → <strong>industrialists</strong> like Fritz Thyssen funded Hitler to crush unions</li><li>Unionised workers stayed loyal to SPD or KPD → devout Catholics and Marxists resisted Nazi votes strongest</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1929–1932</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the growth of the KPD and fear of Communism help the Nazis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ernst Thälmann&#39;s Communist KPD jumped from <strong>54 seats</strong> in <strong>1928</strong> to 100 in <strong>November 1932</strong> → drew bitter jobless miners</li><li>KPD threats to seize land and factories scared farms and boardrooms → Hitler posed as Germany&#39;s shield against Bolshevism</li><li>Moscow ordered the KPD to call the SPD social fascists → blocked any united front against Hitler</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 13):</strong><br>
           &bull; <strong>Interpretation A (Former Nazi Propaganda Official (1936)):</strong> <em>Adapted from a 1936 Nazi Party celebratory booklet recounting the 1930–32 election campaigns.</em><br>
@@ -280,35 +774,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 1 &bull; How Do Interpretations Differ? (Content Only &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 1 • How Do Interpretations Differ? (Content Only • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">How does Interpretation B differ from Interpretation A about why Nazi support grew between 1929 and 1932? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         </div>
-        <div class="stem-line">How does Interpretation B differ from Interpretation A about why Nazi support grew between 1929 and 1932? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q1 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple analysis of difference based on content. <strong>Level 2 (3–4m): Developed analysis of how Interpretation B differs from Interpretation A using explicit content detail from BOTH (zero provenance credited here).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A explains Nazi success through leadership and media skill, praising "Hitler’s voice and Dr Goebbels’s modern propaganda" and aeroplane tours uniting workers, farmers, and businessmen behind the 25-Point Programme. By contrast, Interpretation B argues "propaganda alone could not have won power"—noting the Nazis polled just 2.6 per cent in 1928—and instead blames six million unemployed and middle-class terror of the Communist KPD.</p>
+          <p class="wagoll-single-p">Interpretation A explains Nazi success through leadership and media skill, praising &quot;Hitler’s voice and Dr Goebbels’s modern propaganda&quot; and aeroplane tours uniting workers, farmers, and businessmen behind the 25-Point Programme. By contrast, Interpretation B argues &quot;propaganda alone could not have won power&quot;—noting the Nazis polled just 2.6 per cent in 1928—and instead blames six million unemployed and middle-class terror of the Communist KPD.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about why Nazi support grew between 1929 and 1932? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about why Nazi support grew between 1929 and 1932? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A rightly highlights how Goebbels’s modern campaigns turned discontent into votes. Appointed in 1929, Goebbels flooded towns with posters, newsreels, and the 1932 "Hitler Over Germany" plane tour to fifty cities, while Hitler softened land-seizure clauses in the 25-Point Programme to promise "Work and Bread". Yet A overstates unity: devout Catholics and unionised workers largely resisted.</p>
-<p style="margin: 0 0 8px 0;">Interpretation B is more convincing because the Nazis had the same leader and 1920 programme in 1928 yet won just 2.6 per cent (12 seats). Only when Depression unemployment hit six million and Ernst Thälmann’s KPD surged from 54 seats to 100 by November 1932 did Protestant middle classes, indebted northern farmers, and industrialists like Fritz Thyssen swing to Hitler.</p>
-<p style="margin: 0 0 8px 0;">Overall, B is stronger because crisis and anti-Communist panic created the desperate audience that Goebbels’s propaganda then captured.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A rightly highlights how Goebbels’s modern campaigns turned discontent into votes. Appointed in 1929, Goebbels flooded towns with posters, newsreels, and the 1932 &quot;Hitler Over Germany&quot; plane tour to fifty cities, while Hitler softened land-seizure clauses in the 25-Point Programme to promise &quot;Work and Bread&quot;. Yet A overstates unity: devout Catholics and unionised workers largely resisted.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Interpretation B is more convincing because the Nazis had the same leader and 1920 programme in 1928 yet won just 2.6 per cent (12 seats). Only when Depression unemployment hit six million and Ernst Thälmann’s KPD surged from 54 seats to 100 by November 1932 did Protestant middle classes, indebted northern farmers, and industrialists like Fritz Thyssen swing to Hitler.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Overall, B is stronger because crisis and anti-Communist panic created the desperate audience that Goebbels’s propaganda then captured.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 14–15</span>
         <span class="spec-pill">Part 2.3 &bull; Enquiry 07 &bull; Textbook pp. 16–17</span>
@@ -318,38 +828,110 @@
         <strong>Enquiry Question (Page 14):</strong> Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 14 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1930–July 1932</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazi seats leapt from 12 in <strong>1928</strong> to 107 in <strong>September 1930</strong> → Hitler won thirteen million presidential votes</li><li>In <strong>July 1932</strong>, the Nazis won <strong>230 seats</strong> and 37.3 per cent → became the largest Reichstag party</li><li>President Hindenburg scorned Hitler as an uncouth Bohemian corporal → kept his favourite <strong>Franz von Papen</strong> in office</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">July–November 1932</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did political deadlock grip the Reichstag despite November 1932 losses?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Deputies crushed Papen 512 to 42 in <strong>September 1932</strong> → Hindenburg called fresh November elections to break deadlock</li><li>Voters tired of SA violence gave Nazis two million fewer votes in November → seats fell from 230 to 196</li><li>Nazis ran short of cash as Goebbels wrote grimly → yet Nazis and Communists still paralysed parliament</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">December 1932–January 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Kurt von Schleicher’s government collapse in January 1933?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>General <strong>Kurt von Schleicher</strong> warned Papen&#39;s rule risked civil war → Hindenburg made Schleicher Chancellor in <strong>December 1932</strong></li><li>Schleicher offered unions jobs and Gregor Strasser Vice-Chancellor → furious Hitler forced Strasser out of the party</li><li>Prussian landowners panicked over Schleicher&#39;s eastern estate plans → denied emergency powers, he resigned on <strong>28 January 1933</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4–29 January 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Papen met Hitler at banker Kurt von Schröder&#39;s house on <strong>4 January 1933</strong> → bankers cleared Nazi campaign debts</li><li>Papen, Oskar von Hindenburg, and Alfred Hugenberg wore down the President → proposed Hitler as Chancellor with Papen watching</li><li>Papen boasted they had hired Hitler and would push him into a corner → only three ministers were Nazis</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">30 January 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the terms of Hitler’s January 1933 appointment fail to contain him?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hindenburg swore Hitler in as Chancellor on <strong>30 January 1933</strong> → SA and SS marched past with blazing torches</li><li>Nazis held only three seats → yet Wilhelm Frick ran Interior and Hermann Göring controlled Prussia&#39;s police</li><li>Holding police power across two-thirds of Germany → Hitler called March elections within hours to crush democracy</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two ways in which Franz von Papen helped Adolf Hitler become Chancellor in January 1933. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two ways in which Franz von Papen helped Adolf Hitler become Chancellor in January 1933. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> First, after being ousted by Schleicher, Papen met Hitler secretly at banker Kurt von Schröder’s house in Cologne on 4 January 1933, helping clear Nazi campaign debts and forging a right-wing coalition plan.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> Second, alongside Oskar von Hindenburg and Alfred Hugenberg, Papen convinced reluctant President Hindenburg conservatives would "box Hitler in" using nine non-Nazi ministers out of twelve.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> First, after being ousted by Schleicher, Papen met Hitler secretly at banker Kurt von Schröder’s house in Cologne on 4 January 1933, helping clear Nazi campaign debts and forging a right-wing coalition plan.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> Second, alongside Oskar von Hindenburg and Alfred Hugenberg, Papen convinced reluctant President Hindenburg conservatives would &quot;box Hitler in&quot; using nine non-Nazi ministers out of twelve.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Question 6 &bull; Which Reason Was More Important? (15 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Question 6 • Which Reason Was More Important? (15 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933? [12 marks]</div>
         </div>
-        <div class="stem-line">Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933? [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Printed AQA Bullets:</strong> &bull; the electoral breakthroughs of 1930 and 1932 &bull; backstairs intrigue by Hindenburg, Papen, and Schleicher</div>
         <div class="clue-box"><strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 2 (4–6m): Explains one bullet clearly. Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH bullets, explicit explanation of how they interacted, and a decisive sustained judgement on which was more important (0 SPaG).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The electoral breakthroughs of 1930 and 1932 were indispensable because they turned Adolf Hitler into a mass leader conservative elites could not govern around. Jumping from 12 seats in 1928 to 107 in September 1930, Hitler polled thirteen million votes against Hindenburg in 1932 before winning 230 seats (37.3 per cent) in July 1932. With Nazis and Communists holding over half the Reichstag, Papen suffered a 512–42 no-confidence defeat in September 1932, proving presidential rule lacked legitimacy.</p>
-<p style="margin: 0 0 8px 0;">Yet backstairs intrigue by Hindenburg, Papen, and Schleicher was the decisive trigger—especially because Hitler’s electoral wave was already ebbing. In November 1932, voters alarmed by SA violence dropped the Nazis by two million votes to 196 seats, leaving the party bankrupt and divided. Only personal feuds inside Hindenburg’s circle rescued Hitler: after General Schleicher replaced Papen on 2 December 1932, his failure to split the Nazis via Gregor Strasser or reassure landowners led vengeful Papen to strike the 4 January 1933 Cologne deal with Hitler and persuade Hindenburg that nine non-Nazi ministers out of twelve would “box Hitler in”.</p>
-<p style="margin: 0 0 8px 0;">These causes interacted directly: 1930–32 electoral breakthroughs created the Reichstag deadlock that made conservatives seek Hitler’s mass backing, but intrigue unlocked the Chancellery. Overall, backstairs intrigue was more immediately decisive on 30 January 1933, because a declining, debt-ridden party could not win a majority alone without elite miscalculation.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Reason 1</div>
+        <p>The electoral breakthroughs of 1930 and 1932 were indispensable because they turned Adolf Hitler into a mass leader conservative elites could not govern around. Jumping from 12 seats in 1928 to 107 in September 1930, Hitler polled thirteen million votes against Hindenburg in 1932 before winning 230 seats (37.3 per cent) in July 1932. With Nazis and Communists holding over half the Reichstag, Papen suffered a 512–42 no-confidence defeat in September 1932, proving presidential rule lacked legitimacy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Reason 2</div>
+        <p>Yet backstairs intrigue by Hindenburg, Papen, and Schleicher was the decisive trigger—especially because Hitler’s electoral wave was already ebbing. In November 1932, voters alarmed by SA violence dropped the Nazis by two million votes to 196 seats, leaving the party bankrupt and divided. Only personal feuds inside Hindenburg’s circle rescued Hitler: after General Schleicher replaced Papen on 2 December 1932, his failure to split the Nazis via Gregor Strasser or reassure landowners led vengeful Papen to strike the 4 January 1933 Cologne deal with Hitler and persuade Hindenburg that nine non-Nazi ministers out of twelve would “box Hitler in”.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>These causes interacted directly: 1930–32 electoral breakthroughs created the Reichstag deadlock that made conservatives seek Hitler’s mass backing, but intrigue unlocked the Chancellery. Overall, backstairs intrigue was more immediately decisive on 30 January 1933, because a declining, debt-ridden party could not win a majority alone without elite miscalculation.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 16–17</span>
         <span class="spec-pill">Part 2.4 &bull; Enquiry 08 &bull; Textbook pp. 18–19</span>
@@ -358,6 +940,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 16):</strong> How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">27–28 February 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the February 1933 Reichstag Fire help Hitler attack his opponents?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fire gutted the Reichstag on <strong>27 February 1933</strong> → police caught lone Dutch communist Marinus van der Lubbe</li><li>Claiming a communist revolt, Hitler got Hindenburg&#39;s <strong>Reichstag Fire Decree</strong> → suspended free speech, press, and privacy</li><li>Göring&#39;s police and <strong>50,000</strong> SA officers jailed four thousand Communists → Nazis still won just 43.9 per cent</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">23 March 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Hitler secure the passing of the Enabling Act in March 1933?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>23 March 1933</strong>, Hitler sought the <strong>Enabling Act</strong> → barred eighty-one Communist deputies while armed SA chanted threats</li><li>Hitler promised to protect church schools to win the Centre Party → only ninety-four SPD deputies voted against</li><li>Passing 444 to 94, the <strong>Enabling Act</strong> let Hitler make any law → ended German democracy legally</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April–July 1933</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gleichschaltung turn Germany into a one-party state by July 1933?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Gleichschaltung</strong> let Nazi governors take over state parliaments → purged Jewish and democratic officials and opened Dachau camp</li><li>On <strong>2 May 1933</strong>, SA squads seized union offices and banned strikes → forced workers into the DAF</li><li>The SPD was banned in June and rivals dissolved → a <strong>14 July 1933</strong> law made NSDAP the sole party</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">30 June 1934</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Hitler order the Night of the Long Knives in June 1934?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1934</strong>, Ernst Röhm&#39;s three-million SA demanded a second revolution → wanted to absorb the regular German Army</li><li>Generals and Hindenburg threatened martial law unless Hitler tamed the SA → Himmler and Göring urged action</li><li>On <strong>30 June 1934</strong>, SS squads shot Röhm and eighty-five rivals → tamed the SA and raised the SS</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">2 August 1934</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>President Hindenburg died on <strong>2 August 1934</strong> → removed the last constitutional leader who could sack Hitler</li><li>Within hours, Hitler merged President and Chancellor → became supreme <strong>Führer</strong> and Reich Chancellor with unchecked power</li><li>Every soldier swore an unconditional <strong>Army Oath</strong> to Adolf Hitler → ninety per cent backed the merger in August</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 17):</strong><br>
           &bull; <strong>Interpretation A (Modern Political Historian (2017)):</strong> <em>Adapted from a university history textbook on the collapse of the Weimar Republic (2017).</em><br>
@@ -365,35 +995,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 2 &bull; Why Do Interpretations Differ? (Provenance &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 2 • Why Do Interpretations Differ? (Provenance • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about how Hitler established his dictatorship in 1933–1934? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about how Hitler established his dictatorship in 1933–1934? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q2 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple provenance comment. <strong>Level 2 (3–4m): Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Although both authors are modern historians, they emphasise different causes because of their distinct research specialisms and chosen evidence. Writing a political textbook on Weimar’s constitutional collapse, Author A focuses on statutory mechanisms like Article 48 and the Enabling Act that pacified civil servants. Conversely, researching terror and the military, Author B concentrates on SA violence, Dachau, and the 1934 purge securing the Army Oath.</p>
+          <p class="wagoll-single-p">Although both authors are modern historians, they emphasise different causes because of their distinct research specialisms and chosen evidence. Writing a political textbook on Weimar’s constitutional collapse, Author A focuses on statutory mechanisms like Article 48 and the Enabling Act that pacified civil servants. Conversely, researching terror and the military, Author B concentrates on SA violence, Dachau, and the 1934 purge securing the Army Oath.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about how Hitler established his dictatorship in 1933–1934? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about how Hitler established his dictatorship in 1933–1934? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A rightly shows how a legal facade kept conservative officials compliant. Hindenburg signed the 28 February 1933 Reichstag Fire Decree under Article 48, the Enabling Act passed 444–94 on 23 March after promises to the Catholic Centre Party, and <em>Gleichschaltung</em> statutes banned trade unions on 2 May and rival parties by 14 July 1933.</p>
-<p style="margin: 0 0 8px 0;">Yet Interpretation B is far more convincing because force underpinned every decree. Göring’s 50,000 SA auxiliary police jailed over 4,000 Communists and Himmler opened Dachau, while armed SA men chanted threats inside the Kroll Opera House after 81 KPD deputies were barred. Only Otto Wels’s 94 SPD deputies resisted. Worse, on 30 June 1934 Hitler abandoned law altogether, murdering Röhm and at least 85 people in the Night of the Long Knives to win the August Army Oath.</p>
-<p style="margin: 0 0 8px 0;">Together, legality disguised power while raw terror enforced it, making Interpretation B more convincing.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A rightly shows how a legal facade kept conservative officials compliant. Hindenburg signed the 28 February 1933 Reichstag Fire Decree under Article 48, the Enabling Act passed 444–94 on 23 March after promises to the Catholic Centre Party, and <em>Gleichschaltung</em> statutes banned trade unions on 2 May and rival parties by 14 July 1933.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Yet Interpretation B is far more convincing because force underpinned every decree. Göring’s 50,000 SA auxiliary police jailed over 4,000 Communists and Himmler opened Dachau, while armed SA men chanted threats inside the Kroll Opera House after 81 KPD deputies were barred. Only Otto Wels’s 94 SPD deputies resisted. Worse, on 30 June 1934 Hitler abandoned law altogether, murdering Röhm and at least 85 people in the Night of the Long Knives to win the August Army Oath.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Together, legality disguised power while raw terror enforced it, making Interpretation B more convincing.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 18–19</span>
         <span class="spec-pill">Part 3.1 &bull; Enquiry 09 &bull; Textbook pp. 20–21</span>
@@ -403,37 +1049,105 @@
         <strong>Enquiry Question (Page 18):</strong> Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 18 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1936</div></td>
+        <td style="width: 32%; font-weight: 700;">How did public works, the RAD, and Schacht’s New Plan cut unemployment?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1933</strong> Reinhardt Programme built schools and autobahns → from <strong>1935</strong>, young men served six months in the RAD</li><li>Schacht&#39;s <strong>1934</strong> <strong>New Plan</strong> cut imports and struck Balkan barter deals → funded early arms with Mefo bills</li><li>Official joblessness fell under one million by <strong>1937</strong> → Nazis hid numbers by firing women and Jewish citizens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1935–1939</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Göring’s Four-Year Plan (1936) focus on rearmament and &quot;autarky&quot;?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hitler restored conscription in <strong>1935</strong> → armed forces grew to 1.<strong>4 million</strong> and arms spending reached 26 billion marks</li><li>When Schacht warned of bankruptcy, Göring ran the <strong>1936</strong> <strong>Four-Year Plan</strong> → ordered industry ready for war</li><li>Göring chased economic self-sufficiency through synthetic rubber and coal oil → yet Germany still imported one-third in <strong>1939</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1939</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Robert Ley&#39;s DAF replaced banned unions → outlawed strikes, froze wages, and required workbooks to change jobs</li><li>Longer forty-nine-hour weeks came with <strong>Strength Through Joy</strong> rewards → offered cheap concerts, cruises, and Volkswagen savings</li><li><strong>Beauty of Labour</strong> improved factory canteens and washrooms → yet workers often built upgrades unpaid after shifts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1943</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Second World War bring rationing and total war to Germany?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Invading Poland in <strong>September 1939</strong> brought instant food and soap rationing → hot water lasted two days weekly</li><li>After defeat at Stalingrad in <strong>February 1943</strong>, Goebbels declared <strong>total war</strong> → non-essential shops and theatres closed</li><li>Albert Speer extended shifts to sixty hours → three million women joined seven million enslaved foreign workers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1943–May 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Allied bombing and refugee crises shatter life in Germany by 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1942</strong>, Allied bombers hit cities → firestorms killed forty thousand in Hamburg and twenty-five thousand in Dresden</li><li>Air raids killed half a million civilians and ruined 3.<strong>6 million</strong> homes → forced families into damp cellars</li><li>Millions of eastern refugees fled Soviet troops → Volkssturm boys fought until Hitler&#39;s suicide and <strong>May 1945</strong> surrender</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> First, the Nazis funded huge public works schemes—including 7,000 kilometres of autobahns—and made six months in the Reich Labour Service (RAD) compulsory for young men aged 18–25 from 1935.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> Second, mass rearmament and the 1935 return of military conscription expanded the armed forces to 1.4 million men while filling armaments factories, alongside hiding unemployment by removing women and Jews from jobless counts.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> First, the Nazis funded huge public works schemes—including 7,000 kilometres of autobahns—and made six months in the Reich Labour Service (RAD) compulsory for young men aged 18–25 from 1935.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> Second, mass rearmament and the 1935 return of military conscription expanded the armed forces to 1.4 million men while filling armaments factories, alongside hiding unemployment by removing women and Jews from jobless counts.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 5 &bull; In What Ways Were Lives Affected? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 5 • In What Ways Were Lives Affected? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">In what ways were the lives of German civilians affected by the Second World War between 1939 and 1945? [8 marks]</div>
         </div>
-        <div class="stem-line">In what ways were the lives of German civilians affected by the Second World War between 1939 and 1945? [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q5 Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple explanation of one change. Level 3 (5–6m): Developed explanation of multiple changes. <strong>Level 4 (7–8m): Complex explanation of how different groups or periods were affected across time with precise knowledge.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The Second World War transformed German civilian life across two distinct phases, moving from managed early rationing to total collapse by 1945. From September 1939, families relied on coupon booklets for meat, butter, soap, and clothes, with hot water restricted to two days weekly. Yet early victories over France shipped plundered luxuries home, keeping civilian morale steady until invading the Soviet Union in 1941 stalled.</p>
-<p style="margin: 0 0 8px 0;">From 1943 onward, total war reshaped every group drastically. Following Stalingrad (February 1943), Goebbels shut non-essential shops and theatres while Albert Speer pushed factory shifts to sixty hours, drafting three million German women alongside over seven million enslaved foreign workers. Meanwhile, Allied bombing firestorms—killing 40,000 in Hamburg (July 1943) and 25,000 in Dresden (February 1945)—killed half a million civilians and ruined 3.6 million homes, forcing eastern refugees westward and old men and boys into the hopeless <em>Volkssturm</em>.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>The Second World War transformed German civilian life across two distinct phases, moving from managed early rationing to total collapse by 1945. From September 1939, families relied on coupon booklets for meat, butter, soap, and clothes, with hot water restricted to two days weekly. Yet early victories over France shipped plundered luxuries home, keeping civilian morale steady until invading the Soviet Union in 1941 stalled.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>From 1943 onward, total war reshaped every group drastically. Following Stalingrad (February 1943), Goebbels shut non-essential shops and theatres while Albert Speer pushed factory shifts to sixty hours, drafting three million German women alongside over seven million enslaved foreign workers. Meanwhile, Allied bombing firestorms—killing 40,000 in Hamburg (July 1943) and 25,000 in Dresden (February 1945)—killed half a million civilians and ruined 3.6 million homes, forcing eastern refugees westward and old men and boys into the hopeless <em>Volkssturm</em>.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 20–21</span>
         <span class="spec-pill">Part 3.2 &bull; Enquiry 10 &bull; Textbook pp. 22–23</span>
@@ -442,6 +1156,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 20):</strong> How successfully did the Nazis reshape family life, young minds, and Christian churches?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1939</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Nazis try to reshape women and family life from 1933?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazis dismissed female doctors and judges from <strong>1933</strong> → preached women&#39;s duty was children, kitchen, and church</li><li><strong>Marriage loans</strong> of <strong>1,000</strong> marks cancelled a quarter per baby → Mother&#39;s Crosses rewarded four, six, or eight children</li><li>From <strong>1935</strong>, Himmler&#39;s Lebensborn homes housed unmarried Aryan mothers → raised racially pure infants for the state</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1937–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Nazi policies toward women undergo a major wartime reversal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Births rose to 1.<strong>41 million</strong> by <strong>1939</strong> → yet rearmament forced Nazis to drop the work ban in <strong>1937</strong></li><li>Female employment climbed from 11.<strong>6 million</strong> to 14.<strong>6 million</strong> by <strong>1939</strong> → men left jobs for the army</li><li>From <strong>January 1943</strong>, women aged seventeen to forty-five registered for war work → ran trams, farms, and munitions</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Nazis control teachers and rewrite the school curriculum?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bernhard Rust purged Jewish and disloyal teachers → by <strong>1937</strong>, 97 per cent joined the Nazi Teachers&#39; League</li><li>Lessons opened with Heil Hitler → history blamed Jews for <strong>1918</strong> while geography taught eastern Lebensraum</li><li>Maths calculated bombing or disability costs → biology taught Aryan Race Studies while PE reached fifteen per cent</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Hitler Youth and League of German Maidens prepare boys and girls?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazis banned Scout and church clubs → Baldur von Schirach&#39;s compulsory youth groups reached eight million by <strong>1939</strong></li><li><strong>Hitler Youth</strong> boys aged fourteen to eighteen swapped campfires → drilled in marching, digging, and rifle practice</li><li>Girls in the BDM enjoyed summer camps → also drilled in sewing, cooking, nursing, and racial hygiene</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Nazis try to control Catholic and Protestant churches?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hitler signed the <strong>July 1933</strong> <strong>Concordat</strong> protecting Catholic schools → then broke it, sparking Pope Pius XI&#39;s <strong>1937</strong> protest</li><li>German Christians formed Bishop Ludwig Müller&#39;s Reich Church → put swastikas on altars and banned the Old Testament</li><li>Pastor Martin Niemöller founded the <strong>Confessional Church</strong> in <strong>1934</strong> → won six thousand pastors despite camp arrest</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 21):</strong><br>
           &bull; <strong>Interpretation A (Former Hitler Youth Member (1970s Interview)):</strong> <em>Adapted from a 1970s oral-history interview with a German man who joined the Hitler Youth aged twelve in 1935.</em><br>
@@ -449,35 +1211,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Question 1 &bull; How Do Interpretations Differ? (Content Only &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Question 1 • How Do Interpretations Differ? (Content Only • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">How does Interpretation B differ from Interpretation A about German young people’s attitudes to the Hitler Youth? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         </div>
-        <div class="stem-line">How does Interpretation B differ from Interpretation A about German young people’s attitudes to the Hitler Youth? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q1 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple analysis of difference based on content. <strong>Level 2 (3–4m): Developed analysis of how Interpretation B differs from Interpretation A using explicit content detail from BOTH (zero provenance credited here).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A portrays German youth as eager loyalists who found the Hitler Youth "thrilling" for its uniforms, mountain camps, bonfires, and heroic belief in the Führer. Conversely, Interpretation B argues indoctrination was "far less complete", claiming 1936–39 compulsion and military drill caused slipping attendance, widespread boredom, and teenage defiance in groups like the Edelweiss Pirates and Swing Youth.</p>
+          <p class="wagoll-single-p">Interpretation A portrays German youth as eager loyalists who found the Hitler Youth &quot;thrilling&quot; for its uniforms, mountain camps, bonfires, and heroic belief in the Führer. Conversely, Interpretation B argues indoctrination was &quot;far less complete&quot;, claiming 1936–39 compulsion and military drill caused slipping attendance, widespread boredom, and teenage defiance in groups like the Edelweiss Pirates and Swing Youth.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about German young people’s attitudes to the Hitler Youth? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about German young people’s attitudes to the Hitler Youth? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A accurately captures early youth enthusiasm. Education Minister Bernhard Rust purged unreliable staff until 97 per cent joined the Nazi Teachers’ League by 1937, rewriting history and Race Studies. Outside school, Baldur von Schirach’s Hitler Youth and BDM offered hikes, campfires, and gymnastics that gave teenagers—especially girls—exciting freedom from strict parents.</p>
-<p style="margin: 0 0 8px 0;">Yet Interpretation B is more convincing overall because it tracks shifting attitudes over time. After banning Scout and church clubs, the Nazis still needed compulsory laws in 1936 and 1939 to pack eight million youths into membership. Once gruelling marching, trench digging, and rifle practice replaced fun campfires, bored youths drifted away, while Cologne’s Edelweiss Pirates fought patrols and Hamburg’s Swing Youth played banned jazz.</p>
-<p style="margin: 0 0 8px 0;">Thus A explains initial 1930s appeal while B captures wider compulsion and growing wartime resentment, making B more convincing.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A accurately captures early youth enthusiasm. Education Minister Bernhard Rust purged unreliable staff until 97 per cent joined the Nazi Teachers’ League by 1937, rewriting history and Race Studies. Outside school, Baldur von Schirach’s Hitler Youth and BDM offered hikes, campfires, and gymnastics that gave teenagers—especially girls—exciting freedom from strict parents.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Yet Interpretation B is more convincing overall because it tracks shifting attitudes over time. After banning Scout and church clubs, the Nazis still needed compulsory laws in 1936 and 1939 to pack eight million youths into membership. Once gruelling marching, trench digging, and rifle practice replaced fun campfires, bored youths drifted away, while Cologne’s Edelweiss Pirates fought patrols and Hamburg’s Swing Youth played banned jazz.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Thus A explains initial 1930s appeal while B captures wider compulsion and growing wartime resentment, making B more convincing.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 22–23</span>
         <span class="spec-pill">Part 3.3 &bull; Enquiry 11 &bull; Textbook pp. 24–25</span>
@@ -487,38 +1265,110 @@
         <strong>Enquiry Question (Page 22):</strong> How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 22 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazis claimed Germans were a superior <strong>Aryan</strong> master race → targeted disabled citizens first through <strong>1933</strong> forced sterilisations</li><li>From <strong>1939</strong>, the secret T4 programme murdered <strong>70,000</strong> disabled adults and <strong>5,000</strong> children → Bishop von Galen forced pauses</li><li>Around <strong>30,000</strong> German Roma lost citizenship and faced Auschwitz → <strong>50,000</strong> gay men were arrested under Paragraph 175</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1935</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>1 April 1933</strong>, SA pickets staged shop boycotts → new laws barred Jews from civil service, law, and parks</li><li>The <strong>September 1935</strong> <strong>Nuremberg Laws</strong> stripped German Jews of citizenship and voting → turned them into second-class subjects</li><li>A second law banned Jewish-non-Jewish marriage → Nazi charts defined Jewishness strictly by grandparents&#39; blood</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">9–10 November 1938</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Kristallnacht in November 1938 a devastating turning point?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Using a Paris shooting as pretext, Goebbels launched <strong>Kristallnacht</strong> on 9–<strong>10 November 1938</strong> → mobs murdered nearly one hundred Jews</li><li>Attackers burned 250 synagogues and smashed <strong>7,500</strong> shops → police sent <strong>30,000</strong> Jewish men into camps</li><li>Göring fined Jews one billion Reichsmarks and shut schools → <strong>10,000</strong> children escaped to Britain via Kindertransport</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">How did war escalate Nazi persecution in 1939–1941?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Conquering Poland in <strong>1939</strong> trapped three million Polish Jews in walled <strong>ghettos</strong> → under three hundred calories caused starvation</li><li>Invading the Soviet Union in <strong>June 1941</strong> began open mass murder → four mobile SS <strong>Einsatzgruppen</strong> followed German armies</li><li>At ravines like Babi Yar near Kyiv → SS squads and helpers shot over one million victims</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">January 1942–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What was coordinated at the January 1942 Wannsee Conference?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>20 January 1942</strong>, Reinhard Heydrich gathered fifteen officials at Wannsee → coordinated railways and ministries for mass murder</li><li>Seeking the Final Solution for eleven million Jews → the SS built six extermination camps across occupied Poland</li><li>Families arrived in cattle trucks for ramp selections and gas chambers → six million Jews were murdered by <strong>1945</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 4 &bull; Describe Two Problems / Features (5 mins &bull; 2 &times; 2m)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 4 • Describe Two Problems / Features (5 mins • 2 × 2m)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]</div>
         </div>
-        <div class="stem-line">Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q4 Tariff (4 Marks — AO1):</strong> Mark each point out of 2 (1m valid problem/feature + 1m accurate supporting factual detail). <strong>4/4 requires two distinct, well-evidenced points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><strong>Point 1:</strong> First, under Nazi eugenics, a July 1933 law forcibly sterilised over 350,000 disabled people, and from 1939 the secret T4 programme murdered over 70,000 adults and 5,000 children by injection and gas.</p>
-<p style="margin: 0 0 8px 0;"><strong>Point 2:</strong> Second, 30,000 German Roma and Sinti lost citizenship before hundreds of thousands across Europe were murdered at Auschwitz-Birkenau, while 50,000 gay men were arrested under Paragraph 175.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>Point 1:</strong> First, under Nazi eugenics, a July 1933 law forcibly sterilised over 350,000 disabled people, and from 1939 the secret T4 programme murdered over 70,000 adults and 5,000 children by injection and gas.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>Point 2:</strong> Second, 30,000 German Roma and Sinti lost citizenship before hundreds of thousands across Europe were murdered at Auschwitz-Birkenau, while 50,000 gay men were arrested under Paragraph 175.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 6 &bull; Which Reason Was More Important? (15 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 6 • Which Reason Was More Important? (15 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Which of the following was the more important turning point in Nazi persecution of Jews between 1933 and 1945? [12 marks]</div>
         </div>
-        <div class="stem-line">Which of the following was the more important turning point in Nazi persecution of Jews between 1933 and 1945? [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Printed AQA Bullets:</strong> &bull; Kristallnacht (November 1938) &bull; the outbreak and expansion of the Second World War (1939–1942)</div>
         <div class="clue-box"><strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 2 (4–6m): Explains one bullet clearly. Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH bullets, explicit explanation of how they interacted, and a decisive sustained judgement on which was more important (0 SPaG).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><em>Kristallnacht</em> (9–10 November 1938) was a stark peacetime turning point that ended any illusion of safety under Nazi law. Earlier boycotts (1933) and the Nuremberg Laws (1935) had stripped citizenship and jobs through paperwork. Using a Paris shooting as pretext, Goebbels unleashed SA and SS mobs while police stood aside, murdering nearly 100 Jews, burning over 250 synagogues, smashing 7,500 shops, and herding 30,000 men into Buchenwald, Dachau, and Sachsenhausen. Combined with Göring’s one-billion-mark fine and school expulsions, terror sped up forced emigration—including 10,000 children sent on the <em>Kindertransport</em>.</p>
-<p style="margin: 0 0 8px 0;">However, the outbreak and expansion of the Second World War (1939–42) proved far more decisive because it shifted Nazi policy from forced emigration to total annihilation. Invading Poland in 1939 closed borders and trapped three million Polish Jews inside walled ghettos like Warsaw and Łódź on under 300 calories daily. Invading the Soviet Union in June 1941 unleashed four <em>Einsatzgruppen</em> death squads that shot over one million people at sites like Babi Yar, before Heydrich’s January 1942 Wannsee Conference coordinated European railways for the “Final Solution” across six extermination camps including Auschwitz-Birkenau and Treblinka.</p>
-<p style="margin: 0 0 8px 0;">These events formed linked steps in radicalisation: <em>Kristallnacht</em> normalised mass camp arrests and showed public passivity, emboldening SS leaders once war began. Overall, wartime expansion (1939–42) was the far more important turning point, placing millions of European Jews in SS hands under wartime secrecy and enabling the murder of six million Jews.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Reason 1</div>
+        <p><em>Kristallnacht</em> (9–10 November 1938) was a stark peacetime turning point that ended any illusion of safety under Nazi law. Earlier boycotts (1933) and the Nuremberg Laws (1935) had stripped citizenship and jobs through paperwork. Using a Paris shooting as pretext, Goebbels unleashed SA and SS mobs while police stood aside, murdering nearly 100 Jews, burning over 250 synagogues, smashing 7,500 shops, and herding 30,000 men into Buchenwald, Dachau, and Sachsenhausen. Combined with Göring’s one-billion-mark fine and school expulsions, terror sped up forced emigration—including 10,000 children sent on the <em>Kindertransport</em>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Reason 2</div>
+        <p>However, the outbreak and expansion of the Second World War (1939–42) proved far more decisive because it shifted Nazi policy from forced emigration to total annihilation. Invading Poland in 1939 closed borders and trapped three million Polish Jews inside walled ghettos like Warsaw and Łódź on under 300 calories daily. Invading the Soviet Union in June 1941 unleashed four <em>Einsatzgruppen</em> death squads that shot over one million people at sites like Babi Yar, before Heydrich’s January 1942 Wannsee Conference coordinated European railways for the “Final Solution” across six extermination camps including Auschwitz-Birkenau and Treblinka.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>These events formed linked steps in radicalisation: <em>Kristallnacht</em> normalised mass camp arrests and showed public passivity, emboldening SS leaders once war began. Overall, wartime expansion (1939–42) was the far more important turning point, placing millions of European Jews in SS hands under wartime secrecy and enabling the murder of six million Jews.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 24–25</span>
         <span class="spec-pill">Part 3.4 &bull; Enquiry 12 &bull; Textbook pp. 26–27</span>
@@ -527,6 +1377,54 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 24):</strong> How did the Nazis keep control of Germany—and why was organised opposition so difficult?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heinrich Himmler&#39;s SS grew to <strong>240,000</strong> men → ran Heydrich&#39;s SD intelligence and camps jailing <strong>225,000</strong> political prisoners</li><li>Fewer than <strong>30,000</strong> <strong>Gestapo</strong> officers relied on block wardens and unpaid informers → jailed suspects without warrants</li><li>Nazi judges like Roland Freisler scrapped juries → People&#39;s Court handed down thousands of political death sentences</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Goebbels use rallies, radio, press, and cinema to control public opinion?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Goebbels shut <strong>1,600</strong> papers by <strong>1935</strong> → cheap <strong>Volksempfänger</strong> radios reached 70 per cent of homes without BBC access</li><li>Goebbels and Albert Speer staged huge Nuremberg rallies → bright searchlights created a dramatic Cathedral of Light</li><li>Goebbels mixed light comedies with newsreels and epics → audiences absorbed hateful propaganda almost effortlessly</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1933–1939</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nazis hid anti-Jewish signs for the <strong>1936</strong> Berlin Olympics → topped the medal table despite Jesse Owens&#39;s four golds</li><li>In <strong>May 1933</strong>, students burned <strong>25,000</strong> Jewish and anti-war books → Goebbels&#39;s Reich Chamber controlled all arts</li><li>Jazz and Bauhaus closed while modern art was mocked in <strong>1937</strong> → Einstein and Marlene Dietrich fled into exile</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1936–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Working-class <strong>Edelweiss Pirates</strong> sang mocking songs and fought Hitler Youth → twelve Cologne leaders were hanged in <strong>1944</strong></li><li>Wealthier Swing Youth in Hamburg defied rules → danced to banned American jazz, wore English clothes, and grew long hair</li><li>Lutheran Dietrich Bonhoeffer smuggled Jews to Switzerland and joined coup plotters → executed at Flossenbürg in <strong>April 1945</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1942–1944</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sophie and Hans Scholl&#39;s White Rose printed six leaflets exposing Jewish mass murder → guillotined in Munich in <strong>1943</strong></li><li>Appalled by eastern atrocities, Colonel Stauffenberg planted a briefcase bomb → tried to kill Hitler on <strong>20 July 1944</strong></li><li>An oak table leg shielded Hitler from the blast → <strong>5,000</strong> suspects were executed and Allied armies ended Nazi rule</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Interpretations (Page 25):</strong><br>
           &bull; <strong>Interpretation A (Modern Historian of Nazi Propaganda (2017)):</strong> <em>Adapted from a scholarly study of media and public opinion in Nazi Germany published in 2017.</em><br>
@@ -534,35 +1432,51 @@
         </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Question 2 &bull; Why Do Interpretations Differ? (Provenance &bull; 5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Question 2 • Why Do Interpretations Differ? (Provenance • 5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about how the Nazis kept control of Germany? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about how the Nazis kept control of Germany? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q2 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple provenance comment. <strong>Level 2 (3–4m): Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Although both authors are modern historians, their views differ because of their distinct research specialisms and chronological focus. Studying Nazi media and public opinion, Author A examines peacetime successes of 1933–39—radios, rallies, and the Olympics—where Goebbels built genuine consent. Researching the police state, Author B focuses on Gestapo files, camps, and lethal 1943–45 crackdowns when terror held Germany together.</p>
+          <p class="wagoll-single-p">Although both authors are modern historians, their views differ because of their distinct research specialisms and chronological focus. Studying Nazi media and public opinion, Author A examines peacetime successes of 1933–39—radios, rallies, and the Olympics—where Goebbels built genuine consent. Researching the police state, Author B focuses on Gestapo files, camps, and lethal 1943–45 crackdowns when terror held Germany together.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Question 3 &bull; Which Interpretation Is More Convincing? (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Question 3 • Which Interpretation Is More Convincing? (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Which interpretation gives the more convincing opinion about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         </div>
-        <div class="stem-line">Which interpretation gives the more convincing opinion about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]</div>
         
         <div class="clue-box"><strong>AQA Paper 1A Q3 Tariff (8 Marks — AO4):</strong> Level 1 (1–2m): Simple assertion. Level 2 (3–4m): Explains one interpretation with contextual knowledge. Level 3 (5–6m): Tests BOTH interpretations against contextual knowledge. <strong>Level 4 (7–8m): Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A convincingly explains peacetime consent between 1933 and 1939. Goebbels shut over 1,600 opposition papers, spread short-range <em>Volksempfänger</em> radios to 70 per cent of homes, and dazzled citizens with Albert Speer’s Nuremberg rallies and 33 German golds at the 1936 Berlin Olympics, while falling joblessness boosted the "Hitler Myth".</p>
-<p style="margin: 0 0 8px 0;">Yet Interpretation B is more convincing across the full 1933–45 period because persuasion rested on fear. Before 1939, Himmler’s 240,000-man SS and camps like Dachau jailed over 225,000 political prisoners, while under 30,000 Gestapo officers relied on block wardens and neighbour informers. Once wartime defeats shattered propaganda, Roland Freisler’s People’s Court and terror crushed Sophie and Hans Scholl (1943), twelve Cologne Edelweiss Pirates (1944), Dietrich Bonhoeffer (1945), and nearly 5,000 suspects after Stauffenberg’s July 1944 Bomb Plot.</p>
-<p style="margin: 0 0 8px 0;">Because terror silenced dissent from 1933 and outlasted propaganda in wartime, Interpretation B is more convincing overall.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Interpretation A convincingly explains peacetime consent between 1933 and 1939. Goebbels shut over 1,600 opposition papers, spread short-range <em>Volksempfänger</em> radios to 70 per cent of homes, and dazzled citizens with Albert Speer’s Nuremberg rallies and 33 German golds at the 1936 Berlin Olympics, while falling joblessness boosted the &quot;Hitler Myth&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Yet Interpretation B is more convincing across the full 1933–45 period because persuasion rested on fear. Before 1939, Himmler’s 240,000-man SS and camps like Dachau jailed over 225,000 political prisoners, while under 30,000 Gestapo officers relied on block wardens and neighbour informers. Once wartime defeats shattered propaganda, Roland Freisler’s People’s Court and terror crushed Sophie and Hans Scholl (1943), twelve Cologne Edelweiss Pirates (1944), Dietrich Bonhoeffer (1945), and nearly 5,000 suspects after Stauffenberg’s July 1944 Bomb Plot.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Because terror silenced dissent from 1933 and outlasted propaganda in wartime, Interpretation B is more convincing overall.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #1e3a5f;">
+    <div class="q-card break-page" style="border-color: #1e3a5f;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1e3a5f;">Printed Pages 26–27 &bull; Open Center-Spine Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across 1890–1945</span>
@@ -647,7 +1561,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Pages 28–29 &bull; Master Consolidation Workout</span>
         <span class="spec-pill">30 Marks Total (p. 28: 14m &bull; p. 29: 16m)</span>
@@ -742,21 +1656,45 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 29 &bull; Q4 Drill 1 [4 Marks]</span><span class="tariff-chip">2 &times; 2m</span></div>
         <div class="stem-line">Describe two problems faced by Kaiser Wilhelm II in governing Germany between 1890 and 1914. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">One problem was the rapid growth of socialism and the Social Democratic Party (SPD). As Ruhr industrialisation expanded the urban working class, trade union membership surged and the SPD won 110 seats in the 1912 Reichstag election—blocking imperial tax increases and demanding welfare reforms.</p>
-<p style="margin: 0 0 8px 0;">A second problem was mounting debt and diplomatic isolation caused by Weltpolitik and Admiral Tirpitz’s five Navy Laws (1898–1912). Racing Britain’s HMS Dreadnought drove imperial debt to five billion marks by 1913 while pushing Britain into the Triple Entente alongside France and Russia.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Model Answer (4 / 4 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One problem was the rapid growth of socialism and the Social Democratic Party (SPD). As Ruhr industrialisation expanded the urban working class, trade union membership surged and the SPD won 110 seats in the 1912 Reichstag election—blocking imperial tax increases and demanding welfare reforms.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second problem was mounting debt and diplomatic isolation caused by Weltpolitik and Admiral Tirpitz’s five Navy Laws (1898–1912). Racing Britain’s HMS Dreadnought drove imperial debt to five billion marks by 1913 while pushing Britain into the Triple Entente alongside France and Russia.</p>
+      </div></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q4 Drill 2 [4 Marks]</span><span class="tariff-chip">2 &times; 2m</span></div>
         <div class="stem-line">Describe two ways in which Nazi racial persecution escalated during the Second World War (1939–45). [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">One escalation was the forced concentration of three million Polish Jews into overcrowded, walled ghettos such as Warsaw and Łódź after the 1939 invasion, where starvation and typhus killed hundreds of thousands before mass deportations began.</p>
-<p style="margin: 0 0 8px 0;">A second escalation was systematic mass murder following the 1941 invasion of the USSR and January 1942 Wannsee Conference. SS Einsatzgruppen shot over one million victims in eastern Europe, before Heydrich coordinated railways and ministries to deport European Jews to extermination camps including Auschwitz-Birkenau, murdering six million Jews.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Model Answer (4 / 4 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One escalation was the forced concentration of three million Polish Jews into overcrowded, walled ghettos such as Warsaw and Łódź after the 1939 invasion, where starvation and typhus killed hundreds of thousands before mass deportations began.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second escalation was systematic mass murder following the 1941 invasion of the USSR and January 1942 Wannsee Conference. SS Einsatzgruppen shot over one million victims in eastern Europe, before Heydrich coordinated railways and ministries to deport European Jews to extermination camps including Auschwitz-Birkenau, murdering six million Jews.</p>
+      </div></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q5 In What Ways Drill [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">In what ways were the lives of German workers affected by Nazi economic policies between 1933 and 1939? Explain your answer. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">German workers experienced a sharp reduction in unemployment alongside strict loss of workplace freedoms between 1933 and 1939. Public works schemes such as building autobahns, compulsory six-month service in the National Labour Service (RAD), Schacht’s New Plan, and Göring’s 1936 Four-Year Plan rearmament drove recorded joblessness down from six million in 1933 to under one million by 1938, winning genuine pre-war relief among families haunted by Great Depression poverty.</p>
-<p style="margin: 0 0 8px 0;">However, this recovery came at heavy personal and political cost. After banning independent trade unions in May 1933, Robert Ley’s German Labour Front (DAF) outlawed strikes, froze wage rates, and lengthened average factory shifts to 49 hours a week. Although Strength Through Joy (KdF) rewarded loyal workers with cheap theatre tickets and Baltic cruises while Beauty of Labour improved factory canteens, “guns before butter” rearmament kept food prices high and squeezed everyday consumer goods—meaning workers gained job security while losing collective bargaining power.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>German workers experienced a sharp reduction in unemployment alongside strict loss of workplace freedoms between 1933 and 1939. Public works schemes such as building autobahns, compulsory six-month service in the National Labour Service (RAD), Schacht’s New Plan, and Göring’s 1936 Four-Year Plan rearmament drove recorded joblessness down from six million in 1933 to under one million by 1938, winning genuine pre-war relief among families haunted by Great Depression poverty.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, this recovery came at heavy personal and political cost. After banning independent trade unions in May 1933, Robert Ley’s German Labour Front (DAF) outlawed strikes, froze wage rates, and lengthened average factory shifts to 49 hours a week. Although Strength Through Joy (KdF) rewarded loyal workers with cheap theatre tickets and Baltic cruises while Beauty of Labour improved factory canteens, “guns before butter” rearmament kept food prices high and squeezed everyday consumer goods—meaning workers gained job security while losing collective bargaining power.</p>
+      </div></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks Total (Q1: 4m + Q2: 4m + Q6: 12m &bull; 0 SPaG) &bull; Record on Page 32</span>
@@ -767,27 +1705,64 @@
         <div class="sub-q-header"><span>Page 30 &bull; Q1: How Does Interpretation B Differ From A? [4 Marks]</span><span class="tariff-chip">Content Only</span></div>
         <div class="stem-line">How does Interpretation B differ from Interpretation A about why Hitler became Chancellor in January 1933? Explain your answer based on what it says in Interpretations A and B. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q1 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple analysis of difference based on content. <strong>Level 2 (3–4m): Developed analysis of how Interpretation B differs from Interpretation A using explicit content detail from BOTH (zero provenance credited here).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Interpretation A argues that Hitler’s appointment was unavoidable because mass unemployment during the Great Depression shattered faith in moderate parties, leaving conservative leaders with “no realistic choice” except to bring the largest party into power. In sharp contrast, Interpretation B argues that the Depression did not make Hitler’s Chancellorship automatic, noting that Nazi votes actually fell by two million in November 1932 while the party neared bankruptcy—and instead claims Hitler only reached office because Franz von Papen’s backstairs intrigue persuaded President Hindenburg to appoint him.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Interpretation A argues that Hitler’s appointment was unavoidable because mass unemployment during the Great Depression shattered faith in moderate parties, leaving conservative leaders with “no realistic choice” except to bring the largest party into power. In sharp contrast, Interpretation B argues that the Depression did not make Hitler’s Chancellorship automatic, noting that Nazi votes actually fell by two million in November 1932 while the party neared bankruptcy—and instead claims Hitler only reached office because Franz von Papen’s backstairs intrigue persuaded President Hindenburg to appoint him.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 30 &bull; Q2: Why Might Authors Have a Different Interpretation? [4 Marks]</span><span class="tariff-chip">Provenance Only</span></div>
         <div class="stem-line">Why might the authors of Interpretations A and B have a different interpretation about why Hitler became Chancellor in January 1933? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q2 Tariff (4 Marks — AO4):</strong> Level 1 (1–2m): Simple provenance comment. <strong>Level 2 (3–4m): Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Their interpretations differ because of their contrasting personal motives, dates, and sources. The author of Interpretation A was a former conservative politician writing in 1947—immediately after the devastation of Nazi defeat—and therefore had a strong self-justifying motive to portray Hitler’s appointment as an unstoppable consequence of the Depression rather than admitting conservative politicians’ own fatal miscalculation in January 1933. By contrast, the modern political historian writing in 2019 had no personal reputation to protect and drew on private letters and cabinet minutes from 1932–33, allowing an objective assessment of Papen’s Cologne plotting and the November 1932 Nazi electoral decline.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Their interpretations differ because of their contrasting personal motives, dates, and sources. The author of Interpretation A was a former conservative politician writing in 1947—immediately after the devastation of Nazi defeat—and therefore had a strong self-justifying motive to portray Hitler’s appointment as an unstoppable consequence of the Depression rather than admitting conservative politicians’ own fatal miscalculation in January 1933. By contrast, the modern political historian writing in 2019 had no personal reputation to protect and drew on private letters and cabinet minutes from 1932–33, allowing an objective assessment of Papen’s Cologne plotting and the November 1932 Nazi electoral decline.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 31 &bull; Q6: Two-Bullet Evaluative Essay [12 Marks &bull; 0 SPaG]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: &bull; the impact of the Great Depression (1929–32) &bull; backstairs intrigue and the weaknesses of Weimar politicians (1932–33)? [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1A Q6 Two-Bullet Tariff (12 Marks — AO1/AO2; 0 SPaG):</strong> Level 2 (4–6m): Explains one bullet clearly. Level 3 (7–9m): Developed explanation of BOTH printed bullets. <strong>Level 4 (10–12m): Complex analysis of BOTH bullets, explicit explanation of how they interacted, and a decisive sustained judgement on which was more important (0 SPaG).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div><p style="margin: 0 0 8px 0;">The Great Depression triggered by the October 1929 Wall Street Crash was essential because it transformed the Nazis from a fringe group of 12 seats in May 1928 into Germany’s largest party. As US banks recalled short-term Dawes loans, industrial output plunged over 40%, major banks collapsed in July 1931, and unemployment reached six million. Desperate Protestant middle-class savers, indebted northern farmers, and industrialists terrified of the surging 100-seat Communist KPD turned to Hitler’s “Work and Bread” slogans and Goebbels’s modern campaigns, lifting Nazi seats to 107 in 1930 and 230 (37.3%) in July 1932. Without economic catastrophe, Hitler would have remained politically irrelevant.</p>
-<p style="margin: 0 0 8px 0;">However, backstairs intrigue and the fatal weaknesses of conservative elites directly unlocked the Chancellorship at the exact moment Nazi electoral momentum was failing. Because proportional representation and Heinrich Brüning’s reliance on 66 Article 48 decrees had hollowed out the Reichstag, real power sat with ageing President Hindenburg and a narrow circle of conservative advisers. After Nazi support dropped by two million votes to 196 seats in November 1932—leaving the party broke and facing internal splits—ousted ex-Chancellor Franz von Papen secretly met Hitler in Cologne on 4 January 1933 to destroy rival General Kurt von Schleicher, promising Hindenburg that a cabinet with only three Nazis out of twelve would “box Hitler in”.</p>
-<p style="margin: 0 0 8px 0;">These two factors interacted tightly: the Depression created the mass Nazi movement that made Hitler impossible to ignore, yet economic slump alone never delivered a Reichstag majority. Overall, while the Great Depression was the vital underlying precondition, backstairs intrigue was the more decisive immediate reason why Hitler actually became Chancellor on 30 January 1933, because without Papen’s revenge plot and Hindenburg’s miscalculation, a declining and cash-strapped Nazi Party could not have taken office legally.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>The Great Depression triggered by the October 1929 Wall Street Crash was essential because it transformed the Nazis from a fringe group of 12 seats in May 1928 into Germany’s largest party. As US banks recalled short-term Dawes loans, industrial output plunged over 40%, major banks collapsed in July 1931, and unemployment reached six million. Desperate Protestant middle-class savers, indebted northern farmers, and industrialists terrified of the surging 100-seat Communist KPD turned to Hitler’s “Work and Bread” slogans and Goebbels’s modern campaigns, lifting Nazi seats to 107 in 1930 and 230 (37.3%) in July 1932. Without economic catastrophe, Hitler would have remained politically irrelevant.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>However, backstairs intrigue and the fatal weaknesses of conservative elites directly unlocked the Chancellorship at the exact moment Nazi electoral momentum was failing. Because proportional representation and Heinrich Brüning’s reliance on 66 Article 48 decrees had hollowed out the Reichstag, real power sat with ageing President Hindenburg and a narrow circle of conservative advisers. After Nazi support dropped by two million votes to 196 seats in November 1932—leaving the party broke and facing internal splits—ousted ex-Chancellor Franz von Papen secretly met Hitler in Cologne on 4 January 1933 to destroy rival General Kurt von Schleicher, promising Hindenburg that a cabinet with only three Nazis out of twelve would “box Hitler in”.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>These two factors interacted tightly: the Depression created the mass Nazi movement that made Hitler impossible to ignore, yet economic slump alone never delivered a Reichstag majority. Overall, while the Great Depression was the vital underlying precondition, backstairs intrigue was the more decisive immediate reason why Hitler actually became Chancellor on 30 January 1933, because without Papen’s revenge plot and Hindenburg’s miscalculation, a declining and cash-strapped Nazi Party could not have taken office legally.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by The History Revision Hub.
+    AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

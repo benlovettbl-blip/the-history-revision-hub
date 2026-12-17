@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -42,7 +65,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 1: The Weimar Republic, 1918–29
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 1: The Weimar Republic, 1918–29 (1918–1929)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 1.1 &bull; Paper 3 Section A Enquiry</span>
@@ -172,7 +195,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Oct–Nov 1918</div></td>
           <td style="width: 34%; font-weight: 700;">How did naval mutiny and civilian starvation force military leaders to surrender?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Four-year British blockade cut food and fuel imports → Turnip Winter starvation killed over 750,000 civilians</li><li>Admirals ordered a hopeless final battle against Britain → exhausted sailors refused to put to sea</li><li>40,000 armed sailors and dockworkers seized Kiel on 3 November → sparked nationwide revolutionary strikes</li><li>Workers&#39; and soldiers&#39; councils seized German town halls → proved imperial leaders had lost armed control</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Four-year British blockade cut food and fuel imports → Turnip Winter starvation killed over <strong>750,000</strong> civilians</li><li>Admirals ordered a hopeless final battle against Britain → exhausted sailors refused to put to sea</li><li><strong>40,000</strong> armed sailors and dockworkers seized Kiel on 3 November → sparked nationwide revolutionary strikes</li><li>Workers&#39; and soldiers&#39; councils seized German town halls → proved imperial leaders had lost armed control</li></ul></td>
         </tr>
 
         <tr>
@@ -184,19 +207,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">11 Nov 1918</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Ebert form a secret pact with the Imperial Army leadership?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 10 November 1918, Ebert made a secret deal with General Groener → secured army backing to crush communist uprisings</li><li>In return, Ebert protected traditional army discipline and officers’ rank → left conservative generals in command</li><li>Civilian envoy Matthias Erzberger signed the armistice on 11 November 1918 → ended Western Front fighting at once</li><li>Hindenburg escaped public blame for military defeat → handed nationalists a lasting weapon against civilian democrats</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On <strong>10 November 1918</strong>, Ebert made a secret deal with General Groener → secured army backing to crush communist uprisings</li><li>In return, Ebert protected traditional army discipline and officers’ rank → left conservative generals in command</li><li>Civilian envoy Matthias Erzberger signed the armistice on <strong>11 November 1918</strong> → ended Western Front fighting at once</li><li>Hindenburg escaped public blame for military defeat → handed nationalists a lasting weapon against civilian democrats</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Jan–Feb 1919</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the constitutional assembly held in Weimar rather than Berlin?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>January 1919 elections drew 83% turnout → moderate democratic parties won 76% of the vote</li><li>The SPD, Catholic Centre Party, and German Democratic Party formed a coalition → elected Ebert as first President</li><li>Ongoing street fighting and communist strikes made Berlin too dangerous → deputies travelled south-west to quiet Weimar</li><li>Meeting in Weimar’s National Theatre linked the new republic to German poets and Enlightenment culture → rejected Prussian militarism</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>January 1919</strong> elections drew <strong>83%</strong> turnout → moderate democratic parties won <strong>76%</strong> of the vote</li><li>The SPD, Catholic Centre Party, and German Democratic Party formed a coalition → elected Ebert as first President</li><li>Ongoing street fighting and communist strikes made Berlin too dangerous → deputies travelled south-west to quiet Weimar</li><li>Meeting in Weimar’s National Theatre linked the new republic to German poets and Enlightenment culture → rejected Prussian militarism</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Aug 1919</div></td>
           <td style="width: 34%; font-weight: 700;">Why did proportional representation and Article 48 weaken Weimar?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The August 1919 constitution guaranteed free speech, press freedom, and equal votes for all citizens aged twenty and over</li><li>Allocating Reichstag seats strictly by vote share let small fringe parties multiply → caused unstable coalition governments</li><li>Article 48 let the President bypass the Reichstag in emergencies → gave future authoritarians a legal shortcut to dictatorship</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>August 1919</strong> constitution guaranteed free speech, press freedom, and equal votes for all citizens aged twenty and over</li><li>Allocating Reichstag seats strictly by vote share let small fringe parties multiply → caused unstable coalition governments</li><li>Article 48 let the President bypass the Reichstag in emergencies → gave future authoritarians a legal shortcut to dictatorship</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -219,7 +242,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the Weimar Republic was established in 1918–1919 was <strong>military defeat and home-front exhaustion in the First World War</strong>. Four years of the British Allied naval blockade choked off vital food and fuel imports, causing Turnip Winter starvation that killed over 750,000 civilians. At Spa, Field Marshal Hindenburg warned Kaiser Wilhelm II that front-line regiments would not obey orders, leaving civilian envoy Matthias Erzberger to sign the armistice on 11 November 1918. Therefore, military defeat established the Weimar Republic because it discredited the imperial monarchy and forced power into civilian hands.</p><p>Furthermore, the Republic was established because <strong>the Kiel Mutiny and German Revolution shattered imperial control</strong>. When admirals ordered a suicidal final naval battle, 40,000 sailors mutinied at Kiel on 3 November 1918 and seized warships. Mass strikes and workers' and soldiers' councils swept German cities until general strikes paralysed Berlin on 9 November. Chancellor Prince Max of Baden announced Wilhelm II's abdication that morning, ending five centuries of Hohenzollern rule as the Kaiser fled into Dutch exile. Consequently, revolutionary unrest established the Weimar Republic by forcing abdication and dismantling the old empire.</p><p>Finally, the Weimar Republic was established because <strong>moderate Social Democrats acted to prevent a communist takeover</strong>. To stop revolutionaries declaring a Soviet state first, SPD politician Philipp Scheidemann proclaimed a republic from a Reichstag window on 9 November before Friedrich Ebert became Chancellor. Next night, the secret Ebert-Groener Pact secured army support against communist uprisings, while an 83 per cent turnout in January 1919 elected the Weimar National Assembly. As a result, moderate politicians established the Weimar Republic to secure parliamentary democracy.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the Weimar Republic was established in 1918–1919 was <strong>military defeat and home-front exhaustion in the First World War</strong>. Four years of the British Allied naval blockade choked off vital food and fuel imports, causing Turnip Winter starvation that killed over 750,000 civilians. At Spa, Field Marshal Hindenburg warned Kaiser Wilhelm II that front-line regiments would not obey orders, leaving civilian envoy Matthias Erzberger to sign the armistice on 11 November 1918. Therefore, military defeat established the Weimar Republic because it discredited the imperial monarchy and forced power into civilian hands.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, the Republic was established because <strong>the Kiel Mutiny and German Revolution shattered imperial control</strong>. When admirals ordered a suicidal final naval battle, 40,000 sailors mutinied at Kiel on 3 November 1918 and seized warships. Mass strikes and workers&#39; and soldiers&#39; councils swept German cities until general strikes paralysed Berlin on 9 November. Chancellor Prince Max of Baden announced Wilhelm II&#39;s abdication that morning, ending five centuries of Hohenzollern rule as the Kaiser fled into Dutch exile. Consequently, revolutionary unrest established the Weimar Republic by forcing abdication and dismantling the old empire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the Weimar Republic was established because <strong>moderate Social Democrats acted to prevent a communist takeover</strong>. To stop revolutionaries declaring a Soviet state first, SPD politician Philipp Scheidemann proclaimed a republic from a Reichstag window on 9 November before Friedrich Ebert became Chancellor. Next night, the secret Ebert-Groener Pact secured army support against communist uprisings, while an 83 per cent turnout in January 1919 elected the Weimar National Assembly. As a result, moderate politicians established the Weimar Republic to secure parliamentary democracy.</p>
+      </div>
         </div>
       </div>
 
@@ -238,11 +275,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Ordinary Berliners faced severe civilian deprivation, with basic food supplies and domestic heating fuel exhausted.<br><strong>Details in the source that tell me this:</strong><br>"there is neither bread in the bakeries nor coal in the cellars."</p><p><strong>(ii) What I can infer:</strong><br>Demobilised German soldiers returned from the front to extreme poverty and social breakdown rather than stable employment.<br><strong>Details in the source that tell me this:</strong><br>"Men returning from the trenches sit on curbs selling matches, their faces yellow from starvation."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Ordinary Berliners faced severe civilian deprivation, with basic food supplies and domestic heating fuel exhausted.<br><strong>Details in the source that tell me this:</strong><br>&quot;there is neither bread in the bakeries nor coal in the cellars.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Demobilised German soldiers returned from the front to extreme poverty and social breakdown rather than stable employment.<br><strong>Details in the source that tell me this:</strong><br>&quot;Men returning from the trenches sit on curbs selling matches, their faces yellow from starvation.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 1.2 &bull; Paper 3 Section A Enquiry</span>
@@ -270,31 +316,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Jan 1919</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the government rely on right-wing paramilitaries to crush the Spartacists?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 100,000 armed workers under Liebknecht and Luxemburg seized Berlin offices → threatened to topple Ebert</li><li>Ebert’s fledgling government lacked reliable Berlin police → required battle-hardened soldiers immediately</li><li>Defence Minister Noske sent volunteer Freikorps units with machine guns → crushed street rebels ruthlessly</li><li>Freikorps murder of Luxemburg and Liebknecht → created permanent hatred between Social Democrats and Communists</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over <strong>100,000</strong> armed workers under Liebknecht and Luxemburg seized Berlin offices → threatened to topple Ebert</li><li>Ebert’s fledgling government lacked reliable Berlin police → required battle-hardened soldiers immediately</li><li>Defence Minister Noske sent volunteer Freikorps units with machine guns → crushed street rebels ruthlessly</li><li>Freikorps murder of Luxemburg and Liebknecht → created permanent hatred between Social Democrats and Communists</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">28 Jun 1919</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Versailles Treaty foster deep nationalist hatred of the Republic?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Allied invasion threats forced signing without negotiation → Germans condemned Versailles as a humiliating Diktat</li><li>Article 231 imposed sole War Guilt and £6.6 billion reparations → fuelled outrage at crippling tribute</li><li>Losing 13% of European land, all colonies, and capping the army at 100,000 → wounded national pride</li><li>Nationalists spread the Dolchstoss stab-in-the-back myth → falsely blamed socialists and Jews for military defeat</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Allied invasion threats forced signing without negotiation → Germans condemned Versailles as a humiliating Diktat</li><li>Article 231 imposed sole War Guilt and <strong>£6.6 billion</strong> reparations → fuelled outrage at crippling tribute</li><li>Losing <strong>13%</strong> of European land, all colonies, and capping the army at <strong>100,000</strong> → wounded national pride</li><li>Nationalists spread the Dolchstoss stab-in-the-back myth → falsely blamed socialists and Jews for military defeat</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Mar 1920</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the army refuse to defend Ebert against the right-wing putsch?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ebert’s cabinet tried to disband Freikorps brigades under Versailles troop limits → sparked a right-wing revolt in March 1920</li><li>Wolfgang Kapp and General Lüttwitz led 5,000 armed marine brigadiers into Berlin → forced Ebert’s cabinet to flee to Stuttgart</li><li>General Hans von Seeckt refused to order regular troops against rebels → declared Reichswehr does not fire upon Reichswehr</li><li>Ebert’s ministers called a Berlin General Strike shutting off water, gas, coal, and trams → paralysed the city until Kapp fled</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Ebert’s cabinet tried to disband Freikorps brigades under Versailles troop limits → sparked a right-wing revolt in <strong>March 1920</strong></li><li>Wolfgang Kapp and General Lüttwitz led <strong>5,000</strong> armed marine brigadiers into Berlin → forced Ebert’s cabinet to flee to Stuttgart</li><li>General Hans von Seeckt refused to order regular troops against rebels → declared Reichswehr does not fire upon Reichswehr</li><li>Ebert’s ministers called a Berlin General Strike shutting off water, gas, coal, and trams → paralysed the city until Kapp fled</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1921–1922</div></td>
           <td style="width: 34%; font-weight: 700;">How did judicial bias protect right-wing nationalist assassins?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ex-Freikorps gunmen in Organisation Consul assassinated Erzberger and Rathenau → targeted prominent democratic ministers</li><li>Over 350 political assassinations struck Germany between 1919 and 1922 → overwhelmingly committed by far-right extremists</li><li>Right-wing imperial judges admired nationalists’ patriotic motives → handed right-wing killers lenient prison terms</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Ex-Freikorps gunmen in Organisation Consul assassinated Erzberger and Rathenau → targeted prominent democratic ministers</li><li>Over 350 political assassinations struck Germany between <strong>1919</strong> and <strong>1922</strong> → overwhelmingly committed by far-right extremists</li><li>Right-wing imperial judges admired nationalists’ patriotic motives → handed right-wing killers lenient prison terms</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Jan–Nov 1923</div></td>
           <td style="width: 34%; font-weight: 700;">How did passive resistance in the Ruhr trigger runaway hyperinflation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Missed coal reparations brought 60,000 French and Belgian troops into the Ruhr → paralysed German industry</li><li>Chancellor Cuno ordered passive resistance → promised striking Ruhr miners and rail workers full government pay</li><li>Lacking coal output and tax income, Berlin printed trillions of unbacked marks → destroyed currency value</li><li>Bread hit 201 billion marks by autumn 1923 → wiped out middle-class life savings and fixed pensions</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Missed coal reparations brought <strong>60,000</strong> French and Belgian troops into the Ruhr → paralysed German industry</li><li>Chancellor Cuno ordered passive resistance → promised striking Ruhr miners and rail workers full government pay</li><li>Lacking coal output and tax income, Berlin printed trillions of unbacked marks → destroyed currency value</li><li>Bread hit 201 billion marks by autumn <strong>1923</strong> → wiped out middle-class life savings and fixed pensions</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -317,7 +363,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One major reason for challenges from the right was <strong>fury over the Treaty of Versailles and the 'stab in the back' legend</strong>. Forced to sign on 28 June 1919, Germans despised this <em>Diktat</em> because Article 231 imposed war guilt, £6.6 billion in reparations, the loss of 13 per cent of European land, and a 100,000-man army cap. Right-wing nationalists spread the <em>Dolchstoss</em> myth claiming socialists had betrayed an unbeaten army. Anger over Versailles drove the March 1920 Kapp Putsch—when 5,000 <em>Freikorps</em> took Berlin while General von Seeckt refused to let the <em>Reichswehr</em> fire—and over 350 Organisation Consul murders, including Matthias Erzberger and Walther Rathenau. Therefore, hatred of Versailles provoked relentless right-wing challenges to the Weimar Republic in 1919–1923.</p><p>At the same time, the Republic faced <strong>violent left-wing challenges during the Spartacist Uprising of January 1919</strong>. Inspired to replace parliamentary democracy with communist rule, Rosa Luxemburg and Karl Liebknecht led the Spartacist League in a Berlin general strike, as tens of thousands of armed workers seized newspaper offices and railway stations. Lacking reliable regular troops, Defence Minister Gustav Noske deployed anti-communist <em>Freikorps</em> brigades with rifles, artillery, and flamethrowers to crush the revolt and murder both leaders in custody. Consequently, revolutionary communism generated armed left-wing challenges to the Weimar Republic and permanently divided German workers.</p><p>Finally, <strong>the 1923 Ruhr occupation and hyperinflation</strong> escalated opposition across Germany. When Germany missed coal and timber reparations, 60,000 French and Belgian soldiers occupied the Ruhr in January 1923, and printing paper money for passive resistance pushed bread to 201 billion marks by November. As middle-class savings and pensions vanished overnight, disillusioned citizens turned towards extremists. As a result, economic collapse deepened challenges to the Weimar Republic from both the left and right.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One major reason for challenges from the right was <strong>fury over the Treaty of Versailles and the &#39;stab in the back&#39; legend</strong>. Forced to sign on 28 June 1919, Germans despised this <em>Diktat</em> because Article 231 imposed war guilt, £6.6 billion in reparations, the loss of 13 per cent of European land, and a 100,000-man army cap. Right-wing nationalists spread the <em>Dolchstoss</em> myth claiming socialists had betrayed an unbeaten army. Anger over Versailles drove the March 1920 Kapp Putsch—when 5,000 <em>Freikorps</em> took Berlin while General von Seeckt refused to let the <em>Reichswehr</em> fire—and over 350 Organisation Consul murders, including Matthias Erzberger and Walther Rathenau. Therefore, hatred of Versailles provoked relentless right-wing challenges to the Weimar Republic in 1919–1923.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>At the same time, the Republic faced <strong>violent left-wing challenges during the Spartacist Uprising of January 1919</strong>. Inspired to replace parliamentary democracy with communist rule, Rosa Luxemburg and Karl Liebknecht led the Spartacist League in a Berlin general strike, as tens of thousands of armed workers seized newspaper offices and railway stations. Lacking reliable regular troops, Defence Minister Gustav Noske deployed anti-communist <em>Freikorps</em> brigades with rifles, artillery, and flamethrowers to crush the revolt and murder both leaders in custody. Consequently, revolutionary communism generated armed left-wing challenges to the Weimar Republic and permanently divided German workers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, <strong>the 1923 Ruhr occupation and hyperinflation</strong> escalated opposition across Germany. When Germany missed coal and timber reparations, 60,000 French and Belgian soldiers occupied the Ruhr in January 1923, and printing paper money for passive resistance pushed bread to 201 billion marks by November. As middle-class savings and pensions vanished overnight, disillusioned citizens turned towards extremists. As a result, economic collapse deepened challenges to the Weimar Republic from both the left and right.</p>
+      </div>
         </div>
       </div>
 
@@ -336,11 +396,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Many Germans regarded the signing of the Treaty of Versailles as a shameful blow to national pride.<br><strong>Details in the source that tell me this:</strong><br>"the disgraceful treaty is being signed. German honor is dragged through the dirt."</p><p><strong>(ii) What I can infer:</strong><br>Nationalists rejected permanent peace and intended to raise future generations to overturn the settlement by force.<br><strong>Details in the source that tell me this:</strong><br>"We shall educate our sons for revenge"</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Many Germans regarded the signing of the Treaty of Versailles as a shameful blow to national pride.<br><strong>Details in the source that tell me this:</strong><br>&quot;the disgraceful treaty is being signed. German honor is dragged through the dirt.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Nationalists rejected permanent peace and intended to raise future generations to overturn the settlement by force.<br><strong>Details in the source that tell me this:</strong><br>&quot;We shall educate our sons for revenge&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 1.3 &bull; Paper 3 Section A Enquiry</span>
@@ -368,13 +437,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Nov 1923</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Rentenmark restore basic confidence in the monetary system?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stresemann called off passive resistance in September 1923 → halted ruinous state payouts to strikers</li><li>Cutting civil service jobs and ministry spending → proved Berlin would stop printing unbacked cash</li><li>Strictly limited Rentenmark notes backed by agricultural and industrial land → restored instant shopkeeper confidence</li><li>Independent Reichsbank introduced the gold-backed Reichsmark in 1924 → locked in five years of price stability</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Stresemann called off passive resistance in <strong>September 1923</strong> → halted ruinous state payouts to strikers</li><li>Cutting civil service jobs and ministry spending → proved Berlin would stop printing unbacked cash</li><li>Strictly limited Rentenmark notes backed by agricultural and industrial land → restored instant shopkeeper confidence</li><li>Independent Reichsbank introduced the gold-backed Reichsmark in <strong>1924</strong> → locked in five years of price stability</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Apr–Aug 1924</div></td>
           <td style="width: 34%; font-weight: 700;">Why did American loans provide temporary relief but leave Germany vulnerable?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1924 Dawes Plan lowered annual payments to 1 billion marks → rose only alongside German industrial output</li><li>800 million gold marks in US loans plus private investment → modernised factories, railways, and housing</li><li>Recovery depended on short-term American bank credit → tied German survival directly to Wall Street stability</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1924</strong> Dawes Plan lowered annual payments to 1 billion marks → rose only alongside German industrial output</li><li><strong>800 million</strong> gold marks in US loans plus private investment → modernised factories, railways, and housing</li><li>Recovery depended on short-term American bank credit → tied German survival directly to Wall Street stability</li></ul></td>
         </tr>
 
         <tr>
@@ -386,13 +455,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Sep 1926</div></td>
           <td style="width: 34%; font-weight: 700;">Why was admission to the League of Nations a major victory for Stresemann?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>September 1926 League admission ended post-1919 exclusion → restored Germany to international diplomacy</li><li>Joining the League Council alongside Britain and France → gave Germany equal great-power veto status</li><li>Geneva diplomacy advanced Rhineland evacuations, minority rights, and Young Plan talks → delivered practical gains</li><li>Stresemann shared the December 1926 Nobel Peace Prize with Briand → sealed Weimar’s global prestige</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>September 1926</strong> League admission ended post-<strong>1919</strong> exclusion → restored Germany to international diplomacy</li><li>Joining the League Council alongside Britain and France → gave Germany equal great-power veto status</li><li>Geneva diplomacy advanced Rhineland evacuations, minority rights, and Young Plan talks → delivered practical gains</li><li>Stresemann shared the <strong>December 1926</strong> Nobel Peace Prize with Briand → sealed Weimar’s global prestige</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928–1929</div></td>
           <td style="width: 34%; font-weight: 700;">Why did right-wing nationalists fiercely oppose the Young Plan?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Even cut to £2 billion, Young Plan payments ran until 1988 → outraged nationalists over taxing unborn Germans</li><li>Signing any new reparations schedule meant accepting Article 231 blame → furious revisionists demanded zero tribute</li><li>Press baron Alfred Hugenberg and Hitler led a fierce campaign → branded Young Plan ministers traitors</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Even cut to <strong>£2 billion</strong>, Young Plan payments ran until <strong>1988</strong> → outraged nationalists over taxing unborn Germans</li><li>Signing any new reparations schedule meant accepting Article 231 blame → furious revisionists demanded zero tribute</li><li>Press baron Alfred Hugenberg and Hitler led a fierce campaign → branded Young Plan ministers traitors</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -415,7 +484,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the German economy recovered in 1924–1929 was <strong>Gustav Stresemann's introduction of the Rentenmark in late 1923</strong>. Appointed Chancellor in August 1923, Stresemann bravely ended passive resistance in the Ruhr so factories could reopen, and cut state spending and civil service jobs. In November 1923 he replaced worthless paper marks with the strictly limited Rentenmark backed by land values, followed by the gold-backed Reichsmark in August 1924. Therefore, the Rentenmark caused the German economy to recover because it ended hyperinflation immediately and restored public and business confidence in German money.</p><p>Furthermore, the economy recovered because of <strong>the 1924 Dawes Plan and massive American investment</strong>. Negotiated with US banker Charles Dawes, the settlement lowered initial annual reparations to an affordable one billion marks and secured French withdrawal from the Ruhr by 1925. It also unlocked 800 million gold marks in American loans, followed by nearly three billion dollars in Wall Street investment that modernised coalmines, chemical works, railways, and housing. Consequently, the Dawes Plan helped the German economy recover by supplying vital foreign capital to rebuild industry, even if reliance on short-term US loans left Germany vulnerable.</p><p>Finally, Germany's international standing recovered through <strong>Stresemann's policy of 'fulfilment' and diplomatic reconciliation</strong>. Under the 1925 Locarno Pact, Germany accepted its western borders and permanent Rhineland demilitarisation, leading Allied troops to leave Cologne in 1926. Germany then joined the League of Nations Council as a permanent equal power in September 1926, signed the 1928 Kellogg-Briand Pact, and reduced total reparations from £6.6 billion to £2 billion under the 1929 Young Plan. As a result, Stresemann's diplomacy restored Germany's international standing by ending post-war isolation.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the German economy recovered in 1924–1929 was <strong>Gustav Stresemann&#39;s introduction of the Rentenmark in late 1923</strong>. Appointed Chancellor in August 1923, Stresemann bravely ended passive resistance in the Ruhr so factories could reopen, and cut state spending and civil service jobs. In November 1923 he replaced worthless paper marks with the strictly limited Rentenmark backed by land values, followed by the gold-backed Reichsmark in August 1924. Therefore, the Rentenmark caused the German economy to recover because it ended hyperinflation immediately and restored public and business confidence in German money.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, the economy recovered because of <strong>the 1924 Dawes Plan and massive American investment</strong>. Negotiated with US banker Charles Dawes, the settlement lowered initial annual reparations to an affordable one billion marks and secured French withdrawal from the Ruhr by 1925. It also unlocked 800 million gold marks in American loans, followed by nearly three billion dollars in Wall Street investment that modernised coalmines, chemical works, railways, and housing. Consequently, the Dawes Plan helped the German economy recover by supplying vital foreign capital to rebuild industry, even if reliance on short-term US loans left Germany vulnerable.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Germany&#39;s international standing recovered through <strong>Stresemann&#39;s policy of &#39;fulfilment&#39; and diplomatic reconciliation</strong>. Under the 1925 Locarno Pact, Germany accepted its western borders and permanent Rhineland demilitarisation, leading Allied troops to leave Cologne in 1926. Germany then joined the League of Nations Council as a permanent equal power in September 1926, signed the 1928 Kellogg-Briand Pact, and reduced total reparations from £6.6 billion to £2 billion under the 1929 Young Plan. As a result, Stresemann&#39;s diplomacy restored Germany&#39;s international standing by ending post-war isolation.</p>
+      </div>
         </div>
       </div>
 
@@ -434,11 +517,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Savers trusted that the Rentenmark would keep its value rather than collapsing overnight.<br><strong>Details in the source that tell me this:</strong><br>"customers walk into our branch calmly depositing wages they know will not evaporate by evening."</p><p><strong>(ii) What I can infer:</strong><br>Currency reform ended constant hyperinflationary price rises and restored normal food supplies.<br><strong>Details in the source that tell me this:</strong><br>"small shopkeepers no longer change price tags three times an hour, and queues for bread have melted away."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Savers trusted that the Rentenmark would keep its value rather than collapsing overnight.<br><strong>Details in the source that tell me this:</strong><br>&quot;customers walk into our branch calmly depositing wages they know will not evaporate by evening.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Currency reform ended constant hyperinflationary price rises and restored normal food supplies.<br><strong>Details in the source that tell me this:</strong><br>&quot;small shopkeepers no longer change price tags three times an hour, and queues for bread have melted away.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 1.4 &bull; Paper 3 Section A Enquiry</span>
@@ -466,7 +558,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Wages &amp; Welfare</div></td>
           <td style="width: 34%; font-weight: 700;">How did welfare legislation and real wage growth raise living standards?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Factory recovery raised real wages over 10% and up to 25% by 1928 → made German workers Europe’s best paid</li><li>Legislation enforced a standard eight-hour industrial day → improved factory health and urban leisure time</li><li>1927 Unemployment Insurance Act pooled 3% wage contributions → guaranteed weekly benefits for 17 million workers</li><li>Municipal councils built over 2 million homes with plumbing and electricity → eased acute post-war housing shortages</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Factory recovery raised real wages over <strong>10%</strong> and up to <strong>25%</strong> by <strong>1928</strong> → made German workers Europe’s best paid</li><li>Legislation enforced a standard eight-hour industrial day → improved factory health and urban leisure time</li><li><strong>1927</strong> Unemployment Insurance Act pooled <strong>3%</strong> wage contributions → guaranteed weekly benefits for <strong>17 million</strong> workers</li><li>Municipal councils built over <strong>2 million</strong> homes with plumbing and electricity → eased acute post-war housing shortages</li></ul></td>
         </tr>
 
         <tr>
@@ -478,7 +570,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Bauhaus Design</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Bauhaus school embody modern functionalist design?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Walter Gropius founded Bauhaus in 1919 to merge fine art with factory production → modernised everyday objects</li><li>Designers rejected heavy nineteenth-century carving → shaped furniture and lettering purely around practical daily use</li><li>1925 Dessau campus used steel frames, reinforced concrete, and glass curtain walls → created bright geometric spaces</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Walter Gropius founded Bauhaus in <strong>1919</strong> to merge fine art with factory production → modernised everyday objects</li><li>Designers rejected heavy nineteenth-century carving → shaped furniture and lettering purely around practical daily use</li><li><strong>1925</strong> Dessau campus used steel frames, reinforced concrete, and glass curtain walls → created bright geometric spaces</li></ul></td>
         </tr>
 
         <tr>
@@ -513,7 +605,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One major reason for social change in 1924–1929 was <strong>new constitutional rights and urban opportunities for the 'New Woman' (<em>Neue Frau</em>) alongside wider living-standard reforms</strong>. Guaranteed equal voting rights under the Weimar Constitution, women formed roughly ten per cent of Reichstag deputies while expanding into clerical, retail, and teaching posts. Young wage-earning typists and shop assistants embraced the <em>Bubikopf</em> bobbed haircut, knee-length dresses, and unchaperoned cafés and cinemas, even as industrial wages rose 25 per cent and the 1927 Unemployment Insurance Act protected over seventeen million workers. Therefore, expanding legal equality and white-collar work produced striking social changes in urban women's lives.</p><p>Furthermore, cultural change was driven by <strong>the Bauhaus revolution in architecture and functional design</strong>. Founded by Walter Gropius in 1919 and housed from 1925 in a steel, concrete, and glass campus at Dessau, the Bauhaus rejected ornate nineteenth-century stone carvings in favour of the rule that form must follow practical function. Its designers created flat-roofed buildings, tubular metal chairs, and sunlit municipal housing estates, supporting construction of over two million modern homes with electricity and running water. Consequently, Bauhaus innovation transformed everyday buildings and drove major cultural change across Weimar cities.</p><p>Finally, bold artistic and film experimentation flourished because <strong>the removal of imperial censorship after 1918 freed modernist painters and cinema directors</strong>. Disillusioned war veterans Otto Dix and George Grosz led <em>Neue Sachlichkeit</em> ('New Objectivity'), painting biting satires juxtaposing mutilated trench beggars beside greedy profiteers, while Babelsberg's UFA studios produced Fritz Lang's <em>Metropolis</em> (1927) and <em>The Cabinet of Dr Caligari</em>. As a result, artistic freedom sparked groundbreaking cultural changes—even as traditionalists condemned modernism as 'Cultural Bolshevism'.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One major reason for social change in 1924–1929 was <strong>new constitutional rights and urban opportunities for the &#39;New Woman&#39; (<em>Neue Frau</em>) alongside wider living-standard reforms</strong>. Guaranteed equal voting rights under the Weimar Constitution, women formed roughly ten per cent of Reichstag deputies while expanding into clerical, retail, and teaching posts. Young wage-earning typists and shop assistants embraced the <em>Bubikopf</em> bobbed haircut, knee-length dresses, and unchaperoned cafés and cinemas, even as industrial wages rose 25 per cent and the 1927 Unemployment Insurance Act protected over seventeen million workers. Therefore, expanding legal equality and white-collar work produced striking social changes in urban women&#39;s lives.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, cultural change was driven by <strong>the Bauhaus revolution in architecture and functional design</strong>. Founded by Walter Gropius in 1919 and housed from 1925 in a steel, concrete, and glass campus at Dessau, the Bauhaus rejected ornate nineteenth-century stone carvings in favour of the rule that form must follow practical function. Its designers created flat-roofed buildings, tubular metal chairs, and sunlit municipal housing estates, supporting construction of over two million modern homes with electricity and running water. Consequently, Bauhaus innovation transformed everyday buildings and drove major cultural change across Weimar cities.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, bold artistic and film experimentation flourished because <strong>the removal of imperial censorship after 1918 freed modernist painters and cinema directors</strong>. Disillusioned war veterans Otto Dix and George Grosz led <em>Neue Sachlichkeit</em> (&#39;New Objectivity&#39;), painting biting satires juxtaposing mutilated trench beggars beside greedy profiteers, while Babelsberg&#39;s UFA studios produced Fritz Lang&#39;s <em>Metropolis</em> (1927) and <em>The Cabinet of Dr Caligari</em>. As a result, artistic freedom sparked groundbreaking cultural changes—even as traditionalists condemned modernism as &#39;Cultural Bolshevism&#39;.</p>
+      </div>
         </div>
       </div>
 
@@ -532,11 +638,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Urban young women achieved greater financial independence by entering salaried white-collar office professions.<br><strong>Details in the source that tell me this:</strong><br>"thousands of young women earn their own livelihoods as stenographers and bookkeepers."</p><p><strong>(ii) What I can infer:</strong><br>Traditional chaperoning rules and conservative dress codes weakened as young women embraced modern fashions and public nightlife.<br><strong>Details in the source that tell me this:</strong><br>"they pack the cinemas and dance halls unchaperoned, wearing practical bobbed hair and ready-made dresses"</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Urban young women achieved greater financial independence by entering salaried white-collar office professions.<br><strong>Details in the source that tell me this:</strong><br>&quot;thousands of young women earn their own livelihoods as stenographers and bookkeepers.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Traditional chaperoning rules and conservative dress codes weakened as young women embraced modern fashions and public nightlife.<br><strong>Details in the source that tell me this:</strong><br>&quot;they pack the cinemas and dance halls unchaperoned, wearing practical bobbed hair and ready-made dresses&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 1 Assessment &bull; Linked Digital Capstone: lesson_1_2</span>
@@ -563,7 +678,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Source B is highly useful for showing the armed right-wing threat facing the Weimar Republic in 1920. The photograph captures steel-helmeted <em>Freikorps</em> soldiers of <em>Marinebrigade Ehrhardt</em> and mounted troopers openly parading the Imperial war ensign (<em>Reichskriegsflagge</em>) before dense Berlin crowds. Contextual knowledge confirms that when Ebert's government tried to disband <em>Freikorps</em> units under Versailles's 100,000-man army cap, Wolfgang Kapp and 5,000 putschists seized Berlin while General von Seeckt refused to order regular troops against them ("<em>Reichswehr</em> does not fire upon <em>Reichswehr</em>"). Taken by a contemporary German press photographer in the government quarter, its candid origin proves both monarchist defiance and army disloyalty, though it cannot show the workers' general strike that shut off water, gas, and trams to defeat Kapp after four days.</p><p>Source C is equally useful because it illustrates the social devastation of Germany's 1923 economic crisis. The autumn 1923 Berlin photograph shows three children stacking tightly bound bundles of Reichsbank banknotes like toy blocks because paper money had lost all value. From my own knowledge, after Germany missed coal and timber deliveries toward its £6.6 billion reparations bill, 60,000 French and Belgian troops occupied the Ruhr in January 1923; printing money for passive resistance drove bread to 201 billion marks by November and wiped out middle-class life savings and pensions. Although likely arranged by a photographer to dramatise currency collapse for readers, that visual shock makes Source C valuable proof of why hyperinflation shattered middle-class faith in Weimar democracy.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for showing the armed right-wing threat facing the Weimar Republic in 1920. The photograph captures steel-helmeted <em>Freikorps</em> soldiers of <em>Marinebrigade Ehrhardt</em> and mounted troopers openly parading the Imperial war ensign (<em>Reichskriegsflagge</em>) before dense Berlin crowds. Contextual knowledge confirms that when Ebert&#39;s government tried to disband <em>Freikorps</em> units under Versailles&#39;s 100,000-man army cap, Wolfgang Kapp and 5,000 putschists seized Berlin while General von Seeckt refused to order regular troops against them (&quot;<em>Reichswehr</em> does not fire upon <em>Reichswehr</em>&quot;). Taken by a contemporary German press photographer in the government quarter, its candid origin proves both monarchist defiance and army disloyalty, though it cannot show the workers&#39; general strike that shut off water, gas, and trams to defeat Kapp after four days.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it illustrates the social devastation of Germany&#39;s 1923 economic crisis. The autumn 1923 Berlin photograph shows three children stacking tightly bound bundles of Reichsbank banknotes like toy blocks because paper money had lost all value. From my own knowledge, after Germany missed coal and timber deliveries toward its £6.6 billion reparations bill, 60,000 French and Belgian troops occupied the Ruhr in January 1923; printing money for passive resistance drove bread to 201 billion marks by November and wiped out middle-class life savings and pensions. Although likely arranged by a photographer to dramatise currency collapse for readers, that visual shock makes Source C valuable proof of why hyperinflation shattered middle-class faith in Weimar democracy.</p>
+      </div>
         </div>
       </div>
 
@@ -580,7 +704,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The main difference is that Interpretation 1 argues political violence and military disloyalty posed the deadliest threat to Weimar, whereas Interpretation 2 argues economic catastrophe caused deeper, longer-lasting damage. Interpretation 1 identifies "political violence, extremist insurrections, and the open disloyalty of the army" as the "gravest challenges", citing the 1920 Kapp Putsch and over three hundred murders. Conversely, Interpretation 2 argues Weimar was shaken "far more profoundly by economic catastrophe", stressing how 1923 hyperinflation "wiped out the life savings" of the middle class.</p></p>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues political violence and military disloyalty posed the deadliest threat to Weimar, whereas Interpretation 2 argues economic catastrophe caused deeper, longer-lasting damage. Interpretation 1 identifies &quot;political violence, extremist insurrections, and the open disloyalty of the army&quot; as the &quot;gravest challenges&quot;, citing the 1920 Kapp Putsch and over three hundred murders. Conversely, Interpretation 2 argues Weimar was shaken &quot;far more profoundly by economic catastrophe&quot;, stressing how 1923 hyperinflation &quot;wiped out the life savings&quot; of the middle class.</p>
         </div>
       </div>
 
@@ -596,7 +720,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary evidence—military-political records versus socio-economic evidence. Interpretation 1 focuses on evidence of armed rebellion and military disloyalty such as Source B, which shows armed <em>Freikorps</em> troops parading the Imperial war ensign in Berlin during the 1920 Kapp Putsch when the <em>Reichswehr</em> refused to defend the cabinet. Conversely, Interpretation 2 focuses on evidence of currency collapse like Source C, showing Berlin children stacking worthless banknotes during 1923 hyperinflation, which destroyed middle-class savings.</p></p>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary evidence—military-political records versus socio-economic evidence. Interpretation 1 focuses on evidence of armed rebellion and military disloyalty such as Source B, which shows armed <em>Freikorps</em> troops parading the Imperial war ensign in Berlin during the 1920 Kapp Putsch when the <em>Reichswehr</em> refused to defend the cabinet. Conversely, Interpretation 2 focuses on evidence of currency collapse like Source C, showing Berlin children stacking worthless banknotes during 1923 hyperinflation, which destroyed middle-class savings.</p>
         </div>
       </div>
 
@@ -616,12 +740,31 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;"><p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p><p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. the historian in Interpretation 2 contends Weimar "was shaken far more profoundly by economic catastrophe than by right-wing putsches", driven by reparations and "the French occupation of the Ruhr in January 1923". From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. the interpretation conveys this effectively through comparative language ("far more profoundly") and strong verbs ("wiped out", "alienated") to stress how financial ruin permanently undermined middle-class faith in democracy.</p><p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. the historian in Interpretation 1 argues the "gravest challenges" were "political violence, extremist insurrections, and the open disloyalty of the army." Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht's Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert's cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers' general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. the interpretation conveys urgency through dramatic crisis phrasing ("assaulted", "violent lawlessness", "verge of collapse") to foreground immediate physical overthrow.</p><p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. the historian in Interpretation 2 contends Weimar &quot;was shaken far more profoundly by economic catastrophe than by right-wing putsches&quot;, driven by reparations and &quot;the French occupation of the Ruhr in January 1923&quot;. From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. the interpretation conveys this effectively through comparative language (&quot;far more profoundly&quot;) and strong verbs (&quot;wiped out&quot;, &quot;alienated&quot;) to stress how financial ruin permanently undermined middle-class faith in democracy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. the historian in Interpretation 1 argues the &quot;gravest challenges&quot; were &quot;political violence, extremist insurrections, and the open disloyalty of the army.&quot; Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht&#39;s Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert&#39;s cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers&#39; general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. the interpretation conveys urgency through dramatic crisis phrasing (&quot;assaulted&quot;, &quot;violent lawlessness&quot;, &quot;verge of collapse&quot;) to foreground immediate physical overthrow.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

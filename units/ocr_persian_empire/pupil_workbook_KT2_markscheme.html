@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 2: Cambyses II, Smerdis and the Accession of Darius
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 2: Cambyses II, Smerdis and the Accession of Darius
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Bisitun Rock Relief &amp; Trilingual Inscription of Darius I (c. 520 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why did Darius carve his version of the 522 BC coup in three languages high above the main highway between Babylon and Media?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Bisitun Rock Relief &amp; Trilingual Inscription of Darius I (c. 520 BC)) — Class Discussion:</strong> <em>Why did Darius carve his version of the 522 BC coup in three languages high above the main highway between Babylon and Media?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Cambyses’ Conquest of Egypt — Ships, Camels and Pelusium, 530–525 BC</td>
+          <td>Herodotus blamed an angry Egyptian eye-doctor&#39;s marriage trick → Pharaoh <strong>Amasis II</strong> sent Nitetis instead of his daughter</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Cambyses II, Pharaonic Rule and Egyptian Culture, 525–522 BC</td>
+          <td>Herodotus claimed Cambyses whipped and burned Amasis&#39; mummy at Sais → though Persians forbade burning corpses</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Royal Murder Mystery — Cambyses’ Death and Darius’ Overthrow of Bardiya, 522 BC</td>
+          <td>While Cambyses stayed three years in Egypt → heralds in March <strong>522 BC</strong> proclaimed brother <strong>Bardiya</strong> king</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 10–11</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Cambyses II cross the Sinai desert and conquer Egypt?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530–526 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus blamed an angry Egyptian eye-doctor&#39;s marriage trick → Pharaoh <strong>Amasis II</strong> sent Nitetis instead of his daughter</li><li>Grain-rich Saite Egypt was the last independent superpower → had backed Croesus against Persia back in <strong>547 BC</strong></li><li>Four years of patient build-up from 530 to <strong>526 BC</strong> → proved conquest was planned, not sudden anger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">526–525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Phanes of Halicarnassus and Arabian tribes solve the Sinai barrier?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Greek mercenary captain <strong>Phanes of Halicarnassus</strong> fled Amasis → revealed Egypt&#39;s border weaknesses to Cambyses</li><li>Cambyses swore solemn blood-oaths with the King of the Arabs → won desert guides instead of fighting</li><li>Arabian camel-drivers carried water-filled skins from Gaza to <strong>Pelusium</strong> → kept Persia&#39;s army alive across Sinai</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">526–525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cambyses assemble a Mediterranean navy to outflank Egypt by sea?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mountain-born Persians lacked ships → needed a Mediterranean navy to carry grain beside Nile Delta troops</li><li>Phoenician ports and Cyprus&#39; kings supplied skilled fleets → rewarded Persia&#39;s peaceful rule in the Levant</li><li><strong>Polycrates of Samos</strong> abandoned Egypt with forty triremes → Ionian, Phoenician, and Cypriot ships gave Persia sea control</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cambyses defeat Psammetichus III at Pelusium and capture Memphis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At <strong>Pelusium</strong> in <strong>525 BC</strong>, Greek mercenaries slaughtered Phanes&#39; sons → drank their blood in hatred</li><li>After fierce fighting, untested Pharaoh <strong>Psammetichus III</strong>&#39;s army broke → retreated up the Nile to <strong>Memphis</strong></li><li>When <strong>Memphis</strong> mobs killed 200 truce sailors → Cambyses besieged the city and executed <strong>2,000</strong> nobles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the immediate political results of Cambyses’ conquest of Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Libyan tribes, Cyrene, and Barca sent tribute quickly → terrified by <strong>Memphis</strong>&#39; sudden fall</li><li>Cambyses initially spared <strong>Psammetichus III</strong> at court → copied Cyrus&#39; merciful treatment of defeated kings</li><li>When Psammetichus stirred up revolt, Cambyses killed him → bound the rich Nile Valley into Persia</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the Greek mercenary commander who defected from Egypt to advise Cambyses II. [1]<br>(b) Name the frontier battle where Cambyses defeated Egypt in 525 BC. [1]<br>(c) Identify two naval powers or rulers who supplied ships for Cambyses’ conquest of Egypt. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the Greek mercenary commander who defected from Egypt to advise Cambyses II. [1]<br>(b) Name the frontier battle where Cambyses defeated Egypt in 525 BC. [1]<br>(c) Identify two naval powers or rulers who supplied ships for Cambyses’ conquest of Egypt. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Write sharp, exact classical names—4 marks in under 4 minutes!</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Phanes of Halicarnassus. [1]</p><p><strong>(b)</strong> The Battle of Pelusium. [1]</p><p><strong>(c)</strong> The Phoenician city-states [1] and the kings of Cyprus (or Polycrates of Samos / Ionian Greeks) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Phanes of Halicarnassus. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Battle of Pelusium. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The Phoenician city-states [1] and the kings of Cyprus (or Polycrates of Samos / Ionian Greeks) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the preparations Cambyses II made for his conquest of Egypt in 525 BC. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the preparations Cambyses II made for his conquest of Egypt in 525 BC. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Cover all three arms of preparation in continuous prose: naval fleet-building, Phanes’ intelligence, and the Arabian Sinai water treaty.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Between 530 and 525 BC, Cambyses II transformed Persia into a naval power capable of operating along the Nile Delta by securing warships and crews from the Phoenician port cities, the kings of Cyprus, Ionian Greeks, and initially forty triremes offered by Polycrates of Samos. Equally vital was intelligence from Phanes of Halicarnassus, a defecting Greek mercenary officer of Pharaoh Amasis II who revealed Egypt’s military dispositions. Following Phanes’ advice, Cambyses concluded formal oaths of friendship with the King of the Arabs, who stationed thousands of camels loaded with water-filled skins across the arid Sinai desert so the Persian army marched safely from Gaza to Pelusium.</p>
+            <p class="wagoll-single-p">Between 530 and 525 BC, Cambyses II transformed Persia into a naval power capable of operating along the Nile Delta by securing warships and crews from the Phoenician port cities, the kings of Cyprus, Ionian Greeks, and initially forty triremes offered by Polycrates of Samos. Equally vital was intelligence from Phanes of Halicarnassus, a defecting Greek mercenary officer of Pharaoh Amasis II who revealed Egypt’s military dispositions. Following Phanes’ advice, Cambyses concluded formal oaths of friendship with the King of the Arabs, who stationed thousands of camels loaded with water-filled skins across the arid Sinai desert so the Persian army marched safely from Gaza to Pelusium.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 12–13</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> Did Cambyses stab Egypt’s Apis bull, or did priests slander him?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Herodotus’ Case</div></td>
+        <td style="width: 32%; font-weight: 700;">What outrages did Herodotus accuse Cambyses of committing in Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus claimed Cambyses whipped and burned Amasis&#39; mummy at Sais → though Persians forbade burning corpses</li><li>Thinking crowds mocked his desert retreats → Cambyses allegedly stabbed Memphis&#39; sacred <strong>Apis bull</strong> calf</li><li>Herodotus painted Cambyses as a cruel madman → turned his Egyptian reign into a warning against tyranny</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Kush &amp; Siwa</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during Cambyses’ expeditions towards Kush and Siwa Oasis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Phoenician sailors refused to attack kinsmen at Carthage → forced Cambyses to cancel his sea campaign</li><li>Herodotus claimed <strong>50,000</strong> men vanished toward <strong>Siwa Oasis</strong> → while Cambyses&#39; Kush army starved and retreated</li><li>Persia actually held Kharga Oasis and northern Nubia → suggests Egyptians exaggerated tough marches into total ruin</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Saqqara Apis Tomb</div></td>
+        <td style="width: 32%; font-weight: 700;">How do the Serapeum Apis finds contradict Herodotus’ bull-slaying story?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Saqqara&#39;s Serapeum tunnels hold an Apis Epitaph Stele → dated Year 6 of Cambyses in <strong>524 BC</strong></li><li>The stele depicts Cambyses dressed as an Egyptian pharaoh → kneeling respectfully to honour the <strong>Apis bull</strong></li><li>Hieroglyphs record the bull died naturally → buried in a giant granite coffin gifted by Cambyses himself</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sais &amp; Mesuti-Re</div></td>
+        <td style="width: 32%; font-weight: 700;">What does Udjahorresnet’s statue reveal about Cambyses and Egyptian culture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cambyses spared Egyptian fleet admiral <strong>Udjahorresnet</strong> → made him Chief Physician and trusted palace adviser</li><li><strong>Udjahorresnet</strong> wrote Cambyses&#39; pharaonic throne name <strong>Mesuti-Re</strong> → framed the Persian conqueror as Ra&#39;s royal son</li><li>Cambyses evicted camped soldiers from Sais&#39; Temple of Neith → restored offerings and worshipped the goddess</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Temple Subsidies</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Egyptian priests portray Cambyses so bitterly to Herodotus later?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A Demotic papyrus reveals Cambyses cut silver, grain, cattle, and wood handouts → hit all temples except three</li><li>Angry at losing income and <strong>525 BC</strong> shrine damage → Egyptian priests fed monster tales to Greeks</li><li>After seizing power in <strong>522 BC</strong>, Darius I let dark stories spread → made his own rule look kinder</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Autobiography on the Statue of Udjahorresnet (Vatican Inv. 22690, Hub Classroom Classics™ translation)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, what can we learn about Cambyses’ attitude towards the Egyptians and their culture? [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Autobiography on the Statue of Udjahorresnet (Vatican Inv. 22690, Hub Classroom Classics™ translation)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, what can we learn about Cambyses’ attitude towards the Egyptians and their culture? [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Notice OCR can set Near Eastern/Egyptian inscriptions as Unseen Passage A too! Quote Passage A on both initial troop disruption AND Cambyses’ pharaonic restoration, then link to Saqqara and temple tax cuts. Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A first shows Cambyses governed Egypt by co-opting local elites and adopting traditional pharaonic titles.</span> Promoting former Saite fleet commander Udjahorresnet to <mark class="ocr-quote-green">"Chief Physician"</mark> and <mark class="ocr-quote-green">"director of the palace"</mark> while adopting the sacred name <mark class="ocr-quote-green">"Mesuti-Re ('Offspring of Ra')"</mark> <span class="ocr-ao1-span">mirrored Cyrus’ use of Babylonian titles on the Cyrus Cylinder—showing calculated respect for Egyptian prestige.</span></p><p><span class="ocr-ao2-span">Second, Passage A reveals real wartime friction that Cambyses actively repaired.</span> Udjahorresnet admits <mark class="ocr-quote-green">"foreigners squatting in the Temple of Neith"</mark> left <mark class="ocr-quote-green">"houses and rubbish"</mark> until Cambyses ordered them <mark class="ocr-quote-green">"expelled"</mark> and the shrine <mark class="ocr-quote-green">"purified"</mark>. <span class="ocr-ao1-span">Yet a Demotic papyrus shows he slashed state subsidies of silver, grain, cattle, and firewood to all other temples except three, breeding clerical resentment.</span></p><p><span class="ocr-ao2-span">Finally, Passage A confirms personal ceremonial piety toward native worship.</span> Visiting Sais, Cambyses <mark class="ocr-quote-green">"bowed deeply before Her Majesty, just as every king had done"</mark>—<span class="ocr-ao1-span">corroborated at Saqqara in 524 BC by the Year 6 Apis Stele and granite sarcophagus, disproving Herodotus’ bull-stabbing tale.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A first shows Cambyses governed Egypt by co-opting local elites and adopting traditional pharaonic titles.</span> Promoting former Saite fleet commander Udjahorresnet to <mark class="ocr-quote-green">&quot;Chief Physician&quot;</mark> and <mark class="ocr-quote-green">&quot;director of the palace&quot;</mark> while adopting the sacred name <mark class="ocr-quote-green">&quot;Mesuti-Re (&#39;Offspring of Ra&#39;)&quot;</mark> mirrored Cyrus’ use of Babylonian titles on the Cyrus Cylinder—showing calculated respect for Egyptian prestige.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Passage A reveals real wartime friction that Cambyses actively repaired.</span> Udjahorresnet admits <mark class="ocr-quote-green">&quot;foreigners squatting in the Temple of Neith&quot;</mark> left <mark class="ocr-quote-green">&quot;houses and rubbish&quot;</mark> until Cambyses ordered them <mark class="ocr-quote-green">&quot;expelled&quot;</mark> and the shrine <mark class="ocr-quote-green">&quot;purified&quot;</mark>. Yet a Demotic papyrus shows he slashed state subsidies of silver, grain, cattle, and firewood to all other temples except three, breeding clerical resentment.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Passage A confirms personal ceremonial piety toward native worship.</span> Visiting Sais, Cambyses <mark class="ocr-quote-green">&quot;bowed deeply before Her Majesty, just as every king had done&quot;</mark>— corroborated at Saqqara in 524 BC by the Year 6 Apis Stele and granite sarcophagus, disproving Herodotus’ bull-stabbing tale.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 2 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -161,13 +347,13 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 4</td>
         <td style="font-weight: 700;">Sept 522 BC<br><span style="color:#0369a1;">Seven Nobles and Nine Revolts</span> (KT 2.2)</td>
-        <td>Claiming Cambyses had secretly killed Bardiya years earlier, Darius and six nobles (Otanes, Gobryas) insisted an earless Median Magian named Gaumata held the throne.</td>
-        <td>Far from peaceful acceptance, nine provinces—including Persis and Babylon—immediately exploded into rebellion against Darius before he proclaimed victory at Bisitun (c. 520–519 BC).</td>
+        <td>Claiming Cambyses had secretly killed Bardiya, Darius and six nobles (Otanes, Gobryas) insisted an earless Magian Gaumata held the throne.</td>
+        <td>Instead of peace, nine provinces—including Persis and Babylon—rebelled before Darius proclaimed victory at Bisitun (c. 520–519 BC).</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 14–15</span>
@@ -177,23 +363,91 @@
         <strong>Enquiry Question:</strong> Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What crisis erupted across the empire in spring 522 BC while Cambyses was away?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>While Cambyses stayed three years in Egypt → heralds in March <strong>522 BC</strong> proclaimed brother <strong>Bardiya</strong> king</li><li>Darius and Herodotus claimed Cambyses had secretly killed <strong>Bardiya</strong> earlier → sent courtier Prexaspes to murder him</li><li>Stunned by the revolt, Cambyses rode north through Syria with spear-guard Darius → died before reaching Iran</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why are the circumstances of Cambyses’ death in summer 522 BC so suspicious?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus says Cambyses&#39; bare dagger stabbed his thigh mounting his horse → gangrene killed him twenty days later</li><li>The wound matched where Herodotus said Cambyses stabbed the Apis bull → framed his death as divine punishment</li><li>Darius&#39; Bisitun text wrote Cambyses died his own death → leaves historians split between accident, suicide, or murder</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Sept 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ruling from March to September <strong>522 BC</strong>, <strong>Bardiya</strong> cut taxes and army service for three years → won wide support</li><li>Darius claimed the king was Gaumata, an earless Median priest → Phaidyme supposedly felt his head in bed</li><li>On 29 September <strong>522 BC</strong>, Darius and six nobles stormed Sikayauvati fortress → stabbed the king to death</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius secure power when nine provinces rebelled in 522 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Darius married Cyrus&#39; daughters Atossa and Artystone plus Parmys → tied himself closely to Cyrus&#39; royal family</li><li>Darius rewarded his six fellow conspirators → claimed a shared royal ancestor named <strong>Achaemenes</strong></li><li>Provinces mourning <strong>Bardiya</strong>&#39;s tax cuts rejected the coup → nine rebellions erupted including Babylon and Persis</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 520–519 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius use the Bisitun Inscription to justify his rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Three hundred feet up at Bisitun, carvings show Darius crushing Gaumata → winged <strong>Ahuramazda</strong> floats above</li><li>Cut around <strong>520 BC</strong> in Old Persian, Elamite, and Babylonian → repeated sixty times that <strong>Ahuramazda</strong> chose Darius</li><li>Darius called nine defeated kings followers of the Lie → sent Aramaic papyrus copies to Egypt</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Darius I’s Bisitun Inscription §11 &amp; §13 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain the methods Darius I used to legitimise his rule after seizing power in 522 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Darius I’s Bisitun Inscription §11 &amp; §13 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain the methods Darius I used to legitimise his rule after seizing power in 522 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Combine religious ideology (Ahuramazda vs the Lie), anti-Gaumata propaganda (Bisitun relief + Aramaic copies), dynastic marriages (Atossa &amp; Artystone), and genealogical invention (Achaemenes). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A shows that divine election and character assassination of his rival formed the ideological core of Darius’ legitimacy campaign.</span> Because Darius was only a distant cousin—with his father Hystaspes still alive—he proclaimed sixty times at Bisitun that <mark class="ocr-quote-green">"Ahuramazda bore me aid"</mark> and <mark class="ocr-quote-green">"By the favour of Ahuramazda I became King"</mark>. <span class="ocr-ao1-span">Branding the murdered ruler <mark class="ocr-quote-green">"a Magian, Gaumata"</mark> who <mark class="ocr-quote-green">"lied to the people"</mark> turned a bloody palace coup at <mark class="ocr-quote-green">"Sikayauvati"</mark> on 29 September 522 BC into a sacred struggle against cosmic falsehood ("the Lie").</span></p><p><span class="ocr-ao2-span">Second, Darius broadcast this official version permanently across every corner of the realm.</span> <span class="ocr-ao1-span">Three hundred feet above the main Median road at Bisitun (c. 520–519 BC), he carved his foot trampling Gaumata beneath winged Ahuramazda before nine chained rebel kings in Old Persian, Elamite, and Babylonian cuneiform, and dispatched Aramaic papyrus copies to garrisons like Elephantine in Egypt—ensuring his version outlasted rivals’ claims.</span></p><p><span class="ocr-ao2-span">Finally, Darius combined military victory with dynastic and aristocratic patronage so no rival could outrank him.</span> <span class="ocr-ao1-span">Fighting nineteen battles to crush nine revolts, he married Cyrus’ daughters Atossa and Artystone alongside Bardiya’s daughter Parmys, rewarded the Seven Persian Conspirators (such as Otanes and Gobryas), and emphasised a shared royal ancestor, Achaemenes.</span></p><p><span class="ocr-ao2-span">Overall, pairing Bisitun’s divine propaganda with Cyrus’ bloodline and noble patronage proved decisive, transforming a twenty-eight-year-old usurper into the founder of an enduring dynasty.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Passage A shows that divine election and character assassination of his rival formed the ideological core of Darius’ legitimacy campaign.</span> Because Darius was only a distant cousin—with his father Hystaspes still alive—he proclaimed sixty times at Bisitun that <mark class="ocr-quote-green">&quot;Ahuramazda bore me aid&quot;</mark> and <mark class="ocr-quote-green">&quot;By the favour of Ahuramazda I became King&quot;</mark>. Branding the murdered ruler <mark class="ocr-quote-green">&quot;a Magian, Gaumata&quot;</mark> who <mark class="ocr-quote-green">&quot;lied to the people&quot;</mark> turned a bloody palace coup at <mark class="ocr-quote-green">&quot;Sikayauvati&quot;</mark> on 29 September 522 BC into a sacred struggle against cosmic falsehood (&quot;the Lie&quot;).</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Second, Darius broadcast this official version permanently across every corner of the realm.</span> Three hundred feet above the main Median road at Bisitun (c. 520–519 BC), he carved his foot trampling Gaumata beneath winged Ahuramazda before nine chained rebel kings in Old Persian, Elamite, and Babylonian cuneiform, and dispatched Aramaic papyrus copies to garrisons like Elephantine in Egypt—ensuring his version outlasted rivals’ claims.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Finally, Darius combined military victory with dynastic and aristocratic patronage so no rival could outrank him.</span> Fighting nineteen battles to crush nine revolts, he married Cyrus’ daughters Atossa and Artystone alongside Bardiya’s daughter Parmys, rewarded the Seven Persian Conspirators (such as Otanes and Gobryas), and emphasised a shared royal ancestor, Achaemenes.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, pairing Bisitun’s divine propaganda with Cyrus’ bloodline and noble patronage proved decisive, transforming a twenty-eight-year-old usurper into the founder of an enduring dynasty.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -247,7 +501,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -257,11 +511,55 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Full Key Topic 2 synthesis! Weigh the 522 BC succession crisis, frontier overstretch, and temple tax resentment against Cambyses’ monumental conquest and pharaonic integration of Egypt. Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To judge whether Cambyses II left the Persian Empire "on the verge of collapse" by 522 BC, we must separate the dangerous dynastic vacuum caused by his sudden childless death from the actual administrative, military, and provincial strength of the realm itself. While 522 BC plunged Persia into its fiercest succession crisis, blaming Cambyses for near-collapse ignores both his monumental conquest of Egypt and Darius I’s decisive role in triggering civil war.</p><p>Territorially and militarily, Cambyses left the empire vastly stronger in 522 BC than he had inherited it from Cyrus in 530 BC. Over four patient years, he built Persia’s first Mediterranean war-fleet from Phoenicia, Cyprus, and Ionian ports, welcomed Greek defector Phanes of Halicarnassus, and forged Arabian camel-water treaties across the Sinai Desert. Smashing Psammetichus III at Pelusium and capturing Memphis in 525 BC added the rich Nile Valley plus tribute from Libya, Cyrene, and Barca. Although frontier pushes toward Kush and Siwa Oasis suffered supply setbacks—and Phoenicians refused to sail against Carthage—Persia held northern Nubia and Kharga Oasis, proving imperial armies were far from broken.</p><p>Internally inside Egypt, Cambyses also achieved far greater stability than Herodotus’ later hostile tales suggest. Contemporary monuments—Udjahorresnet’s green basalt statue naming him Pharaoh "Mesuti-Re" and ordering troops out of Sais’ Temple of Neith, alongside the 524 BC Saqqara Apis Epitaph Stele and granite sarcophagus—confirm pragmatic local integration. Only his Demotic decree slashing subsidies to most temples created real priestly resentment, not nationwide rebellion.</p><p>Crucially, the empire’s sudden fragmentation in autumn 522 BC cannot be blamed purely on Cambyses. True, staying three years in Egypt weakened his grip on Iran, allowing Bardiya/Smerdis to take the throne in March 522 BC before Cambyses died childless in Syria—whether by accidental dagger gangrene or darker means ("died his own death" at Bisitun). Yet under Bardiya’s popular three-year tax and military holiday, all Asia stayed loyal; the nine explosive rebellions across Babylon, Media, Elam, and Persis erupted only AFTER Darius and six Persian nobles killed the sitting monarch at Sikayauvati on 29 September 522 BC. Overall, therefore, Cambyses bequeathed an intact, expanded four-empire superpower whose bloodiest upheaval stemmed primarily from Darius’ palace coup rather than systemic collapse.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To judge whether Cambyses II left the Persian Empire &quot;on the verge of collapse&quot; by 522 BC, we must separate the dangerous dynastic vacuum caused by his sudden childless death from the actual administrative, military, and provincial strength of the realm itself. While 522 BC plunged Persia into its fiercest succession crisis, blaming Cambyses for near-collapse ignores both his monumental conquest of Egypt and Darius I’s decisive role in triggering civil war.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Territorially and militarily, Cambyses left the empire vastly stronger in 522 BC than he had inherited it from Cyrus in 530 BC. Over four patient years, he built Persia’s first Mediterranean war-fleet from Phoenicia, Cyprus, and Ionian ports, welcomed Greek defector Phanes of Halicarnassus, and forged Arabian camel-water treaties across the Sinai Desert. Smashing Psammetichus III at Pelusium and capturing Memphis in 525 BC added the rich Nile Valley plus tribute from Libya, Cyrene, and Barca. Although frontier pushes toward Kush and Siwa Oasis suffered supply setbacks—and Phoenicians refused to sail against Carthage—Persia held northern Nubia and Kharga Oasis, proving imperial armies were far from broken.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Internally inside Egypt, Cambyses also achieved far greater stability than Herodotus’ later hostile tales suggest. Contemporary monuments—Udjahorresnet’s green basalt statue naming him Pharaoh &quot;Mesuti-Re&quot; and ordering troops out of Sais’ Temple of Neith, alongside the 524 BC Saqqara Apis Epitaph Stele and granite sarcophagus—confirm pragmatic local integration. Only his Demotic decree slashing subsidies to most temples created real priestly resentment, not nationwide rebellion.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Crucially, the empire’s sudden fragmentation in autumn 522 BC cannot be blamed purely on Cambyses. True, staying three years in Egypt weakened his grip on Iran, allowing Bardiya/Smerdis to take the throne in March 522 BC before Cambyses died childless in Syria—whether by accidental dagger gangrene or darker means (&quot;died his own death&quot; at Bisitun). Yet under Bardiya’s popular three-year tax and military holiday, all Asia stayed loyal; the nine explosive rebellions across Babylon, Media, Elam, and Persis erupted only AFTER Darius and six Persian nobles killed the sitting monarch at Sikayauvati on 29 September 522 BC. Overall, therefore, Cambyses bequeathed an intact, expanded four-empire superpower whose bloodiest upheaval stemmed primarily from Darius’ palace coup rather than systemic collapse.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

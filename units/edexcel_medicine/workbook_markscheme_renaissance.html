@@ -36,6 +36,36 @@
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -75,7 +105,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">c1500–c1700</span>
@@ -93,7 +123,7 @@
         <tbody>
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #1</td>
-        <td style="font-weight: 700; width: 28%;">c.1440<div style="color: #991b1b;">Printing Press &amp;amp; Humanist Enquiry</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1)</span></td>
+        <td style="font-weight: 700; width: 28%;">c.1440<div style="color: #991b1b;">Printing Press &amp; Humanist Enquiry</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Church Monopoly Broken</td>
         <td><strong>Right Branch &#9656;:</strong> Mass-Printed Medical Texts ▸</td>
       </tr>
@@ -102,53 +132,53 @@
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #2</td>
         <td style="font-weight: 700; width: 28%;">1543<div style="color: #991b1b;">Andreas Vesalius: De Fabrica</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.3)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Human Dissection vs Galen</td>
-        <td><strong>Right Branch &#9656;:</strong> 300+ Errors Corrected &amp;amp; Limits ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> 300+ Errors Corrected &amp; Limits ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #3</td>
         <td style="font-weight: 700; width: 28%;">1628<div style="color: #991b1b;">William Harvey: Blood Circulation</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.4)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Galen’s Liver Myth Refuted</td>
-        <td><strong>Right Branch &#9656;:</strong> Heart Pump &amp;amp; One-Way Valves ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Heart Pump &amp; One-Way Valves ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #4</td>
-        <td style="font-weight: 700; width: 28%;">1660<div style="color: #991b1b;">The Royal Society &amp;amp; Nullius in Verba</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1)</span></td>
+        <td style="font-weight: 700; width: 28%;">1660<div style="color: #991b1b;">The Royal Society &amp; Nullius in Verba</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Charles II Royal Charter</td>
-        <td><strong>Right Branch &#9656;:</strong> Peer Review &amp;amp; Transactions ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Peer Review &amp; Transactions ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #4</td>
-        <td style="font-weight: 700; width: 28%;">1661–65<div style="color: #991b1b;">Malpighi’s Capillaries &amp;amp; Hooke</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1 &amp;bull; 2.4)</span></td>
+        <td style="font-weight: 700; width: 28%;">1661–65<div style="color: #991b1b;">Malpighi’s Capillaries &amp; Hooke</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.1 • 2.4)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Early Compound Microscopes</td>
-        <td><strong>Right Branch &#9656;:</strong> Capillaries &amp;amp; Micrographia ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Capillaries &amp; Micrographia ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #5</td>
         <td style="font-weight: 700; width: 28%;">1665<div style="color: #991b1b;">Great Plague: Continuity of Ideas</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Miasma, Sin &amp;amp; Astrology</td>
-        <td><strong>Right Branch &#9656;:</strong> Transference, Herbs &amp;amp; Fires ▸</td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Miasma, Sin &amp; Astrology</td>
+        <td><strong>Right Branch &#9656;:</strong> Transference, Herbs &amp; Fires ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #6</td>
-        <td style="font-weight: 700; width: 28%;">1665<div style="color: #991b1b;">Lord Mayor’s Orders &amp;amp; Quarantine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Watchmen &amp;amp; Red Cross Doors</td>
-        <td><strong>Right Branch &#9656;:</strong> Pest Houses &amp;amp; Animal Culls ▸</td>
+        <td style="font-weight: 700; width: 28%;">1665<div style="color: #991b1b;">Lord Mayor’s Orders &amp; Quarantine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.5)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Watchmen &amp; Red Cross Doors</td>
+        <td><strong>Right Branch &#9656;:</strong> Pest Houses &amp; Animal Culls ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #7</td>
         <td style="font-weight: 700; width: 28%;">1676<div style="color: #991b1b;">Thomas Sydenham: Observationes</div><span style="font-size: 0.72rem; color: #64748b;">(KT 2.2)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Clinical Bedside Symptoms</td>
-        <td><strong>Right Branch &#9656;:</strong> Disease Species &amp;amp; Quinine ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Disease Species &amp; Quinine ▸</td>
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 2.1 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -176,38 +206,38 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1440–1476</div></td>
           <td style="width: 34%; font-weight: 700;">Why did printing break the clerical monopoly on medical learning?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Gutenberg&#39;s 1440 movable metal type press and Caxton&#39;s 1476 Westminster press → ended slow monastic hand-copying</li><li>Printed identical editions and woodcut diagrams accurately → eliminated transcription mistakes made by monk scribes</li><li>Secular workshops printed thousands of copies across borders → broke Church scriptoria control over which medical ideas spread</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Gutenberg&#39;s <strong>1440</strong> movable metal type press and Caxton&#39;s <strong>1476</strong> Westminster press → ended slow monastic hand-copying</li><li>Printed identical editions and woodcut diagrams accurately → eliminated transcription mistakes made by monk scribes</li><li>Secular workshops printed thousands of copies across borders → broke Church scriptoria control over which medical ideas spread</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1500</div></td>
           <td style="width: 34%; font-weight: 700;">How did humanism inspire physicians to challenge Galen?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Renaissance Humanism prized human observation over blind Church deference → encouraged scholars to question medieval dogma</li><li>Recovered Greek texts after Constantinople fell in 1453 → revealed centuries of corrupted medieval Latin medical translations</li><li>Revived ancient empirical curiosity → urged physicians to test Galen&#39;s anatomical claims directly through human dissection</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Renaissance Humanism prized human observation over blind Church deference → encouraged scholars to question medieval dogma</li><li>Recovered Greek texts after Constantinople fell in <strong>1453</strong> → revealed centuries of corrupted medieval Latin medical translations</li><li>Revived ancient empirical curiosity → urged physicians to test Galen&#39;s anatomical claims directly through human dissection</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1660–1662</div></td>
           <td style="width: 34%; font-weight: 700;">Why was experimental observation central to the Royal Society?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded at Gresham College in 1660 by Wren, Boyle, and Wilkins → promoted repeatable laboratory tests over bookish debate</li><li>King Charles II granted an official Royal Charter in 1662 → gave empirical science prestige and royal endorsement</li><li>Adopted the motto meaning take nobody&#39;s word for it → insisted physical proof must replace blind trust in Galen</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded at Gresham College in <strong>1660</strong> by Wren, Boyle, and Wilkins → promoted repeatable laboratory tests over bookish debate</li><li>King Charles II granted an official Royal Charter in <strong>1662</strong> → gave empirical science prestige and royal endorsement</li><li>Adopted the motto meaning take nobody&#39;s word for it → insisted physical proof must replace blind trust in Galen</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1665</div></td>
           <td style="width: 34%; font-weight: 700;">How did scientific journals speed up the exchange of medical knowledge?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry Oldenburg launched Philosophical Transactions in 1665 → created a continuous printed channel for European research</li><li>Expert committees evaluated submitted papers before publication → filtered out untested claims and raised scientific rigour</li><li>Published detailed trials on blood transfusions, respiration, and microscopy → let distant scholars replicate experiments fast</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry Oldenburg launched Philosophical Transactions in <strong>1665</strong> → created a continuous printed channel for European research</li><li>Expert committees evaluated submitted papers before publication → filtered out untested claims and raised scientific rigour</li><li>Published detailed trials on blood transfusions, respiration, and microscopy → let distant scholars replicate experiments fast</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1665–1676</div></td>
           <td style="width: 34%; font-weight: 700;">Why did 17th-century microscopes fail to transform medical treatment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hooke&#39;s 1665 Micrographia revealed plant cells and fleas while Leeuwenhoek spotted tiny animalcules in pond water and plaque</li><li>Seventeenth-century glass lenses blurred severely at high magnification → prevented clear tracking of microbes inside tissue</li><li>No physician connected animalcules to causing illness → miasma and the Four Humours continued dominating bedside treatment</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Hooke&#39;s <strong>1665</strong> Micrographia revealed plant cells and fleas while Leeuwenhoek spotted tiny animalcules in pond water and plaque</li><li>Seventeenth-century glass lenses blurred severely at high magnification → prevented clear tracking of microbes inside tissue</li><li>No physician connected animalcules to causing illness → miasma and the Four Humours continued dominating bedside treatment</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why new ideas in medicine were able to spread more rapidly in the period c1500–c1700. [12 marks]</div>
@@ -220,18 +250,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason new ideas in medicine spread more rapidly in the period c1500–c1700 was <strong>Johannes Gutenberg’s movable metal-type printing press</strong>, introduced to Westminster by William Caxton in 1476. Previously, tired monks hand-copied manuscripts slowly inside monastic scriptoria, creating frequent transcription errors and letting the Church control what was copied. Mechanical printing produced thousands of identical editions of landmark texts—such as Andreas Vesalius’s <em>De Humani Corporis Fabrica</em> (1543)—complete with sharp woodcut anatomy diagrams that travelled rapidly across European universities. Therefore, new ideas in medicine were able to spread more rapidly because printing broke monastic censorship and made accurate books widely available.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, new medical ideas spread more rapidly following the <strong>founding of the Royal Society in 1660 and its monthly journal <em>Philosophical Transactions</em> (1665)</strong>. Granted a Royal Charter by King Charles II in 1662 under the motto <em>Nullius in Verba</em> (‘Take nobody’s word for it’), Fellows insisted on repeatable physical proof rather than ancient books. Secretary Henry Oldenburg’s 1665 periodical used expert peer review and published laboratory trials—including Robert Hooke’s <em>Micrographia</em> (1665)—in clear English and Latin, letting distant scholars replicate experiments within weeks. Consequently, new ideas in medicine spread more rapidly because organised scientific journals shared verified breakthroughs quickly across Europe.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, dissemination sped up through the <strong>shift from university Latin to vernacular English medical publishing</strong>. Royal engraver Thomas Geminus copied Vesalius’s illustrations onto sharp copperplates in London in 1545, and Nicholas Udall translated the guide into everyday English in 1553. Breaking the elite Latin barrier let non-Latinate barber-surgeons, apothecaries, and householders read and apply new anatomical findings directly. As a result, new ideas in medicine spread more rapidly throughout c1500–c1700.</p>
       </div>
         </div>
@@ -254,7 +284,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 2.2 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -300,7 +330,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1676</div></td>
           <td style="width: 34%; font-weight: 700;">How did classifying diseases challenge traditional individual humoral theory?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Applied botanical taxonomy to classify illnesses into families and species → treated diseases as uniform external entities</li><li>Proved different people with the same disease showed identical core symptoms → destroyed Galen&#39;s personal humoral theory</li><li>Published Observationes Medicae in 1676 distinguishing measles from scarlet fever → founded accurate differential diagnosis</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Applied botanical taxonomy to classify illnesses into families and species → treated diseases as uniform external entities</li><li>Proved different people with the same disease showed identical core symptoms → destroyed Galen&#39;s personal humoral theory</li><li>Published Observationes Medicae in <strong>1676</strong> distinguishing measles from scarlet fever → founded accurate differential diagnosis</li></ul></td>
         </tr>
 
         <tr>
@@ -313,7 +343,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 8–9 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 8–9 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why Thomas Sydenham was an important figure in the development of medicine in the seventeenth century. [12 marks]</div>
@@ -326,18 +356,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason Thomas Sydenham was an important figure in seventeenth-century medicine was his <strong>insistence on bedside observation and classifying diseases into distinct species</strong>. Previously, Galenic theory taught that every patient suffered from a wholly personal humoral imbalance, so doctors relied on urine flasks and star charts. Known as the ‘English Hippocrates’, Sydenham tracked pulses, breathing, and rashes directly beside London sickbeds and used botanical taxonomy to prove different sufferers with the same illness shared uniform symptoms. Therefore, Thomas Sydenham was an important figure in the development of medicine because he shifted diagnosis away from bookish guesswork toward direct bedside evidence.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, Sydenham gained lasting importance through his <strong>clinical textbook <em>Observationes Medicae</em> (1676)</strong>. Drawing on careful daily case notes, he founded accurate differential diagnosis by separating measles and scarlet fever as distinct diseases for the first time, alongside precise descriptions of gout. Despite conservative opposition from the Royal College of Physicians, <em>Observationes Medicae</em> became a standard training manual for medical students across Britain and Europe for two hundred years. Consequently, Sydenham was an important figure in seventeenth-century medicine because his book taught generations of doctors how to identify specific diseases accurately.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, Sydenham was important because he <strong>championed practical treatments tested by clinical results rather than humoral rules</strong>. Rejecting traditional ‘sweating’ blankets that caused fatal heatstroke in smallpox sufferers, he opened bedroom windows and gave light broths and cool barley water, raising survival rates. He also popularised South American cinchona bark containing quinine to halt malaria fevers and liquid laudanum for pain relief, even though neither fitted Galenic categories. As a result, Thomas Sydenham was an important figure in seventeenth-century medicine because he proved real-world bedside results mattered more than ancient dogma.</p>
       </div>
         </div>
@@ -360,7 +390,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 2.3 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -394,7 +424,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1543</div></td>
           <td style="width: 34%; font-weight: 700;">Why was The Fabrica considered a masterpiece of Renaissance science?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over two hundred woodcuts from Titian&#39;s studio showed layered muscles and bones → set a new benchmark for lifelike precision</li><li>Printed in Basel by Johannes Oporinus in 1543 → reproduced identical, error-free anatomical plates across Europe</li><li>Linked detailed Latin commentary directly to numbered diagrams → let students study accurate human anatomy anywhere</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over two hundred woodcuts from Titian&#39;s studio showed layered muscles and bones → set a new benchmark for lifelike precision</li><li>Printed in Basel by Johannes Oporinus in <strong>1543</strong> → reproduced identical, error-free anatomical plates across Europe</li><li>Linked detailed Latin commentary directly to numbered diagrams → let students study accurate human anatomy anywhere</li></ul></td>
         </tr>
 
         <tr>
@@ -406,20 +436,20 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1544</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Galenist attacks drive Vesalius to resign from Padua in 1544?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Traditionalist professors treated Galen as untouchable → condemned twenty-eight-year-old Vesalius for arrogant heresy</li><li>Former Paris tutor Jacobus Sylvius claimed human bodies had degenerated since Roman times → refused to admit Galen erred</li><li>Exhausted by slander, Vesalius burned unpublished notes and quit Padua in 1544 → became court doctor to Emperor Charles V</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Traditionalist professors treated Galen as untouchable → condemned twenty-eight-year-old Vesalius for arrogant heresy</li><li>Former Paris tutor Jacobus Sylvius claimed human bodies had degenerated since Roman times → refused to admit Galen erred</li><li>Exhausted by slander, Vesalius burned unpublished notes and quit Padua in <strong>1544</strong> → became court doctor to Emperor Charles V</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1545–1553</div></td>
           <td style="width: 34%; font-weight: 700;">How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Geminus engraved Vesalius&#39;s plates in Compendiosa in 1545 → spread affordable, accurate diagrams across Tudor London</li><li>Nicholas Udall translated the text into English in 1553 → let non-Latinate guild barber-surgeons study human anatomy</li><li>Backed by Henry VIII and the 1540 Company of Barber-Surgeons → guided annual felon dissections for London trainees</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Geminus engraved Vesalius&#39;s plates in Compendiosa in <strong>1545</strong> → spread affordable, accurate diagrams across Tudor London</li><li>Nicholas Udall translated the text into English in <strong>1553</strong> → let non-Latinate guild barber-surgeons study human anatomy</li><li>Backed by Henry VIII and the <strong>1540</strong> Company of Barber-Surgeons → guided annual felon dissections for London trainees</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 11–12 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 11–12 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why Vesalius made significant breakthroughs in the understanding of human anatomy in the period c1500–c1700. [12 marks]</div>
@@ -432,18 +462,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One decisive reason Andreas Vesalius made significant breakthroughs in human anatomy was his <strong>insistence on personally dissecting human corpses rather than relying on animal texts</strong>. Breaking medieval custom where professors read Latin from high chairs while barber-surgeons cut below, twenty-two-year-old Vesalius held the scalpel himself inside Padua’s crowded dissection theatre from 1537. Checking fresh human cadavers supplied by Venetian judges against classical books exposed around 300 anatomical errors caused because Roman law had forced Galen to dissect pigs, dogs, and apes. Therefore, Andreas Vesalius made significant breakthroughs in understanding human anatomy because direct observation replaced blind obedience to ancient books.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, Vesalius achieved major breakthroughs by <strong>systematically disproving key Galenic errors about human bones and the heart</strong>. First-hand human dissection proved the human lower jaw was one fused bone rather than two halves and the breastbone (sternum) had three segments rather than seven. Most crucially, he showed the heart’s dividing wall (septum) was solid muscle with zero invisible pores through which blood could seep, directly paving the way for William Harvey’s work on circulation. Consequently, Vesalius made significant breakthroughs in sixteenth-century anatomy by establishing accurate facts about human structure.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, Vesalius turned his dissections into lasting European breakthroughs through <strong><em>De Humani Corporis Fabrica</em> (1543) and Renaissance printing</strong>. Printed in Basel by Johannes Oporinus with over 200 lifelike woodcuts from Titian’s studio, the volume matched numbered diagrams to clear Latin notes—and was swiftly copied onto copperplates in London by Thomas Geminus (1545) and translated into English by Nicholas Udall (1553). As a result, Andreas Vesalius made significant breakthroughs in the understanding of human anatomy because mass-printed visual evidence trained students and barber-surgeons across Europe.</p>
       </div>
         </div>
@@ -466,7 +496,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 2.4 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -518,14 +548,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1661</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the discovery of capillaries the final proof Harvey was right?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Lacking strong microscopes in 1628, Harvey could only hypothesise blood soaked through porous flesh from arteries into veins</li><li>Italian anatomist Marcello Malpighi examined living frog lungs with a compound microscope in 1661 → observed tiny capillary vessels</li><li>Proved blood stayed inside continuous vessels from arteries to veins → completed and vindicated Harvey&#39;s circulatory model</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Lacking strong microscopes in <strong>1628</strong>, Harvey could only hypothesise blood soaked through porous flesh from arteries into veins</li><li>Italian anatomist Marcello Malpighi examined living frog lungs with a compound microscope in <strong>1661</strong> → observed tiny capillary vessels</li><li>Proved blood stayed inside continuous vessels from arteries to veins → completed and vindicated Harvey&#39;s circulatory model</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why William Harvey’s discovery of the circulation of the blood was a major breakthrough in medicine in the seventeenth century. [12 marks]</div>
@@ -538,18 +568,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason William Harvey’s discovery was a breakthrough in seventeenth-century medicine was his <strong>live experimental proof of heart pumping and one-way venous flow</strong>. Building on his Padua tutor Girolamo Fabricius’s discovery of pocket-like valves in veins, Harvey recognised those flaps ensured blood flowed strictly back toward the heart. Because mammal hearts beat too quickly to follow, he dissected cold-blooded frogs, toads, and snakes whose slow contractions showed the heart acted as a muscular pump driving blood outward into arteries. Therefore, William Harvey’s discovery was a major breakthrough in medicine because direct observation revealed the true mechanical working of the heart.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, Harvey’s work marked a major breakthrough because <strong><em>De Motu Cordis</em> (1628) proved blood circulation using mathematics and live human tests</strong>. Measuring cardiac chambers, Harvey calculated that at two ounces per beat and seventy beats per minute, the heart pumped over 500 pints every hour—three times an adult’s weight—making it impossible for digested food in the liver to manufacture fresh blood continuously. His forearm tourniquet test on living volunteers visibly proved arterial blood entered the arm and returned strictly through valved veins. Consequently, Harvey’s discovery of the circulation of the blood was a major breakthrough because repeatable proof replaced ancient guesswork.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, Harvey’s discovery was a major breakthrough because it <strong>shattered Galen’s 1,400-year-old physiology and undermined humoral bloodletting</strong>. Proving a fixed volume of blood circulated in an endless closed loop disproved Galen’s claim that the liver burned food into blood and paved the way for Marcello Malpighi to spot microscopic capillaries in frog lungs in 1661. As a result, William Harvey’s discovery was a major breakthrough in seventeenth-century medicine because it transformed understanding of human physiology.</p>
       </div>
         </div>
@@ -572,7 +602,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–18</span>
         <span class="spec-pill">KT 2.5 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -600,7 +630,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Spring 1665</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the rich flee London while the poor suffered catastrophic mortality?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Overcrowded timber slums in St Giles had raw sewage and rubbish → bred plague-infected rat fleas</li><li>Charles II, courtiers, and wealthy merchants fled to Oxford and Salisbury → escaped urban contagion</li><li>Over thirty physicians and priests abandoned London → left 400,000 poor citizens without medical care</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Overcrowded timber slums in St Giles had raw sewage and rubbish → bred plague-infected rat fleas</li><li>Charles II, courtiers, and wealthy merchants fled to Oxford and Salisbury → escaped urban contagion</li><li>Over thirty physicians and priests abandoned London → left <strong>400,000</strong> poor citizens without medical care</li></ul></td>
         </tr>
 
         <tr>
@@ -618,20 +648,20 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1665</div></td>
           <td style="width: 34%; font-weight: 700;">Why was slaughtering cats and dogs a tragic medical mistake?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Civic officials blamed pet fur and miasma for spreading plague → ordered 200,000 cats and dogs slaughtered</li><li>Wiping out London’s natural predators allowed black rats to multiply → accelerated flea-borne plague transmission</li><li>Authorities burned pitch barrels and forced children to smoke tobacco → wasted effort fighting harmless smells</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Civic officials blamed pet fur and miasma for spreading plague → ordered <strong>200,000</strong> cats and dogs slaughtered</li><li>Wiping out London’s natural predators allowed black rats to multiply → accelerated flea-borne plague transmission</li><li>Authorities burned pitch barrels and forced children to smoke tobacco → wasted effort fighting harmless smells</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Autumn–Winter 1665</div></td>
           <td style="width: 34%; font-weight: 700;">What did 100,000 plague deaths in 1665 reveal about Renaissance medicine?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 100,000 Londoners died and filled mass pits → nearly a quarter of the city perished</li><li>Cold winter weather killed off rat fleas → nature, not physicians, ended the epidemic</li><li>Bills of Mortality exposed total therapeutic failure → anatomical science had not improved bedside disease cures</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over <strong>100,000</strong> Londoners died and filled mass pits → nearly a quarter of the city perished</li><li>Cold winter weather killed off rat fleas → nature, not physicians, ended the epidemic</li><li>Bills of Mortality exposed total therapeutic failure → anatomical science had not improved bedside disease cures</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 17–18 &bull; Question 5/6: Thematic Essay [16 marks + 4 marks SPaG &bull; 25 mins]</span>
+          <span>Pages 17–18 &bull; Question 5/6: Thematic Essay [16 marks + 4 marks SPaG • 25 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘Approaches to dealing with the Great Plague in 1665 were completely different from approaches to the Black Death in 1348.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
@@ -645,28 +675,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I strongly disagree with the statement that approaches in 1665 were ‘completely different’: while London’s municipal authorities enforced vastly more organised quarantine and civic policing in 1665 than in 1348, medical treatments, miasma prevention, and supernatural fears showed deep continuity.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, civic regulation and public enforcement during the 1665 Great Plague went far beyond anything achieved during the 1348 Black Death. In 1348, King Edward III issued royal orders against London butchery dumping and Gloucester tried locking gates, yet local government largely collapsed under rapid death rates. By contrast, London’s 1665 Plague Orders established systematic bureaucracy: armed street watchmen nailed infected households shut for forty days behind a painted foot-high red cross and ‘Lord Have Mercy Upon Us!’, female parish Searchers logged night burials for weekly Bills of Mortality, public gatherings were banned, and parish pest houses opened outside city walls. Therefore, government policing and organised containment were genuinely transformed in 1665.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, attempts to prevent contagion through cleaning the air remained rooted in the exact same miasma theory as 1348. Just as medieval councils burned fragrant herbs and tar barrels in 1349, 1665 officials burned coal, pitch, and sulphur in smoky street braziers day and night while citizens held clove-stuffed pomanders to their noses and parents pushed children to smoke clay tobacco pipes. Worse still, blaming pet fur for carrying miasma led London’s Lord Mayor to order the slaughter of 200,000 dogs and cats—wiping out rat predators and letting flea-infested black rats spread plague faster. Consequently, preventative ideas stayed stuck in medieval miasma thinking.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, religious panic, flight, and useless sickbed cures remained virtually identical because neither era knew about bacteria or rat fleas. In 1665, Londoners read comets and eclipses as divine wrath and held fasts and church prayers just as 1348 communities had done, while Charles II, courtiers, and over thirty physicians fled to Oxford and Salisbury, leaving 400,000 poorer citizens trapped inside city walls. Folk healers even copied medieval desperate cures by strapping plucked live pigeons onto blackened buboes alongside useless bleeding. As a result, human panic and medical helplessness showed strong continuity.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, approaches in 1665 were certainly not ‘completely different’: only municipal enforcement and quarantine paperwork became far more systematic, whereas underlying medical beliefs, personal prevention, and religious reactions stayed fundamentally medieval until modern bacteriology.</p>
       </div>
         </div>

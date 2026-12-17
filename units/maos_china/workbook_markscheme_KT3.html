@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #991b1b; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
         <span class="spec-pill">Key Topic 3: The Cultural Revolution and Its Aftermath, 1966–76 (1966–1976)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 3.1 &bull; Paper 3 (1HI0/32) Enquiry</span>
@@ -175,7 +198,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Mao sidelined on Second Line, called &quot;dead ancestor&quot; &amp; saw markets as capitalism</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> A bitter power struggle grew between Mao, Liu Shaoqi, and Deng Xiaoping as Mao felt sidelined like a &quot;dead ancestor&quot; and hated their market-style economic reforms.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] By 1965, a tense power struggle divided Beijing between Mao, Liu Shaoqi, and Deng Xiaoping.</li><li>Forced into semi-retirement after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping run daily economic policy.</li><li>Furious at being excluded, Mao complained Deng treated him like a &quot;dead ancestor&quot; at meetings.</li><li>[1.2] To Mao, Liu and Deng’s private plots, village markets, and factory bonuses looked like treasonable capitalism.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] By <strong>1965</strong>, a tense power struggle divided Beijing between Mao, Liu Shaoqi, and Deng Xiaoping.</li><li>Forced into semi-retirement after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping run daily economic policy.</li><li>Furious at being excluded, Mao complained Deng treated him like a &quot;dead ancestor&quot; at meetings.</li><li>[1.2] To Mao, Liu and Deng’s private plots, village markets, and factory bonuses looked like treasonable capitalism.</li></ul>
           </td>
         </tr>
 
@@ -185,7 +208,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Fear of Soviet softness, 1962–65 Socialist Education Movement &amp; anti-elitist schools</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> To pursue purification of communism against Soviet-style decay, Mao pushed the Socialist Education Movement and reform of education—both watered down by moderates.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Alongside personal survival, Mao pursued ideological purification of communism.</li><li>Horrified by Nikita Khrushchev’s Soviet reforms, Mao believed young people needed firsthand class struggle to stay pure.</li><li>In 1962–63, he launched the Socialist Education Movement sending students and cadres into villages to attack corruption and revive socialist faith.</li><li>[2.2] Mao also demanded sweeping reform of education.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Alongside personal survival, Mao pursued ideological purification of communism.</li><li>Horrified by Nikita Khrushchev’s Soviet reforms, Mao believed young people needed firsthand class struggle to stay pure.</li><li>In <strong>1962–63</strong>, he launched the Socialist Education Movement sending students and cadres into villages to attack corruption and revive socialist faith.</li><li>[2.2] Mao also demanded sweeping reform of education.</li></ul>
           </td>
         </tr>
 
@@ -205,7 +228,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Attack on Hai Rui play, May 16 Circular purging Peng Zhen &amp; July 1966 Yangtze swim</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Condemning Wu Han’s play Hai Rui let Mao pass the May Sixteenth Circular purging Peng Zhen, followed by his dramatic July 1966 Yangtze swim.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] The crisis erupted in November 1965 over Beijing historian Wu Han ’s play Hai Rui Dismissed from Office.</li><li>Mao claimed the sixteenth-century story secretly praised purged Defence Minister Peng Dehuai and mocked Mao’s Great Leap policies.</li><li>When Beijing’s mayor Peng Zhen tried protecting Wu Han, Mao outflanked him.</li><li>[4.2] In May 1966, backed by armed Lin Biao units around Beijing, Mao passed the May Sixteenth Circular purging Peng Zhen and launching the Cultural Revolution Group.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] The crisis erupted in <strong>November 1965</strong> over Beijing historian Wu Han ’s play Hai Rui Dismissed from Office.</li><li>Mao claimed the sixteenth-century story secretly praised purged Defence Minister Peng Dehuai and mocked Mao’s Great Leap policies.</li><li>When Beijing’s mayor Peng Zhen tried protecting Wu Han, Mao outflanked him.</li><li>[4.2] In <strong>May 1966</strong>, backed by armed Lin Biao units around Beijing, Mao passed the May Sixteenth Circular purging Peng Zhen and launching the Cultural Revolution Group.</li></ul>
           </td>
         </tr>
 
@@ -215,7 +238,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: &quot;Bombard the Headquarters&quot; poster, Liu demoted &amp; Sixteen Points directive</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> In August 1966, Mao’s &quot;Bombard the Headquarters&quot; poster and the Sixteen Points demoted Liu Shaoqi and summoned youth against &quot;capitalist roaders.&quot;</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Returning triumphantly to Beijing in August 1966, Mao penned his shocking wall poster, &quot;Bombard the Headquarters&quot;.</li><li>Without naming Liu Shaoqi and Deng Xiaoping outright at first, he accused top leaders of imposing a &quot;bourgeois dictatorship&quot; over student protesters during the summer.</li><li>[5.2] Within days, the Central Committee demoted Liu Shaoqi behind Lin Biao and adopted the Sixteen Points calling on youth to overthrow &quot;capitalist roaders.&quot; Thus, Mao’s struggle with Liu and Deng fused with ideological purification of communism to spark open national upheaval.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Returning triumphantly to Beijing in <strong>August 1966</strong>, Mao penned his shocking wall poster, &quot;Bombard the Headquarters&quot;.</li><li>Without naming Liu Shaoqi and Deng Xiaoping outright at first, he accused top leaders of imposing a &quot;bourgeois dictatorship&quot; over student protesters during the summer.</li><li>[5.2] Within days, the Central Committee demoted Liu Shaoqi behind Lin Biao and adopted the Sixteen Points calling on youth to overthrow &quot;capitalist roaders.&quot; Thus, Mao’s struggle with Liu and Deng fused with ideological purification of communism to spark open national upheaval.</li></ul>
           </td>
         </tr></tbody>
       </table>
@@ -239,9 +262,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a &quot;dead ancestor&quot;—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 &quot;Bombard the Headquarters&quot; poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p>
-<p style="margin: 0 0 8px 0;">A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p>
-<p style="margin: 0 0 8px 0;">Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a &quot;dead ancestor&quot;—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 &quot;Bombard the Headquarters&quot; poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>
+      </div>
         </div>
       </div>
 
@@ -260,12 +295,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p>
-<p style="margin: 0 0 8px 0;">Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu &quot;get out of the Party Central Committee.&quot;</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu &quot;get out of the Party Central Committee.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 3.2 &bull; Paper 3 (1HI0/32) Enquiry</span>
@@ -296,7 +339,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Schools closed, free trains, 8 Tiananmen rallies, Song Binbin &amp; Little Red Books</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Mao’s hold on young people grew through closing schools, free trains, and eight mass rallies of 1966 in Tiananmen Square where 11 million youths cheered Mao.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] Between August and November 1966, Mao’s hold on young people electrified China.</li><li>Schools and universities shut completely as eleven million teenagers travelled free on trains to eight colossal mass rallies of 1966 in Tiananmen Square.</li><li>Waving crimson Little Red Books, weeping youths cheered Mao like a living god.</li><li>[1.2] During the first rally, teenager Song Binbin pinned a Red Guard armband onto Mao’s sleeve, turning students into Chairman Mao’s personal shock troops.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] Between August and <strong>November 1966</strong>, Mao’s hold on young people electrified China.</li><li>Schools and universities shut completely as eleven million teenagers travelled free on trains to eight colossal mass rallies of <strong>1966</strong> in Tiananmen Square.</li><li>Waving crimson Little Red Books, weeping youths cheered Mao like a living god.</li><li>[1.2] During the first rally, teenager Song Binbin pinned a Red Guard armband onto Mao’s sleeve, turning students into Chairman Mao’s personal shock troops.</li></ul>
           </td>
         </tr>
 
@@ -316,7 +359,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Central Cultural Revolution Group, Jan 1967 Shanghai Storm &amp; toppled Party bosses</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Soon Mao’s radical wife Jiang Qing and her Central Cultural Revolution Group steered the attack on the CCP itself.</li><li>Using fierce speeches and dazibao posters, Jiang urged Red Guards and rebel factory workers to seize provincial government offices and expose &quot;capitalist roaders&quot; inside every ministry.</li><li>[3.2] In January 1967, Shanghai radicals toppled the city’s municipal Party committee during the January Storm, inspiring seizures across China.</li><li>Provincial governors, mayors, and veteran Long March commanders were dragged out in dunce caps to be spat upon and beaten by teenagers.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Soon Mao’s radical wife Jiang Qing and her Central Cultural Revolution Group steered the attack on the CCP itself.</li><li>Using fierce speeches and dazibao posters, Jiang urged Red Guards and rebel factory workers to seize provincial government offices and expose &quot;capitalist roaders&quot; inside every ministry.</li><li>[3.2] In <strong>January 1967</strong>, Shanghai radicals toppled the city’s municipal Party committee during the January Storm, inspiring seizures across China.</li><li>Provincial governors, mayors, and veteran Long March commanders were dragged out in dunce caps to be spat upon and beaten by teenagers.</li></ul>
           </td>
         </tr>
 
@@ -326,7 +369,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: House raids, struggle sessions, wooden placards, belt beatings &amp; Lao She’s death</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> The use of terror featured house raids, struggle sessions, heavy placards, and belt beatings—driving Beijing novelist Lao She and thousands to their deaths.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Across campuses and alleys, the use of terror spiralled brutally out of control during &quot;Red August&quot; 1966 and beyond.</li><li>Anyone tagged a &quot;black element&quot;—landlords’ descendants, teachers, doctors, or writers—faced midnight house raids and violent struggle sessions inside schoolyards.</li><li>[4.2] Victims were paraded in heavy wooden placards, forced into painful &quot;jet-plane&quot; crouching positions, and beaten with brass-buckled belts.</li><li>Beijing’s beloved novelist Lao She drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Across campuses and alleys, the use of terror spiralled brutally out of control during &quot;Red August&quot; <strong>1966</strong> and beyond.</li><li>Anyone tagged a &quot;black element&quot;—landlords’ descendants, teachers, doctors, or writers—faced midnight house raids and violent struggle sessions inside schoolyards.</li><li>[4.2] Victims were paraded in heavy wooden placards, forced into painful &quot;jet-plane&quot; crouching positions, and beaten with brass-buckled belts.</li><li>Beijing’s beloved novelist Lao She drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide.</li></ul>
           </td>
         </tr>
 
@@ -336,7 +379,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Factional split, stolen PLA guns, street battles in Wuhan &amp; embassy attacks</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Growth of anarchy erupted when rival Red Guard factions seized PLA weapons and fought street battles in Wuhan and Chongqing, crippling government order.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] By 1967, growth of anarchy threatened to tear China apart.</li><li>Having crushed teachers and Party officials, rival Red Guard factions turned fiercely on one another, each claiming to be Mao’s truest defenders.</li><li>Splits emerged between children of senior officials and rebellious working-class youths.</li><li>[5.2] Armed factions raided People’s Liberation Army depots for rifles, machine guns, and even artillery, fighting bloody street battles across Chongqing, Guangzhou, and Wuhan in July 1967.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] By <strong>1967</strong>, growth of anarchy threatened to tear China apart.</li><li>Having crushed teachers and Party officials, rival Red Guard factions turned fiercely on one another, each claiming to be Mao’s truest defenders.</li><li>Splits emerged between children of senior officials and rebellious working-class youths.</li><li>[5.2] Armed factions raided People’s Liberation Army depots for rifles, machine guns, and even artillery, fighting bloody street battles across Chongqing, Guangzhou, and Wuhan in <strong>July 1967</strong>.</li></ul>
           </td>
         </tr></tbody>
       </table>
@@ -360,9 +403,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan &quot;To rebel is justified!&quot; turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p>
-<p style="margin: 0 0 8px 0;">A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple &quot;capitalist roaders&quot;—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p>
-<p style="margin: 0 0 8px 0;">Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan &quot;To rebel is justified!&quot; turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple &quot;capitalist roaders&quot;—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>
+      </div>
         </div>
       </div>
 
@@ -381,12 +436,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p>
-<p style="margin: 0 0 8px 0;">Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 3.3 &bull; Paper 3 (1HI0/32) Enquiry</span>
@@ -417,7 +480,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: 60%+ cadres purged, Revolutionary Committees, Liu died in cell &amp; Deng exiled</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation, and Deng exiled to Jiangxi.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] Far-reaching political effects began with the purging of the CCP, Liu Shaoqi, and Deng Xiaoping.</li><li>Over sixty per cent of senior Party officials lost posts, while provincial governments were replaced by army-backed Revolutionary Committees.</li><li>Tagged &quot;China’s Khrushchev,&quot; Liu Shaoqi endured brutal beatings, expulsion from the Party in 1968, and agonising death inside an isolation cell in 1969.</li><li>[1.2] Deng Xiaoping, attacked as the &quot;Number Two Capitalist Roader,&quot; barely escaped execution.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] Far-reaching political effects began with the purging of the CCP, Liu Shaoqi, and Deng Xiaoping.</li><li>Over sixty per cent of senior Party officials lost posts, while provincial governments were replaced by army-backed Revolutionary Committees.</li><li>Tagged &quot;China’s Khrushchev,&quot; Liu Shaoqi endured brutal beatings, expulsion from the Party in <strong>1968</strong>, and agonising death inside an isolation cell in <strong>1969</strong>.</li><li>[1.2] Deng Xiaoping, attacked as the &quot;Number Two Capitalist Roader,&quot; barely escaped execution.</li></ul>
           </td>
         </tr>
 
@@ -427,7 +490,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: 1969 Ninth Congress named heir; Mao suspected PLA power; Project 571 &amp; 1971 crash</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Lin Biao rose as Mao’s named 1969 successor via PLA backing before falling under suspicion of plotting Project 571 and crashing fatally in Mongolia in 1971.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Shocking political effects also included the rise and fall of Marshal Lin Biao.</li><li>Having backed Mao with PLA troops and the Little Red Book, Defence Minister Lin became Mao’s constitutional successor at the Ninth Party Congress in April 1969.</li><li>Army generals filled half the Politburo.</li><li>[2.2] Yet Mao soon grew suspicious of Lin’s enormous military power and quietly undercut his allies.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Shocking political effects also included the rise and fall of Marshal Lin Biao.</li><li>Having backed Mao with PLA troops and the Little Red Book, Defence Minister Lin became Mao’s constitutional successor at the Ninth Party Congress in <strong>April 1969</strong>.</li><li>Army generals filled half the Politburo.</li><li>[2.2] Yet Mao soon grew suspicious of Lin’s enormous military power and quietly undercut his allies.</li></ul>
           </td>
         </tr>
 
@@ -437,7 +500,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Family denunciations, universities shut 4 years, 130m missed schooling &amp; Lost Generation</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Deep social effects scarred families and communities across China.</li><li>Children denounced parents at street rallies, millions of urban homes were split by political exile, and fear of betrayal poisoned neighbourly trust.</li><li>Nowhere was damage sharper than the severe impact on education.</li><li>[3.2] Universities shut completely for four years, entrance exams stayed cancelled until 1977, and 130 million pupils missed regular schooling.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Deep social effects scarred families and communities across China.</li><li>Children denounced parents at street rallies, millions of urban homes were split by political exile, and fear of betrayal poisoned neighbourly trust.</li><li>Nowhere was damage sharper than the severe impact on education.</li><li>[3.2] Universities shut completely for four years, entrance exams stayed cancelled until <strong>1977</strong>, and <strong>130 million</strong> pupils missed regular schooling.</li></ul>
           </td>
         </tr>
 
@@ -447,7 +510,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Railways clogged, wage bonuses scrapped, experts swept floors &amp; 14% drop in 1967</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Economic effects cut 1967 industrial output by 14% as railways stalled, wage bonuses ended, and skilled technicians were removed to do menial labour.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Severe economic effects hit urban production through chaotic changes in industry and the removal of technicians.</li><li>Railway networks clogged up hauling eleven million Red Guards across China free, coal shipments stalled, and radical committees attacked wage incentives as &quot;bourgeois economism.&quot; [4.2] Skilled factory managers, scientists, and engineers were denounced as &quot;stinking ninth-category&quot; intellectuals, dragged from laboratories to sweep floors or clean toilets.</li><li>Without technical experts and amidst bitter factory clashes, industrial output plunged nearly fourteen per cent in 1967 alone before recovering unevenly.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Severe economic effects hit urban production through chaotic changes in industry and the removal of technicians.</li><li>Railway networks clogged up hauling eleven million Red Guards across China free, coal shipments stalled, and radical committees attacked wage incentives as &quot;bourgeois economism.&quot; [4.2] Skilled factory managers, scientists, and engineers were denounced as &quot;stinking ninth-category&quot; intellectuals, dragged from laboratories to sweep floors or clean toilets.</li><li>Without technical experts and amidst bitter factory clashes, industrial output plunged nearly fourteen per cent in <strong>1967</strong> alone before recovering unevenly.</li></ul>
           </td>
         </tr>
 
@@ -457,7 +520,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: 17m urban youths strained village grain while Zhou kept 1962 production teams steady</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Moving 17 million urban youths to villages strained commune rations, though Zhou Enlai preserved basic production teams to prevent famine while peasant incomes stagnated.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Rural areas felt mixed economic disruption from the move to the countryside and the impact on farming after 1968.</li><li>Sending roughly seventeen million urban youths, plus exiled managers and teachers, down to poor villages placed extra mouths on fragile commune rations while inexperienced teenagers struggled with ploughs.</li><li>[5.2] Even so, unlike 1958’s famine catastrophe, grain harvests stayed broadly steady because Premier Zhou Enlai kept basic 1962 production teams intact and prevented backyard-furnace chaos.</li><li>Still, strict bans on private plots and rural markets left peasant incomes stagnant throughout the decade.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Rural areas felt mixed economic disruption from the move to the countryside and the impact on farming after <strong>1968</strong>.</li><li>Sending roughly seventeen million urban youths, plus exiled managers and teachers, down to poor villages placed extra mouths on fragile commune rations while inexperienced teenagers struggled with ploughs.</li><li>[5.2] Even so, unlike <strong>1958</strong>’s famine catastrophe, grain harvests stayed broadly steady because Premier Zhou Enlai kept basic <strong>1962</strong> production teams intact and prevented backyard-furnace chaos.</li><li>Still, strict bans on private plots and rural markets left peasant incomes stagnant throughout the decade.</li></ul>
           </td>
         </tr></tbody>
       </table>
@@ -481,9 +544,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p>
-<p style="margin: 0 0 8px 0;">A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred &quot;Lost Generation&quot; lacking doctors, teachers, and engineers.</p>
-<p style="margin: 0 0 8px 0;">Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as &quot;bourgeois economism,&quot; and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred &quot;Lost Generation&quot; lacking doctors, teachers, and engineers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as &quot;bourgeois economism,&quot; and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>
+      </div>
         </div>
       </div>
 
@@ -502,12 +577,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p>
-<p style="margin: 0 0 8px 0;">Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan &quot;Smash Economism.&quot;</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan &quot;Smash Economism.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 3.4 &bull; Paper 3 (1HI0/32) Enquiry</span>
@@ -538,7 +621,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Halted railways, Soviet border fears, rivals smashed &amp; PLA disarmed universities</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] By mid-1968, key causes of the end of the Red Guards forced Mao’s hand.</li><li>Factional street battles had halted railways and coal mines, while Soviet border skirmishes loomed dangerously in the north.</li><li>Realising teenagers had smashed Party rivals, Mao ordered restoration of order by the People’s Liberation Army.</li><li>[1.2] Soldiers occupied universities and disarmed rival gangs; at Tsinghua University, PLA-backed teams crushed student resistance directly.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[1.1] By mid-<strong>1968</strong>, key causes of the end of the Red Guards forced Mao’s hand.</li><li>Factional street battles had halted railways and coal mines, while Soviet border skirmishes loomed dangerously in the north.</li><li>Realising teenagers had smashed Party rivals, Mao ordered restoration of order by the People’s Liberation Army.</li><li>[1.2] Soldiers occupied universities and disarmed rival gangs; at Tsinghua University, PLA-backed teams crushed student resistance directly.</li></ul>
           </td>
         </tr>
 
@@ -548,7 +631,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Dec 1968 campaign sent 17m teens to frontier farms without university or city hukou</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> The ‘Up to the mountains &amp; down to the villages’ campaign removed 17 million unemployed youths from cities to frontier farms, quietly breeding disillusionment.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai.</li><li>In December 1968, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as revolutionary education to remove volatile teenagers quietly from urban streets.</li><li>[2.2] Over seventeen million urban youths, known as zhiqing, boarded trains for distant frontier farms in Heilongjiang, Inner Mongolia, and Yunnan.</li><li>Stranded in mud huts for years without university access or city hukou permits, disillusioned young people silently doubted Mao’s promises.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[2.1] Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai.</li><li>In <strong>December 1968</strong>, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as revolutionary education to remove volatile teenagers quietly from urban streets.</li><li>[2.2] Over seventeen million urban youths, known as zhiqing, boarded trains for distant frontier farms in Heilongjiang, Inner Mongolia, and Yunnan.</li><li>Stranded in mud huts for years without university access or city hukou permits, disillusioned young people silently doubted Mao’s promises.</li></ul>
           </td>
         </tr>
 
@@ -558,7 +641,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: 1972 Nixon summit, rehabilitated experts, Deng’s 1973 return &amp; Four Modernisations</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Following Lin Biao’s 1971 crash, Mao needed steady hands to rebuild government and break China’s diplomatic isolation.</li><li>This spurred the increased influence of Zhou Enlai, who welcomed US President Richard Nixon to Beijing in February 1972 and gradually rehabilitated veteran officials and engineers.</li><li>[3.2] Dying of cancer, Zhou persuaded Mao to approve the return to power of Deng Xiaoping in 1973–74.</li><li>Appointed First Vice-Premier, Deng backed Zhou’s Four Modernisations —reviving agriculture, industry, defence, and science—earning furious hatred from Mao’s radical circle.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[3.1] Following Lin Biao’s <strong>1971</strong> crash, Mao needed steady hands to rebuild government and break China’s diplomatic isolation.</li><li>This spurred the increased influence of Zhou Enlai, who welcomed US President Richard Nixon to Beijing in <strong>February 1972</strong> and gradually rehabilitated veteran officials and engineers.</li><li>[3.2] Dying of cancer, Zhou persuaded Mao to approve the return to power of Deng Xiaoping in <strong>1973–74</strong>.</li><li>Appointed First Vice-Premier, Deng backed Zhou’s Four Modernisations —reviving agriculture, industry, defence, and science—earning furious hatred from Mao’s radical circle.</li></ul>
           </td>
         </tr>
 
@@ -568,7 +651,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: Jiang Qing’s Shanghai quartet, anti-Confucius press, 1976 Zhou mourning &amp; Sept Mao death</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> The Gang of Four used media power to purge Deng again after April 1976 Tiananmen protests for Zhou, leaving Hua Guofeng facing them at Mao’s September 1976 death.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Meanwhile, radical propaganda remained locked under the ‘Gang of Four’ —Mao’s wife Jiang Qing alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen.</li><li>Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns.</li><li>[4.2] When Zhou Enlai died in January 1976, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more.</li><li>Five months later, on 9 September 1976, the death of Mao left moderate successor Hua Guofeng facing the Gang of Four.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[4.1] Meanwhile, radical propaganda remained locked under the ‘Gang of Four’ —Mao’s wife Jiang Qing alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen.</li><li>Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns.</li><li>[4.2] When Zhou Enlai died in <strong>January 1976</strong>, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more.</li><li>Five months later, on <strong>9 September 1976</strong>, the death of Mao left moderate successor Hua Guofeng facing the Gang of Four.</li></ul>
           </td>
         </tr>
 
@@ -578,7 +661,7 @@
           <td>
             <div style="font-weight: 700; color: #0f284e; margin-bottom: 3px;">Shorthand Key: 6 Oct 1976 bloodless arrest by Hua &amp; marshals, public celebration &amp; Deng’s 1978 comeback</div>
             <div style="font-size: 0.77rem; color: #334155; margin-bottom: 4px;"><em>Summary:</em> In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four without bloodshed, sparking public celebration and paving Deng Xiaoping’s eventual rise.</div>
-            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Barely four weeks after Mao’s funeral, the dramatic fall of the ‘ Gang of Four ’ ended ten years of Cultural Revolution turmoil.</li><li>Acting swiftly with veteran marshals and elite palace guards on 6 October 1976, Chairman Hua Guofeng arrested Jiang Qing and her three Shanghai allies without firing a shot.</li><li>[5.2] Crowds celebrated openly across Beijing and Shanghai, holding up four crabs to mock the fallen radicals.</li><li>Within two years, rehabilitated Deng Xiaoping outmanoeuvred Hua Guofeng—preparing to dismantle communes and launch China’s modern economic opening.</li></ul>
+            <ul style="margin: 0; padding-left: 16px;"><li>[5.1] Barely four weeks after Mao’s funeral, the dramatic fall of the ‘ Gang of Four ’ ended ten years of Cultural Revolution turmoil.</li><li>Acting swiftly with veteran marshals and elite palace guards on <strong>6 October 1976</strong>, Chairman Hua Guofeng arrested Jiang Qing and her three Shanghai allies without firing a shot.</li><li>[5.2] Crowds celebrated openly across Beijing and Shanghai, holding up four crabs to mock the fallen radicals.</li><li>Within two years, rehabilitated Deng Xiaoping outmanoeuvred Hua Guofeng—preparing to dismantle communes and launch China’s modern economic opening.</li></ul>
           </td>
         </tr></tbody>
       </table>
@@ -602,9 +685,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p>
-<p style="margin: 0 0 8px 0;">A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p>
-<p style="margin: 0 0 8px 0;">Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>
+      </div>
         </div>
       </div>
 
@@ -623,12 +718,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p>
-<p style="margin: 0 0 8px 0;">Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 3 Assessment &bull; Linked Topic: lesson_3_2</span>
@@ -655,8 +758,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B is very useful because it demonstrates how Mao staged his July 1966 Yangtze River swim to signal vigorous leadership ahead of launching the Cultural Revolution. Sidelined by Liu Shaoqi and Deng Xiaoping after the Great Leap Forward, Mao used dramatic visual spectacles to rally youth directly behind him. As official Xinhua state photography, its purpose was propaganda—exaggerating Mao’s effortless athleticism—yet that calculated publicity proves why Mao bypassed cautious Beijing bureaucrats.</p>
-<p style="margin: 0 0 8px 0;">Source C is equally useful because the August 1966 Sixteen Points Directive reveals the twin motives driving Mao’s upheaval. It pairs ideological fear that “old ideas” were corrupting youth—explaining why Mao pushed the Socialist Education Movement and the reform of education—with an open command to “overthrow those persons in authority who are taking the capitalist road”, meaning Liu Shaoqi and Deng Xiaoping. Being an official CCP directive, it cloaks personal faction fighting in lofty revolutionary language, yet accurately captures Mao’s declared targets.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is very useful because it demonstrates how Mao staged his July 1966 Yangtze River swim to signal vigorous leadership ahead of launching the Cultural Revolution. Sidelined by Liu Shaoqi and Deng Xiaoping after the Great Leap Forward, Mao used dramatic visual spectacles to rally youth directly behind him. As official Xinhua state photography, its purpose was propaganda—exaggerating Mao’s effortless athleticism—yet that calculated publicity proves why Mao bypassed cautious Beijing bureaucrats.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because the August 1966 Sixteen Points Directive reveals the twin motives driving Mao’s upheaval. It pairs ideological fear that “old ideas” were corrupting youth—explaining why Mao pushed the Socialist Education Movement and the reform of education—with an open command to “overthrow those persons in authority who are taking the capitalist road”, meaning Liu Shaoqi and Deng Xiaoping. Being an official CCP directive, it cloaks personal faction fighting in lofty revolutionary language, yet accurately captures Mao’s declared targets.</p>
+      </div>
         </div>
       </div>
 
@@ -673,7 +784,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The main difference between the interpretations concerns whether Mao’s primary motive in 1966 was personal political power or ideological purity. Interpretation 1 argues Mao acted to defeat Liu Shaoqi and Deng Xiaoping after being sidelined following the Great Famine. Conversely, Interpretation 2 contends Mao genuinely feared China was sliding into Soviet-style bureaucracy and wanted to purify communism and transform elitist education.</p>
+          <p class="wagoll-single-p">The main difference between the interpretations concerns whether Mao’s primary motive in 1966 was personal political power or ideological purity. Interpretation 1 argues Mao acted to defeat Liu Shaoqi and Deng Xiaoping after being sidelined following the Great Famine. Conversely, Interpretation 2 contends Mao genuinely feared China was sliding into Soviet-style bureaucracy and wanted to purify communism and transform elitist education.</p>
         </div>
       </div>
 
@@ -689,7 +800,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The two interpretations differ because the historians prioritised different strands of evidence from 1966. Interpretation 1 focuses on Mao’s personal political manoeuvre—matching Source B’s staged Yangtze publicity triumph and Source C’s command to overthrow senior “persons in authority” like Liu and Deng. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas” and its aim to transform education, literature, and revolutionary youth.</p>
+          <p class="wagoll-single-p">The two interpretations differ because the historians prioritised different strands of evidence from 1966. Interpretation 1 focuses on Mao’s personal political manoeuvre—matching Source B’s staged Yangtze publicity triumph and Source C’s command to overthrow senior “persons in authority” like Liu and Deng. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas” and its aim to transform education, literature, and revolutionary youth.</p>
         </div>
       </div>
 
@@ -709,9 +820,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation 1 carries strong weight because Mao’s personal political authority had visibly eroded after 1962. Interpretation 1 uses blunt, unsentimental words—“ruthless power struggle” and “destroy Liu and Deng”—to expose political self-preservation behind revolutionary slogans. Following the Great Famine, Liu Shaoqi became Head of State and Deng Xiaoping ran daily Party business, quietly restoring private family plots and industrial bonuses. Mao complained furiously that Deng treated him like a dead ancestor at meetings. By ordering attacks on Beijing historian Wu Han’s play Hai Rui Dismissed from Office—seen as coded praise for purged critic Peng Dehuai—and swimming the Yangtze in July 1966, Mao outflanked the Party machine to purge Liu and Deng.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, Interpretation 2 reveals that personal ambition alone cannot explain why Mao launched such an unprecedented social storm instead of a quiet Politburo purge. Interpretation 2’s sober phrasing—“ideological terror” and “purify communism”—captures Mao’s genuine dread that China would copy Khrushchev’s post-Stalin USSR by raising a privileged class of city bureaucrats and technical experts. Between 1962 and 1965, Mao tried top-down Socialist Education Movement campaigns and backed Jiang Qing’s revolutionary model operas, yet local cadres dragged their feet. Convinced urban schools favoured middle-class children over peasant youth, Mao believed only mass student rebellion could smash old attitudes and test a new revolutionary generation.</p>
-<p style="margin: 0 0 8px 0;">Overall, I mostly agree with Interpretation 1 because power and ideology were inseparable inside Mao’s mind. To Mao, Liu and Deng’s pragmatic economic recovery was both a personal humiliation and proof that “capitalist roaders” were betraying socialism. While fear of Soviet-style decay shaped the Cultural Revolution’s anti-elitist targets in schools and culture, Mao’s immediate determination to reclaim unchallenged control over his succession drove him to unleash the Red Guards in summer 1966.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>Interpretation 1 carries strong weight because Mao’s personal political authority had visibly eroded after 1962. Interpretation 1 uses blunt, unsentimental words—“ruthless power struggle” and “destroy Liu and Deng”—to expose political self-preservation behind revolutionary slogans. Following the Great Famine, Liu Shaoqi became Head of State and Deng Xiaoping ran daily Party business, quietly restoring private family plots and industrial bonuses. Mao complained furiously that Deng treated him like a dead ancestor at meetings. By ordering attacks on Beijing historian Wu Han’s play Hai Rui Dismissed from Office—seen as coded praise for purged critic Peng Dehuai—and swimming the Yangtze in July 1966, Mao outflanked the Party machine to purge Liu and Deng.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>Nevertheless, Interpretation 2 reveals that personal ambition alone cannot explain why Mao launched such an unprecedented social storm instead of a quiet Politburo purge. Interpretation 2’s sober phrasing—“ideological terror” and “purify communism”—captures Mao’s genuine dread that China would copy Khrushchev’s post-Stalin USSR by raising a privileged class of city bureaucrats and technical experts. Between 1962 and 1965, Mao tried top-down Socialist Education Movement campaigns and backed Jiang Qing’s revolutionary model operas, yet local cadres dragged their feet. Convinced urban schools favoured middle-class children over peasant youth, Mao believed only mass student rebellion could smash old attitudes and test a new revolutionary generation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Overall, I mostly agree with Interpretation 1 because power and ideology were inseparable inside Mao’s mind. To Mao, Liu and Deng’s pragmatic economic recovery was both a personal humiliation and proof that “capitalist roaders” were betraying socialism. While fear of Soviet-style decay shaped the Cultural Revolution’s anti-elitist targets in schools and culture, Mao’s immediate determination to reclaim unchallenged control over his succession drove him to unleash the Red Guards in summer 1966.</p>
+      </div>
         </div>
       </div>
     </div>

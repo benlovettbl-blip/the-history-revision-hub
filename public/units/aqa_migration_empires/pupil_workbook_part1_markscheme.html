@@ -12,18 +12,25 @@
     @page { size: A4 portrait; margin: 0; }
     body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     .ms-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       overflow: hidden; page-break-after: always; break-after: page;
-      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: flex-start;
       background: #ffffff;
     }
     .ms-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     .ms-hdr { border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: baseline; }
     .ms-panel { border: 1.2px solid #cbd5e1; border-radius: 4px; overflow: hidden; margin-bottom: 5px; background: #ffffff; }
-    .ms-bar { background: #0f284e; color: #ffffff; padding: 2.5px 8px; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
+    .ms-bar { background: #0f284e; color: #ffffff; padding: calc(2.5px * var(--s)) 8px; font-size: calc(7.2pt * var(--s)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
     .ms-bar.red { background: #991b1b; }
-    .ms-body { padding: 5px 8px; font-size: 7.5pt; line-height: 1.3; color: #1e293b; }
-    .ms-footer { border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
+    .ms-body { padding: calc(5px * var(--s)) 8px; font-size: calc(7.5pt * var(--s)); line-height: 1.3; color: #1e293b; }
+    .ms-factor-table { width: 100%; border-collapse: collapse; font-size: calc(7.35pt * var(--s)); line-height: 1.28; }
+    .ms-factor-table th, .ms-factor-table td { padding: calc(3.5px * var(--s)) 6px; border: 1px solid #cbd5e1; text-align: left; }
+    .ms-stage-body { font-size: calc(7.25pt * var(--s)); line-height: 1.26; }
+    .ms-exam-body { display: flex; flex-direction: column; gap: calc(4px * var(--s)); font-size: calc(7.25pt * var(--s)); line-height: 1.27; }
+    .ms-p6-essay { font-size: calc(6.95pt * var(--s)); line-height: 1.24; }
+    .ms-p6-recall { display: grid; grid-template-columns: 1fr 1fr; gap: calc(3px * var(--s)) 10px; font-size: calc(6.9pt * var(--s)); line-height: 1.22; }
+    .ms-footer { margin-top: auto; border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
   </style>
 
 </head>
@@ -31,9 +38,9 @@
   
   <div class="ms-page">
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
-      <div class="ms-hdr">
+      <div class="ms-hdr" data-department-name="The History Department">
         <div>
-          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Teacher Mark Scheme &amp; Model Solutions &bull; Part 1 (c790–c1500)</div>
+          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;"><span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Model Solutions &bull; Part 1 (c790–c1500)</div>
           <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">Conquered and Conquerors — Workbook Answer Key</h1>
         </div>
         <span style="background:#0f284e;color:#fff;font-size:7.4pt;font-weight:900;padding:2px 8px;border-radius:3px;">Matches 16p Pupil Workbook</span>
@@ -52,50 +59,50 @@
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar red"><span>Page 12 Answer Key &bull; 7-Factor Thematic Workout Exemplar Responses</span><span>Model Factor Examples</span></div>
         <div class="ms-body">
-          <table style="width:100%;border-collapse:collapse;font-size:7.35pt;">
+          <table class="ms-factor-table">
             <thead>
               <tr style="background:#f1f5f9;">
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:27mm;">Factor</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;">Core Part 1 Focus</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:54mm;">Accepted Student Example (Col. 3)</th>
+                <th style="width:27mm;">Factor</th>
+                <th>Core Part 1 Focus</th>
+                <th style="width:54mm;">Accepted Student Example (Col. 3)</th>
               </tr>
             </thead>
             <tbody>
               
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">War</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">865 Great Heathen Army, Hastings (1066), Bouvines (1214), and Crécy/Castillon forced border pivots.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">793 Lindisfarne &amp; 878 Edington</td>
+                    <td style="font-weight:800;color:#0f284e;">War</td>
+                    <td>865 Great Heathen Army, Hastings (1066), Bouvines (1214), and Crécy/Castillon forced border pivots.</td>
+                    <td style="font-weight:700;">793 Lindisfarne &amp; 878 Edington</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Religion</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Monastic raids, Guthrum’s Christian baptism, papal backing in 1066 &amp; Joan of Arc’s Orléans revival.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Guthrum’s baptism &amp; Church tax</td>
+                    <td style="font-weight:800;color:#0f284e;">Religion</td>
+                    <td>Monastic raids, Guthrum’s Christian baptism, papal backing in 1066 &amp; Joan of Arc’s Orléans revival.</td>
+                    <td style="font-weight:700;">Guthrum’s baptism &amp; Church tax</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Government</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Alfred’s burhs &amp; Watling Street law, 1086 Domesday survey, Magna Carta &amp; 1362 Statute of Pleading.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1086 Domesday &amp; Watling Street</td>
+                    <td style="font-weight:800;color:#0f284e;">Government</td>
+                    <td>Alfred’s burhs &amp; Watling Street law, 1086 Domesday survey, Magna Carta &amp; 1362 Statute of Pleading.</td>
+                    <td style="font-weight:700;">1086 Domesday &amp; Watling Street</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Economic Resources</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Thin Nordic land hunger, Cuerdale silver trade, Rouen finance, Cotswold wool &amp; Flemish cloth weavers.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Gascon wine &amp; Flemish weavers</td>
+                    <td style="font-weight:800;color:#0f284e;">Economic Resources</td>
+                    <td>Thin Nordic land hunger, Cuerdale silver trade, Rouen finance, Cotswold wool &amp; Flemish cloth weavers.</td>
+                    <td style="font-weight:700;">Gascon wine &amp; Flemish weavers</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Science &amp; Tech</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Clinker-built Viking longships, Norman motte-and-bailey castles, Welsh longbows &amp; 1450s cannons.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Clinker longships &amp; stone burhs</td>
+                    <td style="font-weight:800;color:#0f284e;">Science &amp; Tech</td>
+                    <td>Clinker-built Viking longships, Norman motte-and-bailey castles, Welsh longbows &amp; 1450s cannons.</td>
+                    <td style="font-weight:700;">Clinker longships &amp; stone burhs</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Ideas</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Dual English/Danish wergild, colonial claims over Ireland &amp; emergent English-language identity.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Dual English/Danish laws &amp; Pale</td>
+                    <td style="font-weight:800;color:#0f284e;">Ideas</td>
+                    <td>Dual English/Danish wergild, colonial claims over Ireland &amp; emergent English-language identity.</td>
+                    <td style="font-weight:700;">Dual English/Danish laws &amp; Pale</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Role of Individuals</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Alfred, King Cnut, Emma of Normandy, Henry II, Strongbow &amp; Aoife, King John, Henry V &amp; Chaucer.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">King Alfred, Emma, Eleanor &amp; Aoife</td>
+                    <td style="font-weight:800;color:#0f284e;">Role of Individuals</td>
+                    <td>Alfred, King Cnut, Emma of Normandy, Henry II, Strongbow &amp; Aoife, King John, Henry V &amp; Chaucer.</td>
+                    <td style="font-weight:700;">King Alfred, Emma, Eleanor &amp; Aoife</td>
                   </tr>
             </tbody>
           </table>
@@ -105,7 +112,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -119,15 +126,15 @@
       </div>
 
       <div class="ms-panel">
-        <div class="ms-bar"><span>Verso p. 4 Cornell Model Notes (Questions 1–5 Indicative Triggers)</span><span>Check Student Shorthand</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
-          <div style="margin-bottom:2.2px;"><strong>Q1 (Coastal Raids and Longships):</strong> 793 Lindisfarne raid &bull; Shallow-hulled longships &bull; Divided English kingdoms &mdash; <em>Why could early Viking raiders strike Lindisfarne (793) almost unopposed?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Land Hunger and Conquest):</strong> Scarce Nordic farmland &bull; Fertile eastern plains &bull; 865 winter camps &amp; conquest &mdash; <em>What pushed Norse settlers to launch the 865 Great Heathen Army invasion?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Alfred Survives the Crisis):</strong> 878 Athelney retreat &bull; Edington victory &bull; Guthrum peace &amp; baptism &mdash; <em>How did Alfred of Wessex turn defeat around at Edington (878)?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (The Danelaw and Burhs):</strong> Watling Street boundary &bull; Norse law and place-names &bull; Network of walled burhs &mdash; <em>How did the Danelaw and Alfred’s burh system reshape England?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Jorvik and English Unity):</strong> Jorvik Coppergate crafts &bull; North Sea commerce &bull; 954 Danelaw merged &mdash; <em>How did Jorvik trade and Wessex kings bind settlers into England?</em></div>
+        <div class="ms-bar"><span>Verso p. 4 Cornell Model Notes (Questions 1–5 Factual Cribs)</span><span>Check Student Shorthand</span></div>
+        <div class="ms-body ms-stage-body">
+          <div style="margin-bottom:2.2px;"><strong>Q1 (Coastal Raids and Longships):</strong> 793 Lindisfarne raid → In June 793, Scandinavian raiders struck the rich monastery of Lindisfarne on the Northumberland coast. &mdash; <em>Why could early Viking raiders strike Lindisfarne (793) almost unopposed?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Land Hunger and Conquest):</strong> Scarce Nordic farmland → Economic reasons for Viking invasions went far beyond simple greed for church gold. &mdash; <em>What pushed Norse settlers to launch the 865 Great Heathen Army invasion?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Alfred Survives the Crisis):</strong> 878 Athelney retreat → Only Wessex survived the first storm, yet in January 878 Danish leader Guthrum staged a surprise winter raid &mdash; <em>How did Alfred of Wessex turn defeat around at Edington (878)?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (The Danelaw and Burhs):</strong> Watling Street boundary → The creation of the <strong>Danelaw</strong> split England along Watling Street from London toward Chester. &mdash; <em>How did the Danelaw and Alfred’s burh system reshape England?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Jorvik and English Unity):</strong> <strong>Jorvik</strong> Coppergate crafts → Norse settlers soon turned Jorvik into one of northern Europe’s busiest trading towns. &mdash; <em>How did Jorvik trade and Wessex kings bind settlers into England?</em></div>
         </div>
       </div>
 
       <div class="ms-panel">
         <div class="ms-bar"><span>Recto p. 5 Top Panel &bull; Topic-Led Deep Thinking Task Key</span><span>Organiser Synthesis</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
+        <div class="ms-body ms-stage-body">
           <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> Did hunger for land or English political weakness pull Vikings to settle?</div>
           <div><strong>Credit:</strong> Concrete causal link connecting the monochrome organiser elements to how migration, imperial rule, or British identity changed.</div>
         </div>
@@ -135,7 +142,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 5 Exam Task (Q1 &bull; 8 Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;font-size:7.1pt;line-height:1.25;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source D to an historian studying the reasons for Viking settlement and activity in England?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3px 6px;">
             <strong>Assessment Objective:</strong> AO3 (8 marks): Utility of content + provenance/context.
@@ -147,7 +154,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -161,15 +168,15 @@
       </div>
 
       <div class="ms-panel">
-        <div class="ms-bar"><span>Verso p. 6 Cornell Model Notes (Questions 1–5 Indicative Triggers)</span><span>Check Student Shorthand</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
-          <div style="margin-bottom:2.2px;"><strong>Q1 (Cnut and North Sea Empire):</strong> Danegeld &amp; 1016 conquest &bull; England, Denmark &amp; Norway &bull; Kept English earls &amp; courts &mdash; <em>How did King Cnut rule England inside his North Sea Empire (1016–1035)?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Emma of Normandy’s Bridge):</strong> Married Æthelred &amp; Cnut &bull; Winchester church patron &bull; Edward’s French allies &mdash; <em>Why was Emma of Normandy key between Danish and Norman worlds?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (1066: Stamford Bridge to Hastings):</strong> Hardrada killed Stamford Bridge &bull; William invades October 1066 &bull; Hastings breaks shield wall &mdash; <em>How did 1066 turn England away from Scandinavia toward Normandy?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Norman Conquest and French Ties):</strong> Harrying of the North &bull; 200 Anglo-Norman barons &bull; French language &amp; castles &mdash; <em>How did Norman castles and barons reshape England and France?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Domesday and New Migrants):</strong> 1086 Domesday tax survey &bull; Rouen Jewish financiers &bull; Four centuries tied to France &mdash; <em>What changes did Domesday (1086) and Rouen migrants bring to towns?</em></div>
+        <div class="ms-bar"><span>Verso p. 6 Cornell Model Notes (Questions 1–5 Factual Cribs)</span><span>Check Student Shorthand</span></div>
+        <div class="ms-body ms-stage-body">
+          <div style="margin-bottom:2.2px;"><strong>Q1 (Cnut and North Sea Empire):</strong> <strong>Danegeld</strong> &amp; <strong>1016</strong> conquest → Fresh Danish raids in the 990s exposed King Æthelred II’s weakness. &mdash; <em>How did King Cnut rule England inside his North Sea Empire (1016–1035)?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Emma of Normandy’s Bridge):</strong> Married Æthelred &amp; Cnut → Central to Cnut’s rule was Emma of Normandy, daughter of a Norman duke whose Viking kin had &mdash; <em>Why was Emma of Normandy key between Danish and Norman worlds?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (1066: Stamford Bridge to Hastings):</strong> Hardrada killed Stamford Bridge → Edward the Confessor died childless in <strong>January 1066</strong>, triggering twin invasions across opposite seas. &mdash; <em>How did 1066 turn England away from Scandinavia toward Normandy?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Norman Conquest and French Ties):</strong> <strong>Harrying of the North</strong> → Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal Harrying of the North. &mdash; <em>How did Norman castles and barons reshape England and France?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Domesday and New Migrants):</strong> <strong>1086</strong> Domesday tax survey → In <strong>1086</strong> William ordered the Domesday Book to count every farm, plough team, and village tax value. &mdash; <em>What changes did Domesday (1086) and Rouen migrants bring to towns?</em></div>
         </div>
       </div>
 
       <div class="ms-panel">
         <div class="ms-bar"><span>Recto p. 7 Top Panel &bull; Topic-Led Deep Thinking Task Key</span><span>Organiser Synthesis</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
+        <div class="ms-body ms-stage-body">
           <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> Did King Cnut or William the Conqueror change ordinary English life more deeply?</div>
           <div><strong>Credit:</strong> Concrete causal link connecting the monochrome organiser elements to how migration, imperial rule, or British identity changed.</div>
         </div>
@@ -177,7 +184,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 7 Exam Task (Q1 &bull; 8 Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;font-size:7.1pt;line-height:1.25;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source C to an historian studying the impact of the Norman Kingdom on England?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3px 6px;">
             <strong>Assessment Objective:</strong> AO3 (8 marks): Content + provenance + contextual knowledge.
@@ -189,7 +196,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -203,15 +210,15 @@
       </div>
 
       <div class="ms-panel">
-        <div class="ms-bar"><span>Verso p. 8 Cornell Model Notes (Questions 1–5 Indicative Triggers)</span><span>Check Student Shorthand</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
-          <div style="margin-bottom:2.2px;"><strong>Q1 (Henry II and Angevin Reach):</strong> 1154 Henry II crown &bull; Eleanor adds Aquitaine &bull; Vassal to French king &mdash; <em>How did Henry II and Eleanor assemble the Angevin Empire (1154)?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Cross-Channel Trade and Finance):</strong> English silver funds France &bull; Gascon wine &amp; wool trade &bull; Cross-Channel barons &mdash; <em>How did French wars and Gascon trade reshape England’s role?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Anglo-Norman Invasion of Ireland):</strong> 1169 Dermot MacMurrough plea &bull; Strongbow marries Aoife &bull; 1171 Henry holds The Pale &mdash; <em>Why did Strongbow and Henry II invade Ireland (1169–1171)?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Loss of Normandy and Bouvines):</strong> Philip II outmanoeuvres John &bull; 1204 Château Gaillard falls &bull; 1214 Bouvines defeat &mdash; <em>Why did King John lose Normandy and Anjou by 1214?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Magna Carta and Looking Inward):</strong> Split Channel estates &bull; 1215 Magna Carta limits tax &bull; Crown focusses on Britain &mdash; <em>How did John’s French defeats reshape English politics and identity?</em></div>
+        <div class="ms-bar"><span>Verso p. 8 Cornell Model Notes (Questions 1–5 Factual Cribs)</span><span>Check Student Shorthand</span></div>
+        <div class="ms-body ms-stage-body">
+          <div style="margin-bottom:2.2px;"><strong>Q1 (Henry II and Angevin Reach):</strong> <strong>1154</strong> Henry II crown → In <strong>1154</strong>, Count Henry of Anjou inherited England as King Henry II, forging the huge Angevin Empire &mdash; <em>How did Henry II and Eleanor assemble the Angevin Empire (1154)?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Cross-Channel Trade and Finance):</strong> English silver funds France → Henry II crossed the Channel dozens of times, holding travelling courts in Rouen, Chinon, and Winchester alike. &mdash; <em>How did French wars and Gascon trade reshape England’s role?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Anglo-Norman Invasion of Ireland):</strong> <strong>1169</strong> Dermot MacMurrough plea → English overseas rule expanded west in <strong>1169</strong> when Anglo-Norman knights joined exiled Irish king Dermot MacMurrough in an &mdash; <em>Why did Strongbow and Henry II invade Ireland (1169–1171)?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Loss of Normandy and Bouvines):</strong> Philip II outmanoeuvres John → Angevin power fell apart fast after Henry died. &mdash; <em>Why did King John lose Normandy and Anjou by 1214?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Magna Carta and Looking Inward):</strong> Split Channel estates → Losing Normandy broke England’s cross-Channel nobility overnight, because barons had to pick one king and forfeit lands across &mdash; <em>How did John’s French defeats reshape English politics and identity?</em></div>
         </div>
       </div>
 
       <div class="ms-panel">
         <div class="ms-bar"><span>Recto p. 9 Top Panel &bull; Topic-Led Deep Thinking Task Key</span><span>Organiser Synthesis</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
+        <div class="ms-body ms-stage-body">
           <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> Did King John lose Normandy through personal mistakes, or was Philip II’s France simply richer and closer?</div>
           <div><strong>Credit:</strong> Concrete causal link connecting the monochrome organiser elements to how migration, imperial rule, or British identity changed.</div>
         </div>
@@ -219,7 +226,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 9 Exam Task (Q1 &bull; 8 Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;font-size:7.1pt;line-height:1.25;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source B to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3px 6px;">
             <strong>Assessment Objective:</strong> AO3 (8 marks): Content + provenance + contextual knowledge.
@@ -231,7 +238,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -245,15 +252,15 @@
       </div>
 
       <div class="ms-panel">
-        <div class="ms-bar"><span>Verso p. 10 Cornell Model Notes (Questions 1–5 Indicative Triggers)</span><span>Check Student Shorthand</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
-          <div style="margin-bottom:2.2px;"><strong>Q1 (Wool Trade, Crécy and Calais):</strong> 1337 Aquitaine &amp; wool clash &bull; Edward III claims French crown &bull; 1346 Crécy longbows &amp; Calais &mdash; <em>Why did Edward III start the Hundred Years’ War (1337) and win at Crécy?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Henry V and Agincourt (1415)):</strong> 1415 Harfleur &amp; Agincourt stakes &bull; Mud-trapped French knights &bull; 1420 Treaty of Troyes &mdash; <em>How did Henry V come close to conquering France by 1420?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Joan of Arc and 1453 Defeat):</strong> 1429 Joan relieves Orléans &bull; French royal cannons &bull; 1453 loss of Gascony &mdash; <em>How did Joan of Arc and gunpowder cannons drive England from France by 1453?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Parliament and English Cloth):</strong> Commons control war taxes &bull; Flemish weavers migrate here &bull; Weaving finished woollen cloth &mdash; <em>How did wartime taxes change Parliament and England’s wool economy?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Language and English Nationhood):</strong> 1362 Statute of Pleading &bull; Chaucer &amp; Henry V English &bull; Island realm outside France &mdash; <em>Why did the war forge the birth of English identity after 1453?</em></div>
+        <div class="ms-bar"><span>Verso p. 10 Cornell Model Notes (Questions 1–5 Factual Cribs)</span><span>Check Student Shorthand</span></div>
+        <div class="ms-body ms-stage-body">
+          <div style="margin-bottom:2.2px;"><strong>Q1 (Wool Trade, Crécy and Calais):</strong> <strong>1337</strong> Aquitaine &amp; wool → In <strong>1337</strong> King Edward III began the Hundred Years’ War when French King Philip VI seized Aquitaine and &mdash; <em>Why did Edward III start the Hundred Years’ War (1337) and win at Crécy?</em></div><div style="margin-bottom:2.2px;"><strong>Q2 (Henry V and Agincourt (1415)):</strong> <strong>1415</strong> Harfleur &amp; Agincourt → When truces broke down, warrior king Henry V revived English claims in <strong>1415</strong>. &mdash; <em>How did Henry V come close to conquering France by 1420?</em></div><div style="margin-bottom:2.2px;"><strong>Q3 (Joan of Arc and 1453 Defeat):</strong> <strong>1429</strong> Joan relieves Orléans → French fortunes turned sharply in <strong>1429</strong> when peasant teenager Joan of Arc inspired French troops to rescue besieged &mdash; <em>How did Joan of Arc and gunpowder cannons drive England from France by 1453?</em></div><div style="margin-bottom:2.2px;"><strong>Q4 (Parliament and English Cloth):</strong> Commons control war taxes → Funding <strong>116 years</strong> of conflict forced big shifts inside Britain. &mdash; <em>How did wartime taxes change Parliament and England’s wool economy?</em></div><div style="margin-bottom:2.2px;"><strong>Q5 (Language and English Nationhood):</strong> <strong>1362</strong> <strong>Statute of Pleading</strong> → Above all, the long conflict witnessed the birth of English identity. &mdash; <em>Why did the war forge the birth of English identity after 1453?</em></div>
         </div>
       </div>
 
       <div class="ms-panel">
         <div class="ms-bar"><span>Recto p. 11 Top Panel &bull; Topic-Led Deep Thinking Task Key</span><span>Organiser Synthesis</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
+        <div class="ms-body ms-stage-body">
           <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> Did winning Agincourt or losing France in 1453 shape England’s future more deeply?</div>
           <div><strong>Credit:</strong> Concrete causal link connecting the monochrome organiser elements to how migration, imperial rule, or British identity changed.</div>
         </div>
@@ -261,7 +268,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 11 Exam Task (Q4 &bull; 20 Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;font-size:7.1pt;line-height:1.25;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer with reference to war and other factors. (You should use examples from across Part 1.)</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3px 6px;">
             <strong>Assessment Objective:</strong> AO1 (8m) + AO2 (8m) + SPaG (4m): Weighing 7 spec factors across multiple Part 1 topics.
@@ -273,7 +280,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -288,7 +295,7 @@
 
       <div class="ms-panel">
         <div class="ms-bar red"><span>Pages 13–14 Question 4 Model Essay (Level 4: 16/16 + 4 SPaG)</span><span>Multi-Factor + Multi-Part</span></div>
-        <div class="ms-body" style="font-size:6.85pt;line-height:1.24;">
+        <div class="ms-body ms-p6-essay">
           <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer with reference to war and other factors. (You should use examples from across Part 1.)</div>
           <div>War was the sharpest catalyst reshaping Britain’s medieval borders and loyalties between c790 and 1453, yet economic resources and royal government ultimately turned military shocks into a lasting English identity. Unquestionably, armed conflict redrew power repeatedly across Part 1. From Lindisfarne (793) to the 865 Great Heathen Army, Viking campaigns forced Alfred’s Wessex to fight for survival at Edington (878). In 1066, twin battles at Stamford Bridge and Hastings pulled England out of Cnut’s Scandinavian North Sea Empire into a French-speaking Norman Kingdom, pinned down by 500 castles and the Harrying of the North. Across 1169–1453, warfare first planted The Pale in Ireland, then stripped Normandy under King John at Château Gaillard (1204) and Bouvines (1214), and finally severed England’s continental empire when Joan of Arc’s revival and French royal gunpowder cannons forced troops back to Calais in 1453. However, war rarely stood alone; economic resources consistently drove invasion and home transformation. Thin Nordic farmland pushed younger Viking sons toward Danelaw plains and Jorvik commerce, while Jewish financiers from Rouen helped bankroll Norman towns and castles after 1066. Later, guarding Cotswold wool exports to Flanders and Gascon wine ships led Edward III into the Hundred Years’ War, drawing skilled Flemish weavers who helped English ports shift from raw fleece to weaving higher-value finished woollen cloth. Equally, government institutions and key individuals embedded wartime changes deeply into daily society. Alfred’s burh forts and shared legal terms stabilised Wessex; Emma of Normandy bridged Danish and Norman crowns diplomatically; and John’s heavy scutage taxes pushed barons to seal Magna Carta (1215). Crucially, Parliament’s 1362 Statute of Pleading made English the official language of law courts, turning anti-French war feeling into enduring island pride alongside Geoffrey Chaucer’s English verse and Henry V’s English battle letters. Overall, war triggered the decisive turning points in 878, 1066, 1204, and 1453, yet economic trade and royal government decided how English identity grew out of defeat.</div>
         </div>
@@ -296,7 +303,7 @@
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar"><span>Page 15 Answer Key &bull; 16 Rapid Recall Check Answers</span><span>1 Mark Each</span></div>
-        <div class="ms-body" style="display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:6.8pt;line-height:1.22;">
+        <div class="ms-body ms-p6-recall">
           <div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>1. [KT 1.1]:</strong> Shallow hulls crossed seas and beached fast on riverbanks
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -306,13 +313,13 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>4. [KT 1.1]:</strong> 954
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>5. [KT 1.2]:</strong> 1016
+                <strong>5. [KT 1.2]:</strong> <strong>1016</strong>
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>6. [KT 1.2]:</strong> Harthacnut and Edward the Confessor
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>7. [KT 1.2]:</strong> Harrying of the North
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>8. [KT 1.2]:</strong> The 1086 Domesday Book counted village tax values to finance royal castles
+                <strong>8. [KT 1.2]:</strong> The <strong>1086</strong> Domesday Book counted village tax values to finance royal castles
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>9. [KT 1.3]:</strong> Eleanor of Aquitaine
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -333,7 +340,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part 1: c790–c1500) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
   </div>
 </body>
 </html>

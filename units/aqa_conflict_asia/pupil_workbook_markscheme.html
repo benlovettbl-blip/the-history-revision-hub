@@ -29,6 +29,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a5f; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a5f; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -37,25 +68,104 @@
     <button onclick="window.print()" style="background: #1e3a5f; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;">Print Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension in Asia, 1950–1975 (AQA 8145/1B/D)</h1>
+        <div style="font-size: 0.9rem; color: #e2e8f0;">
+          Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension in Asia, 1950–1975 (AQA 8145/1B/D)</h1>
-      <div style="font-size: 0.9rem; color: #e2e8f0;">
-        Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
-      </div>
-    </div>
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #1e3a5f;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #1e3a5f;">Printed Front Cover Page 1</span>
-        <span class="spec-pill">US Marines Scaling the Inchon Seawall, 15 September 1950</span>
+        <span class="page-pill" style="background: #1e3a5f;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">32p Master Booklet • AQA 8145/1B/D &bull; 12 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did Cold War confrontation turn into bloody war in Korea (1950–53) and escalate into decades of conflict across Vietnam (1954–75)?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Front Cover Page 1 (US Marines Scaling the Inchon Seawall, 15 September 1950) — Class Discussion:</strong> <em>Why did Cold War confrontation turn into bloody war in Korea (1950–53) and escalate into decades of conflict across Vietnam (1954–75)?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Origins of the Korean War: Division, Containment &amp; the 1950 Invasion</td>
+          <td><strong>38th parallel</strong> -&gt; Japan’s defeat split Korea along the 38th parallel in <strong>1945</strong> into Pyongyang and Seoul</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">UN Intervention, the Inchon Landings &amp; the Push to the Yalu River (1950)</td>
+          <td>Harry S. Truman -&gt; Moscow’s UN boycott let Truman pass <strong>Resolution 83</strong> in <strong>June 1950</strong> for a 16-nation</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">China Enters the War &amp; the Dismissal of General MacArthur (1950–1951)</td>
+          <td>Mao Zedong -&gt; Mao Zedong sent <strong>Peng Dehuai</strong>’s PVA to Korea in <strong>1950</strong> to shield Manchuria’s industry</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Trench Stalemate, Peace Talks &amp; the Impact of the Korean War (1951–1953)</td>
+          <td>38th parallel -&gt; From <strong>July 1951</strong> both sides dug deep bunkers, sandbag trenches and minefields near the</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Dien Bien Phu, the Geneva Accords &amp; Diem’s South Vietnam (1954–1960)</td>
+          <td><strong>Ho Chi Minh</strong> -&gt; Giap hauled cannon onto hilltops to win the <strong>May 1954</strong> Viet Minh victory at</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Kennedy, Strategic Hamlets &amp; the Gulf of Tonkin Escalation (1961–1965)</td>
+          <td><strong>John F. Kennedy</strong> -&gt; Kennedy led a <strong>16,000</strong>-strong expansion of US advisers while Strategic Hamlets angered villagers</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)</td>
+          <td>Vietcong -&gt; Vietcong guerrillas wore no uniforms and used <strong>booby traps</strong> and <strong>Cu Chi tunnels</strong> to</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">The Tet Offensive &amp; the My Lai Massacre: Turning Points of 1968</td>
+          <td><strong>31 January 1968</strong> -&gt; On <strong>31 January 1968</strong> the Tet Offensive saw 70,000 fighters hit 100+ towns including</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 18–19</td>
+          <td style="width: 34%; font-weight: 700;">Nixon, Vietnamisation &amp; Expansion Into Cambodia and Laos (1969–1972)</td>
+          <td>Richard Nixon -&gt; Nixon and Kissinger sought “<strong>Peace with Honour</strong>” by holding South Vietnam while pulling US</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–21</td>
+          <td style="width: 34%; font-weight: 700;">US Media Coverage, the Anti-War Movement &amp; Kent State (1965–1971)</td>
+          <td>television -&gt; Uncensored TV <strong>living-room war</strong> clips and sharp criticism from the <strong>Fulbright Hearings</strong> shook US</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 22–23</td>
+          <td style="width: 34%; font-weight: 700;">The Paris Peace Accords &amp; the Fall of Saigon (1973–1975)</td>
+          <td>Le Duc Tho -&gt; Signed 27 Jan <strong>1973</strong> by Kissinger, Le Duc Tho and <strong>Nguyễn Thị Bình</strong>, the</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–25</td>
+          <td style="width: 34%; font-weight: 700;">Why the USA Failed in Vietnam: Factors &amp; Legacy (1954–1975)</td>
+          <td>nationalist commitment -&gt; Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours</td>
+        </tr></tbody>
+      </table>
     </div>
-    <div class="q-card">
+    </div>
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">Part 1.1 &bull; Enquiry 01 &bull; Textbook pp. 4–5</span>
@@ -64,38 +174,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did the division of Korea at the 38th parallel erupt into war in June 1950?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Japan’s defeat split Korea in 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>38th parallel</strong> -&gt; Japan’s defeat split Korea along the 38th parallel in <strong>1945</strong> into <strong>Pyongyang</strong> and Seoul</li><li><strong>Pyongyang</strong> -&gt; As part of the Cold War background in Asia, Japan’s defeat in <strong>August 1945</strong></li><li><strong>Seoul</strong> -&gt; Soviet forces entered the north while US troops planned to occupy the south</li><li><strong>Kim Il Sung</strong> -&gt; By <strong>1948</strong>, rival states stood in <strong>Pyongyang</strong> and Seoul, each claiming the whole land</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Kim Il Sung and Syngman Rhee clash before 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Kim Il Sung</strong> -&gt; Kim Il Sung and <strong>Syngman Rhee</strong> wanted forced unity and fought deadly border clashes</li><li><strong>Syngman Rhee</strong> -&gt; In North Korea, Soviet officers backed former rebel fighter <strong>Kim Il Sung</strong></li><li><strong>38th parallel</strong> -&gt; He built a strict communist state in <strong>Pyongyang</strong> with a strong army and Soviet</li><li><strong>Containment</strong> -&gt; Thousands died in these clashes before full war even started</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did 1949 events in China reshape US policy in Asia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mao Zedong -&gt; Mao’s <strong>1949</strong> victory in China and Soviet A-bomb fears drove US <strong>containment</strong> and the</li><li><strong>Domino Theory</strong> -&gt; In <strong>October 1949</strong>, Mao Zedong led China’s Communist Revolution to victory, forming the People’s</li><li><strong>containment</strong> -&gt; Weeks earlier, the USSR had tested its first atomic bomb</li><li><strong>38th parallel</strong> -&gt; Although Dean Acheson omitted Korea from America’s <strong>1950</strong> defence line, secret paper NSC-68 urged</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Stalin and Mao back Kim Il Sung’s attack in 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Joseph Stalin -&gt; Stalin sent T-<strong>34 tanks</strong> and backed <strong>Kim Il Sung</strong> alongside Mao once Acheson left</li><li>T-<strong>34 tanks</strong> -&gt; Through <strong>1949</strong>, Joseph Stalin barred <strong>Kim Il Sung</strong> from invading South Korea, fearing direct</li><li>Mao Zedongs -&gt; Early in <strong>1950</strong>, Stalin changed course after signing a pact with China</li><li><strong>38th parallel</strong> -&gt; Hoping to spread communism without risking Soviet troops, both leaders backed Kim’s strike</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened when North Korea invaded South Korea on 25 June 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>25 June 1950</strong> -&gt; <strong>90,000</strong> North Korean troops invaded across the 38th parallel on <strong>25 June 1950</strong> and</li><li><strong>Seoul</strong> -&gt; Before dawn on <strong>25 June 1950</strong>, <strong>90,000</strong> North Korean soldiers and 150 Soviet T-34</li><li><strong>38th parallel</strong> -&gt; Outnumbered South Korean forces lacked heavy anti-tank guns and quickly fell back southwards</li><li><strong>Kim Il Sung</strong> -&gt; A bitter local struggle between two rival states had become the Cold War’s first</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 3:</strong><br>
           &bull; <strong>Source A (Syngman Rhee Speaking at a Nationalist Rally in Seoul (October 1945)):</strong> <em>US Army Signal Corps photograph of Syngman Rhee addressing crowds in Seoul beside US commanders, October 1945.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source A supports the idea that the USA shaped South Korean politics before the Korean War. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source A supports the idea that the USA shaped South Korean politics before the Korean War. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A clearly supports US influence because uniformed US commanders sit conspicuously behind Syngman Rhee under armed guard during his October 1945 Seoul address, projecting official American backing. Having split Korea along the 38th parallel in August 1945 to accept Japan’s surrender, US authorities favoured anti-communist exiles like Rhee, helping him establish the South Korean state in 1948.</p>
+          <p class="wagoll-single-p">Source A clearly supports US influence because uniformed US commanders sit conspicuously behind Syngman Rhee under armed guard during his October 1945 Seoul address, projecting official American backing. Having split Korea along the 38th parallel in August 1945 to accept Japan’s surrender, US authorities favoured anti-communist exiles like Rhee, helping him establish the South Korean state in 1948.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how events in Korea and Asia between 1945 and June 1950 led to an international crisis. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how events in Korea and Asia between 1945 and June 1950 led to an international crisis. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Korea’s 1945 partition along the 38th parallel created an unstable confrontation because Cold War rivalry blocked nationwide elections. By 1948, Kim Il Sung’s communist regime in Pyongyang and Syngman Rhee’s US-backed government in Seoul both claimed the whole peninsula and fought deadly border skirmishes, locking local nationalism onto superpower competition.</p>
-<p style="margin: 0 0 8px 0;">Tension escalated into international war in 1949–1950 because wider shifts reshaped both sides’ plans. Mao Zedong’s victory in China and the first Soviet atomic bomb alarmed Washington under the Domino Theory and NSC-68, making any communist advance appear intolerable. Meanwhile, Dean Acheson’s 1950 speech omitting Korea from America’s defensive line convinced Stalin to arm Kim with T-34 tanks and seek Mao’s support. When 90,000 North Korean troops took Seoul in June 1950, Truman treated it as a direct challenge to containment.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Korea’s 1945 partition along the 38th parallel created an unstable confrontation because Cold War rivalry blocked nationwide elections. By 1948, Kim Il Sung’s communist regime in Pyongyang and Syngman Rhee’s US-backed government in Seoul both claimed the whole peninsula and fought deadly border skirmishes, locking local nationalism onto superpower competition.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Tension escalated into international war in 1949–1950 because wider shifts reshaped both sides’ plans. Mao Zedong’s victory in China and the first Soviet atomic bomb alarmed Washington under the Domino Theory and NSC-68, making any communist advance appear intolerable. Meanwhile, Dean Acheson’s 1950 speech omitting Korea from America’s defensive line convinced Stalin to arm Kim with T-34 tanks and seek Mao’s support. When 90,000 North Korean troops took Seoul in June 1950, Truman treated it as a direct challenge to containment.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">Part 1.2 &bull; Enquiry 02 &bull; Textbook pp. 6–7</span>
@@ -104,26 +274,84 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Oct 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Truman send a UN force to Korea in June 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harry S. Truman -&gt; Moscow’s UN boycott let Truman pass <strong>Resolution 83</strong> in <strong>June 1950</strong> for a 16-nation</li><li>boycotting -&gt; News of the invasion reached President Harry S</li><li><strong>Resolution 83</strong> -&gt; Truman in <strong>June 1950</strong></li><li><strong>Soviet boycott</strong> -&gt; That let the US pass <strong>Resolution 83</strong> and raise troops from sixteen UN states</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Oct 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the US-led UN coalition defend Pusan in 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Pusan -&gt; The US-led UN coalition held the <strong>Pusan Perimeter</strong> using port supplies and US air</li><li><strong>Pusan Perimeter</strong> -&gt; In summer <strong>1950</strong>, North Korean divisions pushed southern troops into a small corner around</li><li>90 per cent -&gt; Inside the <strong>Pusan Perimeter</strong>, a US-led UN coalition fought hard behind the Naktong River</li><li><strong>Resolution 83</strong> -&gt; Though sixteen nations joined, America gave 90 per cent of foreign troops, guns and</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Oct 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was MacArthur’s landing at Inchon in September 1950 decisive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>General <strong>Douglas MacArthur</strong> -&gt; MacArthur’s amphibious <strong>Inchon landings</strong> on <strong>15 September 1950</strong> cut enemy lines and freed Seoul</li><li>Inchon -&gt; As northern troops wore themselves out around Pusan, UN chief General <strong>Douglas MacArthur</strong> planned</li><li><strong>15 September 1950</strong> -&gt; Naval experts warned that Inchon, near Seoul, had thirty-foot tides, deep mudflats and high</li><li><strong>Resolution 83</strong> -&gt; Allies also broke out from Pusan, trapping northern armies in a pincer and freeing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Oct 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did 1950 fighting bring severe hardship to Korean civilians?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>severe hardship -&gt; Shifting <strong>1950</strong> fronts brought mass killings, bombed roads and severe hardship for Korean civilians</li><li><strong>rollback</strong> -&gt; Back-and-forth battles in <strong>1950</strong> caused severe hardship for Korean civilians</li><li><strong>Resolution 83</strong> -&gt; Fleeing northern troops executed local rivals, while Rhee’s police carried out mass killings of</li><li><strong>Soviet boycott</strong> -&gt; UN and South Korean units crossed the 38th parallel in October and captured Pyongyang</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Oct 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were UN troops exposed near the Yalu River in October 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Yalu River</strong> -&gt; Splitting UN columns while pushing north to the Yalu River in <strong>October 1950</strong> left</li><li><strong>Zhou Enlai</strong> -&gt; In <strong>October 1950</strong>, MacArthur split UN forces to race up both sides of Korea’s</li><li><strong>Resolution 83</strong> -&gt; Stretched thin across icy valleys, troops heard promises they would be “home by Christmas”</li><li><strong>Soviet boycott</strong> -&gt; MacArthur brushed him off—even as <strong>300,000</strong> Chinese soldiers crossed secretly into those hills</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 5:</strong><br>
           &bull; <strong>Source B (United Nations Security Council Resolution 83 (27 June 1950)):</strong> <em>Passed by the UN Security Council during the Soviet boycott, 27 June 1950.</em><br>&bull; <strong>Source C (General Douglas MacArthur Aboard USS Mount McKinley off Inchon (15 September 1950)):</strong> <em>Official US Navy photograph taken aboard USS Mount McKinley during Operation Chromite, September 1950.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources B and C. How useful are Sources B and C to an historian studying UN intervention and General MacArthur’s leadership in Korea in 1950? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources B and C. How useful are Sources B and C to an historian studying UN intervention and General MacArthur’s leadership in Korea in 1950? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B is invaluable for revealing both the international authority and the strict original limits of UN intervention in Korea. Passed on 27 June 1950 only because the Soviet ambassador’s boycott prevented a Moscow veto, Resolution 83 allowed President Truman to rally sixteen nations behind South Korea. Yet comparing its text against 1950 realities exposes clear limitations: the United States still supplied 90 per cent of foreign troops, weapons and cash, and after Inchon’s triumph Washington stretched a resolution written solely to “repel the armed attack” into an offensive rollback drive across the 38th parallel.</p>
-<p style="margin: 0 0 8px 0;">Source C explains why Washington risked that shift by capturing General MacArthur’s commanding aura off Inchon on 15 September 1950. By defying naval warnings over thirty-foot tides and liberating Seoul within two weeks, MacArthur won immense authority. However, as an official Navy publicity portrait, Source C omits heavy Korean civilian displacement and MacArthur’s fatal overconfidence when he brushed off Premier Zhou Enlai’s clear warnings and divided UN columns along China’s Yalu River.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is invaluable for revealing both the international authority and the strict original limits of UN intervention in Korea. Passed on 27 June 1950 only because the Soviet ambassador’s boycott prevented a Moscow veto, Resolution 83 allowed President Truman to rally sixteen nations behind South Korea. Yet comparing its text against 1950 realities exposes clear limitations: the United States still supplied 90 per cent of foreign troops, weapons and cash, and after Inchon’s triumph Washington stretched a resolution written solely to “repel the armed attack” into an offensive rollback drive across the 38th parallel.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C explains why Washington risked that shift by capturing General MacArthur’s commanding aura off Inchon on 15 September 1950. By defying naval warnings over thirty-foot tides and liberating Seoul within two weeks, MacArthur won immense authority. However, as an official Navy publicity portrait, Source C omits heavy Korean civilian displacement and MacArthur’s fatal overconfidence when he brushed off Premier Zhou Enlai’s clear warnings and divided UN columns along China’s Yalu River.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">Part 1.3 &bull; Enquiry 03 &bull; Textbook pp. 8–9</span>
@@ -132,38 +360,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–Apr 1951</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Mao Zedong send China’s troops to Korea in 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mao Zedong -&gt; Mao Zedong sent <strong>Peng Dehuai</strong>’s PVA to Korea in <strong>1950</strong> to shield <strong>Manchuria</strong>’s industry</li><li>Peoples Volunteer Army -&gt; As UN forces neared the Yalu River in <strong>October 1950</strong>, Mao Zedong feared US</li><li><strong>Peng Dehuai</strong> -&gt; Truman had also sent the US Seventh Fleet near Taiwan, deepening Mao’s alarm</li><li><strong>Chosin Reservoir</strong> -&gt; Shielded by Soviet MiG-15 jets up north, Chinese troops crossed quietly into Korea in</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–Apr 1951</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Chinese forces break UN lines at Chosin Reservoir?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Chosin Reservoir</strong> -&gt; <strong>300,000</strong> Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook</li><li>Seoul -&gt; Marching only at night along icy tracks and hiding beneath snow sheets by day</li><li>Peoples Volunteer Army -&gt; Late in <strong>November 1950</strong>, bugles and mortar fire struck in minus thirty cold</li><li><strong>Peng Dehuai</strong> -&gt; By <strong>January 1951</strong>, Chinese and northern troops had retaken Seoul once again</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–Apr 1951</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Truman and MacArthur clash over war aims in 1951?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>disagreements -&gt; Sharp disagreements split Truman, who insisted on <strong>limited war</strong> inside Korea, from MacArthur, who</li><li>MacArthur -&gt; In <strong>March 1951</strong>, US General Matthew Ridgway rallied UN troops to retake Seoul and</li><li><strong>atomic weapons</strong> -&gt; Yet sharp disagreements broke out between Truman’s White House and MacArthur’s Tokyo headquarters</li><li>Truman -&gt; President Truman insisted on <strong>limited war</strong> inside Korea, fearing attacks on China would pull</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–Apr 1951</div></td>
+        <td style="width: 32%; font-weight: 700;">How did MacArthur’s public letters spark a crisis in 1951?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Wake Island</strong> -&gt; MacArthur ignored orders and sent public letters in <strong>1951</strong> undermining Truman’s truce plans</li><li>victory -&gt; Earlier, Truman and MacArthur had met at <strong>Wake Island</strong> in <strong>October 1950</strong>, where the</li><li>Peoples Volunteer Army -&gt; Now stung by defeat, MacArthur ignored White House orders banning unauthorised public comments</li><li><strong>Peng Dehuai</strong> -&gt; Soon a Congressman read aloud MacArthur’s public letter slamming Truman’s caution: “There is no</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–Apr 1951</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did President Truman sack General MacArthur in April 1951?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>11 April 1951</strong> -&gt; Truman sacked MacArthur on <strong>11 April 1951</strong> to guard <strong>civilian supremacy</strong> and stop nuclear</li><li><strong>civilian supremacy</strong> -&gt; Backed by the Joint Chiefs of Staff, Truman sacked MacArthur on <strong>11 April 1951</strong></li><li>Peoples Volunteer Army -&gt; Returning home to huge parades, MacArthur told Congress, “Old soldiers never die; they just</li><li><strong>Peng Dehuai</strong> -&gt; Yet historians praise his firmness: dismissing MacArthur upheld US <strong>civilian supremacy</strong> over generals and</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 7:</strong><br>
           &bull; <strong>Source E (President Harry S. Truman’s Radio Address Explaining MacArthur’s Dismissal (11 April 1951)):</strong> <em>President Truman’s nationwide broadcast from the White House, 11 April 1951.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source E opposes General MacArthur’s proposals for expanding the Korean War. How do you know? Explain your answer using Source E and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source E opposes General MacArthur’s proposals for expanding the Korean War. How do you know? Explain your answer using Source E and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source E opposes MacArthur because Truman states he wants to stop “a world war” and cannot let a commander “publicly oppose” elected policy. After China’s People’s Volunteer Army attacked at Chosin, MacArthur demanded bombing Manchuria and preparing atomic bombs, risking Soviet entry under the 1950 Sino-Soviet pact. Truman therefore fired him on 11 April 1951 to guard limited war.</p>
+          <p class="wagoll-single-p">Source E opposes MacArthur because Truman states he wants to stop “a world war” and cannot let a commander “publicly oppose” elected policy. After China’s People’s Volunteer Army attacked at Chosin, MacArthur demanded bombing Manchuria and preparing atomic bombs, risking Soviet entry under the 1950 Sino-Soviet pact. Truman therefore fired him on 11 April 1951 to guard limited war.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how Chinese intervention in late 1950 caused an international and political crisis for the USA by April 1951. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how Chinese intervention in late 1950 caused an international and political crisis for the USA by April 1951. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Mao Zedong’s move sending Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950 turned likely UN victory into an acute international crisis. Fearing US troops beside Manchuria’s industry, 300,000 Chinese soldiers marched by night and trapped split UN columns at Chosin Reservoir in sub-zero cold, forcing a long US retreat and losing Seoul by January 1951.</p>
-<p style="margin: 0 0 8px 0;">The crisis then shifted from Korea into Washington’s top command. Although Ridgway halted the slide near the 38th parallel in March 1951, MacArthur rejected limited war and urged bombing Manchuria and atomic weapons. By leaking public letters saying “There is no substitute for victory”, MacArthur wrecked Truman’s truce plans and risked dragging the USSR into World War Three. Backed by the Joint Chiefs, Truman sacked him on 11 April 1951, preserving civilian rule amid storm.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Mao Zedong’s move sending Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950 turned likely UN victory into an acute international crisis. Fearing US troops beside Manchuria’s industry, 300,000 Chinese soldiers marched by night and trapped split UN columns at Chosin Reservoir in sub-zero cold, forcing a long US retreat and losing Seoul by January 1951.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>The crisis then shifted from Korea into Washington’s top command. Although Ridgway halted the slide near the 38th parallel in March 1951, MacArthur rejected limited war and urged bombing Manchuria and atomic weapons. By leaking public letters saying “There is no substitute for victory”, MacArthur wrecked Truman’s truce plans and risked dragging the USSR into World War Three. Backed by the Joint Chiefs, Truman sacked him on 11 April 1951, preserving civilian rule amid storm.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">Part 1.4 &bull; Enquiry 04 &bull; Textbook pp. 10–11</span>
@@ -173,24 +461,90 @@
         <strong>Enquiry Question (Page 8):</strong> Why did the Korean War drag on until 1953 and what impact did it leave on the world?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1951–1953</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Korea freeze into stalemate near the 38th parallel?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>38th parallel -&gt; From <strong>July 1951</strong> both sides dug deep bunkers, sandbag trenches and minefields near the</li><li>heavy aerial bombing -&gt; From <strong>July 1951</strong>, neither army could break through without huge losses</li><li>Pyongyang -&gt; Both sides dug deep bunkers, sandbag trenches and minefields on rocky hills like Pork</li><li><strong>Stalemate</strong> -&gt; They flattened cities like Pyongyang, dams and rail tracks, yet northern troops held out</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1951–1953</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did peace talks at Panmunjom stall for two years?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Panmunjom</strong> -&gt; Panmunjom peace talks stalled for two years over disputes over prisoners of war and</li><li>peace talks -&gt; Truce talks opened in <strong>July 1951</strong> and moved to tents at <strong>Panmunjom</strong> near the</li><li>prisoners of war -&gt; Envoys soon backed a border near current lines, yet peace talks stalled for two</li><li><strong>voluntary repatriation</strong> -&gt; Nearly half of northern and Chinese captives rejected return home; Truman demanded free choice</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1951–1953</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Eisenhower and Stalin’s death unlock peace in 1953?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Dwight D. Eisenhower</strong> -&gt; Eisenhower’s election and Stalin’s death on <strong>5 March 1953</strong> pushed Moscow and Beijing to</li><li><strong>5 March 1953</strong> -&gt; In <strong>November 1952</strong>, the election of President Dwight D</li><li>death of Stalin -&gt; Eisenhower gave war-weary US voters hope</li><li><strong>Stalemate</strong> -&gt; Moscow’s new leaders wanted calmer Cold War ties and told Mao and Kim Il</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1951–1953</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the July 1953 Armistice agree along the DMZ?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>27 July 1953</strong> -&gt; The <strong>27 July 1953</strong> <strong>Armistice</strong> stopped fighting along the DMZ without a formal peace</li><li><strong>July 1953</strong> Armistice -&gt; On <strong>27 July 1953</strong>, UN, North Korean and Chinese chiefs signed the <strong>July 1953</strong></li><li><strong>Demilitarised Zone</strong> -&gt; Syngman Rhee refused to sign because Korea stayed split</li><li><strong>Stalemate</strong> -&gt; Since no formal peace treaty followed, North and South stayed technically at war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1951–1953</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Korean War affect Korea, China and the USA?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>three million -&gt; Roughly three million civilians and troops died; containment boosted UN prestige while Washington set</li><li>UN prestige -&gt; The Korean people paid a terrible price: roughly three million died, mostly civilians, alongside</li><li><strong>SEATO</strong> -&gt; Cities lay in ash and families stayed split</li><li><strong>Stalemate</strong> -&gt; Washington quadrupled defence budgets, set up <strong>SEATO</strong>, funded French troops in Vietnam, and left</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">“Stalin’s death in March 1953 was the main reason why the Korean War ended in July 1953.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">“Stalin’s death in March 1953 was the main reason why the Korean War ended in July 1953.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Joseph Stalin’s death on 5 March 1953 was arguably the decisive immediate trigger that ended the Korean War, because it abruptly removed Moscow’s opposition to compromise at Panmunjom. For nearly two years after truce talks opened in July 1951, Stalin had quietly encouraged North Korea and China to prolong negotiations over voluntary repatriation of prisoners of war, seeing a tied-down US army as useful while Soviet prestige stayed protected. Within weeks of Stalin’s death, however, the new Soviet leadership prioritised easing Cold War tensions with the West and explicitly pressed Mao Zedong and Kim Il Sung to accept neutral POW screening through Operation Big Switch.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, diplomatic change in Moscow only worked because deeper military exhaustion had worn down all combatants. Two years of bitter trench stalemate across fortified ridges like Pork Chop Hill near the 38th parallel proved neither UN firepower nor Chinese manpower could unite Korea. Roughly three million Koreans—mostly civilians—had perished, cities like Pyongyang lay flattened under over 600,000 tons of US aerial bombs, and China struggled under steep Soviet war debts alongside massive casualties. Mutual attrition convinced Beijing and Pyongyang that further delay offered no realistic gain.</p>
-<p style="margin: 0 0 8px 0;">Meanwhile, political pressure in America intensified sharply after Dwight D. Eisenhower won the November 1952 election pledging “I shall go to Korea”. Facing voter anger over 140,000 US casualties and rising spending, Eisenhower visited the front and signalled via Indian and diplomatic channels that continued deadlock risked widened bombing across Manchuria or even atomic strikes, raising the cost of refusal for Beijing—even though South Korean president Syngman Rhee’s refusal to sign nearly derailed the final truce.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, trench stalemate and mutual war weariness created the underlying need for peace by 1953, while Eisenhower’s atomic warnings sharply increased urgency on Beijing. Yet Stalin’s death remained the vital catalyst: without Moscow’s sudden reversal ordering compromise over prisoners of war, Panmunjom could easily have remained deadlocked well past July 1953, even as division along the DMZ endured.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Joseph Stalin’s death on 5 March 1953 was arguably the decisive immediate trigger that ended the Korean War, because it abruptly removed Moscow’s opposition to compromise at Panmunjom. For nearly two years after truce talks opened in July 1951, Stalin had quietly encouraged North Korea and China to prolong negotiations over voluntary repatriation of prisoners of war, seeing a tied-down US army as useful while Soviet prestige stayed protected. Within weeks of Stalin’s death, however, the new Soviet leadership prioritised easing Cold War tensions with the West and explicitly pressed Mao Zedong and Kim Il Sung to accept neutral POW screening through Operation Big Switch.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>Nevertheless, diplomatic change in Moscow only worked because deeper military exhaustion had worn down all combatants. Two years of bitter trench stalemate across fortified ridges like Pork Chop Hill near the 38th parallel proved neither UN firepower nor Chinese manpower could unite Korea. Roughly three million Koreans—mostly civilians—had perished, cities like Pyongyang lay flattened under over 600,000 tons of US aerial bombs, and China struggled under steep Soviet war debts alongside massive casualties. Mutual attrition convinced Beijing and Pyongyang that further delay offered no realistic gain.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Meanwhile, political pressure in America intensified sharply after Dwight D. Eisenhower won the November 1952 election pledging “I shall go to Korea”. Facing voter anger over 140,000 US casualties and rising spending, Eisenhower visited the front and signalled via Indian and diplomatic channels that continued deadlock risked widened bombing across Manchuria or even atomic strikes, raising the cost of refusal for Beijing—even though South Korean president Syngman Rhee’s refusal to sign nearly derailed the final truce.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, trench stalemate and mutual war weariness created the underlying need for peace by 1953, while Eisenhower’s atomic warnings sharply increased urgency on Beijing. Yet Stalin’s death remained the vital catalyst: without Moscow’s sudden reversal ordering compromise over prisoners of war, Panmunjom could easily have remained deadlocked well past July 1953, even as division along the DMZ endured.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">Part 2.1 &bull; Enquiry 05 &bull; Textbook pp. 12–13</span>
@@ -199,38 +553,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Viet Minh beat France at Dien Bien Phu in 1954?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Ho Chi Minh</strong> -&gt; Giap hauled cannon onto hilltops to win the <strong>May 1954</strong> Viet Minh victory at</li><li><strong>Dien Bien Phu</strong> -&gt; Since <strong>1946</strong>, leader <strong>Ho Chi Minh</strong> had fought to end harsh French colonial rule</li><li><strong>Vo Nguyen Giap</strong> -&gt; Even though the USA paid eighty per cent of France’s war costs after Korea</li><li><strong>7 May 1954</strong> -&gt; On <strong>7 May 1954</strong>, the trapped French fort fell, securing a decisive Viet Minh</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1954 Geneva Accords agree for Vietnam?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Geneva Conference -&gt; Geneva created a temporary division at the <strong>17th parallel</strong> and promised <strong>1956</strong> votes</li><li><strong>Geneva Accords</strong> -&gt; World powers met at the Geneva Conference in <strong>July 1954</strong> to settle Indochina</li><li><strong>17th parallel</strong> -&gt; Pressed by China and the USSR to accept compromise, <strong>Ho Chi Minh</strong>’s Viet Minh</li><li><strong>Ho Chi Minh</strong> -&gt; Free national votes were set for <strong>July 1956</strong> to unite Vietnam, banning foreign army</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Eisenhower and Diem block the 1956 national vote?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dwight D. Eisenhower -&gt; Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the <strong>1956</strong></li><li>Domino Theory -&gt; In <strong>April 1954</strong>, President Dwight D</li><li>SEATO -&gt; Eisenhower warned under his Domino Theory that losing Vietnam would topple Burma, Thailand and</li><li><strong>Ho Chi Minh</strong> -&gt; Therefore Washington backed South Vietnam’s new ruler <strong>Ngo Dinh Diem</strong> when he cancelled the</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>military <strong>advisers</strong> -&gt; US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam</li><li>Buddhist -&gt; Backed by one billion dollars in US financial aid and nine hundred US military</li><li><strong>Ho Chi Minh</strong> -&gt; His rule relied on rigged votes and arrests by his brother Ngo Dinh Nhu’s</li><li><strong>Vo Nguyen Giap</strong> -&gt; He also returned village farms from Viet Minh reforms to rich landlords, driving angry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did southern resistance grow into the Vietcong in 1960?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>National Liberation Front -&gt; Diem’s police state sparked the rise of the <strong>Vietcong</strong> in <strong>December 1960</strong></li><li><strong>Vietcong</strong> -&gt; Diem’s police jailed thousands of critics under harsh laws, pushing survivors underground</li><li><strong>Ho Chi Minh</strong> -&gt; In <strong>1959</strong>, Hanoi quietly reopened mountain trails through Laos to send guns and southern</li><li><strong>Vo Nguyen Giap</strong> -&gt; Promising land reform and fair rules, the <strong>Vietcong</strong> soon controlled wide parts of the</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 11:</strong><br>
           &bull; <strong>Source B (President Eisenhower Explaining the “Falling Domino” Principle (7 April 1954)):</strong> <em>White House press transcript and portrait of President Eisenhower, spring 1954.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B supports American involvement in Indochina to stop communism spreading. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B supports American involvement in Indochina to stop communism spreading. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B backs US involvement because President Eisenhower warns losing one state makes a “row of dominoes” collapse “very quickly”, citing China’s “450 million” lost in Mao’s 1949 triumph. Spoken just before Ho Chi Minh won Dien Bien Phu in 1954, this drove Washington to build SEATO and fund Ngo Dinh Diem with $1 billion.</p>
+          <p class="wagoll-single-p">Source B backs US involvement because President Eisenhower warns losing one state makes a “row of dominoes” collapse “very quickly”, citing China’s “450 million” lost in Mao’s 1949 triumph. Spoken just before Ho Chi Minh won Dien Bien Phu in 1954, this drove Washington to build SEATO and fund Ngo Dinh Diem with $1 billion.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how events in Vietnam between 1954 and 1960 led to the formation of the Vietcong insurgency. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how events in Vietnam between 1954 and 1960 led to the formation of the Vietcong insurgency. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p>
-<p style="margin: 0 0 8px 0;">Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front (Vietcong) in December 1960, turning political division into guerrilla war.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front (Vietcong) in December 1960, turning political division into guerrilla war.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">Part 2.2 &bull; Enquiry 06 &bull; Textbook pp. 14–15</span>
@@ -239,26 +653,84 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 12):</strong> How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1965</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Kennedy expand US advisers and Strategic Hamlets?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>John F. Kennedy</strong> -&gt; Kennedy led a <strong>16,000</strong>-strong expansion of US advisers while Strategic Hamlets angered villagers</li><li>expansion of US advisers -&gt; Young Cold War president John F</li><li><strong>16,000</strong> -&gt; Kennedy feared looking weak after clashes over Berlin and Cuba</li><li><strong>Strategic Hamlet Program</strong> -&gt; Tearing families away from sacred village graves angered peasants and drove more recruits straight</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1965</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1963 Buddhist Crisis lead to Diem’s overthrow?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1963</strong> <strong>Buddhist Crisis</strong> -&gt; The <strong>1963</strong> Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in</li><li>Thich Quang Duc -&gt; In <strong>May 1963</strong>, Diem’s troops fired on unarmed Buddhists in Hue during the <strong>1963</strong></li><li><strong>Cable 243</strong> -&gt; Weeks later, elderly monk Thich Quang Duc burned himself to death in Saigon while</li><li><strong>2 November 1963</strong> -&gt; On <strong>2 November 1963</strong>, Saigon generals carried out Diem’s overthrow and killed both brothers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1965</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened in the Gulf of Tonkin in August 1964?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Lyndon B. Johnson</strong> -&gt; An unverified <strong>August 1964</strong> radar clash in the Gulf of Tonkin gave Johnson reason</li><li>USS Maddox -&gt; Taking office after Kennedy’s death, President Lyndon B</li><li>Gulf of Tonkin -&gt; Johnson vowed he would not lose Vietnam</li><li>never took place -&gt; Even with doubts on board, Johnson told Congress the US Navy faced clear open-sea</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1965</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the 1964 Gulf of Tonkin Resolution a turning point?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>7 August 1964</strong> -&gt; Passed 88–2 in the Senate, the <strong>1964</strong> <strong>Gulf of Tonkin Resolution</strong> gave LBJ blank-cheque</li><li><strong>Gulf of Tonkin Resolution</strong> -&gt; Running against hawk Barry Goldwater in <strong>1964</strong>, Johnson asked Congress for broad war powers</li><li>all necessary measures -&gt; On <strong>7 August 1964</strong>, the House backed the <strong>Gulf of Tonkin Resolution</strong> unanimously and</li><li><strong>John F. Kennedy</strong> -&gt; Without formally declaring war, Johnson held a blank cheque to widen US fighting</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1965</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US forces escalate sharply at Da Nang in March 1965?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Operation Rolling Thunder</strong> -&gt; <strong>March 1965</strong> began Operation Rolling Thunder and the landing of US combat Marines at</li><li><strong>8 March 1965</strong> -&gt; In <strong>February 1965</strong>, Vietcong sappers hit a US base at Pleiku as Saigon neared</li><li>Marines -&gt; Johnson launched <strong>Operation Rolling Thunder</strong> in <strong>March 1965</strong>, beginning three and a half years</li><li>Da Nang -&gt; By year’s end <strong>184,000</strong> US troops were fighting, peaking at <strong>536,000</strong> in <strong>1968</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 13:</strong><br>
           &bull; <strong>Source A (US State Department Telegram No. 243 to Ambassador Lodge in Saigon (24 August 1963)):</strong> <em>Declassified Department of State telegram, Record Group 59, 24 August 1963.</em><br>&bull; <strong>Source C (The Gulf of Tonkin Resolution — Public Law 88-408 (10 August 1964)):</strong> <em>Joint resolution of the 88th US Congress approved by President Johnson on 10 August 1964.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and C. How useful are Sources A and C to an historian studying why US involvement in Vietnam escalated between 1963 and 1965? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and C. How useful are Sources A and C to an historian studying why US involvement in Vietnam escalated between 1963 and 1965? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A is highly useful for uncovering a pivotal hidden turning point in Washington’s 1963 escalation. Because Cable 243 was a confidential State Department order to Ambassador Lodge rather than public spin, historians can trust its urgent tone: following Nhu’s violent temple raids during the 1963 Buddhist Crisis, US leaders quietly invited Saigon generals to install “alternative leadership”. Context shows why that gamble trapped America: Diem’s November 1963 overthrow and murder unleashed weak revolving coups that pushed President Johnson to take direct military charge.</p>
-<p style="margin: 0 0 8px 0;">Source C then exposes the legal lever enabling full combat deployment. Public Law 88-408 granted President Johnson blank-cheque authority to launch Operation Rolling Thunder and land Marines at Da Nang in March 1965 without any formal declaration of war. Testing Source C’s provenance exposes sharp omissions: passed 88–2 amid election pressure against Barry Goldwater, the statute hid covert South Vietnamese coastal raids backed by USS Maddox and captain John Herrick’s doubts over 4 August sonar ghosts. Combined, secret cables and public law explain both Saigon fragility and unchecked executive power.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A is highly useful for uncovering a pivotal hidden turning point in Washington’s 1963 escalation. Because Cable 243 was a confidential State Department order to Ambassador Lodge rather than public spin, historians can trust its urgent tone: following Nhu’s violent temple raids during the 1963 Buddhist Crisis, US leaders quietly invited Saigon generals to install “alternative leadership”. Context shows why that gamble trapped America: Diem’s November 1963 overthrow and murder unleashed weak revolving coups that pushed President Johnson to take direct military charge.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C then exposes the legal lever enabling full combat deployment. Public Law 88-408 granted President Johnson blank-cheque authority to launch Operation Rolling Thunder and land Marines at Da Nang in March 1965 without any formal declaration of war. Testing Source C’s provenance exposes sharp omissions: passed 88–2 amid election pressure against Barry Goldwater, the statute hid covert South Vietnamese coastal raids backed by USS Maddox and captain John Herrick’s doubts over 4 August sonar ghosts. Combined, secret cables and public law explain both Saigon fragility and unchecked executive power.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 14–15</span>
         <span class="spec-pill">Part 2.3 &bull; Enquiry 07 &bull; Textbook pp. 16–17</span>
@@ -268,24 +740,90 @@
         <strong>Enquiry Question (Page 14):</strong> Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 14 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1968</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Vietcong guerrillas use tunnels and booby traps?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Vietcong -&gt; Vietcong guerrillas wore no uniforms and used <strong>booby traps</strong> and <strong>Cu Chi tunnels</strong> to</li><li>guerrilla war -&gt; Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war</li><li><strong>booby traps</strong> -&gt; Fighters wore everyday peasant black clothes, struck patrols swiftly at night, and melted back</li><li><strong>Cu Chi tunnels</strong> -&gt; Outside Saigon, the deep Cu Chi tunnels held bunk rooms, workshops and clinics safe</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1968</div></td>
+        <td style="width: 32%; font-weight: 700;">Why could US bombs never close the Ho Chi Minh Trail?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>peasant support -&gt; Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh</li><li><strong>Ho Chi Minh Trail</strong> -&gt; Vietcong fighters obeyed strict rules of village respect, helping plant rice while targeting Saigon</li><li>bicycles -&gt; Ho Chi Minh called fighters fish in the sea of peasant support, gaining food</li><li><strong>Guerrilla warfare</strong> -&gt; Pushing heavy Soviet guns and Chinese rice on tough bicycles, young crews repaired bombed</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1968</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Search and Destroy anger South Vietnamese civilians?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>General William Westmoreland -&gt; <strong>Search and Destroy</strong> sweeps chased body counts but burned huts in <strong>Zippo raids</strong>, angering</li><li>body counts -&gt; US commander General William Westmoreland measured war gains through enemy body counts</li><li><strong>Search and Destroy</strong> -&gt; Fleets of Huey choppers dropped troops onto suspected South Vietnamese hamlets in fast Search</li><li><strong>Zippo raids</strong> -&gt; Around twenty-five thousand civilians died each year, driving grieving South Vietnamese villagers straight to</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1968</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Rolling Thunder, napalm and Agent Orange fail?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Operation Rolling Thunder -&gt; Operation Rolling Thunder plus chemical weapons like <strong>napalm</strong> and <strong>Agent Orange</strong> ruined crops without</li><li>chemical weapons -&gt; In Operation Rolling Thunder, US bombers dropped more explosive tonnage on Vietnam than Allies</li><li><strong>napalm</strong> -&gt; Yet rural North Vietnam lacked big factories to wreck, and raids stiffened popular defiance</li><li><strong>Agent Orange</strong> -&gt; Chemicals ruined crops and caused cancers without beating the NLF</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1968</div></td>
+        <td style="width: 32%; font-weight: 700;">What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dr Đặng Thùy Trâm -&gt; Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and</li><li>wartime field diary -&gt; Twenty-five-year-old Hanoi doctor Dr Đặng Thùy Trâm ran a hidden jungle clinic in Quang</li><li><strong>Guerrilla warfare</strong> -&gt; Her story shows lived medical and civilian experience along the trail</li><li><strong>Cu Chi tunnels</strong> -&gt; Preserved after <strong>1970</strong> by a US translator, her notebooks show deep Vietnamese courage that</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">“Vietcong guerrilla tactics were the main reason why the USA struggled to win control in Vietnam between 1965 and 1968.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">“Vietcong guerrilla tactics were the main reason why the USA struggled to win control in Vietnam between 1965 and 1968.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Vietcong guerrilla warfare was undeniably the central reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p>
-<p style="margin: 0 0 8px 0;">However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p>
-<p style="margin: 0 0 8px 0;">Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Vietcong guerrilla warfare was undeniably the central reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 16–17</span>
         <span class="spec-pill">Part 2.4 &bull; Enquiry 08 &bull; Textbook pp. 18–19</span>
@@ -294,26 +832,84 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 16):</strong> Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened when the Tet Offensive began in January 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>31 January 1968</strong> -&gt; On <strong>31 January 1968</strong> the Tet Offensive saw <strong>70,000</strong> fighters hit 100+ towns including</li><li><strong>Tet Offensive</strong> -&gt; US hopes vanished before dawn on <strong>31 January 1968</strong></li><li>US Embassy -&gt; Breaking the lunar New Year truce, <strong>70,000</strong> Vietcong and North Vietnamese troops launched the</li><li>Hue -&gt; Farther north in ancient Hue, communist troops held the old citadel for twenty-five brutal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Tet Offensive shock the USA despite NLF losses?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Tet Offensive</strong> -&gt; Despite <strong>40,000</strong> heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility</li><li>Vietcong -&gt; In combat terms, the <strong>Tet Offensive</strong> brought heavy Vietcong losses with no southern mass</li><li><strong>40,000</strong> -&gt; Combined US and ARVN troops killed roughly <strong>40,000</strong> NLF fighters, forcing Hanoi’s army to</li><li><strong>credibility gap</strong> -&gt; After Westmoreland had promised victory was near, seeing guerrillas inside Saigon’s US Embassy blew</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Walter Cronkite and 1968 pressure change Johnson’s rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Walter Cronkite</strong> -&gt; Walter Cronkite called a stalemate; Johnson’s <strong>March 1968</strong> decision ended his re-election bid and</li><li><strong>31 March 1968</strong> -&gt; Visiting ruined Hue, trusted CBS TV anchor <strong>Walter Cronkite</strong> broadcast on <strong>27 February 1968</strong></li><li>re-election -&gt; Watching him, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.” Facing</li><li><strong>Tet Offensive</strong> -&gt; He announced the opening of peace talks, trimmed northern air raids, and gave his</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at the village of My Lai in March 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>16 March 1968</strong> -&gt; On <strong>16 March 1968</strong>, Charlie Company under Lieutenant <strong>William Calley</strong> murdered 500 civilians at</li><li>My Lai -&gt; Just before Johnson’s speech, on <strong>16 March 1968</strong>, US Charlie Company entered the hamlet</li><li>Lieutenant <strong>William Calley</strong> -&gt; Exhausted by hidden mines and told everyone inside was an enemy, troops found only</li><li>500 unarmed civilians -&gt; Troops shot roughly 500 unarmed civilians dead without taking a single enemy shot in</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Hugh Thompson stop My Lai and how was it exposed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Warrant Officer <strong>Hugh Thompson</strong> -&gt; Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s</li><li>rescue -&gt; Flying overhead at My Lai, US chopper pilot Warrant Officer <strong>Hugh Thompson</strong> saw ditches</li><li>Ronald Ridenhour -&gt; Setting his aircraft down between trapped villagers and US troops, Thompson ordered his gunner</li><li><strong>Seymour Hersh</strong> -&gt; Journalist Seymour Hersh broke the cover-up in <strong>November 1969</strong>’s exposure; Calley was later convicted</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 17:</strong><br>
           &bull; <strong>Source A (CBS News Anchor Walter Cronkite’s Editorial From Vietnam (27 February 1968)):</strong> <em>Excerpt from Walter Cronkite’s CBS Television broadcast after visiting Hue, 27 February 1968.</em><br>&bull; <strong>Source C (US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968)):</strong> <em>Taken by US Army photographer Sgt Ronald Haeberle on 16 March 1968; entered as evidence in 1969.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and C. How useful are Sources A and C to an historian studying why American public support for the Vietnam War collapsed between 1968 and 1969? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and C. How useful are Sources A and C to an historian studying why American public support for the Vietnam War collapsed between 1968 and 1969? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A is invaluable for showing how Tet destroyed Washington’s credibility among ordinary families, rather than just student protesters. Broadcast on prime-time CBS Television on 27 February 1968 straight after Cronkite visited battered Hue, his measured dismissal of “the optimists” tore open the credibility gap created by General Westmoreland’s 1967 victory forecasts and live Saigon US Embassy combat. Because Cronkite urged negotiated stalemate rather than surrender, his prestige spoke straight for Middle America—helping force President Johnson’s 31 March 1968 decision to open peace talks and step aside.</p>
-<p style="margin: 0 0 8px 0;">Source C adds gripping visual and institutional proof of public moral revulsion by late 1969. Taken on 16 March 1968 by Army photographer Ronald Haeberle, this frame proves Charlie Company torched peaceful peasant homes during Lieutenant William Calley’s killing of roughly 500 unarmed villagers—until Warrant Officer Hugh Thompson intervened. Its year-long cover-up is equally revealing: senior officers buried the massacre until Ronald Ridenhour wrote to Congress and Seymour Hersh published Haeberle’s shots in November 1969. Together, Sources A and C document both Tet’s strategic shock and My Lai’s lasting moral collapse.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A is invaluable for showing how Tet destroyed Washington’s credibility among ordinary families, rather than just student protesters. Broadcast on prime-time CBS Television on 27 February 1968 straight after Cronkite visited battered Hue, his measured dismissal of “the optimists” tore open the credibility gap created by General Westmoreland’s 1967 victory forecasts and live Saigon US Embassy combat. Because Cronkite urged negotiated stalemate rather than surrender, his prestige spoke straight for Middle America—helping force President Johnson’s 31 March 1968 decision to open peace talks and step aside.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C adds gripping visual and institutional proof of public moral revulsion by late 1969. Taken on 16 March 1968 by Army photographer Ronald Haeberle, this frame proves Charlie Company torched peaceful peasant homes during Lieutenant William Calley’s killing of roughly 500 unarmed villagers—until Warrant Officer Hugh Thompson intervened. Its year-long cover-up is equally revealing: senior officers buried the massacre until Ronald Ridenhour wrote to Congress and Seymour Hersh published Haeberle’s shots in November 1969. Together, Sources A and C document both Tet’s strategic shock and My Lai’s lasting moral collapse.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 18–19</span>
         <span class="spec-pill">Part 3.1 &bull; Enquiry 09 &bull; Textbook pp. 20–21</span>
@@ -322,38 +918,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 18):</strong> Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 18 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Nixon and Kissinger mean by Peace with Honour?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Richard Nixon -&gt; Nixon and Kissinger sought “<strong>Peace with Honour</strong>” by holding South Vietnam while pulling US</li><li>Henry Kissinger -&gt; In <strong>November 1968</strong>, Richard Nixon won the presidency promising “<strong>Peace with Honour</strong>” in Vietnam</li><li>Nixon Doctrine -&gt; Aided by adviser Henry Kissinger, Nixon refused a sudden pullout that might hurt US</li><li><strong>Vietnamisation</strong> -&gt; Behind the scenes, Kissinger held secret Paris talks with North Vietnam’s Le Duc Tho</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Vietnamisation change US troop numbers and ARVN?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>policy of <strong>Vietnamisation</strong> -&gt; The policy of Vietnamisation cut US troops under <strong>30,000</strong> by <strong>1972</strong> while leaving ARVN</li><li>ARVN -&gt; Nixon and Kissinger launched their policy of <strong>Vietnamisation</strong>: steadily pulling US troops home while</li><li>Vietnamisation -&gt; US troop levels fell sharply from <strong>536,000</strong> in <strong>1968</strong> to under <strong>30,000</strong> by late</li><li><strong>Peace with Honour</strong> -&gt; Remaining US soldiers grew bitter and refused risky patrols since nobody wished to die</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Nixon bomb Cambodia in secret from 1969?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cambodia -&gt; Secret <strong>1969</strong> <strong>Operation Menu</strong> bombing hit Cambodia with <strong>110,000</strong> tons and strengthened the Khmer</li><li><strong>Operation Menu</strong> -&gt; Even as Nixon brought US troops home, he used secret bombing to scare Hanoi</li><li>Khmer Rouge -&gt; Believing Vietcong bases hid inside neutral Cambodia, Nixon approved <strong>Operation Menu</strong> in <strong>March 1969</strong></li><li><strong>Vietnamisation</strong> -&gt; Rather than sealing the border, bombing tore Cambodia apart and drove peasants towards Pol</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1970 Cambodia and 1971 Laos incursions fail?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cambodia -&gt; The <strong>1970</strong> Cambodia and <strong>1971</strong> Laos incursions failed as ARVN retreated in panic</li><li>expanding the war into -&gt; In <strong>April 1970</strong>, Nixon stunned TV viewers by sending US and ARVN troops into</li><li><strong>1971</strong> Laos incursions -&gt; Furious strikes erupted at US colleges right away, ending in shootings at Kent State</li><li><strong>Vietnamisation</strong> -&gt; Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">How did 1972 diplomacy and Linebacker bombing force talks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Madman Theory</strong> -&gt; Diplomacy with China and the USSR plus <strong>1972</strong> Christmas Bombing forced Hanoi back to</li><li>diplomacy with China -&gt; Nixon practised <strong>Madman Theory</strong>, letting Hanoi wonder if he might strike with extreme force</li><li>USSR -&gt; In <strong>1972</strong>, Nixon used the split between Beijing and Moscow via summit diplomacy with</li><li><strong>1972</strong> Easter Offensive -&gt; After talks stalled again, eleven days of fierce Linebacker II Christmas Bombing struck Hanoi</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 19:</strong><br>
           &bull; <strong>Source B (President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972)):</strong> <em>Official White House photo during Nixon’s visit to China, February 1972.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B supports the view that President Nixon used Cold War superpower diplomacy to strengthen America’s position in Vietnam by 1972. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B supports the view that President Nixon used Cold War superpower diplomacy to strengthen America’s position in Vietnam by 1972. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B shows superpower diplomacy because Nixon is shaking hands warmly with Mao Zedong in Beijing in February 1972. Exploiting the China–USSR split before signing SALT I in Moscow in May 1972, Nixon gave both powers a stake in US détente—squeezing North Vietnam ahead of Linebacker raids and Paris talks.</p>
+          <p class="wagoll-single-p">Source B shows superpower diplomacy because Nixon is shaking hands warmly with Mao Zedong in Beijing in February 1972. Exploiting the China–USSR split before signing SALT I in Moscow in May 1972, Nixon gave both powers a stake in US détente—squeezing North Vietnam ahead of Linebacker raids and Paris talks.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how Nixon’s policies between 1969 and 1972 widened the Vietnam conflict into neighbouring countries even while US troops withdrew. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how Nixon’s policies between 1969 and 1972 widened the Vietnam conflict into neighbouring countries even while US troops withdrew. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p>
-<p style="margin: 0 0 8px 0;">When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion (Lam Son 719). Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion (Lam Son 719). Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 20–21</span>
         <span class="spec-pill">Part 3.2 &bull; Enquiry 10 &bull; Textbook pp. 22–23</span>
@@ -363,24 +1019,90 @@
         <strong>Enquiry Question (Page 20):</strong> How deeply did media coverage and anti-war protests weaken the US war effort?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">How did television and the Fulbright Hearings weaken war support?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>television -&gt; Uncensored TV <strong>living-room war</strong> clips and sharp criticism from the <strong>Fulbright Hearings</strong> shook US</li><li><strong>living-room war</strong> -&gt; Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers</li><li>J. William Fulbright -&gt; Nightly television news turned Vietnam into a shocking <strong>living-room war</strong> inside family homes</li><li><strong>Fulbright Hearings</strong> -&gt; Soon scarred veterans in Vietnam Veterans Against the War threw back medals on Capitol</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the US draft spark protest from students and Black youth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>draft inequality</strong> -&gt; Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad</li><li>Black youth -&gt; Opposition to the war grew fierce over <strong>draft inequality</strong></li><li><strong>Muhammad Ali</strong> -&gt; College rules let wealthier students skip the call-up, while working-class and Black youth fought</li><li>Martin Luther King Jr -&gt; Student marches spread coast to coast as over <strong>50,000</strong> youths fled to Canada</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at Kent State University on 4 May 1970?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Kent State</strong> University -&gt; On <strong>4 May 1970</strong> the Kent State University shootings by National Guardsmen killed four</li><li>National Guard -&gt; Angered by Nixon’s <strong>April 1970</strong> Cambodia raid, student strikes closed four hundred colleges across</li><li><strong>4 May 1970</strong> -&gt; After protesters torched the training hut at Ohio’s <strong>Kent State</strong> University, the state governor</li><li>shootings -&gt; The <strong>Kent State</strong> University shootings killed four unarmed students and wounded nine, shocking the</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1971 Pentagon Papers shock US voters?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Daniel Ellsberg</strong> -&gt; Daniel Ellsberg’s <strong>1971</strong> <strong>Pentagon Papers</strong> proved official deceit, leading Congress to cancel Tonkin</li><li><strong>Pentagon Papers</strong> -&gt; Trust cracked deeper in <strong>June 1971</strong> when analyst <strong>Daniel Ellsberg</strong> leaked a secret forty-seven-volume</li><li><strong>Living-room war</strong> -&gt; Called the <strong>Pentagon Papers</strong>, these files proved four presidents had secretly planned wider fighting</li><li><strong>Fulbright Hearings</strong> -&gt; Proven deceit over Tonkin and Diem led Congress to scrap the <strong>1964</strong> Gulf of</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">How well did Nixon’s Silent Majority counter protests?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Silent Majority</strong> -&gt; Nixon’s Silent Majority swept <strong>1972</strong>, yet protests and media stopped Congress backing fresh war</li><li>Hard Hat -&gt; Not all voters cheered campus strikes</li><li><strong>Living-room war</strong> -&gt; Many blue-collar families grew angry when small militant groups waved Vietcong flags or insulted</li><li><strong>Fulbright Hearings</strong> -&gt; Nixon’s landslide <strong>1972</strong> re-election showed opposition to the war split Americans deeply without forcing</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">“Media coverage and anti-war protests were the main reason why the USA withdrew from Vietnam.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">“Media coverage and anti-war protests were the main reason why the USA withdrew from Vietnam.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Media reporting and anti-war protest were powerful limits on Washington, stripping presidents of public backing to sustain an open-ended Asian war. In America’s first uncensored “living-room war”, nightly television cameras brought Zippo raids, burned peasant villages and Tet’s January 1968 Saigon Embassy raid straight into family homes. Once trusted CBS anchor Walter Cronkite broadcast that Vietnam was “mired in stalemate”, Middle America broke with upbeat White House claims and pushed LBJ to open talks and decline re-election. Anger over unfair draft exemptions—voiced sharply by boxer Muhammad Ali and Martin Luther King Jr—soon combined with Senator J. William Fulbright’s televised Senate hearings, the shocking 4 May 1970 Kent State University shootings of four unarmed students by Ohio National Guardsmen, and Daniel Ellsberg’s 1971 Pentagon Papers leak exposing decades of presidential deceit. Together, these home-front blows shattered official trust and moved Congress to repeal the Gulf of Tonkin Resolution in 1971.</p>
-<p style="margin: 0 0 8px 0;">Even so, domestic protest had clear limits and could not compel immediate withdrawal by itself. Radical groups waving Vietcong flags alienated traditional blue-collar Hard Hat workers, letting President Richard Nixon rally his “Silent Majority” and crush anti-war Democrat George McGovern across 49 states in November 1972. Backed by those conservative voters, Nixon still launched massive Operation Menu raids over Cambodia and fierce Linebacker II Christmas Bombing onto Hanoi in December 1972 despite huge street marches.</p>
-<p style="margin: 0 0 8px 0;">Critically, anti-war opposition only proved decisive because US strategy failed inside Vietnam itself. Had Westmoreland swiftly crushed Vietcong guerrillas and sealed the Ho Chi Minh Trail, nightly television scenes would have looked encouraging rather than hopeless. Instead, Vietnamese nationalist commitment, underground Cu Chi tunnels, corrupt Saigon leaders and $168 billion in war inflation turned every televised year into fresh failure.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, Vietcong resilience and Saigon fragility created the unwinnable stalemate on the ground, while uncensored television, draft protests, Kent State and the Pentagon Papers guaranteed taxpayers and Congress finally cut US involvement and Saigon funding by 1973–1975.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Media reporting and anti-war protest were powerful limits on Washington, stripping presidents of public backing to sustain an open-ended Asian war. In America’s first uncensored “living-room war”, nightly television cameras brought Zippo raids, burned peasant villages and Tet’s January 1968 Saigon Embassy raid straight into family homes. Once trusted CBS anchor Walter Cronkite broadcast that Vietnam was “mired in stalemate”, Middle America broke with upbeat White House claims and pushed LBJ to open talks and decline re-election. Anger over unfair draft exemptions—voiced sharply by boxer Muhammad Ali and Martin Luther King Jr—soon combined with Senator J. William Fulbright’s televised Senate hearings, the shocking 4 May 1970 Kent State University shootings of four unarmed students by Ohio National Guardsmen, and Daniel Ellsberg’s 1971 Pentagon Papers leak exposing decades of presidential deceit. Together, these home-front blows shattered official trust and moved Congress to repeal the Gulf of Tonkin Resolution in 1971.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>Even so, domestic protest had clear limits and could not compel immediate withdrawal by itself. Radical groups waving Vietcong flags alienated traditional blue-collar Hard Hat workers, letting President Richard Nixon rally his “Silent Majority” and crush anti-war Democrat George McGovern across 49 states in November 1972. Backed by those conservative voters, Nixon still launched massive Operation Menu raids over Cambodia and fierce Linebacker II Christmas Bombing onto Hanoi in December 1972 despite huge street marches.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Critically, anti-war opposition only proved decisive because US strategy failed inside Vietnam itself. Had Westmoreland swiftly crushed Vietcong guerrillas and sealed the Ho Chi Minh Trail, nightly television scenes would have looked encouraging rather than hopeless. Instead, Vietnamese nationalist commitment, underground Cu Chi tunnels, corrupt Saigon leaders and $168 billion in war inflation turned every televised year into fresh failure.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, Vietcong resilience and Saigon fragility created the unwinnable stalemate on the ground, while uncensored television, draft protests, Kent State and the Pentagon Papers guaranteed taxpayers and Congress finally cut US involvement and Saigon funding by 1973–1975.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 22–23</span>
         <span class="spec-pill">Part 3.3 &bull; Enquiry 11 &bull; Textbook pp. 24–25</span>
@@ -389,38 +1111,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 22):</strong> Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 22 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1973 Paris Peace Accords agree?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Le Duc Tho</strong> -&gt; Signed 27 Jan <strong>1973</strong> by Kissinger, Le Duc Tho and <strong>Nguyễn Thị Bình</strong>, the</li><li><strong>Nguyễn Thị Bình</strong> -&gt; After Linebacker II bombing, Henry Kissinger, Hanoi’s <strong>Le Duc Tho</strong>, and southern diplomat Nguyễn</li><li><strong>Paris Peace Accords</strong> -&gt; Saigon chief Nguyen Van Thieu signed only after Nixon secretly promised renewed bombing if</li><li><strong>27 January 1973</strong> -&gt; Critically, over <strong>100,000</strong> North Vietnamese soldiers stayed inside South Vietnam</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did direct US combat involvement end in March 1973?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>withdrawal of US forces -&gt; The withdrawal of US forces ended on <strong>29 March 1973</strong> as <strong>Operation Homecoming</strong> freed</li><li><strong>29 March 1973</strong> -&gt; Following the treaty, bases shut down and the full withdrawal of US forces finished</li><li><strong>Operation Homecoming</strong> -&gt; Only a tiny Marine embassy guard remained</li><li>ARVN -&gt; To most US families, Vietnam seemed finished—leaving ARVN completely alone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">Why could the US not rescue South Vietnam in 1973–1975?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Watergate scandal</strong> -&gt; Watergate toppled Nixon while the <strong>1973</strong> <strong>War Powers Act</strong> began cutting US aid to</li><li>Gerald Ford -&gt; Any secret Nixon pledge to resume air strikes soon collapsed under the <strong>Watergate scandal</strong></li><li><strong>1973</strong> <strong>War Powers Act</strong> -&gt; Disgraced by White House cover-ups, Nixon quit in <strong>August 1974</strong> and Gerald Ford took</li><li>cutting US aid -&gt; Congress began cutting US aid to South Vietnam through <strong>1975</strong> too, starving ARVN of</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did ARVN collapse inside eight weeks in spring 1975?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1975</strong> <strong>Spring Offensive</strong> -&gt; Seeing zero US strikes after Phuoc Long, Hanoi’s <strong>March 1975</strong> Spring Offensive crushed ARVN</li><li><strong>Paris Peace Accords</strong> -&gt; Testing Washington’s nerve after Nixon quit, North Vietnamese general Van Tien Dung seized Phuoc</li><li><strong>Le Duc Tho</strong> -&gt; Seeing Washington would stay out, Hanoi launched its full <strong>1975</strong> <strong>Spring Offensive</strong> in March</li><li><strong>Nguyễn Thị Bình</strong> -&gt; Northern tanks swept through Hue and Da Nang as troops and families poured southwards</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during the April 1975 Fall of Saigon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Operation Frequent Wind</strong> -&gt; Operation Frequent Wind evacuated <strong>7,000</strong>+ before NVA tanks sealed the Fall of Saigon on</li><li><strong>30 April 1975</strong> -&gt; As northern shells hit Saigon’s airport, US aircrews launched <strong>Operation Frequent Wind</strong> on 29</li><li>Fall of Saigon -&gt; Over eighteen frantic hours, choppers lifted seven thousand Americans and threatened South Vietnamese out</li><li><strong>Paris Peace Accords</strong> -&gt; Renamed Ho Chi Minh City, Vietnam united under communist rule after thirty years of</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 23:</strong><br>
           &bull; <strong>Source D (Statement and Paris Signature of Foreign Minister Nguyễn Thị Bình (27 January 1973)):</strong> <em>Paris Peace Accords signature and statement by Nguyễn Thị Bình, PRG Foreign Minister.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source D supports the view that Vietnamese anti-Saigon negotiators saw the 1973 Paris Peace Accords as a victory for Vietnamese independence rather than US aims. How do you know? Explain your answer using Source D and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source D supports the view that Vietnamese anti-Saigon negotiators saw the 1973 Paris Peace Accords as a victory for Vietnamese independence rather than US aims. How do you know? Explain your answer using Source D and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source D proves revolutionaries saw the 27 January 1973 Paris Accords as winning “independence, sovereignty” and making “foreign armies leave”. Signing as PRG Foreign Minister beside Kissinger and Le Duc Tho gave southern insurgents formal recognition, while the deal forced US forces home by March without pushing North Vietnamese units out of the South.</p>
+          <p class="wagoll-single-p">Source D proves revolutionaries saw the 27 January 1973 Paris Accords as winning “independence, sovereignty” and making “foreign armies leave”. Signing as PRG Foreign Minister beside Kissinger and Le Duc Tho gave southern insurgents formal recognition, while the deal forced US forces home by March without pushing North Vietnamese units out of the South.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the January 1973 Paris Peace Accords were followed by the rapid Fall of Saigon in April 1975. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the January 1973 Paris Peace Accords were followed by the rapid Fall of Saigon in April 1975. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The January 1973 Paris Peace Accords proved a fragile truce because they separated US withdrawal from Saigon’s safety. While Kissinger, Le Duc Tho and Nguyễn Thị Bình secured the exit of all US forces by March 1973 and returned 591 POWs in Operation Homecoming, over 100,000 NVA soldiers remained inside South Vietnam—leaving Thieu reliant on Nixon’s secret pledge to resume bombing if fighting flared.</p>
-<p style="margin: 0 0 8px 0;">Within two years Washington’s backing vanished. The Watergate scandal forced Nixon out by August 1974, while the 1973 War Powers Act and steep congressional aid cuts left ARVN short of fuel, shells and chopper parts. After Phuoc Long fell in January 1975 with zero US strikes, Hanoi’s March 1975 Spring Offensive broke ARVN in fifty-five days, forcing Operation Frequent Wind airlifts before tanks entered Saigon on 30 April 1975.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>The January 1973 Paris Peace Accords proved a fragile truce because they separated US withdrawal from Saigon’s safety. While Kissinger, Le Duc Tho and Nguyễn Thị Bình secured the exit of all US forces by March 1973 and returned 591 POWs in Operation Homecoming, over 100,000 NVA soldiers remained inside South Vietnam—leaving Thieu reliant on Nixon’s secret pledge to resume bombing if fighting flared.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Within two years Washington’s backing vanished. The Watergate scandal forced Nixon out by August 1974, while the 1973 War Powers Act and steep congressional aid cuts left ARVN short of fuel, shells and chopper parts. After Phuoc Long fell in January 1975 with zero US strikes, Hanoi’s March 1975 Spring Offensive broke ARVN in fifty-five days, forcing Operation Frequent Wind airlifts before tanks entered Saigon on 30 April 1975.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 24–25</span>
         <span class="spec-pill">Part 3.4 &bull; Enquiry 12 &bull; Textbook pp. 26–27</span>
@@ -429,26 +1211,84 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 24):</strong> Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Vietnamese resolve and Soviet and Chinese aid beat US power?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>nationalist commitment -&gt; Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours</li><li>Chinese supplies -&gt; For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap</li><li>Vietcong guerrilla tactics -&gt; Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades</li><li><strong>Nationalist revolution</strong> -&gt; Both the Soviet Union and Chinese supplies sent missiles, radar, artillery, rifles and rice</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US tactics and weak South Vietnamese allies reinforce failure?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Search and Destroy -&gt; US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away</li><li>napalm -&gt; US tactical weaknesses tried to solve a political war through raw firepower</li><li>Agent Orange -&gt; Search and Destroy body counts, burned huts, napalm, Agent Orange and atrocities like My</li><li>My Lai -&gt; Nepotism and high <strong>ARVN desertion</strong> meant Saigon allies struggled to hold villages once foreign</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US TV, protest and cost weaken the war effort?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>$168 billion -&gt; Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s</li><li>Kent State -&gt; Fighting Vietnam drained $168 billion from the US budget, driving inflation while starving home</li><li>opposition -&gt; Unfair draft rules stirred fierce anger from civil rights voices, Muhammad Ali and student</li><li>Pentagon Papers -&gt; By <strong>1973</strong>, Congress stripped the White House war cheque</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">Which factor best explains why US policy failed in Vietnam?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Vietnamese <strong>nationalist revolution</strong> -&gt; Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed</li><li><strong>Nationalist revolution</strong> -&gt; Historians weigh how all these causes locked together</li><li><strong>Attrition</strong> -&gt; Protests at home only gained force because US forces failed to win inside Vietnam</li><li><strong>ARVN desertion</strong> -&gt; Backing corrupt regimes with heavy bombs alienated villagers and handed victory to Ho Chi</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">What lasting human and political legacy did Vietnam leave?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>2–<strong>3 million</strong> Indochinese -&gt; The human and economic legacy left 2–<strong>3 million</strong> Indochinese dead, <strong>58,000</strong> US dead, Agent</li><li><strong>boat people</strong> -&gt; Indochina paid a grim human and economic toll: roughly 2–<strong>3 million</strong> Indochinese people died</li><li>Agent Orange devastation -&gt; Millions more fled as <strong>boat people</strong> refugees, while toxic Agent Orange devastation poisoned forests</li><li><strong>58,000</strong> -&gt; Above all, defeat produced the <strong>Vietnam Syndrome</strong> —decades of US caution against entering complex</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 25:</strong><br>
           &bull; <strong>Source B (Former Defense Secretary Robert McNamara Reflecting on US Mistakes in Vietnam (1995)):</strong> <em>From Robert S. McNamara’s memoir In Retrospect (1995), former US Secretary of Defense.</em><br>&bull; <strong>Source C (Testimony of Vietnamese Writer Le Ly Hayslip on Villages Caught Between Two Sides (1960s–1975)):</strong> <em>Adapted from Vietnamese rural survivor stories reflecting village life and flight.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources B and C. How useful are Sources B and C to an historian studying why the USA failed to win the Vietnam War between 1965 and 1975? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources B and C. How useful are Sources B and C to an historian studying why the USA failed to win the Vietnam War between 1965 and 1975? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B carries rare insider weight because Robert McNamara directed President Kennedy’s Strategic Hamlets, the August 1964 Gulf of Tonkin Resolution and Operation Rolling Thunder right through 1968. His 1995 confession that US leaders fatally underestimated “the power of nationalism” explains why Washington misread Hanoi’s 30-year nationalist commitment as merely Soviet Cold War expansion. Testing its 1995 memoir provenance exposes clear self-justification: writing decades after the Fall of Saigon, McNamara blames broad Cold War assumptions while downplaying how he masked gloomy body-count casualty figures and propped up corrupt Saigon rulers.</p>
-<p style="margin: 0 0 8px 0;">Source C connects McNamara’s confession directly to rural human devastation. Le Ly Hayslip’s civilian testimony reveals ordinary villagers trapped daily between Vietcong taxation and US helicopters, bombs and poisoned rice paddies—reflecting how Zippo raids, Agent Orange devastation and the My Lai Massacre shattered peasant trust and drove “boat people” refugees out to sea after 1975. Although neither source covers Soviet radar missiles, Walter Cronkite’s 1968 broadcast or Congress’s 1973 War Powers Act, together they pinpoint Washington’s fatal misreading.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B carries rare insider weight because Robert McNamara directed President Kennedy’s Strategic Hamlets, the August 1964 Gulf of Tonkin Resolution and Operation Rolling Thunder right through 1968. His 1995 confession that US leaders fatally underestimated “the power of nationalism” explains why Washington misread Hanoi’s 30-year nationalist commitment as merely Soviet Cold War expansion. Testing its 1995 memoir provenance exposes clear self-justification: writing decades after the Fall of Saigon, McNamara blames broad Cold War assumptions while downplaying how he masked gloomy body-count casualty figures and propped up corrupt Saigon rulers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C connects McNamara’s confession directly to rural human devastation. Le Ly Hayslip’s civilian testimony reveals ordinary villagers trapped daily between Vietcong taxation and US helicopters, bombs and poisoned rice paddies—reflecting how Zippo raids, Agent Orange devastation and the My Lai Massacre shattered peasant trust and drove “boat people” refugees out to sea after 1975. Although neither source covers Soviet radar missiles, Walter Cronkite’s 1968 broadcast or Congress’s 1973 War Powers Act, together they pinpoint Washington’s fatal misreading.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #1e3a5f;">
+    <div class="q-card break-page" style="border-color: #1e3a5f;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1e3a5f;">Printed Pages 26–27 &bull; Open Center-Spine Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across 1945–1975</span>
@@ -533,7 +1373,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Pages 28–29 &bull; Master Consolidation Workout</span>
         <span class="spec-pill">30 Marks Total (p. 28: 14m &bull; p. 29: 16m)</span>
@@ -628,20 +1468,32 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 1 (General MacArthur Off Inchon (15 September 1950)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A supports the view that MacArthur’s leadership boosted UN confidence in autumn 1950. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A supports this because General MacArthur smiles confidently aboard his flagship USS Mount McKinley off Inchon surrounded by attentive staff officers. From contextual knowledge, MacArthur overruled naval fears over Inchon’s thirty-foot tides on 15 September 1950, cutting northern supply routes and liberating Seoul inside two weeks—though overconfidence soon tempted Washington to cross north to China’s Yalu River.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A supports this because General MacArthur smiles confidently aboard his flagship USS Mount McKinley off Inchon surrounded by attentive staff officers. From contextual knowledge, MacArthur overruled naval fears over Inchon’s thirty-foot tides on 15 September 1950, cutting northern supply routes and liberating Seoul inside two weeks—though overconfidence soon tempted Washington to cross north to China’s Yalu River.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 2 (National Student Strike Poster Calling for May 4th Action (1970)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source B shows anti-war anger united campus protesters with wider civil rights protests in May 1970. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source B clearly supports this because the bold poster uses clenched raised fists associated with Black civil rights activism beneath the call “Dare to Struggle, Dare to Win! Strike May 4th.” From contextual knowledge, Nixon’s April 1970 Cambodia incursion and the 4 May 1970 Kent State shootings of four students sparked strikes across 400 US colleges, uniting civil rights critics like MLK’s movement and anti-draft students.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source B clearly supports this because the bold poster uses clenched raised fists associated with Black civil rights activism beneath the call “Dare to Struggle, Dare to Win! Strike May 4th.” From contextual knowledge, Nixon’s April 1970 Cambodia incursion and the 4 May 1970 Kent State shootings of four students sparked strikes across 400 US colleges, uniting civil rights critics like MLK’s movement and anti-draft students.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q3 Write an Account Drill [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how the 1964 Gulf of Tonkin incident escalated US involvement into full combat by March 1965. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">Between August 1964 and March 1965, events in the Gulf of Tonkin transformed advisory assistance into open US warfare across three phases. First, after North Vietnamese torpedo boats fired on destroyer USS Maddox backing coastal raids on 2 August 1964, stormy sonar confusion produced claims of a second 4 August strike that secret files later proved never occurred.</p>
-<p style="margin: 0 0 8px 0;">Second, campaigning against hawk Barry Goldwater, President Lyndon B. Johnson framed the incident as urgent open-sea aggression to win the Gulf of Tonkin Resolution 88–2 in the Senate—gaining blank-cheque power to take “all necessary measures” without declaring formal war.</p>
-<p style="margin: 0 0 8px 0;">Finally, when Saigon’s weak post-Diem regimes staggered under attacks such as Pleiku in early 1965, Johnson used Tonkin authority to launch Operation Rolling Thunder bombing and land 3,500 US Marines at Da Nang on 8 March 1965.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Between August 1964 and March 1965, events in the Gulf of Tonkin transformed advisory assistance into open US warfare across three phases. First, after North Vietnamese torpedo boats fired on destroyer USS Maddox backing coastal raids on 2 August 1964, stormy sonar confusion produced claims of a second 4 August strike that secret files later proved never occurred.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, campaigning against hawk Barry Goldwater, President Lyndon B. Johnson framed the incident as urgent open-sea aggression to win the Gulf of Tonkin Resolution 88–2 in the Senate—gaining blank-cheque power to take “all necessary measures” without declaring formal war.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, when Saigon’s weak post-Diem regimes staggered under attacks such as Pleiku in early 1965, Johnson used Tonkin authority to launch Operation Rolling Thunder bombing and land 3,500 US Marines at Da Nang on 8 March 1965.</p>
+      </div></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #1e3a5f;">
+    <div class="q-card break-page" style="border: 2px solid #1e3a5f;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1e3a5f;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">28 + 4 SPaG = 32 Marks Total (Q1: 4m + Q3: 8m + Q4: 16+4 SPaG) &bull; Record on Page 32</span>
@@ -652,30 +1504,83 @@
         <div class="sub-q-header"><span>Page 30 &bull; Q1: Visual Source Analysis (Freed US Prisoners Aboard Operation Homecoming Plane (February 1973)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A supports the view that the 1973 Paris Peace Accords brought deep relief to Americans. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., visual symbols, date, and contemporary Asian Cold War context).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A vividly demonstrates deep American relief because jubilant, cheering freed US prisoners throw their arms in celebration inside a US Air Force jet leaving Hanoi. From contextual knowledge, the 27 January 1973 Paris Peace Accords freed 591 US POWs during Operation Homecoming and brought all remaining US combat troops home by 29 March 1973—making voters treat the war as ended even though NVA units remained in South Vietnam.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A vividly demonstrates deep American relief because jubilant, cheering freed US prisoners throw their arms in celebration inside a US Air Force jet leaving Hanoi. From contextual knowledge, the 27 January 1973 Paris Peace Accords freed 591 US POWs during Operation Homecoming and brought all remaining US combat troops home by 29 March 1973—making voters treat the war as ended even though NVA units remained in South Vietnam.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 30 &bull; Q3: Write an Account of an International Crisis [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how the Korean War moved from Chinese intervention in October 1950 to the July 1953 Armistice. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or turning point. Level 3 (5–6m): Developed causal explanation linking events to escalation or withdrawal. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or transformed the conflict in Asia.</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">Between October 1950 and July 1953, Korea shifted from sudden Chinese counter-attack to bitter trench stalemate and truce through three stages. First, fearing UN columns nearing Manchuria’s factories, Mao sent Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950, encircling US Marines at Chosin and retaking Seoul by January 1951 before General MacArthur’s calls for atomic escalation led Truman to fire him in April 1951.</p>
-<p style="margin: 0 0 8px 0;">Second, from July 1951 fortified bunkers froze fronts near the 38th parallel amidst heavy US bombing of Pyongyang, while Panmunjom talks deadlocked for two years over voluntary repatriation of POWs.</p>
-<p style="margin: 0 0 8px 0;">Finally, Dwight D. Eisenhower’s November 1952 election brought pressure for progress, and Joseph Stalin’s death on 5 March 1953 moved Moscow to tell Mao and Kim Il Sung to accept neutral POW screening—producing the 27 July 1953 Armistice along the DMZ.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>Between October 1950 and July 1953, Korea shifted from sudden Chinese counter-attack to bitter trench stalemate and truce through three stages. First, fearing UN columns nearing Manchuria’s factories, Mao sent Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950, encircling US Marines at Chosin and retaking Seoul by January 1951 before General MacArthur’s calls for atomic escalation led Truman to fire him in April 1951.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, from July 1951 fortified bunkers froze fronts near the 38th parallel amidst heavy US bombing of Pyongyang, while Panmunjom talks deadlocked for two years over voluntary repatriation of POWs.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Dwight D. Eisenhower’s November 1952 election brought pressure for progress, and Joseph Stalin’s death on 5 March 1953 moved Moscow to tell Mao and Kim Il Sung to accept neutral POW screening—producing the 27 July 1953 Armistice along the DMZ.</p>
+      </div></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 31 &bull; Q4: Statement Evaluation Essay [16 Marks + 4 SPaG]</span><span class="tariff-chip">Level 4 + 4 SPaG</span></div>
         <div class="stem-line">“Weakness and corruption in South Vietnam’s own government was the main reason why the USA failed in Vietnam by 1975.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div><p style="margin: 0 0 8px 0;">Weakness and corruption inside South Vietnam’s own governments was arguably the deepest structural flaw undercutting US policy across two decades. Once Ngo Dinh Diem cancelled the promised 1956 national elections with Eisenhower’s cash, Saigon ruled without rural legitimacy: favouring wealthy Catholic elites, restoring landlord back-rents against peasant farmers, attacking Buddhist pagodas in 1963, and rotating through unstable coups after Cable 243. Even after US arms supplied ARVN under President Nixon’s policy of Vietnamisation, corrupt officers and widespread desertion caused panicked collapse in the 1971 Laos incursions and defeat within fifty-five days during Hanoi’s 1975 Spring Offensive once US air power withdrew. Because Washington sought to preserve an independent southern ally, backing a hollow regime doomed containment at its core.</p>
-<p style="margin: 0 0 8px 0;">Even so, Saigon’s flaws worked alongside two powerful external pressures. First, Hanoi and the Vietcong fought a patient nationalist revolution using Cu Chi tunnels, hidden bamboo booby traps and Ho Chi Minh Trail bicycles supplied continuously by Soviet SAMs and Chinese aid. Unlike Korea’s narrow peninsula in 1950–1953, Vietnam’s long borders thwarted US naval and air sealing, while US tactical weaknesses—Search and Destroy Zippo raids, napalm, Agent Orange devastation and the 1968 My Lai Massacre—pushed neutral farmers straight into NLF ranks.</p>
-<p style="margin: 0 0 8px 0;">Second, America’s democratic home front placed strict limits on war endurance. Draining $168 billion amid 58,000 US military dead, uncensored Tet television footage, Walter Cronkite’s verdict, the 1970 Kent State shootings and Daniel Ellsberg’s leaked Pentagon Papers destroyed congressional trust. Repealing Tonkin, passing the 1973 War Powers Act and cutting South Vietnamese aid sealed Thieu’s fate after Watergate.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, Vietcong resilience and destructive US mistakes shattered home-front backing, yet South Vietnam’s corruption and lack of popular support remained the root fatal flaw: unlike South Korea after 1953, Saigon never built a viable state capable of surviving without US armies.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Weakness and corruption inside South Vietnam’s own governments was arguably the deepest structural flaw undercutting US policy across two decades. Once Ngo Dinh Diem cancelled the promised 1956 national elections with Eisenhower’s cash, Saigon ruled without rural legitimacy: favouring wealthy Catholic elites, restoring landlord back-rents against peasant farmers, attacking Buddhist pagodas in 1963, and rotating through unstable coups after Cable 243. Even after US arms supplied ARVN under President Nixon’s policy of Vietnamisation, corrupt officers and widespread desertion caused panicked collapse in the 1971 Laos incursions and defeat within fifty-five days during Hanoi’s 1975 Spring Offensive once US air power withdrew. Because Washington sought to preserve an independent southern ally, backing a hollow regime doomed containment at its core.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>Even so, Saigon’s flaws worked alongside two powerful external pressures. First, Hanoi and the Vietcong fought a patient nationalist revolution using Cu Chi tunnels, hidden bamboo booby traps and Ho Chi Minh Trail bicycles supplied continuously by Soviet SAMs and Chinese aid. Unlike Korea’s narrow peninsula in 1950–1953, Vietnam’s long borders thwarted US naval and air sealing, while US tactical weaknesses—Search and Destroy Zippo raids, napalm, Agent Orange devastation and the 1968 My Lai Massacre—pushed neutral farmers straight into NLF ranks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Second, America’s democratic home front placed strict limits on war endurance. Draining $168 billion amid 58,000 US military dead, uncensored Tet television footage, Walter Cronkite’s verdict, the 1970 Kent State shootings and Daniel Ellsberg’s leaked Pentagon Papers destroyed congressional trust. Repealing Tonkin, passing the 1973 War Powers Act and cutting South Vietnamese aid sealed Thieu’s fate after Watergate.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, Vietcong resilience and destructive US mistakes shattered home-front backing, yet South Vietnam’s corruption and lack of popular support remained the root fatal flaw: unlike South Korea after 1953, Saigon never built a viable state capable of surviving without US armies.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by The History Revision Hub.
+    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

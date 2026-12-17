@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,146 +70,360 @@
     <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.5rem;">
+          Key Topic 3: Shuttle Diplomacy, Camp David, Lebanon, the First Intifada &amp; the Oslo Accords
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/P5)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.5rem;">
-        Key Topic 3: Shuttle Diplomacy, Camp David, Lebanon, the First Intifada & the Oslo Accords
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/P5)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Signing of the Oslo I Accord, White House South Lawn (13 September 1993)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • Edexcel 1HI0/P5 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did the 1993 Oslo Accords achieve historic mutual recognition yet still leave the hardest issues unresolved by 1995?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Signing of the Oslo I Accord, White House South Lawn (13 September 1993)) — Class Discussion:</strong> <em>Why did the 1993 Oslo Accords achieve historic mutual recognition yet still leave the hardest issues unresolved by 1995?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson begins on a fresh printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, followed by the <strong>Centrefold Mind-Map Key</strong>, <strong>Consolidation Workout Key</strong>, and <strong>Closed-Book Mini-Mock</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 3.1: Shuttle Diplomacy, 1977 Visits, Camp David (1978) &amp; Treaty of Washington (1979)</td>
+          <td>Henry Kissinger flew repeatedly between Jerusalem, Cairo, and Damascus → pursued practical bilateral pullbacks over grand conferences</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 3.2: Arafat’s 1974 UN Speech, PLO in Lebanon, Operation Litani &amp; 1982 Invasion</td>
+          <td>In <strong>October 1974</strong> Arab League leaders named the PLO sole representative of Palestinians → paved the way for Arafat’s UN invitation</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 3.2 &amp; 3.3: Occupied Territories, First Intifada (1987–93) &amp; Arafat’s 1988 UN Speech</td>
+          <td>By <strong>1987</strong> Palestinians in Gaza and West Bank had lived twenty years under military rule → faced checkpoints</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 3.3: End of Cold War, Gulf War (1991), Oslo I (1993), Jordan Treaty (1994) &amp; Oslo II (1995)</td>
+          <td>Soviet collapse in <strong>1991</strong> ended arms, funding, and UN vetoes for Arab hardliners → left America sole diplomatic broker</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT3.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Key Topic 3.1: Shuttle Diplomacy, 1977 Visits, Camp David (1978) & Treaty of Washington (1979)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 3.1: Shuttle Diplomacy, 1977 Visits, Camp David (1978) &amp; Treaty of Washington (1979)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did US diplomacy, Sadat’s 1977 visit, and Camp David achieve peace with Egypt?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Henry Kissinger flew repeatedly between Jerusalem, Cairo, and Damascus → pursued practical bilateral pullbacks over grand conferences</li><li>Brokered Sinai I, <strong>May 1974</strong> Golan pullback, and Sinai II → separated rival armies across UN buffer zones</li><li>Israeli pullback enabled Sadat to reopen the Suez Canal in <strong>June 1975</strong> → restored tolls and cemented US-Egyptian ties</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–Dec 1977</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>January 1977</strong> Egyptian bread riots and fears of stalled Geneva talks → pushed Sadat toward dramatic personal diplomacy</li><li>Sadat flew to Jerusalem in <strong>November 1977</strong> → offered full recognition and peace in return for occupied Arab land</li><li><strong>Likud</strong> leader Menachem Begin met Sadat at Ismailia in December → broke taboos yet stalled over Sinai settlements</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1978</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Jimmy Carter broker the two frameworks of the Camp David Accords?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>President Jimmy Carter isolated Begin and Sadat at Camp David → drafted compromises personally when direct talks collapsed</li><li>First framework mapped out a binding Egypt-Israel peace treaty → paired Sinai’s return with full diplomatic recognition</li><li>Second framework promised five-year West Bank and Gaza self-rule → avoided Palestinian statehood and East Jerusalem’s status</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">26 March 1979</div></td>
+        <td style="width: 32%; font-weight: 700;">What territorial and aid terms were agreed in the 1979 Treaty of Washington?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Signed at the White House on <strong>26 March 1979</strong> → established embassies, trade, and removed Egypt from Arab war coalitions</li><li>Israel evacuated the entire Sinai Peninsula and oil fields → dismantled Jewish settlements including Yamit</li><li>Egypt demilitarised Sinai and guaranteed Suez and Tiran shipping → Washington backed both states with billions in annual aid</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1979–Oct 1981</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Furious at a separate peace, Arab states suspended Egypt from the Arab League and moved offices to Tunis</li><li>Israel’s <strong>July 1980</strong> law naming Jerusalem its united capital angered world opinion and froze Palestinian self-rule talks</li><li>On <strong>6 October 1981</strong>, Egyptian Islamic Jihad soldiers shot Sadat in Cairo → successor Mubarak kept Sinai peace</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 3: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Treaty of Washington (1979). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the Treaty of Washington (1979). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Treaty of Washington (signed in March 1979 as the formal Egypt–Israel Peace Treaty) was Egypt’s diplomatic suspension by the Arab world alongside peace on Israel’s southern border. While Israel returned the Sinai Peninsula in exchange for recognition and US aid, Arab states suspended Egypt from the Arab League and moved League headquarters to Tunis, and Islamist anger led to Anwar Sadat’s assassination in October 1981.</p>
+          <p class="wagoll-single-p">One consequence of the Treaty of Washington (signed in March 1979 as the formal Egypt–Israel Peace Treaty) was Egypt’s diplomatic suspension by the Arab world alongside peace on Israel’s southern border. While Israel returned the Sinai Peninsula in exchange for recognition and US aid, Arab states suspended Egypt from the Arab League and moved League headquarters to Tunis, and Islamist anger led to Anwar Sadat’s assassination in October 1981.</p>
         </div>
       </div>
 
       <!-- Page 3: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of US President Carter and Camp David (1978) for peace between Israel and Egypt. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of US President Carter and Camp David (1978) for peace between Israel and Egypt. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 visits. Hosting both leaders for thirteen days in Maryland, Carter shuttled between their cabins to draft compromise wording and backed the deal with generous promises of annual US aid.</p>
-<p style="margin: 0 0 8px 0;">Second, the Camp David Accords created the direct "Land for Peace" blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab state. Agreeing complete Israeli withdrawal from the Sinai Peninsula in exchange for diplomatic recognition and free shipping ended thirty years of war with Egypt and removed the strongest Arab army from future coalitions.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 visits. Hosting both leaders for thirteen days in Maryland, Carter shuttled between their cabins to draft compromise wording and backed the deal with generous promises of annual US aid.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the Camp David Accords created the direct &quot;Land for Peace&quot; blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab state. Agreeing complete Israeli withdrawal from the Sinai Peninsula in exchange for diplomatic recognition and free shipping ended thirty years of war with Egypt and removed the strongest Arab army from future coalitions.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT3.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Key Topic 3.2: Arafat’s 1974 UN Speech, PLO in Lebanon, Operation Litani & 1982 Invasion</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 3.2: Arafat’s 1974 UN Speech, PLO in Lebanon, Operation Litani &amp; 1982 Invasion</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct–Nov 1974</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>October 1974</strong> Arab League leaders named the PLO sole representative of Palestinians → paved the way for Arafat’s UN invitation</li><li>Addressing the UN in <strong>November 1974</strong>, Arafat held up peace alongside armed struggle → appealed for Palestinian rights</li><li>Winning official <strong>UN observer status</strong> gave the PLO a permanent global voice → gave diplomats one recognised Palestinian leader</li><li>The PLO Charter still denied Israel’s right to exist while guerrilla attacks continued → Israel refused any talks with Arafat</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1971–Mar 1978</div></td>
+        <td style="width: 32%; font-weight: 700;">How did PLO activities in Lebanon spark civil war and Operation Litani?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Expelled from Jordan by <strong>1971</strong>, PLO fighters moved into Lebanon → ran schools, clinics, and water services for <strong>300,000</strong> refugees</li><li>PLO training bases in southern Lebanon, nicknamed <strong>Fatahland</strong>, upset the Christian–Muslim balance → helped spark the <strong>1975</strong> Lebanese Civil War</li><li>Cross-border rocket raids peaked on <strong>11 March 1978</strong> when PLO militants hijacked a bus → killed 38 Israelis</li><li>Four days later <strong>26,000</strong> Israeli troops invaded southern Lebanon in <strong>Operation Litani</strong> → withdrew once UNIFIL peacekeepers arrived</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June–Sept 1982</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Operation Peace for Galilee force the PLO out of Beirut in 1982?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>3 June 1982</strong> rival extremists shot Israel’s ambassador in London → gave Israel an excuse to invade</li><li>Defence Minister Ariel Sharon launched <strong>Operation Peace for Galilee</strong> on <strong>6 June 1982</strong> → sent tanks and jets deep into Lebanon</li><li>Israeli troops surrounded PLO headquarters in West Beirut → bombed the city for two months while cutting food, water, and power</li><li>US envoy Philip Habib brokered a multinational withdrawal → Arafat and <strong>14,000</strong> PLO fighters evacuated by sea to distant Tunis</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1982–Feb 1983</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Sabra and Shatila massacres provoke outrage around the world?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under Habib’s withdrawal deal, Western envoys promised unarmed Palestinian families in Beirut’s camps would be protected</li><li>In mid-<strong>September 1982</strong>, after Lebanon’s Christian president was assassinated, Israeli troops sealed off <strong>Sabra and Shatila</strong> camps</li><li>Allied Lebanese Christian Phalange militiamen entered the surrounded camps → murdered between 800 and <strong>3,500</strong> Palestinian refugees</li><li>Global condemnation and huge Tel Aviv protests followed → Israel’s <strong>1983</strong> Kahan Commission held Sharon indirectly responsible and forced him out</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1983–1985</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main results of the 1982 Lebanon invasion by 1985?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In the short term PLO rocket raids from Lebanon ended → Arafat’s headquarters sat stranded in distant Tunis</li><li>Israel’s Lebanon peace deal collapsed in <strong>1984</strong> → troops pulled back in <strong>1985</strong> while keeping a southern buffer zone</li><li>Heavy civilian suffering in Beirut and <strong>Sabra and Shatila</strong> eroded support among Western allies → divided Israeli voters at home</li><li>Occupying southern Lebanon fuelled local Shia resistance → gave rise to a dangerous new Iranian-backed guerrilla enemy, <strong>Hezbollah</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 5: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of Arafat’s speech to the UN (1974). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of Arafat’s speech to the UN (1974). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of Yasser Arafat’s November 1974 "olive branch and gun" speech to the UN General Assembly was that the PLO won official UN observer status. Building on Arab League recognition of the PLO as sole representative of Palestinians, this gave Palestinians a permanent voice in world diplomacy and a single recognised leader at the UN, even though Israel still refused talks.</p>
+          <p class="wagoll-single-p">One major consequence of Yasser Arafat’s November 1974 &quot;olive branch and gun&quot; speech to the UN General Assembly was that the PLO won official UN observer status. Building on Arab League recognition of the PLO as sole representative of Palestinians, this gave Palestinians a permanent voice in world diplomacy and a single recognised leader at the UN, even though Israel still refused talks.</p>
         </div>
       </div>
 
       <!-- Page 5: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the scale of Operation Peace for Galilee in June 1982 and the two-month siege of West Beirut eroded international support for Israel. Cutting off food, water, and electricity while heavily bombing a crowded capital to force the PLO out to Tunis killed thousands of civilians, prompting sharp criticism from Western governments and forcing US envoy Philip Habib to mediate.</p>
-<p style="margin: 0 0 8px 0;">Second, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops sealed off the camps and allowed allied Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Global television broadcasts horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the scale of Operation Peace for Galilee in June 1982 and the two-month siege of West Beirut eroded international support for Israel. Cutting off food, water, and electricity while heavily bombing a crowded capital to force the PLO out to Tunis killed thousands of civilians, prompting sharp criticism from Western governments and forcing US envoy Philip Habib to mediate.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops sealed off the camps and allowed allied Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Global television broadcasts horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT3.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Key Topic 3.2 & 3.3: Occupied Territories, First Intifada (1987–93) & Arafat’s 1988 UN Speech</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 3.2 &amp; 3.3: Occupied Territories, First Intifada (1987–93) &amp; Arafat’s 1988 UN Speech</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1967–1987</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had Palestinian anger boiled over in the occupied territories by 1987?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1987</strong> Palestinians in Gaza and West Bank had lived twenty years under military rule → faced checkpoints</li><li>Israeli troops carried out frequent house searches, beatings, and arrest without trial → families endured crowded camps and economic limits</li><li>Backed by government subsidies, tax breaks, and Promised Land beliefs → <strong>Jewish settlements</strong> expanded steadily across occupied land</li><li>Confiscated Arab land and superior settler roads and water supplies → convinced young Palestinians occupation would never end peacefully</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dec 1987–1988</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the First Intifada break out and spread across Gaza and the West Bank?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After a stabbing in Gaza, an Israeli army lorry crashed into Palestinian workers’ vans in <strong>December 1987</strong> → killed four men</li><li>Rumours of deliberate revenge ignited mass funeral protests across Gaza and the West Bank → began the <strong>First Palestinian Intifada</strong></li><li>Spontaneous street riots with burning barricades, stones, and petrol bombs → caught Arafat’s exiled PLO in Tunis by surprise</li><li>Local leaders formed the underground UNLU → printed leaflets organising boycotts of Israeli goods, strikes, and tax refusals</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1987–1993</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Israel respond to the Intifada, and what were its main consequences?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Defence Minister Yitzhak Rabin sent thousands of extra troops → imposed curfews, school closures, home demolitions, and arrests</li><li>Soldiers fired tear gas, rubber bullets, and live rounds up to <strong>1993</strong> → around <strong>1,200</strong> Palestinians and 160 Israelis died</li><li>Boycotts and security costs hurt both economies while Gaza Islamists founded <strong>Hamas</strong> in late <strong>1987</strong> → rejected any peace deal</li><li>TV broadcasts of children throwing stones at tanks shocked Europe and America → divided Israelis and shifted global opinion</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">July–Dec 1988</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Watching from Tunis, Arafat acted to harness media sympathy → feared local UNLU leaders and rival <strong>Hamas</strong> would eclipse the PLO</li><li>In <strong>July 1988</strong> King Hussein dropped Jordan’s West Bank claim → cleared the path for a Palestinian state</li><li>Pressed by Egypt and the USA, Arafat announced in <strong>November 1988</strong> that the PLO backed a <strong>two-state solution</strong> alongside Israel</li><li>Addressing a special United Nations session in Geneva in <strong>December 1988</strong> → Arafat renounced terrorism and accepted UN Resolution 242</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dec 1988–1993</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Arafat’s 1988 UN speech so significant for attempts at peace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Meeting Washington’s strict conditions ended America’s boycott → the USA immediately opened official talks with the PLO</li><li>Arafat’s international standing rose sharply → by <strong>1989</strong> over 80 countries promised to recognise the proclaimed State of Palestine</li><li><strong>Hamas</strong> and Islamic Jihad rejected compromise and continued attacks → Israel’s government still distrusted Arafat and refused talks</li><li>Combined with Intifada pressure, Arafat’s <strong>1988</strong> shift made the PLO an accepted partner → made the <strong>1991–93</strong> peace talks possible</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 7: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of Yasser Arafat’s December 1988 UN speech in Geneva — in which he explicitly renounced all forms of terrorism and accepted UN Resolution 242 alongside a two-state solution — was that the USA immediately ended its diplomatic boycott and opened official talks with the PLO. Meeting Washington’s strict conditions boosted Arafat’s global legitimacy, with over 80 countries promising recognition by 1989.</p>
+          <p class="wagoll-single-p">One major consequence of Yasser Arafat’s December 1988 UN speech in Geneva — in which he explicitly renounced all forms of terrorism and accepted UN Resolution 242 alongside a two-state solution — was that the USA immediately ended its diplomatic boycott and opened official talks with the PLO. Meeting Washington’s strict conditions boosted Arafat’s global legitimacy, with over 80 countries promising recognition by 1989.</p>
         </div>
       </div>
 
       <!-- Page 7: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the First Palestinian Intifada (1987–93) for attempts to find a solution to the conflict. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the First Palestinian Intifada (1987–93) for attempts to find a solution to the conflict. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, five years of sustained UNLU strikes, boycotts of Israeli goods, tax refusals, and street protests inside Gaza and the West Bank proved to moderate Israelis and foreign leaders that military occupation could not be maintained cheaply by force. Nightly television footage of stone-throwing youths confronting heavily armed tanks shocked viewers in the USA, divided Israeli voters, and helped bring Labour leader Yitzhak Rabin to power in 1992 seeking a political compromise.</p>
-<p style="margin: 0 0 8px 0;">Second, the grassroots uprising — alongside Jordan dropping its West Bank claim in July 1988 and the rise of rival Hamas in Gaza — pushed Yasser Arafat in Tunis to make a decisive diplomatic shift before losing authority. At the UN in Geneva in December 1988, Arafat accepted a two-state solution, endorsed UN Resolution 242, and renounced terrorism, unlocking official US–PLO dialogue and laying the foundation for the 1993 Oslo Accords.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, five years of sustained UNLU strikes, boycotts of Israeli goods, tax refusals, and street protests inside Gaza and the West Bank proved to moderate Israelis and foreign leaders that military occupation could not be maintained cheaply by force. Nightly television footage of stone-throwing youths confronting heavily armed tanks shocked viewers in the USA, divided Israeli voters, and helped bring Labour leader Yitzhak Rabin to power in 1992 seeking a political compromise.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the grassroots uprising — alongside Jordan dropping its West Bank claim in July 1988 and the rise of rival Hamas in Gaza — pushed Yasser Arafat in Tunis to make a decisive diplomatic shift before losing authority. At the UN in Geneva in December 1988, Arafat accepted a two-state solution, endorsed UN Resolution 242, and renounced terrorism, unlocking official US–PLO dialogue and laying the foundation for the 1993 Oslo Accords.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 3 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -256,52 +501,117 @@
         </tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT3.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Key Topic 3.3: End of Cold War, Gulf War (1991), Oslo I (1993), Jordan Treaty (1994) & Oslo II (1995)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 3.3: End of Cold War, Gulf War (1991), Oslo I (1993), Jordan Treaty (1994) &amp; Oslo II (1995)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did the Oslo Accords achieve a historic breakthrough in 1993, yet stall by November 1995?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1989–Oct 1991</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Soviet collapse in <strong>1991</strong> ended arms, funding, and UN vetoes for Arab hardliners → left America sole diplomatic broker</li><li>Arafat backed Iraq’s Saddam Hussein in <strong>1990–91</strong> → alienated Saudi and Kuwaiti donors, bankrupting the PLO</li><li>Bush and Baker convened <strong>October 1991</strong> Madrid talks → broke taboos despite Likud leader Yitzhak Shamir stalling deals</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1992–Aug 1993</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Israelis elected Yitzhak Rabin’s Labour Party in <strong>June 1992</strong> → pledged to halt settlements and seek interim peace</li><li>While public Washington talks stalled, Shimon Peres backed fourteen secret rounds between Israeli academics and PLO officials in Norway</li><li>Small teams built rare trust away from cameras → drafted mutual recognition first, then Palestinian self-rule in Gaza and Jericho</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1993–1994</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1993 Oslo I Accord establish — and leave unresolved?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After exchanging formal mutual recognition letters → Rabin and Arafat shook hands beside Bill Clinton on <strong>13 September 1993</strong></li><li>IDF pulled out of Gaza and Jericho in <strong>May 1994</strong> → returned Arafat’s new PNA assumed taxation, civil, and police rule</li><li>Deferred Jerusalem, refugees, settlements, security, and final borders for five years → left the hardest issues unsettled</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1994–Sept 1995</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>King Hussein and Rabin signed the <strong>October 1994</strong> peace treaty → settled borders, River Jordan water, and opened frontiers</li><li><strong>September 1995</strong> Oslo II created Area A in West Bank cities → granted full Palestinian civil and security control</li><li>Area B covered Palestinian towns and villages → combined Palestinian civil administration with joint Israeli security control</li><li>Area C kept 60 percent of the West Bank under full Israeli control → retained settlements and strategic roads</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1994–Nov 1995</div></td>
+        <td style="width: 32%; font-weight: 700;">How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in <strong>February 1994</strong> → inflamed deadly retaliation</li><li>Hamas and Islamic Jihad unleashed suicide bombings in Tel Aviv and Jerusalem → shattered Israeli public trust in Oslo</li><li>Orthodox Jewish extremist <strong>Yigal Amir</strong> assassinated Rabin on <strong>4 November 1995</strong> → dealt peace momentum a devastating blow</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 11: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and local policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and internal security, though Jerusalem, borders, refugees, and Israeli settlements remained unresolved.</p>
+          <p class="wagoll-single-p">One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and local policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and internal security, though Jerusalem, borders, refugees, and Israeli settlements remained unresolved.</p>
         </div>
       </div>
 
       <!-- Page 11: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing attempts at a solution between Israel and the PLO in the years 1993–95. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing attempts at a solution between Israel and the PLO in the years 1993–95. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The Oslo Accords (1993) &bull; Oslo II (1995)</div>
         <div class="clue-box"><strong>Edexcel Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements • Level 2 (3–5m): Chronological description with implicit links • <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.</p>
-<p style="margin: 0 0 8px 0;">Implementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).</p>
-<p style="margin: 0 0 8px 0;">However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Implementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card break-page">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">Key Topic 3 Chronology, Causation &amp; Consequence Drills</span>
       </div>
-      <div class="q-title">Key Topic 3 Chronology & Cause-Consequence Consolidation (1974–95)</div>
+      <div class="q-title">Key Topic 3 Chronology &amp; Cause-Consequence Consolidation (1974–95)</div>
       <table class="level-table" style="margin-bottom: 12px;">
         <thead><tr><th>Order</th><th>Date</th><th>Event</th></tr></thead>
         <tbody><tr><td style="font-weight:800;width:60px;">#1 (B)</td><td style="font-weight:700;width:110px;">Nov 1974</td><td>Yasser Arafat delivers his "olive branch and gun" speech to the UN, winning observer status</td></tr>
@@ -323,15 +633,15 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 13 &bull; Consequence Drill 1 [4 Marks]</span></div>
         <div class="stem-line">Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p></div>
       </div>
       <div class="sub-q-block" style="margin-top: 10px;">
         <div class="sub-q-header"><span>Page 13 &bull; Consequence Drill 2 [4 Marks]</span></div>
         <div class="stem-line">Explain one consequence of the 1982 Israeli invasion of Lebanon. [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Cold Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -350,9 +660,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>
+          <p class="wagoll-single-p">One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Question 1(b) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the evacuation of Yasser Arafat and 14,000 PLO fighters from West Beirut across the Mediterranean to distant Tunis. Although this ended PLO rocket raids from southern Lebanon, fierce global outrage over the Sabra and Shatila massacres forced Ariel Sharon to resign and saw Hezbollah emerge against Israel’s southern buffer zone.</p>
+          <p class="wagoll-single-p">One consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the evacuation of Yasser Arafat and 14,000 PLO fighters from West Beirut across the Mediterranean to distant Tunis. Although this ended PLO rocket raids from southern Lebanon, fierce global outrage over the Sabra and Shatila massacres forced Ariel Sharon to resign and saw Hezbollah emerge against Israel’s southern buffer zone.</p>
         </div>
       </div>
 
@@ -367,10 +677,45 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p>
-<p style="margin: 0 0 8px 0;">Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.</p>
+      </div>
         </div>
       </div>
     </div>
+  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

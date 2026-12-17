@@ -29,13 +29,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -46,7 +69,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 3: Crime and Punishment in 18th- &amp; 19th-Century Britain
@@ -66,7 +89,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–4</span>
         <span class="spec-pill">KT 3.1 &bull; Paper 1 Section B Thematic</span>
@@ -94,25 +117,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1700–1780</div></td>
           <td style="width: 34%; font-weight: 700;">Why did highway robbery boom across eighteenth-century roads?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>More stagecoaches crossed dark turnpike roads → wealthy passengers carried gold guineas because few local banks existed</li><li>Cheaper horses and flintlock pistols helped mounted highwaymen rob coaches → easily outran unpaid parish constables</li><li>Gang robber Dick Turpin was hanged at York in 1739 → the 1772 Act made armed robbery a death crime</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>More stagecoaches crossed dark turnpike roads → wealthy passengers carried gold guineas because few local banks existed</li><li>Cheaper horses and flintlock pistols helped mounted highwaymen rob coaches → easily outran unpaid parish constables</li><li>Gang robber Dick Turpin was hanged at York in <strong>1739</strong> → the <strong>1772</strong> Act made armed robbery a death crime</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1805–1840</div></td>
           <td style="width: 34%; font-weight: 700;">What four practical changes ended highway robbery by 1831?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Enclosure Acts fenced open heaths while JPs closed rogue taverns → wiped out highwaymen’s main hideouts</li><li>Growing banks replaced gold coins with banknotes → Bow Street’s 1805 Horse Patrol guarded London turnpikes</li><li>Steam railways from 1830 carried passengers faster than horses → ended mounted highway robbery after 1831</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Enclosure Acts fenced open heaths while JPs closed rogue taverns → wiped out highwaymen’s main hideouts</li><li>Growing banks replaced gold coins with banknotes → Bow Street’s <strong>1805</strong> Horse Patrol guarded London turnpikes</li><li>Steam railways from <strong>1830</strong> carried passengers faster than horses → ended mounted highway robbery after <strong>1831</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1720–1790</div></td>
           <td style="width: 34%; font-weight: 700;">How did high import taxes turn coastal smuggling into a social crime?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Eighteenth-century import duties passed 100% on tea, brandy, and silk → turned lone boatmen into armed smuggling gangs</li><li>Fifty-strong bands like Kent’s Hawkhurst Gang murdered two informers in 1747–48 → overwhelmed tiny customs crews</li><li>Neighbours bought cheap contraband in a classic social crime → collapsed only when Pitt cut tea tax to 12.5% in 1784</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Eighteenth-century import duties passed <strong>100%</strong> on tea, brandy, and silk → turned lone boatmen into armed smuggling gangs</li><li>Fifty-strong bands like Kent’s Hawkhurst Gang murdered two informers in <strong>1747–48</strong> → overwhelmed tiny customs crews</li><li>Neighbours bought cheap contraband in a classic social crime → collapsed only when Pitt cut tea tax to <strong>12.5%</strong> in <strong>1784</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1723</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the 1723 Waltham Black Act shock rural communities?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Poaching gangs in Hampshire smeared soot on faces at night → newspapers nicknamed them Waltham Blacks</li><li>Landowner MPs rushed through the 1723 Waltham Black Act → created over fifty new hanging crimes at once</li><li>Carrying snares or blackening faces carried death → villagers still hid poachers until Robert Peel repealed it in 1823</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Poaching gangs in Hampshire smeared soot on faces at night → newspapers nicknamed them Waltham Blacks</li><li>Landowner MPs rushed through the <strong>1723</strong> Waltham Black Act → created over fifty new hanging crimes at once</li><li>Carrying snares or blackening faces carried death → villagers still hid poachers until Robert Peel repealed it in <strong>1823</strong></li></ul></td>
         </tr>
 
         <tr>
@@ -138,18 +161,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.</p>
       </div>
         </div>
@@ -170,7 +193,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 5–7</span>
         <span class="spec-pill">KT 3.2 &bull; Paper 1 Section B Thematic</span>
@@ -198,25 +221,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1660–1736</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Parliament end witchcraft prosecutions in 1736?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After the 1660 Royal Society, Enlightenment science grew → educated judges and MPs stopped blaming sickness on witches</li><li>The 1736 Witchcraft Act ended witch trials → made pretending to have magic a minor fraud carrying one year’s prison</li><li>Some villagers still feared curses → when a Tring mob drowned Ruth Osborne in 1751, courts hanged the ringleader</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After the <strong>1660</strong> Royal Society, Enlightenment science grew → educated judges and MPs stopped blaming sickness on witches</li><li>The <strong>1736</strong> Witchcraft Act ended witch trials → made pretending to have magic a minor fraud carrying one year’s prison</li><li>Some villagers still feared curses → when a Tring mob drowned Ruth Osborne in <strong>1751</strong>, courts hanged the ringleader</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1830–Feb 1834</div></td>
           <td style="width: 34%; font-weight: 700;">Why did George Loveless form a union in Tolpuddle in 1833–34?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Although Parliament allowed trade unions in 1824–25 → landowners feared farmworkers uniting to demand higher wages</li><li>In Tolpuddle, wages fell to seven shillings a week with six threatened → families faced hunger</li><li>George Loveless and five labourers formed a friendly society in 1833 → swore a blindfolded oath to protect members</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Although Parliament allowed trade unions in <strong>1824–25</strong> → landowners feared farmworkers uniting to demand higher wages</li><li>In Tolpuddle, wages fell to seven shillings a week with six threatened → families faced hunger</li><li>George Loveless and five labourers formed a friendly society in <strong>1833</strong> → swore a blindfolded oath to protect members</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Feb–May 1834</div></td>
           <td style="width: 34%; font-weight: 700;">How did the government convict the Tolpuddle men in 1834?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Magistrate James Frampton and Home Secretary Melbourne used the 1797 Unlawful Oaths Act → banned swearing secret oaths</li><li>Arrested in February 1834, the six men faced wealthy farmers at Dorchester Assizes → ignored Loveless’s plea against starvation</li><li>Judge Williams sentenced all six men to seven years’ transportation to Australia → meant to frighten rural workers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Magistrate James Frampton and Home Secretary Melbourne used the <strong>1797</strong> Unlawful Oaths Act → banned swearing secret oaths</li><li>Arrested in <strong>February 1834</strong>, the six men faced wealthy farmers at Dorchester Assizes → ignored Loveless’s plea against starvation</li><li>Judge Williams sentenced all six men to seven years’ transportation to Australia → meant to frighten rural workers</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1834–1836</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the government pardon the Tolpuddle Martyrs in 1836?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Outraged newspapers hailed the Tolpuddle Martyrs → 100,000 peaceful marchers rallied at Copenhagen Fields in April 1834</li><li>Unions raised money for Dorset families while 800,000 people signed petitions → kept pressure on Parliament for two years</li><li>Home Secretary Lord John Russell granted full free pardons in March 1836 → showed public pressure could beat unfair verdicts</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Outraged newspapers hailed the Tolpuddle Martyrs → <strong>100,000</strong> peaceful marchers rallied at Copenhagen Fields in <strong>April 1834</strong></li><li>Unions raised money for Dorset families while <strong>800,000</strong> people signed petitions → kept pressure on Parliament for two years</li><li>Home Secretary Lord John Russell granted full free pardons in <strong>March 1836</strong> → showed public pressure could beat unfair verdicts</li></ul></td>
         </tr>
 
         <tr>
@@ -242,18 +265,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.</p>
       </div>
         </div>
@@ -274,7 +297,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–10</span>
         <span class="spec-pill">KT 3.3 &bull; Paper 1 Section B Thematic</span>
@@ -302,31 +325,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1749–1805</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Fielding brothers pioneer paid policing at Bow Street?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1749 Henry Fielding replaced corrupt thief-takers → paid six honest Bow Street Runners to investigate robberies</li><li>Blind Sir John Fielding expanded foot patrols after 1754 → inspired the armed 1805 Horse Patrol along turnpikes</li><li>From 1772 Bow Street printed The Hue and Cry → shared wanted descriptions and stolen horses across Britain</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1749</strong> Henry Fielding replaced corrupt thief-takers → paid six honest Bow Street Runners to investigate robberies</li><li>Blind Sir John Fielding expanded foot patrols after <strong>1754</strong> → inspired the armed <strong>1805</strong> Horse Patrol along turnpikes</li><li>From <strong>1772</strong> Bow Street printed The Hue and Cry → shared wanted descriptions and stolen horses across Britain</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1822–1827</div></td>
           <td style="width: 34%; font-weight: 700;">How did Robert Peel reform the Bloody Code and gaols in the 1820s?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>As Home Secretary in 1823–27, Robert Peel ended hanging for over 100 crimes → repealed the 1723 Black Act</li><li>Guided by Elizabeth Fry, Peel’s 1823 Gaols Act paid gaolers salaries → added female warders, doctors, and ended leg-irons</li><li>The 1823 Act covered only 130 town gaols → had no government prison inspectors until 1835</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>As Home Secretary in <strong>1823–27</strong>, Robert Peel ended hanging for over 100 crimes → repealed the <strong>1723</strong> Black Act</li><li>Guided by Elizabeth Fry, Peel’s <strong>1823</strong> Gaols Act paid gaolers salaries → added female warders, doctors, and ended leg-irons</li><li>The <strong>1823</strong> Act covered only 130 town gaols → had no government prison inspectors until <strong>1835</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1829</div></td>
           <td style="width: 34%; font-weight: 700;">How did Peel design the 1829 Met to win public consent?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Peel’s 1829 Metropolitan Police Act hired 1,000 paid constables → patrolled seventeen London divisions outside the City</li><li>To avoid looking like soldiers, Peelers wore navy-blue tailcoats and top hats → carried only a wooden truncheon and rattle</li><li>Commissioners Rowan and Mayne stressed visible beats and fair politeness → gradually overcame early hostility and high turnover</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Peel’s <strong>1829</strong> Metropolitan Police Act hired <strong>1,000</strong> paid constables → patrolled seventeen London divisions outside the City</li><li>To avoid looking like soldiers, Peelers wore navy-blue tailcoats and top hats → carried only a wooden truncheon and rattle</li><li>Commissioners Rowan and Mayne stressed visible beats and fair politeness → gradually overcame early hostility and high turnover</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1835–1856</div></td>
           <td style="width: 34%; font-weight: 700;">Why was policing uneven across Britain until the 1856 Police Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Local taxpayers hated extra rates → fewer than half of towns and counties set up forces under 1835 and 1839 Acts</li><li>Chartist protests, fast railway thieves, and ending transportation → forced Parliament to make local policing nationwide</li><li>The 1856 County and Borough Police Act made police compulsory everywhere → added inspectors and 25% Treasury funding</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Local taxpayers hated extra rates → fewer than half of towns and counties set up forces under <strong>1835</strong> and <strong>1839</strong> Acts</li><li>Chartist protests, fast railway thieves, and ending transportation → forced Parliament to make local policing nationwide</li><li>The <strong>1856</strong> County and Borough Police Act made police compulsory everywhere → added inspectors and <strong>25%</strong> Treasury funding</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1842–1900</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Scotland Yard establish the plain-clothes CID in 1878?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Blue uniforms warned clever fraudsters away → Scotland Yard formed an eight-man Detective Branch in 1842 despite spy fears</li><li>Trust collapsed in 1877 when three senior detectives took bribes → forced a clean fresh start at Scotland Yard</li><li>Barrister Howard Vincent founded the CID in 1878 with 250 detectives → used telegraphs, photos, and crime files</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Blue uniforms warned clever fraudsters away → Scotland Yard formed an eight-man Detective Branch in <strong>1842</strong> despite spy fears</li><li>Trust collapsed in <strong>1877</strong> when three senior detectives took bribes → forced a clean fresh start at Scotland Yard</li><li>Barrister Howard Vincent founded the CID in <strong>1878</strong> with 250 detectives → used telegraphs, photos, and crime files</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -347,28 +370,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
       </div>
         </div>
@@ -389,7 +412,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 11–13</span>
         <span class="spec-pill">KT 3.4 &bull; Paper 1 Section B Thematic</span>
@@ -417,31 +440,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1810–1868</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Britain end the Bloody Code and public executions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By 1810 the Bloody Code listed 222 hanging crimes → juries freed petty thieves while crime still climbed</li><li>Drunk crowds of 50,000 pickpocketed and cheered around scaffolds → proved public execution failed as a deterrent</li><li>After Peel’s repeals left just four death crimes by 1861 → the 1868 Act moved hangings inside prison walls</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>By <strong>1810</strong> the Bloody Code listed 222 hanging crimes → juries freed petty thieves while crime still climbed</li><li>Drunk crowds of <strong>50,000</strong> pickpocketed and cheered around scaffolds → proved public execution failed as a deterrent</li><li>After Peel’s repeals left just four death crimes by <strong>1861</strong> → the <strong>1868</strong> Act moved hangings inside prison walls</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1787–1868</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Britain start and then end transportation to Australia?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After America broke away in 1776 and river hulks overflowed → eleven First Fleet ships sailed to Australia in 1787</li><li>Over eighty years Britain sent over 160,000 convicts to Australia → one-sixth were women building distant colonies</li><li>Free Australians opposed convict dumping while 1851 gold rushes broke deterrence → last ship sailed in 1868</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After America broke away in <strong>1776</strong> and river hulks overflowed → eleven First Fleet ships sailed to Australia in <strong>1787</strong></li><li>Over eighty years Britain sent over <strong>160,000</strong> convicts to Australia → one-sixth were women building distant colonies</li><li>Free Australians opposed convict dumping while <strong>1851</strong> gold rushes broke deterrence → last ship sailed in <strong>1868</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1773–1823</div></td>
           <td style="width: 34%; font-weight: 700;">How did John Howard and Elizabeth Fry pioneer prison reform?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1777 John Howard exposed fee-charging gaolers and deadly typhus → championed salaried warders, clean water, and separate cells</li><li>Quaker Elizabeth Fry found 300 women and children on bare Newgate stone → set up a school and paid sewing</li><li>Fry appointed female matrons and gave evidence to MPs in 1818 → directly shaped Robert Peel’s 1823 Gaols Act</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1777</strong> John Howard exposed fee-charging gaolers and deadly typhus → championed salaried warders, clean water, and separate cells</li><li>Quaker Elizabeth Fry found 300 women and children on bare Newgate stone → set up a school and paid sewing</li><li>Fry appointed female matrons and gave evidence to MPs in <strong>1818</strong> → directly shaped Robert Peel’s <strong>1823</strong> Gaols Act</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1842–1855</div></td>
           <td style="width: 34%; font-weight: 700;">What were the strengths and weaknesses of Pentonville’s Separate System?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened in 1842 for 520 inmates → Pentonville’s four wings enforced twenty-three hours alone daily</li><li>Heated cells with washbasins and toilets wiped out typhus → kept hardened crooks from corrupting young first-timers</li><li>Peaked cloth masks and lonely chapel stalls caused severe loneliness → triggered twenty-two mental breakdowns and suicides</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened in <strong>1842</strong> for 520 inmates → Pentonville’s four wings enforced twenty-three hours alone daily</li><li>Heated cells with washbasins and toilets wiped out typhus → kept hardened crooks from corrupting young first-timers</li><li>Peaked cloth masks and lonely chapel stalls caused severe loneliness → triggered twenty-two mental breakdowns and suicides</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1865–1898</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the 1865 Prisons Act shift prisons to the Silent System?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Street-robbery panics ended faith in gentle reform → Sir Edmund Du Cane’s 1865 Prisons Act brought the harsh Silent System</li><li>Inmates slept on wooden plank beds and ate bland gruel → worked in strict silence under Home Office control</li><li>Pointless toil on the treadwheel, cell crank, and tarred oakum → placed pure deterrence above prisoner reform</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Street-robbery panics ended faith in gentle reform → Sir Edmund Du Cane’s <strong>1865</strong> Prisons Act brought the harsh Silent System</li><li>Inmates slept on wooden plank beds and ate bland gruel → worked in strict silence under Home Office control</li><li>Pointless toil on the treadwheel, cell crank, and tarred oakum → placed pure deterrence above prisoner reform</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -462,28 +485,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.</p>
       </div>
         </div>
@@ -504,7 +527,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic 3 Specification Turning Points (c1700–c1900)</span>
@@ -564,7 +587,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -640,7 +663,7 @@
       </table>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

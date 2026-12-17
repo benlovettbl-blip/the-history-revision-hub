@@ -14,6 +14,14 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { OCR_WORKBOOK_UNITS, buildBookletConfig } = require('./render_ocr_workbooks.cjs');
+const {
+  cleanEsc,
+  renderGcseStageCribTable,
+  renderGcsePage1OverviewCard,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+  GCSE_PAGE1_AUTOFIT_SCRIPT,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
@@ -22,99 +30,50 @@ const CHROME_PATH =
   process.env.PUPPETEER_EXECUTABLE_PATH ||
   'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-}
-
-function formatModelAnswer(raw) {
-  const str = String(raw || '').trim();
-  if (/<p[\s>]/i.test(str)) return str;
-  return str
-    .split(/\n\s*\n/)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p>${p}</p>`)
-    .join('\n');
-}
-
-function renderStageAnswersSection(unitId, lesson) {
-  const saPath = path.join(PUBLIC_DIR, 'data', 'stage_answers', `${unitId}.json`);
-  if (!fs.existsSync(saPath)) return '';
-  const saJson = JSON.parse(fs.readFileSync(saPath, 'utf8'));
-  const lessonEntry =
-    (saJson.lessons && (saJson.lessons[lesson.slug] || saJson.lessons[lesson.lIdx])) ||
-    (Array.isArray(saJson) ? saJson[lesson.lIdx] : saJson[lesson.slug]);
-
-  const stagesArr = Array.isArray(lessonEntry?.stages)
-    ? lessonEntry.stages
-    : Array.isArray(lessonEntry)
-      ? lessonEntry
-      : [];
-
-  if (!stagesArr.length) return '';
-
-  const rows = lesson.stages
-    .map((st, idx) => {
-      const ansObj = stagesArr[idx] || {};
-      const modelAns = ansObj.answer || ansObj.model_answer || ansObj.summary || '';
-      return `
-        <tr>
-          <td style="width: 72px; font-weight: 800; white-space: nowrap;">Stage ${st.step}<div style="font-size:0.72rem;color:#64748b;">${esc(st.date)}</div></td>
-          <td style="width: 34%; font-weight: 700;">${esc(st.questionHeading)}</td>
-          <td>${esc(modelAns)}</td>
-        </tr>`;
-    })
-    .join('\n');
-
-  return `
-    <div style="margin-bottom: 12px;">
-      <div class="sub-q-header"><span>Page ${lesson.wbLeft} &bull; Verso 5-Stage Enquiry Notes Answer Key</span><span class="tariff-chip">5 Stages</span></div>
-      <table class="level-table">
-        <thead><tr><th>Stage</th><th>Stage Question</th><th>Teacher Answer Key</th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-    </div>`;
-}
-
 function renderLessonMarkScheme(unitId, lesson) {
+  const stageCribHtml = renderGcseStageCribTable(
+    unitId,
+    { id: lesson.id, slug: lesson.slug, code: lesson.code, lIdx: lesson.lIdx, title: lesson.title },
+    lesson.wbLeft,
+    '#047857',
+  );
+
   const qBlocks = lesson.rectoQuestions
     .map((q) => {
       const srcHtml =
         q.sources && q.sources[0]
-          ? `<div class="passage-ref"><strong>Printed Extract:</strong> ${esc(q.sources[0].title)}</div>`
+          ? `<div class="passage-ref"><strong>Printed Extract:</strong> ${cleanEsc(q.sources[0].title)}</div>`
           : '';
       return `
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page ${lesson.wbRight} &bull; ${esc(q.q_number)} [${q.marks} Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page ${lesson.wbRight} &bull; ${cleanEsc(q.q_number)} [${q.marks} Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            ${srcHtml}
+            <div class="stem-line">${cleanEsc(q.question).replace(/\n/g, '<br>')}</div>
           </div>
-          ${srcHtml}
-          <div class="stem-line">${esc(q.question).replace(/\n/g, '<br>')}</div>
-          ${q.examiner_tip ? `<div class="clue-box"><strong>Examiner Marking Guidance:</strong> ${esc(q.examiner_tip)}</div>` : ''}
+          ${q.examiner_tip ? `<div class="clue-box"><strong>Examiner Marking Guidance:</strong> ${cleanEsc(q.examiner_tip)}</div>` : ''}
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (${q.marks} / ${q.marks} Marks):</div>
-            ${formatModelAnswer(q.model_answer)}
+            ${formatSpacedModelHtml(q.model_answer, '#047857', (q.marks || 0) >= 15 ? 'evaluative_essay_16m' : 'short')}
           </div>
         </div>`;
     })
     .join('\n');
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages ${lesson.wbLeft}–${lesson.wbRight}</span>
-        <span class="spec-pill">${esc(lesson.code)} &bull; Textbook ${esc(lesson.textbookPages)}</span>
+        <span class="spec-pill">${cleanEsc(lesson.code)} &bull; Textbook ${cleanEsc(lesson.textbookPages)}</span>
       </div>
-      <div class="q-title">${esc(lesson.title)}</div>
+      <div class="q-title">${cleanEsc(lesson.title)}</div>
       <div style="font-size: 0.86rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Question:</strong> ${esc(lesson.inquiryQuestion)}
+        <strong>Enquiry Question:</strong> ${cleanEsc(lesson.inquiryQuestion)}
       </div>
-      ${renderStageAnswersSection(unitId, lesson)}
+      ${stageCribHtml}
       ${qBlocks}
     </div>`;
 }
@@ -126,20 +85,20 @@ function renderCentrefoldKey(booklet) {
       (n) => `
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node ${n.nodeNum}</td>
-        <td style="font-weight: 700;">${esc(n.date)}<br><span style="color:#0369a1;">${esc(n.title)}</span> (${esc(n.specCode)})</td>
-        <td>${esc(n.teacherLeft)}</td>
-        <td>${esc(n.teacherRight)}</td>
+        <td style="font-weight: 700;">${cleanEsc(n.date)}<br><span style="color:#0369a1;">${cleanEsc(n.title)}</span> (${cleanEsc(n.specCode)})</td>
+        <td>${cleanEsc(n.teacherLeft)}</td>
+        <td>${cleanEsc(n.teacherRight)}</td>
       </tr>`
     )
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic ${booklet.ktMeta.ktNum} Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
       </div>
-      <div class="q-title">Teacher Key &bull; Centrefold Turning-Point Spine (${esc(booklet.ktMeta.dateRange)})</div>
+      <div class="q-title">Teacher Key &bull; Centrefold Turning-Point Spine (${cleanEsc(booklet.ktMeta.dateRange)})</div>
       <table class="level-table">
         <thead><tr><th>Node</th><th>Turning Point</th><th>Left Branch (Causes, Actors &amp; Evidence)</th><th>Right Branch (Direct Consequences)</th></tr></thead>
         <tbody>${rows}</tbody>
@@ -150,15 +109,15 @@ function renderCentrefoldKey(booklet) {
 function renderWorkoutAndMockKey(booklet) {
   const { workout, miniMock, uCfg } = booklet;
   const sorted = [...workout.chronologyItems].sort((a, b) => a.chronOrder - b.chronOrder);
-  const quickSeq = sorted.map((it) => `<strong>${it.chronOrder}. ${it.letter}</strong> (${esc(it.year)})`).join(' &rarr; ');
+  const quickSeq = sorted.map((it) => `<strong>${it.chronOrder}. ${it.letter}</strong> (${cleanEsc(it.year)})`).join(' &rarr; ');
 
   const seqRows = workout.chronologyItems
     .map(
       (it) => `
       <tr>
         <td style="font-weight: 800; text-align: center;">${it.letter}</td>
-        <td>${esc(it.event)}</td>
-        <td style="font-weight: 700; white-space: nowrap;">${esc(it.year)}</td>
+        <td>${cleanEsc(it.event)}</td>
+        <td style="font-weight: 700; white-space: nowrap;">${cleanEsc(it.year)}</td>
         <td style="font-weight: 800; text-align: center;">${it.chronOrder}</td>
       </tr>`
     )
@@ -168,8 +127,8 @@ function renderWorkoutAndMockKey(booklet) {
     .map(
       (c) => `
       <tr>
-        <td style="font-weight: 700; width: 36%;">${esc(c.cause)}</td>
-        <td>${esc(c.answer)}</td>
+        <td style="font-weight: 700; width: 36%;">${cleanEsc(c.cause)}</td>
+        <td>${cleanEsc(c.answer)}</td>
       </tr>`
     )
     .join('\n');
@@ -178,7 +137,7 @@ function renderWorkoutAndMockKey(booklet) {
   const mockMarks = isPeriod ? '20 Marks + 5 SPaG = 25 Marks' : '20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)';
 
   return `
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -196,41 +155,50 @@ function renderWorkoutAndMockKey(booklet) {
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">${mockMarks}</span>
       </div>
       <div class="q-title">End-of-Topic Evaluative Essay Mark Scheme &amp; Level-5 WAGOLL</div>
-      <div class="stem-line">${esc(miniMock?.q_number || 'Essay')} &nbsp;${esc(miniMock?.question || '')}</div>
-      ${miniMock?.examiner_tip ? `<div class="clue-box"><strong>OCR Examiner Guidance:</strong> ${esc(miniMock.examiner_tip)}</div>` : ''}
+      <div class="stem-line">${cleanEsc(miniMock?.q_number || 'Essay')} &nbsp;${cleanEsc(miniMock?.question || '')}</div>
+      ${miniMock?.examiner_tip ? `<div class="clue-box"><strong>OCR Examiner Guidance:</strong> ${cleanEsc(miniMock.examiner_tip)}</div>` : ''}
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (${mockMarks}):</div>
-        ${formatModelAnswer(miniMock?.model_answer || '')}
+        ${formatSpacedModelHtml(miniMock?.model_answer || '', '#0f766e', 'evaluative_essay_16m')}
       </div>
     </div>`;
 }
 
 function renderBookletMarkSchemeBody(booklet) {
-  return `
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
-      </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        ${esc(booklet.uCfg.courseTitle)} — Key Topic ${booklet.ktMeta.ktNum}: ${esc(booklet.ktMeta.title)}
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; ${esc(booklet.uCfg.paperHeaderRight)}
-      </div>
-    </div>
+  const overviewItems = (booklet.lessons || []).map((lesson) => ({
+    spread: `pp. ${lesson.wbLeft}–${lesson.wbRight}`,
+    title: `${lesson.code}: ${lesson.title}`,
+    hint: { id: lesson.id, slug: lesson.slug, code: lesson.code, lIdx: lesson.lIdx, title: lesson.title },
+  }));
 
-    <div class="q-card" style="padding: 12px 16px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">${esc(booklet.ktMeta.cover.title)} (${esc(booklet.ktMeta.cover.date)})</span>
+  return `
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          ${cleanEsc(booklet.uCfg.courseTitle)} — Key Topic ${booklet.ktMeta.ktNum}: ${cleanEsc(booklet.ktMeta.title)}
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; ${cleanEsc(booklet.uCfg.paperHeaderRight)}
+        </div>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>${esc(booklet.ktMeta.cover.discussion)}</em></div>
+
+      ${renderGcsePage1OverviewCard(booklet.unitId, overviewItems, {
+        coverLabel: 'Printed Cover Page 1',
+        coverCredit: `${booklet.ktMeta.cover.title} (${booklet.ktMeta.cover.date})`,
+        coverPrompt: booklet.ktMeta.cover.discussion,
+        yearBadge: `KT${booklet.ktMeta.ktNum} • OCR J198`,
+        accentHex: '#047857',
+        howToUse: 'Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.',
+      })}
     </div>
 
     ${renderLessonMarkScheme(booklet.unitId, booklet.lessons[0])}
@@ -245,7 +213,7 @@ function wrapHtml(docTitle, unitId, bodyHtml) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(docTitle)}</title>
+  <title>${cleanEsc(docTitle)}</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -276,17 +244,19 @@ function wrapHtml(docTitle, unitId, bodyHtml) {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    ${buildGcseNqtPrintCss('#047857')}
   </style>
 </head>
 <body>
   <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
-    <a href="/?unit=${esc(unitId)}&view=lessons" style="color: #047857; text-decoration: none; font-weight: 700; font-size: 0.88rem;">&larr; Back to Course Hub</a>
+    <a href="/?unit=${cleanEsc(unitId)}&view=lessons" style="color: #047857; text-decoration: none; font-weight: 700; font-size: 0.88rem;">&larr; Back to Course Hub</a>
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   ${bodyHtml}
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
     Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  ${GCSE_PAGE1_AUTOFIT_SCRIPT}
 </body>
 </html>`;
 }
@@ -334,7 +304,11 @@ async function compileUnitMarkSchemes(unitId, browser) {
 
   for (const job of pdfJobs) {
     const page = await browser.newPage();
+    await page.setViewport({ width: 718, height: 1055, deviceScaleFactor: 1 });
+    await page.emulateMediaType('print');
     await page.goto('file:///' + job.htmlPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+    await page.evaluateHandle('document.fonts.ready');
+    await page.evaluate(() => window.__autoFitGcsePage1 && window.__autoFitGcsePage1());
     await page.pdf({
       path: job.pdfPath,
       format: 'A4',

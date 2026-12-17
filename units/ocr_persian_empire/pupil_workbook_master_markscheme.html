@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 1: The Rise of the Persian Empire under Cyrus the Great
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 1: The Rise of the Persian Empire under Cyrus the Great
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Tomb of Cyrus the Great at Pasargadae (c. 540–530 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>What does Cyrus’ plain limestone tomb at Pasargadae suggest about how he wanted Persians and conquered peoples to remember his kingship?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Tomb of Cyrus the Great at Pasargadae (c. 540–530 BC)) — Class Discussion:</strong> <em>What does Cyrus’ plain limestone tomb at Pasargadae suggest about how he wanted Persians and conquered peoples to remember his kingship?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Rise of Cyrus the Great and the Conquest of Lydia, 559–c.546 BC</td>
+          <td>In <strong>559 BC</strong>, Cyrus II ruled <strong>Anshan</strong> as a minor vassal king → owed yearly tribute to Media</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Conquest of Babylon and Cyrus’ Imperial Toleration, 539–538 BC</td>
+          <td><strong>Nabonidus</strong> spent ten years away at Tayma → missed Babylon&#39;s sacred New Year <strong>Akitu festival</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The Construction of Pasargadae and the Death of Cyrus, c. 546–530 BC</td>
+          <td>Around <strong>546 BC</strong>, Cyrus founded <strong>Pasargadae</strong> on Persis&#39; Murghab plain → built stone halls across open parkland</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">559 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was Cyrus’ political position in Persis upon his accession in 559 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>559 BC</strong>, Cyrus II ruled <strong>Anshan</strong> as a minor <strong>vassal</strong> king → owed yearly tribute to Media</li><li>Tough Persian hill-fighters hated paying tribute north to <strong>Astyages</strong> → gave Cyrus eager local support</li><li>Behind Herodotus&#39; shepherd legends, Cyrus quietly courted unhappy Median nobles → weakened <strong>Astyages</strong> before war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">550 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The Nabonidus Chronicle states <strong>Astyages</strong>&#39; own Median army mutinied in <strong>550 BC</strong> → handed him to Cyrus in chains</li><li>Herodotus claimed general <strong>Harpagus</strong> betrayed <strong>Astyages</strong> mid-battle at Pasargadae → explained why Median forces collapsed</li><li>Cyrus took Ecbatana, spared <strong>Astyages</strong>&#39; life, and promoted Median nobles → united Persians and Medes together</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 547 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Croesus misread the Delphic Oracle before crossing the Halys River?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rich in Pactolus gold and pure coins → King <strong>Croesus</strong> of Lydia allied with Sparta, Egypt, and Babylon</li><li>Apollo&#39;s Oracle at Delphi warned crossing the <strong>Halys River</strong> would destroy a great empire → never named which</li><li><strong>Croesus</strong> assumed Delphi meant Cyrus&#39; empire → marched east around <strong>547 BC</strong> and attacked Pteria</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Which two military actions enabled Cyrus to achieve the conquest of Lydia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Croesus</strong> disbanded mercenaries for winter → Cyrus marched straight to <strong>Sardis</strong> before Croesus&#39; allies arrived</li><li>Following <strong>Harpagus</strong>&#39; tip at Thymbra, Cyrus placed baggage camels ahead → terrified Lydia&#39;s feared lance cavalry</li><li>Fourteen days later, Persian climber Hyroeades scaled an unguarded cliff → completed Lydia&#39;s conquest around <strong>546 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546–540 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did absorbing Lydia transform Persian wealth and Aegean power?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus claimed Apollo saved <strong>Croesus</strong> from burning → unlikely as Persian religion forbade polluting sacred fire</li><li>Cyrus seized <strong>Sardis</strong>&#39; pure gold and silver mints → crushed treasurer Pactyes&#39; brief local revolt</li><li>Generals Mazares and <strong>Harpagus</strong> built earth siege-ramps → conquered the Ionian Greek coastal cities</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the royal city where Cyrus II first became king in 559 BC. [1]<br>(b) Name the frontier river crossed by the king of Lydia during the conquest of Lydia. [1]<br>(c) State two ways in which Cyrus consolidated his power after his accession and early conquests. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the royal city where Cyrus II first became king in 559 BC. [1]<br>(b) Name the frontier river crossed by the king of Lydia during the conquest of Lydia. [1]<br>(c) State two ways in which Cyrus consolidated his power after his accession and early conquests. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Spend no more than 4 minutes total on Q1(a)–(c): single exact classical names earn full AO1 marks on 1-mark parts.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Anshan. [1]</p><p><strong>(b)</strong> The Halys River. [1]</p><p><strong>(c)</strong> Cyrus spared King Astyages’ life at court rather than executing him [1] and appointed experienced Median aristocrats such as Harpagus and Mazares as senior Persian army generals [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Anshan. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Halys River. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Cyrus spared King Astyages’ life at court rather than executing him [1] and appointed experienced Median aristocrats such as Harpagus and Mazares as senior Persian army generals [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main events of Cyrus’ background, accession and rise to power between 559 and 550 BC. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main events of Cyrus’ background, accession and rise to power between 559 and 550 BC. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Always write Q2 in continuous prose (never bullet lists!): develop 3 clear chronological points backed by named individuals and places.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Upon his accession in 559 BC, Cyrus II began as king of Anshan in Persis, governing a subordinate kingdom that owed annual tribute to King Astyages of Media at Ecbatana. Between 553 and 550 BC, Cyrus united the Persian tribes in open rebellion against Median overlordship. The decisive turning point came in 550 BC when Astyages marched south: as both Herodotus (citing General Harpagus’ defection) and the contemporary Nabonidus Chronicle confirm, Astyages’ own Median soldiers mutinied and handed him over in chains. Cyrus then captured Ecbatana’s treasury, spared Astyages’ life, and made Median nobles loyal partners in his high command.</p>
+            <p class="wagoll-single-p">Upon his accession in 559 BC, Cyrus II began as king of Anshan in Persis, governing a subordinate kingdom that owed annual tribute to King Astyages of Media at Ecbatana. Between 553 and 550 BC, Cyrus united the Persian tribes in open rebellion against Median overlordship. The decisive turning point came in 550 BC when Astyages marched south: as both Herodotus (citing General Harpagus’ defection) and the contemporary Nabonidus Chronicle confirm, Astyages’ own Median soldiers mutinied and handed him over in chains. Cyrus then captured Ecbatana’s treasury, spared Astyages’ life, and made Median nobles loyal partners in his high command.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> Was Cyrus a genuine liberator at Babylon or master of royal propaganda?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">556–539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had King Nabonidus alienated Marduk’s priesthood in Babylon before 539 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Nabonidus</strong> spent ten years away at Tayma → missed Babylon&#39;s sacred New Year <strong>Akitu festival</strong></li><li><strong>Nabonidus</strong> promoted moon-god Sin of Harran above <strong>Marduk</strong> → angered Esagila&#39;s powerful temple priests</li><li>In <strong>539 BC</strong> <strong>Nabonidus</strong> dragged provincial god-statues into Babylon → turned angry cities against him</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October 539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How do Herodotus and Babylonian clay records differ on the conquest of Babylon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In October <strong>539 BC</strong>, Cyrus smashed <strong>Nabonidus</strong>&#39; army at Opis → Sippar opened its gates soon after</li><li>Herodotus claimed Cyrus diverted the River Euphrates → troops waded in during a Babylonian feast</li><li>The <strong>Nabonidus</strong> Chronicle says <strong>Ugbaru</strong> entered without battle → angry insiders likely opened Babylon&#39;s gates</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Oct 539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cyrus use the Cyrus Cylinder and Marduk’s cult to legitimise his rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Entering Babylon on 29 October <strong>539 BC</strong>, Cyrus banned looting → posted Gutian guards outside Esagila</li><li>Cyrus adopted traditional Babylonian royal titles → presented himself as a lawful local king</li><li>Buried in Akkadian cuneiform, the <strong>Cyrus Cylinder</strong> claimed Marduk chose Cyrus → branded <strong>Nabonidus</strong> an ungodly tyrant</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">539–538 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What motivated Cyrus’ attitude towards conquered peoples across his new empire?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cyrus returned stolen god-statues to Ashur, Susa, and Der → let exiled peoples rebuild shrines</li><li>Keeping Babylonian scribes, judges, and bankers under Gubaru → kept silver taxes flowing smoothly</li><li>Syria, Phoenicia, and Palestine surrendered peacefully → knew from Opis that Cyrus crushed open resistance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">538 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cyrus authorise his liberation of the Jews and the Jerusalem Temple?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>538 BC</strong>, Cyrus freed Jewish exiles → allowed Sheshbazzar and Zerubbabel to rebuild Jerusalem&#39;s Temple</li><li>Cyrus returned stolen gold and silver cups → funded cedar timber from royal imperial taxes</li><li>Isaiah hailed Cyrus as the Lord&#39;s anointed → restoring Judah put loyal friends beside Egypt</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: The Cyrus Cylinder, lines 11–32 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Cyrus’ conquest of Babylon is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: The Cyrus Cylinder, lines 11–32 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Cyrus’ conquest of Babylon is. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> OCR Period Study Q3 Rule: Zero time-gap/provenance waffle needed—test 2–3 short &quot;direct quotes&quot; from Passage A directly against wider historical facts (such as the Battle of Opis and Nabonidus’ rift with Marduk’s priests). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A accurately reflects how Cyrus won religious backing in Babylon, yet exaggerates his takeover as wholly bloodless.</span> Claiming Marduk sought a <mark class="ocr-quote-green">"righteous ruler willing to take his hand"</mark> fits <span class="ocr-ao1-span">King Nabonidus’ ten-year absence at Tayma, which halted the Akitu festival and alienated Esagila’s priesthood by elevating the moon-god Sin.</span></p><p><span class="ocr-ao2-span">Similarly, Passage A’s claim of peaceful entry is half-true.</span> Saying Cyrus entered <mark class="ocr-quote-green">"Without any battle"</mark> and <mark class="ocr-quote-green">"marched peaceably into Babylon"</mark> is corroborated for the city itself by the <span class="ocr-ao1-span">Nabonidus Chronicle (Ugbaru entered on 12 October 539 BC and Gutian guards protected Esagila)—yet it hides the fierce slaughter at the Battle of Opis days earlier on the Tigris.</span></p><p><span class="ocr-ao2-span">Conversely, Passage A’s resettlement claims are strongly confirmed.</span> Stating Cyrus <mark class="ocr-quote-green">"returned the images of the gods"</mark> and <mark class="ocr-quote-green">"restored them to their dwellings"</mark> matches <span class="ocr-ao1-span">ox-carts returning statues across the Tigris and the Book of Ezra’s record of his 538 BC liberation of the Jews to rebuild Jerusalem’s Temple.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A accurately reflects how Cyrus won religious backing in Babylon, yet exaggerates his takeover as wholly bloodless.</span> Claiming Marduk sought a <mark class="ocr-quote-green">&quot;righteous ruler willing to take his hand&quot;</mark> fits King Nabonidus’ ten-year absence at Tayma, which halted the Akitu festival and alienated Esagila’s priesthood by elevating the moon-god Sin.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Similarly, Passage A’s claim of peaceful entry is half-true.</span> Saying Cyrus entered <mark class="ocr-quote-green">&quot;Without any battle&quot;</mark> and <mark class="ocr-quote-green">&quot;marched peaceably into Babylon&quot;</mark> is corroborated for the city itself by the Nabonidus Chronicle (Ugbaru entered on 12 October 539 BC and Gutian guards protected Esagila)—yet it hides the fierce slaughter at the Battle of Opis days earlier on the Tigris.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Conversely, Passage A’s resettlement claims are strongly confirmed.</span> Stating Cyrus <mark class="ocr-quote-green">&quot;returned the images of the gods&quot;</mark> and <mark class="ocr-quote-green">&quot;restored them to their dwellings&quot;</mark> matches ox-carts returning statues across the Tigris and the Book of Ezra’s record of his 538 BC liberation of the Jews to rebuild Jerusalem’s Temple.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 1 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -181,7 +367,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546–530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>546 BC</strong>, Cyrus founded <strong>Pasargadae</strong> on Persis&#39; Murghab plain → built stone halls across open parkland</li><li>Lydian and Ionian Greek masons laid black-and-white ashlar stone → locked blocks with iron-and-lead clamps</li><li>Babylonian and Elamite carvers worked beside Greek masons → turned conquered skills into Persian royal pride</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 540–530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gate R and the pairidaeza gardens express Cyrus’ multicultural rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Gate R showed a peaceful three-metre guardian instead of chained captives → blended Elamite, Mesopotamian, and Egyptian symbols</li><li>Palace S and Palace P faced a <strong>pairidaeza</strong> walled garden → gave English the word paradise</li><li>Carved stone water channels split the dry plain into four green quarters → showed Cyrus bringing calm order</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cyrus&#39; limestone tomb mixed ziggurat steps, an Iranian house, and Lydian trim → rejected huge Egyptian pyramids</li><li>Raising the chamber six steps off the ground → obeyed Persian rules keeping corpses off sacred earth</li><li>Inside lay a golden coffin beside an inscription → asked visitors not to begrudge that small stone patch</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>530 BC</strong>, Cyrus named <strong>Cambyses II</strong> heir → rode north-east against <strong>Queen Tomyris</strong>&#39; Massagetae nomads</li><li>Herodotus says Tomyris avenged her son Spargapises → killed Cyrus and dipped his head in blood</li><li>Ancient authors gave several death stories → <strong>Pasargadae</strong>&#39;s tomb proves Cyrus&#39; body reached Persis safely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How securely had Cyrus established the Persian Empire by his death in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Persians remembered Cyrus as a father → united Media, Lydia, Ionia, Babylonia, and the Levant in <strong>29 years</strong></li><li>Trained in Babylon, <strong>Cambyses II</strong> took the throne smoothly → the empire stayed intact when Cyrus died</li><li>Brother Bardiya governed eastern provinces → unconquered Egypt and royal family rivalry still posed future risks</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, The Histories 1.214 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities as king between 559 and 530 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, The Histories 1.214 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities as king between 559 and 530 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Connect OCR’s Consistent Themes: pair ceaseless territorial expansion (Passage A) with Cyrus’ priorities in religion, toleration, and royal architecture at Babylon and Pasargadae. Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A reveals that relentless military expansion and frontier security remained lifelong priorities for Cyrus up to 530 BC.</span> Even in old age after <mark class="ocr-quote-green">"having reigned twenty-nine years"</mark>, he risked battle against <mark class="ocr-quote-green">"the Massagetae"</mark>, using calculated <mark class="ocr-quote-green">"trickery"</mark> against Tomyris’ son Spargapises—<span class="ocr-ao1-span">consistent with his winter dash on Sardis, camels at Thymbra (c. 546 BC), and crushing Nabonidus at Opis (539 BC), proving conquest stayed central even after taking Babylon.</span></p><p><span class="ocr-ao2-span">Yet contrary to Tomyris’ charge of bloodthirsty greed (<mark class="ocr-quote-green">"quench your thirst with blood"</mark>), Cyrus equally prioritised cultural conciliation to make conquests endure.</span> <span class="ocr-ao1-span">After sparing Astyages at Ecbatana (550 BC) and promoting Median generals like Harpagus, Cyrus posted Gutian guards at Esagila, issued the Cyrus Cylinder returning Mesopotamian cult statues, and authorised the 538 BC liberation of the Jews (Ezra)—returning Nebuchadnezzar’s stolen cups so potential rebels became loyal subjects.</span></p><p><span class="ocr-ao2-span">Finally, Pasargadae proves Cyrus prioritised projecting peaceful, multi-ethnic kingship in stone rather than Assyrian-style terror.</span> <span class="ocr-ao1-span">Employing Lydian-Ionian masons in black-and-white ashlar stone, Cyrus framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, blended Elamite, Mesopotamian, and Egyptian motifs on Gate R, and raised his modest six-stepped limestone tomb to respect Zoroastrian earth purity.</span></p><p><span class="ocr-ao2-span">Overall, Passage A’s image of frontier warfare captures only half of Cyrus’ priorities: his enduring greatness lay in pairing relentless military reach with inclusive diplomacy and unifying royal monuments.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Passage A reveals that relentless military expansion and frontier security remained lifelong priorities for Cyrus up to 530 BC.</span> Even in old age after <mark class="ocr-quote-green">&quot;having reigned twenty-nine years&quot;</mark>, he risked battle against <mark class="ocr-quote-green">&quot;the Massagetae&quot;</mark>, using calculated <mark class="ocr-quote-green">&quot;trickery&quot;</mark> against Tomyris’ son Spargapises— consistent with his winter dash on Sardis, camels at Thymbra (c. 546 BC), and crushing Nabonidus at Opis (539 BC), proving conquest stayed central even after taking Babylon.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Yet contrary to Tomyris’ charge of bloodthirsty greed (<mark class="ocr-quote-green">&quot;quench your thirst with blood&quot;</mark>), Cyrus equally prioritised cultural conciliation to make conquests endure.</span> After sparing Astyages at Ecbatana (550 BC) and promoting Median generals like Harpagus, Cyrus posted Gutian guards at Esagila, issued the Cyrus Cylinder returning Mesopotamian cult statues, and authorised the 538 BC liberation of the Jews (Ezra)—returning Nebuchadnezzar’s stolen cups so potential rebels became loyal subjects.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Finally, Pasargadae proves Cyrus prioritised projecting peaceful, multi-ethnic kingship in stone rather than Assyrian-style terror.</span> Employing Lydian-Ionian masons in black-and-white ashlar stone, Cyrus framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, blended Elamite, Mesopotamian, and Egyptian motifs on Gate R, and raised his modest six-stepped limestone tomb to respect Zoroastrian earth purity.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, Passage A’s image of frontier warfare captures only half of Cyrus’ priorities: his enduring greatness lay in pairing relentless military reach with inclusive diplomacy and unifying royal monuments.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -280,7 +534,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -290,33 +544,79 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Full Key Topic 1 synthesis essay! Balance battlefield brilliance (Media, Lydia/Thymbra, Opis, Massagetae) against political winning people over (Median elites, Cyrus Cylinder, liberation of the Jews) and architectural statecraft (Pasargadae). Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To test whether Cyrus the Great was "little more than a brilliant battlefield conqueror" between 559 and 530 BC, we must measure not only how he won territory, but what prevented his vast multi-ethnic realm from collapsing after each victory. Battlefield brilliance undeniably forged Persia’s borders, yet calling him merely a conqueror overlooks the inclusive diplomacy and royal ideology that turned rapid victories into a stable empire.</p><p>Militarily, Cyrus’ twenty-nine-year reign was anchored in relentless, inventive campaigning. Starting as vassal king of Anshan in 559 BC, he exploited the 550 BC Median mutiny recorded in the Nabonidus Chronicle to seize Ecbatana. Against Croesus of Lydia (c. 546 BC), he refused to pause after Pteria, marched through mid-winter to catch Sardis isolated, adopted Harpagus’ camel stratagem to rout Lydian cavalry at Thymbra, and stormed the citadel after fourteen days. Even in 539 BC—before Ugbaru entered Babylon—Cyrus crushed Nabonidus at Opis, and in 530 BC he still campaigned personally against Queen Tomyris’ Massagetae, confirming military drive never ceased.</p><p>Yet military genius alone had repeatedly failed earlier Near Eastern conquerors like Assyria; what set Cyrus apart was turning defeated enemies into imperial partners. In Media and Lydia, sparing Astyages, appointing Median generals like Harpagus and Mazares to conquer Ionian Greece, and keeping Sardis’ coinage mints ensured rapid loyalty. Even more sharply in Babylon and Judaea (539–538 BC), Cyrus protected Esagila with Gutian guards, proclaimed himself Marduk’s chosen restorer on the Cyrus Cylinder, returned seized Mesopotamian cult statues, and freed Jewish exiles (Ezra 1 and 6; Isaiah 45) to rebuild Yahweh’s Temple—securing the Levant beside Egypt without costly garrisons.</p><p>Finally, Pasargadae proves Cyrus possessed a sophisticated political vision far beyond the battlefield. Bringing Lydian-Ionian ashlar masons and Babylonian carvers to Persis, he framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, carved Gate R’s guardian in Elamite, Mesopotamian, and Egyptian dress, and raised his modest six-stepped limestone tomb—ensuring Herodotus’ Persian subjects remembered him not as a tyrant, but as a "father" and securing Cambyses II’s smooth succession in 530 BC. Overall, while bold warfare was indispensable, Cyrus’ fusion of military force with cultural inclusion makes him far more than a mere conqueror.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To test whether Cyrus the Great was &quot;little more than a brilliant battlefield conqueror&quot; between 559 and 530 BC, we must measure not only how he won territory, but what prevented his vast multi-ethnic realm from collapsing after each victory. Battlefield brilliance undeniably forged Persia’s borders, yet calling him merely a conqueror overlooks the inclusive diplomacy and royal ideology that turned rapid victories into a stable empire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Militarily, Cyrus’ twenty-nine-year reign was anchored in relentless, inventive campaigning. Starting as vassal king of Anshan in 559 BC, he exploited the 550 BC Median mutiny recorded in the Nabonidus Chronicle to seize Ecbatana. Against Croesus of Lydia (c. 546 BC), he refused to pause after Pteria, marched through mid-winter to catch Sardis isolated, adopted Harpagus’ camel stratagem to rout Lydian cavalry at Thymbra, and stormed the citadel after fourteen days. Even in 539 BC—before Ugbaru entered Babylon—Cyrus crushed Nabonidus at Opis, and in 530 BC he still campaigned personally against Queen Tomyris’ Massagetae, confirming military drive never ceased.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet military genius alone had repeatedly failed earlier Near Eastern conquerors like Assyria; what set Cyrus apart was turning defeated enemies into imperial partners. In Media and Lydia, sparing Astyages, appointing Median generals like Harpagus and Mazares to conquer Ionian Greece, and keeping Sardis’ coinage mints ensured rapid loyalty. Even more sharply in Babylon and Judaea (539–538 BC), Cyrus protected Esagila with Gutian guards, proclaimed himself Marduk’s chosen restorer on the Cyrus Cylinder, returned seized Mesopotamian cult statues, and freed Jewish exiles (Ezra 1 and 6; Isaiah 45) to rebuild Yahweh’s Temple—securing the Levant beside Egypt without costly garrisons.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, Pasargadae proves Cyrus possessed a sophisticated political vision far beyond the battlefield. Bringing Lydian-Ionian ashlar masons and Babylonian carvers to Persis, he framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, carved Gate R’s guardian in Elamite, Mesopotamian, and Egyptian dress, and raised his modest six-stepped limestone tomb—ensuring Herodotus’ Persian subjects remembered him not as a tyrant, but as a &quot;father&quot; and securing Cambyses II’s smooth succession in 530 BC. Overall, while bold warfare was indispensable, Cyrus’ fusion of military force with cultural inclusion makes him far more than a mere conqueror.</p>
+      </div>
       </div>
     </div>
 <hr style="border:none;border-top:3px solid #0f172a;margin:24px 0;">
 
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 2: Cambyses II, Smerdis and the Accession of Darius
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 2: Cambyses II, Smerdis and the Accession of Darius
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Bisitun Rock Relief &amp; Trilingual Inscription of Darius I (c. 520 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why did Darius carve his version of the 522 BC coup in three languages high above the main highway between Babylon and Media?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Bisitun Rock Relief &amp; Trilingual Inscription of Darius I (c. 520 BC)) — Class Discussion:</strong> <em>Why did Darius carve his version of the 522 BC coup in three languages high above the main highway between Babylon and Media?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Cambyses’ Conquest of Egypt — Ships, Camels and Pelusium, 530–525 BC</td>
+          <td>Herodotus blamed an angry Egyptian eye-doctor&#39;s marriage trick → Pharaoh <strong>Amasis II</strong> sent Nitetis instead of his daughter</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Cambyses II, Pharaonic Rule and Egyptian Culture, 525–522 BC</td>
+          <td>Herodotus claimed Cambyses whipped and burned Amasis&#39; mummy at Sais → though Persians forbade burning corpses</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Royal Murder Mystery — Cambyses’ Death and Darius’ Overthrow of Bardiya, 522 BC</td>
+          <td>While Cambyses stayed three years in Egypt → heralds in March <strong>522 BC</strong> proclaimed brother <strong>Bardiya</strong> king</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 10–11</span>
@@ -326,37 +626,102 @@
         <strong>Enquiry Question:</strong> How did Cambyses II cross the Sinai desert and conquer Egypt?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530–526 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus blamed an angry Egyptian eye-doctor&#39;s marriage trick → Pharaoh <strong>Amasis II</strong> sent Nitetis instead of his daughter</li><li>Grain-rich Saite Egypt was the last independent superpower → had backed Croesus against Persia back in <strong>547 BC</strong></li><li>Four years of patient build-up from 530 to <strong>526 BC</strong> → proved conquest was planned, not sudden anger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">526–525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Phanes of Halicarnassus and Arabian tribes solve the Sinai barrier?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Greek mercenary captain <strong>Phanes of Halicarnassus</strong> fled Amasis → revealed Egypt&#39;s border weaknesses to Cambyses</li><li>Cambyses swore solemn blood-oaths with the King of the Arabs → won desert guides instead of fighting</li><li>Arabian camel-drivers carried water-filled skins from Gaza to <strong>Pelusium</strong> → kept Persia&#39;s army alive across Sinai</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">526–525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cambyses assemble a Mediterranean navy to outflank Egypt by sea?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mountain-born Persians lacked ships → needed a Mediterranean navy to carry grain beside Nile Delta troops</li><li>Phoenician ports and Cyprus&#39; kings supplied skilled fleets → rewarded Persia&#39;s peaceful rule in the Levant</li><li><strong>Polycrates of Samos</strong> abandoned Egypt with forty triremes → Ionian, Phoenician, and Cypriot ships gave Persia sea control</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cambyses defeat Psammetichus III at Pelusium and capture Memphis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At <strong>Pelusium</strong> in <strong>525 BC</strong>, Greek mercenaries slaughtered Phanes&#39; sons → drank their blood in hatred</li><li>After fierce fighting, untested Pharaoh <strong>Psammetichus III</strong>&#39;s army broke → retreated up the Nile to <strong>Memphis</strong></li><li>When <strong>Memphis</strong> mobs killed 200 truce sailors → Cambyses besieged the city and executed <strong>2,000</strong> nobles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">525 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the immediate political results of Cambyses’ conquest of Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Libyan tribes, Cyrene, and Barca sent tribute quickly → terrified by <strong>Memphis</strong>&#39; sudden fall</li><li>Cambyses initially spared <strong>Psammetichus III</strong> at court → copied Cyrus&#39; merciful treatment of defeated kings</li><li>When Psammetichus stirred up revolt, Cambyses killed him → bound the rich Nile Valley into Persia</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the Greek mercenary commander who defected from Egypt to advise Cambyses II. [1]<br>(b) Name the frontier battle where Cambyses defeated Egypt in 525 BC. [1]<br>(c) Identify two naval powers or rulers who supplied ships for Cambyses’ conquest of Egypt. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the Greek mercenary commander who defected from Egypt to advise Cambyses II. [1]<br>(b) Name the frontier battle where Cambyses defeated Egypt in 525 BC. [1]<br>(c) Identify two naval powers or rulers who supplied ships for Cambyses’ conquest of Egypt. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Write sharp, exact classical names—4 marks in under 4 minutes!</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Phanes of Halicarnassus. [1]</p><p><strong>(b)</strong> The Battle of Pelusium. [1]</p><p><strong>(c)</strong> The Phoenician city-states [1] and the kings of Cyprus (or Polycrates of Samos / Ionian Greeks) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Phanes of Halicarnassus. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Battle of Pelusium. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The Phoenician city-states [1] and the kings of Cyprus (or Polycrates of Samos / Ionian Greeks) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the preparations Cambyses II made for his conquest of Egypt in 525 BC. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the preparations Cambyses II made for his conquest of Egypt in 525 BC. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Cover all three arms of preparation in continuous prose: naval fleet-building, Phanes’ intelligence, and the Arabian Sinai water treaty.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Between 530 and 525 BC, Cambyses II transformed Persia into a naval power capable of operating along the Nile Delta by securing warships and crews from the Phoenician port cities, the kings of Cyprus, Ionian Greeks, and initially forty triremes offered by Polycrates of Samos. Equally vital was intelligence from Phanes of Halicarnassus, a defecting Greek mercenary officer of Pharaoh Amasis II who revealed Egypt’s military dispositions. Following Phanes’ advice, Cambyses concluded formal oaths of friendship with the King of the Arabs, who stationed thousands of camels loaded with water-filled skins across the arid Sinai desert so the Persian army marched safely from Gaza to Pelusium.</p>
+            <p class="wagoll-single-p">Between 530 and 525 BC, Cambyses II transformed Persia into a naval power capable of operating along the Nile Delta by securing warships and crews from the Phoenician port cities, the kings of Cyprus, Ionian Greeks, and initially forty triremes offered by Polycrates of Samos. Equally vital was intelligence from Phanes of Halicarnassus, a defecting Greek mercenary officer of Pharaoh Amasis II who revealed Egypt’s military dispositions. Following Phanes’ advice, Cambyses concluded formal oaths of friendship with the King of the Arabs, who stationed thousands of camels loaded with water-filled skins across the arid Sinai desert so the Persian army marched safely from Gaza to Pelusium.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 12–13</span>
@@ -366,23 +731,86 @@
         <strong>Enquiry Question:</strong> Did Cambyses stab Egypt’s Apis bull, or did priests slander him?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Herodotus’ Case</div></td>
+        <td style="width: 32%; font-weight: 700;">What outrages did Herodotus accuse Cambyses of committing in Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus claimed Cambyses whipped and burned Amasis&#39; mummy at Sais → though Persians forbade burning corpses</li><li>Thinking crowds mocked his desert retreats → Cambyses allegedly stabbed Memphis&#39; sacred <strong>Apis bull</strong> calf</li><li>Herodotus painted Cambyses as a cruel madman → turned his Egyptian reign into a warning against tyranny</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Kush &amp; Siwa</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during Cambyses’ expeditions towards Kush and Siwa Oasis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Phoenician sailors refused to attack kinsmen at Carthage → forced Cambyses to cancel his sea campaign</li><li>Herodotus claimed <strong>50,000</strong> men vanished toward <strong>Siwa Oasis</strong> → while Cambyses&#39; Kush army starved and retreated</li><li>Persia actually held Kharga Oasis and northern Nubia → suggests Egyptians exaggerated tough marches into total ruin</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Saqqara Apis Tomb</div></td>
+        <td style="width: 32%; font-weight: 700;">How do the Serapeum Apis finds contradict Herodotus’ bull-slaying story?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Saqqara&#39;s Serapeum tunnels hold an Apis Epitaph Stele → dated Year 6 of Cambyses in <strong>524 BC</strong></li><li>The stele depicts Cambyses dressed as an Egyptian pharaoh → kneeling respectfully to honour the <strong>Apis bull</strong></li><li>Hieroglyphs record the bull died naturally → buried in a giant granite coffin gifted by Cambyses himself</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sais &amp; Mesuti-Re</div></td>
+        <td style="width: 32%; font-weight: 700;">What does Udjahorresnet’s statue reveal about Cambyses and Egyptian culture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cambyses spared Egyptian fleet admiral <strong>Udjahorresnet</strong> → made him Chief Physician and trusted palace adviser</li><li><strong>Udjahorresnet</strong> wrote Cambyses&#39; pharaonic throne name <strong>Mesuti-Re</strong> → framed the Persian conqueror as Ra&#39;s royal son</li><li>Cambyses evicted camped soldiers from Sais&#39; Temple of Neith → restored offerings and worshipped the goddess</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Temple Subsidies</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Egyptian priests portray Cambyses so bitterly to Herodotus later?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A Demotic papyrus reveals Cambyses cut silver, grain, cattle, and wood handouts → hit all temples except three</li><li>Angry at losing income and <strong>525 BC</strong> shrine damage → Egyptian priests fed monster tales to Greeks</li><li>After seizing power in <strong>522 BC</strong>, Darius I let dark stories spread → made his own rule look kinder</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Autobiography on the Statue of Udjahorresnet (Vatican Inv. 22690, Hub Classroom Classics™ translation)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, what can we learn about Cambyses’ attitude towards the Egyptians and their culture? [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Autobiography on the Statue of Udjahorresnet (Vatican Inv. 22690, Hub Classroom Classics™ translation)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, what can we learn about Cambyses’ attitude towards the Egyptians and their culture? [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Notice OCR can set Near Eastern/Egyptian inscriptions as Unseen Passage A too! Quote Passage A on both initial troop disruption AND Cambyses’ pharaonic restoration, then link to Saqqara and temple tax cuts. Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A first shows Cambyses governed Egypt by co-opting local elites and adopting traditional pharaonic titles.</span> Promoting former Saite fleet commander Udjahorresnet to <mark class="ocr-quote-green">"Chief Physician"</mark> and <mark class="ocr-quote-green">"director of the palace"</mark> while adopting the sacred name <mark class="ocr-quote-green">"Mesuti-Re ('Offspring of Ra')"</mark> <span class="ocr-ao1-span">mirrored Cyrus’ use of Babylonian titles on the Cyrus Cylinder—showing calculated respect for Egyptian prestige.</span></p><p><span class="ocr-ao2-span">Second, Passage A reveals real wartime friction that Cambyses actively repaired.</span> Udjahorresnet admits <mark class="ocr-quote-green">"foreigners squatting in the Temple of Neith"</mark> left <mark class="ocr-quote-green">"houses and rubbish"</mark> until Cambyses ordered them <mark class="ocr-quote-green">"expelled"</mark> and the shrine <mark class="ocr-quote-green">"purified"</mark>. <span class="ocr-ao1-span">Yet a Demotic papyrus shows he slashed state subsidies of silver, grain, cattle, and firewood to all other temples except three, breeding clerical resentment.</span></p><p><span class="ocr-ao2-span">Finally, Passage A confirms personal ceremonial piety toward native worship.</span> Visiting Sais, Cambyses <mark class="ocr-quote-green">"bowed deeply before Her Majesty, just as every king had done"</mark>—<span class="ocr-ao1-span">corroborated at Saqqara in 524 BC by the Year 6 Apis Stele and granite sarcophagus, disproving Herodotus’ bull-stabbing tale.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A first shows Cambyses governed Egypt by co-opting local elites and adopting traditional pharaonic titles.</span> Promoting former Saite fleet commander Udjahorresnet to <mark class="ocr-quote-green">&quot;Chief Physician&quot;</mark> and <mark class="ocr-quote-green">&quot;director of the palace&quot;</mark> while adopting the sacred name <mark class="ocr-quote-green">&quot;Mesuti-Re (&#39;Offspring of Ra&#39;)&quot;</mark> mirrored Cyrus’ use of Babylonian titles on the Cyrus Cylinder—showing calculated respect for Egyptian prestige.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Passage A reveals real wartime friction that Cambyses actively repaired.</span> Udjahorresnet admits <mark class="ocr-quote-green">&quot;foreigners squatting in the Temple of Neith&quot;</mark> left <mark class="ocr-quote-green">&quot;houses and rubbish&quot;</mark> until Cambyses ordered them <mark class="ocr-quote-green">&quot;expelled&quot;</mark> and the shrine <mark class="ocr-quote-green">&quot;purified&quot;</mark>. Yet a Demotic papyrus shows he slashed state subsidies of silver, grain, cattle, and firewood to all other temples except three, breeding clerical resentment.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Passage A confirms personal ceremonial piety toward native worship.</span> Visiting Sais, Cambyses <mark class="ocr-quote-green">&quot;bowed deeply before Her Majesty, just as every king had done&quot;</mark>— corroborated at Saqqara in 524 BC by the Year 6 Apis Stele and granite sarcophagus, disproving Herodotus’ bull-stabbing tale.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 2 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -415,13 +843,13 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 4</td>
         <td style="font-weight: 700;">Sept 522 BC<br><span style="color:#0369a1;">Seven Nobles and Nine Revolts</span> (KT 2.2)</td>
-        <td>Claiming Cambyses had secretly killed Bardiya years earlier, Darius and six nobles (Otanes, Gobryas) insisted an earless Median Magian named Gaumata held the throne.</td>
-        <td>Far from peaceful acceptance, nine provinces—including Persis and Babylon—immediately exploded into rebellion against Darius before he proclaimed victory at Bisitun (c. 520–519 BC).</td>
+        <td>Claiming Cambyses had secretly killed Bardiya, Darius and six nobles (Otanes, Gobryas) insisted an earless Magian Gaumata held the throne.</td>
+        <td>Instead of peace, nine provinces—including Persis and Babylon—rebelled before Darius proclaimed victory at Bisitun (c. 520–519 BC).</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 14–15</span>
@@ -431,23 +859,91 @@
         <strong>Enquiry Question:</strong> Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What crisis erupted across the empire in spring 522 BC while Cambyses was away?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>While Cambyses stayed three years in Egypt → heralds in March <strong>522 BC</strong> proclaimed brother <strong>Bardiya</strong> king</li><li>Darius and Herodotus claimed Cambyses had secretly killed <strong>Bardiya</strong> earlier → sent courtier Prexaspes to murder him</li><li>Stunned by the revolt, Cambyses rode north through Syria with spear-guard Darius → died before reaching Iran</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why are the circumstances of Cambyses’ death in summer 522 BC so suspicious?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus says Cambyses&#39; bare dagger stabbed his thigh mounting his horse → gangrene killed him twenty days later</li><li>The wound matched where Herodotus said Cambyses stabbed the Apis bull → framed his death as divine punishment</li><li>Darius&#39; Bisitun text wrote Cambyses died his own death → leaves historians split between accident, suicide, or murder</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Sept 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ruling from March to September <strong>522 BC</strong>, <strong>Bardiya</strong> cut taxes and army service for three years → won wide support</li><li>Darius claimed the king was Gaumata, an earless Median priest → Phaidyme supposedly felt his head in bed</li><li>On 29 September <strong>522 BC</strong>, Darius and six nobles stormed Sikayauvati fortress → stabbed the king to death</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 522 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius secure power when nine provinces rebelled in 522 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Darius married Cyrus&#39; daughters Atossa and Artystone plus Parmys → tied himself closely to Cyrus&#39; royal family</li><li>Darius rewarded his six fellow conspirators → claimed a shared royal ancestor named <strong>Achaemenes</strong></li><li>Provinces mourning <strong>Bardiya</strong>&#39;s tax cuts rejected the coup → nine rebellions erupted including Babylon and Persis</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 520–519 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius use the Bisitun Inscription to justify his rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Three hundred feet up at Bisitun, carvings show Darius crushing Gaumata → winged <strong>Ahuramazda</strong> floats above</li><li>Cut around <strong>520 BC</strong> in Old Persian, Elamite, and Babylonian → repeated sixty times that <strong>Ahuramazda</strong> chose Darius</li><li>Darius called nine defeated kings followers of the Lie → sent Aramaic papyrus copies to Egypt</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Darius I’s Bisitun Inscription §11 &amp; §13 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain the methods Darius I used to legitimise his rule after seizing power in 522 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Darius I’s Bisitun Inscription §11 &amp; §13 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain the methods Darius I used to legitimise his rule after seizing power in 522 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Combine religious ideology (Ahuramazda vs the Lie), anti-Gaumata propaganda (Bisitun relief + Aramaic copies), dynastic marriages (Atossa &amp; Artystone), and genealogical invention (Achaemenes). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A shows that divine election and character assassination of his rival formed the ideological core of Darius’ legitimacy campaign.</span> Because Darius was only a distant cousin—with his father Hystaspes still alive—he proclaimed sixty times at Bisitun that <mark class="ocr-quote-green">"Ahuramazda bore me aid"</mark> and <mark class="ocr-quote-green">"By the favour of Ahuramazda I became King"</mark>. <span class="ocr-ao1-span">Branding the murdered ruler <mark class="ocr-quote-green">"a Magian, Gaumata"</mark> who <mark class="ocr-quote-green">"lied to the people"</mark> turned a bloody palace coup at <mark class="ocr-quote-green">"Sikayauvati"</mark> on 29 September 522 BC into a sacred struggle against cosmic falsehood ("the Lie").</span></p><p><span class="ocr-ao2-span">Second, Darius broadcast this official version permanently across every corner of the realm.</span> <span class="ocr-ao1-span">Three hundred feet above the main Median road at Bisitun (c. 520–519 BC), he carved his foot trampling Gaumata beneath winged Ahuramazda before nine chained rebel kings in Old Persian, Elamite, and Babylonian cuneiform, and dispatched Aramaic papyrus copies to garrisons like Elephantine in Egypt—ensuring his version outlasted rivals’ claims.</span></p><p><span class="ocr-ao2-span">Finally, Darius combined military victory with dynastic and aristocratic patronage so no rival could outrank him.</span> <span class="ocr-ao1-span">Fighting nineteen battles to crush nine revolts, he married Cyrus’ daughters Atossa and Artystone alongside Bardiya’s daughter Parmys, rewarded the Seven Persian Conspirators (such as Otanes and Gobryas), and emphasised a shared royal ancestor, Achaemenes.</span></p><p><span class="ocr-ao2-span">Overall, pairing Bisitun’s divine propaganda with Cyrus’ bloodline and noble patronage proved decisive, transforming a twenty-eight-year-old usurper into the founder of an enduring dynasty.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Passage A shows that divine election and character assassination of his rival formed the ideological core of Darius’ legitimacy campaign.</span> Because Darius was only a distant cousin—with his father Hystaspes still alive—he proclaimed sixty times at Bisitun that <mark class="ocr-quote-green">&quot;Ahuramazda bore me aid&quot;</mark> and <mark class="ocr-quote-green">&quot;By the favour of Ahuramazda I became King&quot;</mark>. Branding the murdered ruler <mark class="ocr-quote-green">&quot;a Magian, Gaumata&quot;</mark> who <mark class="ocr-quote-green">&quot;lied to the people&quot;</mark> turned a bloody palace coup at <mark class="ocr-quote-green">&quot;Sikayauvati&quot;</mark> on 29 September 522 BC into a sacred struggle against cosmic falsehood (&quot;the Lie&quot;).</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Second, Darius broadcast this official version permanently across every corner of the realm.</span> Three hundred feet above the main Median road at Bisitun (c. 520–519 BC), he carved his foot trampling Gaumata beneath winged Ahuramazda before nine chained rebel kings in Old Persian, Elamite, and Babylonian cuneiform, and dispatched Aramaic papyrus copies to garrisons like Elephantine in Egypt—ensuring his version outlasted rivals’ claims.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Finally, Darius combined military victory with dynastic and aristocratic patronage so no rival could outrank him.</span> Fighting nineteen battles to crush nine revolts, he married Cyrus’ daughters Atossa and Artystone alongside Bardiya’s daughter Parmys, rewarded the Seven Persian Conspirators (such as Otanes and Gobryas), and emphasised a shared royal ancestor, Achaemenes.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, pairing Bisitun’s divine propaganda with Cyrus’ bloodline and noble patronage proved decisive, transforming a twenty-eight-year-old usurper into the founder of an enduring dynasty.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -501,7 +997,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -511,33 +1007,79 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Full Key Topic 2 synthesis! Weigh the 522 BC succession crisis, frontier overstretch, and temple tax resentment against Cambyses’ monumental conquest and pharaonic integration of Egypt. Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To judge whether Cambyses II left the Persian Empire "on the verge of collapse" by 522 BC, we must separate the dangerous dynastic vacuum caused by his sudden childless death from the actual administrative, military, and provincial strength of the realm itself. While 522 BC plunged Persia into its fiercest succession crisis, blaming Cambyses for near-collapse ignores both his monumental conquest of Egypt and Darius I’s decisive role in triggering civil war.</p><p>Territorially and militarily, Cambyses left the empire vastly stronger in 522 BC than he had inherited it from Cyrus in 530 BC. Over four patient years, he built Persia’s first Mediterranean war-fleet from Phoenicia, Cyprus, and Ionian ports, welcomed Greek defector Phanes of Halicarnassus, and forged Arabian camel-water treaties across the Sinai Desert. Smashing Psammetichus III at Pelusium and capturing Memphis in 525 BC added the rich Nile Valley plus tribute from Libya, Cyrene, and Barca. Although frontier pushes toward Kush and Siwa Oasis suffered supply setbacks—and Phoenicians refused to sail against Carthage—Persia held northern Nubia and Kharga Oasis, proving imperial armies were far from broken.</p><p>Internally inside Egypt, Cambyses also achieved far greater stability than Herodotus’ later hostile tales suggest. Contemporary monuments—Udjahorresnet’s green basalt statue naming him Pharaoh "Mesuti-Re" and ordering troops out of Sais’ Temple of Neith, alongside the 524 BC Saqqara Apis Epitaph Stele and granite sarcophagus—confirm pragmatic local integration. Only his Demotic decree slashing subsidies to most temples created real priestly resentment, not nationwide rebellion.</p><p>Crucially, the empire’s sudden fragmentation in autumn 522 BC cannot be blamed purely on Cambyses. True, staying three years in Egypt weakened his grip on Iran, allowing Bardiya/Smerdis to take the throne in March 522 BC before Cambyses died childless in Syria—whether by accidental dagger gangrene or darker means ("died his own death" at Bisitun). Yet under Bardiya’s popular three-year tax and military holiday, all Asia stayed loyal; the nine explosive rebellions across Babylon, Media, Elam, and Persis erupted only AFTER Darius and six Persian nobles killed the sitting monarch at Sikayauvati on 29 September 522 BC. Overall, therefore, Cambyses bequeathed an intact, expanded four-empire superpower whose bloodiest upheaval stemmed primarily from Darius’ palace coup rather than systemic collapse.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To judge whether Cambyses II left the Persian Empire &quot;on the verge of collapse&quot; by 522 BC, we must separate the dangerous dynastic vacuum caused by his sudden childless death from the actual administrative, military, and provincial strength of the realm itself. While 522 BC plunged Persia into its fiercest succession crisis, blaming Cambyses for near-collapse ignores both his monumental conquest of Egypt and Darius I’s decisive role in triggering civil war.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Territorially and militarily, Cambyses left the empire vastly stronger in 522 BC than he had inherited it from Cyrus in 530 BC. Over four patient years, he built Persia’s first Mediterranean war-fleet from Phoenicia, Cyprus, and Ionian ports, welcomed Greek defector Phanes of Halicarnassus, and forged Arabian camel-water treaties across the Sinai Desert. Smashing Psammetichus III at Pelusium and capturing Memphis in 525 BC added the rich Nile Valley plus tribute from Libya, Cyrene, and Barca. Although frontier pushes toward Kush and Siwa Oasis suffered supply setbacks—and Phoenicians refused to sail against Carthage—Persia held northern Nubia and Kharga Oasis, proving imperial armies were far from broken.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Internally inside Egypt, Cambyses also achieved far greater stability than Herodotus’ later hostile tales suggest. Contemporary monuments—Udjahorresnet’s green basalt statue naming him Pharaoh &quot;Mesuti-Re&quot; and ordering troops out of Sais’ Temple of Neith, alongside the 524 BC Saqqara Apis Epitaph Stele and granite sarcophagus—confirm pragmatic local integration. Only his Demotic decree slashing subsidies to most temples created real priestly resentment, not nationwide rebellion.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Crucially, the empire’s sudden fragmentation in autumn 522 BC cannot be blamed purely on Cambyses. True, staying three years in Egypt weakened his grip on Iran, allowing Bardiya/Smerdis to take the throne in March 522 BC before Cambyses died childless in Syria—whether by accidental dagger gangrene or darker means (&quot;died his own death&quot; at Bisitun). Yet under Bardiya’s popular three-year tax and military holiday, all Asia stayed loyal; the nine explosive rebellions across Babylon, Media, Elam, and Persis erupted only AFTER Darius and six Persian nobles killed the sitting monarch at Sikayauvati on 29 September 522 BC. Overall, therefore, Cambyses bequeathed an intact, expanded four-empire superpower whose bloodiest upheaval stemmed primarily from Darius’ palace coup rather than systemic collapse.</p>
+      </div>
       </div>
     </div>
 <hr style="border:none;border-top:3px solid #0f172a;margin:24px 0;">
 
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 3: The Reign of Darius the Great
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 3: The Reign of Darius the Great
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Apadana Tribute Procession Relief at Persepolis (c. 515–490 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How does the peaceful Persepolis Apadana relief present Persian imperial rule differently from the violent Bisitun cliff carving?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Apadana Tribute Procession Relief at Persepolis (c. 515–490 BC)) — Class Discussion:</strong> <em>How does the peaceful Persepolis Apadana relief present Persian imperial rule differently from the violent Bisitun cliff carving?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Pacification, Royal Palaces and Imperial Administration, 522–c. 500 BC</td>
+          <td>Fighting nineteen battles in one year → Darius crushed nine rebel kings across Elam, Media, Armenia, and Persis</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Aegean, India, Scythia and the Ionian Revolt, c. 518–493 BC</td>
+          <td>Around <strong>518 BC</strong>, Greek captain Skylax explored the Indus River → Darius annexed wealthy Hindush in India</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Mardonius’ Expedition, the Battle of Marathon and Its Aftermath, 493–486 BC</td>
+          <td><strong>Mardonius</strong> removed remaining Ionian tyrants and set up democracies → kept coastal Greek cities loyal behind him</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 16–17</span>
@@ -547,37 +1089,102 @@
         <strong>Enquiry Question:</strong> How did Darius crush nine revolts and organise a tax-paying superpower?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Crushing Rebellions</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius achieve pacification and the restoration of control over Babylon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fighting nineteen battles in one year → Darius crushed nine rebel kings across Elam, Media, Armenia, and Persis</li><li><strong>Nidintu-Bel</strong> seized Babylon in <strong>522 BC</strong> → Darius crossed the Tigris on inflated skins and executed him</li><li>When Arakha rebelled in <strong>521 BC</strong> → general Intaphernes retook Babylon, though Herodotus credited Zopyrus&#39; trick</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Susa &amp; Nile Canal</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the purpose of the construction of Susa and the Egyptian canal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Susa, Darius built a grand palace → lined walls with glazed-brick lions and royal spearmen</li><li>The Susa Charter lists Lebanese cedar, Sardis gold, Indian ivory, and Babylonian bricks → bound provinces together</li><li>Darius finished Egypt&#39;s Nile-to-Red Sea canal → sent twenty-four cargo ships sailing straight to Persia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Ceremonial Persepolis</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Persepolis present the relationship between Darius and conquered peoples?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Persepolis</strong> Fortification Tablets show men and women builders → earned measured barley, wine, and beer rations</li><li>Apadana stairs show twenty-three subject peoples bringing gifts → Persian ushers gently lead them by hand</li><li>Unlike Assyrian carvings of blinded captives → <strong>Persepolis</strong> pictured conquered nations calmly lifting Darius&#39; throne</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Ahuramazda &amp; Kingship</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Persian culture and religion under Darius reinforce royal rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Darius praised creator god Ahuramazda → saw himself defending Truth against rebellion, which he called the Lie</li><li>At Naqsh-e Rustam, carvings show thirty subject nations → lifting Darius on a throne platform before fire</li><li>Outside Iran, Darius stayed practical → honoured Egyptian gods and confirmed Cyrus&#39; order for Jerusalem&#39;s Temple</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Satrapies &amp; Royal Road</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius’ organisation and administration of the Persian Empire work?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Darius set twenty satrapies with fixed silver taxes → India paid gold dust while Persia stayed tax-free</li><li>Gold <strong>Daric</strong> coins showed the running Royal Archer → made trade and army pay smooth across provinces</li><li>111 horse relay stations lined the <strong>Royal Road</strong> → carried messages from Susa to Sardis in seven days</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name one of the two rebel leaders during Darius’ restoration of control over Babylon in 522–521 BC. [1]<br>(b) How many tax-paying provinces, known as satrapies, did Darius I establish under his organisation and administration of the Persian Empire? [1]<br>(c) State two major building projects constructed under Darius I, such as at Susa, Persepolis or the Egyptian canal. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name one of the two rebel leaders during Darius’ restoration of control over Babylon in 522–521 BC. [1]<br>(b) How many tax-paying provinces (satrapies) did Darius I establish under his organisation and administration of the Persian Empire? [1]<br>(c) State two major building projects constructed under Darius I, such as at Susa, Persepolis or the Egyptian canal. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Crisp factual recall: Nidintu-Bel (or Arakha), twenty satrapies, and any two from Susa, Persepolis, the Egyptian Red Sea canal, or the Royal Road.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Nidintu-Bel (Nebuchadnezzar III) — or Arakha (Nebuchadnezzar IV). [1]</p><p><strong>(b)</strong> Twenty satrapies. [1]</p><p><strong>(c)</strong> The ceremonial terrace palace at Persepolis [1] and the Egyptian canal linking the River Nile to the Red Sea (or the royal palace at Susa) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Nidintu-Bel (Nebuchadnezzar III) — or Arakha (Nebuchadnezzar IV). [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Twenty satrapies. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The ceremonial terrace palace at Persepolis [1] and the Egyptian canal linking the River Nile to the Red Sea (or the royal palace at Susa) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main features of Darius’ organisation and administration of the Persian Empire. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main features of Darius’ organisation and administration of the Persian Empire. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Write one brisk continuous paragraph packing in 20 satrapies + fixed silver/gold tribute, gold Darics, divided provincial checks (&quot;King’s Eyes and Ears&quot;), and the 1,677-mile Royal Road.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Darius reorganised the Persian Empire into twenty provinces called satrapies under royal governors (satraps), replacing Cyrus’ irregular gifts with fixed annual silver tribute—while wealthy India paid in gold dust and Persis remained exempt from land tax. To unify commerce and troop pay, he minted 98%-pure gold Darics stamped with the Royal Archer alongside standard silver coins. Finally, Darius stopped satraps from growing too independent by appointing separate royal secretaries and travelling inspectors known as "the King’s Eyes and Ears", linked by 111 horse-relay stations along the 1,677-mile Royal Road from Susa to Sardis so messages rode a ninety-day journey in seven days.</p>
+            <p class="wagoll-single-p">Darius reorganised the Persian Empire into twenty provinces called satrapies under royal governors (satraps), replacing Cyrus’ irregular gifts with fixed annual silver tribute—while wealthy India paid in gold dust and Persis remained exempt from land tax. To unify commerce and troop pay, he minted 98%-pure gold Darics stamped with the Royal Archer alongside standard silver coins. Finally, Darius stopped satraps from growing too independent by appointing separate royal secretaries and travelling inspectors known as &quot;the King’s Eyes and Ears&quot;, linked by 111 horse-relay stations along the 1,677-mile Royal Road from Susa to Sardis so messages rode a ninety-day journey in seven days.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 18–19</span>
@@ -587,23 +1194,86 @@
         <strong>Enquiry Question:</strong> Why did Darius’ empire reach the Danube, and why did Ionia revolt?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 518–517 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Darius achieve expansion into the Aegean Sea and the campaign in India?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>518 BC</strong>, Greek captain Skylax explored the Indus River → Darius annexed wealthy Hindush in India</li><li>Herodotus says conquered western India paid 360 talents of gold dust yearly → enriched Darius&#39; royal treasury</li><li>Around <strong>517 BC</strong>, general Otanes took <strong>Samos</strong> for vassal Syloson → Chios and Lesbos soon submitted too</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 513 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the mixed results of Darius’ war with the Scythians?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Samian engineer Mandrokles bridged the Bosporus → Ionian Greek tyrants held a boat-bridge over the Danube</li><li>Scythian riders burned grass and choked wells → starved Darius&#39; army without fighting a pitched battle</li><li>Histiaeus saved the Danube bridge for Darius&#39; retreat → general Megabazus then won Thrace and Macedon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">510–500 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Persian relations with Athens prior to the revolt break down?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing Sparta in <strong>507 BC</strong> → new democratic Athens asked satrap Artaphernes at Sardis for an alliance</li><li>Athenian envoys gave <strong>earth and water</strong> at Sardis → angry citizens back home disowned the submission</li><li>Exiled tyrant <strong>Hippias</strong> fled to Persia → Athens refused Artaphernes&#39; order to take Hippias back</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">499–498 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What sparked the Ionian Revolt and why did Sardis burn in 498 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After failing at Naxos in <strong>499 BC</strong>, <strong>Aristagoras</strong> feared punishment → stirred Ionians against tribute and tyrants</li><li>Sparta refused help, yet Athens sent twenty ships and Eretria five → gave Ionian rebels mainland support</li><li>In <strong>498 BC</strong>, Greek raiders burned lower Sardis and Cybele’s temple → enraged Darius swore revenge on Athens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">494–493 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Ionian Revolt collapse at Lade and what were its consequences?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Lade in <strong>494 BC</strong>, 353 Ionian ships faced 600 Persian ships → Samian and Lesbian crews deserted</li><li>Persia stormed <strong>Miletus</strong>, enslaved survivors, and burned Didyma → shocked Athenians into weeping inside their theatre</li><li>In <strong>493 BC</strong>, Artaphernes banned local Ionian wars and surveyed land fairly → calmed Ionia before attacking Greece</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 5.35–38 (The Outbreak of the Ionian Revolt, 499 BC)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate an explanation Passage A gives for the causes of the Ionian Revolt in 499 BC. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 5.35–38 (The Outbreak of the Ionian Revolt, 499 BC)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how convincing an explanation Passage A gives for the causes of the Ionian Revolt in 499 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote Passage A in green on Aristagoras’ personal panic AND test it against deeper political/economic causes across Ionia that Passage A itself hints at! Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A convincingly explains the immediate personal panic that sparked the Ionian Revolt in 499 BC.</span> Herodotus notes Aristagoras was <mark class="ocr-quote-green">"hard pressed to pay the expenses"</mark> and feared losing Miletus after his <mark class="ocr-quote-green">"quarrel with Megabates"</mark>—<span class="ocr-ao1-span">reflecting his botched four-month expedition of 200 ships against Naxos.</span></p><p><span class="ocr-ao2-span">Middle details show Aristagoras’ conspiracy also relied on court intrigue, though reducing a six-year war to one message is too narrow.</span> Receiving <mark class="ocr-quote-green">"the man with the tattooed head sent by Histiaeus"</mark> from Susa <span class="ocr-ao1-span">fits Histiaeus’ ambition since saving Darius’ Danube bridge in 513 BC, yet one secret message could not rouse whole cities without wider anger.</span></p><p><span class="ocr-ao2-span">Crucially, the end of Passage A itself proves deeper structural grievances mattered more.</span> Aristagoras knew he had to <mark class="ocr-quote-green">"drove out the tyrants across the rest of Ionia"</mark> and offer <mark class="ocr-quote-green">"equality before the law"</mark>—<span class="ocr-ao1-span">confirming Ionian hatred of Persian puppet tyrants, fixed silver tribute, and naval drafts, inspired by Athens’ post-510 BC democracy.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A convincingly explains the immediate personal panic that sparked the Ionian Revolt in 499 BC.</span> Herodotus notes Aristagoras was <mark class="ocr-quote-green">&quot;hard pressed to pay the expenses&quot;</mark> and feared losing Miletus after his <mark class="ocr-quote-green">&quot;quarrel with Megabates&quot;</mark>— reflecting his botched four-month expedition of 200 ships against Naxos.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Middle details show Aristagoras’ conspiracy also relied on court intrigue, though reducing a six-year war to one message is too narrow.</span> Receiving <mark class="ocr-quote-green">&quot;the man with the tattooed head sent by Histiaeus&quot;</mark> from Susa fits Histiaeus’ ambition since saving Darius’ Danube bridge in 513 BC, yet one secret message could not rouse whole cities without wider anger.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Crucially, the end of Passage A itself proves deeper structural grievances mattered more.</span> Aristagoras knew he had to <mark class="ocr-quote-green">&quot;drove out the tyrants across the rest of Ionia&quot;</mark> and offer <mark class="ocr-quote-green">&quot;equality before the law&quot;</mark>— confirming Ionian hatred of Persian puppet tyrants, fixed silver tribute, and naval drafts, inspired by Athens’ post-510 BC democracy.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 3 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -650,13 +1320,13 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">494–492 BC<br><span style="color:#0369a1;">Lade, Miletus &amp; Mardonius</span> (KT 3.3)</td>
-        <td>Samian and Lesbian desertions handed Persia victory at the Battle of Lade (494 BC), followed by the brutal sack of Miletus and burning of Didyma.</td>
-        <td>Although a north gale off Mount Athos wrecked ~300 of Mardonius’ ships, Persia’s Ionian and northern bases stood calmer than ever.</td>
+        <td>Samian and Lesbian desertions handed Persia the Battle of Lade (494 BC), followed by Miletus’ brutal sack and Didyma’s burning.</td>
+        <td>Though a Mount Athos gale wrecked ~300 of Mardonius’ ships, Ionia and northern bases stood calmer than ever.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 20–21</span>
@@ -666,23 +1336,91 @@
         <strong>Enquiry Question:</strong> Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">493–492 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Mardonius’ expedition of 493–492 BC achieve despite Mount Athos?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Mardonius</strong> removed remaining Ionian tyrants and set up democracies → kept coastal Greek cities loyal behind him</li><li>Crossing the Hellespont in <strong>492 BC</strong>, <strong>Mardonius</strong> took gold-rich Thasos → forced Thrace and Macedon to submit</li><li>A fierce storm off <strong>Mount Athos</strong> smashed <strong>300 ships</strong> and drowned <strong>20,000</strong> men → forced Mardonius home</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">491–490 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Datis and Artaphernes advance across the Aegean in 490 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>491 BC</strong>, Aegina gave earth and water → Athens and Sparta executed Darius&#39; heralds</li><li>Skipping <strong>Mount Athos</strong> with <strong>600 ships</strong> in <strong>490 BC</strong> → Datis burned Naxos yet honoured sacred Delos</li><li>Traitors opened <strong>Eretria</strong>&#39;s gates after six days → <strong>Datis</strong> burned temples and deported chained citizens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 490 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Datis land at Marathon and why could Sparta not fight in time?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ex-tyrant Hippias guided <strong>Datis</strong> onto <strong>Marathon</strong>&#39;s flat bay → gave Persian cavalry open ground near Athens</li><li>Runner Pheidippides reached Sparta in two days → Spartans delayed marching until their Carneia festival ended</li><li>Ten thousand Athenians and one thousand Plataeans faced Persia → ten generals split five-to-five over attacking</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 490 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Miltiades’ tactics win the Battle of Marathon and save Athens?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Miltiades</strong> persuaded Callimachus to attack → packed both Greek wings deep while leaving his centre thin</li><li>Running eight stades under arrows, bronze hoplites smashed Persian flanks → wheeled inward to trap Persia&#39;s best troops</li><li>Greeks killed <strong>6,400</strong> Persians for 192 Athenians → force-marched twenty-six miles home to save Athens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">490–486 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the aftermath of the 490 BC expedition for Greece and Darius?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Marathon</strong> boosted Athenian democratic pride and ended Hippias&#39; hopes → visiting Spartans admired the dead Persians</li><li>Having burned <strong>Eretria</strong>, Darius saw <strong>Marathon</strong> as a setback → prepared a massive royal invasion for three years</li><li>When Egypt revolted in <strong>486 BC</strong> and Darius died → both wars passed to his son Xerxes</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 6.111–113 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain the significance of the 490 BC expedition and its aftermath for both Greece and the Persian Empire up to 486 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 6.111–113 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain the significance of the 490 BC expedition and its aftermath for both Greece and the Persian Empire up to 486 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Contrast Greek significance (saving Athenian democracy from Hippias, ending Persian invincibility) against Persian reality (Naxos &amp; Eretria punished, minor manpower loss, Darius’ 3-year imperial mobilisation interrupted by Egypt’s 486 BC revolt). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">For Athens and mainland Greece, the tactical triumph in Passage A was a decisive political and psychological turning point.</span> Charging <mark class="ocr-quote-green">"at a run"</mark> across eight furlongs without <mark class="ocr-quote-green">"cavalry or archers"</mark> and defeating royal <mark class="ocr-quote-green">"Persians themselves and the Sacae"</mark> before 2,000 delayed Spartans arrived proved Greek citizen hoplites could beat the superpower. <span class="ocr-ao1-span">Force-marching twenty-six miles home to block Datis off Athens cemented the young democracy, buried Hippias’ comeback forever, and honoured 192 fallen Athenians alongside War Archon Callimachus and Plataea’s 1,000 hoplites.</span></p><p><span class="ocr-ao2-span">Viewed from Susa, however, the 490 BC expedition was far less damaging—achieving half its punitive goals.</span> <span class="ocr-ao1-span">Crossing the central Aegean with 600 ships to skip Mount Athos, Datis and young Artaphernes had already burned Naxos for 499 BC, honoured Apollo’s Delos with 300 talents of frankincense, and sacked Eretria after a six-day siege—enslaving its citizens in direct payback for Sardis while losing 6,400 men at Marathon.</span></p><p><span class="ocr-ao2-span">Most consequentially, Marathon ensured massive imperial escalation rather than peace up to 486 BC.</span> Stung that citizen soldiers fought <mark class="ocr-quote-green">"until the Athenians won"</mark>, <span class="ocr-ao1-span">Darius spent three years requisitioning ships, horses, and grain across all twenty satrapies (Herodotus 7.1–4)—war demands so heavy they helped spark Egypt’s 486 BC revolt just before Darius died in autumn 486 BC.</span></p><p><span class="ocr-ao2-span">Overall, therefore, Marathon meant transformative survival for democratic Athens, while for Persia it represented a limited border setback that directly triggered Xerxes’ far larger 480 BC invasion.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>For Athens and mainland Greece, the tactical triumph in Passage A was a decisive political and psychological turning point.</span> Charging <mark class="ocr-quote-green">&quot;at a run&quot;</mark> across eight furlongs without <mark class="ocr-quote-green">&quot;cavalry or archers&quot;</mark> and defeating royal <mark class="ocr-quote-green">&quot;Persians themselves and the Sacae&quot;</mark> before 2,000 delayed Spartans arrived proved Greek citizen hoplites could beat the superpower. Force-marching twenty-six miles home to block Datis off Athens cemented the young democracy, buried Hippias’ comeback forever, and honoured 192 fallen Athenians alongside War Archon Callimachus and Plataea’s 1,000 hoplites.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Viewed from Susa, however, the 490 BC expedition was far less damaging—achieving half its punitive goals.</span> Crossing the central Aegean with 600 ships to skip Mount Athos, Datis and young Artaphernes had already burned Naxos for 499 BC, honoured Apollo’s Delos with 300 talents of frankincense, and sacked Eretria after a six-day siege—enslaving its citizens in direct payback for Sardis while losing 6,400 men at Marathon.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Most consequentially, Marathon ensured massive imperial escalation rather than peace up to 486 BC.</span> Stung that citizen soldiers fought <mark class="ocr-quote-green">&quot;until the Athenians won&quot;</mark>, Darius spent three years requisitioning ships, horses, and grain across all twenty satrapies (Herodotus 7.1–4)—war demands so heavy they helped spark Egypt’s 486 BC revolt just before Darius died in autumn 486 BC.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, therefore, Marathon meant transformative survival for democratic Athens, while for Persia it represented a limited border setback that directly triggered Xerxes’ far larger 480 BC invasion.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -755,7 +1493,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -765,33 +1503,79 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Full Key Topic 3 synthesis! Weigh 522 BC civil-war chaos transformed into 20 satrapies, Darics, Royal Road, Persepolis, Samos, India, and Thrace/Macedon against the 490 BC setback at Marathon and the 486 BC revolt in Egypt. Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To judge how far Darius I left the Persian Empire stronger in 486 BC than when he seized power in 522 BC, we must compare internal cohesion, financial institutions, and frontier security across his thirty-six-year reign. Measuring 522 BC’s existential civil war against the structured, wealthy realm Xerxes inherited leaves little doubt that Darius made Persia vastly stronger, even though Marathon and Egypt’s 486 BC revolt exposed real outer limits.</p><p>Internally, Darius transformed near-disintegration into lasting institutional stability. In September 522 BC, his coup against Bardiya/Gaumata at Sikayauvati sparked nine simultaneous rebellions across Elam, Media, Armenia, Parthia, Cyrus’ homeland of Persis (Vahyazdata), and Babylon twice (Nidintu-Bel and Arakha). Only nineteen battles in twelve months saved his crown. By 486 BC, by contrast, Darius had bound twenty satrapies into predictable silver and gold-dust tribute, minted 98%-pure gold Darics, maintained 111 relay stations along the 1,677-mile Royal Road, policed governors via "the King’s Eyes and Ears", and celebrated imperial unity in stone at Susa, Persepolis, and Naqsh-e Rustam under Ahuramazda—even securing Xerxes’ peaceful succession via Atossa.</p><p>Territorially and financially, Darius pushed Achaemenid reach to its widest boundaries while also discovering limits on distant frontiers. Hiring Skylax annexed the Indus Valley (<em>Hindush</em>) for 360 talents of gold dust annually, while Otanes captured Samos, Megabazus subdued Thrace and Macedon, and Mardonius later added Thasos. Admittedly, Scythian scorched-earth tactics forced Darius back across the Danube (c. 513 BC), and Mardonius lost 300 ships off Mount Athos (492 BC), yet neither setback broke Persia’s European hold.</p><p>Finally, even Darius’ sharpest crises in Ionia, Greece, and Egypt showed resilience alongside strain. After the Ionian Revolt saw Athens and Eretria burn lower Sardis (498 BC), Persia crushed 353 ships at Lade (494 BC) and won lasting Ionian loyalty through Artaphernes’ fair 493 BC land assessments and Mardonius’ democracies (492 BC). Though Datis’ 600-ship force suffered defeat to Miltiades’ hoplites at Marathon (490 BC) after burning Eretria, and three years of heavy levies helped spark Egypt’s 486 BC revolt, neither threatened the Iranian core like 522 BC had. Overall, therefore, Darius converted a fragile conquest state into an institutionalised superpower far stronger at his death than at his accession.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To judge how far Darius I left the Persian Empire stronger in 486 BC than when he seized power in 522 BC, we must compare internal cohesion, financial institutions, and frontier security across his thirty-six-year reign. Measuring 522 BC’s existential civil war against the structured, wealthy realm Xerxes inherited leaves little doubt that Darius made Persia vastly stronger, even though Marathon and Egypt’s 486 BC revolt exposed real outer limits.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Internally, Darius transformed near-disintegration into lasting institutional stability. In September 522 BC, his coup against Bardiya/Gaumata at Sikayauvati sparked nine simultaneous rebellions across Elam, Media, Armenia, Parthia, Cyrus’ homeland of Persis (Vahyazdata), and Babylon twice (Nidintu-Bel and Arakha). Only nineteen battles in twelve months saved his crown. By 486 BC, by contrast, Darius had bound twenty satrapies into predictable silver and gold-dust tribute, minted 98%-pure gold Darics, maintained 111 relay stations along the 1,677-mile Royal Road, policed governors via &quot;the King’s Eyes and Ears&quot;, and celebrated imperial unity in stone at Susa, Persepolis, and Naqsh-e Rustam under Ahuramazda—even securing Xerxes’ peaceful succession via Atossa.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Territorially and financially, Darius pushed Achaemenid reach to its widest boundaries while also discovering limits on distant frontiers. Hiring Skylax annexed the Indus Valley (<em>Hindush</em>) for 360 talents of gold dust annually, while Otanes captured Samos, Megabazus subdued Thrace and Macedon, and Mardonius later added Thasos. Admittedly, Scythian scorched-earth tactics forced Darius back across the Danube (c. 513 BC), and Mardonius lost 300 ships off Mount Athos (492 BC), yet neither setback broke Persia’s European hold.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, even Darius’ sharpest crises in Ionia, Greece, and Egypt showed resilience alongside strain. After the Ionian Revolt saw Athens and Eretria burn lower Sardis (498 BC), Persia crushed 353 ships at Lade (494 BC) and won lasting Ionian loyalty through Artaphernes’ fair 493 BC land assessments and Mardonius’ democracies (492 BC). Though Datis’ 600-ship force suffered defeat to Miltiades’ hoplites at Marathon (490 BC) after burning Eretria, and three years of heavy levies helped spark Egypt’s 486 BC revolt, neither threatened the Iranian core like 522 BC had. Overall, therefore, Darius converted a fragile conquest state into an institutionalised superpower far stronger at his death than at his accession.</p>
+      </div>
       </div>
     </div>
 <hr style="border:none;border-top:3px solid #0f172a;margin:24px 0;">
 
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 4: Xerxes I and the Invasion of Greece
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 4: Xerxes I and the Invasion of Greece
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Greek Hoplite Fighting a Persian Warrior (Attic Red-Figure Kylix) (c. 480–470 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT4 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How reliable is an Athenian symposium cup painted right after 480 BC as evidence for why Persian infantry struggled in narrow Greek passes?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Greek Hoplite Fighting a Persian Warrior (Attic Red-Figure Kylix) (c. 480–470 BC)) — Class Discussion:</strong> <em>How reliable is an Athenian symposium cup painted right after 480 BC as evidence for why Persian infantry struggled in narrow Greek passes?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Accession of Xerxes, Crushing Revolts and the Persian Army, 486–481 BC</td>
+          <td><strong>Artobazanes</strong> was born before Darius became king → Xerxes was born while Darius ruled to Cyrus&#39; daughter Atossa</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The 480 BC Invasion — Preparation, Journey, Thermopylae and Sack of Athens</td>
+          <td>To skip stormy Mount Athos cliffs → Xerxes dug a 1.2-mile canal wide enough for two triremes</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Salamis, Completing Persepolis and the Battle of Eurymedon, 480–465 BC</td>
+          <td><strong>Themistocles</strong> warned Eurybiades open seas suited Persia → threatened to sail 200 Athenian ships to Italy</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Textbook pp. 22–23</span>
@@ -801,37 +1585,102 @@
         <strong>Enquiry Question:</strong> How did Xerxes secure his throne and assemble Persia’s vast invasion army?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Royal Succession</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Xerxes secure the throne ahead of Artobazanes in 486 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Artobazanes</strong> was born before Darius became king → Xerxes was born while Darius ruled to Cyrus&#39; daughter Atossa</li><li>Exiled Spartan king <strong>Demaratus</strong> advised Xerxes to cite Spartan custom → reigning-king birth outranked an older brother</li><li>Xerxes&#39; Harem Inscription claims Darius chose him peacefully → kept power inside Cyrus&#39; family in <strong>486 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Crushing Revolts</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Xerxes handle the suppression of revolts in Babylonia and Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>485 BC</strong>, Xerxes crushed Egypt&#39;s revolt → installed his harsher brother Achaemenes as satrap</li><li>General <strong>Megabyzus</strong> crushed two Babylonian revolts in <strong>484 BC</strong> → split the giant province and punished rebels</li><li>Clay tablets show Esagila stayed open after <strong>484 BC</strong> → disproves Herodotus&#39; claim Xerxes destroyed Babylon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Decimal Army &amp; Immortals</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the Persian military organised around the 10,000 Immortals?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Iran&#39;s standing army marched in decimal units of 10, 100, <strong>1,000</strong>, and <strong>10,000</strong> → made command tidy</li><li>Every dead or sick Immortal was replaced at once → kept the elite unit at ten thousand</li><li>Gold and silver pomegranate spears marked the royal guard → backed by troops and ships from twenty satrapies</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Weapons &amp; Tactics</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the strengths and limits of Persian fighting techniques?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Front troops planted tall wicker <strong>spara</strong> shields → massed archers fired clouds of reed arrows behind them</li><li>Persian, Median, and Bactrian cavalry swept open flanks → infantry closed in with short spears and axes</li><li>Wearing felt caps and linen rather than bronze → Persian troops struggled in narrow valleys against hoplites</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Susa War Council</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Xerxes side with Mardonius over Artabanus to invade Greece?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cousin Mardonius urged invading Greece to avenge Sardis and Marathon → hoped to rule Europe himself</li><li>Wise uncle Artabanus warned against pride → feared narrow seas and hungry ground could trap huge armies</li><li>Beyond Herodotus&#39; night dreams, a new king had to honour Darius&#39; vow → prove himself in conquest</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Who was Xerxes I’s mother, linking him directly to Cyrus the Great? [1]<br>(b) Name the elder half-brother of Xerxes who also claimed the succession before Darius’ death. [1]<br>(c) State two rebellions that Xerxes suppressed between 486 and 484 BC before invading Greece. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Who was Xerxes I’s mother, linking him directly to Cyrus the Great? [1]<br>(b) Name the elder half-brother of Xerxes who also claimed the succession before Darius’ death. [1]<br>(c) State two rebellions that Xerxes suppressed between 486 and 484 BC before invading Greece. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Exact SPaG-ready names: Atossa, Artobazanes, and Egypt + Babylonia.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Queen Atossa (daughter of Cyrus the Great). [1]</p><p><strong>(b)</strong> Artobazanes. [1]</p><p><strong>(c)</strong> The revolt in Egypt (486–485 BC) [1] and the two revolts in Babylonia (484 BC) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Queen Atossa (daughter of Cyrus the Great). [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Artobazanes. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The revolt in Egypt (486–485 BC) [1] and the two revolts in Babylonia (484 BC) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main features of Persian military organisation and fighting techniques under Darius and Xerxes. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main features of Persian military organisation and fighting techniques under Darius and Xerxes. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Pack in decimal units (10–10,000), the 10,000 Immortals, wicker spara shields + composite bows + shorter spears/light armour, elite cavalry, and Phoenician/Egyptian/Ionian fleets.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>The Persian army was organised on a decimal system of 10, 100, 1,000, and 10,000 men centred on a permanent Iranian standing core, led by the elite 10,000 Immortals (<em>Amrtaka</em>) whose numbers were instantly replenished whenever a soldier died or fell ill. Around this core, royal levies mobilised multi-ethnic troops from twenty satrapies alongside powerful Phoenician, Egyptian, and Ionian trireme fleets. In battle, Persian fighting techniques relied on mobility and firepower on open plains: front ranks planted woven wicker <em>spara</em> shields while massed archers loosed heavy arrow volleys before Median, Persian, and Bactrian cavalry outflanked the enemy—though lighter quilted linen and shorter spears left infantry vulnerable in narrow close combat against bronze Greek hoplites.</p>
+            <p class="wagoll-single-p">The Persian army was organised on a decimal system of 10, 100, 1,000, and 10,000 men centred on a permanent Iranian standing core, led by the elite 10,000 Immortals (<em>Amrtaka</em>) whose numbers were instantly replenished whenever a soldier died or fell ill. Around this core, royal levies mobilised multi-ethnic troops from twenty satrapies alongside powerful Phoenician, Egyptian, and Ionian trireme fleets. In battle, Persian fighting techniques relied on mobility and firepower on open plains: front ranks planted woven wicker <em>spara</em> shields while massed archers loosed heavy arrow volleys before Median, Persian, and Bactrian cavalry outflanked the enemy—though lighter quilted linen and shorter spears left infantry vulnerable in narrow close combat against bronze Greek hoplites.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Textbook pp. 24–25</span>
@@ -841,23 +1690,86 @@
         <strong>Enquiry Question:</strong> How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">483–480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Persian preparation overcome earlier sea and supply hazards?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>To skip stormy Mount Athos cliffs → Xerxes dug a 1.2-mile canal wide enough for two triremes</li><li>Workers bridged the River Strymon → stockpiled grain and salted meat across Thrace and Macedon</li><li>After a storm snapped his first cables → Xerxes whipped the sea and bridged <strong>Hellespont</strong> with <strong>674 ships</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring–Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the journey to Greece lead to the stand at Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Leaving Sardis in spring <strong>480 BC</strong>, Xerxes&#39; army crossed the <strong>Hellespont</strong> for seven days → realistic size 80,<strong>000–150</strong>,000</li><li>Feeding Xerxes&#39; travelling court nearly bankrupted Thracian towns → proved supply was Persia&#39;s hardest problem</li><li>Thirty-one Greek states united at Corinth → chose twin bottlenecks at <strong>Thermopylae</strong> pass and <strong>Artemisium</strong> sea</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Leonidas defeat Xerxes’ assaults on the first two days at Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Demaratus warned Xerxes that Spartans combed their long hair → meant they were ready to fight to death</li><li>Inside the narrow pass, Medes and Cissians&#39; wicker shields broke → beaten by locked bronze shields and long spears</li><li>Spartans faked retreats then spun round on Hydarnes&#39; Immortals → terrified Xerxes leaped three times from his throne</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Ephialtes enable Xerxes to win the Battle of Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Malian guide <strong>Ephialtes</strong> led Hydarnes&#39; Immortals along the Anopaea path → brushed past Phocian guards behind Greeks</li><li><strong>Leonidas</strong> sent most allies south to survive → stayed with 300 Spartans, 700 Thespians, and 400 Thebans</li><li>After <strong>Leonidas</strong> fell and spears broke on the hillock → Persian arrows overwhelmed them and opened Greece</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Athens survive evacuation during Xerxes’ sack of Athens?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Themistocles argued Delphi&#39;s wooden wall meant 200 triremes → persuaded Athenians to abandon their city</li><li>Women and children sailed to Troezen and Salamis → able-bodied Athenian men manned the waiting warships</li><li>Persians scaled the Acropolis cliff near Aglaurus&#39; shrine → killed holdouts and burned temples to avenge Sardis</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 7.211–213 (Fighting in the Pass of Thermopylae, August 480 BC)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 7.211–213 (Fighting in the Pass of Thermopylae, August 480 BC)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote Passage A in green on Days 1–2 (narrow space, shorter spears, Spartan feigned retreats) + Ephialtes, AND add vital missing details (heavy Greek bronze armour, parallel sea guard at Artemisium, Phocians on Anopaea, and Leonidas dismissing allies to hold Day 3 with 700 Thespians!). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A first explains well why Persia’s numbers failed during Days 1–2.</span> Hydarnes’ elite <mark class="ocr-quote-green">"Immortals"</mark> failed inside <mark class="ocr-quote-green">"a narrow space using shorter spears than the Greeks"</mark>—<span class="ocr-ao1-span">though own knowledge adds that locked bronze shields and armour outmatched Persian wicker <em>spara</em> shields inside the fifty-foot pass, while 271 Greek ships at Artemisium blocked Persian coastal landings.</span></p><p><span class="ocr-ao2-span">Middle details convincingly highlight superior Spartan battlefield discipline.</span> Showing Spartans <mark class="ocr-quote-green">"pretended to flee"</mark> then <mark class="ocr-quote-green">"spun round"</mark> to strike pursuers <span class="ocr-ao1-span">fits King Leonidas’ trained 300 Spartans (who combed their hair outside the rebuilt Phocian wall), forcing Xerxes to leap thrice from his throne.</span></p><p><span class="ocr-ao2-span">Finally, Passage A pinpoints the turning point while omitting Day 3’s climax.</span> Though <mark class="ocr-quote-green">"Ephialtes"</mark> betrayed <mark class="ocr-quote-green">"the path leading over the mountain"</mark>, <span class="ocr-ao1-span">it stops before Hydarnes brushed past 1,000 Phocian guards on the Anopaea track, Leonidas sent most Peloponnesian allies south, and 300 Spartans, 700 Thespians, and 400 Thebans fell under Persian arrows.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A first explains well why Persia’s numbers failed during Days 1–2.</span> Hydarnes’ elite <mark class="ocr-quote-green">&quot;Immortals&quot;</mark> failed inside <mark class="ocr-quote-green">&quot;a narrow space using shorter spears than the Greeks&quot;</mark>— though own knowledge adds that locked bronze shields and armour outmatched Persian wicker <em>spara</em> shields inside the fifty-foot pass, while 271 Greek ships at Artemisium blocked Persian coastal landings.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Middle details convincingly highlight superior Spartan battlefield discipline.</span> Showing Spartans <mark class="ocr-quote-green">&quot;pretended to flee&quot;</mark> then <mark class="ocr-quote-green">&quot;spun round&quot;</mark> to strike pursuers fits King Leonidas’ trained 300 Spartans (who combed their hair outside the rebuilt Phocian wall), forcing Xerxes to leap thrice from his throne.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Passage A pinpoints the turning point while omitting Day 3’s climax.</span> Though <mark class="ocr-quote-green">&quot;Ephialtes&quot;</mark> betrayed <mark class="ocr-quote-green">&quot;the path leading over the mountain&quot;</mark>, it stops before Hydarnes brushed past 1,000 Phocian guards on the Anopaea track, Leonidas sent most Peloponnesian allies south, and 300 Spartans, 700 Thespians, and 400 Thebans fell under Persian arrows.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 4 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -869,8 +1781,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 1</td>
         <td style="font-weight: 700;">486–484 BC<br><span style="color:#0369a1;">Xerxes’ Accession &amp; Revolts</span> (KT 4.1)</td>
-        <td>Born to reigning Darius and Cyrus’ daughter Atossa (backed by Demaratus and XPf), Xerxes I succeeded peacefully ahead of Artobazanes in 486 BC.</td>
-        <td>Swiftly restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes was a decisive ruler before marching west.</td>
+        <td>Born to reigning Darius and Cyrus’ daughter Atossa (Demaratus; XPf), Xerxes I succeeded peacefully ahead of Artobazanes in 486 BC.</td>
+        <td>Restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes decisive before marching west.</td>
       </tr>
 
       <tr>
@@ -897,8 +1809,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">Sept 480 BC<br><span style="color:#0369a1;">The Battle of Salamis</span> (KT 4.3)</td>
-        <td>Ignoring Queen Artemisia, Xerxes believed Sicinnus’ night message that Greeks were fleeing and kept tired crews rowing all night to seal the channels.</td>
-        <td>Losing naval mastery forced Xerxes back to Sardis leaving Mardonius, whom Pausanias killed at Plataea alongside Mycale in 479 BC.</td>
+        <td>Ignoring Queen Artemisia, Xerxes trusted Sicinnus’ ruse that Greeks were fleeing, rowing tired crews all night to block the straits.</td>
+        <td>Losing naval mastery drove Xerxes to Sardis, leaving Mardonius to fall under Pausanias at Plataea beside Mycale (479 BC).</td>
       </tr>
 
       <tr>
@@ -910,7 +1822,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 4.3 &bull; Textbook pp. 26–27</span>
@@ -920,23 +1832,91 @@
         <strong>Enquiry Question:</strong> Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Themistocles lure Xerxes into the narrow Straits of Salamis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Themistocles</strong> warned Eurybiades open seas suited Persia → threatened to sail 200 Athenian ships to Italy</li><li>Queen <strong>Artemisia</strong> urged Xerxes to avoid sea battle → march on Corinth to scatter Greek allies</li><li>Slave Sicinnus secretly told Xerxes Greeks were fleeing → exhausted Persian rowers patrolled all night</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the larger Persian fleet lose the Battle of Salamis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Xerxes watched from Mount Aegaleos → 380 Greek triremes drove bronze rams straight into Persia&#39;s crowded front</li><li>Persia&#39;s larger fleet jammed hull-against-hull → eager rear captains crushed retreating Phoenician and Cypriot oars</li><li>Xerxes&#39; brother Ariabignes died fighting and Aristides cleared Psyttaleia → Greeks trapped wrecks like tunny-fish</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">480–479 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Plataea and Mycale in 479 BC end the invasion of Greece?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing for Hellespont bridges and Asia Minor → Xerxes took <strong>Artemisia</strong>&#39;s advice and returned to Sardis</li><li>In <strong>479 BC</strong>, Spartan regent Pausanias led united hoplites at Plataea → killed Mardonius on horseback</li><li>The same day at Cape Mycale, Greeks stormed Persia&#39;s beached camp → sparked a second Ionian revolt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">479–465 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Xerxes’ completion of Darius’ building projects demonstrate?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>While Greeks claimed Xerxes hid in palace intrigue → he ruled nineteen of twenty provinces in steady peace</li><li>Xerxes finished Darius&#39; Apadana and built the <strong>Gate of All Nations</strong> → guarded by colossal winged bulls</li><li>Raising Hadish Palace and starting the Hall of a Hundred Columns → proved Persia stayed vastly rich</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 469–465 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What followed the Battle of Eurymedon up to Xerxes’ death in 465 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around 469 or <strong>466 BC</strong>, Athenian commander <strong>Cimon</strong> captured <strong>200 ships</strong> → routed Persia&#39;s land camp same day</li><li>Plutarch claimed Eurymedon forced a peace barring Persian ships → historians still debate if a formal treaty existed</li><li>In August <strong>465 BC</strong>, guard chief Artabanus assassinated Xerxes → Persia&#39;s massive empire still survived intact</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Cimon 13 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain how far defeats against the Greeks between 480 and 465 BC weakened Xerxes I’s rule over the Persian Empire. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Cimon 13 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain how far defeats against the Greeks between 480 and 465 BC weakened Xerxes I’s rule over the Persian Empire. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Balance real western naval/Aegean rollback (Salamis, Plataea, Mycale, Delian League, Eurymedon in Passage A) against unbroken core strength (Athens burned for Sardis, Egypt/Babylon quiet after 484 BC, Persepolis Gate of All Nations &amp; 100 Columns). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Along Persia’s western Aegean borderlands, Passage A confirms Greek victories permanently ended westward expansion between 480 and 465 BC.</span> After Greek bronze rams smashed Xerxes’ crowded fleet at <mark class="ocr-quote-green">"Salamis at sea"</mark> (480 BC) and Pausanias’ hoplites killed Mardonius at <mark class="ocr-quote-green">"Plataea on land"</mark> alongside Mycale (479 BC), Persia lost Thrace, Macedon, and coastal Ionian tribute to Athens’ Delian League. <span class="ocr-ao1-span">When Xerxes later massed 200 Phoenician ships, Cimon’s <mark class="ocr-quote-green">"two victories in a single day"</mark> at Eurymedon kept royal fleets <mark class="ocr-quote-green">"aloof from Greece"</mark> east of the <mark class="ocr-quote-green">"Chelidonian islands"</mark>.</span></p><p><span class="ocr-ao2-span">From Susa and Persepolis, however, these distant setbacks barely shook Xerxes’ royal prestige.</span> <span class="ocr-ao1-span">In 480 BC, Xerxes had killed Spartan King Leonidas at Thermopylae and burned the Athenian Acropolis in direct payback for Sardis before marching home calmly to Sardis on Queen Artemisia’s advice—allowing him to claim Darius’ vow fulfilled.</span></p><p><span class="ocr-ao2-span">Above all, internal peace and monumental building prove Persia’s core remained wealthy and secure up to 465 BC.</span> <span class="ocr-ao1-span">Having crushed Egypt (485 BC) and Babylon (484 BC) early on, Xerxes ruled nineteen provinces without major revolts, completing Darius’ Apadana and raising the Gate of All Nations (XPa), Hadish palace, and Hall of a Hundred Columns.</span></p><p><span class="ocr-ao2-span">Overall, Greek defeats rolled back Persia’s far-western Aegean frontier, yet left Xerxes’ vast empire from Egypt to India intact until guard chief Artabanus assassinated him in August 465 BC.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Along Persia’s western Aegean borderlands, Passage A confirms Greek victories permanently ended westward expansion between 480 and 465 BC.</span> After Greek bronze rams smashed Xerxes’ crowded fleet at <mark class="ocr-quote-green">&quot;Salamis at sea&quot;</mark> (480 BC) and Pausanias’ hoplites killed Mardonius at <mark class="ocr-quote-green">&quot;Plataea on land&quot;</mark> alongside Mycale (479 BC), Persia lost Thrace, Macedon, and coastal Ionian tribute to Athens’ Delian League. When Xerxes later massed 200 Phoenician ships, Cimon’s <mark class="ocr-quote-green">&quot;two victories in a single day&quot;</mark> at Eurymedon kept royal fleets <mark class="ocr-quote-green">&quot;aloof from Greece&quot;</mark> east of the <mark class="ocr-quote-green">&quot;Chelidonian islands&quot;</mark>.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>From Susa and Persepolis, however, these distant setbacks barely shook Xerxes’ royal prestige.</span> In 480 BC, Xerxes had killed Spartan King Leonidas at Thermopylae and burned the Athenian Acropolis in direct payback for Sardis before marching home calmly to Sardis on Queen Artemisia’s advice—allowing him to claim Darius’ vow fulfilled.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Above all, internal peace and monumental building prove Persia’s core remained wealthy and secure up to 465 BC.</span> Having crushed Egypt (485 BC) and Babylon (484 BC) early on, Xerxes ruled nineteen provinces without major revolts, completing Darius’ Apadana and raising the Gate of All Nations (XPa), Hadish palace, and Hall of a Hundred Columns.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, Greek defeats rolled back Persia’s far-western Aegean frontier, yet left Xerxes’ vast empire from Egypt to India intact until guard chief Artabanus assassinated him in August 465 BC.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -994,7 +1974,7 @@
         <tbody>
       <tr>
         <td style="font-weight: 700; width: 36%;">486–484 BC: Born in the Purple and Crushing Egypt and Babylonia</td>
-        <td>Putting core provinces first, Xerxes crushed Egypt by 485 BC (under brother Achaemenes), sent Megabyzus to crush Babylonia (484 BC), and issued the Daiva Inscription. → Swiftly restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes was a decisive ruler before marching west.</td>
+        <td>Securing core lands first, Xerxes crushed Egypt (485 BC, under Achaemenes) and sent Megabyzus against Babylonia (484 BC), issuing the Daiva Inscription. → Restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes decisive before marching west.</td>
       </tr>
 
       <tr>
@@ -1004,12 +1984,12 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">Sept 480 BC: Sicinnus’ Ruse and Greek Trireme Victory in the Narrow Straits</td>
-        <td>Jammed inside narrow water under Xerxes’ gaze on Mount Aegaleos, crowded Persian ships sheared oars and were shattered by ~378 heavier Greek bronze rams (Aeschylus, 472 BC). → Losing naval mastery forced Xerxes back to Sardis leaving Mardonius, whom Pausanias killed at Plataea alongside Mycale in 479 BC.</td>
+        <td>Jammed under Xerxes’ gaze on Mount Aegaleos, crowded Persian ships were shattered by ~378 heavier Greek bronze rams (Aeschylus, 472 BC). → Losing naval mastery drove Xerxes to Sardis, leaving Mardonius to fall under Pausanias at Plataea beside Mycale (479 BC).</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -1019,11 +1999,55 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Ultimate whole-course J198/01 Section A capstone essay! Cover ALL FOUR kings (Cyrus, Cambyses, Darius, Xerxes) across expansion, treatment of subject cultures, and royal architecture/religion to smash Level 5! Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To judge whether Cyrus the Great and Darius I were great empire-builders while Cambyses II and Xerxes I were failures between 559 and 465 BC, we must measure all four kings against the same criteria: territorial expansion and security, provincial governance, and royal building. Comparing all four thematically shows that while Cyrus and Darius were Persia’s most transformative architects, calling Cambyses and Xerxes "failures" echoes hostile Greek stories rather than imperial reality.</p><p>In military expansion and frontier defence, all four reigns blended triumph with setbacks. Cyrus (559–530 BC) rose from Anshan to conquer Media (550 BC), Lydia (c. 546 BC), and Babylon (539 BC), yet died fighting Queen Tomyris’ Massagetae. Similarly, Darius (522–486 BC) crushed nine rebels, annexed gold-rich India (360 talents yearly), Samos, and Thrace, yet retreated from Scythia (c. 513 BC) and lost at Marathon (490 BC). Far from failing, Cambyses (530–522 BC) forged Persia’s first Mediterranean fleet and Arabian camel-supply across Sinai to conquer mighty Egypt at Pelusium and Memphis (525 BC), losing only desert pushes toward Kush and Siwa. Even Xerxes (486–465 BC), though beaten at Salamis (480 BC), Plataea (479 BC), and Cimon’s Eurymedon (c. 466 BC), crushed Egypt and Babylon (485–484 BC), cut Mount Athos, bridged the Hellespont, won Thermopylae, and burned Athens for Sardis.</p><p>In provincial governance and treatment of subject cultures, continuity again outweighs contrast. Cyrus’ celebrated toleration—sparing Astyages, issuing the Cyrus Cylinder, and freeing Jewish exiles in 538 BC—was actively copied by Cambyses, whose Udjahorresnet statue ("Mesuti-Re") and 524 BC Saqqara Apis Stele refute Herodotus’ bull-stabbing myth even if temple subsidy cuts angered priests. Darius institutionalised this order across twenty fixed-tribute satrapies, gold Darics, and the 1,677-mile Royal Road; while Xerxes kept nineteen satrapies peaceful after 484 BC, despite Herodotus’ claims of harshness and his stern Daiva Inscription (XPh).</p><p>Finally, royal monuments confirm unbroken Achaemenid strength up to 465 BC. Cyrus pioneered multicultural stone building at Pasargadae, and Darius launched Susa, the Egyptian canal, and Persepolis; yet Xerxes completed Darius’ Apadana and built the Gate of All Nations (XPa) and Hall of a Hundred Columns—leaving an intact superpower at his assassination in 465 BC. Overall, therefore, Cyrus founded and Darius institutionalised the empire, but Cambyses’ conquest of Egypt and Xerxes’ preservation of the imperial core prove neither was a failure.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To judge whether Cyrus the Great and Darius I were great empire-builders while Cambyses II and Xerxes I were failures between 559 and 465 BC, we must measure all four kings against the same criteria: territorial expansion and security, provincial governance, and royal building. Comparing all four thematically shows that while Cyrus and Darius were Persia’s most transformative architects, calling Cambyses and Xerxes &quot;failures&quot; echoes hostile Greek stories rather than imperial reality.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>In military expansion and frontier defence, all four reigns blended triumph with setbacks. Cyrus (559–530 BC) rose from Anshan to conquer Media (550 BC), Lydia (c. 546 BC), and Babylon (539 BC), yet died fighting Queen Tomyris’ Massagetae. Similarly, Darius (522–486 BC) crushed nine rebels, annexed gold-rich India (360 talents yearly), Samos, and Thrace, yet retreated from Scythia (c. 513 BC) and lost at Marathon (490 BC). Far from failing, Cambyses (530–522 BC) forged Persia’s first Mediterranean fleet and Arabian camel-supply across Sinai to conquer mighty Egypt at Pelusium and Memphis (525 BC), losing only desert pushes toward Kush and Siwa. Even Xerxes (486–465 BC), though beaten at Salamis (480 BC), Plataea (479 BC), and Cimon’s Eurymedon (c. 466 BC), crushed Egypt and Babylon (485–484 BC), cut Mount Athos, bridged the Hellespont, won Thermopylae, and burned Athens for Sardis.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>In provincial governance and treatment of subject cultures, continuity again outweighs contrast. Cyrus’ celebrated toleration—sparing Astyages, issuing the Cyrus Cylinder, and freeing Jewish exiles in 538 BC—was actively copied by Cambyses, whose Udjahorresnet statue (&quot;Mesuti-Re&quot;) and 524 BC Saqqara Apis Stele refute Herodotus’ bull-stabbing myth even if temple subsidy cuts angered priests. Darius institutionalised this order across twenty fixed-tribute satrapies, gold Darics, and the 1,677-mile Royal Road; while Xerxes kept nineteen satrapies peaceful after 484 BC, despite Herodotus’ claims of harshness and his stern Daiva Inscription (XPh).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, royal monuments confirm unbroken Achaemenid strength up to 465 BC. Cyrus pioneered multicultural stone building at Pasargadae, and Darius launched Susa, the Egyptian canal, and Persepolis; yet Xerxes completed Darius’ Apadana and built the Gate of All Nations (XPa) and Hall of a Hundred Columns—leaving an intact superpower at his assassination in 465 BC. Overall, therefore, Cyrus founded and Darius institutionalised the empire, but Cambyses’ conquest of Egypt and Xerxes’ preservation of the imperial core prove neither was a failure.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

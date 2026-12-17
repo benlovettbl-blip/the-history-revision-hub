@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 1: The Rise of the Persian Empire under Cyrus the Great
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 1: The Rise of the Persian Empire under Cyrus the Great
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Tomb of Cyrus the Great at Pasargadae (c. 540–530 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>What does Cyrus’ plain limestone tomb at Pasargadae suggest about how he wanted Persians and conquered peoples to remember his kingship?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Tomb of Cyrus the Great at Pasargadae (c. 540–530 BC)) — Class Discussion:</strong> <em>What does Cyrus’ plain limestone tomb at Pasargadae suggest about how he wanted Persians and conquered peoples to remember his kingship?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Rise of Cyrus the Great and the Conquest of Lydia, 559–c.546 BC</td>
+          <td>In <strong>559 BC</strong>, Cyrus II ruled <strong>Anshan</strong> as a minor vassal king → owed yearly tribute to Media</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Conquest of Babylon and Cyrus’ Imperial Toleration, 539–538 BC</td>
+          <td><strong>Nabonidus</strong> spent ten years away at Tayma → missed Babylon&#39;s sacred New Year <strong>Akitu festival</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The Construction of Pasargadae and the Death of Cyrus, c. 546–530 BC</td>
+          <td>Around <strong>546 BC</strong>, Cyrus founded <strong>Pasargadae</strong> on Persis&#39; Murghab plain → built stone halls across open parkland</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">559 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was Cyrus’ political position in Persis upon his accession in 559 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>559 BC</strong>, Cyrus II ruled <strong>Anshan</strong> as a minor <strong>vassal</strong> king → owed yearly tribute to Media</li><li>Tough Persian hill-fighters hated paying tribute north to <strong>Astyages</strong> → gave Cyrus eager local support</li><li>Behind Herodotus&#39; shepherd legends, Cyrus quietly courted unhappy Median nobles → weakened <strong>Astyages</strong> before war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">550 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The Nabonidus Chronicle states <strong>Astyages</strong>&#39; own Median army mutinied in <strong>550 BC</strong> → handed him to Cyrus in chains</li><li>Herodotus claimed general <strong>Harpagus</strong> betrayed <strong>Astyages</strong> mid-battle at Pasargadae → explained why Median forces collapsed</li><li>Cyrus took Ecbatana, spared <strong>Astyages</strong>&#39; life, and promoted Median nobles → united Persians and Medes together</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 547 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Croesus misread the Delphic Oracle before crossing the Halys River?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rich in Pactolus gold and pure coins → King <strong>Croesus</strong> of Lydia allied with Sparta, Egypt, and Babylon</li><li>Apollo&#39;s Oracle at Delphi warned crossing the <strong>Halys River</strong> would destroy a great empire → never named which</li><li><strong>Croesus</strong> assumed Delphi meant Cyrus&#39; empire → marched east around <strong>547 BC</strong> and attacked Pteria</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Which two military actions enabled Cyrus to achieve the conquest of Lydia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Croesus</strong> disbanded mercenaries for winter → Cyrus marched straight to <strong>Sardis</strong> before Croesus&#39; allies arrived</li><li>Following <strong>Harpagus</strong>&#39; tip at Thymbra, Cyrus placed baggage camels ahead → terrified Lydia&#39;s feared lance cavalry</li><li>Fourteen days later, Persian climber Hyroeades scaled an unguarded cliff → completed Lydia&#39;s conquest around <strong>546 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546–540 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did absorbing Lydia transform Persian wealth and Aegean power?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Herodotus claimed Apollo saved <strong>Croesus</strong> from burning → unlikely as Persian religion forbade polluting sacred fire</li><li>Cyrus seized <strong>Sardis</strong>&#39; pure gold and silver mints → crushed treasurer Pactyes&#39; brief local revolt</li><li>Generals Mazares and <strong>Harpagus</strong> built earth siege-ramps → conquered the Ionian Greek coastal cities</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the royal city where Cyrus II first became king in 559 BC. [1]<br>(b) Name the frontier river crossed by the king of Lydia during the conquest of Lydia. [1]<br>(c) State two ways in which Cyrus consolidated his power after his accession and early conquests. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the royal city where Cyrus II first became king in 559 BC. [1]<br>(b) Name the frontier river crossed by the king of Lydia during the conquest of Lydia. [1]<br>(c) State two ways in which Cyrus consolidated his power after his accession and early conquests. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Spend no more than 4 minutes total on Q1(a)–(c): single exact classical names earn full AO1 marks on 1-mark parts.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Anshan. [1]</p><p><strong>(b)</strong> The Halys River. [1]</p><p><strong>(c)</strong> Cyrus spared King Astyages’ life at court rather than executing him [1] and appointed experienced Median aristocrats such as Harpagus and Mazares as senior Persian army generals [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Anshan. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Halys River. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Cyrus spared King Astyages’ life at court rather than executing him [1] and appointed experienced Median aristocrats such as Harpagus and Mazares as senior Persian army generals [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main events of Cyrus’ background, accession and rise to power between 559 and 550 BC. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main events of Cyrus’ background, accession and rise to power between 559 and 550 BC. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Always write Q2 in continuous prose (never bullet lists!): develop 3 clear chronological points backed by named individuals and places.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Upon his accession in 559 BC, Cyrus II began as king of Anshan in Persis, governing a subordinate kingdom that owed annual tribute to King Astyages of Media at Ecbatana. Between 553 and 550 BC, Cyrus united the Persian tribes in open rebellion against Median overlordship. The decisive turning point came in 550 BC when Astyages marched south: as both Herodotus (citing General Harpagus’ defection) and the contemporary Nabonidus Chronicle confirm, Astyages’ own Median soldiers mutinied and handed him over in chains. Cyrus then captured Ecbatana’s treasury, spared Astyages’ life, and made Median nobles loyal partners in his high command.</p>
+            <p class="wagoll-single-p">Upon his accession in 559 BC, Cyrus II began as king of Anshan in Persis, governing a subordinate kingdom that owed annual tribute to King Astyages of Media at Ecbatana. Between 553 and 550 BC, Cyrus united the Persian tribes in open rebellion against Median overlordship. The decisive turning point came in 550 BC when Astyages marched south: as both Herodotus (citing General Harpagus’ defection) and the contemporary Nabonidus Chronicle confirm, Astyages’ own Median soldiers mutinied and handed him over in chains. Cyrus then captured Ecbatana’s treasury, spared Astyages’ life, and made Median nobles loyal partners in his high command.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> Was Cyrus a genuine liberator at Babylon or master of royal propaganda?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">556–539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had King Nabonidus alienated Marduk’s priesthood in Babylon before 539 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Nabonidus</strong> spent ten years away at Tayma → missed Babylon&#39;s sacred New Year <strong>Akitu festival</strong></li><li><strong>Nabonidus</strong> promoted moon-god Sin of Harran above <strong>Marduk</strong> → angered Esagila&#39;s powerful temple priests</li><li>In <strong>539 BC</strong> <strong>Nabonidus</strong> dragged provincial god-statues into Babylon → turned angry cities against him</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October 539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How do Herodotus and Babylonian clay records differ on the conquest of Babylon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In October <strong>539 BC</strong>, Cyrus smashed <strong>Nabonidus</strong>&#39; army at Opis → Sippar opened its gates soon after</li><li>Herodotus claimed Cyrus diverted the River Euphrates → troops waded in during a Babylonian feast</li><li>The <strong>Nabonidus</strong> Chronicle says <strong>Ugbaru</strong> entered without battle → angry insiders likely opened Babylon&#39;s gates</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Oct 539 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cyrus use the Cyrus Cylinder and Marduk’s cult to legitimise his rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Entering Babylon on 29 October <strong>539 BC</strong>, Cyrus banned looting → posted Gutian guards outside Esagila</li><li>Cyrus adopted traditional Babylonian royal titles → presented himself as a lawful local king</li><li>Buried in Akkadian cuneiform, the <strong>Cyrus Cylinder</strong> claimed Marduk chose Cyrus → branded <strong>Nabonidus</strong> an ungodly tyrant</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">539–538 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What motivated Cyrus’ attitude towards conquered peoples across his new empire?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cyrus returned stolen god-statues to Ashur, Susa, and Der → let exiled peoples rebuild shrines</li><li>Keeping Babylonian scribes, judges, and bankers under Gubaru → kept silver taxes flowing smoothly</li><li>Syria, Phoenicia, and Palestine surrendered peacefully → knew from Opis that Cyrus crushed open resistance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">538 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cyrus authorise his liberation of the Jews and the Jerusalem Temple?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>538 BC</strong>, Cyrus freed Jewish exiles → allowed Sheshbazzar and Zerubbabel to rebuild Jerusalem&#39;s Temple</li><li>Cyrus returned stolen gold and silver cups → funded cedar timber from royal imperial taxes</li><li>Isaiah hailed Cyrus as the Lord&#39;s anointed → restoring Judah put loyal friends beside Egypt</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: The Cyrus Cylinder, lines 11–32 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Cyrus’ conquest of Babylon is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: The Cyrus Cylinder, lines 11–32 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Cyrus’ conquest of Babylon is. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> OCR Period Study Q3 Rule: Zero time-gap/provenance waffle needed—test 2–3 short &quot;direct quotes&quot; from Passage A directly against wider historical facts (such as the Battle of Opis and Nabonidus’ rift with Marduk’s priests). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A accurately reflects how Cyrus won religious backing in Babylon, yet exaggerates his takeover as wholly bloodless.</span> Claiming Marduk sought a <mark class="ocr-quote-green">"righteous ruler willing to take his hand"</mark> fits <span class="ocr-ao1-span">King Nabonidus’ ten-year absence at Tayma, which halted the Akitu festival and alienated Esagila’s priesthood by elevating the moon-god Sin.</span></p><p><span class="ocr-ao2-span">Similarly, Passage A’s claim of peaceful entry is half-true.</span> Saying Cyrus entered <mark class="ocr-quote-green">"Without any battle"</mark> and <mark class="ocr-quote-green">"marched peaceably into Babylon"</mark> is corroborated for the city itself by the <span class="ocr-ao1-span">Nabonidus Chronicle (Ugbaru entered on 12 October 539 BC and Gutian guards protected Esagila)—yet it hides the fierce slaughter at the Battle of Opis days earlier on the Tigris.</span></p><p><span class="ocr-ao2-span">Conversely, Passage A’s resettlement claims are strongly confirmed.</span> Stating Cyrus <mark class="ocr-quote-green">"returned the images of the gods"</mark> and <mark class="ocr-quote-green">"restored them to their dwellings"</mark> matches <span class="ocr-ao1-span">ox-carts returning statues across the Tigris and the Book of Ezra’s record of his 538 BC liberation of the Jews to rebuild Jerusalem’s Temple.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A accurately reflects how Cyrus won religious backing in Babylon, yet exaggerates his takeover as wholly bloodless.</span> Claiming Marduk sought a <mark class="ocr-quote-green">&quot;righteous ruler willing to take his hand&quot;</mark> fits King Nabonidus’ ten-year absence at Tayma, which halted the Akitu festival and alienated Esagila’s priesthood by elevating the moon-god Sin.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Similarly, Passage A’s claim of peaceful entry is half-true.</span> Saying Cyrus entered <mark class="ocr-quote-green">&quot;Without any battle&quot;</mark> and <mark class="ocr-quote-green">&quot;marched peaceably into Babylon&quot;</mark> is corroborated for the city itself by the Nabonidus Chronicle (Ugbaru entered on 12 October 539 BC and Gutian guards protected Esagila)—yet it hides the fierce slaughter at the Battle of Opis days earlier on the Tigris.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Conversely, Passage A’s resettlement claims are strongly confirmed.</span> Stating Cyrus <mark class="ocr-quote-green">&quot;returned the images of the gods&quot;</mark> and <mark class="ocr-quote-green">&quot;restored them to their dwellings&quot;</mark> matches ox-carts returning statues across the Tigris and the Book of Ezra’s record of his 538 BC liberation of the Jews to rebuild Jerusalem’s Temple.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 1 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -181,7 +367,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 546–530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>546 BC</strong>, Cyrus founded <strong>Pasargadae</strong> on Persis&#39; Murghab plain → built stone halls across open parkland</li><li>Lydian and Ionian Greek masons laid black-and-white ashlar stone → locked blocks with iron-and-lead clamps</li><li>Babylonian and Elamite carvers worked beside Greek masons → turned conquered skills into Persian royal pride</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 540–530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gate R and the pairidaeza gardens express Cyrus’ multicultural rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Gate R showed a peaceful three-metre guardian instead of chained captives → blended Elamite, Mesopotamian, and Egyptian symbols</li><li>Palace S and Palace P faced a <strong>pairidaeza</strong> walled garden → gave English the word paradise</li><li>Carved stone water channels split the dry plain into four green quarters → showed Cyrus bringing calm order</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cyrus&#39; limestone tomb mixed ziggurat steps, an Iranian house, and Lydian trim → rejected huge Egyptian pyramids</li><li>Raising the chamber six steps off the ground → obeyed Persian rules keeping corpses off sacred earth</li><li>Inside lay a golden coffin beside an inscription → asked visitors not to begrudge that small stone patch</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>530 BC</strong>, Cyrus named <strong>Cambyses II</strong> heir → rode north-east against <strong>Queen Tomyris</strong>&#39; Massagetae nomads</li><li>Herodotus says Tomyris avenged her son Spargapises → killed Cyrus and dipped his head in blood</li><li>Ancient authors gave several death stories → <strong>Pasargadae</strong>&#39;s tomb proves Cyrus&#39; body reached Persis safely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">530 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How securely had Cyrus established the Persian Empire by his death in 530 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Persians remembered Cyrus as a father → united Media, Lydia, Ionia, Babylonia, and the Levant in <strong>29 years</strong></li><li>Trained in Babylon, <strong>Cambyses II</strong> took the throne smoothly → the empire stayed intact when Cyrus died</li><li>Brother Bardiya governed eastern provinces → unconquered Egypt and royal family rivalry still posed future risks</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, The Histories 1.214 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities as king between 559 and 530 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, The Histories 1.214 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities as king between 559 and 530 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Connect OCR’s Consistent Themes: pair ceaseless territorial expansion (Passage A) with Cyrus’ priorities in religion, toleration, and royal architecture at Babylon and Pasargadae. Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A reveals that relentless military expansion and frontier security remained lifelong priorities for Cyrus up to 530 BC.</span> Even in old age after <mark class="ocr-quote-green">"having reigned twenty-nine years"</mark>, he risked battle against <mark class="ocr-quote-green">"the Massagetae"</mark>, using calculated <mark class="ocr-quote-green">"trickery"</mark> against Tomyris’ son Spargapises—<span class="ocr-ao1-span">consistent with his winter dash on Sardis, camels at Thymbra (c. 546 BC), and crushing Nabonidus at Opis (539 BC), proving conquest stayed central even after taking Babylon.</span></p><p><span class="ocr-ao2-span">Yet contrary to Tomyris’ charge of bloodthirsty greed (<mark class="ocr-quote-green">"quench your thirst with blood"</mark>), Cyrus equally prioritised cultural conciliation to make conquests endure.</span> <span class="ocr-ao1-span">After sparing Astyages at Ecbatana (550 BC) and promoting Median generals like Harpagus, Cyrus posted Gutian guards at Esagila, issued the Cyrus Cylinder returning Mesopotamian cult statues, and authorised the 538 BC liberation of the Jews (Ezra)—returning Nebuchadnezzar’s stolen cups so potential rebels became loyal subjects.</span></p><p><span class="ocr-ao2-span">Finally, Pasargadae proves Cyrus prioritised projecting peaceful, multi-ethnic kingship in stone rather than Assyrian-style terror.</span> <span class="ocr-ao1-span">Employing Lydian-Ionian masons in black-and-white ashlar stone, Cyrus framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, blended Elamite, Mesopotamian, and Egyptian motifs on Gate R, and raised his modest six-stepped limestone tomb to respect Zoroastrian earth purity.</span></p><p><span class="ocr-ao2-span">Overall, Passage A’s image of frontier warfare captures only half of Cyrus’ priorities: his enduring greatness lay in pairing relentless military reach with inclusive diplomacy and unifying royal monuments.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Passage A reveals that relentless military expansion and frontier security remained lifelong priorities for Cyrus up to 530 BC.</span> Even in old age after <mark class="ocr-quote-green">&quot;having reigned twenty-nine years&quot;</mark>, he risked battle against <mark class="ocr-quote-green">&quot;the Massagetae&quot;</mark>, using calculated <mark class="ocr-quote-green">&quot;trickery&quot;</mark> against Tomyris’ son Spargapises— consistent with his winter dash on Sardis, camels at Thymbra (c. 546 BC), and crushing Nabonidus at Opis (539 BC), proving conquest stayed central even after taking Babylon.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Yet contrary to Tomyris’ charge of bloodthirsty greed (<mark class="ocr-quote-green">&quot;quench your thirst with blood&quot;</mark>), Cyrus equally prioritised cultural conciliation to make conquests endure.</span> After sparing Astyages at Ecbatana (550 BC) and promoting Median generals like Harpagus, Cyrus posted Gutian guards at Esagila, issued the Cyrus Cylinder returning Mesopotamian cult statues, and authorised the 538 BC liberation of the Jews (Ezra)—returning Nebuchadnezzar’s stolen cups so potential rebels became loyal subjects.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Finally, Pasargadae proves Cyrus prioritised projecting peaceful, multi-ethnic kingship in stone rather than Assyrian-style terror.</span> Employing Lydian-Ionian masons in black-and-white ashlar stone, Cyrus framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, blended Elamite, Mesopotamian, and Egyptian motifs on Gate R, and raised his modest six-stepped limestone tomb to respect Zoroastrian earth purity.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, Passage A’s image of frontier warfare captures only half of Cyrus’ priorities: his enduring greatness lay in pairing relentless military reach with inclusive diplomacy and unifying royal monuments.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -280,7 +534,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -290,11 +544,55 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Full Key Topic 1 synthesis essay! Balance battlefield brilliance (Media, Lydia/Thymbra, Opis, Massagetae) against political winning people over (Median elites, Cyrus Cylinder, liberation of the Jews) and architectural statecraft (Pasargadae). Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To test whether Cyrus the Great was "little more than a brilliant battlefield conqueror" between 559 and 530 BC, we must measure not only how he won territory, but what prevented his vast multi-ethnic realm from collapsing after each victory. Battlefield brilliance undeniably forged Persia’s borders, yet calling him merely a conqueror overlooks the inclusive diplomacy and royal ideology that turned rapid victories into a stable empire.</p><p>Militarily, Cyrus’ twenty-nine-year reign was anchored in relentless, inventive campaigning. Starting as vassal king of Anshan in 559 BC, he exploited the 550 BC Median mutiny recorded in the Nabonidus Chronicle to seize Ecbatana. Against Croesus of Lydia (c. 546 BC), he refused to pause after Pteria, marched through mid-winter to catch Sardis isolated, adopted Harpagus’ camel stratagem to rout Lydian cavalry at Thymbra, and stormed the citadel after fourteen days. Even in 539 BC—before Ugbaru entered Babylon—Cyrus crushed Nabonidus at Opis, and in 530 BC he still campaigned personally against Queen Tomyris’ Massagetae, confirming military drive never ceased.</p><p>Yet military genius alone had repeatedly failed earlier Near Eastern conquerors like Assyria; what set Cyrus apart was turning defeated enemies into imperial partners. In Media and Lydia, sparing Astyages, appointing Median generals like Harpagus and Mazares to conquer Ionian Greece, and keeping Sardis’ coinage mints ensured rapid loyalty. Even more sharply in Babylon and Judaea (539–538 BC), Cyrus protected Esagila with Gutian guards, proclaimed himself Marduk’s chosen restorer on the Cyrus Cylinder, returned seized Mesopotamian cult statues, and freed Jewish exiles (Ezra 1 and 6; Isaiah 45) to rebuild Yahweh’s Temple—securing the Levant beside Egypt without costly garrisons.</p><p>Finally, Pasargadae proves Cyrus possessed a sophisticated political vision far beyond the battlefield. Bringing Lydian-Ionian ashlar masons and Babylonian carvers to Persis, he framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, carved Gate R’s guardian in Elamite, Mesopotamian, and Egyptian dress, and raised his modest six-stepped limestone tomb—ensuring Herodotus’ Persian subjects remembered him not as a tyrant, but as a "father" and securing Cambyses II’s smooth succession in 530 BC. Overall, while bold warfare was indispensable, Cyrus’ fusion of military force with cultural inclusion makes him far more than a mere conqueror.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To test whether Cyrus the Great was &quot;little more than a brilliant battlefield conqueror&quot; between 559 and 530 BC, we must measure not only how he won territory, but what prevented his vast multi-ethnic realm from collapsing after each victory. Battlefield brilliance undeniably forged Persia’s borders, yet calling him merely a conqueror overlooks the inclusive diplomacy and royal ideology that turned rapid victories into a stable empire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Militarily, Cyrus’ twenty-nine-year reign was anchored in relentless, inventive campaigning. Starting as vassal king of Anshan in 559 BC, he exploited the 550 BC Median mutiny recorded in the Nabonidus Chronicle to seize Ecbatana. Against Croesus of Lydia (c. 546 BC), he refused to pause after Pteria, marched through mid-winter to catch Sardis isolated, adopted Harpagus’ camel stratagem to rout Lydian cavalry at Thymbra, and stormed the citadel after fourteen days. Even in 539 BC—before Ugbaru entered Babylon—Cyrus crushed Nabonidus at Opis, and in 530 BC he still campaigned personally against Queen Tomyris’ Massagetae, confirming military drive never ceased.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet military genius alone had repeatedly failed earlier Near Eastern conquerors like Assyria; what set Cyrus apart was turning defeated enemies into imperial partners. In Media and Lydia, sparing Astyages, appointing Median generals like Harpagus and Mazares to conquer Ionian Greece, and keeping Sardis’ coinage mints ensured rapid loyalty. Even more sharply in Babylon and Judaea (539–538 BC), Cyrus protected Esagila with Gutian guards, proclaimed himself Marduk’s chosen restorer on the Cyrus Cylinder, returned seized Mesopotamian cult statues, and freed Jewish exiles (Ezra 1 and 6; Isaiah 45) to rebuild Yahweh’s Temple—securing the Levant beside Egypt without costly garrisons.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, Pasargadae proves Cyrus possessed a sophisticated political vision far beyond the battlefield. Bringing Lydian-Ionian ashlar masons and Babylonian carvers to Persis, he framed Palace S and Palace P around irrigated four-quarter <em>pairidaeza</em> gardens, carved Gate R’s guardian in Elamite, Mesopotamian, and Egyptian dress, and raised his modest six-stepped limestone tomb—ensuring Herodotus’ Persian subjects remembered him not as a tyrant, but as a &quot;father&quot; and securing Cambyses II’s smooth succession in 530 BC. Overall, while bold warfare was indispensable, Cyrus’ fusion of military force with cultural inclusion makes him far more than a mere conqueror.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

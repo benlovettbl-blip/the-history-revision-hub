@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1d4ed8; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1d4ed8; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1d4ed8; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -42,7 +65,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 1: The Development of the Civil Rights Movement, 1954–60
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
         <span class="spec-pill">Key Topic 1: The Development of the Civil Rights Movement, 1954–60 (1954–1960)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 1.1 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -172,7 +195,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Plessy Precedent</div></td>
           <td style="width: 34%; font-weight: 700;">How did the 1896 Plessy v. Ferguson ruling legalise Southern segregation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Supreme Court established &#39;separate but equal&#39; in 1896 → gave de jure segregation federal legal cover</li><li>Southern officials claimed segregated spaces satisfied Equal Protection → shielded state race laws from challenge</li><li>Black schools, hospitals, and transport received far less tax money → locked in an unequal system</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Supreme Court established &#39;separate but equal&#39; in <strong>1896</strong> → gave de jure segregation federal legal cover</li><li>Southern officials claimed segregated spaces satisfied Equal Protection → shielded state race laws from challenge</li><li>Black schools, hospitals, and transport received far less tax money → locked in an unequal system</li></ul></td>
         </tr>
 
         <tr>
@@ -190,13 +213,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">NAACP Legal Strategy</div></td>
           <td style="width: 34%; font-weight: 700;">How did NAACP court cases and CORE challenge segregation by 1950?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Thurgood Marshall invoked Fourteenth Amendment Equal Protection → argued segregated universities were inherently unequal</li><li>Victories in Sweatt v. Painter and McLaurin → chipped away at Plessy inside graduate education</li><li>CORE staged the 1947 Journey of Reconciliation → pioneered interracial non-violent direct action alongside litigation</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Thurgood Marshall invoked Fourteenth Amendment Equal Protection → argued segregated universities were inherently unequal</li><li>Victories in Sweatt v. Painter and McLaurin → chipped away at Plessy inside graduate education</li><li>CORE staged the <strong>1947</strong> Journey of Reconciliation → pioneered interracial non-violent direct action alongside litigation</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">WWII &amp; Double V</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the Double V Campaign and Order 9981 fail to end Jim Crow?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>One million Black troops fought fascism inside segregated units → fuelled the newspaper-led Double V Campaign</li><li>Truman signed Executive Order 9981 in July 1948 → officially desegregated the United States military</li><li>Presidential orders governed federal forces only → left southern state Jim Crow statutes completely intact</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>One million Black troops fought fascism inside segregated units → fuelled the newspaper-led Double V Campaign</li><li>Truman signed Executive Order 9981 in <strong>July 1948</strong> → officially desegregated the United States military</li><li>Presidential orders governed federal forces only → left southern state Jim Crow statutes completely intact</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -219,7 +242,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason it was difficult for Black Americans to exercise their civil rights was <strong>Jim Crow laws and systematic voter disenfranchisement</strong>. Protected by the 1896 Supreme Court ruling in <em>Plessy v. Ferguson</em>, which allowed 'separate but equal' facilities, seventeen Southern states enforced strict racial separation while starving Black schools and clinics of funding. Although the 14th and 15th Amendments promised equal citizenship and voting rights, white county registrars blocked Black applicants using steep poll taxes, grandfather clauses, and rigged constitutional literacy tests. Barred from the ballot box, Black residents could not elect fair sheriffs or sit on criminal juries. Therefore, Jim Crow statutes and voter disenfranchisement made it extremely difficult for Black Americans to exercise their civil rights.</p><p>A second major barrier was <strong>Ku Klux Klan violence and white supremacist terror</strong>. Whenever Black citizens attempted to register at county courthouses or challenge segregation, local officials and armed vigilantes used threats, police beatings, and cross-burnings to crush opposition. Because Black residents were excluded from juries, all-white courts left racist attacks and murders unpunished, meaning ordinary families risked their lives if they protested openly. Consequently, unchecked white supremacist violence and biased local courts made it far harder for Black Southerners to claim their civil rights.</p><p>Finally, civil rights were blocked by <strong>economic intimidation and weak federal action</strong>. Rural Black sharecroppers who challenged white authority faced immediate farm evictions, lost wages, and refused bank credit. Meanwhile, although President Truman desegregated the armed forces through Executive Order 9981 in 1948, federal orders left state Jim Crow laws untouched, forcing the NAACP to fight slow, expensive court battles such as <em>Sweatt v. Painter</em>. As a result, economic dependence and limited federal protection made it very difficult for Black Americans to exercise their civil rights.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason it was difficult for Black Americans to exercise their civil rights was <strong>Jim Crow laws and systematic voter disenfranchisement</strong>. Protected by the 1896 Supreme Court ruling in <em>Plessy v. Ferguson</em>, which allowed &#39;separate but equal&#39; facilities, seventeen Southern states enforced strict racial separation while starving Black schools and clinics of funding. Although the 14th and 15th Amendments promised equal citizenship and voting rights, white county registrars blocked Black applicants using steep poll taxes, grandfather clauses, and rigged constitutional literacy tests. Barred from the ballot box, Black residents could not elect fair sheriffs or sit on criminal juries. Therefore, Jim Crow statutes and voter disenfranchisement made it extremely difficult for Black Americans to exercise their civil rights.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second major barrier was <strong>Ku Klux Klan violence and white supremacist terror</strong>. Whenever Black citizens attempted to register at county courthouses or challenge segregation, local officials and armed vigilantes used threats, police beatings, and cross-burnings to crush opposition. Because Black residents were excluded from juries, all-white courts left racist attacks and murders unpunished, meaning ordinary families risked their lives if they protested openly. Consequently, unchecked white supremacist violence and biased local courts made it far harder for Black Southerners to claim their civil rights.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, civil rights were blocked by <strong>economic intimidation and weak federal action</strong>. Rural Black sharecroppers who challenged white authority faced immediate farm evictions, lost wages, and refused bank credit. Meanwhile, although President Truman desegregated the armed forces through Executive Order 9981 in 1948, federal orders left state Jim Crow laws untouched, forcing the NAACP to fight slow, expensive court battles such as <em>Sweatt v. Painter</em>. As a result, economic dependence and limited federal protection made it very difficult for Black Americans to exercise their civil rights.</p>
+      </div>
         </div>
       </div>
 
@@ -238,11 +275,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Segregation on Southern public transport was a strict legal duty rather than an informal custom.<br><strong>Details in the source that tell me this:</strong> "All railroad companies and bus operators... shall provide equal but separate accommodations".</p><p><strong>(ii) What I can infer:</strong> State authorities used criminal penalties to force ordinary transport staff to police racial rules every day.<br><strong>Details in the source that tell me this:</strong> "Any conductor, station agent, or bus driver willfully failing to enforce this statute shall be guilty of a misdemeanor".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Segregation on Southern public transport was a strict legal duty rather than an informal custom.<br><strong>Details in the source that tell me this:</strong> &quot;All railroad companies and bus operators... shall provide equal but separate accommodations&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> State authorities used criminal penalties to force ordinary transport staff to police racial rules every day.<br><strong>Details in the source that tell me this:</strong> &quot;Any conductor, station agent, or bus driver willfully failing to enforce this statute shall be guilty of a misdemeanor&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 1.2 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -276,25 +322,25 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1955–1957</div></td>
           <td style="width: 34%; font-weight: 700;">How did Massive Resistance and &quot;all deliberate speed&quot; stall integration?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Brown II ordered integration with &#39;all deliberate speed&#39; → gave southern school boards a loophole to delay</li><li>Over 100 southern lawmakers signed the 1956 Southern Manifesto → backed Senator Byrd’s Massive Resistance</li><li>White Citizens&#39; Councils intimidated Black applicants → kept Deep South integration under two percent by 1957</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Brown II ordered integration with &#39;all deliberate speed&#39; → gave southern school boards a loophole to delay</li><li>Over 100 southern lawmakers signed the <strong>1956</strong> Southern Manifesto → backed Senator Byrd’s Massive Resistance</li><li>White Citizens&#39; Councils intimidated Black applicants → kept Deep South integration under two percent by <strong>1957</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">September 1957</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Governor Faubus block the Little Rock Nine in September 1957?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Facing a tough re-election, Governor Orval Faubus defied federal court orders → surrounded Central High with armed Arkansas National Guardsmen</li><li>Fifteen-year-old Elizabeth Eckford missed the group meeting call on 4 September 1957 → faced screaming lynch mobs and raised bayonets alone</li><li>Television cameras beamed Eckford’s calm courage and mob hatred worldwide → embarrassed Washington during the Cold War</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Facing a tough re-election, Governor Orval Faubus defied federal court orders → surrounded Central High with armed Arkansas National Guardsmen</li><li>Fifteen-year-old Elizabeth Eckford missed the group meeting call on <strong>4 September 1957</strong> → faced screaming lynch mobs and raised bayonets alone</li><li>Television cameras beamed Eckford’s calm courage and mob hatred worldwide → embarrassed Washington during the Cold War</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">September 1957</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Eisenhower send the 101st Airborne to Little Rock in 1957?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Faubus’s open defiance challenged federal authority → forced reluctant President Eisenhower to uphold court orders</li><li>Executive Order 10730 placed the Arkansas National Guard under presidential control → disarmed Faubus’s blockade</li><li>1,000 elite 101st Airborne soldiers escorted the Nine with bayonets → secured attendance through the school year</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Faubus’s open defiance challenged federal authority → forced reluctant President Eisenhower to uphold court orders</li><li>Executive Order 10730 placed the Arkansas National Guard under presidential control → disarmed Faubus’s blockade</li><li><strong>1,000</strong> elite 101st Airborne soldiers escorted the Nine with bayonets → secured attendance through the school year</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1958–1959</div></td>
           <td style="width: 34%; font-weight: 700;">What did Faubus’s 1958 &quot;Lost Year&quot; shutdown and Cooper v. Aaron prove?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Faubus closed all four Little Rock public high schools in 1958 → denied education to 4,000 teenagers</li><li>State officials tried leasing public buildings to segregated private academies → sought to bypass court rulings</li><li>Cooper v. Aaron forbade state nullification of federal orders → reopened integrated Little Rock schools in 1959</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Faubus closed all four Little Rock public high schools in <strong>1958</strong> → denied education to <strong>4,000</strong> teenagers</li><li>State officials tried leasing public buildings to segregated private academies → sought to bypass court rulings</li><li>Cooper v. Aaron forbade state nullification of federal orders → reopened integrated Little Rock schools in <strong>1959</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -317,7 +363,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason <em>Brown v. Board of Education</em> was a turning point was that it <strong>overturned the legal doctrine of 'separate but equal' in public education</strong>. On 17 May 1954, Chief Justice Earl Warren delivered a unanimous 9–0 Supreme Court verdict declaring that separate schools were 'inherently unequal' and broke the 14th Amendment. By reversing the 1896 <em>Plessy v. Ferguson</em> precedent in classrooms, the court removed the constitutional shield that Southern states had used to justify Jim Crow schooling for nearly sixty years. Therefore, destroying 'separate but equal' made <em>Brown</em> a legal turning point in the struggle for civil rights.</p><p>A second major reason was that the verdict <strong>proved the value of the NAACP and Thurgood Marshall's legal campaign</strong>. Working through the NAACP Legal Defense Fund, Marshall combined five school lawsuits and used Kenneth and Mamie Clark's psychological doll tests to demonstrate that segregation caused deep feelings of inferiority in Black children. Winning unanimous support from the nation's highest court showed Black Americans that federal law could be used to defeat state discrimination. Consequently, validating the NAACP's courtroom strategy turned <em>Brown</em> into an inspirational turning point that encouraged wider civil rights challenges.</p><p>Finally, <em>Brown</em> proved a turning point because it <strong>triggered fierce Southern Massive Resistance that forced federal executive intervention</strong>. Although 101 Southern congressmen signed the 1956 Southern Manifesto and Arkansas Governor Orval Faubus used National Guardsmen to block the Little Rock Nine in September 1957, televised scenes of mob hatred around Elizabeth Eckford forced President Eisenhower to act. Sending 1,000 paratroopers from the 101st Airborne Division and passing the 1958 <em>Cooper v. Aaron</em> ruling proved federal troops would enforce integration. As a result, forcing direct federal action made <em>Brown</em> a major turning point in the struggle for civil rights.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason <em>Brown v. Board of Education</em> was a turning point was that it <strong>overturned the legal doctrine of &#39;separate but equal&#39; in public education</strong>. On 17 May 1954, Chief Justice Earl Warren delivered a unanimous 9–0 Supreme Court verdict declaring that separate schools were &#39;inherently unequal&#39; and broke the 14th Amendment. By reversing the 1896 <em>Plessy v. Ferguson</em> precedent in classrooms, the court removed the constitutional shield that Southern states had used to justify Jim Crow schooling for nearly sixty years. Therefore, destroying &#39;separate but equal&#39; made <em>Brown</em> a legal turning point in the struggle for civil rights.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second major reason was that the verdict <strong>proved the value of the NAACP and Thurgood Marshall&#39;s legal campaign</strong>. Working through the NAACP Legal Defense Fund, Marshall combined five school lawsuits and used Kenneth and Mamie Clark&#39;s psychological doll tests to demonstrate that segregation caused deep feelings of inferiority in Black children. Winning unanimous support from the nation&#39;s highest court showed Black Americans that federal law could be used to defeat state discrimination. Consequently, validating the NAACP&#39;s courtroom strategy turned <em>Brown</em> into an inspirational turning point that encouraged wider civil rights challenges.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, <em>Brown</em> proved a turning point because it <strong>triggered fierce Southern Massive Resistance that forced federal executive intervention</strong>. Although 101 Southern congressmen signed the 1956 Southern Manifesto and Arkansas Governor Orval Faubus used National Guardsmen to block the Little Rock Nine in September 1957, televised scenes of mob hatred around Elizabeth Eckford forced President Eisenhower to act. Sending 1,000 paratroopers from the 101st Airborne Division and passing the 1958 <em>Cooper v. Aaron</em> ruling proved federal troops would enforce integration. As a result, forcing direct federal action made <em>Brown</em> a major turning point in the struggle for civil rights.</p>
+      </div>
         </div>
       </div>
 
@@ -336,11 +396,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Opposition to integration came directly from state leaders who used armed soldiers to defy federal courts.<br><strong>Details in the source that tell me this:</strong> "soldiers of the Arkansas National Guard raised their rifles... on Governor Orval Faubus's orders and barred her entry."</p><p><strong>(ii) What I can infer:</strong> Black teenagers faced terrifying mob violence without receiving protection from local law enforcement.<br><strong>Details in the source that tell me this:</strong> "shouting 'Lynch her!' as local police officers stood watching from the curb without intervening."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Opposition to integration came directly from state leaders who used armed soldiers to defy federal courts.<br><strong>Details in the source that tell me this:</strong> &quot;soldiers of the Arkansas National Guard raised their rifles... on Governor Orval Faubus&#39;s orders and barred her entry.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Black teenagers faced terrifying mob violence without receiving protection from local law enforcement.<br><strong>Details in the source that tell me this:</strong> &quot;shouting &#39;Lynch her!&#39; as local police officers stood watching from the curb without intervening.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 1.3 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -368,7 +437,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1 December 1955</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Rosa Parks’s December 1955 arrest spark a bus boycott?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Rosa Parks refused driver James Blake’s order to surrender her colored-section seat → triggered immediate arrest</li><li>Parks served as respected local NAACP secretary → gave activists a dignified figurehead for legal challenge</li><li>Jo Ann Robinson and the Women&#39;s Political Council printed 52,000 leaflets → sparked a one-day boycott</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Rosa Parks refused driver James Blake’s order to surrender her colored-section seat → triggered immediate arrest</li><li>Parks served as respected local NAACP secretary → gave activists a dignified figurehead for legal challenge</li><li>Jo Ann Robinson and the Women&#39;s Political Council printed <strong>52,000</strong> leaflets → sparked a one-day boycott</li></ul></td>
         </tr>
 
         <tr>
@@ -380,19 +449,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1955–1956</div></td>
           <td style="width: 34%; font-weight: 700;">How did the 300-car pool and Black churches sustain the 381-day boycott?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The MIA ran 300 cars from 48 stops plus ten-cent Black taxis → kept 40,000 riders off buses</li><li>Local churches collected weekly donations for station wagons, tyres, and fuel → sustained the boycott financially for over a year</li><li>Black riders made up three-quarters of passengers → cut bus company revenue by 65 percent and hit downtown white shops</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The MIA ran 300 cars from 48 stops plus ten-cent Black taxis → kept <strong>40,000</strong> riders off buses</li><li>Local churches collected weekly donations for station wagons, tyres, and fuel → sustained the boycott financially for over a year</li><li>Black riders made up three-quarters of passengers → cut bus company revenue by 65 percent and hit downtown white shops</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">13 November 1956</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the November 1956 Browder v. Gayle Supreme Court ruling decisive?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Mayor W. A. Gayle backed the White Citizens’ Council and police harassed drivers → proved local talks failed</li><li>On 13 November 1956, Browder v. Gayle ruled Alabama’s bus segregation broke the 14th Amendment → forced Montgomery to desegregate buses</li><li>Building on victory in January 1957, King and fellow pastors formed the SCLC → expanded non-violent protest across the South</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Mayor W. A. Gayle backed the White Citizens’ Council and police harassed drivers → proved local talks failed</li><li>On <strong>13 November 1956</strong>, Browder v. Gayle ruled Alabama’s bus segregation broke the 14th Amendment → forced Montgomery to desegregate buses</li><li>Building on victory in <strong>January 1957</strong>, King and fellow pastors formed the SCLC → expanded non-violent protest across the South</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">21 December 1956</div></td>
           <td style="width: 34%; font-weight: 700;">What did Montgomery’s integrated buses prove despite white bombings?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>King, Abernathy, and Nixon sat at the front of integrated buses on 21 December 1956 → proved mass protest worked</li><li>White supremacists bombed Black churches and King’s home and sniped at buses → halted night services temporarily</li><li>Refusal to retaliate cemented non-violent direct action → elevated King to national spokesperson for civil rights</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>King, Abernathy, and Nixon sat at the front of integrated buses on <strong>21 December 1956</strong> → proved mass protest worked</li><li>White supremacists bombed Black churches and King’s home and sniped at buses → halted night services temporarily</li><li>Refusal to retaliate cemented non-violent direct action → elevated King to national spokesperson for civil rights</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -415,7 +484,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the Montgomery Bus Boycott succeeded was <strong>disciplined grassroots organisation by the Montgomery Improvement Association (MIA) and sustained economic pressure</strong>. After Rosa Parks was arrested on 1 December 1955, Jo Ann Robinson and the Women's Political Council mimeographed 52,000 leaflets overnight to launch the strike. To keep forty thousand Black commuters off buses for 381 days, the MIA ran a 300-vehicle carpool from forty-eight pick-up stations alongside cheap Black taxis and church fundraising. Because Black passengers formed three-quarters of riders, bus revenue fell by sixty-five percent and downtown shops lost trade. Therefore, strong grassroots logistics and financial pressure helped the Montgomery Bus Boycott succeed in achieving its aims.</p><p>A second vital factor was <strong>the inspiring non-violent leadership of Dr Martin Luther King Jr.</strong> Elected MIA president at just twenty-six, King addressed five thousand supporters at Holt Street Baptist Church, blending Christian love with constitutional rights to keep protesters united without violence. Even when Klansmen bombed his family home and police harassed carpool drivers, King's calm moral discipline held the community firm and won crucial national sympathy. Consequently, King's non-violent leadership kept the movement united and helped the Montgomery Bus Boycott achieve its aims.</p><p>Ultimately, victory was secured by <strong>the NAACP's federal lawsuit and the Supreme Court ruling in <em>Browder v. Gayle</em></strong>. Because Mayor W. A. Gayle and city commissioners joined the White Citizens' Council and refused to negotiate despite heavy bus losses, economic pressure alone could not repeal city laws. On 13 November 1956, the Supreme Court ruled in <em>Browder v. Gayle</em> that bus segregation broke the 14th Amendment, legally forcing desegregation on 21 December 1956. As a result, combining boycott pressure with <em>Browder v. Gayle</em> ensured the Montgomery Bus Boycott succeeded in achieving its aims.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the Montgomery Bus Boycott succeeded was <strong>disciplined grassroots organisation by the Montgomery Improvement Association (MIA) and sustained economic pressure</strong>. After Rosa Parks was arrested on 1 December 1955, Jo Ann Robinson and the Women&#39;s Political Council mimeographed 52,000 leaflets overnight to launch the strike. To keep forty thousand Black commuters off buses for 381 days, the MIA ran a 300-vehicle carpool from forty-eight pick-up stations alongside cheap Black taxis and church fundraising. Because Black passengers formed three-quarters of riders, bus revenue fell by sixty-five percent and downtown shops lost trade. Therefore, strong grassroots logistics and financial pressure helped the Montgomery Bus Boycott succeed in achieving its aims.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second vital factor was <strong>the inspiring non-violent leadership of Dr Martin Luther King Jr.</strong> Elected MIA president at just twenty-six, King addressed five thousand supporters at Holt Street Baptist Church, blending Christian love with constitutional rights to keep protesters united without violence. Even when Klansmen bombed his family home and police harassed carpool drivers, King&#39;s calm moral discipline held the community firm and won crucial national sympathy. Consequently, King&#39;s non-violent leadership kept the movement united and helped the Montgomery Bus Boycott achieve its aims.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Ultimately, victory was secured by <strong>the NAACP&#39;s federal lawsuit and the Supreme Court ruling in <em>Browder v. Gayle</em></strong>. Because Mayor W. A. Gayle and city commissioners joined the White Citizens&#39; Council and refused to negotiate despite heavy bus losses, economic pressure alone could not repeal city laws. On 13 November 1956, the Supreme Court ruled in <em>Browder v. Gayle</em> that bus segregation broke the 14th Amendment, legally forcing desegregation on 21 December 1956. As a result, combining boycott pressure with <em>Browder v. Gayle</em> ensured the Montgomery Bus Boycott succeeded in achieving its aims.</p>
+      </div>
         </div>
       </div>
 
@@ -434,11 +517,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Ordinary Black workers willingly suffered daily hardship rather than accept bus segregation.<br><strong>Details in the source that tell me this:</strong> "walked up to twelve miles a day through winter rain and summer heat".</p><p><strong>(ii) What I can infer:</strong> Boycotters refused to quit even when white officials tried to break their transport.<br><strong>Details in the source that tell me this:</strong> "arresting carpool drivers... and insurance companies cancelled policies... but our people refused to surrender."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Ordinary Black workers willingly suffered daily hardship rather than accept bus segregation.<br><strong>Details in the source that tell me this:</strong> &quot;walked up to twelve miles a day through winter rain and summer heat&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Boycotters refused to quit even when white officials tried to break their transport.<br><strong>Details in the source that tell me this:</strong> &quot;arresting carpool drivers... and insurance companies cancelled policies... but our people refused to surrender.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 1.4 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -466,31 +558,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">July 1954</div></td>
           <td style="width: 34%; font-weight: 700;">How did White Citizens’ Councils use economic reprisals after 1954?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded by Robert Patterson in July 1954, Councils recruited bankers, planters, and judges → made resistance respectable</li><li>Councils fired workers, evicted sharecroppers, and denied bank credit → punished Black families backing integration</li><li>Over 60,000 Mississippi members pressured local counties → stripped hundreds of registered Black voters from rolls</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded by Robert Patterson in <strong>July 1954</strong>, Councils recruited bankers, planters, and judges → made resistance respectable</li><li>Councils fired workers, evicted sharecroppers, and denied bank credit → punished Black families backing integration</li><li>Over <strong>60,000</strong> Mississippi members pressured local counties → stripped hundreds of registered Black voters from rolls</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">August 1955</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Emmett Till’s 1955 murder and open-casket funeral shock the nation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Roy Bryant and J.W. Milam kidnapped, mutilated, and shot fourteen-year-old Emmett Till → enforced racial taboos with murder</li><li>Mamie Till-Mobley held an open-casket Chicago funeral before 50,000 mourners → forced onlookers to confront lynching</li><li>Jet magazine published graphic photographs nationwide → radicalised a young generation of future civil rights activists</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Roy Bryant and J.W. Milam kidnapped, mutilated, and shot fourteen-year-old Emmett Till → enforced racial taboos with murder</li><li>Mamie Till-Mobley held an open-casket Chicago funeral before <strong>50,000</strong> mourners → forced onlookers to confront lynching</li><li>Jet magazine published graphic photographs nationwide → radicalised a young generation of future civil rights activists</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">September 1955</div></td>
           <td style="width: 34%; font-weight: 700;">What did the all-white jury acquittal and Look confession expose in 1955?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Great-uncle Moses Wright pointed directly at Bryant and Milam on the stand → defied lethal Mississippi threats</li><li>Segregated all-white jury cleared both killers in 67 minutes → proved Jim Crow courts shielded white murderers</li><li>Protected by double jeopardy, the killers sold their confession to Look magazine for $4,000 → outraged northern readers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Great-uncle Moses Wright pointed directly at Bryant and Milam on the stand → defied lethal Mississippi threats</li><li>Segregated all-white jury cleared both killers in 67 minutes → proved Jim Crow courts shielded white murderers</li><li>Protected by double jeopardy, the killers sold their confession to Look magazine for $<strong>4,000</strong> → outraged northern readers</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1955–1957</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Ku Klux Klan dynamite attacks earn Birmingham a grim nickname?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>All-white juries and sympathetic sheriffs shielded suspects → emboldened Klansmen to beat activists, burn crosses, and bomb Black homes</li><li>Klansmen set off over fifty explosives in Black districts between 1947 and 1965 → earned Birmingham the grim nickname Bombingham</li><li>Christmas Day 1956 dynamite wrecked Pastor Fred Shuttlesworth’s home → exposed the urgent need for federal protection against Klan terror</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>All-white juries and sympathetic sheriffs shielded suspects → emboldened Klansmen to beat activists, burn crosses, and bomb Black homes</li><li>Klansmen set off over fifty explosives in Black districts between <strong>1947</strong> and <strong>1965</strong> → earned Birmingham the grim nickname Bombingham</li><li>Christmas Day <strong>1956</strong> dynamite wrecked Pastor Fred Shuttlesworth’s home → exposed the urgent need for federal protection against Klan terror</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">September 1957</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the watered-down Civil Rights Act of 1957 register so few voters?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Southern Democrats fiercely opposed Eisenhower’s 1957 bill → Senator Strom Thurmond staged a record 24-hour filibuster speech</li><li>Lyndon B. Johnson kept all-white jury trials for accused registrars → gutted the 1957 Act’s enforcement power</li><li>Even after the 1960 Act allowed record checks, Southern Black registration rose under three percent</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Southern Democrats fiercely opposed Eisenhower’s <strong>1957</strong> bill → Senator Strom Thurmond staged a record 24-hour filibuster speech</li><li>Lyndon B. Johnson kept all-white jury trials for accused registrars → gutted the <strong>1957</strong> Act’s enforcement power</li><li>Even after the <strong>1960</strong> Act allowed record checks, Southern Black registration rose under three percent</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -513,7 +605,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One primary reason white segregationists mounted 'Massive Resistance' was <strong>coordinated political defiance by 'Dixiecrats' and Southern lawmakers</strong>. Furious at the May 1954 <em>Brown v. Topeka</em> ruling, 101 Southern congressmen signed the March 1956 Southern Manifesto, condemning the Supreme Court and pledging to resist integration. In Washington, Dixiecrat senators such as Strom Thurmond—who staged a record twenty-four-hour filibuster—forced Lyndon B. Johnson to water down the Civil Rights Act of 1957 by guaranteeing all-white jury trials for accused registrars. Therefore, unified political defiance encouraged states to mount organised 'Massive Resistance' across the South between 1954 and 1960.</p><p>A second vital driver was <strong>economic intimidation organised through White Citizens' Councils</strong>. Founded in Indianola, Mississippi in July 1954 by plantation manager Robert B. Patterson, this 'uptown Klan' recruited sixty thousand respectable Mississippi bankers, planters, judges, and politicians by 1956. Rather than wearing hoods, Councils sacked Black teachers and shopkeepers, evicted tenant farmers, and blocked bank credit for anyone signing school petitions or registering to vote. Consequently, White Citizens' Councils turned political anger into practical economic control that sustained 'Massive Resistance' across the South.</p><p>Finally, segregationists maintained resistance because <strong>violent Ku Klux Klan terror and courtroom impunity deterred Black protest</strong>. Encouraged by all-white juries clearing Emmett Till's killers in sixty-seven minutes in September 1955, Klansmen burned crosses and planted over fifty bombs in Birmingham's Black neighbourhoods, even wrecking Reverend Fred Shuttlesworth's home. With sympathetic sheriffs ignoring clues and federal laws raising Black registration by under three percent after 1960, segregationists felt safe defending Jim Crow. As a result, unchecked violence and weak enforcement helped white segregationists sustain 'Massive Resistance' through 1960.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One primary reason white segregationists mounted &#39;Massive Resistance&#39; was <strong>coordinated political defiance by &#39;Dixiecrats&#39; and Southern lawmakers</strong>. Furious at the May 1954 <em>Brown v. Topeka</em> ruling, 101 Southern congressmen signed the March 1956 Southern Manifesto, condemning the Supreme Court and pledging to resist integration. In Washington, Dixiecrat senators such as Strom Thurmond—who staged a record twenty-four-hour filibuster—forced Lyndon B. Johnson to water down the Civil Rights Act of 1957 by guaranteeing all-white jury trials for accused registrars. Therefore, unified political defiance encouraged states to mount organised &#39;Massive Resistance&#39; across the South between 1954 and 1960.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second vital driver was <strong>economic intimidation organised through White Citizens&#39; Councils</strong>. Founded in Indianola, Mississippi in July 1954 by plantation manager Robert B. Patterson, this &#39;uptown Klan&#39; recruited sixty thousand respectable Mississippi bankers, planters, judges, and politicians by 1956. Rather than wearing hoods, Councils sacked Black teachers and shopkeepers, evicted tenant farmers, and blocked bank credit for anyone signing school petitions or registering to vote. Consequently, White Citizens&#39; Councils turned political anger into practical economic control that sustained &#39;Massive Resistance&#39; across the South.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, segregationists maintained resistance because <strong>violent Ku Klux Klan terror and courtroom impunity deterred Black protest</strong>. Encouraged by all-white juries clearing Emmett Till&#39;s killers in sixty-seven minutes in September 1955, Klansmen burned crosses and planted over fifty bombs in Birmingham&#39;s Black neighbourhoods, even wrecking Reverend Fred Shuttlesworth&#39;s home. With sympathetic sheriffs ignoring clues and federal laws raising Black registration by under three percent after 1960, segregationists felt safe defending Jim Crow. As a result, unchecked violence and weak enforcement helped white segregationists sustain &#39;Massive Resistance&#39; through 1960.</p>
+      </div>
         </div>
       </div>
 
@@ -532,11 +638,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Vigilante terror in Mississippi used extreme brutality against Black visitors and invaded homes without sparing children.<br><strong>Details in the source that tell me this:</strong> "dragged from his great-uncle Mose Wright's cabin at gunpoint... brutally beaten beyond recognition, shot through the head".</p><p><strong>(ii) What I can infer:</strong> Segregated Southern courts denied Black victims justice and gave white murderers total legal protection.<br><strong>Details in the source that tell me this:</strong> "an all-white male jury deliberated for just sixty-seven minutes before acquitting Roy Bryant and J.W. Milam".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Vigilante terror in Mississippi used extreme brutality against Black visitors and invaded homes without sparing children.<br><strong>Details in the source that tell me this:</strong> &quot;dragged from his great-uncle Mose Wright&#39;s cabin at gunpoint... brutally beaten beyond recognition, shot through the head&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Segregated Southern courts denied Black victims justice and gave white murderers total legal protection.<br><strong>Details in the source that tell me this:</strong> &quot;an all-white male jury deliberated for just sixty-seven minutes before acquitting Roy Bryant and J.W. Milam&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 1 Assessment &bull; Linked Digital Capstone: lesson_1_4</span>
@@ -563,7 +678,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Source B is highly useful for an enquiry into why opposition slowed civil rights progress in 1954–59 because it exposes the lethal racist violence used to intimidate Black Southerners. Reporting the 'TERROR LYNCHING' of 14-year-old Emmett Till, it describes his 'mutilated, bullet-shattered body' dragged from the Tallahatchie River with a '75-pound cotton gin fan barbed-wired to his neck', and his mother insisting on an open-casket funeral seen by 50,000 mourners. From my own knowledge, Roy Bryant and J.W. Milam kidnapped and shot Till after he allegedly whistled at Carolyn Bryant, and despite Moses Wright identifying them in Sumner, an all-white jury cleared both killers in sixty-seven minutes. Published on 10 September 1955 by <em>The Chicago Defender</em> to outrage Northern readers, its emotional campaigning purpose highlights both Southern brutality and Washington's failure to protect Black lives.</p><p>Source C adds crucial political evidence by showing why federal laws failed to break Southern resistance. Public Law 85-315 sets up 'a Commission on Civil Rights' and allows the Attorney General to seek 'a civil action for preventive relief' on voting rights. While it looks constructive on paper, context exposes its weakness: Southern Dixiecrats like Senator Strom Thurmond, who staged a 24-hour filibuster, forced Lyndon Johnson to water down enforcement and guarantee all-white jury trials for accused registrars, leaving Black voter growth under three percent even after 1960. Enacted on 9 September 1957 as a reluctant political compromise, Source C proves why weak federal legislation failed to overcome Southern obstruction.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for an enquiry into why opposition slowed civil rights progress in 1954–59 because it exposes the lethal racist violence used to intimidate Black Southerners. Reporting the &#39;TERROR LYNCHING&#39; of 14-year-old Emmett Till, it describes his &#39;mutilated, bullet-shattered body&#39; dragged from the Tallahatchie River with a &#39;75-pound cotton gin fan barbed-wired to his neck&#39;, and his mother insisting on an open-casket funeral seen by 50,000 mourners. From my own knowledge, Roy Bryant and J.W. Milam kidnapped and shot Till after he allegedly whistled at Carolyn Bryant, and despite Moses Wright identifying them in Sumner, an all-white jury cleared both killers in sixty-seven minutes. Published on 10 September 1955 by <em>The Chicago Defender</em> to outrage Northern readers, its emotional campaigning purpose highlights both Southern brutality and Washington&#39;s failure to protect Black lives.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C adds crucial political evidence by showing why federal laws failed to break Southern resistance. Public Law 85-315 sets up &#39;a Commission on Civil Rights&#39; and allows the Attorney General to seek &#39;a civil action for preventive relief&#39; on voting rights. While it looks constructive on paper, context exposes its weakness: Southern Dixiecrats like Senator Strom Thurmond, who staged a 24-hour filibuster, forced Lyndon Johnson to water down enforcement and guarantee all-white jury trials for accused registrars, leaving Black voter growth under three percent even after 1960. Enacted on 9 September 1957 as a reluctant political compromise, Source C proves why weak federal legislation failed to overcome Southern obstruction.</p>
+      </div>
         </div>
       </div>
 
@@ -580,7 +704,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The main difference is that Interpretation 1 argues progress was stalled mainly by violent terror and all-white jury acquittals, whereas Interpretation 2 blames organised institutional obstruction by white elites and weak federal laws. Interpretation 1 claims progress "was stalled above all by raw physical terror", citing KKK bombings, "the brutal 1955 lynching of fourteen-year-old Emmett Till", and "all-white juries" clearing killers. Conversely, Interpretation 2 blames "organised institutional obstruction by respectable white elites combined with timid federal legislation", stressing "White Citizens' Councils", the "1956 Southern Manifesto", and senators who "diluted the Civil Rights Act of 1957".</p></p>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues progress was stalled mainly by violent terror and all-white jury acquittals, whereas Interpretation 2 blames organised institutional obstruction by white elites and weak federal laws. Interpretation 1 claims progress &quot;was stalled above all by raw physical terror&quot;, citing KKK bombings, &quot;the brutal 1955 lynching of fourteen-year-old Emmett Till&quot;, and &quot;all-white juries&quot; clearing killers. Conversely, Interpretation 2 blames &quot;organised institutional obstruction by respectable white elites combined with timid federal legislation&quot;, stressing &quot;White Citizens&#39; Councils&quot;, the &quot;1956 Southern Manifesto&quot;, and senators who &quot;diluted the Civil Rights Act of 1957&quot;.</p>
         </div>
       </div>
 
@@ -596,7 +720,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Interpretations 1 and 2 give different views because the historians focused on different primary sources when explaining Southern opposition in 1954–59. Interpretation 1 gave weight to press reports of racial violence such as Source B, <em>The Chicago Defender</em> account of the "TERROR LYNCHING" of Emmett Till and his "mutilated, bullet-shattered body", supporting its focus on "raw physical terror". By contrast, Interpretation 2 gave greater weight to federal statutory evidence like Source C, the Civil Rights Act of 1957 limited to "a Commission on Civil Rights" and civil injunctions, supporting its argument that weak federal laws stayed "largely toothless".</p></p>
+          <p class="wagoll-single-p">Interpretations 1 and 2 give different views because the historians focused on different primary sources when explaining Southern opposition in 1954–59. Interpretation 1 gave weight to press reports of racial violence such as Source B, <em>The Chicago Defender</em> account of the &quot;TERROR LYNCHING&quot; of Emmett Till and his &quot;mutilated, bullet-shattered body&quot;, supporting its focus on &quot;raw physical terror&quot;. By contrast, Interpretation 2 gave greater weight to federal statutory evidence like Source C, the Civil Rights Act of 1957 limited to &quot;a Commission on Civil Rights&quot; and civil injunctions, supporting its argument that weak federal laws stayed &quot;largely toothless&quot;.</p>
         </div>
       </div>
 
@@ -616,12 +740,31 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;"><p>I agree with Interpretation 2 to a large extent because institutional obstruction by respectable white elites and weak federal legislation systematically paralysed civil rights reform across every Southern state, even where mob violence was less frequent.</p><p>Interpretation 2 argues convincingly that progress was blocked by "organised institutional obstruction by respectable white elites combined with timid federal legislation". The author conveys this view through sharp political phrasing—contrasting "respectable white elites" with "largely toothless" federal statutes—to show that opposition came from inside the legal system rather than only hooded extremists. From my own knowledge, White Citizens' Councils, founded by Robert B. Patterson in July 1954, grew into an 'uptown Klan' of 60,000 Mississippi bankers, planters, and judges who sacked Black teachers, evicted sharecroppers, and denied bank credit to voters. Meanwhile, "101 congressmen signed the 1956 Southern Manifesto" and Dixiecrats like Strom Thurmond used a 24-hour filibuster to make Lyndon Johnson weaken the 1957 Civil Rights Act with all-white jury trials, keeping Black voter gains under three percent even after 1960.</p><p>However, Interpretation 1 provides an essential counter-argument by showing that "raw physical terror and the certainty that white killers would never be punished" enforced segregation wherever economic threats failed. Its stark, dramatic language ("raw physical terror", "lethal price") focuses on the sheer fear faced by ordinary Black families. Context confirms that after Roy Bryant and J.W. Milam beat and shot fourteen-year-old Emmett Till in August 1955, an all-white Sumner jury cleared them in sixty-seven minutes despite Moses Wright's brave testimony, and they boasted of the murder in <em>Look</em> magazine. Alongside over fifty KKK bombings in 'Bombingham' (Birmingham) and the bombing of Fred Shuttlesworth's home, courtroom impunity made open protest life-threatening.</p><p>In conclusion, judged by how resistance operated day-to-day across the entire region, I agree with Interpretation 2 to a large extent. Klan violence and all-white jury acquittals (Interpretation 1) acted as a brutal deterrent in rural strongholds like Mississippi, yet it was the legal, economic, and congressional machinery of White Citizens' Councils, the Southern Manifesto, and the diluted 1957 Civil Rights Act (Interpretation 2) that systematically kept Jim Crow intact between 1954 and 1959.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Introduction — Line of Argument</div>
+        <p>I agree with Interpretation 2 to a large extent because institutional obstruction by respectable white elites and weak federal legislation systematically paralysed civil rights reform across every Southern state, even where mob violence was less frequent.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 argues convincingly that progress was blocked by &quot;organised institutional obstruction by respectable white elites combined with timid federal legislation&quot;. The author conveys this view through sharp political phrasing—contrasting &quot;respectable white elites&quot; with &quot;largely toothless&quot; federal statutes—to show that opposition came from inside the legal system rather than only hooded extremists. From my own knowledge, White Citizens&#39; Councils, founded by Robert B. Patterson in July 1954, grew into an &#39;uptown Klan&#39; of 60,000 Mississippi bankers, planters, and judges who sacked Black teachers, evicted sharecroppers, and denied bank credit to voters. Meanwhile, &quot;101 congressmen signed the 1956 Southern Manifesto&quot; and Dixiecrats like Strom Thurmond used a 24-hour filibuster to make Lyndon Johnson weaken the 1957 Civil Rights Act with all-white jury trials, keeping Black voter gains under three percent even after 1960.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Competing Factor</div>
+        <p>However, Interpretation 1 provides an essential counter-argument by showing that &quot;raw physical terror and the certainty that white killers would never be punished&quot; enforced segregation wherever economic threats failed. Its stark, dramatic language (&quot;raw physical terror&quot;, &quot;lethal price&quot;) focuses on the sheer fear faced by ordinary Black families. Context confirms that after Roy Bryant and J.W. Milam beat and shot fourteen-year-old Emmett Till in August 1955, an all-white Sumner jury cleared them in sixty-seven minutes despite Moses Wright&#39;s brave testimony, and they boasted of the murder in <em>Look</em> magazine. Alongside over fifty KKK bombings in &#39;Bombingham&#39; (Birmingham) and the bombing of Fred Shuttlesworth&#39;s home, courtroom impunity made open protest life-threatening.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, judged by how resistance operated day-to-day across the entire region, I agree with Interpretation 2 to a large extent. Klan violence and all-white jury acquittals (Interpretation 1) acted as a brutal deterrent in rural strongholds like Mississippi, yet it was the legal, economic, and congressional machinery of White Citizens&#39; Councils, the Southern Manifesto, and the diluted 1957 Civil Rights Act (Interpretation 2) that systematically kept Jim Crow intact between 1954 and 1959.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

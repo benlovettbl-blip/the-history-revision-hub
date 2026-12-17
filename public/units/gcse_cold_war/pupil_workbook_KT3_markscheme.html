@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,149 +70,376 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 3: The End of the Cold War, 1970–91
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P4 / 1HI0/P4)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 3: The End of the Cold War, 1970–91
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P4 / 1HI0/P4)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Citizens Atop the Berlin Wall Before the Brandenburg Gate (November 1989)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • Edexcel 1HI0/P4 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>Did the Cold War end primarily because of Ronald Reagan’s military pressure or Mikhail Gorbachev’s internal reforms?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Citizens Atop the Berlin Wall Before the Brandenburg Gate (November 1989)) — Class Discussion:</strong> <em>Did the Cold War end primarily because of Ronald Reagan’s military pressure or Mikhail Gorbachev’s internal reforms?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Détente in the 1970s — SALT 1, the Helsinki Accords &amp; SALT 2, 1970–79</td>
+          <td>Fear of <strong>Mutually Assured Destruction</strong> after <strong>1962</strong> pushed both superpowers to curb ruinous nuclear spending</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Soviet Invasion of Afghanistan, Olympic Boycotts &amp; Reagan’s ‘Second Cold War’, 1979–85</td>
+          <td>PDPA secular reforms sparked <strong>Mujahideen</strong> guerrilla revolt, worsened when Hafizullah Amin murdered Taraki in <strong>September 1979</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Gorbachev’s ‘New Thinking’ &amp; The Superpower Summits, 1985–89</td>
+          <td>State plans left rusting plants, falling oil cash, poor goods, and long food queues across the Soviet Union</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Collapse of Eastern Europe, Fall of the Berlin Wall &amp; End of the USSR, 1989–91</td>
+          <td>Gorbachev’s <strong>Sinatra Doctrine</strong> ended Red Army intervention → let Warsaw Pact states choose their own path</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Détente in the 1970s — SALT 1, the Helsinki Accords &amp; SALT 2, 1970–79</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How genuinely did Détente ease superpower rivalry between 1970 and 1979?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Helsinki Accords (1975). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1970–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the USA and USSR both pursue Détente in the early 1970s?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fear of <strong>Mutually Assured Destruction</strong> after <strong>1962</strong> pushed both superpowers to curb ruinous nuclear spending</li><li>Vietnam cost over $150 billion and <strong>58,000</strong> US lives → sparked inflation and protests under Nixon</li><li>Brezhnev needed Western grain imports and modern technology to rescue stagnant Soviet living standards</li><li>Sino-Soviet border clashes and Nixon’s <strong>February 1972</strong> China visit made Moscow fear diplomatic isolation</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 1972</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Nixon and Brezhnev agree and leave out in SALT 1 in 1972?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>May 1972</strong> ABM Treaty restricted each side to two defensive sites → preserved nuclear deterrence</li><li>A five-year Interim Agreement froze strategic ICBM and submarine-launched SLBM launchers at existing totals</li><li>The Basic Principles Agreement committed Washington and Moscow to avoid military clashes and uphold peaceful coexistence</li><li>Omitted MIRVs and froze rather than cut launchers → warhead stockpiles kept multiplying in the 1970s</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–July 1975</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did superpower cooperation deepen between 1973 and July 1975?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Reciprocal <strong>1973</strong> Washington and <strong>1974</strong> Moscow summits produced agreements on trade, agriculture, and preventing nuclear war</li><li>Millions of tonnes of American grain shipped to Soviet ports → eased severe domestic food shortages</li><li><strong>July 1975</strong> Apollo–Soyuz docking linked Stafford and Leonov in orbit → symbolised partnership replacing space rivalry</li><li>Beneath televised warmth, secret superpower rivalry persisted across the Middle East and developing nations</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1975</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the August 1975 Helsinki Accords reward and embarrass the USSR?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Basket 1 recognised post-<strong>1945</strong> borders and East Germany → secured Western acceptance of Moscow’s Eastern Bloc</li><li>Basket 2 expanded East–West commercial trade, industrial technology transfers, and joint scientific research</li><li>Basket 3 pledged all 35 nations to respect free speech, religion, press access, and movement</li><li>Soviet Helsinki Watch groups and Czech Charter 77 exposed political arrests → embarrassed Brezhnev internationally</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1977–1979</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused Détente and SALT 2 to falter under Jimmy Carter by 1979?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Carter backed dissident Sakharov and linked trade to human rights → Brezhnev resented internal meddling</li><li>Soviet-backed interventions in Angola and Ethiopia plus new SS-20 missiles inflamed anti-<strong>Détente</strong> US Senators</li><li><strong>June 1979</strong> <strong>SALT 2</strong> capped launchers at <strong>2,400</strong> and curbed MIRVs, but Senate hawks blocked ratification</li><li>Moscow’s <strong>December 1979</strong> invasion of Afghanistan led Carter to withdraw <strong>SALT 2</strong> in <strong>January 1980</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Helsinki Accords (1975). [4 marks]</div>
+        </div>
         <div class="model-box">
           
-          <div class="wagoll-label" style="">Option A (4/4): Basket 3 Human Rights → Charter 77 & Strained Détente:</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of the August 1975 Helsinki Accords was the growth of organised human-rights monitoring that publicly embarrassed Moscow. Because Basket 3 committed all 35 signatory states to uphold freedom of speech, religion, and movement, courageous activists formed Helsinki Watch inside the USSR and Charter 77 in Czechoslovakia, exposing Soviet arrests and straining relations under President Jimmy Carter.</p>
+          <div class="wagoll-label" style="">Option A (4/4): Basket 3 Human Rights → Charter 77 &amp; Strained Détente:</div>
+          <p class="wagoll-single-p">One major consequence of the August 1975 Helsinki Accords was the growth of organised human-rights monitoring that publicly embarrassed Moscow. Because Basket 3 committed all 35 signatory states to uphold freedom of speech, religion, and movement, courageous activists formed Helsinki Watch inside the USSR and Charter 77 in Czechoslovakia, exposing Soviet arrests and straining relations under President Jimmy Carter.</p>
 
           <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Basket 1 Post-War Borders → Recognition of East Germany:</div>
-          <p style="margin: 0 0 8px 0;">One significant consequence of the August 1975 Helsinki Accords was formal Western recognition of Moscow’s post-1945 territorial sphere in Eastern Europe. Under Basket 1, US President Gerald Ford, Leonid Brezhnev, and 33 other leaders declared post-war European frontiers inviolable and officially recognised Communist East Germany, temporarily easing long-standing Soviet security fears over a divided continent.</p>
+          <p class="wagoll-single-p">One significant consequence of the August 1975 Helsinki Accords was formal Western recognition of Moscow’s post-1945 territorial sphere in Eastern Europe. Under Basket 1, US President Gerald Ford, Leonid Brezhnev, and 33 other leaders declared post-war European frontiers inviolable and officially recognised Communist East Germany, temporarily easing long-standing Soviet security fears over a divided continent.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of détente in the 1970s. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of détente in the 1970s. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; SALT 1 (1972) &bull; SALT 2 (1979)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Drained by the $150 billion Vietnam War and fearing Mutually Assured Destruction, President Richard Nixon and adviser Henry Kissinger pursued détente—while Leonid Brezhnev urgently needed Western grain and technology and feared diplomatic isolation after Nixon visited Communist China in February 1972. This directly produced the May 1972 Moscow Summit, where Nixon and Brezhnev signed SALT 1: the ABM Treaty limited each side to two Anti-Ballistic Missile sites, the Interim Agreement froze ICBM and SLBM launchers for five years, and the Basic Principles Agreement pledged peaceful coexistence, although multi-warhead MIRVs remained unrestricted.</p><p>Building on SALT 1, follow-up summits in 1973 and 1974 plus massive US grain sales warmed relations, culminating in the televised July 1975 Apollo–Soyuz orbital handshake between Thomas Stafford and Alexei Leonov. One month later, Gerald Ford, Brezhnev, and 33 other leaders signed the August 1975 Helsinki Accords: while Basket 1 recognised post-war European borders and Basket 2 boosted trade, Basket 3’s human-rights pledges unexpectedly inspired Soviet Helsinki Watch and Czech Charter 77 dissidents to expose Kremlin arrests.</p><p>Consequently, trust frayed from 1977 when President Jimmy Carter openly backed dissidents like Andrei Sakharov while US senators condemned Soviet SS-20 missiles and interventions in Angola and Ethiopia. Although Carter and Brezhnev signed SALT 2 in June 1979 capping strategic launchers at 2,400, Senate opposition stalled ratification until the December 1979 Soviet invasion of Afghanistan led Carter to withdraw SALT 2, ending détente.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Drained by the $150 billion Vietnam War and fearing Mutually Assured Destruction, President Richard Nixon and adviser Henry Kissinger pursued détente—while Leonid Brezhnev urgently needed Western grain and technology and feared diplomatic isolation after Nixon visited Communist China in February 1972. This directly produced the May 1972 Moscow Summit, where Nixon and Brezhnev signed SALT 1: the ABM Treaty limited each side to two Anti-Ballistic Missile sites, the Interim Agreement froze ICBM and SLBM launchers for five years, and the Basic Principles Agreement pledged peaceful coexistence, although multi-warhead MIRVs remained unrestricted.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Building on SALT 1, follow-up summits in 1973 and 1974 plus massive US grain sales warmed relations, culminating in the televised July 1975 Apollo–Soyuz orbital handshake between Thomas Stafford and Alexei Leonov. One month later, Gerald Ford, Brezhnev, and 33 other leaders signed the August 1975 Helsinki Accords: while Basket 1 recognised post-war European borders and Basket 2 boosted trade, Basket 3’s human-rights pledges unexpectedly inspired Soviet Helsinki Watch and Czech Charter 77 dissidents to expose Kremlin arrests.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, trust frayed from 1977 when President Jimmy Carter openly backed dissidents like Andrei Sakharov while US senators condemned Soviet SS-20 missiles and interventions in Angola and Ethiopia. Although Carter and Brezhnev signed SALT 2 in June 1979 capping strategic launchers at 2,400, Senate opposition stalled ratification until the December 1979 Soviet invasion of Afghanistan led Carter to withdraw SALT 2, ending détente.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Soviet Invasion of Afghanistan, Olympic Boycotts &amp; Reagan’s ‘Second Cold War’, 1979–85</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did superpower relations plunge from Détente into a dangerous ‘Second Cold War’ between 1979 and 1985?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Carter Doctrine (1980). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1978–Dec 1979</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Brezhnev order the Soviet invasion of Afghanistan in December 1979?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>PDPA secular reforms sparked <strong>Mujahideen</strong> guerrilla revolt, worsened when Hafizullah Amin murdered Taraki in <strong>September 1979</strong></li><li>Following Iran’s <strong>1979</strong> Revolution, Brezhnev feared Islamic fundamentalism spreading to <strong>30 million</strong> Soviet Central Asian Muslims</li><li>Suspecting Amin of US contacts, Soviet forces killed him in <strong>December 1979</strong> and installed Babrak Karmal</li><li>Brezhnev invoked the Brezhnev Doctrine to prevent a bordering pro-Soviet Communist regime from collapsing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan 1980</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Jimmy Carter retaliate against the USSR in January 1980?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stated the <strong>Carter Doctrine</strong> on <strong>23 January 1980</strong>, vowing force to block Soviet advances near the Persian Gulf</li><li>Formed a fast-strike unit, hiked defence spending 5 per cent, and pulled SALT 2 from the US Senate</li><li>Slapped a tough grain ban on the USSR and halted computer and oil-rig sales</li><li>Sent secret cash and weapons through Pakistan via <strong>Operation Cyclone</strong> to arm Afghan <strong>Mujahideen</strong> fighters</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1980 &amp; 1984</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did the 1980 and 1984 Olympic boycotts deepen rivalry?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Carter led over 60 nations to stay away from the <strong>1980</strong> Moscow Olympics after Brezhnev ignored his Kabul deadline</li><li>America held rival games in Philadelphia, spoiling Moscow’s costly showpiece</li><li>British teams still raced under the Olympic flag, yet Soviet leaders hated the public slight</li><li>Blaming anti-Soviet hysteria in <strong>May 1984</strong>, the USSR and 14 allies stayed away from Los Angeles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1981–Mar 1983</div></td>
+        <td style="width: 32%; font-weight: 700;">What policies launched Ronald Reagan’s Second Cold War between 1981 and 1983?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dismissing Détente, Reagan launched a $1 trillion defence build-up to confront Moscow from overwhelming strength</li><li>Funded B-1 bombers, Trident submarines, stealth aircraft, neutron bombs, and European Pershing II and Cruise missiles</li><li>Branded the USSR an Evil Empire in <strong>March 1983</strong> → turned diplomacy into open ideological confrontation</li><li><strong>Reagan Doctrine</strong> armed anti-communist insurgents from Nicaragua’s Contras to Stinger missiles for Afghan <strong>Mujahideen</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">23 Mar 1983–1985</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused Reagan’s 1983 Strategic Defence Initiative to alarm Moscow?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>March 1983</strong> Star Wars plan proposed space-based lasers to intercept Soviet ICBMs before hitting America</li><li>Bypassed the <strong>1972</strong> ABM Treaty and overturned Mutually Assured Destruction by shielding only the United States</li><li>Kremlin leaders feared an orbital shield would cancel out Soviet deterrence and hand Washington first-strike capability</li><li>Lacking advanced microchips and supercomputers, Moscow knew competing in space weapons would bankrupt the USSR</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Carter Doctrine (1980). [4 marks]</div>
+        </div>
         <div class="model-box">
           
-          <div class="wagoll-label" style="">Option A (4/4): End of Détente → Olympic Boycott & Second Cold War:</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of the Carter Doctrine in January 1980 was the formal end of 1970s détente and the launch of the "Second Cold War". Pledging US military force via a Rapid Deployment Force to block Soviet expansion toward Persian Gulf oil, President Carter shelved SALT 2, led over 60 nations in boycotting the 1980 Moscow Olympics, and set the stage for Ronald Reagan’s massive military build-up.</p>
+          <div class="wagoll-label" style="">Option A (4/4): End of Détente → Olympic Boycott &amp; Second Cold War:</div>
+          <p class="wagoll-single-p">One major consequence of the Carter Doctrine in January 1980 was the formal end of 1970s détente and the launch of the &quot;Second Cold War&quot;. Pledging US military force via a Rapid Deployment Force to block Soviet expansion toward Persian Gulf oil, President Carter shelved SALT 2, led over 60 nations in boycotting the 1980 Moscow Olympics, and set the stage for Ronald Reagan’s massive military build-up.</p>
 
-          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Sanctions & Covert Proxy Aid:</div>
-          <p style="margin: 0 0 8px 0;">One immediate consequence of the January 1980 Carter Doctrine was sweeping economic and covert retaliation against the Soviet Union. Backing his warning over the Persian Gulf with action, Jimmy Carter withdrew SALT 2 from the Senate, banned US grain and computer exports to Moscow, and armed Afghan Mujahideen fighters through Pakistan under CIA Operation Cyclone.</p>
+          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Sanctions &amp; Covert Proxy Aid:</div>
+          <p class="wagoll-single-p">One immediate consequence of the January 1980 Carter Doctrine was sweeping economic and covert retaliation against the Soviet Union. Backing his warning over the Persian Gulf with action, Jimmy Carter withdrew SALT 2 from the Senate, banned US grain and computer exports to Moscow, and armed Afghan Mujahideen fighters through Pakistan under CIA Operation Cyclone.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Strategic Defence Initiative (SDI) for US-Soviet relations. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Strategic Defence Initiative (SDI) for US-Soviet relations. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, Ronald Reagan’s March 1983 Strategic Defence Initiative (SDI) was strategically important for US–Soviet relations because it threatened to overturn Mutually Assured Destruction (MAD) and deepened distrust during the Second Cold War. By proposing orbiting space satellites armed with lasers to destroy Soviet ICBMs in flight before hitting America, SDI bypassed the 1972 ABM Treaty and threatened to make the USSR’s nuclear arsenal obsolete. Consequently, elderly Kremlin leaders Yuri Andropov and Konstantin Chernenko feared Washington was seeking a nuclear first-strike shield against Moscow. Therefore, SDI severely destabilised US–Soviet relations between 1983 and 1985 by raising mutual suspicion and blocking early arms compromises.</p><p>Second, SDI was decisively important because it exposed the severe economic and technological weakness of the USSR, shifting Cold War leverage decisively toward Washington. Already drained by a costly war in Afghanistan and starved of Western computer technology since 1980, the stagnant Soviet economy lagged far behind America in microchips and faced economic bankruptcy if it tried to match "Star Wars". As a result, SDI transformed US–Soviet relations in the late 1980s because realising the USSR could not compete forced Mikhail Gorbachev to pursue summit diplomacy and nuclear arms cuts.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Ronald Reagan’s March 1983 Strategic Defence Initiative (SDI) was strategically important for US–Soviet relations because it threatened to overturn Mutually Assured Destruction (MAD) and deepened distrust during the Second Cold War. By proposing orbiting space satellites armed with lasers to destroy Soviet ICBMs in flight before hitting America, SDI bypassed the 1972 ABM Treaty and threatened to make the USSR’s nuclear arsenal obsolete. Consequently, elderly Kremlin leaders Yuri Andropov and Konstantin Chernenko feared Washington was seeking a nuclear first-strike shield against Moscow. Therefore, SDI severely destabilised US–Soviet relations between 1983 and 1985 by raising mutual suspicion and blocking early arms compromises.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, SDI was decisively important because it exposed the severe economic and technological weakness of the USSR, shifting Cold War leverage decisively toward Washington. Already drained by a costly war in Afghanistan and starved of Western computer technology since 1980, the stagnant Soviet economy lagged far behind America in microchips and faced economic bankruptcy if it tried to match &quot;Star Wars&quot;. As a result, SDI transformed US–Soviet relations in the late 1980s because realising the USSR could not compete forced Mikhail Gorbachev to pursue summit diplomacy and nuclear arms cuts.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Gorbachev’s ‘New Thinking’ &amp; The Superpower Summits, 1985–89</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did Mikhail Gorbachev’s ‘New Thinking’ and superpower summit diplomacy transform US–Soviet relations between 1985 and 1989?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of Gorbachev’s ‘new thinking’ for US-Soviet relations (1985–89). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 1985</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the Soviet Union facing severe internal crisis by March 1985?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>State plans left rusting plants, falling oil cash, poor goods, and long food queues across the Soviet Union</li><li>Racing against Reagan’s Star Wars ate <strong>25%</strong> of GDP while bailing out broke Eastern Bloc allies</li><li>The endless war in Afghanistan bled billion a year from Soviet coffers and cost <strong>15,000</strong> lives</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1985–1988</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Gorbachev try to reform communism through Perestroika and Glasnost?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A committed Marxist-Leninist, Gorbachev designed <strong>New Thinking</strong> to modernise and save communism rather than abolish it</li><li><strong>Perestroika</strong> relaxed state quotas, legalised small private cooperatives in <strong>1987–88</strong>, and invited Western joint ventures</li><li><strong>Glasnost</strong> loosened censorship so media could expose Stalinist terror, corruption, economic waste, and <strong>Chernobyl</strong></li><li>Freed exiled dissident Andrei Sakharov in <strong>December 1986</strong> and introduced <strong>1989</strong> multi-candidate Congress elections</li><li><strong>April 1986</strong> <strong>Chernobyl</strong> disaster exposed cover-ups and accelerated <strong>Glasnost</strong> media openness</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1985–Oct 1986</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Reagan and Gorbachev achieve at Geneva and Reykjavik by October 1986?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>November 1985</strong> Geneva fireside talks forged warm personal trust between Reagan and Gorbachev</li><li>Geneva joint statement declared that a nuclear war cannot be won and must never be fought</li><li>At Reykjavik in <strong>October 1986</strong>, Gorbachev proposed 50 per cent strategic cuts and abolishing ballistic missiles</li><li>Reykjavik collapsed without an accord because Reagan refused Gorbachev’s demand to confine Star Wars to laboratories</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June–Dec 1987</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused the December 1987 INF Treaty to mark a historic breakthrough?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Advised Star Wars was unproven and cheap to counter, Gorbachev uncoupled missile talks in <strong>February 1987</strong></li><li>Reagan’s <strong>June 1987</strong> Brandenburg Gate speech challenged Gorbachev to prove his sincerity on European freedom</li><li><strong>December 1987</strong> Washington <strong>INF Treaty</strong> abolished all land-based missiles with ranges of 500 to <strong>5,500</strong> km</li><li>Destroyed over <strong>2,600</strong> Soviet SS-20 and US Pershing II and Cruise missiles under intrusive on-site inspections</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1988–Dec 1989</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did Soviet policy between 1988 and December 1989 end rivalry?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Visiting Moscow in mid-<strong>1988</strong>, Reagan declared the USSR was no longer an Evil Empire</li><li>Gorbachev’s <strong>December 1988</strong> UN speech cut <strong>500,000</strong> troops and renounced the <strong>1968</strong> Brezhnev Doctrine</li><li>Full Soviet withdrawal from Afghanistan in <strong>February 1989</strong> removed a major barrier to Western trust</li><li>Gorbachev and President Bush declared the Cold War officially over at the <strong>December 1989</strong> <strong>Malta Summit</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of Gorbachev’s ‘new thinking’ for US-Soviet relations (1985–89). [4 marks]</div>
+        </div>
         <div class="model-box">
           
           <div class="wagoll-label" style="">Option A (4/4): Arms Cuts → December 1987 INF Treaty:</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of Gorbachev’s ‘new thinking’ was a historic nuclear disarmament breakthrough between Washington and Moscow. Needing to slash military spending consuming 25% of Soviet GDP to fund domestic perestroika, Gorbachev uncoupled talks from SDI and signed the December 1987 INF Treaty with Ronald Reagan, destroying over 2,600 intermediate-range missiles under mutual on-site inspections.</p>
+          <p class="wagoll-single-p">One major consequence of Gorbachev’s ‘new thinking’ was a historic nuclear disarmament breakthrough between Washington and Moscow. Needing to slash military spending consuming 25% of Soviet GDP to fund domestic perestroika, Gorbachev uncoupled talks from SDI and signed the December 1987 INF Treaty with Ronald Reagan, destroying over 2,600 intermediate-range missiles under mutual on-site inspections.</p>
 
-          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Ending Interventions → Feb 1989 Afghan Exit & Malta Summit:</div>
-          <p style="margin: 0 0 8px 0;">One decisive consequence of Gorbachev’s ‘new thinking’ was the end of Soviet military interventions abroad, transforming American trust. By announcing unilateral cuts of 500,000 Red Army troops and abandoning the Brezhnev Doctrine at the UN in December 1988 before completing withdrawal from Afghanistan in February 1989, Gorbachev enabled President Bush to declare the Cold War over at Malta.</p>
+          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Ending Interventions → Feb 1989 Afghan Exit &amp; Malta Summit:</div>
+          <p class="wagoll-single-p">One decisive consequence of Gorbachev’s ‘new thinking’ was the end of Soviet military interventions abroad, transforming American trust. By announcing unilateral cuts of 500,000 Red Army troops and abandoning the Brezhnev Doctrine at the UN in December 1988 before completing withdrawal from Afghanistan in February 1989, Gorbachev enabled President Bush to declare the Cold War over at Malta.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events in how Reagan and Gorbachev reduced superpower tensions in the years 1985–89. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events in how Reagan and Gorbachev reduced superpower tensions in the years 1985–89. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Gorbachev’s ‘new thinking’ &bull; Reagan and the Strategic Defence Initiative (SDI)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Inheriting rusting factories, the $8 billion-a-year war in Afghanistan, and defence spending absorbing around 25% of GDP in March 1985, Mikhail Gorbachev launched "New Thinking"—perestroika (economic restructuring) and glasnost (political openness)—which urgently required lower military bills. This drove Gorbachev to meet President Ronald Reagan at the November 1985 Geneva Summit, where fireside talks built personal warmth and a joint pledge that "nuclear war cannot be won and must never be fought".</p><p>Momentum stalled temporarily at the October 1986 Reykjavik Summit, where Gorbachev proposed abolishing ballistic missiles within ten years provided Reagan confined SDI to laboratories, causing talks to collapse when Reagan refused to scrap SDI. However, after Soviet scientists advised in February 1987 that SDI was unproven and cheaper to counter than match, Gorbachev uncoupled missile treaties from Star Wars. Four months after Reagan urged in Berlin to "tear down this wall", both leaders signed the landmark December 1987 INF Treaty in Washington, destroying over 2,600 SS-20, Pershing II, and Cruise missiles (500–5,500 km range) under strict on-site inspections.</p><p>Consequently, reconciliation accelerated across 1988–89. After Reagan walked Red Square at the May–June 1988 Moscow Summit and dropped his "Evil Empire" label, Gorbachev used his December 1988 UN speech to cut 500,000 troops and end the Brezhnev Doctrine, withdrew from Afghanistan in February 1989, and joined George H. W. Bush at Malta in December 1989 to declare the Cold War over.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Inheriting rusting factories, the $8 billion-a-year war in Afghanistan, and defence spending absorbing around 25% of GDP in March 1985, Mikhail Gorbachev launched &quot;New Thinking&quot;—perestroika (economic restructuring) and glasnost (political openness)—which urgently required lower military bills. This drove Gorbachev to meet President Ronald Reagan at the November 1985 Geneva Summit, where fireside talks built personal warmth and a joint pledge that &quot;nuclear war cannot be won and must never be fought&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Momentum stalled temporarily at the October 1986 Reykjavik Summit, where Gorbachev proposed abolishing ballistic missiles within ten years provided Reagan confined SDI to laboratories, causing talks to collapse when Reagan refused to scrap SDI. However, after Soviet scientists advised in February 1987 that SDI was unproven and cheaper to counter than match, Gorbachev uncoupled missile treaties from Star Wars. Four months after Reagan urged in Berlin to &quot;tear down this wall&quot;, both leaders signed the landmark December 1987 INF Treaty in Washington, destroying over 2,600 SS-20, Pershing II, and Cruise missiles (500–5,500 km range) under strict on-site inspections.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, reconciliation accelerated across 1988–89. After Reagan walked Red Square at the May–June 1988 Moscow Summit and dropped his &quot;Evil Empire&quot; label, Gorbachev used his December 1988 UN speech to cut 500,000 troops and end the Brezhnev Doctrine, withdrew from Afghanistan in February 1989, and joined George H. W. Bush at Malta in December 1989 to declare the Cold War over.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 3 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -254,48 +512,109 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 3.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Collapse of Eastern Europe, Fall of the Berlin Wall &amp; End of the USSR, 1989–91</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Soviet control in Eastern Europe—and the USSR itself—collapse between 1989 and 1991?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the fall of the Berlin Wall (1989). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–Oct 1989</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Poland and Hungary break from Communist control during 1989?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Gorbachev’s <strong>Sinatra Doctrine</strong> ended Red Army intervention → let Warsaw Pact states choose their own path</li><li>Crippling Polish strikes forced General Jaruzelski to re-legalise Lech Wałęsa’s trade union <strong>Solidarity</strong> and hold elections</li><li>Winning 99 Senate seats in <strong>June 1989</strong> made <strong>Solidarity</strong>’s Tadeusz Mazowiecki Prime Minister without Kremlin interference</li><li>Reformist Hungary dismantled its barbed-wire border fence with neutral Austria between May and <strong>September 1989</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct–9 Nov 1989</div></td>
+        <td style="width: 32%; font-weight: 700;">How did protests and Schabowski bring down the Berlin Wall in 1989?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tens of thousands of East Germans fled westwards via Hungary’s newly opened frontier with Austria</li><li>With Soviet troops in barracks, <strong>70,000</strong> Leipzig protesters forced Honecker out in favour of Egon Krenz</li><li>On <strong>9 November 1989</strong>, unprepared spokesman Günter Schabowski mistakenly announced checkpoints were open immediately, without delay</li><li>Thousands surged to the Wall → outnumbered border guards refused to shoot and opened the gates</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1989–Oct 1990</div></td>
+        <td style="width: 32%; font-weight: 700;">What transformed Eastern Europe and Germany between 1989 and October 1990?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Czechoslovakia’s peaceful <strong>Velvet Revolution</strong> made Václav Havel president, while a violent uprising in Romania executed Nicolae Ceaușescu</li><li>West German Chancellor Helmut Kohl offered generous Western loans to the struggling USSR → won Gorbachev’s consent for unity</li><li>East and West Germany reunited peacefully as one democratic NATO member → ended four decades of Cold War division</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1990–Aug 1991</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Warsaw Pact end and the August 1991 coup backfire?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Elected Eastern European governments demanded Soviet troop withdrawals → ended the Warsaw Pact formally on <strong>1 July 1991</strong></li><li>Lithuania, Latvia, and Estonia declared independence in <strong>1990</strong> → pushed Gorbachev to draft a looser New Union Treaty</li><li>Communist hardliners in the <strong>Gang of Eight</strong> detained Gorbachev in Crimea on <strong>19 August 1991</strong> to save one-party rule</li><li>Russian President <strong>Boris Yeltsin</strong> climbed a tank outside parliament → rallied citizens and troops to collapse the coup in 72 hours</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dec 1991</div></td>
+        <td style="width: 32%; font-weight: 700;">In what ways did December 1991 events dissolve the USSR and Cold War?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Yeltsin suspended Russia’s Communist Party and Ukraine voted 90 per cent for independence in <strong>December 1991</strong></li><li>Russia, Ukraine, and Belarus signed the Belavezha Accords → replaced the USSR with the loose CIS</li><li>After eight more republics joined the CIS, president-without-a-state Gorbachev resigned on television on <strong>25 December 1991</strong></li><li>Splitting the USSR into fifteen states left America sole superpower and ended the Cold War</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the fall of the Berlin Wall (1989). [4 marks]</div>
+        </div>
         <div class="model-box">
           
           <div class="wagoll-label" style="">Option A (4/4): Opened Checkpoints → German Reunification in NATO (Oct 1990):</div>
-          <p style="margin: 0 0 8px 0;">One major consequence of the fall of the Berlin Wall on 9 November 1989 was the rapid collapse of Communist East Germany and formal German reunification. Once checkpoints opened freely and Mikhail Gorbachev kept Soviet troops in their barracks, West German Chancellor Helmut Kohl secured Soviet consent for East and West Germany to unite inside NATO on 3 October 1990.</p>
+          <p class="wagoll-single-p">One major consequence of the fall of the Berlin Wall on 9 November 1989 was the rapid collapse of Communist East Germany and formal German reunification. Once checkpoints opened freely and Mikhail Gorbachev kept Soviet troops in their barracks, West German Chancellor Helmut Kohl secured Soviet consent for East and West Germany to unite inside NATO on 3 October 1990.</p>
 
-          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Peaceful Precedent → Velvet & Romanian Revolutions (1989):</div>
-          <p style="margin: 0 0 8px 0;">One decisive consequence of the fall of the Berlin Wall in November 1989 was a rapid domino collapse of remaining Communist dictatorships across Eastern Europe. Seeing Berlin’s concrete divide fall without Red Army intervention directly emboldened Czechoslovakia’s peaceful Velvet Revolution under Václav Havel and Romania’s December uprising that overthrew Nicolae Ceaușescu before the end of 1989.</p>
+          <div class="wagoll-label" style="margin-top: 8px;">Option B (4/4): Peaceful Precedent → Velvet &amp; Romanian Revolutions (1989):</div>
+          <p class="wagoll-single-p">One decisive consequence of the fall of the Berlin Wall in November 1989 was a rapid domino collapse of remaining Communist dictatorships across Eastern Europe. Seeing Berlin’s concrete divide fall without Red Army intervention directly emboldened Czechoslovakia’s peaceful Velvet Revolution under Václav Havel and Romania’s December uprising that overthrew Nicolae Ceaușescu before the end of 1989.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of Gorbachev’s ‘new thinking’ for the collapse of Soviet control of Eastern Europe. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of Gorbachev’s ‘new thinking’ for the collapse of Soviet control of Eastern Europe. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Gorbachev’s ‘new thinking’ was decisively important for the collapse of Soviet control of Eastern Europe because abandoning the 1968 Brezhnev Doctrine removed the Red Army threat that had propped up unpopular Communist regimes since 1945. Confirmed in his December 1988 UN speech and dubbed the "Sinatra Doctrine" in October 1989, Soviet non-intervention meant satellite dictatorships could no longer rely on Moscow’s tanks. Consequently, Solidarity won Poland’s June 1989 elections under Tadeusz Mazowiecki, Hungary dismantled its Austrian border fence, and unarmed crowds toppled the Berlin Wall on 9 November 1989 alongside Czechoslovakia’s Velvet Revolution. This directly explains why Gorbachev’s ‘new thinking’ triggered the collapse of Soviet control of Eastern Europe, as withdrawing military backing left satellite regimes unable to survive popular revolution.</p>
-<p style="margin: 0 0 8px 0;">Second, ‘new thinking’ was crucial because Gorbachev’s commitment to glasnost and Western economic cooperation dismantled the military alliance binding the Eastern Bloc to Moscow. Encouraging political openness emboldened opposition movements across satellite states, while Gorbachev’s need for Western loans persuaded him to accept formal German reunification inside NATO on 3 October 1990. Once newly elected democracies in Poland, Hungary, and Czechoslovakia demanded Soviet troop withdrawals, the Warsaw Pact formally dissolved on 1 July 1991. As a result, ‘new thinking’ completed the collapse of Soviet control in Eastern Europe by dismantling the Warsaw Pact alliance that had tethered the bloc to Moscow.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Gorbachev’s ‘new thinking’ was decisively important for the collapse of Soviet control of Eastern Europe because abandoning the 1968 Brezhnev Doctrine removed the Red Army threat that had propped up unpopular Communist regimes since 1945. Confirmed in his December 1988 UN speech and dubbed the &quot;Sinatra Doctrine&quot; in October 1989, Soviet non-intervention meant satellite dictatorships could no longer rely on Moscow’s tanks. Consequently, Solidarity won Poland’s June 1989 elections under Tadeusz Mazowiecki, Hungary dismantled its Austrian border fence, and unarmed crowds toppled the Berlin Wall on 9 November 1989 alongside Czechoslovakia’s Velvet Revolution. This directly explains why Gorbachev’s ‘new thinking’ triggered the collapse of Soviet control of Eastern Europe, as withdrawing military backing left satellite regimes unable to survive popular revolution.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, ‘new thinking’ was crucial because Gorbachev’s commitment to glasnost and Western economic cooperation dismantled the military alliance binding the Eastern Bloc to Moscow. Encouraging political openness emboldened opposition movements across satellite states, while Gorbachev’s need for Western loans persuaded him to accept formal German reunification inside NATO on 3 October 1990. Once newly elected democracies in Poland, Hungary, and Czechoslovakia demanded Soviet troop withdrawals, the Warsaw Pact formally dissolved on 1 July 1991. As a result, ‘new thinking’ completed the collapse of Soviet control in Eastern Europe by dismantling the Warsaw Pact alliance that had tethered the bloc to Moscow.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; Consequence Drills: 8m)</span>
@@ -401,7 +720,7 @@
         <div class="stem-line">Explain one consequence of SALT 1 (1972). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>
+          <p class="wagoll-single-p">One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>
         </div>
 
         <div class="sub-q-header">
@@ -411,11 +730,11 @@
         <div class="stem-line">Explain one consequence of the Olympic boycotts (1980 and 1984). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the "Second Cold War". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>
+          <p class="wagoll-single-p">One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the &quot;Second Cold War&quot;. After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -433,9 +752,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p>
+          <p class="wagoll-single-p">One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second consequence was a costly decade-long guerrilla war ("the USSR’s Vietnam") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>
+          <p class="wagoll-single-p">A second consequence was a costly decade-long guerrilla war (&quot;the USSR’s Vietnam&quot;) that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>
         </div>
       </div>
 
@@ -451,14 +770,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Once Mikhail Gorbachev’s "new thinking" repudiated the Brezhnev Doctrine in 1988–89—making clear under the "Sinatra Doctrine" that Soviet tanks would no longer prop up unpopular Eastern European regimes—peaceful revolutions swept the bloc. After Solidarity won Polish elections in June 1989 and Hungary opened its border with Austria, mass protests in Leipzig forced Erich Honecker out, culminating on 9 November 1989 when Günter Schabowski’s bungled broadcast led crowds to open the Berlin Wall.</p>
-<p style="margin: 0 0 8px 0;">The fall of the Berlin Wall triggered a rapid chain reaction that ended Soviet control across Eastern Europe. Communist regimes collapsed in Czechoslovakia’s Velvet Revolution and Romania before the end of 1989, East and West Germany formally reunified inside NATO in October 1990, and newly democratic governments demanded Red Army withdrawal—bringing about the formal end of the Warsaw Pact on 1 July 1991.</p>
-<p style="margin: 0 0 8px 0;">Watching Eastern Europe break free inspired independence movements inside the USSR itself, led by Lithuania in March 1990 as Glasnost and Perestroika weakened central authority. When eight Communist hardliners ("the Gang of Eight") staged an August 1991 coup in Moscow to block Gorbachev’s New Union Treaty, Russian President Boris Yeltsin rallied crowds to defeat them; Russia, Ukraine, and Belarus formed the Commonwealth of Independent States in December 1991, forcing Gorbachev’s resignation on 25 December 1991 and ending the Soviet Union.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — First Factor / Point</div>
+        <p>Once Mikhail Gorbachev’s &quot;new thinking&quot; repudiated the Brezhnev Doctrine in 1988–89—making clear under the &quot;Sinatra Doctrine&quot; that Soviet tanks would no longer prop up unpopular Eastern European regimes—peaceful revolutions swept the bloc. After Solidarity won Polish elections in June 1989 and Hungary opened its border with Austria, mass protests in Leipzig forced Erich Honecker out, culminating on 9 November 1989 when Günter Schabowski’s bungled broadcast led crowds to open the Berlin Wall.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>The fall of the Berlin Wall triggered a rapid chain reaction that ended Soviet control across Eastern Europe. Communist regimes collapsed in Czechoslovakia’s Velvet Revolution and Romania before the end of 1989, East and West Germany formally reunified inside NATO in October 1990, and newly democratic governments demanded Red Army withdrawal—bringing about the formal end of the Warsaw Pact on 1 July 1991.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Watching Eastern Europe break free inspired independence movements inside the USSR itself, led by Lithuania in March 1990 as Glasnost and Perestroika weakened central authority. When eight Communist hardliners (&quot;the Gang of Eight&quot;) staged an August 1991 coup in Moscow to block Gorbachev’s New Union Treaty, Russian President Boris Yeltsin rallied crowds to defeat them; Russia, Ukraine, and Belarus formed the Commonwealth of Independent States in December 1991, forcing Gorbachev’s resignation on 25 December 1991 and ending the Soviet Union.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

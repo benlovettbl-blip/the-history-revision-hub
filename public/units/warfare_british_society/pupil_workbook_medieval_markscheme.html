@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,143 +70,377 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Warfare in Medieval England, c1250–c1500</h1>
+        <div style="font-size: 0.9rem; color: #fff1f2;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Warfare in Medieval England, c1250–c1500</h1>
-      <div style="font-size: 0.9rem; color: #fff1f2;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #991b1b;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Battle of Agincourt (1415) — Illuminated Chronicle Miniature (c1470–1480)</span>
+        <span class="page-pill" style="background: #991b1b;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did noble lords retain medieval army command even after foot archers and siege cannon displaced knights as battle-winners?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Battle of Agincourt (1415) — Illuminated Chronicle Miniature (c1470–1480)) — Class Discussion:</strong> <em>Why did noble lords retain medieval army command even after foot archers and siege cannon displaced knights as battle-winners?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500</td>
+          <td>Kings, earls, and barons led armies by noble birth → wealth and rank controlled military command</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500</td>
+          <td>Barons owed forty days of knight service each year → Commissioners of Array drafted villagers by wealth</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Battle of Falkirk (22 July 1298)</td>
+          <td>Wallace beat England at Stirling Bridge in <strong>1297</strong> → Edward I marched north in <strong>1298</strong> for revenge</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Battle of Agincourt (25 October 1415)</td>
+          <td>Sieging <strong>Harfleur</strong> took five weeks in damp marshes → dysentery killed or weakened thousands of English soldiers</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which weapons and tactics in battle were different in c1250 compared with c1500. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1250–1300</div></td>
+        <td style="width: 32%; font-weight: 700;">How did medieval social structure shape army composition and command?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kings, earls, and barons led armies by noble birth → wealth and rank controlled military command</li><li>Mounted knights used estate rents to buy horses and armour → fought with chivalric honour and lances</li><li>Poor peasants served on foot with bills and spears → outnumbered rich knights in every army</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1250–1450</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the longbow and schiltrons transform medieval battle tactics?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Scottish armies formed dense <strong>schiltrons</strong> with twelve-foot spears → terrified charging warhorses into swerving away</li><li>English kings hired foot archers with the six-foot yew <strong>longbow</strong> → turned common yeomen into battle winners</li><li>Trained archers fired 10 to 15 iron arrows per minute → hit targets from 250 yards</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1320–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did gunpowder and early cannon affect medieval siege warfare?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Gunpowder</strong> mixed saltpetre, charcoal, and sulphur after <strong>1320</strong> → launched early English cannon despite crude designs</li><li>Early guns could burst and kill crews → giant bombards like Mons Meg crawled on ox carts</li><li>Heavy iron and stone shot battered tall curtain walls → ended months-long starvation sieges in days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1346–1485</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did English generals dismount knights to fight on foot after 1340?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Defeats in Scotland killed costly trained destriers → English generals stopped blind frontal horse charges by <strong>1340</strong></li><li>Commanders told knights to dismount beside archers and billmen → steel plate replaced chainmail against arrows</li><li>By <strong>1460</strong> mounted riders mostly scouted, raided flanks, and chased fleeing foes → ended knight dominance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1250–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How far had English warfare genuinely changed between 1250 and 1500?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>High social rank still decided army command → kings trusted rich landowners to lead armed retainers</li><li>Foot archers formed three-quarters to four-fifths of Henry V’s Agincourt army → yeomen toppled proud knights</li><li>Slow cannon suited static walls better than moving troops → changed sieges faster than field battles</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which weapons and tactics in battle were different in c1250 compared with c1500. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Weapons and tactics shifted from cavalry shock charges to combined foot firepower between c1250 and c1500. In c1250, generals relied on mounted knights in chainmail breaking enemy lines with lances. By c1500, defeats against Scottish schiltrons and the deadly yew longbow meant knights dismounted to fight in steel plate beside massed archers firing 10 to 15 arrows per minute, while siege bombards like Mons Meg battered castle walls.</p>
+          <p class="wagoll-single-p">Weapons and tactics shifted from cavalry shock charges to combined foot firepower between c1250 and c1500. In c1250, generals relied on mounted knights in chainmail breaking enemy lines with lances. By c1500, defeats against Scottish schiltrons and the deadly yew longbow meant knights dismounted to fight in steel plate beside massed archers firing 10 to 15 arrows per minute, while siege bombards like Mons Meg battered castle walls.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘New weapons were the main reason why the composition of English armies changed in the years c1250–c1500.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘New weapons were the main reason why the composition of English armies changed in the years c1250–c1500.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the longbow &bull; gunpowder and cannon</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I largely agree that new weapons were the main reason the composition of English armies changed between c1250 and c1500. Measured by which factor shifted troop ratios most dramatically across field battles and sieges, the <strong>longbow</strong> was decisive, though enemy tactical formations and rising equipment costs forced kings to adapt alongside it.</p>
-<p style="margin: 0 0 8px 0;">First, the <strong>longbow</strong> directly reversed the balance between mounted horsemen and foot soldiers. Drawing a 100-pound yew bow demanded immense shoulder strength built through Sunday practice, yet a skilled yeoman archer could loose 10 to 15 iron arrows per minute up to 250 yards. At battles such as Crécy and Agincourt, massed bowmen slaughtered charging warhorses before knights reached English lines. Because foot archers were far cheaper to hire than mounted knights, kings recruited them in huge numbers until archers formed three-quarters to four-fifths of Henry V’s army. Therefore, the longbow strongly supports the view that new weapons reshaped army composition.</p>
-<p style="margin: 0 0 8px 0;">Second, <strong>gunpowder and cannon</strong> gradually changed siege warfare and army support after 1320, even if their impact on fast open battles remained limited. Early pots fired bolts inaccurately and cast-iron hoops could burst and kill crews, while huge forged bombards like Mons Meg weighed tonnes and crawled slowly on ox carts. Nevertheless, heavy cannon battered down tall, thin medieval curtain walls in days rather than long starvation sieges, adding royal gunners and supply teams to royal armies. Consequently, gunpowder reinforced the shift away from purely knight-dominated warfare.</p>
-<p style="margin: 0 0 8px 0;">However, <strong>defensive infantry tactics and soaring cavalry costs</strong> also drove change independently of English weapons. Scottish <strong>schiltrons</strong>—tight hedgehog rings of twelve-foot spears—halted English horsemen at Bannockburn without bows, teaching commanders after 1340 that blind frontal cavalry charges failed. Meanwhile, trained destrier warhorses and full articulated steel plate cost years of peasant rent, pushing English knights to dismount and fight on foot beside billmen by 1460 while nobles kept overall command.</p>
-<p style="margin: 0 0 8px 0;">Overall, while schiltrons and high armour prices pushed knights out of the saddle into scouting and flanking roles, new weapons—above all the cheap, lethal longbow—were the main reason English army composition shifted decisively toward massed infantry by c1500.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I largely agree that new weapons were the main reason the composition of English armies changed between c1250 and c1500. Measured by which factor shifted troop ratios most dramatically across field battles and sieges, the <strong>longbow</strong> was decisive, though enemy tactical formations and rising equipment costs forced kings to adapt alongside it.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, the <strong>longbow</strong> directly reversed the balance between mounted horsemen and foot soldiers. Drawing a 100-pound yew bow demanded immense shoulder strength built through Sunday practice, yet a skilled yeoman archer could loose 10 to 15 iron arrows per minute up to 250 yards. At battles such as Crécy and Agincourt, massed bowmen slaughtered charging warhorses before knights reached English lines. Because foot archers were far cheaper to hire than mounted knights, kings recruited them in huge numbers until archers formed three-quarters to four-fifths of Henry V’s army. Therefore, the longbow strongly supports the view that new weapons reshaped army composition.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, <strong>gunpowder and cannon</strong> gradually changed siege warfare and army support after 1320, even if their impact on fast open battles remained limited. Early pots fired bolts inaccurately and cast-iron hoops could burst and kill crews, while huge forged bombards like Mons Meg weighed tonnes and crawled slowly on ox carts. Nevertheless, heavy cannon battered down tall, thin medieval curtain walls in days rather than long starvation sieges, adding royal gunners and supply teams to royal armies. Consequently, gunpowder reinforced the shift away from purely knight-dominated warfare.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>However, <strong>defensive infantry tactics and soaring cavalry costs</strong> also drove change independently of English weapons. Scottish <strong>schiltrons</strong>—tight hedgehog rings of twelve-foot spears—halted English horsemen at Bannockburn without bows, teaching commanders after 1340 that blind frontal cavalry charges failed. Meanwhile, trained destrier warhorses and full articulated steel plate cost years of peasant rent, pushing English knights to dismount and fight on foot beside billmen by 1460 while nobles kept overall command.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while schiltrons and high armour prices pushed knights out of the saddle into scouting and flanking roles, new weapons—above all the cheap, lethal longbow—were the main reason English army composition shifted decisively toward massed infantry by c1500.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Feudal Recruitment, Training & Impact on Civilians, c1250–c1500</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the training of ordinary combatants in c1350 was similar to civilian militia readiness in c1500. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1250–1320</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the medieval feudal army recruit soldiers, and what were its limits?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Barons owed forty days of knight service each year → Commissioners of Array drafted villagers by wealth</li><li>Long campaigns in Scotland and France outlasted six weeks → feudal service ran out mid-campaign</li><li>Barons paid <strong>scutage</strong> tax instead of fighting → reluctant peasants bribed officials or slipped straight home</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1330–1450</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did paid contracts replace feudal recruitment after 1327?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After <strong>1327</strong> kings signed written <strong>indentures</strong> with noble captains → hired fixed bands of archers and knights</li><li>Archers earned 6 pence a day → double a carpenter’s pay plus a share of enemy ransoms</li><li>Paid contract armies served for months without forty-day limits → stayed much tougher and better disciplined</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1285–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How were medieval knights and village archers trained without a standing army?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Noble boys served as pages at seven and then squires → tournaments hardened knights for lance charges</li><li>England had no barracks or drill sergeants → village troops lacked practice moving cleanly as large units</li><li>In <strong>1363</strong> Edward III banned football and bowls → forced men aged fifteen to sixty onto archery butts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1290–1480</div></td>
+        <td style="width: 32%; font-weight: 700;">How did purveyance, taxes, and army plunder hurt medieval civilians?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heavy poll taxes sparked the <strong>1381</strong> Peasants’ Revolt → royal purveyors seized villagers’ grain at low prices</li><li>English knights led chevauchée raids to burn farms → aimed to wreck the French king’s tax base</li><li>Scottish raiders hit northern English villages → French ships attacked and burned south-coast ports like Southampton</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1250–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">Did every medieval civilian lose out from warfare between 1250 and 1500?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bowyers, fletchers, armourers, and ship crews profited from royal contracts → ransom gold built grand manor halls</li><li>Towns collected a local market toll called murage → spent cash repairing strong defensive stone walls</li><li>Coastal families watched for French ships → northern villages sheltered cattle inside fortified church towers</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the training of ordinary combatants in c1350 was similar to civilian militia readiness in c1500. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">In both c1350 and c1500, the Crown relied on compulsory local laws rather than permanent state barracks to keep ordinary men ready for war. In c1350, the 1285 Statute of Winchester ordered men aged 15 to 60 to own weapons, and Edward III’s 1363 law banned football so villagers practised at parish archery butts on Sundays. Similarly, in c1500 there were still no state drill camps, so village readiness depended on local bow practice.</p>
+          <p class="wagoll-single-p">In both c1350 and c1500, the Crown relied on compulsory local laws rather than permanent state barracks to keep ordinary men ready for war. In c1350, the 1285 Statute of Winchester ordered men aged 15 to 60 to own weapons, and Edward III’s 1363 law banned football so villagers practised at parish archery butts on Sundays. Similarly, in c1500 there were still no state drill camps, so village readiness depended on local bow practice.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why medieval recruitment shifted away from the feudal army after 1300. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why medieval recruitment shifted away from the feudal army after 1300. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; forty-day service limits &bull; paid indentures</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason why medieval recruitment shifted away from the feudal army after 1300 was the weakness of <strong>forty-day service limits</strong>. Under strict feudal duties, barons owed only forty days of unpaid knight service each year, while Commissioners of Array drafted villagers under the Assize of Arms. Once distant wars in Scotland and France stretched far beyond six weeks, knights’ service expired mid-campaign and desertion spread. Meanwhile, barons paid scutage tax rather than serving, and reluctant villagers bribed arrayers or slipped home. Therefore, medieval recruitment shifted away from the feudal army after 1300 because short unpaid service left kings stranded during long foreign sieges.</p>
-<p style="margin: 0 0 8px 0;">A second reason why medieval recruitment shifted away from the feudal army after 1300 was the growth of <strong>paid indentures</strong>. After 1327, royal clerks signed formal written contracts with noble captains promising fixed numbers of men-at-arms and mounted archers. Paying archers six pence a day—double a carpenter’s earnings—alongside a share of captured enemy ransoms drew seasoned volunteers who served loyally for full campaigning seasons. Consequently, paid indentures drove medieval recruitment away from the feudal army by building disciplined, long-service retinues.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why medieval recruitment shifted away from the feudal army after 1300 was the changing <strong>composition of medieval armies</strong>. As the six-foot yew longbow replaced blind cavalry charges following Scottish schiltron victories, kings needed thousands of trained yeoman archers rather than small bands of feudal knights. Funded by Parliamentary taxes, paid shire arrays supplied massive archer forces equipped through laws like the 1285 Statute of Winchester. As a result, new infantry-focused warfare ensured medieval recruitment shifted away from the feudal army permanently.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason why medieval recruitment shifted away from the feudal army after 1300 was the weakness of <strong>forty-day service limits</strong>. Under strict feudal duties, barons owed only forty days of unpaid knight service each year, while Commissioners of Array drafted villagers under the Assize of Arms. Once distant wars in Scotland and France stretched far beyond six weeks, knights’ service expired mid-campaign and desertion spread. Meanwhile, barons paid scutage tax rather than serving, and reluctant villagers bribed arrayers or slipped home. Therefore, medieval recruitment shifted away from the feudal army after 1300 because short unpaid service left kings stranded during long foreign sieges.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why medieval recruitment shifted away from the feudal army after 1300 was the growth of <strong>paid indentures</strong>. After 1327, royal clerks signed formal written contracts with noble captains promising fixed numbers of men-at-arms and mounted archers. Paying archers six pence a day—double a carpenter’s earnings—alongside a share of captured enemy ransoms drew seasoned volunteers who served loyally for full campaigning seasons. Consequently, paid indentures drove medieval recruitment away from the feudal army by building disciplined, long-service retinues.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why medieval recruitment shifted away from the feudal army after 1300 was the changing <strong>composition of medieval armies</strong>. As the six-foot yew longbow replaced blind cavalry charges following Scottish schiltron victories, kings needed thousands of trained yeoman archers rather than small bands of feudal knights. Funded by Parliamentary taxes, paid shire arrays supplied massive archer forces equipped through laws like the 1285 Statute of Winchester. As a result, new infantry-focused warfare ensured medieval recruitment shifted away from the feudal army permanently.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
       <div class="q-title">Case Study — The Battle of Falkirk (22 July 1298)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the English use of cavalry at Falkirk (1298) was different from the Battle of Agincourt (1415). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1297–July 1298</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Edward I and William Wallace meet at Falkirk in July 1298?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wallace beat England at Stirling Bridge in <strong>1297</strong> → <strong>Edward I</strong> marched north in <strong>1298</strong> for revenge</li><li>Wallace burned crops to starve Edward’s huge army → two Scottish nobles betrayed his camp near Falkirk</li><li>Edward brought around <strong>15,000</strong> soldiers with Welsh longbows → Wallace fielded barely <strong>6,000</strong> Scots on foot</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Morning, 22 July 1298</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William Wallace deploy his smaller Scottish army to survive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wallace picked a hillside near Falkirk Wood behind a boggy stream → trapped charging English horses in mud</li><li>Four tight circular schiltrons used stakes and ropes → braced front ranks against heavy warhorses</li><li>Lightly armoured bowmen from Ettrick Forest filled gaps → few Scottish knights waited behind the ridge</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Midday, 22 July 1298</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during the opening English cavalry attacks at Falkirk?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Impatient English earls ignored Edward’s wait for food → raced round the bog to grab battle glory</li><li>Jealous Scottish knights fled without fighting → left unarmoured archers from Ettrick Forest cut down quickly</li><li>English knights charged the twelve-foot spear walls → warhorses refused the spikes and the attack stalled</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Afternoon, 22 July 1298</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Edward I finally break the Scottish schiltrons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Edward pulled horsemen back and ordered Welsh longbows forward → shot arrows cleanly into packed rings</li><li>Scots dare not break circles to chase archers → waiting English knights would cut scattered men down</li><li>Once arrows tore fatal gaps in the rings → regrouped English knights charged in and shattered resistance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1298–1305</div></td>
+        <td style="width: 32%; font-weight: 700;">Which factor mattered most in deciding the outcome of Falkirk (1298)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Over two thousand Scots died at Falkirk → Wallace resigned as Guardian before his <strong>1305</strong> capture</li><li>Wallace picked strong ground and schiltrons → beaten by smaller numbers, missing horse support, and noble betrayal</li><li>Edward proved longbows plus armoured knights beat static spears → set England’s winning battle pattern</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the English use of cavalry at Falkirk (1298) was different from the Battle of Agincourt (1415). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">English commanders used cavalry very differently at Falkirk (1298) compared with Agincourt (1415). At Falkirk, Edward I kept around 2,500 mounted knights in the saddle, pulling them back from unbroken Scottish schiltrons before charging them into gaps torn open by Welsh longbowmen. By contrast, at Agincourt in 1415, Henry V dismounted his 1,000 men-at-arms to fight on foot beside 6,000 archers behind angled oak stakes to defeat charging French horsemen.</p>
+          <p class="wagoll-single-p">English commanders used cavalry very differently at Falkirk (1298) compared with Agincourt (1415). At Falkirk, Edward I kept around 2,500 mounted knights in the saddle, pulling them back from unbroken Scottish schiltrons before charging them into gaps torn open by Welsh longbowmen. By contrast, at Agincourt in 1415, Henry V dismounted his 1,000 men-at-arms to fight on foot beside 6,000 archers behind angled oak stakes to defeat charging French horsemen.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Edward I won the Battle of Falkirk (1298). [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Edward I won the Battle of Falkirk (1298). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Welsh longbowmen &bull; William Wallace’s lack of cavalry</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One key reason why Edward I won the Battle of Falkirk (1298) was his decisive deployment of <strong>Welsh longbowmen</strong>. When impatient English knights failed to pierce William Wallace’s four dense circular schiltrons braced with twelve-foot spears, wooden stakes, and ropes, Edward pulled his cavalry back. He brought forward skilled Welsh archers recruited from conquered Gwent and Glamorgan to loose rapid arrow volleys into the static Scottish circles because the Scots lacked bowmen to reply. Therefore, Welsh longbowmen helped Edward I win the Battle of Falkirk by tearing open deadly gaps inside formations cavalry alone could not break.</p>
-<p style="margin: 0 0 8px 0;">A second reason why Edward I won the Battle of Falkirk (1298) was <strong>William Wallace’s lack of cavalry</strong>. Wallace fielded scarcely 500 horsemen against Edward’s 2,500 cavalry, and jealous Scottish lords fled the battlefield without charging to support the footmen. Without cavalry protection, Wallace’s lightly armoured Ettrick Forest archers standing between the rings were cut down immediately, while his pikemen dared not break shoulder-to-shoulder formation to chase off English bowmen without being slaughtered. Consequently, Wallace’s lack of cavalry ensured Edward I won the Battle of Falkirk by leaving Scottish spearmen trapped under helpless arrow fire.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why Edward I won the Battle of Falkirk (1298) was <strong>superior numbers and combined-arms leadership</strong>. After two Scottish nobles betrayed Wallace’s hiding place, Edward brought roughly 15,000 troops—including 12,500 infantry—against barely 6,000 Scots. Despite rival English earls racing recklessly around the boggy stream early on, Edward recovered command grip and launched regrouped knights straight into the arrow-torn rings, killing over 2,000 Scots. As a result, superior numbers and combined-arms command explain why Edward I won the Battle of Falkirk.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One key reason why Edward I won the Battle of Falkirk (1298) was his decisive deployment of <strong>Welsh longbowmen</strong>. When impatient English knights failed to pierce William Wallace’s four dense circular schiltrons braced with twelve-foot spears, wooden stakes, and ropes, Edward pulled his cavalry back. He brought forward skilled Welsh archers recruited from conquered Gwent and Glamorgan to loose rapid arrow volleys into the static Scottish circles because the Scots lacked bowmen to reply. Therefore, Welsh longbowmen helped Edward I win the Battle of Falkirk by tearing open deadly gaps inside formations cavalry alone could not break.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why Edward I won the Battle of Falkirk (1298) was <strong>William Wallace’s lack of cavalry</strong>. Wallace fielded scarcely 500 horsemen against Edward’s 2,500 cavalry, and jealous Scottish lords fled the battlefield without charging to support the footmen. Without cavalry protection, Wallace’s lightly armoured Ettrick Forest archers standing between the rings were cut down immediately, while his pikemen dared not break shoulder-to-shoulder formation to chase off English bowmen without being slaughtered. Consequently, Wallace’s lack of cavalry ensured Edward I won the Battle of Falkirk by leaving Scottish spearmen trapped under helpless arrow fire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why Edward I won the Battle of Falkirk (1298) was <strong>superior numbers and combined-arms leadership</strong>. After two Scottish nobles betrayed Wallace’s hiding place, Edward brought roughly 15,000 troops—including 12,500 infantry—against barely 6,000 Scots. Despite rival English earls racing recklessly around the boggy stream early on, Edward recovered command grip and launched regrouped knights straight into the arrow-torn rings, killing over 2,000 Scots. As a result, superior numbers and combined-arms command explain why Edward I won the Battle of Falkirk.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Centre-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -248,45 +513,110 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study — The Battle of Agincourt (25 October 1415)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the role of the longbow at Falkirk (1298) was similar to its role at Agincourt (1415). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Oct 1415</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Henry V’s army so weak and outnumbered before Agincourt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sieging <strong>Harfleur</strong> took five weeks in damp marshes → dysentery killed or weakened thousands of English soldiers</li><li>Henry marched 150 miles toward Calais → flooded Somme crossings trapped hungry men without bread</li><li>Around <strong>20,000</strong> to <strong>25,000</strong> French troops blocked Henry’s army → outnumbered <strong>6,000</strong> English archers and 1,000 men-at-arms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">25 October 1415</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Henry V turn terrain and wooden stakes into battle-winning weapons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Henry wedged his thin line between thick woods → stopped huge French forces wrapping round his flanks</li><li>Heavy rain turned freshly ploughed fields into deep mud → slowed heavily armoured French attackers down</li><li>Every archer hammered a pointed six-foot oak stake into mud → built a spiky wall against horses</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Mid-Morning, 25 Oct 1415</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did France’s proud cavalry charge fail completely at Agincourt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After three tense hours, Sir Thomas Erpingham gave the order → English archers moved forward in range</li><li>Archers loosed over <strong>60,000</strong> arrows a minute from 250 yards → forced angry French nobles to charge</li><li>Impaled on stakes in muddy furrows, panicked horses bolted back → smashed straight into advancing French footmen</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Afternoon, 25 Oct 1415</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did heavy French plate armour and foot numbers fail in close combat?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Trudging through churned mud in 60 to 80 pounds of plate → French knights reached lines exhausted</li><li>Flanking arrows and narrow woods jammed French troops too tightly → men fell in suffocating heaps</li><li>Henry fought in front despite an axe blow → archers ran in with hammers, mallets, and daggers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">25 Oct 1415 &amp; Beyond</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main reasons for England’s victory and outcome at Agincourt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing a baggage raid would free captives, Henry ordered prisoners killed → showed ruthless battlefield command</li><li>Around <strong>6,000</strong> French soldiers died against barely 500 English dead → shattered France’s noble leadership</li><li>Mud, woods, stakes, longbows, and French mistakes won Normandy → Treaty of Troyes named Henry heir to France</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the role of the longbow at Falkirk (1298) was similar to its role at Agincourt (1415). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">At both Falkirk (1298) and Agincourt (1415), English commanders massed paid longbowmen to break packed enemy formations with rapid volleys of iron-tipped arrows. At Falkirk, Edward I’s Welsh archers shot into William Wallace’s static twelve-foot spear schiltrons at close range, creating gaps for knights to exploit. Similarly, at Agincourt, Henry V’s 6,000 archers loosed over 60,000 arrows a minute from behind sharpened oak stakes, panicking French warhorses back into advancing footmen.</p>
+          <p class="wagoll-single-p">At both Falkirk (1298) and Agincourt (1415), English commanders massed paid longbowmen to break packed enemy formations with rapid volleys of iron-tipped arrows. At Falkirk, Edward I’s Welsh archers shot into William Wallace’s static twelve-foot spear schiltrons at close range, creating gaps for knights to exploit. Similarly, at Agincourt, Henry V’s 6,000 archers loosed over 60,000 arrows a minute from behind sharpened oak stakes, panicking French warhorses back into advancing footmen.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Welsh and English longbowmen &bull; commander leadership and terrain</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One crucial reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was the lethal firepower of <strong>Welsh and English longbowmen</strong>. Firing 100-pound yew bows at 10 to 15 arrows per minute, Welsh archers from Gwent and Glamorgan tore open William Wallace’s static twelve-foot spear schiltrons at Falkirk after heavy cavalry stalled. At Agincourt, Henry V’s 6,000 archers formed four-fifths of his army, loosing over 60,000 arrows a minute from 250 yards into French warhorses. Therefore, massed longbowmen explain why English armies won decisive victories against larger forces in both battles.</p>
-<p style="margin: 0 0 8px 0;">A second reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>commander leadership and terrain</strong>. Although Wallace used a boggy stream well, Edward I regained command grip and combined bowmen with regrouped cavalry. Even better, Henry V anchored ~7,000 sick English troops between Agincourt and Tramecourt woods behind rain-soaked ploughed clay and angled six-foot oak stakes, advancing boldly under Sir Thomas Erpingham and fighting in his crowned helm to steady morale. Consequently, decisive leadership and smart ground enabled outnumbered English armies to defeat larger forces.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>enemy divisions and tactical errors</strong>. At Falkirk, jealous Scottish nobles deserted the field with Wallace’s 500 horsemen, exposing Ettrick bowmen. At Agincourt, proud French nobles sidelined crossbowmen and crowded men-at-arms wearing 60 to 80 pounds of steel plate so tightly in mud that fallen knights suffocated. As a result, enemy blunders combined with English bows and terrain to seal decisive victories.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One crucial reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was the lethal firepower of <strong>Welsh and English longbowmen</strong>. Firing 100-pound yew bows at 10 to 15 arrows per minute, Welsh archers from Gwent and Glamorgan tore open William Wallace’s static twelve-foot spear schiltrons at Falkirk after heavy cavalry stalled. At Agincourt, Henry V’s 6,000 archers formed four-fifths of his army, loosing over 60,000 arrows a minute from 250 yards into French warhorses. Therefore, massed longbowmen explain why English armies won decisive victories against larger forces in both battles.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>commander leadership and terrain</strong>. Although Wallace used a boggy stream well, Edward I regained command grip and combined bowmen with regrouped cavalry. Even better, Henry V anchored ~7,000 sick English troops between Agincourt and Tramecourt woods behind rain-soaked ploughed clay and angled six-foot oak stakes, advancing boldly under Sir Thomas Erpingham and fighting in his crowned helm to steady morale. Consequently, decisive leadership and smart ground enabled outnumbered English armies to defeat larger forces.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>enemy divisions and tactical errors</strong>. At Falkirk, jealous Scottish nobles deserted the field with Wallace’s 500 horsemen, exposing Ettrick bowmen. At Agincourt, proud French nobles sidelined crossbowmen and crowded men-at-arms wearing 60 to 80 pounds of steel plate so tightly in mud that fallen knights suffocated. As a result, enemy blunders combined with English bows and terrain to seal decisive victories.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -375,18 +705,18 @@
         <div class="stem-line">Explain one way in which recruitment of medieval armies (c1250–1320) changed by 1415. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between c1250 and 1320, kings relied mainly on feudal tenants owing forty days of unpaid service and reluctant peasants picked by Commissioners of Array under the Assize of Arms, who deserted once service ran out. By contrast, at Agincourt in 1415, Henry V raised paid professional contract armies through written royal indentures paying archers 6 pence daily for sustained multi-month campaigns.</p>
+          <p class="wagoll-single-p">Between c1250 and 1320, kings relied mainly on feudal tenants owing forty days of unpaid service and reluctant peasants picked by Commissioners of Array under the Assize of Arms, who deserted once service ran out. By contrast, at Agincourt in 1415, Henry V raised paid professional contract armies through written royal indentures paying archers 6 pence daily for sustained multi-month campaigns.</p>
         </div>
 
         <div class="sub-q-header"><span>Page 13 &bull; 4-Mark Exam Drill 2</span><span class="tariff-chip">4 Marks</span></div>
         <div class="stem-line">Explain one way in which Edward I’s tactics at Falkirk (1298) were similar to Henry V’s tactics at Agincourt (1415). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">At both Falkirk (1298) and Agincourt (1415), English kings used massed Welsh and English longbowmen paired with smart terrain tactics to smash far larger enemy armies. At Falkirk, Edward I ordered longbows to punch gaps inside William Wallace’s static schiltrons before cavalry charged; at Agincourt, Henry V placed 6,000 archers behind wooden stakes flanking narrow muddy ploughland to slaughter trapped French horsemen and footmen.</p>
+          <p class="wagoll-single-p">At both Falkirk (1298) and Agincourt (1415), English kings used massed Welsh and English longbowmen paired with smart terrain tactics to smash far larger enemy armies. At Falkirk, Edward I ordered longbows to punch gaps inside William Wallace’s static schiltrons before cavalry charged; at Agincourt, Henry V placed 6,000 archers behind wooden stakes flanking narrow muddy ploughland to slaughter trapped French horsemen and footmen.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -396,21 +726,61 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 14 &bull; Question 3: Cross-Period Comparison [4 Marks]</span><span class="tariff-chip">AO1: 2m + AO2: 2m</span></div>
         <div class="stem-line">3 &nbsp;Explain one way in which fighting a pitched battle in c1250 was different from fighting at Agincourt in 1415. [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Pitched battle in c1250 centred on heavy mounted knights trusting shock lance charges against peasant levies carrying spears and bills, with archers minor auxiliaries. By Agincourt in 1415, three-quarters to four-fifths of England’s field host were foot archers protected by sharpened stakes, while aristocratic knights routinely dismounted into full steel plate to fight alongside foot soldiers.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Pitched battle in c1250 centred on heavy mounted knights trusting shock lance charges against peasant levies carrying spears and bills, with archers minor auxiliaries. By Agincourt in 1415, three-quarters to four-fifths of England’s field host were foot archers protected by sharpened stakes, while aristocratic knights routinely dismounted into full steel plate to fight alongside foot soldiers.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 15 &bull; Question 4 • Explain Why (12 Marks) (Unscaffolded)</span><span class="tariff-chip">12 Marks (AO1: 6 + AO2: 6)</span></div>
         <div class="stem-line">4 &nbsp;Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Welsh and English longbowmen &bull; commander leadership and terrain</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div><p style="margin: 0 0 8px 0;">English armies defeated larger forces at Falkirk (1298) and Agincourt (1415) primarily through the unmatched rapid firepower of Welsh and English <strong>longbowmen</strong>, expertly paired with decisive <strong>commander leadership and terrain</strong> choice alongside enemy blunders.</p>
-<p style="margin: 0 0 8px 0;">First, the six-foot yew <strong>longbow</strong> gave England sustained long-range supremacy. Because royal laws like the 1285 Statute of Winchester and Edward III’s Sunday practice decrees trained yeomen weekly, experienced archers shot 10–15 armour-piercing bodkins per minute up to 250 yards—raking Wallace’s motionless spear schiltrons at Falkirk and saturating dense French columns at Agincourt before hand-to-hand blows landed.</p>
-<p style="margin: 0 0 8px 0;">Second, shrewd <strong>commander leadership and terrain</strong> turned archery into a battlefield trap. At Falkirk, Edward I kept cool combined-arms control, using archers to break static ranks once Scots horsemen fled. At Agincourt, Henry V anchored his flanks against thick woods across wet autumn ploughland, planting six-foot angled wooden stakes that impaled charging French cavalry and piled heavy armoured men-at-arms into choking mud.</p>
-<p style="margin: 0 0 8px 0;">Finally, fatal <strong>opponent mistakes</strong> multiplied English discipline. At Falkirk, Scottish knights abandoned Wallace’s footmen completely; at Agincourt, rival French dukes crammed proudly into narrow frontline banners where wounded horses panicked through friendly lines. Together, lethal longbow fire and tight tactical positioning converted outnumbered English hosts into overwhelming victors.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>English armies defeated larger forces at Falkirk (1298) and Agincourt (1415) primarily through the unmatched rapid firepower of Welsh and English <strong>longbowmen</strong>, expertly paired with decisive <strong>commander leadership and terrain</strong> choice alongside enemy blunders.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>First, the six-foot yew <strong>longbow</strong> gave England sustained long-range supremacy. Because royal laws like the 1285 Statute of Winchester and Edward III’s Sunday practice decrees trained yeomen weekly, experienced archers shot 10–15 armour-piercing bodkins per minute up to 250 yards—raking Wallace’s motionless spear schiltrons at Falkirk and saturating dense French columns at Agincourt before hand-to-hand blows landed.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Second, shrewd <strong>commander leadership and terrain</strong> turned archery into a battlefield trap. At Falkirk, Edward I kept cool combined-arms control, using archers to break static ranks once Scots horsemen fled. At Agincourt, Henry V anchored his flanks against thick woods across wet autumn ploughland, planting six-foot angled wooden stakes that impaled charging French cavalry and piled heavy armoured men-at-arms into choking mud.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 4</div>
+        <p>Finally, fatal <strong>opponent mistakes</strong> multiplied English discipline. At Falkirk, Scottish knights abandoned Wallace’s footmen completely; at Agincourt, rival French dukes crammed proudly into narrow frontline banners where wounded horses panicked through friendly lines. Together, lethal longbow fire and tight tactical positioning converted outnumbered English hosts into overwhelming victors.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

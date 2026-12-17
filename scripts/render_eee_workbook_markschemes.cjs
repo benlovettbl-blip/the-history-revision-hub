@@ -15,19 +15,20 @@
 const fs = require('fs');
 const path = require('path');
 const { EEE_BOOKLETS } = require('./eee_workbook_master_data.cjs');
+const {
+  cleanEsc,
+  cleanStrip,
+  renderGcseStageCribTable,
+  renderGcsePage1OverviewCard,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+  GCSE_PAGE1_AUTOFIT_SCRIPT,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_UNIT_DIR = path.join(ROOT_DIR, 'public', 'units', 'eee');
 const UNIT_DIR = path.join(ROOT_DIR, 'units', 'eee');
 const PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
-
-function formatProseHtml(text) {
-  return String(text || '')
-    .trim()
-    .split(/\n\s*\n/)
-    .map((p) => `<p style="margin: 0 0 8px 0;">${p.trim()}</p>`)
-    .join('\n');
-}
 
 function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
   const rx = lesson.extended;
@@ -36,49 +37,62 @@ function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
     ? `<strong>Edexcel Paper 2 (1HI0/B4) Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10, ZERO SPaG):</strong> Level 1 (1–4m): Simple/generalised assertions • Level 2 (5–8m): Descriptive or one-sided explanation • Level 3 (9–12m): Balanced analysis for &amp; against using own knowledge beyond the stimulus • <strong>Level 4 (13–16m): Sustained evaluative argument weighing factors against explicit criteria to reach a justified overall verdict.</strong>`
     : `<strong>Edexcel Paper 2 (1HI0/B4) Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements • Level 2 (4–6m): Descriptive or capped at 6m if confined to stimulus • Level 3 (7–9m): Explained causation with specific detail &amp; own knowledge • <strong>Level 4 (10–12m): Sustained analytical explanation across 3 coherent reasons integrating accurate own knowledge beyond the two stimulus bullets.</strong>`;
 
+  const stageCribHtml = renderGcseStageCribTable(
+    'eee',
+    { code: lesson.code, title: lesson.title, id: lesson.id, slug: lesson.slug },
+    leftPage,
+    '#047857',
+  );
+
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages ${leftPage}–${rightPage}</span>
-        <span class="spec-pill">${lesson.code} &bull; ${lesson.textbookSpread}</span>
+        <span class="spec-pill">${cleanEsc(lesson.code)} &bull; ${cleanEsc(lesson.textbookSpread)}</span>
       </div>
-      <div class="q-title">${lesson.title}</div>
+      <div class="q-title">${cleanEsc(lesson.title)}</div>
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 6px;">
-        <strong>Enquiry Question (Page ${leftPage}):</strong> ${lesson.enquiryQuestion}
+        <strong>Enquiry Question (Page ${leftPage}):</strong> ${cleanEsc(lesson.enquiryQuestion)}
       </div>
-      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px;">
-        <strong>Page ${leftPage} Word Bank (10 Core Terms):</strong> ${(lesson.vocabBank || []).join(' &bull; ')}
+      <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 10px; margin-bottom: 10px;">
+        <strong>Page ${leftPage} Word Bank (10 Core Terms):</strong> ${(lesson.vocabBank || []).map((v) => cleanEsc(v)).join(' &bull; ')}
       </div>
+
+      ${stageCribHtml}
 
       <!-- Page ${rightPage}: Q1 [2m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page ${rightPage} &bull; Question 1: Describe One Feature [2 Marks]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page ${rightPage} &bull; Question 1: Describe One Feature [2 Marks]</span>
+            <span class="tariff-chip">1m Valid Feature + 1m Supporting Factual Detail (AO1: 2)</span>
+          </div>
+          <div class="stem-line">${cleanEsc(lesson.q1.stem)}</div>
         </div>
-        <div class="stem-line">${lesson.q1.stem}</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          ${formatProseHtml(lesson.q1.wagoll)}
+          ${formatSpacedModelHtml(lesson.q1.wagoll, '#047857', 'short')}
         </div>
       </div>
 
       <!-- Page ${rightPage}: Q2 [12m] or Q3 [16m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page ${rightPage} &bull; ${rx.tariff}</span>
-          <span class="tariff-chip">${rx.marks} Marks${isEssay16 ? ' (0 SPaG)' : ''}</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page ${rightPage} &bull; ${cleanEsc(rx.tariff)}</span>
+            <span class="tariff-chip">${rx.marks} Marks${isEssay16 ? ' (0 SPaG)' : ''}</span>
+          </div>
+          <div class="stem-line">${cleanEsc(rx.stem)}</div>
         </div>
-        <div class="stem-line">${rx.stem}</div>
         ${
           Array.isArray(rx.stimulus)
-            ? `<div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; ${rx.stimulus[0]} &bull; ${rx.stimulus[1]} <em>(+ mandatory own knowledge)</em></div>`
+            ? `<div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; ${cleanEsc(rx.stimulus[0])} &bull; ${cleanEsc(rx.stimulus[1])} <em>(+ mandatory own knowledge)</em></div>`
             : ''
         }
         <div class="clue-box">${extRubric}</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (${rx.marks} / ${rx.marks} Marks):</div>
-          ${formatProseHtml(rx.wagoll)}
+          ${formatSpacedModelHtml(rx.wagoll, '#047857', isEssay16 ? 'evaluative_essay_16m' : 'explain_why_12')}
         </div>
       </div>
     </div>`;
@@ -102,7 +116,7 @@ function renderCentrefoldTimelineKeySection(booklet) {
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic ${booklet.keyTopicNum} Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -153,14 +167,14 @@ function renderConsolidationWorkoutKeySection(booklet) {
         <div class="stem-line">${dr.stem}</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (2 / 2 Marks):</div>
-          ${formatProseHtml(dr.wagoll)}
+          ${formatSpacedModelHtml(dr.wagoll, '#4f46e5', 'short')}
         </div>
       </div>`,
     )
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #4f46e5;">
+    <div class="q-card break-page" style="border-color: #4f46e5;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #4f46e5;">Printed Workbook Pages 12–13 &bull; Rapid Essay Blueprints &amp; Feature Workout</span>
         <span class="spec-pill">Blueprint A [6m] + Blueprint B [6m] + 6 &times; Q1 Feature Drills [12m] = 24 Marks</span>
@@ -222,10 +236,10 @@ function renderConsolidationWorkoutKeySection(booklet) {
     </div>`;
 }
 
-function renderColdMiniMockKeySection(booklet) {
+function renderColdMiniMockKeySection(booklet, { standalone = false } = {}) {
   const mm = booklet.miniMock;
   return `
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card${standalone ? '' : ' break-page'}" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -243,12 +257,12 @@ function renderColdMiniMockKeySection(booklet) {
         <div class="stem-line">1 (a) &nbsp;${mm.q1a.stem}</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          ${formatProseHtml(mm.q1a.wagoll)}
+          ${formatSpacedModelHtml(mm.q1a.wagoll, '#0f766e', 'short')}
         </div>
-        <div class="stem-line">1 (b) &nbsp;${mm.q1b.stem}</div>
+        <div class="stem-line">1 (b) &nbsp;${cleanEsc(mm.q1b.stem)}</div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(b) — Grade 9 Model Answer (2 / 2 Marks):</div>
-          ${formatProseHtml(mm.q1b.wagoll)}
+          ${formatSpacedModelHtml(mm.q1b.wagoll, '#0f766e', 'short')}
         </div>
       </div>
 
@@ -266,34 +280,45 @@ function renderColdMiniMockKeySection(booklet) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          ${formatProseHtml(mm.q2.wagoll)}
+          ${formatSpacedModelHtml(mm.q2.wagoll, '#0f766e', 'explain_why_12')}
         </div>
       </div>
     </div>`;
 }
 
 function renderBookletMarkSchemeBody(booklet) {
-  let out = `
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
-      </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        ${booklet.title}
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
-      </div>
-    </div>
+  const pagePairs = [[2, 3], [4, 5], [6, 7], [10, 11]];
+  const overviewItems = (booklet.lessons || []).map((lesson, idx) => {
+    const pair = pagePairs[idx] || [2, 3];
+    return {
+      spread: `pp. ${pair[0]}–${pair[1]}`,
+      title: `${lesson.code}: ${lesson.title}`,
+      hint: { code: lesson.code, title: lesson.title, id: lesson.id, slug: lesson.slug },
+    };
+  });
 
-    <div class="q-card" style="padding: 14px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">${booklet.cover.title} (${booklet.cover.repository})</span>
+  let out = `
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          ${cleanEsc(booklet.title)}
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/B4)
+        </div>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>${booklet.cover.hingeQuestion}</em>
-      </div>
+
+      ${renderGcsePage1OverviewCard('eee', overviewItems, {
+        coverLabel: 'Printed Cover Page 1',
+        coverCredit: `${booklet.cover.title} (${booklet.cover.repository})`,
+        coverPrompt: booklet.cover.hingeQuestion,
+        yearBadge: `KT${booklet.keyTopicNum} • Edexcel 1HI0/B4`,
+        accentHex: '#047857',
+        howToUse: 'Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Essay Blueprints &amp; Feature Drills (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.',
+      })}
     </div>
   `;
 
@@ -342,6 +367,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml, backHref = '/?unit=eee&view
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    ${buildGcseNqtPrintCss('#047857')}
   </style>
 </head>
 <body>
@@ -353,6 +379,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml, backHref = '/?unit=eee&view
   <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
     <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
   </footer>
+  ${GCSE_PAGE1_AUTOFIT_SCRIPT}
 </body>
 </html>`;
 }
@@ -450,10 +477,14 @@ function buildStandaloneMiniMockQpHtml(booklet) {
 async function compileHtmlToPdf(browser, htmlPath, pdfPath) {
   const page = await browser.newPage();
   try {
+    await page.setViewport({ width: 718, height: 1055, deviceScaleFactor: 1 });
+    await page.emulateMediaType('print');
     await page.goto('file:///' + htmlPath.replace(/\\/g, '/'), {
       waitUntil: 'networkidle0',
       timeout: 60000,
     });
+    await page.evaluateHandle('document.fonts.ready');
+    await page.evaluate(() => window.__autoFitGcsePage1 && window.__autoFitGcsePage1());
     await page.pdf({
       path: pdfPath,
       format: 'A4',
@@ -512,7 +543,7 @@ async function run() {
         <h1 style="margin: 5px 0 4px 0; font-size: 1.45rem;">${booklet.miniMock.title}</h1>
         <div style="font-size: 0.9rem; color: #ecfdf5;">16 Marks Total &bull; 25 Minutes &bull; Closed-Book End-of-Topic Assessment (1HI0/B4)</div>
       </div>
-      ${renderColdMiniMockKeySection(booklet)}
+      ${renderColdMiniMockKeySection(booklet, { standalone: true })}
     `;
     const mmMsHtml = wrapMarkSchemeHtml(
       `Teacher Mark Scheme — ${booklet.miniMock.title}`,

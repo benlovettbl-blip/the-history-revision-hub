@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,144 +70,402 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
+          Key Topic 1: Henry VIII and Wolsey, 1509–29
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B3 / 1HI0/B3)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
-        Key Topic 1: Henry VIII and Wolsey, 1509–29
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B3 / 1HI0/B3)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The 1511 Westminster Tournament Roll: Royal Magnificence & Court Society (February 1511)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • Edexcel 1HI0/B3 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did young Henry VIII’s love of chivalric display and dislike of routine paperwork give Cardinal Wolsey unprecedented power?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The 1511 Westminster Tournament Roll: Royal Magnificence &amp; Court Society (February 1511)) — Class Discussion:</strong> <em>Why did young Henry VIII’s love of chivalric display and dislike of routine paperwork give Cardinal Wolsey unprecedented power?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Tudor England in 1509 — Society, Government &amp; the Young Henry VIII</td>
+          <td>Around 2.<strong>3 million</strong> people lived in <strong>1509</strong> England → over 90 per cent worked the countryside</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Cardinal Wolsey’s Rise to Power, Domestic Reforms &amp; the Amicable Grant, 1509–26</td>
+          <td>Thomas Wolsey, son of an Ipswich butcher, won an Oxford degree → became Royal Almoner in <strong>1509</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold &amp; 1520s Difficulties</td>
+          <td>England&#39;s population and tax base were dwarfed by France and the <strong>Holy Roman Empire</strong> → long wars drained cash</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Catherine of Aragon, the Succession, the Annulment &amp; Wolsey’s Fall, 1527–29</td>
+          <td>Catherine of Aragon served loyally for fifteen years → even acted as victorious Regent at Flodden in <strong>1513</strong></td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Tudor England in 1509 — Society, Government & the Young Henry VIII</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Tudor England in 1509 — Society, Government &amp; the Young Henry VIII</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of English government in 1509. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April 1509</div></td>
+        <td style="width: 32%; font-weight: 700;">How was English society structured across towns and villages in 1509?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around 2.<strong>3 million</strong> people lived in <strong>1509</strong> England → over 90 per cent worked the countryside</li><li>Preachers taught God fixed ranks in the <strong>Great Chain of Being</strong> → nobles and <strong>5,000</strong> gentry kept order</li><li>London, Norwich, and Bristol grew rich exporting wool cloth to Antwerp → John Blanke served at court</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1509</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Royal Council, Parliament, and Justices of the Peace govern?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tudor government revolved around the royal court → the <strong>Royal Council</strong> advised Henry on daily decisions</li><li>High-born companions in the <strong>Privy Chamber</strong> served the king → competed fiercely for land grants and offices</li><li>Parliament met only for war taxes or statutes → unpaid <strong>Justices of the Peace</strong> policed every shire</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April–June 1509</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did nobles and scholars celebrate young Henry’s accession in 1509?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Henry VII died in <strong>April 1509</strong> leaving <strong>£300,000</strong> → eighteen-year-old Henry VIII took the throne peacefully</li><li>Henry cancelled 175 noble bonds and jailed Empson and Dudley → won instant elite goodwill</li><li>In <strong>June 1509</strong> Henry wed Catherine of Aragon → celebrated a glittering joint coronation</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1509–1514</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Henry’s character shape his personal style of government?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Educated as a second son, Henry spoke Latin and French → wrote lute songs and debated theology</li><li>Henry heard Mass three times daily → loved hunting stags, wrestling, and jousting in the tiltyard</li><li>Henry found dispatches and warrants tedious → passed routine government paperwork to hardworking royal ministers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1509–1515</div></td>
+        <td style="width: 32%; font-weight: 700;">What were Henry’s core views on sovereignty and monarchy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Henry believed God placed the imperial crown upon his head → expected absolute obedience from subjects</li><li>Even when delegating daily administration, Henry kept the final word → crossing his royal will proved dangerous</li><li>Henry longed to match Henry V at Agincourt → sought ministers who could supply guns, ships, and wagons</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of English government in 1509. [2 marks] 1(b) Describe one feature of English government in 1509. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of English government in 1509 was the central role of the Royal Council and Privy Chamber. Nobles, senior churchmen, and lawyers advised Henry VIII daily, while high-born Privy Chamber companions controlled private access and competed for royal favour.</p>
-<p style="margin: 0 0 8px 0;">A second feature was Crown reliance on unpaid Justices of the Peace. Without a standing army or paid police, local gentry enforced royal statutes across the shires.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of English government in 1509 was the central role of the Royal Council and Privy Chamber. Nobles, senior churchmen, and lawyers advised Henry VIII daily, while high-born Privy Chamber companions controlled private access and competed for royal favour.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was Crown reliance on unpaid Justices of the Peace. Without a standing army or paid police, local gentry enforced royal statutes across the shires.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Henry VIII’s accession in 1509 was welcomed so enthusiastically by the English nobility and scholars. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Henry VIII’s accession in 1509 was welcomed so enthusiastically by the English nobility and scholars. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Reaction against Henry VII’s financial policies &bull; Henry VIII’s Renaissance qualities</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B3 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, English nobles welcomed Henry VIII’s accession in 1509 so enthusiastically because he immediately reversed his father’s harsh financial policies. Henry VII had ruled through suspicion, binding leading peers with heavy financial debts enforced by Richard Empson and Edmund Dudley. Within days of taking the throne in April 1509, eighteen-year-old Henry cancelled 175 harsh bonds and locked Empson and Dudley inside the Tower, while inheriting a full treasury of roughly £300,000. Therefore, Henry VIII’s accession in 1509 was welcomed so enthusiastically by the English nobility because removing Henry VII’s hated tax grip immediately restored aristocratic wealth and trust.</p>
-<p style="margin: 0 0 8px 0;">Second, scholars welcomed Henry VIII’s accession in 1509 so enthusiastically because he embodied the ideal Renaissance Prince. Trained originally as a spare second son before Prince Arthur died in 1502, young Henry spoke Latin and French fluently, composed lute music, debated theology, and heard Mass three times daily. Scholars praised his charm and learning, expecting this cultivated young king to patronise humanist study rather than simply count coins like frugal Henry VII. Consequently, Henry VIII’s accession in 1509 was welcomed so enthusiastically by scholars because his exceptional Renaissance qualities promised a golden age for English learning.</p>
-<p style="margin: 0 0 8px 0;">A third reason why Henry VIII’s accession in 1509 was welcomed so enthusiastically was his chivalric energy and rapid dynastic settlement. Tall, athletic, and eager to win martial fame like Henry V at Agincourt, Henry thrilled young noblemen in the tiltyard after England’s first peaceful royal handover in eighty years. Moreover, marrying Catherine of Aragon in a glittering joint coronation in June 1509 promised both a prestigious Spanish alliance and a secure Tudor succession. As a result, Henry VIII’s accession in 1509 was welcomed so enthusiastically because his youthful chivalry and dynastic marriage reassured the nobility that a glorious, stable reign had begun.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, English nobles welcomed Henry VIII’s accession in 1509 so enthusiastically because he immediately reversed his father’s harsh financial policies. Henry VII had ruled through suspicion, binding leading peers with heavy financial debts enforced by Richard Empson and Edmund Dudley. Within days of taking the throne in April 1509, eighteen-year-old Henry cancelled 175 harsh bonds and locked Empson and Dudley inside the Tower, while inheriting a full treasury of roughly £300,000. Therefore, Henry VIII’s accession in 1509 was welcomed so enthusiastically by the English nobility because removing Henry VII’s hated tax grip immediately restored aristocratic wealth and trust.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, scholars welcomed Henry VIII’s accession in 1509 so enthusiastically because he embodied the ideal Renaissance Prince. Trained originally as a spare second son before Prince Arthur died in 1502, young Henry spoke Latin and French fluently, composed lute music, debated theology, and heard Mass three times daily. Scholars praised his charm and learning, expecting this cultivated young king to patronise humanist study rather than simply count coins like frugal Henry VII. Consequently, Henry VIII’s accession in 1509 was welcomed so enthusiastically by scholars because his exceptional Renaissance qualities promised a golden age for English learning.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third reason why Henry VIII’s accession in 1509 was welcomed so enthusiastically was his chivalric energy and rapid dynastic settlement. Tall, athletic, and eager to win martial fame like Henry V at Agincourt, Henry thrilled young noblemen in the tiltyard after England’s first peaceful royal handover in eighty years. Moreover, marrying Catherine of Aragon in a glittering joint coronation in June 1509 promised both a prestigious Spanish alliance and a secure Tudor succession. As a result, Henry VIII’s accession in 1509 was welcomed so enthusiastically because his youthful chivalry and dynastic marriage reassured the nobility that a glorious, stable reign had begun.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Cardinal Wolsey’s Rise to Power, Domestic Reforms &amp; the Amicable Grant, 1509–26</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of the Eltham Ordinances (1526). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1509–1518</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Thomas Wolsey rise to dominate Church and state by 1518?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Thomas Wolsey, son of an Ipswich butcher, won an Oxford degree → became Royal Almoner in <strong>1509</strong></li><li>Wolsey organised supplies for <strong>30,000</strong> troops invading France in <strong>1513</strong> → delighted Henry with tireless energy</li><li>Wolsey became Archbishop of York, <strong>Lord Chancellor</strong>, Cardinal, and <strong>Papal Legate</strong> → earned over <strong>£35,000</strong> yearly</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1513–1523</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Wolsey reform royal finance through the Tudor subsidy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Old fifteenths and tenths used frozen medieval valuations → raised far too little for Henry&#39;s French wars</li><li>Wolsey&#39;s Tudor subsidy assessed taxpayers on real annual income → raised over <strong>£320,000</strong> between <strong>1513</strong> and <strong>1529</strong></li><li>A <strong>1522</strong> national survey extracted <strong>£260,000</strong> in unpaid forced loans → angry gentry MPs pushed back in <strong>1523</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1515–1529</div></td>
+        <td style="width: 32%; font-weight: 700;">How effective were Wolsey’s reforms in justice and enclosures?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wolsey boosted Star Chamber cases from 12 to 120 yearly → punished noblemen who bribed juries</li><li>Wolsey backed the Court of Requests for poor litigants → huge case backlogs later overwhelmed his courts</li><li>Wolsey prosecuted 264 landowners over illegal sheep <strong>enclosures</strong> → fences came down briefly while landlords nursed grudges</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">January 1526</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Wolsey issue the Eltham Ordinances in January 1526?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>January 1526</strong> Wolsey issued 79 <strong>Eltham Ordinances</strong> → cut spare servants and banned courtiers&#39; hunting dogs</li><li>Young Privy Chamber minions mocked low-born Wolsey → enjoyed daily private access to the King</li><li>Wolsey halved Privy Chamber Gentlemen from twelve to six → replaced Sir William Compton with Henry Norris</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March–May 1525</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Amicable Grant of 1525 provoke open resistance and fail?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Pavia in <strong>1525</strong> Henry demanded a French invasion → the royal treasury stood completely empty</li><li>Bypassing Parliament, Wolsey demanded the <strong>Amicable Grant</strong> → one-sixth of lay property and one-third from clergy</li><li>In <strong>May 1525</strong>, <strong>4,000</strong> weavers gathered at Lavenham → humiliated Henry cancelled the Grant and blamed Wolsey</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the Eltham Ordinances (1526). [2 marks] 1(b) Describe one feature of the Eltham Ordinances (1526). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Eltham Ordinances was cutting chaotic spending inside royal palaces. Issued as seventy-nine regulations in January 1526, they dismissed spare servants, banned courtiers’ hunting dogs, and stopped hangers-on carrying off leftover food.</p>
-<p style="margin: 0 0 8px 0;">A second feature was Wolsey’s purge of Privy Chamber rivals. He halved the Gentlemen from twelve to six and replaced Groom of the Stool Sir William Compton with friendlier Henry Norris.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of the Eltham Ordinances was cutting chaotic spending inside royal palaces. Issued as seventy-nine regulations in January 1526, they dismissed spare servants, banned courtiers’ hunting dogs, and stopped hangers-on carrying off leftover food.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was Wolsey’s purge of Privy Chamber rivals. He halved the Gentlemen from twelve to six and replaced Groom of the Stool Sir William Compton with friendlier Henry Norris.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • How Far Do You Agree? (24 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘Wolsey’s domestic policies between 1515 and 1526 were largely a failure.’ How far do you agree? Explain your answer. [16 marks]</div>
         </div>
-        <div class="stem-line">‘Wolsey’s domestic policies between 1515 and 1526 were largely a failure.’ How far do you agree? Explain your answer. [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The Amicable Grant (1525) &bull; The Court of Star Chamber</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B3 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (stimulus cap removed 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Wolsey’s domestic record between 1515 and 1526 contained striking administrative innovations, yet overall the statement is convincing because short-term royal war demands repeatedly undermined lasting reform and left Wolsey fatally isolated among England’s ruling elite.</p>
-<p style="margin: 0 0 8px 0;">Strong evidence supports viewing his late domestic policies as a political failure, above all the 1525 Amicable Grant. Squeezed already by £260,000 in unpaid 1522 forced loans, taxpayers across England refused Wolsey’s unparliamentary demand for one-sixth of lay property and one-third from clergy within ten weeks. When clothiers warned of mass layoffs and 4,000 unarmed weavers gathered at Lavenham in May 1525 until Norfolk and Suffolk calmed them, the Crown cancelled the Grant altogether, wrecking Henry’s planned French invasion and exposing Wolsey to public humiliation when Henry denied responsibility. Therefore, the Amicable Grant was a clear domestic failure that raised no revenue and severely damaged Wolsey’s political standing.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, Wolsey’s enclosure and household policies alienated the very gentry and nobles whose support he needed without solving underlying problems. Although his 1517 enclosure commission investigated thirty-five counties, prosecuted 264 landlords, and pulled down fences temporarily, rural unemployment persisted while angry landowners nursed deep grudges. Likewise, the January 1526 Eltham Ordinances halved the Privy Chamber from twelve Gentlemen to six and replaced Sir William Compton with Henry Norris to sideline rivals, yet Wolsey dropped wider palace cuts once his political goal succeeded. As a result, both policies failed to achieve lasting reform while uniting gentry and courtiers against Wolsey’s ministry.</p>
-<p style="margin: 0 0 8px 0;">By contrast, Wolsey achieved genuine breakthroughs in justice and ordinary taxation. Expanding the Court of Star Chamber tenfold from twelve to 120 cases a year and backing the Court of Requests gave poorer litigants real redress against noble intimidation—until swollen backlogs overwhelmed his courts. Most impressively, replacing frozen fourteenth-century valuations with the income-assessed Tudor subsidy modernised royal taxation and brought in over £320,000. Consequently, these judicial and financial reforms prove Wolsey’s domestic record was not an outright failure, as they created effective government machinery.</p>
-<p style="margin: 0 0 8px 0;">Overall, while the Tudor subsidy and Star Chamber proved Wolsey’s administrative brilliance, his domestic policies largely failed politically: sacrificing consistency to fund Henry’s wars triggered the 1525 Amicable Grant disaster and united enclosing gentry and peers against him.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Wolsey’s domestic record between 1515 and 1526 contained striking administrative innovations, yet overall the statement is convincing because short-term royal war demands repeatedly undermined lasting reform and left Wolsey fatally isolated among England’s ruling elite.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Strong evidence supports viewing his late domestic policies as a political failure, above all the 1525 Amicable Grant. Squeezed already by £260,000 in unpaid 1522 forced loans, taxpayers across England refused Wolsey’s unparliamentary demand for one-sixth of lay property and one-third from clergy within ten weeks. When clothiers warned of mass layoffs and 4,000 unarmed weavers gathered at Lavenham in May 1525 until Norfolk and Suffolk calmed them, the Crown cancelled the Grant altogether, wrecking Henry’s planned French invasion and exposing Wolsey to public humiliation when Henry denied responsibility. Therefore, the Amicable Grant was a clear domestic failure that raised no revenue and severely damaged Wolsey’s political standing.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Furthermore, Wolsey’s enclosure and household policies alienated the very gentry and nobles whose support he needed without solving underlying problems. Although his 1517 enclosure commission investigated thirty-five counties, prosecuted 264 landlords, and pulled down fences temporarily, rural unemployment persisted while angry landowners nursed deep grudges. Likewise, the January 1526 Eltham Ordinances halved the Privy Chamber from twelve Gentlemen to six and replaced Sir William Compton with Henry Norris to sideline rivals, yet Wolsey dropped wider palace cuts once his political goal succeeded. As a result, both policies failed to achieve lasting reform while uniting gentry and courtiers against Wolsey’s ministry.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>By contrast, Wolsey achieved genuine breakthroughs in justice and ordinary taxation. Expanding the Court of Star Chamber tenfold from twelve to 120 cases a year and backing the Court of Requests gave poorer litigants real redress against noble intimidation—until swollen backlogs overwhelmed his courts. Most impressively, replacing frozen fourteenth-century valuations with the income-assessed Tudor subsidy modernised royal taxation and brought in over £320,000. Consequently, these judicial and financial reforms prove Wolsey’s domestic record was not an outright failure, as they created effective government machinery.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while the Tudor subsidy and Star Chamber proved Wolsey’s administrative brilliance, his domestic policies largely failed politically: sacrificing consistency to fund Henry’s wars triggered the 1525 Amicable Grant disaster and united enclosing gentry and peers against him.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold &amp; 1520s Difficulties</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of the Treaty of London (1518). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1512–1515</div></td>
+        <td style="width: 32%; font-weight: 700;">What were Wolsey’s foreign policy aims after Henry’s 1513 French war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>England&#39;s population and tax base were dwarfed by France and the <strong>Holy Roman Empire</strong> → long wars drained cash</li><li>In <strong>1513</strong> Wolsey organised victory at the <strong>Battle of the Spurs</strong> → swallowed <strong>£900,000</strong> for Thérouanne and Tournai</li><li>After Francis I won Marignano in <strong>1515</strong> → Wolsey used peacemaking for prestige and to keep Antwerp open</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October 1518</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the Treaty of London in October 1518 Wolsey’s finest triumph?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Pope Leo X sought a five-year truce against Ottoman advances → Wolsey became co-legate and reshaped talks around London</li><li>In <strong>October 1518</strong> twenty European rulers signed the <strong>Treaty of London</strong> → pledged collective aid against any attack</li><li>Envoys signed separately at St Paul&#39;s → France bought back Tournai and betrothed the Dauphin to Princess Mary</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1520</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1520 Field of the Cloth of Gold achieve in practice?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Charles of Spain won the <strong>Holy Roman Empire</strong> in <strong>1519</strong> → both rival kings courted English friendship</li><li>In <strong>June 1520</strong>, <strong>6,000</strong> English and French attendants met near Calais → feasted beneath silk-and-gold pavilions</li><li>Costing <strong>£15,000,</strong> the <strong>Field of the Cloth of Gold</strong> achieved little → Henry met Charles privately at Dover and Gravelines</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1521–1525</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did allying with Charles V backfire on England by 1525?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Habsburg–Valois war erupted in <strong>1521</strong> → Wolsey signed the secret Treaty of Bruges with Charles V</li><li>Suffolk&#39;s <strong>1522</strong> and <strong>1523</strong> marches toward Paris lacked Imperial backup → wasted <strong>£430,000</strong> for no gain</li><li>Charles V captured Francis I at Pavia in <strong>1525</strong> → refused to partition France and broke Mary&#39;s engagement</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1525–1529</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Wolsey face increasing difficulties in the late 1520s?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Snubbed by Charles, Wolsey made peace at the More in <strong>1525</strong> → backed the anti-Habsburg League of Cognac</li><li>Charles V sacked Rome in <strong>May 1527</strong> and trapped Pope Clement VII → blocked Henry when he sought an annulment</li><li>Halting Antwerp cloth sales caused English unemployment → France and Charles signed the <strong>1529</strong> <strong>Treaty of Cambrai</strong> alone</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the Treaty of London (1518). [2 marks] 1(b) Describe one feature of the Treaty of London (1518). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Treaty of London was its pledge of ‘universal peace’ across Europe. Signed by twenty European rulers in October 1518, every member promised collective military aid if any signatory suffered attack.</p>
-<p style="margin: 0 0 8px 0;">A second feature was putting England centre-stage. Foreign ambassadors travelled to St Paul’s Cathedral to sign bilateral pacts with Henry, while France bought back Tournai and betrothed the Dauphin to Princess Mary.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of the Treaty of London was its pledge of ‘universal peace’ across Europe. Signed by twenty European rulers in October 1518, every member promised collective military aid if any signatory suffered attack.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was putting England centre-stage. Foreign ambassadors travelled to St Paul’s Cathedral to sign bilateral pacts with Henry, while France bought back Tournai and betrothed the Dauphin to Princess Mary.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Wolsey’s foreign policy faced increasing difficulties in the 1520s. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Wolsey’s foreign policy faced increasing difficulties in the 1520s. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The Battle of Pavia (1525) &bull; The Treaty of Cambrai (1529)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B3 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Emperor Charles V’s solo victory at the Battle of Pavia in February 1525 wrecked England’s Habsburg alliance. Bound by the secret 1521 Treaty of Bruges, England had wasted £430,000 on fruitless 1522–23 marches toward Paris lacking Imperial backup. Once Imperial troops captured Francis I alive without English help, Charles refused Henry’s call to partition France and cancelled his engagement to Princess Mary, while the failed 1525 Amicable Grant left Henry too poor to invade alone. Therefore, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Pavia exposed England’s military weakness and left Charles free to ignore English demands.</p>
-<p style="margin: 0 0 8px 0;">Second, Wolsey’s foreign policy faced increasing difficulties in the 1520s because his pro-French pivot collapsed at the August 1529 Treaty of Cambrai. Reversing course, Wolsey signed peace with France at the More in 1525 and backed the League of Cognac against Charles V. However, lacking cash for armies after 1525, England brought little real strength to the alliance, and in August 1529 France and Charles made peace directly at Cambrai behind England’s back. Consequently, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Cambrai left England outspent, ignored, and stripped of diplomatic leverage.</p>
-<p style="margin: 0 0 8px 0;">A third reason why Wolsey’s foreign policy faced increasing difficulties in the 1520s was England’s economic reliance on Antwerp and the May 1527 Sack of Rome. When Imperial soldiers sacked Rome and trapped Pope Clement VII just as Henry sought a papal annulment, Wolsey declared war on Charles in January 1528 and halted Antwerp cloth sales. Mass unemployment among English weavers swiftly forced an embarrassing climbdown. As a result, Wolsey’s foreign policy faced increasing difficulties in the 1520s because England’s cloth-trade vulnerability and Charles’s grip on Rome made pressuring the Emperor impossible.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Emperor Charles V’s solo victory at the Battle of Pavia in February 1525 wrecked England’s Habsburg alliance. Bound by the secret 1521 Treaty of Bruges, England had wasted £430,000 on fruitless 1522–23 marches toward Paris lacking Imperial backup. Once Imperial troops captured Francis I alive without English help, Charles refused Henry’s call to partition France and cancelled his engagement to Princess Mary, while the failed 1525 Amicable Grant left Henry too poor to invade alone. Therefore, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Pavia exposed England’s military weakness and left Charles free to ignore English demands.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, Wolsey’s foreign policy faced increasing difficulties in the 1520s because his pro-French pivot collapsed at the August 1529 Treaty of Cambrai. Reversing course, Wolsey signed peace with France at the More in 1525 and backed the League of Cognac against Charles V. However, lacking cash for armies after 1525, England brought little real strength to the alliance, and in August 1529 France and Charles made peace directly at Cambrai behind England’s back. Consequently, Wolsey’s foreign policy faced increasing difficulties in the 1520s because Cambrai left England outspent, ignored, and stripped of diplomatic leverage.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third reason why Wolsey’s foreign policy faced increasing difficulties in the 1520s was England’s economic reliance on Antwerp and the May 1527 Sack of Rome. When Imperial soldiers sacked Rome and trapped Pope Clement VII just as Henry sought a papal annulment, Wolsey declared war on Charles in January 1528 and halted Antwerp cloth sales. Mass unemployment among English weavers swiftly forced an embarrassing climbdown. As a result, Wolsey’s foreign policy faced increasing difficulties in the 1520s because England’s cloth-trade vulnerability and Charles’s grip on Rome made pressuring the Emperor impossible.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -253,48 +542,129 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Catherine of Aragon, the Succession, the Annulment &amp; Wolsey’s Fall, 1527–29</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">/(b). Describe two features of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1509–1527</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Catherine of Aragon’s pregnancies create a succession crisis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Catherine of Aragon served loyally for fifteen years → even acted as victorious Regent at Flodden in <strong>1513</strong></li><li>Out of at least six pregnancies including baby Prince Henry → only Princess Mary survived past <strong>1516</strong></li><li>By <strong>1525</strong> forty-year-old Catherine could bear no more children → Henry wanted a legitimate male heir</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1526–1527</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Henry seek a papal annulment to wed Anne Boleyn?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>1526</strong> witty Anne Boleyn refused to be Henry’s mistress like her sister Mary → demanded to be lawful wife</li><li>Seventeen surviving love letters show infatuation fusing with dynastic urgency → became the <strong>King’s Great Matter</strong></li><li>Reading <strong>Leviticus 20:21</strong> convinced Henry God punished marrying a brother’s widow → demanded overturning Julius II’s <strong>1503</strong> <strong>dispensation</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1527–1528</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Catherine and Pope Clement VII block Wolsey’s annulment attempts?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Refusing a nunnery that would bastardise Princess Mary → Catherine swore her marriage to Arthur was never consummated</li><li>Supporters quoted Deuteronomy 25:5 → argued no pope could cancel an earlier pope’s valid <strong>dispensation</strong></li><li>After the <strong>1527</strong> Sack of Rome, Charles V dominated Italy → terrified Clement VII sent Cardinal Campeggio to stall</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June–July 1529</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Blackfriars divorce proceedings collapse in July 1529?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Blackfriars on <strong>21 June 1529</strong> Catherine knelt before Henry → appealed directly to Rome and swept out</li><li>Charles V crushed French troops and signed the Treaty of Barcelona with Clement VII → sealed the court’s failure</li><li>On <strong>30 July 1529</strong> Campeggio adjourned Blackfriars until October → Clement revoked the case to Rome, infuriating Suffolk</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1529–Nov 1530</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Boleyns and noble rivals bring down Wolsey in 1529–30?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Blackfriars and Cambrai failed, the Boleyns and Norfolk told Henry Wolsey favoured Rome → nobles united for his fall</li><li>In <strong>October 1529</strong> lawyers charged Wolsey with <strong>Praemunire</strong> → stripped him of the Great Seal and York Place</li><li>Secret letters to envoys brought treason arrest → sick Wolsey died at Leicester Abbey on <strong>29 November 1530</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe Features [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [2 marks] 1(b) Describe one feature of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of opposition was Queen Catherine of Aragon’s legal and religious defence. Refusing a nunnery, she swore her marriage to Prince Arthur was unconsummated, cited Deuteronomy 25:5, and appealed directly to Rome at Blackfriars on 21 June 1529.</p>
-<p style="margin: 0 0 8px 0;">A second feature was pressure from Emperor Charles V over Pope Clement VII. After Imperial troops sacked Rome in May 1527, Charles forced Clement to make Cardinal Campeggio stall.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of opposition was Queen Catherine of Aragon’s legal and religious defence. Refusing a nunnery, she swore her marriage to Prince Arthur was unconsummated, cited Deuteronomy 25:5, and appealed directly to Rome at Blackfriars on 21 June 1529.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was pressure from Emperor Charles V over Pope Clement VII. After Imperial troops sacked Rome in May 1527, Charles forced Clement to make Cardinal Campeggio stall.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • How Far Do You Agree? (24 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘The failure of the divorce proceedings in London in 1529 was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer. [16 marks]</div>
         </div>
-        <div class="stem-line">‘The failure of the divorce proceedings in London in 1529 was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer. [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Failure of the divorce proceedings in London (1529) &bull; The influence of the Boleyns and noble rivals</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B3 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (stimulus cap removed 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The collapse of the Blackfriars legatine court in July 1529 was unquestionably the decisive trigger for Cardinal Wolsey’s fall, because retaining Henry VIII’s personal favour had always been Wolsey’s sole shield against a hostile court.</p>
-<p style="margin: 0 0 8px 0;">Strong arguments prove Blackfriars was decisive. Since 1527, Henry had staked his dynastic security and passion for Anne Boleyn on Wolsey using his Papal Legate authority to annul the Aragon marriage in England. Once Queen Catherine knelt dramatically on 21 June 1529, appealed to Rome, and Campeggio adjourned Blackfriars on 30 July—followed immediately by Clement VII revoking the case to Rome—Wolsey’s dual role as Cardinal-Minister became useless. Without papal cooperation, his legatine powers offered zero route to an annulment, prompting Henry to charge him under Praemunire in October 1529. Therefore, the collapse of Blackfriars was fatal because Wolsey’s political survival depended entirely on delivering the annulment Henry demanded.</p>
-<p style="margin: 0 0 8px 0;">However, Blackfriars itself only failed because of wider European power politics across 1527–29. Following Emperor Charles V’s May 1527 Sack of Rome, the June 1529 Treaty of Barcelona between Charles and Clement VII bound the Pope tightly to Catherine’s nephew, while France’s August 1529 Peace of Cambrai behind Wolsey’s back stripped England of any foreign leverage to rescue the divorce. Consequently, international circumstances beyond Wolsey’s control ensured his fall owed much to Habsburg dominance over the Papacy.</p>
-<p style="margin: 0 0 8px 0;">Simultaneously, the Boleyns and aristocratic rivals turned failure into total political destruction. For years, peers led by the Duke of Norfolk had resented the Ipswich butcher’s son over Star Chamber humiliations, the 1517 enclosure prosecutions, and the 1525 Amicable Grant fiasco, yet could never dislodge him while Henry backed him. Once Blackfriars stalled, Anne Boleyn and Norfolk poisoned Henry’s mind, whispering that Papal Legate Wolsey secretly favoured Rome over his King. Therefore, aristocratic resentment and Boleyn hostility turned diplomatic failure into Wolsey’s permanent political ruin.</p>
-<p style="margin: 0 0 8px 0;">Overall, while noble resentment and Boleyn hostility supplied eager executioners—and Habsburg power in Italy caused the deadlock—the failure at Blackfriars was the main reason for Wolsey’s fall: while Wolsey delivered Henry’s wishes, noble plots failed, whereas losing Blackfriars instantly stripped away royal protection.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>The collapse of the Blackfriars legatine court in July 1529 was unquestionably the decisive trigger for Cardinal Wolsey’s fall, because retaining Henry VIII’s personal favour had always been Wolsey’s sole shield against a hostile court.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Strong arguments prove Blackfriars was decisive. Since 1527, Henry had staked his dynastic security and passion for Anne Boleyn on Wolsey using his Papal Legate authority to annul the Aragon marriage in England. Once Queen Catherine knelt dramatically on 21 June 1529, appealed to Rome, and Campeggio adjourned Blackfriars on 30 July—followed immediately by Clement VII revoking the case to Rome—Wolsey’s dual role as Cardinal-Minister became useless. Without papal cooperation, his legatine powers offered zero route to an annulment, prompting Henry to charge him under Praemunire in October 1529. Therefore, the collapse of Blackfriars was fatal because Wolsey’s political survival depended entirely on delivering the annulment Henry demanded.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, Blackfriars itself only failed because of wider European power politics across 1527–29. Following Emperor Charles V’s May 1527 Sack of Rome, the June 1529 Treaty of Barcelona between Charles and Clement VII bound the Pope tightly to Catherine’s nephew, while France’s August 1529 Peace of Cambrai behind Wolsey’s back stripped England of any foreign leverage to rescue the divorce. Consequently, international circumstances beyond Wolsey’s control ensured his fall owed much to Habsburg dominance over the Papacy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Simultaneously, the Boleyns and aristocratic rivals turned failure into total political destruction. For years, peers led by the Duke of Norfolk had resented the Ipswich butcher’s son over Star Chamber humiliations, the 1517 enclosure prosecutions, and the 1525 Amicable Grant fiasco, yet could never dislodge him while Henry backed him. Once Blackfriars stalled, Anne Boleyn and Norfolk poisoned Henry’s mind, whispering that Papal Legate Wolsey secretly favoured Rome over his King. Therefore, aristocratic resentment and Boleyn hostility turned diplomatic failure into Wolsey’s permanent political ruin.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while noble resentment and Boleyn hostility supplied eager executioners—and Habsburg power in Italy caused the deadlock—the failure at Blackfriars was the main reason for Wolsey’s fall: while Wolsey delivered Henry’s wishes, noble plots failed, whereas losing Blackfriars instantly stripped away royal protection.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q1(a)/(b) Drills: 8m)</span>
@@ -400,8 +770,16 @@
         <div class="stem-line">Describe two features of Wolsey’s financial reforms. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Tudor subsidy was replacing frozen medieval 1334 fixed tax quotas with direct income assessments. Royal commissioners valued each taxpayer’s current annual land income, goods, or wages on a progressive scale, raising over £322,000 across Wolsey’s ministry.</p>
-<p style="margin: 0 0 8px 0;">A second feature was the 1522 national wealth survey used to extract forced loans. Initially presented as a military muster, the survey valued lay and Church fortunes accurately to collect £260,000 in loans—provoking bitter pushback from MPs in the 1523 Parliament.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of the Tudor subsidy was replacing frozen medieval 1334 fixed tax quotas with direct income assessments. Royal commissioners valued each taxpayer’s current annual land income, goods, or wages on a progressive scale, raising over £322,000 across Wolsey’s ministry.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was the 1522 national wealth survey used to extract forced loans. Initially presented as a military muster, the survey valued lay and Church fortunes accurately to collect £260,000 in loans—provoking bitter pushback from MPs in the 1523 Parliament.</p>
+      </div>
         </div>
 
         <div class="sub-q-header">
@@ -411,12 +789,20 @@
         <div class="stem-line">Describe two features of the divorce proceedings in London (1529). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the divorce proceedings in London was Queen Catherine of Aragon’s dramatic courtroom appeal at Blackfriars on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.</p>
-<p style="margin: 0 0 8px 0;">A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of the divorce proceedings in London was Queen Catherine of Aragon’s dramatic courtroom appeal at Blackfriars on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -434,9 +820,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Feature 1 — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the 1517 enclosure commissions was sending royal investigators across thirty-five counties to identify landlords who had illegally fenced off village arable fields and common pasture since 1488 to graze profitable sheep flocks.</p>
+          <p class="wagoll-single-p">One feature of the 1517 enclosure commissions was sending royal investigators across thirty-five counties to identify landlords who had illegally fenced off village arable fields and common pasture since 1488 to graze profitable sheep flocks.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Feature 2 — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.</p>
+          <p class="wagoll-single-p">A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.</p>
         </div>
       </div>
 
@@ -452,14 +838,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.</p>
-<p style="margin: 0 0 8px 0;">Second, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.</p>
-<p style="margin: 0 0 8px 0;">Finally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

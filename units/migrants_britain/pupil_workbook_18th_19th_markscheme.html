@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,145 +70,379 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+          Migration in 18th- &amp; 19th-Century Britain, c1700–c1900
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
-        Migration in 18th- & 19th-Century Britain, c1700–c1900
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">“Scene I — Petticoat Lane” — Punch’s Almanack Drawn by Phil May (1897) (1897)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did Britain keep completely open borders between 1826 and 1905 yet end the century campaigning for the 1905 Aliens Act?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (“Scene I — Petticoat Lane” — Punch’s Almanack Drawn by Phil May (1897) (1897)) — Class Discussion:</strong> <em>Why did Britain keep completely open borders between 1826 and 1905 yet end the century campaigning for the 1905 Aliens Act?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Industrialisation, Empire, Transatlantic Slavery &amp; Reasons for Migration, c1700–c1900</td>
+          <td>Steamships, railways, and cheap Irish Sea deck tickets replaced sailing ships → hugely increased the scale and speed of migration</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Migrant Experience &amp; Impact — Hostility, Orientalism, Industry &amp; Politics, c1700–c1900</td>
+          <td>The <strong>1823</strong> <strong>Merchant Shipping Act</strong> denied Indian lascars British sailor status → let shipowners pay low wages and block settlement</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Case Study: Liverpool in the Nineteenth Century — Port of Empire &amp; Irish Migration</td>
+          <td>After <strong>1807</strong> abolition, Liverpool boomed on cotton and palm oil → Jesse Hartley built Albert Dock and seven miles of quays</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study: Jewish Migrants in the East End of London, c1881–1900</td>
+          <td>False blame for Tsar Alexander II&#39;s <strong>1881</strong> murder sparked violent pogroms → <strong>1882</strong> May Laws evicted rural Jews and capped schooling</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Industrialisation, Empire, Transatlantic Slavery &amp; Reasons for Migration, c1700–c1900</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the reasons for migration to Britain in the eighteenth and nineteenth centuries (c1700–c1900) were different from the reasons for migration in early modern England (c1500–c1700). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1750–1860</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Industrial Revolution transform the scale of migration to Britain?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Steamships, railways, and cheap Irish Sea deck tickets replaced sailing ships → hugely increased the scale and speed of migration</li><li>The <strong>Industrial Revolution</strong> and urban growth → created huge demand for workers in mill towns, coal valleys, and docks</li><li>Hundreds of thousands arrived from Ireland, Europe, and the Empire → over <strong>805,000</strong> Irish-born people lived in Britain by <strong>1861</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1700–1833</div></td>
+        <td style="width: 32%; font-weight: 700;">How did transatlantic slavery and the 1772 ruling shape Black life in London?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Planters brought enslaved Africans to London, Bristol, and Liverpool → <strong>1783</strong> Black Loyalists lifted Britain&#39;s Black population to <strong>15,000</strong></li><li>Backed by Granville Sharp in <strong>1772</strong> → escaped servant James Somerset won Lord Mansfield&#39;s ruling barring forced return to slavery</li><li>Freed writers Olaudah Equiano and Ignatius Sancho rallied British public support → helped win the <strong>1807</strong> and <strong>1833</strong> abolition Acts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1757–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the British Empire bring lascars and ayahs to Britain after 1869?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Opening the Suez Canal in <strong>1869</strong> halved Bombay steam voyages → lines hired Indian, Yemeni, and Somali <strong>lascars</strong> at low pay</li><li>Colonial families brought South Asian and Chinese nannies called <strong>ayahs</strong> → stranded women found shelter at Hackney&#39;s Ayahs&#39; Home</li><li>Wealthier imperial travellers settled too → entrepreneur Sake Dean Mahomed, Maharaja Duleep Singh, and Oxford law student Cornelia Sorabji</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1826–1870</div></td>
+        <td style="width: 32%; font-weight: 700;">How did expanding civil liberties draw political exiles to London after 1848?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Between <strong>1826</strong> and <strong>1905</strong> Britain kept open borders with zero passport checks → deported not a single political refugee</li><li>Crushed <strong>1848</strong> European uprisings sent democrats to London → Giuseppe Mazzini organised Italian unity and Karl Marx wrote in Soho</li><li>Britain kept completely open borders after <strong>1881</strong> → rescued over <strong>120,000</strong> Jews fleeing violent Russian pogroms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1700–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">Where did different migrant communities settle across industrial Britain?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Irish families formed over a fifth of Liverpool and Glasgow by <strong>1851</strong> → German wool merchants built Bradford&#39;s Little Germany</li><li>Chinese sailors settled Liverpool&#39;s Pitt Street and London&#39;s Limehouse → Somali, Yemeni, and Kru sailors settled Cardiff&#39;s Tiger Bay</li><li>Lithuanian miners moved to Lanarkshire, Italians clustered in Clerkenwell → Ashkenazi Jews settled Whitechapel, Manchester, and Leeds</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the reasons for migration to Britain in the eighteenth and nineteenth centuries (c1700–c1900) were different from the reasons for migration in early modern England (c1500–c1700). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was the role of mass factory industrialisation and steam transport. In early modern England (c1500–c1700), most European migrants were skilled Protestant artisans—such as Flemish, Walloon, and Huguenot weavers—fleeing Catholic religious persecution in modest groups of thousands. By contrast, between c1750 and 1900 the Industrial Revolution, rapid urbanisation, and cheap steamships created vast demand for unskilled and semi-skilled heavy labour in mills, mines, canals, and railways, drawing over 805,000 Irish migrants by 1861 alongside tens of thousands of imperial lascar sailors.</p>
+          <p class="wagoll-single-p">One major difference was the role of mass factory industrialisation and steam transport. In early modern England (c1500–c1700), most European migrants were skilled Protestant artisans—such as Flemish, Walloon, and Huguenot weavers—fleeing Catholic religious persecution in modest groups of thousands. By contrast, between c1750 and 1900 the Industrial Revolution, rapid urbanisation, and cheap steamships created vast demand for unskilled and semi-skilled heavy labour in mills, mines, canals, and railways, drawing over 805,000 Irish migrants by 1861 alongside tens of thousands of imperial lascar sailors.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why migration to Britain increased so dramatically in the period c1700–c1900. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why migration to Britain increased so dramatically in the period c1700–c1900. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the Industrial Revolution and urbanisation &bull; the growth of the British Empire</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Industrial Revolution and rapid urbanisation explain why migration to Britain increased so dramatically across c1700–c1900 by transforming both labour demand and steam transport. Expanding cotton mills in Lancashire, ironworks on Clydeside, South Wales coal docks, and thousands of miles of canals and railways needed vast numbers of workers. Coupled with cheap Irish Sea steamship deck tickets and catastrophic potato blight in Ireland during <em>An Gorta Mór</em> (1845–52), industrial demand lifted Britain’s Irish-born population past 805,000 by 1861. Therefore, factory and railway expansion, cheap steamships, and Irish famine combined to increase migration dramatically.</p>
-<p style="margin: 0 0 8px 0;">Second, transatlantic slavery and the rapid growth of the British Empire pulled global migrants into British ports. Eighteenth-century slave-trading wealth and the 1783 American War brought 10,000 to 15,000 Black Britons to London, Bristol, and Liverpool, while Crown rule in India (1858) and the 1869 Suez Canal multiplied steam traffic—bringing tens of thousands of Indian, Yemeni, and Somali lascar sailors, Chinese seamen, and South Asian ayahs to Limehouse, Liverpool, and Cardiff. Consequently, imperial shipping routes explain why migration increased across Asian and African port communities.</p>
-<p style="margin: 0 0 8px 0;">Finally, Britain’s expanding civil liberties and open-door borders between 1826 and 1905 made Britain Europe’s main refuge. With zero peacetime passport checks, Catholic (1829) and Jewish (1858) political rights, and an uncensored press, Britain sheltered 1848 revolutionaries like Karl Marx and Giuseppe Mazzini and rescued over 120,000 Jews fleeing Russian pogroms after 1881. As a result, open borders and civil liberties alongside industry and empire explain why migration to Britain increased so dramatically in c1700–c1900.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, the Industrial Revolution and rapid urbanisation explain why migration to Britain increased so dramatically across c1700–c1900 by transforming both labour demand and steam transport. Expanding cotton mills in Lancashire, ironworks on Clydeside, South Wales coal docks, and thousands of miles of canals and railways needed vast numbers of workers. Coupled with cheap Irish Sea steamship deck tickets and catastrophic potato blight in Ireland during <em>An Gorta Mór</em> (1845–52), industrial demand lifted Britain’s Irish-born population past 805,000 by 1861. Therefore, factory and railway expansion, cheap steamships, and Irish famine combined to increase migration dramatically.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, transatlantic slavery and the rapid growth of the British Empire pulled global migrants into British ports. Eighteenth-century slave-trading wealth and the 1783 American War brought 10,000 to 15,000 Black Britons to London, Bristol, and Liverpool, while Crown rule in India (1858) and the 1869 Suez Canal multiplied steam traffic—bringing tens of thousands of Indian, Yemeni, and Somali lascar sailors, Chinese seamen, and South Asian ayahs to Limehouse, Liverpool, and Cardiff. Consequently, imperial shipping routes explain why migration increased across Asian and African port communities.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Britain’s expanding civil liberties and open-door borders between 1826 and 1905 made Britain Europe’s main refuge. With zero peacetime passport checks, Catholic (1829) and Jewish (1858) political rights, and an uncensored press, Britain sheltered 1848 revolutionaries like Karl Marx and Giuseppe Mazzini and rescued over 120,000 Jews fleeing Russian pogroms after 1881. As a result, open borders and civil liberties alongside industry and empire explain why migration to Britain increased so dramatically in c1700–c1900.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Migrant Experience &amp; Impact — Hostility, Orientalism, Industry &amp; Politics, c1700–c1900</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the impact of migrants on industry and the economy in c1700–c1900 was similar to their impact in c1500–c1700. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1820–1890</div></td>
+        <td style="width: 32%; font-weight: 700;">How did print media and Orientalism shape Victorian views of migrants?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1823</strong> <strong>Merchant Shipping Act</strong> denied Indian lascars British sailor status → let shipowners pay low wages and block settlement</li><li>Wage rivalry and anti-Catholic anger sparked the <strong>1852</strong> <strong>Stockport riots</strong> → police watched Irish streets closely after <strong>1867</strong> Fenian bombs</li><li>Punch drew Irishmen like apes → imperial shows spread <strong>Orientalism</strong>, portraying Asian peoples as inferior to excuse colonial rule</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1838–1895</div></td>
+        <td style="width: 32%; font-weight: 700;">How did migrants shape British politics from 1848 Chartism to 1892?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Irish MP Feargus O&#39;Connor edited Chartism&#39;s Northern Star → Black tailor William Cuffay led London <strong>Chartists</strong> in <strong>1848</strong> before exile</li><li>In Soho, German exiles Karl Marx and Friedrich Engels wrote socialist theory → launched the International Workingmen&#39;s Association in <strong>1864</strong></li><li>Voters elected Britain&#39;s first Asian MPs in London → Dadabhai Naoroji won Central Finsbury in <strong>1892</strong> and Bhownaggree won in <strong>1895</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1790–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">What impact did migrants have on nineteenth-century British trade and industry?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Irish navvies</strong> made up a third of railway gangs digging tunnels → Irish women worked Lancashire looms and Dundee jute mills</li><li>Italians crafted barometers, Rothschild helped fund Napoleon&#39;s defeat → German migrant Paul Julius Reuter started Reuters news in <strong>1851</strong></li><li>German chemist Ludwig Mond built Cheshire&#39;s Brunner Mond → Jewish refugee Michael Marks opened his <strong>1884</strong> Leeds Penny Bazaar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1810–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Mahomed, Malin, and Mary Seacole enrich British culture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sake Dean Mahomed opened London&#39;s first curry house in <strong>1810</strong> → Joseph Malin paired fried fish with chips around <strong>1860</strong></li><li>Italian street vendors sold penny ice-cream cornets → German pianist Charles Hallé founded Manchester&#39;s famous Hallé Orchestra in <strong>1858</strong></li><li>Rejected by the War Office in <strong>1854</strong>, Jamaican-Scottish nurse Mary Seacole tended Crimean troops → <strong>80,000</strong> cheered her <strong>1857</strong> festival</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1840–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did permanent migrant settlement reshape Britain’s urban environment?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Clerkenwell Italians built St Peter&#39;s Church and a free hospital → German merchants built fifty-five warehouses in Bradford&#39;s <strong>Little Germany</strong></li><li>Irish workers&#39; pennies built Catholic churches, schools, and football clubs → Hibernian in <strong>1875</strong> and Celtic FC in <strong>1887</strong></li><li>Britain&#39;s first mosques opened in Woking and Liverpool in <strong>1889</strong> → kosher bakeries and Chinese laundries reshaped Whitechapel and Limehouse</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the impact of migrants on industry and the economy in c1700–c1900 was similar to their impact in c1500–c1700. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was how migrant entrepreneurs and workers launched high-value new commercial and financial institutions in Britain. In c1500–c1700, Flemish, Walloon, and Huguenot migrants transformed silk and ‘new draperies’ weaving and helped establish the Bank of England in 1694 under Sir John Houblon. Similarly, in c1700–c1900 German and Jewish migrants launched major British financial, news, chemical, and retail enterprises—including Nathan Mayer Rothschild’s bank, Reuters (1851), Brunner Mond chemicals, and Michael Marks’s Marks and Spencer (1884)—alongside garment workshops.</p>
+          <p class="wagoll-single-p">One clear similarity was how migrant entrepreneurs and workers launched high-value new commercial and financial institutions in Britain. In c1500–c1700, Flemish, Walloon, and Huguenot migrants transformed silk and ‘new draperies’ weaving and helped establish the Bank of England in 1694 under Sir John Houblon. Similarly, in c1700–c1900 German and Jewish migrants launched major British financial, news, chemical, and retail enterprises—including Nathan Mayer Rothschild’s bank, Reuters (1851), Brunner Mond chemicals, and Michael Marks’s Marks and Spencer (1884)—alongside garment workshops.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘The main impact of migrants in Britain in the period c1700–c1900 was on trade and industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘The main impact of migrants in Britain in the period c1700–c1900 was on trade and industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Irish navvies and Jewish garment workshops &bull; politics, including the Chartists</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Migrants’ contribution to British trade and industry between c1700 and c1900 was undeniably foundational in scale—supplying both heavy physical labour and business enterprise behind Britain’s industrial supremacy—yet judging impact by long-term transformation of national life shows that political reform, popular culture, and reshaped cities proved equally far-reaching.</p>
-<p style="margin: 0 0 8px 0;">First, in scale of everyday employment, trade, finance, and heavy industry formed the broadest arena of migrant impact. Irish labourers made up roughly a third of railway navvies cutting tunnels and viaducts while staffing Lancashire cotton mills, Dundee jute works, and Liverpool docks, and Indian lascars crewed imperial steamships. Simultaneously, migrant entrepreneurs transformed modern sectors: Nathan Mayer Rothschild helped finance Napoleon’s 1815 defeat, Paul Julius Reuter founded Reuters telegraph news in 1851, Ludwig Mond co-founded Brunner Mond chemicals, German merchants built fifty-five sandstone warehouses in Bradford’s ‘Little Germany’, and Ashkenazi tailors alongside Michael Marks (1884, Marks and Spencer) brought affordable ready-made clothing to British workers. Therefore, migrant labour and enterprise drove Britain’s industrial and commercial expansion, strongly supporting the statement.</p>
-<p style="margin: 0 0 8px 0;">Second, however, migrants exerted a transformative impact on British politics and civil liberties. Freed writers Olaudah Equiano and Ignatius Sancho mobilised public campaigns against the slave trade ahead of 1807 and 1833; Irish MP Feargus O’Connor and Black tailor William Cuffay led working-class Chartism for male suffrage in 1848; Karl Marx and Friedrich Engels founded international socialism from Soho; and Central Finsbury voters elected Liberal Dadabhai Naoroji as Britain’s first Asian MP in 1892 before Mancherjee Bhownaggree followed in 1895. Consequently, migrants widened British democracy and political debate far beyond industry alone.</p>
-<p style="margin: 0 0 8px 0;">Finally, migrants permanently reshaped everyday culture and Britain’s urban landscape. Sake Dean Mahomed opened London’s first curry house in 1810, Jewish fried-fish shops merged with potatoes around 1860 to create fish and chips, Jamaican-Scottish nurse Mary Seacole earned national acclaim after Crimea in 1857, and Charles Hallé founded Manchester’s Hallé Orchestra (1858), while Clerkenwell’s St Peter’s Church, Celtic FC (1887), and 1889 mosques in Woking and Liverpool transformed towns. As a result, cultural and urban innovations altered everyday British identity permanently.</p>
-<p style="margin: 0 0 8px 0;">Overall, measured across workforce muscle and commercial growth, trade and industry provided the widest economic impact, yet evaluated by lasting democratic, cultural, and architectural change, politics and society were transformed just as profoundly.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Migrants’ contribution to British trade and industry between c1700 and c1900 was undeniably foundational in scale—supplying both heavy physical labour and business enterprise behind Britain’s industrial supremacy—yet judging impact by long-term transformation of national life shows that political reform, popular culture, and reshaped cities proved equally far-reaching.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, in scale of everyday employment, trade, finance, and heavy industry formed the broadest arena of migrant impact. Irish labourers made up roughly a third of railway navvies cutting tunnels and viaducts while staffing Lancashire cotton mills, Dundee jute works, and Liverpool docks, and Indian lascars crewed imperial steamships. Simultaneously, migrant entrepreneurs transformed modern sectors: Nathan Mayer Rothschild helped finance Napoleon’s 1815 defeat, Paul Julius Reuter founded Reuters telegraph news in 1851, Ludwig Mond co-founded Brunner Mond chemicals, German merchants built fifty-five sandstone warehouses in Bradford’s ‘Little Germany’, and Ashkenazi tailors alongside Michael Marks (1884, Marks and Spencer) brought affordable ready-made clothing to British workers. Therefore, migrant labour and enterprise drove Britain’s industrial and commercial expansion, strongly supporting the statement.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, migrants exerted a transformative impact on British politics and civil liberties. Freed writers Olaudah Equiano and Ignatius Sancho mobilised public campaigns against the slave trade ahead of 1807 and 1833; Irish MP Feargus O’Connor and Black tailor William Cuffay led working-class Chartism for male suffrage in 1848; Karl Marx and Friedrich Engels founded international socialism from Soho; and Central Finsbury voters elected Liberal Dadabhai Naoroji as Britain’s first Asian MP in 1892 before Mancherjee Bhownaggree followed in 1895. Consequently, migrants widened British democracy and political debate far beyond industry alone.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, migrants permanently reshaped everyday culture and Britain’s urban landscape. Sake Dean Mahomed opened London’s first curry house in 1810, Jewish fried-fish shops merged with potatoes around 1860 to create fish and chips, Jamaican-Scottish nurse Mary Seacole earned national acclaim after Crimea in 1857, and Charles Hallé founded Manchester’s Hallé Orchestra (1858), while Clerkenwell’s St Peter’s Church, Celtic FC (1887), and 1889 mosques in Woking and Liverpool transformed towns. As a result, cultural and urban innovations altered everyday British identity permanently.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, measured across workforce muscle and commercial growth, trade and industry provided the widest economic impact, yet evaluated by lasting democratic, cultural, and architectural change, politics and society were transformed just as profoundly.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 3.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Case Study: Liverpool in the Nineteenth Century — Port of Empire &amp; Irish Migration</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in the city of York (c866–c1066). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1800–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">What dual role in migration did Liverpool play during the nineteenth century?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After <strong>1807</strong> abolition, Liverpool boomed on cotton and palm oil → Jesse Hartley built Albert Dock and seven miles of quays</li><li>Handling forty per cent of world sea trade → Pier Head sent nine million Irish and European emigrants overseas</li><li>Dock building, warehouses, and sugar refineries pulled newcomers to stay → grew Liverpool from <strong>78,000</strong> in <strong>1801</strong> to 685,000 in <strong>1901</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1845–1851</div></td>
+        <td style="width: 32%; font-weight: 700;">How did An Gorta Mór transform Irish migration to Liverpool by 1851?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Potato blight triggered <strong>An Gorta Mór</strong> in <strong>1845–52</strong> → starving Irish families crossed nightly on cheap open steamer decks</li><li>Nearly <strong>300,000</strong> Irish migrants landed at Clarence Dock during Black &#39;47 → families with money sailed onward to America</li><li>Starving arrivals settled around Vauxhall and Scotland Road → by <strong>1851</strong> Census, 22.3 per cent of Liverpool was Irish-born</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1847–1885</div></td>
+        <td style="width: 32%; font-weight: 700;">What hardships and breakthroughs shaped Irish experiences in Victorian Liverpool?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Up to forty people packed damp cellars → an <strong>1847</strong> typhus outbreak killed <strong>6,000</strong> and led to Britain&#39;s first Medical Officer</li><li>With few cotton mills, Irish men fought daily at casual dock stands → authorities shipped <strong>15,000</strong> poor Irish back in <strong>1847</strong></li><li>Protestant Orange lodges clashed with Catholic marches → yet Scotland Road elected Irish Nationalist MP T.P. O&#39;Connor from <strong>1885</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1830–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">Which maritime and Welsh communities shaped Liverpool alongside Irish families?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Elder Dempster palm-oil steamers hired Liberian and Sierra Leonean Kru mariners → founded a Black community around Pitt Street</li><li>Indian lascars lodged near the southern docks → William Quilliam opened Liverpool&#39;s mosque in <strong>1889</strong></li><li>Blue Funnel ships to Shanghai created Europe&#39;s oldest Chinatown on Pitt Street → <strong>50,000</strong> Welsh built suburbs and seventy chapels</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1846–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How had migration transformed Liverpool’s health, politics, and identity by 1900?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Kitty Wilkinson</strong> inspired Britain&#39;s first public wash-house in <strong>1842</strong> → Dr Duncan&#39;s reforms led to St Martin&#39;s Cottages in <strong>1869</strong></li><li>Sailors&#39; cheap lobscouse stew gave locals the name Scousers → Irish, Welsh, and Lancashire speech blended into one accent</li><li>Though migrants built the granite docks and health breakthroughs → sectarian divides and unequal Kru and lascar pay continued</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in the city of York (c866–c1066). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One sharp difference was migrants’ position in local power and housing. In medieval York after 866, Scandinavian Vikings arrived as military conquerors and rulers who governed the city directly, struck royal silver pennies, and lived as prosperous craft masters along streets like Coppergate. By contrast, most migrants arriving in nineteenth-century Liverpool—especially the 300,000 Irish Famine arrivals of 1847 and Kru or lascar seamen—arrived destitute at the bottom of the labour market, crowding into Vauxhall cellars, competing at casual dock stands, and facing 15,000 Poor Law removals.</p>
+          <p class="wagoll-single-p">One sharp difference was migrants’ position in local power and housing. In medieval York after 866, Scandinavian Vikings arrived as military conquerors and rulers who governed the city directly, struck royal silver pennies, and lived as prosperous craft masters along streets like Coppergate. By contrast, most migrants arriving in nineteenth-century Liverpool—especially the 300,000 Irish Famine arrivals of 1847 and Kru or lascar seamen—arrived destitute at the bottom of the labour market, crowding into Vauxhall cellars, competing at casual dock stands, and facing 15,000 Poor Law removals.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Irish migrants faced such difficult experiences in Liverpool during the nineteenth century. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Irish migrants faced such difficult experiences in Liverpool during the nineteenth century. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the 1845–52 Irish Famine (An Gorta Mór) &bull; casual dock labour and sectarian tension</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the sudden scale and destitution of migration during <em>An Gorta Mór</em> (1845–52) overwhelmed north Liverpool’s housing and health systems, causing severe hardship. When 300,000 Famine refugees landed at Clarence Dock in 1847 alone, families with savings sailed on to America, leaving the poorest survivors trapped around Vauxhall and Scotland Road. Packed thirty to forty inside unsewered, damp underground cellars, over 6,000 perished in the 1847 typhus epidemic while overwhelmed ratepayers shipped 15,000 destitute claimants back to Ireland under Poor Law removal rules. Therefore, famine destitution, overcrowded cellars, and parish removals directly caused difficult experiences for Irish migrants in Liverpool.</p>
-<p style="margin: 0 0 8px 0;">Second, the casual structure of Liverpool’s port economy kept unskilled Irish families in chronic insecurity. Unlike Manchester or Dundee with steady six-day cotton or jute factory wages, Liverpool relied on maritime commerce where foremen hired porters twice daily at open-air dockside ‘calling-on stands’, leaving families hungry whenever winds, tides, or trade slumped and pushing women into street hawking. Consequently, reliance on irregular dock hiring kept unskilled Irish families trapped in severe economic hardship.</p>
-<p style="margin: 0 0 8px 0;">Finally, deep anti-Catholic prejudice and sectarian politics intensified daily hostility and exclusion. Newspapers stigmatised slum disease as ‘Irish fever’ and printed anti-Irish cartoons after 1867 Fenian bombings, while Protestant Orange lodges in Everton reserved skilled carter and foreman jobs and clashed violently with Catholic parades—forcing Irish residents to build parish schools and T.P. O’Connor’s Scotland Road base. As a result, famine poverty, casual dock labour, and sectarian hostility explain why Irish migrants faced such difficult experiences in nineteenth-century Liverpool.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, the sudden scale and destitution of migration during <em>An Gorta Mór</em> (1845–52) overwhelmed north Liverpool’s housing and health systems, causing severe hardship. When 300,000 Famine refugees landed at Clarence Dock in 1847 alone, families with savings sailed on to America, leaving the poorest survivors trapped around Vauxhall and Scotland Road. Packed thirty to forty inside unsewered, damp underground cellars, over 6,000 perished in the 1847 typhus epidemic while overwhelmed ratepayers shipped 15,000 destitute claimants back to Ireland under Poor Law removal rules. Therefore, famine destitution, overcrowded cellars, and parish removals directly caused difficult experiences for Irish migrants in Liverpool.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, the casual structure of Liverpool’s port economy kept unskilled Irish families in chronic insecurity. Unlike Manchester or Dundee with steady six-day cotton or jute factory wages, Liverpool relied on maritime commerce where foremen hired porters twice daily at open-air dockside ‘calling-on stands’, leaving families hungry whenever winds, tides, or trade slumped and pushing women into street hawking. Consequently, reliance on irregular dock hiring kept unskilled Irish families trapped in severe economic hardship.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, deep anti-Catholic prejudice and sectarian politics intensified daily hostility and exclusion. Newspapers stigmatised slum disease as ‘Irish fever’ and printed anti-Irish cartoons after 1867 Fenian bombings, while Protestant Orange lodges in Everton reserved skilled carter and foreman jobs and clashed violently with Catholic parades—forcing Irish residents to build parish schools and T.P. O’Connor’s Scotland Road base. As a result, famine poverty, casual dock labour, and sectarian hostility explain why Irish migrants faced such difficult experiences in nineteenth-century Liverpool.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f766e;">
+    <div class="q-card break-page" style="border-color: #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -250,47 +515,120 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 3.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study: Jewish Migrants in the East End of London, c1881–1900</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the experience of Jewish migrants in late-nineteenth-century East London was different from the experience of Jewish communities in thirteenth-century medieval England. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1881–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did over 120,000 Ashkenazi Jews settle in Whitechapel after 1881?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>False blame for Tsar Alexander II&#39;s <strong>1881</strong> murder sparked violent <strong>pogroms</strong> → <strong>1882</strong> May Laws evicted rural Jews and capped schooling</li><li>Between <strong>1881</strong> and <strong>1914</strong>, up to <strong>150,000</strong> Ashkenazi Jews → sailed from Hamburg and Bremen to the Thames</li><li>Roughly half settled within two square miles of Whitechapel and Spitalfields → packed beside London Docks near friends and work</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1881–1902</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Jewish charities and the Jews’ Free School support newcomers?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>Jewish Board of Guardians</strong> and Brune Street Soup Kitchen gave loans and food → avoided parish Poor Law relief</li><li>Nathan Rothschild&#39;s Four Per Cent Dwellings Company built clean Spitalfields flats with running water → eased slum overcrowding</li><li>Bell Lane&#39;s Jews&#39; Free School taught <strong>4,000</strong> pupils under Moses Angel → banned Yiddish in class and drilled fluent English</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1880s–1890s</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did so many East End Jewish migrants work in garret ‘sweating’ workshops?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>English factories demanded Saturday work → orthodox newcomers joined small rooms run by a Yiddish-speaking sweater closing Friday dusk</li><li>Splitting coat-making into stitching, basting, and pressing made cheap suits → yet workers endured 15-hour shifts in hot garrets</li><li>After an <strong>1888–90</strong> Lords inquiry, <strong>10,000</strong> Jewish garment workers struck in <strong>1889</strong> → backed by £100 from dockers, won 12-hour days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1885–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Yiddish theatre, prayer rooms, and writers enrich East End culture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Russian and Polish families founded small upstairs prayer rooms called shtiebels → consecrated 59 Brick Lane as a synagogue in <strong>1898</strong></li><li>Petticoat Lane market stalls sold kosher salt-beef, herrings, bagels, and daily Yiddish newspapers → anchored East End life</li><li>Families packed the Pavilion Theatre → former pupil <strong>Israel Zangwill</strong> wrote the <strong>1892</strong> novel Children of the Ghetto</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1890–1903</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the British Brothers’ League campaign against aliens in 1901?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Railways and warehouses demolished thousands of cottages in the 1890s → greedy landlords charged key-money bribes and raised rents</li><li>Stepney MP William Evans-Gordon and William Shaw formed the British Brothers&#39; League in <strong>1901</strong> → gathered <strong>45,000</strong> anti-alien signatures</li><li>Mile End rallies under England for the English → pushed ministers to set up the <strong>1902–03</strong> Royal Commission on Alien Immigration</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the experience of Jewish migrants in late-nineteenth-century East London was different from the experience of Jewish communities in thirteenth-century medieval England. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One decisive difference was their legal status and protection by the state. In thirteenth-century England, Jews were legally royal possessions forced by the 1275 Statute of Jewry to wear yellow badges, drained by heavy tallage taxes, and expelled completely by Edward I in 1290. By contrast, Jewish migrants in late-nineteenth-century East London enjoyed full religious freedom and civil rights, educated 4,000 children at the Jews’ Free School, and even after the 1901 British Brothers’ League protests were never expelled.</p>
+          <p class="wagoll-single-p">One decisive difference was their legal status and protection by the state. In thirteenth-century England, Jews were legally royal possessions forced by the 1275 Statute of Jewry to wear yellow badges, drained by heavy tallage taxes, and expelled completely by Edward I in 1290. By contrast, Jewish migrants in late-nineteenth-century East London enjoyed full religious freedom and civil rights, educated 4,000 children at the Jews’ Free School, and even after the 1901 British Brothers’ League protests were never expelled.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘Jewish migrants in the East End of London had a largely positive experience in the late nineteenth century.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘Jewish migrants in the East End of London had a largely positive experience in the late nineteenth century.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the Jews’ Free School and Jewish charities &bull; sweating workshops and the British Brothers’ League</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Measured against the violent Tsarist pogroms and 1882 May Laws they fled, Jewish migrants in late-nineteenth-century East London experienced genuine sanctuary, rich cultural freedom, and second-generation mobility—yet assessed by everyday working conditions and political hostility by 1901, calling their experience ‘largely positive’ understates severe first-generation hardship.</p>
-<p style="margin: 0 0 8px 0;">First, in legal security and community support, East London offered real positives compared with Russia’s Pale of Settlement. Unlike Tsarist autocracy, Victorian Britain protected religious freedom and civil rights with zero peacetime border exclusions. Established Anglo-Jewish charities—the Jewish Board of Guardians, Brune Street Soup Kitchen, and Nathan Rothschild’s sanitary Four Per Cent Dwellings—kept newcomers off parish Poor Law relief, while Bell Lane’s Jews’ Free School educated 4,000 pupils at a time in fluent English. Simultaneously, Brick Lane’s upstairs <em>shtiebels</em>, Machzike Hadath Great Synagogue (1898), Petticoat Lane kosher markets, Whitechapel’s Pavilion Theatre, and Israel Zangwill’s 1892 novel <em>Children of the Ghetto</em> nurtured a proud cultural life. Therefore, safety, charity, and education made East London a positive sanctuary relative to Tsarist terror.</p>
-<p style="margin: 0 0 8px 0;">Second, however, first-generation work inside Whitechapel and Spitalfields tenement workshops proved physically punishing. Because English factories required Saturday shifts, over half of orthodox newcomers entered cramped garret ‘sweating’ workshops in tailoring, bootmaking, and cap-making so they could close on Shabbat and work Sundays instead. Enduring fifteen-hour peak shifts in steamy rooms followed by unpaid slack months, 10,000 garment workers had to stage the 1889 Tailors’ Strike—winning a twelve-hour day only with £100 solidarity from London dockers. Consequently, gruelling workshop exploitation prevented early economic life from feeling positive.</p>
-<p style="margin: 0 0 8px 0;">Finally, housing shortages and organised anti-alien hostility clouded relations with parts of the existing population by 1901. When railway yards demolished thousands of East End cottages, landlords demanded ‘key-money’ bribes and evicted neighbours blamed unfamiliar Yiddish shops and Sunday work. Stepney MP Major William Evans-Gordon and William Stanley Shaw launched the British Brothers’ League in 1901, rallying 45,000 signatures under ‘England for the English’ and forcing the 1902–03 Royal Commission behind the 1905 Aliens Act. As a result, rising rent anger and political agitation severely darkened East End life.</p>
-<p style="margin: 0 0 8px 0;">Overall, measured against Tsarist persecution and generational progress, East London provided vital refuge and opportunity, yet punishing sweating labour and the 1901 anti-alien backlash mean the experience was mixed and hard-won rather than largely positive.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Measured against the violent Tsarist pogroms and 1882 May Laws they fled, Jewish migrants in late-nineteenth-century East London experienced genuine sanctuary, rich cultural freedom, and second-generation mobility—yet assessed by everyday working conditions and political hostility by 1901, calling their experience ‘largely positive’ understates severe first-generation hardship.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, in legal security and community support, East London offered real positives compared with Russia’s Pale of Settlement. Unlike Tsarist autocracy, Victorian Britain protected religious freedom and civil rights with zero peacetime border exclusions. Established Anglo-Jewish charities—the Jewish Board of Guardians, Brune Street Soup Kitchen, and Nathan Rothschild’s sanitary Four Per Cent Dwellings—kept newcomers off parish Poor Law relief, while Bell Lane’s Jews’ Free School educated 4,000 pupils at a time in fluent English. Simultaneously, Brick Lane’s upstairs <em>shtiebels</em>, Machzike Hadath Great Synagogue (1898), Petticoat Lane kosher markets, Whitechapel’s Pavilion Theatre, and Israel Zangwill’s 1892 novel <em>Children of the Ghetto</em> nurtured a proud cultural life. Therefore, safety, charity, and education made East London a positive sanctuary relative to Tsarist terror.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, first-generation work inside Whitechapel and Spitalfields tenement workshops proved physically punishing. Because English factories required Saturday shifts, over half of orthodox newcomers entered cramped garret ‘sweating’ workshops in tailoring, bootmaking, and cap-making so they could close on Shabbat and work Sundays instead. Enduring fifteen-hour peak shifts in steamy rooms followed by unpaid slack months, 10,000 garment workers had to stage the 1889 Tailors’ Strike—winning a twelve-hour day only with £100 solidarity from London dockers. Consequently, gruelling workshop exploitation prevented early economic life from feeling positive.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, housing shortages and organised anti-alien hostility clouded relations with parts of the existing population by 1901. When railway yards demolished thousands of East End cottages, landlords demanded ‘key-money’ bribes and evicted neighbours blamed unfamiliar Yiddish shops and Sunday work. Stepney MP Major William Evans-Gordon and William Stanley Shaw launched the British Brothers’ League in 1901, rallying 45,000 signatures under ‘England for the English’ and forcing the 1902–03 Royal Commission behind the 1905 Aliens Act. As a result, rising rent anger and political agitation severely darkened East End life.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, measured against Tsarist persecution and generational progress, East London provided vital refuge and opportunity, yet punishing sweating labour and the 1901 anti-alien backlash mean the experience was mixed and hard-won rather than largely positive.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -396,7 +734,7 @@
         <div class="stem-line">Explain one way in which the experience of Irish migrants in nineteenth-century Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London in the late nineteenth century. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>
+          <p class="wagoll-single-p">One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>
         </div>
 
         <div class="sub-q-header">
@@ -406,11 +744,11 @@
         <div class="stem-line">Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.</p>
+          <p class="wagoll-single-p">One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -425,7 +763,7 @@
         <div class="stem-line">3 &nbsp;Explain one way in which the economic contribution of Huguenot migrants (c1685–1700) was similar to the economic contribution of Jewish migrants in the East End of London (c1881–1900). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was how both refugee communities transformed Spitalfields and East London’s clothing and textile trades. After 1685, French Huguenot master weavers turned Spitalfields into Europe’s leading centre of figured silk weaving. Similarly, in the same Spitalfields and Whitechapel streets after 1881, Russian and Polish Jewish tailors pioneered subdividing workshop production of affordable ready-made coats, boots, and garments.</p>
+          <p class="wagoll-single-p">One striking similarity was how both refugee communities transformed Spitalfields and East London’s clothing and textile trades. After 1685, French Huguenot master weavers turned Spitalfields into Europe’s leading centre of figured silk weaving. Similarly, in the same Spitalfields and Whitechapel streets after 1881, Russian and Polish Jewish tailors pioneered subdividing workshop production of affordable ready-made coats, boots, and garments.</p>
         </div>
       </div>
 
@@ -438,14 +776,50 @@
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the Great Famine in Ireland (1845–52) &bull; transatlantic and imperial steamship trade</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Liverpool’s geographical proximity across the Irish Sea and cheap deck fares made it the primary landing port for over a million Irish refugees fleeing the Great Famine of 1845–52. When potato blight ruined subsistence plots and landlords evicted tenant families, steam packets carried destitute arrivals into Clarence Dock for a few shillings; while many re-embarked for America, tens of thousands settled permanently around Vauxhall and Scotland Road so that by 1851 over twenty-two per cent of Liverpool’s population was Irish-born.</p>
-<p style="margin: 0 0 8px 0;">Second, Liverpool’s vast expansion of wet docks—from Albert Dock (1846) along seven miles of Mersey quays—generated relentless demand for casual manual labour, ship-repairers, and warehousing crews. Handling raw Lancashire cotton imports and global manufactured exports required thousands of daily dockers, carters, and coal-heavers alongside Welsh builders, Scottish engineers, and European transmigrants.</p>
-<p style="margin: 0 0 8px 0;">Finally, global imperial shipping lines anchored permanent Black, South Asian, and Chinese maritime communities inside Victorian Liverpool. Elder Dempster’s West African palm-oil steamers employed skilled Kru seamen from Sierra Leone and Liberia; Indian lascars crewed eastern freighters; and Alfred Holt’s Blue Funnel Line sailing to Shanghai and Hong Kong established Pitt Street as Europe’s oldest Chinatown.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, Liverpool’s geographical proximity across the Irish Sea and cheap deck fares made it the primary landing port for over a million Irish refugees fleeing the Great Famine of 1845–52. When potato blight ruined subsistence plots and landlords evicted tenant families, steam packets carried destitute arrivals into Clarence Dock for a few shillings; while many re-embarked for America, tens of thousands settled permanently around Vauxhall and Scotland Road so that by 1851 over twenty-two per cent of Liverpool’s population was Irish-born.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, Liverpool’s vast expansion of wet docks—from Albert Dock (1846) along seven miles of Mersey quays—generated relentless demand for casual manual labour, ship-repairers, and warehousing crews. Handling raw Lancashire cotton imports and global manufactured exports required thousands of daily dockers, carters, and coal-heavers alongside Welsh builders, Scottish engineers, and European transmigrants.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, global imperial shipping lines anchored permanent Black, South Asian, and Chinese maritime communities inside Victorian Liverpool. Elder Dempster’s West African palm-oil steamers employed skilled Kru seamen from Sierra Leone and Liberia; Indian lascars crewed eastern freighters; and Alfred Holt’s Blue Funnel Line sailing to Shanghai and Hong Kong established Pitt Street as Europe’s oldest Chinatown.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

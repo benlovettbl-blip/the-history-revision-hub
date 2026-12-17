@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,143 +70,377 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Early Modern Warfare &amp; Society, c1500–c1700</h1>
+        <div style="font-size: 0.9rem; color: #fff1f2;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Early Modern Warfare & Society, c1500–c1700</h1>
-      <div style="font-size: 0.9rem; color: #fff1f2;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #991b1b;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">17th-Century Musketeer Priming Matchlock — Jacob de Gheyn II (1607) (1607)</span>
+        <span class="page-pill" style="background: #991b1b;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>How did Civil War taxation and Cromwell’s Major-Generals make English MPs guard control over standing armies permanently in 1689?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (17th-Century Musketeer Priming Matchlock — Jacob de Gheyn II (1607) (1607)) — Class Discussion:</strong> <em>How did Civil War taxation and Cromwell’s Major-Generals make English MPs guard control over standing armies permanently in 1689?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700</td>
+          <td>In <strong>1595</strong> Queen Elizabeth ordered militias to swap bows for muskets → cut training from ten years to three weeks</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Recruitment, Training &amp; the New Model Army (c1500–c1700)</td>
+          <td>Under the <strong>1558</strong> Militia Act, Lords Lieutenant ran county defence → from <strong>1573</strong> picked locals drilled in Trained Bands</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700</td>
+          <td>Tudor wars stayed overseas, whereas Civil War armies marched across English shires → hit farms directly</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Battle of Naseby (14 June 1645)</td>
+          <td>On <strong>14 June 1645</strong> at Naseby → <strong>14,000</strong> New Model soldiers faced roughly 9,000 veteran Royalists</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How far did early modern weaponry and a standing army transform English warfare by 1700?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which infantry weapons changed between c1500 and c1700. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1500–1640</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did early modern English armies replace the longbow with muskets?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1595</strong> Queen Elizabeth ordered militias to swap bows for muskets → cut training from ten years to three weeks</li><li>Matchlocks weighed twenty pounds and needed wooden props → still pierced steel armour at eighty yards</li><li>Rain and wind ruined loose powder and glowing match → forty-two steps allowed one shot per minute</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1550–1680</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did musketeers still depend on pikemen in early modern battles?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sixteen-to-eighteen-foot pikes guarded helpless reloading musketeers → blocked charging cavalry behind steel hedges</li><li>Under the Dutch countermarch, six ranks stepped forward in turns → kept steady shooting going without gaps</li><li>By the 1630s Gustavus Adolphus lined up three firing ranks → blasted foes together before charging</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1580–1690</div></td>
+        <td style="width: 32%; font-weight: 700;">How did dragoons and pistol-armed cavalry differ in seventeenth-century combat?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heavy steel slowed horses down → seventeenth-century cavalry wore thick buff coats, breastplates, and lobster-pot helmets</li><li>Slow German caracole pistol trots lacked punch → bold sword charges broke enemy flanks much faster</li><li><strong>Dragoons</strong> rode quick ponies to hedges or bridges → dismounted to fire crisp musket volleys from cover</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1660–1700</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the flintlock, bayonet, and standing army transform war after 1660?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Spring-fired flintlock muskets struck flint on steel → ditched dangerous glowing ropes and tripled shots per minute</li><li>The <strong>socket bayonet</strong> locked round the outside of musket muzzles → ended sixteen-foot pikes by <strong>1700</strong></li><li>Fear of Cromwell made MPs distrust soldiers → yet Charles II kept permanent Horse and Guards regiments</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1500–1700</div></td>
+        <td style="width: 32%; font-weight: 700;">What showed the greatest change—and continuity—between 1500 and 1700?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1697</strong> William III kept <strong>40,000</strong>+ permanent soldiers → paid through taxes, credit, and Bank of England loans</li><li>Redcoats used state uniforms and pre-measured paper cartridges → made loading faster and armies tidier</li><li>Smoothbore muskets still wobbled badly → wealthy nobles still bought and kept almost every top officer rank</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which infantry weapons changed between c1500 and c1700. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Infantry weaponry changed from mixed bows, pikes, and matchlocks in c1500 to uniform flintlocks and bayonets by c1700. In c1500, slow matchlock musketeers firing once a minute with glowing cords needed sixteen-to-eighteen-foot pikemen to shield them from cavalry, while longbows lingered until 1595. By c1700, flintlock muskets using spring-driven sparks and pre-measured paper cartridges fired three shots a minute, and socket bayonets made pikemen obsolete.</p>
+          <p class="wagoll-single-p">Infantry weaponry changed from mixed bows, pikes, and matchlocks in c1500 to uniform flintlocks and bayonets by c1700. In c1500, slow matchlock musketeers firing once a minute with glowing cords needed sixteen-to-eighteen-foot pikemen to shield them from cavalry, while longbows lingered until 1595. By c1700, flintlock muskets using spring-driven sparks and pre-measured paper cartridges fired three shots a minute, and socket bayonets made pikemen obsolete.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why English armies changed significantly between c1500 and c1700. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why English armies changed significantly between c1500 and c1700. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; new muskets and bayonets &bull; the development of a standing army</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason why English armies changed significantly between c1500 and c1700 was the arrival of <strong>new muskets and bayonets</strong>. After Queen Elizabeth ordered county militias to replace slow-growing longbows with firearms in 1595, recruits learned musket drill in three weeks rather than ten years. Early twenty-pound matchlocks needed glowing cords, forty-two drill steps, and sixteen-to-eighteen-foot pike bodyguards, but post-1660 flintlock muskets used spring hammers and paper cartridges to fire three rounds a minute. By 1700, socket bayonets locking round gun barrels eliminated pikemen completely. Therefore, new muskets and bayonets explain why English armies changed significantly into uniform infantry units.</p>
-<p style="margin: 0 0 8px 0;">A second reason why English armies changed significantly between c1500 and c1700 was the <strong>development of a standing army</strong>. Whereas medieval and Tudor kings disbanded levies once wars ended, Charles II retained permanent Horse and Guards regiments on state payroll after 1660 despite MP suspicions of Cromwellian military rule. By 1697, William III maintained over 40,000 full-time regulars wearing standard uniforms and drilling continuously in peacetime. Consequently, the development of a standing army ensured English armies changed significantly into permanent professional forces.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why English armies changed significantly between c1500 and c1700 was <strong>Civil War reforms and permanent state finance</strong>. Parliament’s 1645 New Model Army pioneered redcoat uniforms, printed drill manuals, and merit officers, while regular Assessment and Excise taxes—later backed by Bank of England credit—funded year-round pay and mounted hybrid dragoons. As a result, modern state finance and Civil War organisation caused English armies to change significantly by 1700.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason why English armies changed significantly between c1500 and c1700 was the arrival of <strong>new muskets and bayonets</strong>. After Queen Elizabeth ordered county militias to replace slow-growing longbows with firearms in 1595, recruits learned musket drill in three weeks rather than ten years. Early twenty-pound matchlocks needed glowing cords, forty-two drill steps, and sixteen-to-eighteen-foot pike bodyguards, but post-1660 flintlock muskets used spring hammers and paper cartridges to fire three rounds a minute. By 1700, socket bayonets locking round gun barrels eliminated pikemen completely. Therefore, new muskets and bayonets explain why English armies changed significantly into uniform infantry units.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why English armies changed significantly between c1500 and c1700 was the <strong>development of a standing army</strong>. Whereas medieval and Tudor kings disbanded levies once wars ended, Charles II retained permanent Horse and Guards regiments on state payroll after 1660 despite MP suspicions of Cromwellian military rule. By 1697, William III maintained over 40,000 full-time regulars wearing standard uniforms and drilling continuously in peacetime. Consequently, the development of a standing army ensured English armies changed significantly into permanent professional forces.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why English armies changed significantly between c1500 and c1700 was <strong>Civil War reforms and permanent state finance</strong>. Parliament’s 1645 New Model Army pioneered redcoat uniforms, printed drill manuals, and merit officers, while regular Assessment and Excise taxes—later backed by Bank of England credit—funded year-round pay and mounted hybrid dragoons. As a result, modern state finance and Civil War organisation caused English armies to change significantly by 1700.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Recruitment, Training & the New Model Army (c1500–c1700)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Recruitment, Training &amp; the New Model Army (c1500–c1700)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why was the New Model Army created, and how did it change recruitment and training?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the training of infantry soldiers in c1350 was different from the training of the New Model Army in 1645. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1558–1642</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tudor recruitment work before the English Civil Wars?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under the <strong>1558</strong> Militia Act, Lords Lieutenant ran county defence → from <strong>1573</strong> picked locals drilled in <strong>Trained Bands</strong></li><li>For foreign wars, magistrates pressed poor unemployed beggars → kept wealthier townsmen safely at home</li><li>Except in London, country <strong>Trained Bands</strong> drank and refused to leave shires → forced conscripts deserted both sides</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1644–Feb 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Parliament establish the New Model Army in February 1645?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Noble generals drew indecisive battles → <strong>1645</strong> <strong>Self-Denying Ordinance</strong> forced MPs and Lords to quit army posts</li><li>Parliament created the <strong>22,000</strong>-strong <strong>New Model Army</strong> in <strong>February 1645</strong> → paid centrally from Westminster taxes</li><li>Sir Thomas Fairfax commanded the army → Oliver Cromwell got an exemption to lead disciplined <strong>Ironsides</strong> horse</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1645–1649</div></td>
+        <td style="width: 32%; font-weight: 700;">How did leadership, pay, and discipline make the New Model Army unique?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cromwell promoted skilled yeomen and tradesmen on merit → put dedicated captains ahead of idle earls</li><li>Troops wore Venetian red coats under strict Laws of War → punished swearing, drunkenness, looting, and desertion</li><li>Regular 8 pence daily pay kept soldiers fed and honest → sharply cut desertion and village theft</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1607–1660</div></td>
+        <td style="width: 32%; font-weight: 700;">How were New Model soldiers trained to move and shoot together?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sergeants drilled troops daily using Jacob de Gheyn’s Exercise of Arms → soldiers wheeled pikes and fired cleanly</li><li>Soldiers carried the 16-page Souldiers Pocket Bible → believed God backed their cause and fought bravely</li><li>About half the footmen were drafted by county quotas → tough camp training quickly turned them sharp</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1647–1660</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the wider legacy of the New Model Army for British history?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When MPs refused back pay in <strong>1647</strong>, soldiers debated Cromwell at Putney → demanded wider voting rights</li><li>Fearing a radical Puritan army, Parliament and Charles II disbanded most units in <strong>1660</strong> → nobles bought ranks again</li><li>Fairfax’s army left three traditions → redcoats, national tax funding, and collective daily drill</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the training of infantry soldiers in c1350 was different from the training of the New Model Army in 1645. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Infantry training transformed from informal individual practice in c1350 to collective professional drill in 1645. In c1350, England had no state barracks, so ordinary men built personal strength shooting at Sunday parish butts under the 1285 Statute of Winchester without unit drill. By contrast, in 1645 the New Model Army trained full-time in camps using printed manuals like Jacob de Gheyn’s Exercise of Arms so companies marched and fired volleys together.</p>
+          <p class="wagoll-single-p">Infantry training transformed from informal individual practice in c1350 to collective professional drill in 1645. In c1350, England had no state barracks, so ordinary men built personal strength shooting at Sunday parish butts under the 1285 Statute of Winchester without unit drill. By contrast, in 1645 the New Model Army trained full-time in camps using printed manuals like Jacob de Gheyn’s Exercise of Arms so companies marched and fired volleys together.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why the New Model Army was so successful between 1645 and 1651. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why the New Model Army was so successful between 1645 and 1651. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; promotion on merit &bull; regular pay and strict discipline</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One key reason why the New Model Army was so successful between 1645 and 1651 was <strong>promotion on merit</strong>. After bloody stalemates in 1644 exposed reluctant aristocratic commanders, Parliament passed the 1645 Self-Denying Ordinance forcing MPs and Lords to resign army posts. Launched under Sir Thomas Fairfax, the 22,000-man army let Oliver Cromwell elevate skilled yeomen and tradesmen—preferring plain russet-coated captains who loved what they fought for over idle earls. Therefore, promotion on merit helped make the New Model Army so successful by putting proven, committed leaders in charge.</p>
-<p style="margin: 0 0 8px 0;">A second reason why the New Model Army was so successful between 1645 and 1651 was <strong>regular pay and strict discipline</strong>. Funded by Westminster’s reliable taxes, troops wearing Venetian red coats received steady 8 pence daily wages, cutting the mass desertion seen in early county Trained Bands. Meanwhile, strict Laws of War banned camp vices—punishing swearing with fines, drunkenness with riding the wooden horse, and sheep-stealing or looting with tongue-boring or execution. Consequently, regular pay and strict discipline made the New Model Army so successful by keeping forces cohesive and trusted.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why the New Model Army was so successful between 1645 and 1651 was <strong>collective drill and Puritan religious commitment</strong>. Even though half its infantry were conscripted, sergeants drilled companies daily using Jacob de Gheyn’s Exercise of Arms so men turned sixteen-foot pikes and fired unified volleys, while carrying the 16-page Souldiers Pocket Bible convinced troopers God backed their cause. As a result, relentless camp drill and shared faith made the New Model Army so successful.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One key reason why the New Model Army was so successful between 1645 and 1651 was <strong>promotion on merit</strong>. After bloody stalemates in 1644 exposed reluctant aristocratic commanders, Parliament passed the 1645 Self-Denying Ordinance forcing MPs and Lords to resign army posts. Launched under Sir Thomas Fairfax, the 22,000-man army let Oliver Cromwell elevate skilled yeomen and tradesmen—preferring plain russet-coated captains who loved what they fought for over idle earls. Therefore, promotion on merit helped make the New Model Army so successful by putting proven, committed leaders in charge.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why the New Model Army was so successful between 1645 and 1651 was <strong>regular pay and strict discipline</strong>. Funded by Westminster’s reliable taxes, troops wearing Venetian red coats received steady 8 pence daily wages, cutting the mass desertion seen in early county Trained Bands. Meanwhile, strict Laws of War banned camp vices—punishing swearing with fines, drunkenness with riding the wooden horse, and sheep-stealing or looting with tongue-boring or execution. Consequently, regular pay and strict discipline made the New Model Army so successful by keeping forces cohesive and trusted.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why the New Model Army was so successful between 1645 and 1651 was <strong>collective drill and Puritan religious commitment</strong>. Even though half its infantry were conscripted, sergeants drilled companies daily using Jacob de Gheyn’s Exercise of Arms so men turned sixteen-foot pikes and fired unified volleys, while carrying the 16-page Souldiers Pocket Bible convinced troopers God backed their cause. As a result, relentless camp drill and shared faith made the New Model Army so successful.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 2.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the impact of war on civilians in c1350 was similar to civilian hardship in the 1640s. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1642–1648</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Civil War recruitment hit English families harder than Tudor wars?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tudor wars stayed overseas, whereas Civil War armies marched across English shires → hit farms directly</li><li>Roughly one in four adult men fought between <strong>1642</strong> and <strong>1651</strong> → harvests failed without ploughmen</li><li>Camp typhus and dysentery swept villages → around <strong>200,000</strong> deaths wiped out roughly <strong>3.7%</strong> of England</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1643–1660</div></td>
+        <td style="width: 32%; font-weight: 700;">How did new early modern taxes fund standing wars at civilian expense?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1643</strong> Parliament launched the weekly Assessment → raised <strong>£60,000 m</strong>onthly, up to ten times 1630s taxes</li><li>Parliament added the <strong>Excise tax</strong> on beer, salt, meat, and soap → hit poor households every single day</li><li>Families in border counties like Oxfordshire often paid double taxes → squeezed by both Royalist and Parliament garrisons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1642–1648</div></td>
+        <td style="width: 32%; font-weight: 700;">How did requisitioning and free quarter burden ordinary households?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Officers seized parish carts, sheep, horses, and church roof lead → melted roofs down into musket bullets</li><li>Unpaid troops took <strong>free quarter</strong> inside homes → handed out worthless IOUs and burned furniture for firewood</li><li>Once steady taxes flowed, New Model officers paid in cash → reduced bitter village theft and anger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1643–1648</div></td>
+        <td style="width: 32%; font-weight: 700;">How did sieges destroy towns, and why did ordinary villagers form Clubmen bands?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Over 150 sieges burned outer suburbs flat → governors cleared houses so gunners had clear lines of fire</li><li>During Colchester’s eleven-week <strong>1648</strong> siege → starving residents ate horses, dogs, cats, and tallow candles under fire</li><li>Up to <strong>20,000</strong> western <strong>Clubmen</strong> peasants armed themselves → tried stopping looting by both King and Parliament</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1649–1700</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the civilian burden of war shift between 1650 and 1700?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After <strong>1650</strong> maimed soldiers and thousands of war widows begged on roads → strained local parish poor relief</li><li>Once fighting stopped in <strong>1651</strong>, battles moved back overseas to Ireland and Europe → spared English farms</li><li>The <strong>1689</strong> Bill of Rights banned unvoted taxes → forced soldiers into public inns instead of family homes</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the impact of war on civilians in c1350 was similar to civilian hardship in the 1640s. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">In both c1350 and the 1640s, civilians suffered forced military seizures of food and property in return for near-worthless promises. In c1350, royal purveyance forced villagers to hand over grain, carts, and livestock at cut prices for wooden tallies, as Yorkshire freeholders complained in 1339. Similarly, in the 1640s, Civil War requisitioning and free quarter forced families to supply sheep, carts, and meals to troopers for worthless paper IOUs.</p>
+          <p class="wagoll-single-p">In both c1350 and the 1640s, civilians suffered forced military seizures of food and property in return for near-worthless promises. In c1350, royal purveyance forced villagers to hand over grain, carts, and livestock at cut prices for wooden tallies, as Yorkshire freeholders complained in 1339. Similarly, in the 1640s, Civil War requisitioning and free quarter forced families to supply sheep, carts, and meals to troopers for worthless paper IOUs.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘Requisitioning and free quarter caused greater suffering for English civilians in the years 1642–51 than recruitment did.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘Requisitioning and free quarter caused greater suffering for English civilians in the years 1642–51 than recruitment did.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; requisitioning and free quarter &bull; war taxes and recruitment</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I only partly agree that requisitioning and free quarter caused greater suffering than recruitment between 1642 and 1651. Measured by everyday household anger across wide regions, forced seizures and taxes hit nearly every family, yet in terms of permanent loss of life and broken livelihoods, mass recruitment and siege warfare inflicted even deeper long-term devastation.</p>
-<p style="margin: 0 0 8px 0;">First, <strong>requisitioning and free quarter</strong> brought direct intimidation right inside civilian cottages. Passing captains seized carts, horses, sheep, and church roof lead for musket bullets, while around Oxford Royalists burned crops to deny forage to enemy armies. Worse still, unpaid troopers demanded compulsory beds, fuel, and cooked meals under "free quarter" in return for worthless paper IOUs, trampling wheatfields and smashing furniture for firewood. Such everyday resentment drove up to 20,000 western farmers into armed neutral Clubmen bands to defend their barns against both sides. Therefore, requisitioning and free quarter caused acute, widespread daily misery.</p>
-<p style="margin: 0 0 8px 0;">Second, <strong>war taxes and recruitment</strong> arguably inflicted heavier permanent harm than free quarter alone. Between 1642 and 1651, roughly one in four adult men served in uniform, stripping villages of fit ploughmen at harvest time while camp typhus and dysentery swept cottages. Around 200,000 people died—roughly 3.7% of England’s population—leaving thousands of war widows and maimed beggars dependent on parish poor relief. Simultaneously, Parliament’s £60,000-a-month Assessment and daily Excise duties on beer, salt, and soap pushed tax bills up tenfold, with border landlords in shires like Oxfordshire often taxed twice by rival garrisons. Consequently, recruitment and taxation ruined families permanently rather than temporarily.</p>
-<p style="margin: 0 0 8px 0;">Finally, <strong>urban siege destruction</strong> added brutal suffering beyond rural plunder during the war. Over 150 town sieges saw governors burn historic outer suburbs to clear fields of fire, and during Colchester’s eleven-week starving siege in 1648 desperate citizens survived on horses, dogs, cats, and tallow candles while mortar shells shattered homes.</p>
-<p style="margin: 0 0 8px 0;">Overall, while requisitioning and free quarter sparked fierce everyday outrage and Clubmen resistance, recruitment—combined with crushing war taxes and deadly sieges—caused greater lasting suffering through mass death, widowhood, and economic ruin.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I only partly agree that requisitioning and free quarter caused greater suffering than recruitment between 1642 and 1651. Measured by everyday household anger across wide regions, forced seizures and taxes hit nearly every family, yet in terms of permanent loss of life and broken livelihoods, mass recruitment and siege warfare inflicted even deeper long-term devastation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, <strong>requisitioning and free quarter</strong> brought direct intimidation right inside civilian cottages. Passing captains seized carts, horses, sheep, and church roof lead for musket bullets, while around Oxford Royalists burned crops to deny forage to enemy armies. Worse still, unpaid troopers demanded compulsory beds, fuel, and cooked meals under &quot;free quarter&quot; in return for worthless paper IOUs, trampling wheatfields and smashing furniture for firewood. Such everyday resentment drove up to 20,000 western farmers into armed neutral Clubmen bands to defend their barns against both sides. Therefore, requisitioning and free quarter caused acute, widespread daily misery.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, <strong>war taxes and recruitment</strong> arguably inflicted heavier permanent harm than free quarter alone. Between 1642 and 1651, roughly one in four adult men served in uniform, stripping villages of fit ploughmen at harvest time while camp typhus and dysentery swept cottages. Around 200,000 people died—roughly 3.7% of England’s population—leaving thousands of war widows and maimed beggars dependent on parish poor relief. Simultaneously, Parliament’s £60,000-a-month Assessment and daily Excise duties on beer, salt, and soap pushed tax bills up tenfold, with border landlords in shires like Oxfordshire often taxed twice by rival garrisons. Consequently, recruitment and taxation ruined families permanently rather than temporarily.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, <strong>urban siege destruction</strong> added brutal suffering beyond rural plunder during the war. Over 150 town sieges saw governors burn historic outer suburbs to clear fields of fire, and during Colchester’s eleven-week starving siege in 1648 desperate citizens survived on horses, dogs, cats, and tallow candles while mortar shells shattered homes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while requisitioning and free quarter sparked fierce everyday outrage and Clubmen resistance, recruitment—combined with crushing war taxes and deadly sieges—caused greater lasting suffering through mass death, widowhood, and economic ruin.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Centre-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -248,45 +513,110 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 2.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study — The Battle of Naseby (14 June 1645)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which cavalry were used differently at Naseby (1645) compared with Waterloo (1815) or earlier medieval battles like Agincourt (1415). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Morning, 14 June 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">What advantages did Parliament hold before battle opened at Naseby?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>14 June 1645</strong> at Naseby → <strong>14,000</strong> New Model soldiers faced roughly <strong>9,000</strong> veteran Royalists</li><li>Fairfax and Cromwell lined a grassy ridge → pulled reserves back down slope to hide full numbers</li><li>Colonel John Okey dismounted a thousand dragoons behind Sulby Hedges → lined up to rake Royalist horse</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">10:00am, 14 June 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Prince Rupert’s early charge turn into a disaster for King Charles?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Prince Rupert</strong> shrugged off Okey’s dragoon fire → charged uphill and routed Henry Ireton’s cavalry wing</li><li>Instead of turning onto enemy footmen, Rupert chased Parliament’s <strong>baggage train</strong> → disobeyed strict battle discipline</li><li>Rupert’s best horsemen stayed away looting wagons for an hour → left King Charles without cavalry help</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">10:30am, 14 June 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Parliament’s infantry struggle in the centre before cavalry arrived?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A slight ridge hid lines until thirty paces apart → gave one volley before clubbing musket butts and pikes</li><li>Outnumbered two to one, tough Royalist veterans shoved forward → pushed Parliament’s front line backward</li><li>Bareheaded without his helmet, <strong>Sir Thomas Fairfax</strong> rode through gunfire → brought second-line reserves up to hold</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11:00am, 14 June 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Oliver Cromwell’s discipline at Naseby win the battle for Parliament?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Riding knee-to-knee, Cromwell’s Ironsides beat Langdale’s northern horse within twenty minutes → drill beat noble pride</li><li>Unlike Rupert, Cromwell halted half his riders and wheeled left → slammed into exposed Royalist foot flanks</li><li>With Okey’s dragoons closing in from the left, Royalist footmen lost all horse cover → surrendered or broke</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June–July 1645</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the long-term military and political consequences of Naseby?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around <strong>1,000</strong> Royalists died and <strong>5,000</strong> veterans surrendered → Charles never built another veteran field army</li><li>Parliament seized Charles’s baggage chest full of coded letters → published them as <strong>The King’s Cabinet Opened</strong></li><li>Letters proved Charles planned hiring foreign Catholic troops → turned neutral Britons against him and settled the war</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which cavalry were used differently at Naseby (1645) compared with Waterloo (1815) or earlier medieval battles like Agincourt (1415). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Cavalry operated far more decisively from the saddle at Naseby (1645) than at Agincourt (1415). At Agincourt, Henry V dismounted his 1,000 English men-at-arms to stiffen his archer line on foot, while mounted French knights were impaled on stakes in deep clay. By contrast, at Naseby nearly half of both armies rode horseback, and Oliver Cromwell’s disciplined Ironsides charged unbroken to crush Royalist infantry flanks.</p>
+          <p class="wagoll-single-p">Cavalry operated far more decisively from the saddle at Naseby (1645) than at Agincourt (1415). At Agincourt, Henry V dismounted his 1,000 English men-at-arms to stiffen his archer line on foot, while mounted French knights were impaled on stakes in deep clay. By contrast, at Naseby nearly half of both armies rode horseback, and Oliver Cromwell’s disciplined Ironsides charged unbroken to crush Royalist infantry flanks.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Oliver Cromwell and disciplined Ironsides &bull; Prince Rupert’s cavalry indiscipline</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One decisive reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Oliver Cromwell and his disciplined Ironsides</strong>. While Charles I’s veteran footmen pushed Parliament’s green front line backward in the centre, Cromwell’s tightly drilled Ironsides crushed Sir Marmaduke Langdale’s northern Royalist horse on the eastern slope within twenty minutes. Unlike reckless noble riders, Cromwell halted half his troopers cleanly and wheeled them left into the bare flanks of Royalist infantry. Therefore, Cromwell’s disciplined Ironsides explain why the New Model Army won a decisive victory at Naseby.</p>
-<p style="margin: 0 0 8px 0;">A second reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Prince Rupert’s cavalry indiscipline</strong>. After charging through musket fire to scatter Henry Ireton’s Parliamentary left wing and wound Ireton, Rupert wildly disobeyed discipline by letting his troopers ride off to plunder Parliament’s baggage train. Losing Charles’s best cavalry for at least one critical hour left outnumbered Royalist infantry without horsemen to shield their flanks. Consequently, Rupert’s indiscipline handed the New Model Army a decisive victory at Naseby.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>numerical superiority, smart terrain use, and Fairfax’s leadership</strong>. Outnumbering Charles 14,000 to 9,000, Parliament placed Colonel John Okey’s 1,000 dismounted dragoons behind Sulby Hedges to rake Rupert’s flank and hid foot reserves behind the ridge, while bareheaded Sir Thomas Fairfax rallied second-line troops until cavalry closed in. As a result, numbers, terrain, and teamwork ensured a decisive victory at Naseby.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Oliver Cromwell and his disciplined Ironsides</strong>. While Charles I’s veteran footmen pushed Parliament’s green front line backward in the centre, Cromwell’s tightly drilled Ironsides crushed Sir Marmaduke Langdale’s northern Royalist horse on the eastern slope within twenty minutes. Unlike reckless noble riders, Cromwell halted half his troopers cleanly and wheeled them left into the bare flanks of Royalist infantry. Therefore, Cromwell’s disciplined Ironsides explain why the New Model Army won a decisive victory at Naseby.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Prince Rupert’s cavalry indiscipline</strong>. After charging through musket fire to scatter Henry Ireton’s Parliamentary left wing and wound Ireton, Rupert wildly disobeyed discipline by letting his troopers ride off to plunder Parliament’s baggage train. Losing Charles’s best cavalry for at least one critical hour left outnumbered Royalist infantry without horsemen to shield their flanks. Consequently, Rupert’s indiscipline handed the New Model Army a decisive victory at Naseby.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>numerical superiority, smart terrain use, and Fairfax’s leadership</strong>. Outnumbering Charles 14,000 to 9,000, Parliament placed Colonel John Okey’s 1,000 dismounted dragoons behind Sulby Hedges to rake Rupert’s flank and hid foot reserves behind the ridge, while bareheaded Sir Thomas Fairfax rallied second-line troops until cavalry closed in. As a result, numbers, terrain, and teamwork ensured a decisive victory at Naseby.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -375,18 +705,18 @@
         <div class="stem-line">Explain one way in which recruiting and training the New Model Army (1645) differed from medieval armies (c1250–1500). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Medieval feudal armies (c1250–1500) summoned unpaid knights for forty days under aristocratic birthright, supplemented by parish arrayers. By contrast, Parliament’s 1645 New Model Army under the Self-Denying Ordinance banished noble MPs from top command, promoted cavalry officers like Cromwell purely by merit, and kept 22,000 redcoats continuously drilled and paid from central Westminster taxes.</p>
+          <p class="wagoll-single-p">Medieval feudal armies (c1250–1500) summoned unpaid knights for forty days under aristocratic birthright, supplemented by parish arrayers. By contrast, Parliament’s 1645 New Model Army under the Self-Denying Ordinance banished noble MPs from top command, promoted cavalry officers like Cromwell purely by merit, and kept 22,000 redcoats continuously drilled and paid from central Westminster taxes.</p>
         </div>
 
         <div class="sub-q-header"><span>Page 13 &bull; 4-Mark Exam Drill 2</span><span class="tariff-chip">4 Marks</span></div>
         <div class="stem-line">Explain one way in which civilians suffered similarly during Medieval (c1250–1500) and Civil War campaigns (1642–51). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">In both medieval campaigns and the 1642–51 Civil Wars, ordinary rural villages suffered forced food seizures, taxation, and house-burning plunder. Medieval villagers endured royal purveyance carts and chevauchée raids; similarly, early modern households suffered heavy Monthly Assessments, unwelcome "free quarter" billeting without immediate pay, and brutal siege starvations like Colchester (1648).</p>
+          <p class="wagoll-single-p">In both medieval campaigns and the 1642–51 Civil Wars, ordinary rural villages suffered forced food seizures, taxation, and house-burning plunder. Medieval villagers endured royal purveyance carts and chevauchée raids; similarly, early modern households suffered heavy Monthly Assessments, unwelcome &quot;free quarter&quot; billeting without immediate pay, and brutal siege starvations like Colchester (1648).</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -396,21 +726,61 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 14 &bull; Question 3: Cross-Period Comparison [4 Marks]</span><span class="tariff-chip">AO1: 2m + AO2: 2m</span></div>
         <div class="stem-line">3 &nbsp;Explain one way in which infantry combat in 1645 differed from infantry combat by 1700. [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">At Naseby in 1645, infantry fought in divided pike-and-shot squares: slow matchlock musketeers relied on sixteen-foot pikemen to stand beside them shielding against cavalry while firing smoky volleys. By 1700, British regiments carried safer spring-spark flintlock muskets fitted with hollow socket bayonets that slipped cleanly over muzzles, turning every foot soldier into both shot and pike.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">At Naseby in 1645, infantry fought in divided pike-and-shot squares: slow matchlock musketeers relied on sixteen-foot pikemen to stand beside them shielding against cavalry while firing smoky volleys. By 1700, British regiments carried safer spring-spark flintlock muskets fitted with hollow socket bayonets that slipped cleanly over muzzles, turning every foot soldier into both shot and pike.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 15 &bull; Question 4 • Explain Why (12 Marks) (Unscaffolded)</span><span class="tariff-chip">12 Marks (AO1: 6 + AO2: 6)</span></div>
         <div class="stem-line">4 &nbsp;Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Oliver Cromwell and disciplined Ironsides &bull; Prince Rupert’s cavalry indiscipline</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div><p style="margin: 0 0 8px 0;">Parliament’s New Model Army won a crushing victory at Naseby (14 June 1645) because <strong>Cromwell’s disciplined Ironsides</strong> combined cleanly with smart terrain and <strong>Prince Rupert’s cavalry indiscipline</strong>.</p>
-<p style="margin: 0 0 8px 0;">First, the <strong>New Model Army’s superior preparation and Ironsides cavalry</strong> steadied the crisis in the centre. Under Thomas Fairfax, 14,000 centrally funded Parliamentarians held reverse-slope positions concealing second-line infantry reserves while Colonel John Okey’s hedge dragoons raked advancing Royalists. When veteran Royalist foot initially pushed Fairfax’s front line back, those hidden reserves held the ridge cleanly until Cromwell’s 3,600 Ironsides routed Sir Marmaduke Langdale’s northern horse and immediately halted to wheel back onto Charles’s exposed infantry flanks.</p>
-<p style="margin: 0 0 8px 0;">Equally decisive was <strong>Prince Rupert’s cavalry indiscipline</strong> on Royalist flanks. Although Rupert shattered Henry Ireton’s wing early on, his triumphant horsemen galloped miles past fighting lines to loot Parliament’s baggage train near Naseby village—leaving outnumbered Royalist infantry unsupported for at least one critical hour until surrender.</p>
-<p style="margin: 0 0 8px 0;">Combined with Parliament’s numerical edge (14,000 to ~9,000 Royalists) and higher unit drill under central Westminster pay, Cromwell’s tightly restrained horsemen turned an intense morning clash into the Civil War’s decisive knockout.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>Parliament’s New Model Army won a crushing victory at Naseby (14 June 1645) because <strong>Cromwell’s disciplined Ironsides</strong> combined cleanly with smart terrain and <strong>Prince Rupert’s cavalry indiscipline</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>First, the <strong>New Model Army’s superior preparation and Ironsides cavalry</strong> steadied the crisis in the centre. Under Thomas Fairfax, 14,000 centrally funded Parliamentarians held reverse-slope positions concealing second-line infantry reserves while Colonel John Okey’s hedge dragoons raked advancing Royalists. When veteran Royalist foot initially pushed Fairfax’s front line back, those hidden reserves held the ridge cleanly until Cromwell’s 3,600 Ironsides routed Sir Marmaduke Langdale’s northern horse and immediately halted to wheel back onto Charles’s exposed infantry flanks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Equally decisive was <strong>Prince Rupert’s cavalry indiscipline</strong> on Royalist flanks. Although Rupert shattered Henry Ireton’s wing early on, his triumphant horsemen galloped miles past fighting lines to loot Parliament’s baggage train near Naseby village—leaving outnumbered Royalist infantry unsupported for at least one critical hour until surrender.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 4</div>
+        <p>Combined with Parliament’s numerical edge (14,000 to ~9,000 Royalists) and higher unit drill under central Westminster pay, Cromwell’s tightly restrained horsemen turned an intense morning clash into the Civil War’s decisive knockout.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,27 +70,70 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">London and the Second World War, 1939–45</h1>
+        <div style="font-size: 0.9rem; color: #fff1f2;">
+          Matches 28-Page Printed Pupil Workbook Page-for-Page (Pages 1–28) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">London and the Second World War, 1939–45</h1>
-      <div style="font-size: 0.9rem; color: #fff1f2;">
-        Matches 28-Page Printed Pupil Workbook Page-for-Page (Pages 1–28) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #991b1b;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Bombed London Street & AFS Engine During the 1940 Blitz (IWM) (September 1940)</span>
+        <span class="page-pill" style="background: #991b1b;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1A • Historic Environment &bull; 6 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>How does combining Mass Observation diaries, Stepney ARP council records, and staged MOI propaganda uncover the true story of Blitz morale?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Bombed London Street &amp; AFS Engine During the 1940 Blitz (IWM) (September 1940)) — Class Discussion:</strong> <em>How does combining Mass Observation diaries, Stepney ARP council records, and staged MOI propaganda uncover the true story of Blitz morale?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Pages 2–3 key the <strong>Revision Timeline Spine</strong>, followed by dedicated pages for each London WWII case study pairing <strong>5-Stage Verso factual cribs</strong> with full <strong>Q2(a) Utility</strong>, <strong>Q1 Feature</strong>, and <strong>Q2(b) Follow-Up</strong> keys.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–7</td>
+          <td style="width: 34%; font-weight: 700;">Target London — Capital Role, Docks &amp; 1939 Preparations</td>
+          <td>Westminster held Parliament, Whitehall ministries, Buckingham Palace, and the Bank of England → made London Britain’s nerve centre</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–11</td>
+          <td style="width: 34%; font-weight: 700;">Nature of Attacks — Black Saturday, Incendiaries &amp; the Deptford V2 (1940–45)</td>
+          <td>On <strong>7 September 1940</strong> Göring hit Stepney and Silvertown docks → sent 348 bombers and 600 fighters</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–15</td>
+          <td style="width: 34%; font-weight: 700;">Blitz Shelters &amp; Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville &amp; Bethnal Green</td>
+          <td>Londoners bought cheap 1½d tickets and camped in Aldwych, Elephant and Castle, and Swiss Cottage → pushed Tube gates open</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–19</td>
+          <td style="width: 34%; font-weight: 700;">Everyday Survival — Work Disruption, Leisure &amp; Morale (1939–45)</td>
+          <td>A chaotic <strong>1938</strong> test showed moving leaders broke communication → King George VI and Queen Elizabeth stayed in London</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–23</td>
+          <td style="width: 34%; font-weight: 700;">London’s Response — The Royal Family, Cabinet War Rooms &amp; ‘Dig for Victory’</td>
+          <td>After Battle of Britain stalemate → Hitler bombed London’s docks and morale ahead of planned Operation Sealion</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–27</td>
+          <td style="width: 34%; font-weight: 700;">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries</td>
+          <td>After Battle of Britain stalemate → Hitler bombed London’s docks and morale ahead of planned Operation Sealion</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 2–3 &bull; Revision Timeline &amp; Mind-Map Key</span>
         <span class="spec-pill">Key Topic 5 London &amp; WWII Milestones (1939–1945)</span>
@@ -118,51 +192,114 @@
       </tr></tbody>
       </table>
     </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 4–7</span>
           <span class="spec-pill">KT 5.1 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 4–5</span>
         </div>
-        <div class="q-title">Target London — Capital Role, Docks & 1939 Preparations</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Target London — Capital Role, Docks &amp; 1939 Preparations</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 4):</strong> Why was London a prime target in 1939, and how well did Britain prepare citizens?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1940</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did London’s role in government make it a prime target?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Westminster held Parliament, Whitehall ministries, Buckingham Palace, and the Bank of England → made London Britain’s nerve centre</li><li>London held 8.<strong>6 million</strong> people, over one in five Britons → bombing the capital threatened national panic</li><li>Knocking out London’s railways, power stations, and phone links → threatened to paralyse Britain’s entire war effort</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1940</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did East End industry heighten London’s exposure after June 1940?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>East End docks in Stepney, Poplar, and West Ham handled over <strong>40%</strong> of UK sea imports → vital war hub</li><li>Conquering France and Belgium in <strong>June 1940</strong> → put German airfields just 30 minutes across the Channel</li><li>Bright moonlight bounced straight off the winding loops of the River Thames → led German bombers straight to docks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1939–1940</div></td>
+        <td style="width: 32%; font-weight: 700;">How well did Britain’s 1939 evacuation plans safeguard London’s children?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1 September 1939</strong> Operation Pied Piper moved <strong>600,000</strong>+ Londoners → sent tagged evacuees to Devon, Norfolk, and Wales</li><li>Country hosts were shocked by inner-city child poverty, thin clothes, and head lice → sparked sharp social friction</li><li>Homesickness and zero bombing during the quiet <strong>Phoney War</strong> → lured half of evacuated children back by <strong>1940</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the strengths and limits of Anderson shelters and gas masks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Councils gave out <strong>38 million</strong> <strong>gas masks</strong> → barrage balloons forced German dive-bombers higher where aim grew worse</li><li>Curved corrugated steel <strong>Anderson shelters</strong> buried under garden earth → shielded backyard families cleanly from blast splinters</li><li>Crowded brick flats had zero gardens → damp marsh clay flooded backyard trenches across low-lying East London</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–Sept 1940</div></td>
+        <td style="width: 32%; font-weight: 700;">How ready was London when German bombers targeted docks in September 1940?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brick street surface shelters used weak lime mortar that cracked easily → terrified locals refused to trust them</li><li>Strict <strong>Blackout</strong> rules caused fatal road accidents and canal falls → officials still locked Tube gates against shelterers</li><li>Suburbs held <strong>Anderson shelters</strong> and fire volunteers → returning children and missing East End deep shelters left deadly gaps</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 5–6 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 5–6 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into preparations to safeguard the population of London in 1939–40? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into preparations to safeguard the population of London in 1939–40? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source B</strong> is useful for revealing the emotional flaw behind 1939’s otherwise smooth Operation Pied Piper rail evacuation. Peggy Terry recalls East End girls being lined up along a village hall wall and eyed "like cattle at market" while fearing family separation. This aligns accurately with wider context showing that homesickness, rural shocks over inner-city child poverty and lice, and zero bombing during the 1939–40 Phoney War drove roughly half of London’s 600,000+ evacuees home. However, its origin as a single retrospective oral interview recorded decades later for the Imperial War Museum limits its scope: childhood hindsight may sharpen dramatic moments and cannot prove smoothly managed rural placements elsewhere.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source C</strong> is highly useful for proving why pre-Blitz physical air-raid shelters failed working-class East London before Black Saturday. Poplar Council officials record 300 Anderson shelters in South Poplar clay filling knee-deep with groundwater beside Victoria Docks, while street surface shelters made with salty lime-mortar crumbled easily. This matches wider context that gardenless East End brick tenements and damp clay soil left locals distrusting official shelters and pushing into Underground stations instead. Written privately in August 1940 by local civil defence officials to arrange urgent repairs rather than soothe public morale, its practical purpose makes it reliable evidence for East End flaws—even though suburbs with dry gardens fared better.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is useful for revealing the emotional flaw behind 1939’s otherwise smooth Operation Pied Piper rail evacuation. Peggy Terry recalls East End girls being lined up along a village hall wall and eyed &quot;like cattle at market&quot; while fearing family separation. This aligns accurately with wider context showing that homesickness, rural shocks over inner-city child poverty and lice, and zero bombing during the 1939–40 Phoney War drove roughly half of London’s 600,000+ evacuees home. However, its origin as a single retrospective oral interview recorded decades later for the Imperial War Museum limits its scope: childhood hindsight may sharpen dramatic moments and cannot prove smoothly managed rural placements elsewhere.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> is highly useful for proving why pre-Blitz physical air-raid shelters failed working-class East London before Black Saturday. Poplar Council officials record 300 Anderson shelters in South Poplar clay filling knee-deep with groundwater beside Victoria Docks, while street surface shelters made with salty lime-mortar crumbled easily. This matches wider context that gardenless East End brick tenements and damp clay soil left locals distrusting official shelters and pushing into Underground stations instead. Written privately in August 1940 by local civil defence officials to arrange urgent repairs rather than soothe public morale, its practical purpose makes it reliable evidence for East End flaws—even though suburbs with dry gardens fared better.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of plans for evacuation from London in 1939. [2 marks] (b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks] (c) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of plans for evacuation from London in 1939. [2 marks] (b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks] (c) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]</div>
           <div class="model-box">
         <div class="wagoll-label" style="">1(a) Evacuation (Operation Pied Piper) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p>
+        <p class="wagoll-single-p">One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(b) Anderson Shelters & ARP Preparations (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">1(b) Anderson Shelters &amp; ARP Preparations (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(c) Window Blackout & Thames Port Target Risks (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p></div>
+        <div class="wagoll-label" style="margin-top: 8px;">1(c) Window Blackout &amp; Thames Port Target Risks (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 7 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 7 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -171,7 +308,7 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source B [1m]</th><td>“three hundred Anderson shelters in South Poplar have filled knee-deep with water”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>Did other East End boroughs like Stepney and West Ham suffer similar Anderson shelter flooding or garden shortages, forcing people into street refuges?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Local council records (specifically Stepney and Poplar Borough Council ARP Committee Minutes & shelter survey logs in Tower Hamlets Local History Archives)</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Local council records (specifically Stepney and Poplar Borough Council ARP Committee Minutes &amp; shelter survey logs in Tower Hamlets Local History Archives)</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Checking neighbouring East End borough council logs would provide exact counts of usable versus flooded shelters and confirm whether local working-class tenements lacked gardens altogether.</td></tr>
           </tbody>
         </table>
@@ -183,58 +320,121 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“ninety show cracked mortar joints after vibration tests. Tenants along Commercial Road complain that timbered basements remain locked after dusk.”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>Which East End building contractors supplied faulty lime mortar, and how rapidly did London boroughs reinforce or condemn surface shelters before autumn 1940?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Local council records (Metropolitan Borough of Stepney Civil Defence Committee Minutes & London County Council Engineer Inspection Ledgers, Aug–Oct 1940).</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Local council records (Metropolitan Borough of Stepney Civil Defence Committee Minutes &amp; London County Council Engineer Inspection Ledgers, Aug–Oct 1940).</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Council minutes and engineer ledgers give exact condemnation counts, street repair timetables, and landlord access rulings across neighbouring Stepney and Bethnal Green.</td></tr>
           </tbody>
         </table>
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 8–11</span>
           <span class="spec-pill">KT 5.2 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 6–7</span>
         </div>
-        <div class="q-title">Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Nature of Attacks — Black Saturday, Incendiaries &amp; the Deptford V2 (1940–45)</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 8):</strong> How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">7 September 1940</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Black Saturday (7 September 1940) such a turning point for East London?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>7 September 1940</strong> Göring hit Stepney and Silvertown docks → sent 348 bombers and 600 fighters</li><li>Timber wharves, rum barrels, sugar, and paint burned sky-high → <strong>Black Saturday</strong> killed ~436 civilians in one raid</li><li>Next came fifty-seven consecutive nights of raids → Luftwaffe dropped ~<strong>18,000</strong> tonnes of bombs across London</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did incendiary bombs prove especially hard to stop during 1940–41 raids?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>High-explosive bombs and drifting parachute mines flattened whole streets above ground → cracked underground gas and water pipes</li><li>Thousands of <strong>1,300</strong>°C magnesium <strong>incendiaries</strong> sparked violently if sprayed with water → forced crews to smother flames with sand</li><li>After shattered mains and low tide on <strong>29 December 1940</strong> → Britain ordered compulsory rooftop fire-watchers with stirrup pumps</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1944</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did 1944 V1 flying bombs unnerve Londoners differently from 1940–41 raids?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>One week after D-Day in <strong>June 1944</strong> → unmanned V1 flying bombs rattled across London skies at 400 mph</li><li>A V1 buzzed loudly until its engine cut out silently → gave terrified listeners seconds before impact, killing <strong>6,000</strong>+</li><li>Coastal radar proximity guns, barrage balloons, and fast RAF fighters tipping V1 wings → shot down over <strong>70%</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1944–March 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were V2 rockets—like the 1944 Deptford attack—impossible to stop?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>September 1944</strong> V2 rockets fell from space at <strong>3,500</strong> mph → faster than sound and impossible to stop</li><li>V2 strikes hit silently before their boom arrived → only stopped in <strong>March 1945</strong> when troops took Dutch launch sites</li><li>On <strong>25 November 1944</strong> a V2 hit Woolworths on New Cross Road, Deptford → killed 168 shoppers in seconds</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–March 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the total scale of physical devastation inflicted on London by 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1945</strong> London lost over <strong>30,000</strong> dead and <strong>50,000</strong>+ injured → over one million homes damaged and 116,000 flattened</li><li>Censors claimed burst gas mains caused V2 blasts → kept German spies from fixing rocket aim onto central Whitehall</li><li>City streets round St Paul’s burned flat → Stepney and West Ham lost two-fifths of all housing stock</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 9–10 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 9–10 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into the scale of devastation and public reaction to London bomb attacks between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into the scale of devastation and public reaction to London bomb attacks between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> provides stark visual proof of the immense radial scale of devastation inflicted by 1944–45 V2 rocket attacks. Looking down over East or South London terraces, the photograph shows an entire blast ring of working-class houses flattened to rubble while surrounding roofs lie stripped—confirming London County Council statistics of over 116,000 homes demolished beyond repair and more than one million damaged across London between 1940 and 1945. Captured by the War Office in April 1945 strictly for official post-raid damage mapping rather than public morale propaganda, its practical origin makes it highly trustworthy for measuring physical ruin, though an aerial camera hides human shock and rescue struggles.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source C</strong> remedies that gap by capturing immediate public terror during the deadliest single strike at Deptford on Saturday 25 November 1944. Thirteen-year-old June Gaida recalls "No siren sounded—just an awful tearing crack" as Woolworths on New Cross Road vanished into rubble where mothers had stood shopping seconds earlier—matching historical context that 3,500-mph supersonic V2s plunged silently ahead of their boom, killing 168 shoppers instantaneously and wounding 121. Although its origin as one teenager’s retrospective personal recollection limits statistical breadth across all 517 V2 rockets hitting London, her sensory testimony reliably conveys the sudden dread that exhausted nerves even worse than 1940 bombers.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> provides stark visual proof of the immense radial scale of devastation inflicted by 1944–45 V2 rocket attacks. Looking down over East or South London terraces, the photograph shows an entire blast ring of working-class houses flattened to rubble while surrounding roofs lie stripped—confirming London County Council statistics of over 116,000 homes demolished beyond repair and more than one million damaged across London between 1940 and 1945. Captured by the War Office in April 1945 strictly for official post-raid damage mapping rather than public morale propaganda, its practical origin makes it highly trustworthy for measuring physical ruin, though an aerial camera hides human shock and rescue struggles.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> remedies that gap by capturing immediate public terror during the deadliest single strike at Deptford on Saturday 25 November 1944. Thirteen-year-old June Gaida recalls &quot;No siren sounded—just an awful tearing crack&quot; as Woolworths on New Cross Road vanished into rubble where mothers had stood shopping seconds earlier—matching historical context that 3,500-mph supersonic V2s plunged silently ahead of their boom, killing 168 shoppers instantaneously and wounding 121. Although its origin as one teenager’s retrospective personal recollection limits statistical breadth across all 517 V2 rockets hitting London, her sensory testimony reliably conveys the sudden dread that exhausted nerves even worse than 1940 bombers.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of the Black Saturday air raid on London (1940). [2 marks] (b) Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks] (c) Describe one feature of the V2 attack on Deptford (1944). [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of the Black Saturday air raid on London (1940). [2 marks] (b) Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks] (c) Describe one feature of the V2 attack on Deptford (1944). [2 marks]</div>
           <div class="model-box">
         <div class="wagoll-label" style="">1(a) Black Saturday (7 September 1940) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p>
+        <p class="wagoll-single-p">One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">1(b) Problems Dealing With Incendiaries (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p>
+        <p class="wagoll-single-p">One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(c) V1 "Doodlebug" & Supersonic V2 Rockets (Deptford 1944) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p></div>
+        <div class="wagoll-label" style="margin-top: 8px;">1(c) V1 &quot;Doodlebug&quot; &amp; Supersonic V2 Rockets (Deptford 1944) (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 11 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 11 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -255,58 +455,121 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“When bombs smashed two water mains along Lower Road, hoses collapsed flat until fireboats dropped suction pipes into muddy Thames water.”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>How severely did broken street mains handicap the London Fire Brigade across Stepney and the City between September and December 1940, and when were emergency static water tanks built?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>London Fire Brigade & Auxiliary Fire Service Occurrence Books and War Cabinet Home Defence Water Supply Reports (London Metropolitan Archives / TNA HO 187).</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>London Fire Brigade &amp; Auxiliary Fire Service Occurrence Books and War Cabinet Home Defence Water Supply Reports (London Metropolitan Archives / TNA HO 187).</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Fire brigade occurrence books map exact water-pressure failures, river fireboat deployments, and the emergency basement static-water tank construction launched after 29 December 1940.</td></tr>
           </tbody>
         </table>
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 12–15</span>
           <span class="spec-pill">KT 5.3 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 8–9</span>
         </div>
-        <div class="q-title">Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Blitz Shelters &amp; Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville &amp; Bethnal Green</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 12):</strong> How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept–Oct 1940</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Londoners open Underground stations, and how did policy react?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Londoners bought cheap 1½d tickets and camped in Aldwych, Elephant and Castle, and Swiss Cottage → pushed Tube gates open</li><li>Tube sleepers peaked at ~<strong>177,000</strong> → still under <strong>5%</strong> of Londoners, as most stayed in homes or garden shelters</li><li>Ministers fitted Tube bunks and WVS canteens → in <strong>1941</strong> Herbert Morrison issued indoor steel-plate table shelters</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept–Dec 1940</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Mickey and Doris Davis transform ‘Mickey’s shelter’?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Up to <strong>5,000</strong> Stepney locals packed the Fruit and Wool Exchange cellar → trusted thick concrete over crumbling street sheds</li><li>Bombed-out optician Mickey Davis and wife Doris raised funds → added a clean clinic, canteen, and tiered bunks</li><li>Their calm local self-help impressed Lord Horder’s team → persuaded ministers to fund marshals, toilets, and bunks across London</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">10 September 1940</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at South Hallsville School in 1940, and what changed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Over 600 bombed-out West Ham residents waited at <strong>South Hallsville School</strong> → promised evacuation buses failed to arrive</li><li>A huge German parachute mine tore through concrete floors → killed scores with 77 bodies recovered from rubble</li><li>Press censors hid deaths → journalist Ritchie Calder slammed dry bully-beef handouts and forced warm official Rest Centres</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">3 March 1943</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Bethnal Green (1943) crush happen, and why did it anger locals?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>3 March 1943</strong> a Victoria Park Z-rocket boomed → scared crowds rushed down wet dim <strong>Bethnal Green</strong> steps</li><li>A woman with a child tripped on stairs with one rope rail → 173 suffocated, including 62 children</li><li>Britain’s worst civilian death toll happened without a single bomb → heavy censorship sparked angry rumours against wardens</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did shelter activism and disasters reshape London’s air-raid policy by 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tube sit-ins and Mickey’s shelter forced change → pushed Churchill to appoint Herbert Morrison and MP Ellen Wilkinson</li><li>They added deep shelters, Morrison cages, and warm Rest Centres → gave cash grants and replacement ration books</li><li>After <strong>Bethnal Green</strong>, stations fitted strong central steel tubular rails → divided broad staircases safely against future falls</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 13–14 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 13–14 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources C and E. How useful are Sources C and E for an enquiry into why shelter tragedies happened in East London and how government censorship shaped morale? Explain your answer, using Sources C and E and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources C and E. How useful are Sources C and E for an enquiry into why shelter tragedies happened in East London and how government censorship shaped morale? Explain your answer, using Sources C and E and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source C</strong> is highly useful as contemporary evidence of how government press censorship shaped newspaper reporting after the 1940 South Hallsville School disaster. Although confirming bodies were recovered from a wrecked East London school, the Glasgow report conceals West Ham’s location, the school’s name, and the tragic failure of delayed evacuation buses leaving 600+ bombed-out residents inside where a German parachute mine killed scores (77 bodies recovered). Published under voluntary wartime press censorship, its purpose of protecting national morale explains why it focuses on rescuing two babies aged nine and six months rather than official blunders or poor Rest Centre conditions—making it unreliable on causes yet revealing about official news suppression.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source E</strong> demonstrates the damaging unintended consequences of that secrecy three years later after the 3 March 1943 Bethnal Green Tube crush. Mrs B’s claim that ARP marshals "locked outer barriers too late" and papers pretended few were hurt is factually inaccurate—in reality, 173 civilians (including 62 children) suffocated when sudden Victoria Park Z-rocket fire panicked crowds on dim, wet stairs lacking central steel handrails. Yet because neutral Mass Observation diarists recorded private East London voices confidentially on 23 March 1943 rather than printing news, its origin makes Source E invaluable for proving how censoring disaster tolls bred bitter distrust and angry street rumours.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> is highly useful as contemporary evidence of how government press censorship shaped newspaper reporting after the 1940 South Hallsville School disaster. Although confirming bodies were recovered from a wrecked East London school, the Glasgow report conceals West Ham’s location, the school’s name, and the tragic failure of delayed evacuation buses leaving 600+ bombed-out residents inside where a German parachute mine killed scores (77 bodies recovered). Published under voluntary wartime press censorship, its purpose of protecting national morale explains why it focuses on rescuing two babies aged nine and six months rather than official blunders or poor Rest Centre conditions—making it unreliable on causes yet revealing about official news suppression.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source E</strong> demonstrates the damaging unintended consequences of that secrecy three years later after the 3 March 1943 Bethnal Green Tube crush. Mrs B’s claim that ARP marshals &quot;locked outer barriers too late&quot; and papers pretended few were hurt is factually inaccurate—in reality, 173 civilians (including 62 children) suffocated when sudden Victoria Park Z-rocket fire panicked crowds on dim, wet stairs lacking central steel handrails. Yet because neutral Mass Observation diarists recorded private East London voices confidentially on 23 March 1943 rather than printing news, its origin makes Source E invaluable for proving how censoring disaster tolls bred bitter distrust and angry street rumours.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] (b) Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks] (c) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] (b) Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks] (c) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]</div>
           <div class="model-box">
-        <div class="wagoll-label" style="">1(a) Use of Tube Stations & Stepney Campaigns (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p>
+        <div class="wagoll-label" style="">1(a) Use of Tube Stations &amp; Stepney Campaigns (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(b) Tilbury Arches ("Mickey’s Shelter") (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal "Mickey" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">1(b) Tilbury Arches (&quot;Mickey’s Shelter&quot;) (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal &quot;Mickey&quot; Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(c) South Hallsville (1940) & Bethnal Green (1943) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p></div>
+        <div class="wagoll-label" style="margin-top: 8px;">1(c) South Hallsville (1940) &amp; Bethnal Green (1943) (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 15 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 15 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -334,51 +597,114 @@
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 16–19</span>
           <span class="spec-pill">KT 5.4 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 10–11</span>
         </div>
-        <div class="q-title">Everyday Survival — Work Disruption, Leisure & Morale (1939–45)</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Everyday Survival — Work Disruption, Leisure &amp; Morale (1939–45)</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 16):</strong> How far did London carry on work and leisure normally, and was morale really fragile?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1941</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the continued presence of the Royal Family strengthen London morale?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A chaotic <strong>1938</strong> test showed moving leaders broke communication → King George VI and Queen Elizabeth stayed in London</li><li>Princesses stayed at Windsor Castle → nine German bombs struck <strong>Buckingham Palace</strong> itself during <strong>1940–41</strong></li><li>After Palace hits, Queen Elizabeth said she could look East Enders in the face → boosted royal respect</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did ministers and the Cabinet War Rooms rule Britain under bombs?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>May 1941</strong> bombs wrecked the Commons chamber → MPs moved straight to <strong>Church House</strong> without missing one debate</li><li>Ignoring bunker warnings, Winston Churchill toured smoking rubble flashing V-signs → lifted ordinary Londoners’ spirits</li><li>Beneath five feet of concrete in Whitehall → the <strong>Cabinet War Rooms</strong> ran Britain’s war 24 hours a day</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Victoria Park and the Tower moat serve ‘Dig for Victory’?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>German U-boats sank Atlantic food ships → Dig for Victory allotments doubled from <strong>700,000</strong> toward two million by <strong>1945</strong></li><li>Hyde Park, Kensington Gardens, and the dry Tower moat → dug up by Londoners to grow potatoes and carrots</li><li>In Bethnal Green, <strong>Victoria Park</strong> hosted vegetable plots → even kept a council pig farm fed on scraps</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1941–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did East Enders lacking private gardens join in ‘Dig for Victory’?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Gardenless East Enders cleared bricks with War Debris lorries → grew vegetables in craters through local plot clubs</li><li>Growing local crops freed scarce trains and ships → carried tanks, weapons, and fuel instead of bulky potatoes</li><li>Leaflets and BBC shows taught gardening → on <strong>17 June 1943</strong> Queen Elizabeth praised six East End crater plots</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How well did official leadership and citizen effort unite London?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Royal solidarity, secret <strong>Cabinet War Rooms</strong> command, and extra calories → defeated Hitler’s invasion and blockade together</li><li>In <strong>May 1945</strong> huge VE Day crowds packed Whitehall → cheered King George VI and Winston Churchill</li><li>Adrian Allinson painted thriving square allotments → yet Mass Observation logged gripes over pricey seeds and stony rubble soil</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 17–18 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 17–18 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into civilian morale and everyday life in London during the Blitz? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into civilian morale and everyday life in London during the Blitz? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is useful for illustrating the celebrated public image of "Blitz Spirit" promoted during autumn 1940 air raids. Showing calm Londoners choosing books amidst collapsed beams inside Kensington’s bombed-out Holland House Library, it matches real everyday determination—seen when wrecked East End shopkeepers nailed "More Open Than Usual!" chalkboards onto plywood shutters, Wapping families kept working, and audiences packed West End cinemas, Myra Hess’s National Gallery lunchtime recitals, and Windmill Theatre revues. Yet its origin and purpose seriously limit how far it shows ordinary Londoners’ true feelings: taken in affluent West London for reassuring public press circulation, it obscures sleepless dread, shattered East End docks, and working-class distress.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source C</strong> corrects that selective public image by revealing what Whitehall privately feared beneath cheerful posters. Compiled confidentially by Ministry of Information Home Intelligence analysts in 1940 and 1944 strictly to brief War Cabinet ministers rather than spin headlines, its private purpose makes it highly trustworthy. It validates genuine stoicism in Stepney and Poplar under sleep loss while candidly exposing sharp class resentment over unequal West End hotel shelters, black-market trading, blackout looting of bombed furniture shops (exceeding 2,500 cases in 1940 alone), and deeper nerve exhaustion during 1944 V1 Doodlebug attacks—proving real endurance coexisted alongside real anger and genuine daily strain.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is useful for illustrating the celebrated public image of &quot;Blitz Spirit&quot; promoted during autumn 1940 air raids. Showing calm Londoners choosing books amidst collapsed beams inside Kensington’s bombed-out Holland House Library, it matches real everyday determination—seen when wrecked East End shopkeepers nailed &quot;More Open Than Usual!&quot; chalkboards onto plywood shutters, Wapping families kept working, and audiences packed West End cinemas, Myra Hess’s National Gallery lunchtime recitals, and Windmill Theatre revues. Yet its origin and purpose seriously limit how far it shows ordinary Londoners’ true feelings: taken in affluent West London for reassuring public press circulation, it obscures sleepless dread, shattered East End docks, and working-class distress.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> corrects that selective public image by revealing what Whitehall privately feared beneath cheerful posters. Compiled confidentially by Ministry of Information Home Intelligence analysts in 1940 and 1944 strictly to brief War Cabinet ministers rather than spin headlines, its private purpose makes it highly trustworthy. It validates genuine stoicism in Stepney and Poplar under sleep loss while candidly exposing sharp class resentment over unequal West End hotel shelters, black-market trading, blackout looting of bombed furniture shops (exceeding 2,500 cases in 1940 alone), and deeper nerve exhaustion during 1944 V1 Doodlebug attacks—proving real endurance coexisted alongside real anger and genuine daily strain.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks] (b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks] (c) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks] (b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks] (c) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]</div>
           <div class="model-box">
-        <div class="wagoll-label" style="">1(a) Window Blackout Hazards & Wapping Workers (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p>
+        <div class="wagoll-label" style="">1(a) Window Blackout Hazards &amp; Wapping Workers (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(b) Continuance of Cinemas, Theatres & Dancehalls (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues ("We Never Closed") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">1(b) Continuance of Cinemas, Theatres &amp; Dancehalls (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (&quot;We Never Closed&quot;) reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(c) Sporting Continuity & Informal Community Resilience (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was dogged daily adaptation—such as East End shopkeepers nailing "More Open Than Usual" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p></div>
+        <div class="wagoll-label" style="margin-top: 8px;">1(c) Sporting Continuity &amp; Informal Community Resilience (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was dogged daily adaptation—such as East End shopkeepers nailing &quot;More Open Than Usual&quot; boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 19 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 19 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -406,51 +732,114 @@
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 20–23</span>
           <span class="spec-pill">KT 5.5 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 12–13</span>
         </div>
-        <div class="q-title">London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">London’s Response — The Royal Family, Cabinet War Rooms &amp; ‘Dig for Victory’</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 20):</strong> How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the strategic purpose behind Germany’s Blitz on London (1940–45)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Battle of Britain stalemate → Hitler bombed London’s docks and morale ahead of planned Operation Sealion</li><li>Switching German bombers off Kent → gave battered RAF airfields vital weeks to recover and beat invasion</li><li>In <strong>1944–45</strong> V1 and V2 strikes hit back for Allied bombing → tried hurting D-Day morale late in war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did government propaganda actively shape public attitudes about the Blitz?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Ministry of Information</strong> posters and Fred Morley’s staged milkman photo → turned everyday endurance into patriotic duty</li><li>Roaring cinema <strong>newsreels</strong> celebrated brave firemen → showed St Paul’s standing tall above thick Blitz smoke</li><li>On <strong>7 October 1940</strong> Mass Observation noted weary Londoners welcomed cheering reels → lifted spirits during heavy raids</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did ministers use press censorship alongside Blitz propaganda?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Editors followed confidential D-Notice requests → hid real disaster tolls at South Hallsville School and Bethnal Green</li><li>In <strong>1944–45</strong> censors hid V2 impact streets → stopped German spies aiming rockets onto central Whitehall</li><li>Hiding disaster tolls backfired locally → citizens stopped trusting vague papers and spread wilder rumours in shops and Tubes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">KT 5.2 Craft</div></td>
+        <td style="width: 32%; font-weight: 700;">Which specific local and national source types help investigate London in 1939–45?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Accounts, photos, council records, and local papers like the East London Advertiser → reveal real street experiences</li><li>Borough surveyors drew LCC Bomb Damage Maps purely to plan real repairs → not to spin public morale</li><li>Whitehall files, national papers, Mass Observation diaries, <strong>newsreels</strong>, and <strong>memoirs</strong> → reveal wider policy and public mood</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">16-Mark Mastery</div></td>
+        <td style="width: 32%; font-weight: 700;">How do historians test utility (Q2a) and build follow-ups (Q2b)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Strong utility answers weave Source Content, London context, and Provenance → match every point to the enquiry</li><li>Even staged propaganda stays useful → bias itself gives direct evidence of official morale aims</li><li>Copy one source detail and ask a question → name a real primary archive and state expected evidence</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 21–22 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 21–22 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into how civilians and government leaders in London responded to the war between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and C. How useful are Sources A and C for an enquiry into how civilians and government leaders in London responded to the war between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is highly useful for illustrating how government leaders mobilised Londoners to defeat Atlantic U-boat blockade threats. Produced by the Ministry of Agriculture around 1941, the colourful poster links a muddy boot on a spade directly to frontline fighting—helping push national allotments from 700,000 toward two million by 1945 and converting Hyde Park, Kensington Gardens, Victoria Park (with its municipal pig farm), and the Tower of London’s dry moat into vegetable plots that freed precious railway wagons and sea freighters for weapons and tanks. However, its persuasive propaganda purpose limits its usefulness for judging everyday experience, presenting urban food growing as effortless patriotic duty without showing physical exhaustion or gardenless East End obstacles.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source C</strong> balances that official gloss with candid grassroots observation inside wartime London. Written privately around 1942 by volunteer Mass Observation Diarist #5098 to log honest civilian attitudes for archives rather than boost morale, its neutral origin makes it very reliable. While confirming real horticultural success at Hyde Park’s demonstration garden ("cabbages and leeks looked fine"), it reveals that nobody was digging during the visit and records everyday grumbles over costly seeds and backbreaking brick-strewn soil—matching the tough toil of East Enders clearing six blasted craters through the Bethnal Green Bombed Sites Producers Association honoured by Queen Elizabeth in June 1943.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is highly useful for illustrating how government leaders mobilised Londoners to defeat Atlantic U-boat blockade threats. Produced by the Ministry of Agriculture around 1941, the colourful poster links a muddy boot on a spade directly to frontline fighting—helping push national allotments from 700,000 toward two million by 1945 and converting Hyde Park, Kensington Gardens, Victoria Park (with its municipal pig farm), and the Tower of London’s dry moat into vegetable plots that freed precious railway wagons and sea freighters for weapons and tanks. However, its persuasive propaganda purpose limits its usefulness for judging everyday experience, presenting urban food growing as effortless patriotic duty without showing physical exhaustion or gardenless East End obstacles.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> balances that official gloss with candid grassroots observation inside wartime London. Written privately around 1942 by volunteer Mass Observation Diarist #5098 to log honest civilian attitudes for archives rather than boost morale, its neutral origin makes it very reliable. While confirming real horticultural success at Hyde Park’s demonstration garden (&quot;cabbages and leeks looked fine&quot;), it reveals that nobody was digging during the visit and records everyday grumbles over costly seeds and backbreaking brick-strewn soil—matching the tough toil of East Enders clearing six blasted craters through the Bethnal Green Bombed Sites Producers Association honoured by Queen Elizabeth in June 1943.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 22 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 22 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] (b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks] (c) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] (b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks] (c) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]</div>
           <div class="model-box">
-        <div class="wagoll-label" style="">1(a) Continued Presence of Royal Family & Ministers (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p>
+        <div class="wagoll-label" style="">1(a) Continued Presence of Royal Family &amp; Ministers (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(b) Whitehall Cabinet War Rooms & Fire Crews (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">1(b) Whitehall Cabinet War Rooms &amp; Fire Crews (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">1(c) Dig for Victory Allotments in Public Spaces (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p></div>
+        <p class="wagoll-single-p">One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 23 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 23 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -471,58 +860,121 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Government records (Ministry of Agriculture & Fisheries annual Dig for Victory return sheets in TNA MAF 49) and LCC Parks Committee wartime harvest reports.</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Government records (Ministry of Agriculture &amp; Fisheries annual Dig for Victory return sheets in TNA MAF 49) and LCC Parks Committee wartime harvest reports.</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>MAF 49 statistics and LCC park reports establish real crop tonnage saved against U-boat shortages and confirm which boroughs converted bomb craters into plots.</td></tr>
           </tbody>
         </table>
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 24–27</span>
           <span class="spec-pill">KT 5.6 &bull; Paper 1 Section A: London WWII Historic Environment &bull; Textbook pp. 14–15</span>
         </div>
-        <div class="q-title">Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 24):</strong> What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1940–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the strategic purpose behind Germany’s Blitz on London (1940–45)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Battle of Britain stalemate → Hitler bombed London’s docks and morale ahead of planned Operation Sealion</li><li>Switching German bombers off Kent → gave battered RAF airfields vital weeks to recover and beat invasion</li><li>In <strong>1944–45</strong> V1 and V2 strikes hit back for Allied bombing → tried hurting D-Day morale late in war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did government propaganda actively shape public attitudes about the Blitz?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Ministry of Information</strong> posters and Fred Morley’s staged milkman photo → turned everyday endurance into patriotic duty</li><li>Roaring cinema <strong>newsreels</strong> celebrated brave firemen → showed St Paul’s standing tall above thick Blitz smoke</li><li>On <strong>7 October 1940</strong> Mass Observation noted weary Londoners welcomed cheering reels → lifted spirits during heavy raids</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1939–1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did ministers use press censorship alongside Blitz propaganda?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Editors followed confidential D-Notice requests → hid real disaster tolls at South Hallsville School and Bethnal Green</li><li>In <strong>1944–45</strong> censors hid V2 impact streets → stopped German spies aiming rockets onto central Whitehall</li><li>Hiding disaster tolls backfired locally → citizens stopped trusting vague papers and spread wilder rumours in shops and Tubes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">KT 5.2 Craft</div></td>
+        <td style="width: 32%; font-weight: 700;">Which specific local and national source types help investigate London in 1939–45?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Accounts, photos, council records, and local papers like the East London Advertiser → reveal real street experiences</li><li>Borough surveyors drew LCC Bomb Damage Maps purely to plan real repairs → not to spin public morale</li><li>Whitehall files, national papers, Mass Observation diaries, <strong>newsreels</strong>, and <strong>memoirs</strong> → reveal wider policy and public mood</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">16-Mark Mastery</div></td>
+        <td style="width: 32%; font-weight: 700;">How do historians test utility (Q2a) and build follow-ups (Q2b)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Strong utility answers weave Source Content, London context, and Provenance → match every point to the enquiry</li><li>Even staged propaganda stays useful → bias itself gives direct evidence of official morale aims</li><li>Copy one source detail and ask a question → name a real primary archive and state expected evidence</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 25–26 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 25–26 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into how accurately British propaganda, newsreels, and censorship shaped civilian attitudes about the Blitz? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into how accurately British propaganda, newsreels, and censorship shaped civilian attitudes about the Blitz? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + London WWII Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the exact enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source B</strong> is highly useful for measuring how genuine Blitz danger shifted Londoners’ attitudes toward official wartime propaganda. Recorded anonymously in August and October 1940 by independent Mass Observation reporters rather than cinema managers or Ministry officials, its neutral origin reliably captures changing audience mood: once heavy September raids struck London, weary cinema-goers stopped dismissing Ministry of Information spin and increasingly welcomed uplifting newsreels celebrating firemen and St Paul’s ("7% expressly praised them as good propaganda") for emotional comfort alongside slogans like "Keep Calm and Carry On". Because the poll covered selected cinema audiences rather than every London borough, it cannot speak for every exhausted East Ender.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source C</strong> offers valuable insider evidence on how wartime press censorship operated alongside that propaganda without harsh police arrests. The former MOI official explains how voluntary editorial "D-Notice" cooperation withheld 1944 V2 rocket streets—stopping German intelligence from calibrating rocket aim onto Whitehall—and suppressed 1943 Bethnal Green crowd tolls and 1940 South Hallsville deaths while keeping front pages looking fiercely independent. Yet its origin and purpose as a defensive 1962 post-war memoir by a senior press censor seriously limit reliability: claiming Britain ran "the lightest censorship harness imaginable" glosses over angry East End Tube rumours, distrust of official silence, and public scepticism when V2 blasts were blamed on burst gas mains.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is highly useful for measuring how genuine Blitz danger shifted Londoners’ attitudes toward official wartime propaganda. Recorded anonymously in August and October 1940 by independent Mass Observation reporters rather than cinema managers or Ministry officials, its neutral origin reliably captures changing audience mood: once heavy September raids struck London, weary cinema-goers stopped dismissing Ministry of Information spin and increasingly welcomed uplifting newsreels celebrating firemen and St Paul’s (&quot;7% expressly praised them as good propaganda&quot;) for emotional comfort alongside slogans like &quot;Keep Calm and Carry On&quot;. Because the poll covered selected cinema audiences rather than every London borough, it cannot speak for every exhausted East Ender.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source C</strong> offers valuable insider evidence on how wartime press censorship operated alongside that propaganda without harsh police arrests. The former MOI official explains how voluntary editorial &quot;D-Notice&quot; cooperation withheld 1944 V2 rocket streets—stopping German intelligence from calibrating rocket aim onto Whitehall—and suppressed 1943 Bethnal Green crowd tolls and 1940 South Hallsville deaths while keeping front pages looking fiercely independent. Yet its origin and purpose as a defensive 1962 post-war memoir by a senior press censor seriously limit reliability: claiming Britain ran &quot;the lightest censorship harness imaginable&quot; glosses over angry East End Tube rumours, distrust of official silence, and public scepticism when V2 blasts were blamed on burst gas mains.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 26 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 26 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m London detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] (b) Describe one feature of wartime censorship and how it affected civilians in London. [2 marks] (c) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] (b) Describe one feature of wartime censorship and how it affected civilians in London. [2 marks] (c) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]</div>
           <div class="model-box">
         <div class="wagoll-label" style="">1(a) Ministry of Information (MOI) Propaganda (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters ("Keep Calm and Carry On", "Carry On London"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p>
+        <p class="wagoll-single-p">One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (&quot;Keep Calm and Carry On&quot;, &quot;Carry On London&quot;), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">1(b) Press Self-Censorship & Voluntary D-Notices (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was avoiding crude arrests via confidential "D-Notices" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">1(b) Press Self-Censorship &amp; Voluntary D-Notices (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature was avoiding crude arrests via confidential &quot;D-Notices&quot; and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">1(c) KT 5.2 Local vs National Primary Archives (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p></div>
+        <p class="wagoll-single-p">One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p></div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 27 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 27 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -532,7 +984,7 @@
             <tr><th style="width: 32%;">1. Detail in Source B [1m]</th><td>“editors knew exact D-Notice secrets never to print, such as exact V2 rocket streets or Bethnal Green crowd tolls”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>Did withholding exact disaster figures and V2 streets calm Londoners, or did it cause anger, cynicism, and shelter rumours?</td></tr>
             <tr><th>3. Type of source I could use [1m]</th><td>National source types: Confidential Ministry of Information Home Intelligence Reports (TNA INF 1) or original Mass Observation Archive directives</td></tr>
-            <tr><th>4. How this helps answer [1m]</th><td>Unfiltered weekly Home Intelligence summaries and Mass Observation logs record exact public grumbles, blackout jokes ("burst gas mains"), and Bethnal Green rumours hidden from official newspapers.</td></tr>
+            <tr><th>4. How this helps answer [1m]</th><td>Unfiltered weekly Home Intelligence summaries and Mass Observation logs record exact public grumbles, blackout jokes (&quot;burst gas mains&quot;), and Bethnal Green rumours hidden from official newspapers.</td></tr>
           </tbody>
         </table>
       </div>
@@ -543,7 +995,7 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“Editors will abstain rigidly from printing street names... near south Thames explosions attributed officially to gas mains.”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>When were strict V2 press bans finally lifted in early 1945, and how angrily did South Londoners react to official “flying gas mains” explanations?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Government records (Ministry of Information / Admiralty Press Censorship D-Notice files, TNA INF 1) paired with South London local newspapers & Mass Observation diaries.</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Government records (Ministry of Information / Admiralty Press Censorship D-Notice files, TNA INF 1) paired with South London local newspapers &amp; Mass Observation diaries.</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Matching INF 1 censor files against Mass Observation reports reveals both official timing of press relaxations and genuine public scepticism on streets.</td></tr>
           </tbody>
         </table>
@@ -553,5 +1005,29 @@
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

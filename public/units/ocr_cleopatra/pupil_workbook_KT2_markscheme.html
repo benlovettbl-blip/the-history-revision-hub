@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 2: Cleopatra and Julius Caesar in Egypt and Rome
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Cleopatra: Rome and Egypt, 69–30 BC — Key Topic 2: Cleopatra and Julius Caesar in Egypt and Rome
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section C (Cleopatra, 69–30 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Gold EID MAR Coin of Marcus Junius Brutus (43–42 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How far did Cleopatra’s royal presence in Rome between 46 and 44 BC fuel Republican fears that Julius Caesar wanted to become a king?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Gold EID MAR Coin of Marcus Junius Brutus (43–42 BC)) — Class Discussion:</strong> <em>How far did Cleopatra’s royal presence in Rome between 46 and 44 BC fuel Republican fears that Julius Caesar wanted to become a king?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Graeco-Egyptian Persona, Isis Promotion and Archaeology</td>
+          <td>Cleopatra ruled Greek Alexandrians and native Nile Egyptians → switched visual styles so both saw their rightful ruler</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Domestic Rule, Egyptian Subjects and Territorial Ambition, 47–44 BC</td>
+          <td>Earlier Greek-only Ptolemies squeezed the Nile <strong>chora</strong> and sparked revolts → Cleopatra spoke Egyptian straight to subjects</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Cleopatra’s Visit to Rome and Caesar’s Assassination, 46–44 BC</td>
+          <td>Cleopatra sailed to Rome in late <strong>46 BC</strong> with Ptolemy XIV and Caesarion → sought official Senate ally status</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 10–11</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Two Audiences</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cleopatra use both Greek and Egyptian visual styles?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cleopatra ruled Greek Alexandrians and native Nile Egyptians → switched visual styles so both saw their rightful ruler</li><li>She wore the diadem and melon hair for Greeks → wore pharaonic wigs and the <strong>uraeus</strong> cobra for Egyptians</li><li>Basalt statues paired Egyptian cobras with a Greek <strong>cornucopia</strong> → promised shared Nile plenty for both peoples</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Greek Coinage</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Ascalon silver coin show Cleopatra with a hooked nose?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Her Ascalon silver coin shows melon hair and royal diadem → carved with a stern jaw and hooked nose</li><li>Copying father Ptolemy XII Auletes&#39; hooked nose → proved royal descent and rightful rule after civil war</li><li>Stern realism paid soldiers and projected command → overturns Roman poems reducing her to beauty alone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">New Isis Cult</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cleopatra promote Isis as her patron goddess after 47 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cleopatra styled herself <strong>Nea Isis</strong> and wore sacred robes → cast herself and Caesarion as Isis guarding Horus</li><li>In Egyptian myth Isis protected infant Horus after Osiris&#39; murder → mirrored Cleopatra guarding Caesarion after Caesar died</li><li>Mediterranean ports linked Isis with Greek Aphrodite → united Greeks and Egyptians under one protective mother goddess</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Cyprus Coinage</div></td>
+        <td style="width: 32%; font-weight: 700;">What messages did Cleopatra stamp onto her Cyprus bronze coin?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On the Cyprus bronze coin obverse, veiled Cleopatra holds a sceptre → cradles infant Caesarion like Horus or Eros</li><li>The coin reverse shows a bound double <strong>cornucopia</strong> → promises rich harvests and prosperity under her rule</li><li>The Greek legend reads Of Queen Cleopatra with Ptolemy XIV missing → proves Cyprus answered solely to her and Caesarion</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Temple Reliefs</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Dendera temple relief present Caesarion and Cleopatra?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On the Temple of Hathor at <strong>Dendera</strong>, Caesarion stands larger in front → wears Egypt&#39;s Double Crown as male pharaoh</li><li>Cleopatra stands behind him in traditional dress → wears cow-horns, solar disc, and shakes a sacred <strong>sistrum</strong></li><li>Presenting offerings to Hathor and Horus → proved to native priests that ancient pharaonic piety lived on</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q11(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Which Egyptian patron goddess did Cleopatra promote by styling herself &#39;New Isis&#39;? [1]<br>(b) Name the Egyptian temple site where monumental reliefs depict Cleopatra VII standing behind Caesarion. [1]<br>(c) Identify three visual symbols used on Cleopatra’s prescribed coins or temple reliefs to project royal or divine power. [3]</div>
           </div>
-          
-          <div class="stem-line">(a) Which Egyptian patron goddess did Cleopatra promote by styling herself 'New Isis'? [1]<br>(b) Name the Egyptian temple site where monumental reliefs depict Cleopatra VII standing behind Caesarion. [1]<br>(c) Identify three visual symbols used on Cleopatra’s prescribed coins or temple reliefs to project royal or divine power. [3]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Distinguish Greek symbols (diadem, double cornucopia) from Egyptian symbols (uraeus cobra, sistrum, Double Crown, cow-horns &amp; solar disc). On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> Isis.</p><p><strong>(b)</strong> The Temple of Hathor at Dendera.</p><p><strong>(c)</strong> The Greek royal diadem on the Ascalon coin; the double cornucopia on the Cyprus coin; and Isis-Hathor’s cow-horns, solar disc, and sistrum rattle at Dendera.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Isis.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Temple of Hathor at Dendera.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The Greek royal diadem on the Ascalon coin; the double cornucopia on the Cyprus coin; and Isis-Hathor’s cow-horns, solar disc, and sistrum rattle at Dendera.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Cleopatra promoted Isis as her patron goddess so strongly during her reign. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Cleopatra promoted Isis as her patron goddess so strongly during her reign. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> 10m AO1 + AO2: explain the religious-mythic parallel (Osiris/Isis/Horus), cross-cultural unity (Greeks + Egyptians), and territorial propaganda. Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, promoting Isis solved Cleopatra’s urgent need for sacred dynastic legitimacy as a female ruler raising a young heir. In Egyptian myth, Isis preserved murdered Osiris’ royal line by protecting infant Horus until he reclaimed his throne. After Caesarion’s birth in 47 BC and Caesar’s assassination in 44 BC, styling herself Nea Isis ("New Isis") presented mother and son as divine guardians of Egypt.</p><p>Second, Isis uniquely bridged the cultural divide inside Ptolemaic Egypt. Native Egyptian temples along the Nile revered Isis alongside Hathor, while Greek-speaking Alexandrians and Mediterranean traders linked Hellenised Isis with Aphrodite, goddess of abundance and the sea, allowing one royal cult to unite both populations.</p><p>Third, Isis imagery advertised Ptolemaic restoration and prosperity across recovered territories. On newly regained Cyprus—traditionally sacred to Aphrodite—Cleopatra minted bronze coins depicting herself nursing Caesarion beside a double cornucopia, while Dendera’s monumental reliefs assured Upper Egyptian priests of enduring pharaonic stability.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, promoting Isis solved Cleopatra’s urgent need for sacred dynastic legitimacy as a female ruler raising a young heir. In Egyptian myth, Isis preserved murdered Osiris’ royal line by protecting infant Horus until he reclaimed his throne. After Caesarion’s birth in 47 BC and Caesar’s assassination in 44 BC, styling herself Nea Isis (&quot;New Isis&quot;) presented mother and son as divine guardians of Egypt.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Isis uniquely bridged the cultural divide inside Ptolemaic Egypt. Native Egyptian temples along the Nile revered Isis alongside Hathor, while Greek-speaking Alexandrians and Mediterranean traders linked Hellenised Isis with Aphrodite, goddess of abundance and the sea, allowing one royal cult to unite both populations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, Isis imagery advertised Ptolemaic restoration and prosperity across recovered territories. On newly regained Cyprus—traditionally sacred to Aphrodite—Cleopatra minted bronze coins depicting herself nursing Caesarion beside a double cornucopia, while Dendera’s monumental reliefs assured Upper Egyptian priests of enduring pharaonic stability.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 12–13</span>
@@ -112,37 +249,106 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">51–30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra keep Upper Egypt peaceful across her whole reign?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Earlier Greek-only Ptolemies squeezed the Nile <strong>chora</strong> and sparked revolts → Cleopatra spoke Egyptian straight to subjects</li><li>From the Buchis bull to Dendera and <strong>Hermonthis</strong> birth-shrine → generous temple gifts secured priestly backing</li><li>Across her twenty-one-year reign → Upper Egypt launched zero rebellions against Cleopatra&#39;s rule</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">47–30 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra overcome early hostility inside Greek Alexandria?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Three Roman legions deterred Alexandria plots in <strong>47 BC</strong> → Cleopatra respected custom by marrying young <strong>Ptolemy XIV</strong></li><li>She protected harbour trade and funded Mouseion scholars → staged grand festivals as New Isis</li><li>By the 30s BC Plutarch shows citizens cheering court festivals → a sharp contrast to riots against her father</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">44–41 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cleopatra handle the 43–41 BC Nile famines and succession?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Failed Nile floods in 43–<strong>41 BC</strong> caused sickness and hunger → Cleopatra opened <strong>royal granaries</strong> to feed Alexandria</li><li>Royal decrees blocked illegal tax extortion in the countryside → kept Nile farmers working despite foreign civil wars</li><li>After <strong>Ptolemy XIV</strong> died suddenly in <strong>44 BC</strong> → Cleopatra named three-year-old Caesarion co-pharaoh for sole security</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">47–34 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Which eastern territories did Cleopatra gain through Caesar and Antony?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cleopatra recovered old Ptolemaic lands through Caesar and Antony → avoided suicidal war against Roman legions</li><li>In <strong>37 BC</strong> at Antioch Antony granted Phoenicia, <strong>Coele-Syria</strong>, Cyprus, and <strong>Rough Cilicia</strong> → expanded Ptolemaic reach</li><li>Celebrating this eastern revival across Egypt → Cleopatra launched a fresh Year 1 coin calendar era</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">37–31 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were Rough Cilicia and Jericho economically vital to Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Egypt lacked tall trees for ship hulls and masts → <strong>Rough Cilicia</strong>&#39;s cedar and pine built <strong>200 warships</strong></li><li>Cleopatra leased Jericho&#39;s prized balsam and date-palm groves back to Herod → earned 200 talents every year</li><li>Unconquered <strong>34 BC</strong> Donations lands existed on paper → <strong>37 BC</strong> ports and timber forests gave real wealth and ships</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q12 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q12 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Antony 36 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about the expansion of Egyptian territory under Cleopatra and Roman reactions to it? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Antony 36 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about the expansion of Egyptian territory under Cleopatra and Roman reactions to it? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Pair specific territorial gains quoted from Passage A with what Passage A reveals about Roman attitudes. On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>First, Passage A shows that Cleopatra achieved major coastal and commercial expansion across former Ptolemaic lands in 37 BC, gaining <mark class="ocr-quote-green">"Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia"</mark> for ports and timber alongside the lucrative <mark class="ocr-quote-green">"balsam-producing region of Judaea"</mark> and Red Sea trade routes.</p><p>Second, it reveals a double standard in Roman reaction: these grants <mark class="ocr-quote-green">"angered the Romans intensely"</mark> even though Antony routinely gave <mark class="ocr-quote-green">"tetrarchies and kingdoms"</mark> to male client rulers, showing Roman prejudice against empowering an Egyptian queen.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Passage A shows that Cleopatra achieved major coastal and commercial expansion across former Ptolemaic lands in 37 BC, gaining <mark class="ocr-quote-green">&quot;Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia&quot;</mark> for ports and timber alongside the lucrative <mark class="ocr-quote-green">&quot;balsam-producing region of Judaea&quot;</mark> and Red Sea trade routes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, it reveals a double standard in Roman reaction: these grants <mark class="ocr-quote-green">&quot;angered the Romans intensely&quot;</mark> even though Antony routinely gave <mark class="ocr-quote-green">&quot;tetrarchies and kingdoms&quot;</mark> to male client rulers, showing Roman prejudice against empowering an Egyptian queen.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Antony 36 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of these territorial grants is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Antony 36 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of these territorial grants is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Show that Plutarch’s geographical list is accurate (corroborated by Cleopatra resetting her coin era in 37 BC), while evaluating his romantic framing! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Plutarch’s geographical list—<mark class="ocr-quote-green">"Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia"</mark> and Judaea’s <mark class="ocr-quote-green">"balsam-producing region"</mark>—is highly accurate, corroborated by Cleopatra resetting her Syrian coinage to a new "Year 1" in 37 BC and leasing fertile Jericho estates back to King Herod for 200 talents yearly.</p><p>However, Plutarch elsewhere frames these gifts as reckless love, even though his own admission here that Antony <mark class="ocr-quote-green">"frequently handed out tetrarchies and kingdoms"</mark> proves Antony followed normal Roman client policy before Parthia. Overall, Plutarch preserves exact territorial facts while moralising Antony’s practical military decision.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Plutarch’s geographical list—<mark class="ocr-quote-green">&quot;Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia&quot;</mark> and Judaea’s <mark class="ocr-quote-green">&quot;balsam-producing region&quot;</mark>—is highly accurate, corroborated by Cleopatra resetting her Syrian coinage to a new &quot;Year 1&quot; in 37 BC and leasing fertile Jericho estates back to King Herod for 200 talents yearly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, Plutarch elsewhere frames these gifts as reckless love, even though his own admission here that Antony <mark class="ocr-quote-green">&quot;frequently handed out tetrarchies and kingdoms&quot;</mark> proves Antony followed normal Roman client policy before Parthia. Overall, Plutarch preserves exact territorial facts while moralising Antony’s practical military decision.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 2 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -155,7 +361,7 @@
         <td style="font-weight: 800; white-space: nowrap;">Node 1</td>
         <td style="font-weight: 700;">c. 47–44 BC<br><span style="color:#0369a1;">Ascalon &amp; Cyprus Isis Coinage</span> (KT 2.1)</td>
         <td>Ruling both Greek citizens and native Egyptians—plus newly recovered Cyprus—Cleopatra crafted a dual Graeco-Egyptian public persona.</td>
-        <td>Styling herself Nea Isis ('New Isis') linked single mother Cleopatra and Caesarion directly to divine Isis guarding infant Horus.</td>
+        <td>Styling herself Nea Isis (&#39;New Isis&#39;) linked single mother Cleopatra and Caesarion directly to divine Isis guarding infant Horus.</td>
       </tr>
 
       <tr>
@@ -182,20 +388,20 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">46–45 BC<br><span style="color:#0369a1;">Horti Caesaris &amp; Venus Statue</span> (KT 2.3)</td>
-        <td>Sailing to Rome in 46 BC with Ptolemy XIV and Caesarion, Cleopatra sought formal Senate recognition while Arsinoe IV marched in Caesar’s Quadruple Triumph.</td>
-        <td>Cleopatra secured her official Senate treaty, yet living across the Tiber while Caesar had a Roman wife Calpurnia fuelled monarchic suspicions.</td>
+        <td>Sailing to Rome (46 BC) with Ptolemy XIV and Caesarion, Cleopatra sought Senate recognition while Arsinoe IV walked in Caesar’s Quadruple Triumph.</td>
+        <td>She secured Senate treaty status, yet living across the Tiber while Caesar married Calpurnia fuelled monarchic rumours.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">Mar–Jun 44 BC<br><span style="color:#0369a1;">Ides of March &amp; Cicero’s Letter</span> (KT 2.3)</td>
-        <td>After Caesar became Dictator Perpetuo, sixty senators led by Brutus and Cassius stabbed him on the Ides of March (15 March 44 BC), and his will adopted Octavian.</td>
-        <td>Cleopatra lost her Roman protector and left lasting senatorial hostility in Italy, yet returned to Alexandria with official treaty recognition intact.</td>
+        <td>After Caesar became Dictator Perpetuo, sixty senators under Brutus and Cassius stabbed him on the Ides of March (15 March 44 BC); his will adopted Octavian.</td>
+        <td>Cleopatra lost her protector and alienated senators, yet returned to Alexandria with Senate treaty recognition intact.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 14–15</span>
@@ -205,37 +411,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 46 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cleopatra travel to Rome in 46 BC, and what befell Arsinoe IV?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cleopatra sailed to Rome in late <strong>46 BC</strong> with Ptolemy XIV and Caesarion → sought official Senate ally status</li><li>Captive sister Arsinoe IV marched in Caesar&#39;s <strong>Quadruple Triumph</strong> → pitying Roman crowds persuaded Caesar to spare her</li><li>Watching Arsinoe&#39;s public humiliation shaped Cleopatra → vowed never to be led in a Roman triumph</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">46–45 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Horti Caesaris and the Venus Genetrix statue scandalise Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Caesar lodged Cleopatra in his <strong>Horti Caesaris</strong> villa while married to Calpurnia → offended strict Roman nobles</li><li>Caesar placed a gilded statue of Cleopatra in Venus Genetrix&#39;s temple → shocked Romans who hated eastern kingship</li><li>Suetonius says Helvius Cinna drafted a bill letting Caesar take extra wives → deepened fears of eastern monarchy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 44 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Cicero declare &#39;I detest the Queen&#39; in his letter to Atticus?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Writing in June <strong>44 BC</strong>, <strong>Cicero</strong> declared I detest the Queen → blamed broken book promises by envoy <strong>Ammonius</strong></li><li><strong>Cicero</strong> fumed over Cleopatra&#39;s arrogance in the Tiber gardens → hated waiting like a beggar on a client monarch</li><li>Letter to Atticus 15.15 was written during her lifetime → proves Roman hostility existed long before Actium</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">15 March 44 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Caesar’s assassination and will affect Cleopatra and Caesarion?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sixty senators stabbed Dictator for Life Caesar on 15 March <strong>44 BC</strong> → killed him over tyranny, not Cleopatra</li><li>Brutus and Cassius&#39; assassination destroyed Cleopatra&#39;s Roman shield → left her exposed inside hostile Rome</li><li>Caesar&#39;s will adopted eighteen-year-old great-nephew Octavian → completely ignored young Caesarion</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April 44 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What had Cleopatra gained and lost when she left Rome in April 44 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>As street violence grew in April <strong>44 BC</strong>, Cleopatra sailed home → left behind deep Roman anti-Egyptian suspicion</li><li>Cassius Dio blamed her stay as worst cause of Roman anger → overstated her role beside Caesar&#39;s dictatorship</li><li>She returned holding official Senate ally status → soon named three-year-old Caesarion co-pharaoh after Ptolemy XIV died</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q13 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q13 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Cicero, Letter to Atticus 15.15 (Same Prescribed Set Source as Question 12)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate and useful Cicero’s letter is for understanding Cleopatra’s reception in Rome. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Cicero, Letter to Atticus 15.15 (Same Prescribed Set Source as Question 12)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate and useful Cicero’s letter is for understanding Cleopatra’s reception in Rome. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Emphasise ZERO time gap + private unedited letter, then balance against Cicero’s wounded personal vanity and Republican bias! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere &quot;propaganda&quot;.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A is exceptionally valuable for conservative senatorial attitudes in 44 BC: Cicero is our sole contemporary eyewitness who dealt with Cleopatra’s agents <mark class="ocr-quote-green">"in the gardens across the Tiber"</mark> in a private letter written long before Actium—corroborated by Cassius Dio 43.27’s note that her stay brought Caesar an evil reputation.</p><p>However, as an objective measure of Cleopatra’s wider reception it reflects Cicero’s wounded pride: his outburst <mark class="ocr-quote-green">"I detest the Queen"</mark> stems partly from Ammonius failing to deliver <mark class="ocr-quote-green">"scholarly matters"</mark> and a monarch refusing to flatter an ex-consul. Overall, it accurately captures senatorial resentment rather than balanced judgement.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Passage A is exceptionally valuable for conservative senatorial attitudes in 44 BC: Cicero is our sole contemporary eyewitness who dealt with Cleopatra’s agents <mark class="ocr-quote-green">&quot;in the gardens across the Tiber&quot;</mark> in a private letter written long before Actium—corroborated by Cassius Dio 43.27’s note that her stay brought Caesar an evil reputation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, as an objective measure of Cleopatra’s wider reception it reflects Cicero’s wounded pride: his outburst <mark class="ocr-quote-green">&quot;I detest the Queen&quot;</mark> stems partly from Ammonius failing to deliver <mark class="ocr-quote-green">&quot;scholarly matters&quot;</mark> and a monarch refusing to flatter an ex-consul. Overall, it accurately captures senatorial resentment rather than balanced judgement.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q14 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q14 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility in Rome. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility in Rome. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> 10m AO1 + AO2: explain Republican constitutional anti-monarchism (avoid reducing opposition to modern &quot;xenophobia&quot;), Caesar’s provocative honours (Horti Caesaris + Venus Genetrix + Cinna’s bill), and clash of royal vs senatorial etiquette. Cite exact military/political figures (e.g., 500 ships, quinqueremes, 100,000 infantry, 12,000 cavalry) and avoid &quot;modern nationalism&quot; or &quot;xenophobia&quot; tropes.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Cleopatra’s long stay collided directly with deep-seated Roman Republican hatred of kingship and distrust of eastern royal courts. Living visibly in Caesar’s suburban villa across the Tiber (Horti Caesaris) while he remained legally married to noble Roman Calpurnia appeared to flout Republican family custom and herald eastern autocracy inside Italy.</p><p>Second, Caesar’s public honours turned suspicion into acute political alarm across the Senate. Placing a gilded statue of a foreign queen beside his ancestral goddess inside the Forum Temple of Venus Genetrix—alongside becoming Dictator for Life and rumours of Helvius Cinna’s bill permitting multiple wives to legitimise heirs like Caesarion—convinced conservative senators that Caesar sought hereditary monarchy.</p><p>Third, daily court friction deeply humiliated proud Roman aristocrats. Accustomed to eastern client kings waiting humbly as inferior petitioners, leading ex-consuls such as Cicero resented waiting on a Hellenistic queen’s agents Ammonius and Sara, turning elite social irritation into lasting anti-Cleopatra bitterness.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Cleopatra’s long stay collided directly with deep-seated Roman Republican hatred of kingship and distrust of eastern royal courts. Living visibly in Caesar’s suburban villa across the Tiber (Horti Caesaris) while he remained legally married to noble Roman Calpurnia appeared to flout Republican family custom and herald eastern autocracy inside Italy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Caesar’s public honours turned suspicion into acute political alarm across the Senate. Placing a gilded statue of a foreign queen beside his ancestral goddess inside the Forum Temple of Venus Genetrix—alongside becoming Dictator for Life and rumours of Helvius Cinna’s bill permitting multiple wives to legitimise heirs like Caesarion—convinced conservative senators that Caesar sought hereditary monarchy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, daily court friction deeply humiliated proud Roman aristocrats. Accustomed to eastern client kings waiting humbly as inferior petitioners, leading ex-consuls such as Cicero resented waiting on a Hellenistic queen’s agents Ammonius and Sara, turning elite social irritation into lasting anti-Cleopatra bitterness.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -293,7 +573,7 @@
         <tbody>
       <tr>
         <td style="font-weight: 700; width: 36%;">c. 47–44 BC: Hellenistic Diadem Realism vs Cyprus Isis-Aphrodite Nursing Coinage</td>
-        <td>Her Ascalon silver coin stressed a Macedonian diadem, melon bun, and Auletes’ hooked nose, while her Cyprus bronze coin showed Isis-Aphrodite nursing Caesarion backed by twin cornucopiae. → Styling herself Nea Isis ('New Isis') linked single mother Cleopatra and Caesarion directly to divine Isis guarding infant Horus.</td>
+        <td>Her Ascalon silver coin stressed a Macedonian diadem, melon bun, and Auletes’ hooked nose, while her Cyprus bronze coin showed Isis-Aphrodite nursing Caesarion backed by twin cornucopiae. → Styling herself Nea Isis (&#39;New Isis&#39;) linked single mother Cleopatra and Caesarion directly to divine Isis guarding infant Horus.</td>
       </tr>
 
       <tr>
@@ -303,26 +583,75 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">46–45 BC: Cleopatra in Rome: Senate Treaty, Arsinoe’s Chains &amp; Venus Genetrix</td>
-        <td>Cassius Dio (43.27) and Suetonius (52) record Caesar enrolling them as friends and allies, housing her in Horti Caesaris, and placing her golden statue inside the Temple of Venus Genetrix. → Cleopatra secured her official Senate treaty, yet living across the Tiber while Caesar had a Roman wife Calpurnia fuelled monarchic suspicions.</td>
+        <td>Cassius Dio (43.27) and Suetonius (52) record Caesar naming them friends and allies, housing her in Horti Caesaris, and placing her gilded statue in Venus Genetrix’s temple. → She secured Senate treaty status, yet living across the Tiber while Caesar married Calpurnia fuelled monarchic rumours.</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
       </div>
       <div class="q-title">End-of-Topic Evaluative Essay Mark Scheme &amp; Level-5 WAGOLL</div>
       <div class="stem-line">Q15* &nbsp;‘Cleopatra’s visit to Rome in 46–44 BC achieved very little for herself or for Egypt.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]</div>
-      <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Weigh the concrete diplomatic prize (Cassius Dio 43.27’s 'friends and allies' Senate recognition + Suetonius 52’s gifts) against Cicero 15.15’s senatorial enmity and the blow of Caesar’s murder! Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20).</div>
+      <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Weigh the concrete diplomatic prize (Cassius Dio 43.27’s &#39;friends and allies&#39; Senate recognition + Suetonius 52’s gifts) against Cicero 15.15’s senatorial enmity and the blow of Caesar’s murder! Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20).</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p><span class="ocr-ao2-span">Far from achieving "very little", Cleopatra’s 46–44 BC embassy secured Egypt’s supreme diplomatic goal—official Roman Senate recognition—even though Julius Caesar’s murder shattered her Italian security and left deep senatorial resentment behind in Rome.</span></p><p><span class="ocr-ao2-span">First, the visit won vital legal protection for Egypt’s crown and restored eastern borders.</span> <mark class="ocr-quote-green">Cassius Dio 43.27</mark> confirms Caesar <mark class="ocr-quote-green">"enrolled them among the friends and allies of the Roman people"</mark>, corroborated by <mark class="ocr-quote-green">Suetonius, Julius Caesar 52</mark> recording <mark class="ocr-quote-green">"the highest honours and rich gifts"</mark> alongside a gilded Venus Genetrix statue. Although both later Imperial authors condense Senate diplomacy, binding the Roman Republic protected Egyptian independence and Cyprus (celebrated on her <mark class="ocr-quote-green">Cyprus bronze coin</mark>) after Caesar’s death, while watching Arsinoe IV spared after Caesar’s 46 BC triumph kept her immediate dynastic rival safely confined at Ephesus.</p><p><span class="ocr-ao2-span">Second, the embassy deepened Roman elite hostility that damaged Cleopatra for years afterwards.</span> Our contemporary June 44 BC witness <mark class="ocr-quote-green">Cicero, Ad Atticum 15.15</mark> snaps <mark class="ocr-quote-green">"I detest the Queen"</mark> over her <mark class="ocr-quote-green">"arrogance"</mark> inside <mark class="ocr-quote-green">"the gardens across the Tiber"</mark>. Even though Cicero’s private anger owed much to Ammonius’ undelivered books and wounded senatorial ego, <mark class="ocr-quote-green">Cassius Dio 43.27</mark> corroborates that her stay brought Caesar <mark class="ocr-quote-green">"an evil reputation"</mark>, proving real anti-Egyptian suspicion existed long before Octavian’s 32 BC campaign.</p><p><span class="ocr-ao2-span">Third, the Ides of March defeated her dynastic hopes for Caesarion in Rome, forcing rapid retreat in April 44 BC.</span> Once sixty senators killed Caesar on 15 March 44 BC, his will adopted eighteen-year-old Octavian, while <mark class="ocr-quote-green">Suetonius 52</mark> reveals Caesar’s ally Gaius Oppius publishing a hostile pamphlet denying Caesarion’s paternity; even so, <mark class="ocr-quote-green">Plutarch, Caesar 49</mark> and the <mark class="ocr-quote-green">Dendera Hathor relief</mark> prove Cleopatra safely elevated Caesarion as co-ruler inside Egypt once Ptolemy XIV died in summer 44 BC.</p><p><span class="ocr-ao2-span">Overall, therefore, the visit was a qualified success: Caesar’s murder ruined Cleopatra’s Italian leverage and left Roman enmity behind, yet her official Senate treaty safeguarded Egypt’s independence until 41 BC.</span></p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Far from achieving &quot;very little&quot;, Cleopatra’s 46–44 BC embassy secured Egypt’s supreme diplomatic goal—official Roman Senate recognition—even though Julius Caesar’s murder shattered her Italian security and left deep senatorial resentment behind in Rome.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>First, the visit won vital legal protection for Egypt’s crown and restored eastern borders.</span> <mark class="ocr-quote-green">Cassius Dio 43.27</mark> confirms Caesar <mark class="ocr-quote-green">&quot;enrolled them among the friends and allies of the Roman people&quot;</mark>, corroborated by <mark class="ocr-quote-green">Suetonius, Julius Caesar 52</mark> recording <mark class="ocr-quote-green">&quot;the highest honours and rich gifts&quot;</mark> alongside a gilded Venus Genetrix statue. Although both later Imperial authors condense Senate diplomacy, binding the Roman Republic protected Egyptian independence and Cyprus (celebrated on her <mark class="ocr-quote-green">Cyprus bronze coin</mark>) after Caesar’s death, while watching Arsinoe IV spared after Caesar’s 46 BC triumph kept her immediate dynastic rival safely confined at Ephesus.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Second, the embassy deepened Roman elite hostility that damaged Cleopatra for years afterwards.</span> Our contemporary June 44 BC witness <mark class="ocr-quote-green">Cicero, Ad Atticum 15.15</mark> snaps <mark class="ocr-quote-green">&quot;I detest the Queen&quot;</mark> over her <mark class="ocr-quote-green">&quot;arrogance&quot;</mark> inside <mark class="ocr-quote-green">&quot;the gardens across the Tiber&quot;</mark>. Even though Cicero’s private anger owed much to Ammonius’ undelivered books and wounded senatorial ego, <mark class="ocr-quote-green">Cassius Dio 43.27</mark> corroborates that her stay brought Caesar <mark class="ocr-quote-green">&quot;an evil reputation&quot;</mark>, proving real anti-Egyptian suspicion existed long before Octavian’s 32 BC campaign.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Third, the Ides of March defeated her dynastic hopes for Caesarion in Rome, forcing rapid retreat in April 44 BC.</span> Once sixty senators killed Caesar on 15 March 44 BC, his will adopted eighteen-year-old Octavian, while <mark class="ocr-quote-green">Suetonius 52</mark> reveals Caesar’s ally Gaius Oppius publishing a hostile pamphlet denying Caesarion’s paternity; even so, <mark class="ocr-quote-green">Plutarch, Caesar 49</mark> and the <mark class="ocr-quote-green">Dendera Hathor relief</mark> prove Cleopatra safely elevated Caesarion as co-ruler inside Egypt once Ptolemy XIV died in summer 44 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, the visit was a qualified success: Caesar’s murder ruined Cleopatra’s Italian leverage and left Roman enmity behind, yet her official Senate treaty safeguarded Egypt’s independence until 41 BC.</span></p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

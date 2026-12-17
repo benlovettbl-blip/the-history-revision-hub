@@ -36,6 +36,36 @@
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -75,7 +105,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">c1900–present</span>
@@ -93,8 +123,8 @@
         <tbody>
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #1</td>
-        <td style="font-weight: 700; width: 28%;">1909–32<div style="color: #991b1b;">Magic Bullets: Salvarsan &amp;amp; Prontosil</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.3)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Ehrlich 606 &amp;amp; Domagk Dyes</td>
+        <td style="font-weight: 700; width: 28%;">1909–32<div style="color: #991b1b;">Magic Bullets: Salvarsan &amp; Prontosil</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.3)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Ehrlich 606 &amp; Domagk Dyes</td>
         <td><strong>Right Branch &#9656;:</strong> Targeted Chemical Cure Era ▸</td>
       </tr>
 
@@ -102,34 +132,34 @@
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #2</td>
         <td style="font-weight: 700; width: 28%;">1928<div style="color: #991b1b;">Alexander Fleming Finds Penicillin</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.4)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Petri Dish Mould Discovery</td>
-        <td><strong>Right Branch &#9656;:</strong> Purification &amp;amp; Funding Limits ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Purification &amp; Funding Limits ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #3</td>
-        <td style="font-weight: 700; width: 28%;">1940–44<div style="color: #991b1b;">Florey, Chain &amp;amp; US Mass Production</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.4)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Oxford Trials &amp;amp; US Deep Vats</td>
-        <td><strong>Right Branch &#9656;:</strong> D-Day Supply &amp;amp; Superbug Risk ▸</td>
+        <td style="font-weight: 700; width: 28%;">1940–44<div style="color: #991b1b;">Florey, Chain &amp; US Mass Production</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.4)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Oxford Trials &amp; US Deep Vats</td>
+        <td><strong>Right Branch &#9656;:</strong> D-Day Supply &amp; Superbug Risk ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #4</td>
-        <td style="font-weight: 700; width: 28%;">1948<div style="color: #991b1b;">Aneurin Bevan &amp;amp; Birth of the NHS</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.3)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Beveridge Report &amp;amp; BMA Deal</td>
+        <td style="font-weight: 700; width: 28%;">1948<div style="color: #991b1b;">Aneurin Bevan &amp; Birth of the NHS</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.3)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Beveridge Report &amp; BMA Deal</td>
         <td><strong>Right Branch &#9656;:</strong> Free Universal Healthcare ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #4</td>
-        <td style="font-weight: 700; width: 28%;">1953<div style="color: #991b1b;">Franklin, Watson &amp;amp; Crick: DNA Helix</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.1)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ X-Ray Photo 51 &amp;amp; Base Pairs</td>
+        <td style="font-weight: 700; width: 28%;">1953<div style="color: #991b1b;">Franklin, Watson &amp; Crick: DNA Helix</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.1)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ X-Ray Photo 51 &amp; Base Pairs</td>
         <td><strong>Right Branch &#9656;:</strong> Hereditary Disease Explained ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #5</td>
-        <td style="font-weight: 700; width: 28%;">1971–90<div style="color: #991b1b;">CT, MRI Scanners &amp;amp; Endoscopy</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.2)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Hounsfield CT &amp;amp; Fiber-Optics</td>
+        <td style="font-weight: 700; width: 28%;">1971–90<div style="color: #991b1b;">CT, MRI Scanners &amp; Endoscopy</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.2)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Hounsfield CT &amp; Fiber-Optics</td>
         <td><strong>Right Branch &#9656;:</strong> Non-Invasive Soft-Tissue Scans ▸</td>
       </tr>
 
@@ -142,13 +172,13 @@
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #7</td>
-        <td style="font-weight: 700; width: 28%;">2007–24<div style="color: #991b1b;">Lung Cancer: Oncology &amp;amp; State Bans</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.5 &amp;bull; 4.2)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ PET-CT, Keyhole &amp;amp; Immunotherapy</td>
-        <td><strong>Right Branch &#9656;:</strong> 2007 Smoking Ban &amp;amp; Plain Packs ▸</td>
+        <td style="font-weight: 700; width: 28%;">2007–24<div style="color: #991b1b;">Lung Cancer: Oncology &amp; State Bans</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.5 • 4.2)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ PET-CT, Keyhole &amp; Immunotherapy</td>
+        <td><strong>Right Branch &#9656;:</strong> 2007 Smoking Ban &amp; Plain Packs ▸</td>
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 4.1 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -188,13 +218,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1953</div></td>
           <td style="width: 34%; font-weight: 700;">How did base pairing explain hereditary replication?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Adenine bonded strictly with thymine and cytosine with guanine → held the twisting double-helix ladder together</li><li>Unzipping the two strands during cell division → turned each half into an exact copying template</li><li>Watson and Crick built three-dimensional metal models using Franklin’s data → solved DNA replication in 1953</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Adenine bonded strictly with thymine and cytosine with guanine → held the twisting double-helix ladder together</li><li>Unzipping the two strands during cell division → turned each half into an exact copying template</li><li>Watson and Crick built three-dimensional metal models using Franklin’s data → solved DNA replication in <strong>1953</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1990–2003</div></td>
           <td style="width: 34%; font-weight: 700;">Why was mapping 3 billion base pairs a medical milestone?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Sequenced all three billion base pairs across 25,000 human genes by 2003 → decoded humanity’s full blueprint</li><li>Located over 4,000 specific faulty genes → explained inherited cystic fibrosis, sickle cell anaemia, and BRCA cancers</li><li>US labs and Britain’s Wellcome Trust shared all sequence data free online → accelerated worldwide diagnostic research</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Sequenced all three billion base pairs across <strong>25,000</strong> human genes by <strong>2003</strong> → decoded humanity’s full blueprint</li><li>Located over <strong>4,000</strong> specific faulty genes → explained inherited cystic fibrosis, sickle cell anaemia, and BRCA cancers</li><li>US labs and Britain’s Wellcome Trust shared all sequence data free online → accelerated worldwide diagnostic research</li></ul></td>
         </tr>
 
         <tr>
@@ -207,7 +237,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why there was rapid progress in understanding the causes of disease in the period c1950 to the present. [12 marks]</div>
@@ -220,18 +250,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason there was rapid progress in understanding the causes of disease from c1900 to the present was <strong>Rosalind Franklin’s Photograph 51 (1952) and Watson and Crick’s DNA double helix (1953)</strong>. Although Mendel’s 1900 rediscovery and microscopes showing chromosomes proved traits were inherited, researchers mistakenly thought bodily proteins carried heredity until Franklin used X-ray crystallography at King’s College London to reveal DNA’s helical X-pattern. Using her exact measurements, James Watson and Francis Crick worked out base-pairing rules in 1953, explaining how genetic blueprints copied across generations. Therefore, there was rapid progress in understanding the causes of disease because DNA unlocked hereditary conditions that Germ Theory could never explain.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, understanding of disease causes accelerated rapidly through <strong>automated supercomputers and the Human Genome Project (1990–2003)</strong>. Coordinated in Britain by the Wellcome Trust and Medical Research Council alongside international laboratories, automated sequencers decoded all three billion base pairs across 25,000 human genes by April 2003 and published data freely each night. Pinpointing over 4,000 faulty genes—including cystic fibrosis, sickle cell anaemia, and BRCA1/2 breast cancer mutations—let doctors identify inherited risk through simple blood or saliva swabs. Consequently, there was rapid progress in understanding the causes of disease because genetic screening revealed exact molecular faults early.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, medical understanding expanded rapidly through <strong>large-scale lifestyle and environmental studies</strong>. Once clean water and antibiotics lengthened British lifespans past seventy-five, population research proved that non-infectious habits—especially cigarette smoking causing lung cancer, alongside high-sugar diets, lack of exercise, and excessive alcohol driving coronary heart disease—were major killers. As a result, there was rapid progress in understanding the causes of disease in c1900–present because science mapped both genetic and lifestyle triggers.</p>
       </div>
         </div>
@@ -254,7 +284,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 4.2 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -282,7 +312,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Early X-Rays</div></td>
           <td style="width: 34%; font-weight: 700;">How did British doctors adopt X-rays from 1896 and on the Western Front?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Wilhelm Röntgen discovered X-rays in 1895 → John Macintyre opened Glasgow’s hospital radiology department in 1896</li><li>British Army sent six mobile X-ray vans to the Western Front → scanned casualties behind the trenches</li><li>X-rays spotted jagged bullets and shell fragments before surgery → ended blind probing inside torn flesh</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Wilhelm Röntgen discovered X-rays in <strong>1895</strong> → John Macintyre opened Glasgow’s hospital radiology department in <strong>1896</strong></li><li>British Army sent six mobile X-ray vans to the Western Front → scanned casualties behind the trenches</li><li>X-rays spotted jagged bullets and shell fragments before surgery → ended blind probing inside torn flesh</li></ul></td>
         </tr>
 
         <tr>
@@ -294,7 +324,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">CT &amp; MRI Scans</div></td>
           <td style="width: 34%; font-weight: 700;">Why did CT scans transform internal soft-tissue diagnosis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Standard X-rays depicted dense bone only → hid soft-tissue tumours and bleeding behind skull and rib shadows</li><li>Godfrey Hounsfield’s 1971 EMI CT scanner rotated X-rays with computers → built detailed 3D organ cross-sections</li><li>1980s MRI scanners used magnetic fields and radio waves → imaged brain and spinal tissue without radiation</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Standard X-rays depicted dense bone only → hid soft-tissue tumours and bleeding behind skull and rib shadows</li><li>Godfrey Hounsfield’s <strong>1971</strong> EMI CT scanner rotated X-rays with computers → built detailed 3D organ cross-sections</li><li>1980s MRI scanners used magnetic fields and radio waves → imaged brain and spinal tissue without radiation</li></ul></td>
         </tr>
 
         <tr>
@@ -306,14 +336,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Health Campaigns</div></td>
           <td style="width: 34%; font-weight: 700;">Why do governments favour lifestyle prevention over treatment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Treating advanced heart disease, diabetes, and cancer drains billions from NHS budgets → prevention costs far less</li><li>1983 seatbelt laws, the 2007 indoor smoking ban, and sugar taxes → cut trauma and secondhand-smoke admissions</li><li>National campaigns like Change4Life promote healthy diets and exercise → prevent chronic illnesses before hospitalisation</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Treating advanced heart disease, diabetes, and cancer drains billions from NHS budgets → prevention costs far less</li><li><strong>1983</strong> seatbelt laws, the <strong>2007</strong> indoor smoking ban, and sugar taxes → cut trauma and secondhand-smoke admissions</li><li>National campaigns like Change4Life promote healthy diets and exercise → prevent chronic illnesses before hospitalisation</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 8–9 &bull; Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]</span>
+          <span>Pages 8–9 &bull; Question 5/6: Evaluative Essay [16+4 marks • 20 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘Advances in science and technology in diagnosis were more important than government lifestyle campaigns in improving health in Britain c1900–present.’ How far do you agree? [16+4 marks]</div>
@@ -327,28 +357,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I slightly disagree with the statement: while technological innovations in medical diagnosis transformed hospital care for acute injuries and hidden internal illnesses, preventative public health lifestyle campaigns saved even more lives by tackling chronic diseases like lung cancer and heart disease before patients reached hospital.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, diagnostic technology gave doctors unprecedented ability to detect internal disease accurately and painlessly from c1900 onward. Building on Wilhelm Röntgen’s 1895 X-rays, John Macintyre’s 1896 Glasgow radiology unit, and WWI mobile X-ray vans, mid-century labs introduced routine blood tests and 1950s fibre-optic endoscopes that inspected stomachs and airways without open exploratory surgery. From 1971, Godfrey Hounsfield’s CT scanner assembled 3D organ slices to see past ribs and skulls, joined by 1980s MRI soft-tissue scans, electronic bedside monitors, and PET-CT radioactive glucose scans with bronchoscopy biopsies. Therefore, diagnostic technology drastically improved survival by catching internal tumours and trauma early.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, changing disease patterns after 1950 meant lifestyle prevention became vital as clean water and antibiotics pushed average British lifespans past seventy-five. Chronic illnesses—coronary heart disease, Type 2 diabetes, and smoking-related lung cancer—soon led national mortality, draining NHS budgets. Crucially, because lungs lack pain receptors, tumours often grew silently to late Stage 3 or 4 before patients visited a GP, limiting what even CT scans could cure. Consequently, statutory campaigns such as mandatory 1983 seatbelts, ‘5 a day’, Change4Life, the Soft Drinks Levy, England’s 2007 public smoking ban (which swiftly cut secondhand-smoke heart attacks), and 2016 plain tobacco packaging prevented hundreds of thousands of illnesses altogether.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, diagnostic advances achieved maximum health impact only when combined with genetic screening and NHS treatment pathways. Following the Human Genome Project (2003), simple BRCA1/2 DNA swabs let women with family risk choose preventative mastectomies before tumours formed, while early CT detection worked alongside keyhole lung surgery, CyberKnife radiotherapy, and targeted genetic oncology tablets. As a result, modern diagnosis depended on prevention and clinical therapy to turn early detection into long-term survival.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, although X-rays, endoscopes, CT, and MRI scanners revolutionised clinical detection in hospitals, public health lifestyle campaigns—especially anti-smoking legislation—were slightly more important overall between c1900 and the present because stopping chronic disease at source saved far more lives than late hospital treatment.</p>
       </div>
         </div>
@@ -371,7 +401,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 4.3 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -405,19 +435,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1932–1935</div></td>
           <td style="width: 34%; font-weight: 700;">How did Prontosil prove synthetic drugs could kill microbes?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Gerhard Domagk showed red dye Prontosil killed deadly streptococci in mice in 1932 → spared healthy organs</li><li>Cured Domagk’s own daughter of fatal needle sepsis in 1935 → proved chemical cures worked beyond syphilis</li><li>Pasteur Institute isolated active sulphonamide → produced cheap drugs slashing puerperal fever, pneumonia, and scarlet fever</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Gerhard Domagk showed red dye Prontosil killed deadly streptococci in mice in <strong>1932</strong> → spared healthy organs</li><li>Cured Domagk’s own daughter of fatal needle sepsis in <strong>1935</strong> → proved chemical cures worked beyond syphilis</li><li>Pasteur Institute isolated active sulphonamide → produced cheap drugs slashing puerperal fever, pneumonia, and scarlet fever</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1942</div></td>
           <td style="width: 34%; font-weight: 700;">How did unequal care before 1948 and WWII boost demand for universal care?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1911 National Insurance Act covered working men only → left wives, children, and pensioners facing unaffordable bills</li><li>Second World War Emergency Medical Service united hospitals → treated air-raid and military casualties free of fees</li><li>Evacuation exposed child poverty and the 1942 Beveridge Report → built strong public demand for universal care</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1911</strong> National Insurance Act covered working men only → left wives, children, and pensioners facing unaffordable bills</li><li>Second World War Emergency Medical Service united hospitals → treated air-raid and military casualties free of fees</li><li>Evacuation exposed child poverty and the <strong>1942</strong> Beveridge Report → built strong public demand for universal care</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1945–1948</div></td>
           <td style="width: 34%; font-weight: 700;">How did Bevan compromise to persuade resistant doctors?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 90% of doctors opposed state control through the BMA → feared losing clinical freedom and private income</li><li>Bevan granted GPs per-patient capitation fees and consultants private pay beds → remarked he had stuffed their mouths with gold</li><li>Launched on 5 July 1948 via central taxation → gave free care at delivery plus mass vaccinations</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over <strong>90%</strong> of doctors opposed state control through the BMA → feared losing clinical freedom and private income</li><li>Bevan granted GPs per-patient capitation fees and consultants private pay beds → remarked he had stuffed their mouths with gold</li><li>Launched on <strong>5 July 1948</strong> via central taxation → gave free care at delivery plus mass vaccinations</li></ul></td>
         </tr>
 
         <tr>
@@ -430,7 +460,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 11–12 &bull; Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]</span>
+          <span>Pages 11–12 &bull; Question 5/6: Evaluative Essay [16+4 marks • 20 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘The establishment of the NHS in 1948 was the most significant turning point in medical care in the period c1900–present.’ How far do you agree? [16+4 marks]</div>
@@ -444,28 +474,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I strongly agree that establishing the National Health Service in 1948 was the most significant turning point in medical care between c1900 and the present, because universal free access finally ensured life-saving drugs and hospital technologies reached every citizen regardless of wealth.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, the launch of the NHS on 5 July 1948 ended centuries of unequal access to medical treatment in Britain. Before 1948, the 1911 National Insurance Act covered only insured male workers, forcing wives, children, and pensioners to pay steep private fees or rely on debt-ridden charity wards. Building on the Second World War’s state-run Emergency Medical Service and popular demand sparked by the 1942 Beveridge Report, Health Minister Aneurin Bevan overcame 90% initial BMA doctor opposition by granting GP capitation fees and hospital pay beds. Funded through central taxation and free at the point of delivery, the NHS rolled out mass childhood vaccinations against diphtheria and polio. Therefore, creating the NHS turned healthcare from a paid privilege into a universal right.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, administrative reform alone could never have cured illness without twentieth-century pharmaceutical breakthroughs. Following Robert Koch’s bacteriology, Paul Ehrlich and Sahachiro Hata tested 606 arsenic compounds to create Salvarsan 606 (1909), the world’s first chemical ‘magic bullet’ curing syphilis inside the bloodstream. In 1932 Gerhard Domagk discovered Prontosil—yielding sulphonamide tablets that slashed childbed fever and pneumonia deaths—before Fleming, Florey, Chain, and Heatley’s mass-produced penicillin (2.3 million doses by D-Day 1944) conquered lethal wound sepsis, scarlet fever, and bacterial infections. Consequently, chemical and antibiotic medicines provided the real curative weapons that transformed twentieth-century survival.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, post-war hospital care was revolutionised by high-tech medical and surgical innovations—though rising success created financial strain. Orthopaedic pioneer Sir John Charnley perfected low-friction hip replacements in 1962, alongside kidney dialysis units, organ transplants, minimally invasive keyhole operations, and CT/MRI scanners. Yet lengthening British lifespans into people’s eighties left an ageing population requiring costly chronic care, stretching finite NHS budgets relentlessly. As a result, ongoing scientific technology shaped what hospitals could treat while testing NHS funding.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, although magic bullets, penicillin, and high-tech surgery supplied the physical cures, I strongly agree that founding the NHS in 1948 was the single greatest turning point in medical care: without a free universal service, revolutionary drugs and surgeries would have remained restricted to wealthy patients rather than transforming the whole nation’s health.</p>
       </div>
         </div>
@@ -488,7 +518,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 4.4 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -516,38 +546,38 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928–1929</div></td>
           <td style="width: 34%; font-weight: 700;">Why could Fleming not turn mould into a clinical medicine?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Drifting green Penicillium mould mould dissolved nearby staphylococci → proved mould juice killed pathogenic bacteria</li><li>Fleming knew carbolic acid harmed white blood cells → recognised penicillin&#39;s rare non-toxic potential</li><li>Crude mould broth was unstable and hard to extract → remained an unpurified laboratory curiosity after 1929</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Drifting green Penicillium mould mould dissolved nearby staphylococci → proved mould juice killed pathogenic bacteria</li><li>Fleming knew carbolic acid harmed white blood cells → recognised penicillin&#39;s rare non-toxic potential</li><li>Crude mould broth was unstable and hard to extract → remained an unpurified laboratory curiosity after <strong>1929</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1938–1940</div></td>
           <td style="width: 34%; font-weight: 700;">How did Norman Heatley solve the purification challenge?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Florey and Chain united pathologists, biochemists, and technicians in 1938 → combined skills Fleming lacked alone</li><li>British Medical Research Council and American Rockefeller Foundation grants → funded sustained laboratory extraction experiments</li><li>Norman Heatley rigged milk churns, hospital bedpans, and flasks → brewed mould broth in bulk</li><li>Heatley back-extracted and freeze-dried fragile broth → produced stable brown penicillin powder safe for injection</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Florey and Chain united pathologists, biochemists, and technicians in <strong>1938</strong> → combined skills Fleming lacked alone</li><li>British Medical Research Council and American Rockefeller Foundation grants → funded sustained laboratory extraction experiments</li><li>Norman Heatley rigged milk churns, hospital bedpans, and flasks → brewed mould broth in bulk</li><li>Heatley back-extracted and freeze-dried fragile broth → produced stable brown penicillin powder safe for injection</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1940–1941</div></td>
           <td style="width: 34%; font-weight: 700;">Why was Alexander’s trial both a success and a tragedy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Four penicillin-treated mice survived lethal streptococcus while four untreated died → proved living-animal efficacy in May 1940</li><li>Dying policeman Albert Alexander recovered dramatically at first in February 1941 → confirmed non-toxic human cure</li><li>Doctors recycled scarce penicillin from Alexander&#39;s urine until stocks ran out → blood poisoning returned fatally</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Four penicillin-treated mice survived lethal streptococcus while four untreated died → proved living-animal efficacy in <strong>May 1940</strong></li><li>Dying policeman Albert Alexander recovered dramatically at first in <strong>February 1941</strong> → confirmed non-toxic human cure</li><li>Doctors recycled scarce penicillin from Alexander&#39;s urine until stocks ran out → blood poisoning returned fatally</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1941–1944</div></td>
           <td style="width: 34%; font-weight: 700;">How did US industrial fermentation enable mass production?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Corn-steep liquor and a cantaloupe mould strain in Peoria → boosted penicillin yields two hundredfold</li><li>US government loans financed giant pharmaceutical plants → scaled production safe from Luftwaffe air raids</li><li>Sterile air pumped through multi-thousand-gallon deep fermentation tanks → supplied 2.3 million doses for D-Day</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Corn-steep liquor and a cantaloupe mould strain in Peoria → boosted penicillin yields two hundredfold</li><li>US government loans financed giant pharmaceutical plants → scaled production safe from Luftwaffe air raids</li><li>Sterile air pumped through multi-thousand-gallon deep fermentation tanks → supplied 2.<strong>3 million</strong> doses for D-Day</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1944–Present</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Fleming warn that antibiotic overuse causes resistance?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Free NHS penicillin conquered pneumonia, scarlet fever, and syphilis → launched modern antibiotic chemotherapy after 1945</li><li>Widespread clinical over-prescription and livestock dosing → exposed bacteria to frequent, non-lethal antibiotic courses</li><li>Mutated bacteria evolved genetic defences against antibiotics → created lethal hospital superbugs such as MRSA</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Free NHS penicillin conquered pneumonia, scarlet fever, and syphilis → launched modern antibiotic chemotherapy after <strong>1945</strong></li><li>Widespread clinical over-prescription and livestock dosing → exposed bacteria to frequent, non-lethal antibiotic courses</li><li>Mutated bacteria evolved genetic defences against antibiotics → created lethal hospital superbugs such as MRSA</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why penicillin was successfully developed and mass-produced in the period 1928–1945. [12 marks]</div>
@@ -560,18 +590,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One foundational reason penicillin was successfully developed in the period 1928–1945 was <strong>Alexander Fleming’s accidental 1928 discovery at St Mary’s Hospital and his 1929 published paper</strong>. Having seen chemical antiseptics like carbolic acid damage white blood cells in First World War wounds, Fleming immediately recognised the significance when stray <em>green Penicillium mould</em> spores dissolved <em>Staphylococcus</em> bacteria on a discarded plate in September 1928. Although crude broth stayed unstable and Fleming lacked biochemical backing to purify it, publishing his findings in 1929 preserved the vital clue in medical journals. Therefore, penicillin was successfully developed because Fleming spotted its non-toxic potential and recorded it for future researchers.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, penicillin became a usable human cure through <strong>multidisciplinary research by Howard Florey, Ernst Chain, and Norman Heatley at Oxford University (1938–41)</strong>. Backed by the British Medical Research Council and American Rockefeller Foundation, the team improvised milk churns and bedpans to brew mould broth and freeze-dried fragile liquid into stable brown powder. Curing four streptococci-infected mice in May 1940 and sparking dramatic initial recovery in dying policeman Albert Alexander in February 1941—before scarce supplies ran out—proved penicillin cured systemic blood poisoning. Consequently, penicillin was successfully developed because the Oxford team solved purification and proved clinical safety.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, penicillin was mass-produced by 1945 through <strong>Second World War urgency and US government industrial funding (1941–45)</strong>. With bombed British chemical factories focused on munitions, Florey flew to Peoria, Illinois in July 1941, where corn-steep liquor and cantaloupe mould boosted yields 200-fold, and US government funding financed giant aerated deep-fermentation tanks supplying 2.3 million doses for D-Day in June 1944. As a result, penicillin was successfully developed and mass-produced in 1928–1945 because wartime state backing turned a fragile laboratory mould into a life-saving global drug.</p>
       </div>
         </div>
@@ -594,7 +624,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–18</span>
         <span class="spec-pill">KT 4.5 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -646,14 +676,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Government Bans &amp; Law</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>High mortality once lung cancer spreads → convinced government that statutory prevention saves far more lives</li><li>Banning smoking in enclosed workplaces, pubs, and transport in 2007 → ended indoor passive smoking and boosted quitting</li><li>Drab 2016 plain packaging with graphic warnings plus smoke-free generation proposals → stripped youth brand appeal</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>High mortality once lung cancer spreads → convinced government that statutory prevention saves far more lives</li><li>Banning smoking in enclosed workplaces, pubs, and transport in <strong>2007</strong> → ended indoor passive smoking and boosted quitting</li><li>Drab <strong>2016</strong> plain packaging with graphic warnings plus smoke-free generation proposals → stripped youth brand appeal</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 17–18 &bull; Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]</span>
+          <span>Pages 17–18 &bull; Question 5/6: Evaluative Essay [16+4 marks • 20 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘Government action was the main reason for progress in combating lung cancer in the twenty-first century.’ How far do you agree? [16+4 marks]</div>
@@ -667,28 +697,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I strongly agree that government action was the main reason for progress in combating lung cancer between c1900 and the present: because early lung cancer is so hard to detect before spreading, statutory laws deterring cigarette smoking saved far more lives than hospital technology alone could cure.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, government legislation tackled the root behavioural cause of Britain’s deadliest cancer epidemic—mass cigarette smoking. Once population studies proved smoking triggered lung cancer, Whitehall moved steadily beyond public health leaflets to strict statutory action. Following television and print cigarette advertising bans, England’s landmark 2007 smoking ban outlawed smoking in all enclosed workplaces, pubs, restaurants, and public transport, swiftly reducing hospital admissions caused by passive secondhand smoke. In 2016, Parliament enforced standardised plain tobacco packaging covered in graphic health warnings alongside banning smoking in cars carrying children, backed later by proposed smoke-free generation laws raising the legal age annually. Therefore, government intervention drastically cut smoking rates and prevented hundreds of thousands of cancers from ever starting.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, major progress also came from twenty-first-century diagnostic technology solving lung cancer’s silent early growth. Because spongy inner lung tissue contains few pain receptors and early wheezing mimics a harmless smoker’s cough, most patients visited GPs only after coughing blood at late Stage 3 or 4, while flat X-rays hid small nodules behind ribs and hearts. Modern NHS centres transformed diagnosis using high-resolution rotating CT scans, PET-CT scans with radioactive glucose highlighting tumour spread, and flexible bronchoscopy cameras taking biopsies under local anaesthetic. Consequently, high-tech scans enabled doctors to spot and stage millimetre-wide tumours far earlier.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, precision surgery and targeted genetic oncology improved survival and recovery for diagnosed patients. Thoracic surgeons replaced traumatic rib-spreading operations with keyhole lung lobectomies, cutting hospital stays to days, while robotic CyberKnife radiotherapy tracked patients’ breathing to destroy inoperable tumours cleanly without harming healthy lung tissue. After the 2003 Human Genome Project, pathologists sequenced biopsy DNA for mutations like EGFR or ALK to prescribe targeted oral genetic tablets and immunotherapy drips without the harsh side effects of blunt chemotherapy. As a result, modern clinical treatments gave diagnosed sufferers far better quality and length of life.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, although CT, PET-CT, keyhole surgery, CyberKnife, and genetic oncology markedly improved hospital care, government anti-smoking action remains the decisive reason for progress in combating lung cancer because preventing tumours through tobacco regulation saves vastly more lives than treating advanced disease.</p>
       </div>
         </div>

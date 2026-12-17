@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1d4ed8; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1d4ed8; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1d4ed8; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -42,7 +65,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 4: The Escalation and Ending of the Conflict in Vietnam, 1968–75
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
         <span class="spec-pill">Key Topic 4: The Escalation and Ending of the Conflict in Vietnam, 1968–75 (1968–1975)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 4.1 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -178,25 +201,25 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1966–1969</div></td>
           <td style="width: 34%; font-weight: 700;">Why did college deferments in the Selective Service draft spark protests?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Selective Service drafted over two million men from 1964 to 1973 → wealthy white students escaped via college deferments</li><li>Led by Students for a Democratic Society, campuses held teach-ins, Washington marches, and public draft card burnings outside federal courthouses</li><li>Refusing to fight an unpopular jungle war → more than 30,000 draft-age men crossed into Canada and Sweden to escape conscription</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Selective Service drafted over two million men from <strong>1964</strong> to <strong>1973</strong> → wealthy white students escaped via college deferments</li><li>Led by Students for a Democratic Society, campuses held teach-ins, Washington marches, and public draft card burnings outside federal courthouses</li><li>Refusing to fight an unpopular jungle war → more than <strong>30,000</strong> draft-age men crossed into Canada and Sweden to escape conscription</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">November 1969</div></td>
           <td style="width: 34%; font-weight: 700;">How did Seymour Hersh’s 1969 My Lai revelations damage war support?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Charlie Company under Lieutenant Calley murdered over 500 unarmed civilians at My Lai in March 1968</li><li>Army concealed the atrocity until veteran Ron Ridenhour and journalist Seymour Hersh exposed it in 1969</li><li>Colour massacre photos shattered moral claims while Calley&#39;s lone conviction and house arrest polarised Americans</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Charlie Company under Lieutenant Calley murdered over 500 unarmed civilians at My Lai in <strong>March 1968</strong></li><li>Army concealed the atrocity until veteran Ron Ridenhour and journalist Seymour Hersh exposed it in <strong>1969</strong></li><li>Colour massacre photos shattered moral claims while Calley&#39;s lone conviction and house arrest polarised Americans</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">4 May 1970</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the May 1970 Kent State shootings shut down 400 US campuses?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Nixon&#39;s 30 April 1970 announcement of invading neutral Cambodia ignited furious protests across US campuses</li><li>Ohio National Guardsmen fired sixty-seven rounds at Kent State on 4 May → killed four students</li><li>Outrage at unarmed students shot dead on campus → shut down over four hundred colleges nationwide</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Nixon&#39;s <strong>30 April 1970</strong> announcement of invading neutral Cambodia ignited furious protests across US campuses</li><li>Ohio National Guardsmen fired sixty-seven rounds at Kent State on 4 May → killed four students</li><li>Outrage at unarmed students shot dead on campus → shut down over four hundred colleges nationwide</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">June 1971</div></td>
           <td style="width: 34%; font-weight: 700;">What did Daniel Ellsberg’s 1971 Pentagon Papers leak prove to voters?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Analyst Daniel Ellsberg leaked the 7,000-page classified Pentagon Papers to The New York Times in 1971</li><li>Documents proved Truman, Eisenhower, Kennedy, and Johnson secretly planned escalation while promising voters restraint</li><li>Supreme Court rejected Nixon&#39;s prior-restraint ban → upheld press freedom and confirmed systematic White House lies</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Analyst Daniel Ellsberg leaked the <strong>7,000</strong>-page classified Pentagon Papers to The New York Times in <strong>1971</strong></li><li>Documents proved Truman, Eisenhower, Kennedy, and Johnson secretly planned escalation while promising voters restraint</li><li>Supreme Court rejected Nixon&#39;s prior-restraint ban → upheld press freedom and confirmed systematic White House lies</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -219,7 +242,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason public opposition intensified between 1968 and 1971 was <strong>moral shock over the November 1969 exposure of the My Lai Massacre</strong>. On 16 March 1968, Lieutenant William Calley's Charlie Company killed between 347 and 504 unarmed women, children, and elderly villagers at My Lai despite facing zero enemy fire. After army commanders hushed it up for twenty months, soldier Ron Ridenhour alerted Congress and reporter Seymour Hersh broke the story in November 1969, accompanied by graphic <em>Life</em> photographs. Therefore, revealing the My Lai Massacre destroyed America's moral justification and sharply intensified public opposition to the war.</p><p>A second major driver was <strong>Nixon's Cambodian invasion and the May 1970 Kent State University shootings</strong>. Furious at Nixon's 30 April 1970 broadcast expanding fighting into Cambodia, students protested across America and burned Kent State's ROTC building. On 4 May 1970, Ohio National Guardsmen fired sixty-seven live rounds into an unarmed crowd, killing four students—two merely walking to class—and wounding nine, triggering strikes by over two million students across four hundred campuses. Consequently, the Kent State killings widened outrage and intensified domestic opposition across universities.</p><p>Finally, opposition grew because of <strong>Living Room War television, unequal draft rules, and the 1971 Pentagon Papers</strong>. Nightly colour broadcasts reaching ninety percent of homes widened the credibility gap, while college deferments shifted combat deaths onto working-class and Black youths, prompting SDS draft-card burnings and thirty thousand men fleeing to Canada or Sweden. When Daniel Ellsberg leaked the 7,000-page Pentagon Papers in June 1971 proving four presidents misled Congress, public trust collapsed. As a result, media exposure, draft resentment, and proven deception intensified anti-war opposition between 1968 and 1971.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason public opposition intensified between 1968 and 1971 was <strong>moral shock over the November 1969 exposure of the My Lai Massacre</strong>. On 16 March 1968, Lieutenant William Calley&#39;s Charlie Company killed between 347 and 504 unarmed women, children, and elderly villagers at My Lai despite facing zero enemy fire. After army commanders hushed it up for twenty months, soldier Ron Ridenhour alerted Congress and reporter Seymour Hersh broke the story in November 1969, accompanied by graphic <em>Life</em> photographs. Therefore, revealing the My Lai Massacre destroyed America&#39;s moral justification and sharply intensified public opposition to the war.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second major driver was <strong>Nixon&#39;s Cambodian invasion and the May 1970 Kent State University shootings</strong>. Furious at Nixon&#39;s 30 April 1970 broadcast expanding fighting into Cambodia, students protested across America and burned Kent State&#39;s ROTC building. On 4 May 1970, Ohio National Guardsmen fired sixty-seven live rounds into an unarmed crowd, killing four students—two merely walking to class—and wounding nine, triggering strikes by over two million students across four hundred campuses. Consequently, the Kent State killings widened outrage and intensified domestic opposition across universities.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, opposition grew because of <strong>Living Room War television, unequal draft rules, and the 1971 Pentagon Papers</strong>. Nightly colour broadcasts reaching ninety percent of homes widened the credibility gap, while college deferments shifted combat deaths onto working-class and Black youths, prompting SDS draft-card burnings and thirty thousand men fleeing to Canada or Sweden. When Daniel Ellsberg leaked the 7,000-page Pentagon Papers in June 1971 proving four presidents misled Congress, public trust collapsed. As a result, media exposure, draft resentment, and proven deception intensified anti-war opposition between 1968 and 1971.</p>
+      </div>
         </div>
       </div>
 
@@ -238,11 +275,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Nixon introduced the lottery to stop wealthy college students avoiding the draft unfairly.<br><strong>Details in the source that tell me this:</strong> "allowing wealthy white undergraduates to shelter behind college deferments while disproportionately conscripting working-class and Black youths."</p><p><strong>(ii) What I can infer:</strong> Rather than calming opposition, the lottery provoked fresh defiance and draft dodging.<br><strong>Details in the source that tell me this:</strong> "announced fresh draft-card burnings and vowed that thousands would flee to Canada".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Nixon introduced the lottery to stop wealthy college students avoiding the draft unfairly.<br><strong>Details in the source that tell me this:</strong> &quot;allowing wealthy white undergraduates to shelter behind college deferments while disproportionately conscripting working-class and Black youths.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Rather than calming opposition, the lottery provoked fresh defiance and draft dodging.<br><strong>Details in the source that tell me this:</strong> &quot;announced fresh draft-card burnings and vowed that thousands would flee to Canada&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 4.2 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -270,19 +316,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1965–1969</div></td>
           <td style="width: 34%; font-weight: 700;">Why did patriotic &quot;Middle America&quot; back anti-communist containment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Before 1968, opinion polls showed broad backing for containment → older voters remembered Munich appeasement, Pearl Harbor, and Korea</li><li>Veterans in the American Legion and conservative students in Young Americans for Freedom held flag rallies supporting US troops overseas</li><li>Drawing on patriotic anti-communist values → President Nixon appealed to moderate Americans to back Vietnamisation against noisy campus protesters</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Before <strong>1968</strong>, opinion polls showed broad backing for containment → older voters remembered Munich appeasement, Pearl Harbor, and Korea</li><li>Veterans in the American Legion and conservative students in Young Americans for Freedom held flag rallies supporting US troops overseas</li><li>Drawing on patriotic anti-communist values → President Nixon appealed to moderate Americans to back Vietnamisation against noisy campus protesters</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">3 November 1969</div></td>
           <td style="width: 34%; font-weight: 700;">How did Nixon’s 1969 &quot;Silent Majority&quot; address rally suburban voters?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 3 November 1969 Nixon appealed directly on television to law-abiding, tax-paying non-protesters</li><li>Warned hasty pullout risked a bloodbath → rallied voters behind &#39;peace with honour&#39; and Vietnamisation</li><li>Tens of thousands of supportive telegrams poured into Washington → solidified Nixon&#39;s suburban coalition</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On <strong>3 November 1969</strong> Nixon appealed directly on television to law-abiding, tax-paying non-protesters</li><li>Warned hasty pullout risked a bloodbath → rallied voters behind &#39;peace with honour&#39; and Vietnamisation</li><li>Tens of thousands of supportive telegrams poured into Washington → solidified Nixon&#39;s suburban coalition</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">8 May 1970</div></td>
           <td style="width: 34%; font-weight: 700;">What did the May 1970 Manhattan Hard Hat Riots show about class divides?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 8 May 1970 construction workers attacked Wall Street students protesting Kent State and Cambodia</li><li>Hundreds of flag-waving &#39;hard hats&#39; beat anti-war marchers with pipes while police largely stood aside</li><li>Exposed bitter class and generational resentment between blue-collar workers and privileged college activists</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On <strong>8 May 1970</strong> construction workers attacked Wall Street students protesting Kent State and Cambodia</li><li>Hundreds of flag-waving &#39;hard hats&#39; beat anti-war marchers with pipes while police largely stood aside</li><li>Exposed bitter class and generational resentment between blue-collar workers and privileged college activists</li></ul></td>
         </tr>
 
         <tr>
@@ -317,7 +363,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason Nixon introduced 'Vietnamisation' in 1969 was <strong>to ease domestic anti-war pressure while rallying the 'Silent Majority'</strong>. Following giant October 1969 Moratorium protests, keeping 543,000 US troops in Vietnam threatened political crisis, especially as blue-collar families resented draft burdens and troop morale unravelled. By announcing phased withdrawals alongside his 3 November 1969 'Silent Majority' speech—winning 77 percent poll approval and tens of thousands of supportive telegrams—Nixon lowered US casualties and isolated radical critics. Therefore, domestic anti-war protests and appeals to the 'Silent Majority' compelled Nixon to introduce Vietnamisation in 1969.</p><p>A second crucial reason was <strong>Nixon's determination to achieve 'peace with honour' through the July 1969 Nixon Doctrine</strong>. Determined not to trigger a communist bloodbath or humiliate America abroad, Nixon declared on Guam that Asian allies must provide their own ground soldiers backed by US weapons and airpower. Expanding South Vietnam's ARVN past one million men let Washington cut US troops below 156,000 by late 1971 without abandoning Saigon outright. Consequently, the goal of 'peace with honour' shaped Vietnamisation as a controlled handover rather than immediate retreat.</p><p>Finally, Vietnamisation aimed to <strong>strengthen Washington's hand in secret Paris peace negotiations</strong>. Opening secret talks with Hanoi in August 1969 while ordering covert bombing of Cambodian sanctuaries from March 1969, Nixon and Henry Kissinger hoped steady troop cuts at home combined with US airpower abroad would convince North Vietnam to negotiate seriously. As a result, preserving diplomatic leverage without suffering high US casualties led Nixon to introduce Vietnamisation in 1969.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason Nixon introduced &#39;Vietnamisation&#39; in 1969 was <strong>to ease domestic anti-war pressure while rallying the &#39;Silent Majority&#39;</strong>. Following giant October 1969 Moratorium protests, keeping 543,000 US troops in Vietnam threatened political crisis, especially as blue-collar families resented draft burdens and troop morale unravelled. By announcing phased withdrawals alongside his 3 November 1969 &#39;Silent Majority&#39; speech—winning 77 percent poll approval and tens of thousands of supportive telegrams—Nixon lowered US casualties and isolated radical critics. Therefore, domestic anti-war protests and appeals to the &#39;Silent Majority&#39; compelled Nixon to introduce Vietnamisation in 1969.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second crucial reason was <strong>Nixon&#39;s determination to achieve &#39;peace with honour&#39; through the July 1969 Nixon Doctrine</strong>. Determined not to trigger a communist bloodbath or humiliate America abroad, Nixon declared on Guam that Asian allies must provide their own ground soldiers backed by US weapons and airpower. Expanding South Vietnam&#39;s ARVN past one million men let Washington cut US troops below 156,000 by late 1971 without abandoning Saigon outright. Consequently, the goal of &#39;peace with honour&#39; shaped Vietnamisation as a controlled handover rather than immediate retreat.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Vietnamisation aimed to <strong>strengthen Washington&#39;s hand in secret Paris peace negotiations</strong>. Opening secret talks with Hanoi in August 1969 while ordering covert bombing of Cambodian sanctuaries from March 1969, Nixon and Henry Kissinger hoped steady troop cuts at home combined with US airpower abroad would convince North Vietnam to negotiate seriously. As a result, preserving diplomatic leverage without suffering high US casualties led Nixon to introduce Vietnamisation in 1969.</p>
+      </div>
         </div>
       </div>
 
@@ -336,11 +396,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Nixon sought to discredit street protesters as undemocratic while rallying quieter voters behind his policy.<br><strong>Details in the source that tell me this:</strong> "If a vocal minority... prevails over reason and the will of the majority, this nation has no future".</p><p><strong>(ii) What I can infer:</strong> Nixon blamed domestic critics rather than battlefield failure for any risk of American defeat.<br><strong>Details in the source that tell me this:</strong> "North Vietnam cannot defeat or humiliate the United States. Only Americans can do that."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Nixon sought to discredit street protesters as undemocratic while rallying quieter voters behind his policy.<br><strong>Details in the source that tell me this:</strong> &quot;If a vocal minority... prevails over reason and the will of the majority, this nation has no future&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Nixon blamed domestic critics rather than battlefield failure for any risk of American defeat.<br><strong>Details in the source that tell me this:</strong> &quot;North Vietnam cannot defeat or humiliate the United States. Only Americans can do that.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 4.3 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -368,31 +437,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1969–1972</div></td>
           <td style="width: 34%; font-weight: 700;">Why was Kissinger’s October 1972 NVA troop concession fatal for Saigon?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>With public talks deadlocked over table shapes, Kissinger met Le Duc Tho secretly outside Paris → cut Saigon out</li><li>Hanoi dropped demands to oust Thieu while Kissinger let 150,000 NVA troops stay in South Vietnam → doomed Saigon</li><li>Leaving Northern regiments inside Southern territory after US departure → gave Hanoi ready-made staging bases for the 1975 Fall of Saigon</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>With public talks deadlocked over table shapes, Kissinger met Le Duc Tho secretly outside Paris → cut Saigon out</li><li>Hanoi dropped demands to oust Thieu while Kissinger let <strong>150,000</strong> NVA troops stay in South Vietnam → doomed Saigon</li><li>Leaving Northern regiments inside Southern territory after US departure → gave Hanoi ready-made staging bases for the <strong>1975</strong> Fall of Saigon</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">18–29 December 1972</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Nixon unleash the December 1972 Linebacker II bombings?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>President Thieu rejected the October 1972 draft treaty → outraged Northern troops stayed south</li><li>Hanoi suspended talks over US modification demands → Nixon used overwhelming bombing to force compliance</li><li>Operation Linebacker II B-52s dropped 20,000 tons on Hanoi and Haiphong → restarted talks and reassured Thieu</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>President Thieu rejected the <strong>October 1972</strong> draft treaty → outraged Northern troops stayed south</li><li>Hanoi suspended talks over US modification demands → Nixon used overwhelming bombing to force compliance</li><li>Operation Linebacker II B-52s dropped <strong>20,000</strong> tons on Hanoi and Haiphong → restarted talks and reassured Thieu</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">27 January 1973</div></td>
           <td style="width: 34%; font-weight: 700;">What did the January 1973 Paris Peace Accords require from both sides?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Paris Peace Accords signed on 27 January 1973 → enacted an immediate ceasefire in place</li><li>Mandated total withdrawal of all remaining US combat troops and military advisers within sixty days</li><li>Hanoi released 591 American prisoners of war while communist troops remained embedded across South Vietnam</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Paris Peace Accords signed on <strong>27 January 1973</strong> → enacted an immediate ceasefire in place</li><li>Mandated total withdrawal of all remaining US combat troops and military advisers within sixty days</li><li>Hanoi released 591 American prisoners of war while communist troops remained embedded across South Vietnam</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">29 March 1973</div></td>
           <td style="width: 34%; font-weight: 700;">How did the March 1973 US troop pullout leave South Vietnam isolated?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>General Weyand folded the command colours on 29 March 1973 → ended combat service by over 2.7 million Americans</li><li>The war cost 58,220 US dead, 300,000 wounded, and 168 billion dollars → fuelled stubborn 1970s inflation across the American economy</li><li>With Northern troops still in the South, Nixon hoped for a &#39;decent interval&#39; → left Saigon isolated</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>General Weyand folded the command colours on <strong>29 March 1973</strong> → ended combat service by over 2.<strong>7 million</strong> Americans</li><li>The war cost <strong>58,220</strong> US dead, <strong>300,000</strong> wounded, and 168 billion dollars → fuelled stubborn 1970s inflation across the American economy</li><li>With Northern troops still in the South, Nixon hoped for a &#39;decent interval&#39; → left Saigon isolated</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">7 November 1973</div></td>
           <td style="width: 34%; font-weight: 700;">How did the November 1973 War Powers Act curb presidential war powers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Watergate and secret Cambodia bombings spurred Congress to pass the November 1973 War Powers Act → required 48-hour notice</li><li>Without formal congressional approval, all US combat troops had to withdraw within sixty days → ended open-ended undeclared presidential wars</li><li>Nixon vetoed the Act, yet lawmakers passed a veto override → locked the legal door against re-entering Vietnam</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Watergate and secret Cambodia bombings spurred Congress to pass the <strong>November 1973</strong> War Powers Act → required 48-hour notice</li><li>Without formal congressional approval, all US combat troops had to withdraw within sixty days → ended open-ended undeclared presidential wars</li><li>Nixon vetoed the Act, yet lawmakers passed a veto override → locked the legal door against re-entering Vietnam</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -415,7 +484,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One crucial reason the Paris Peace Accords were signed in January 1973 was <strong>Nixon's 1972 diplomatic rapprochement with China and the Soviet Union alongside secret Paris talks</strong>. By holding landmark summits in Beijing and Moscow in 1972, Nixon encouraged both communist powers to urge North Vietnam toward compromise. Meanwhile, Henry Kissinger and Le Duc Tho broke years of deadlock in secret villa talks during October 1972 when Hanoi stopped demanding President Nguyen Van Thieu's removal and Kissinger allowed 150,000 North Vietnamese troops to remain in the South. Therefore, great-power diplomacy and secret concessions helped ensure the Paris Peace Accords were signed in January 1973.</p><p>A second decisive factor was <strong>the heavy military pressure of the December 1972 'Christmas Bombings' (Operation Linebacker II)</strong>. When President Thieu furiously rejected the October draft and Le Duc Tho suspended talks over sixty-nine US changes in December 1972, Nixon ordered eleven days of B-52 raids from 18 to 29 December, dropping 20,000 tons of bombs on Hanoi and Haiphong rail hubs and missile sites. Despite losing fifteen B-52s, intense destruction convinced Hanoi to resume talks. Consequently, Operation Linebacker II broke the stalemate so the Paris Peace Accords could be signed in January 1973.</p><p>Finally, agreement was accelerated by <strong>war-weariness in Washington and Nixon's willingness to accept a 'decent interval'</strong>. With 58,220 US dead, $168 billion spent, and Congress preparing to curb war powers amid Watergate, Nixon urgently needed to bring home 591 prisoners of war and pull out remaining combat troops within sixty days. As a result, domestic pressure for a face-saving exit ensured the Paris Peace Accords were signed in January 1973.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One crucial reason the Paris Peace Accords were signed in January 1973 was <strong>Nixon&#39;s 1972 diplomatic rapprochement with China and the Soviet Union alongside secret Paris talks</strong>. By holding landmark summits in Beijing and Moscow in 1972, Nixon encouraged both communist powers to urge North Vietnam toward compromise. Meanwhile, Henry Kissinger and Le Duc Tho broke years of deadlock in secret villa talks during October 1972 when Hanoi stopped demanding President Nguyen Van Thieu&#39;s removal and Kissinger allowed 150,000 North Vietnamese troops to remain in the South. Therefore, great-power diplomacy and secret concessions helped ensure the Paris Peace Accords were signed in January 1973.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second decisive factor was <strong>the heavy military pressure of the December 1972 &#39;Christmas Bombings&#39; (Operation Linebacker II)</strong>. When President Thieu furiously rejected the October draft and Le Duc Tho suspended talks over sixty-nine US changes in December 1972, Nixon ordered eleven days of B-52 raids from 18 to 29 December, dropping 20,000 tons of bombs on Hanoi and Haiphong rail hubs and missile sites. Despite losing fifteen B-52s, intense destruction convinced Hanoi to resume talks. Consequently, Operation Linebacker II broke the stalemate so the Paris Peace Accords could be signed in January 1973.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, agreement was accelerated by <strong>war-weariness in Washington and Nixon&#39;s willingness to accept a &#39;decent interval&#39;</strong>. With 58,220 US dead, $168 billion spent, and Congress preparing to curb war powers amid Watergate, Nixon urgently needed to bring home 591 prisoners of war and pull out remaining combat troops within sixty days. As a result, domestic pressure for a face-saving exit ensured the Paris Peace Accords were signed in January 1973.</p>
+      </div>
         </div>
       </div>
 
@@ -434,11 +517,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Washington's main priority was pulling out US troops and recovering captured servicemen.<br><strong>Details in the source that tell me this:</strong> "combat troops will withdraw... within sixty days in exchange for the release of 591 American prisoners".</p><p><strong>(ii) What I can infer:</strong> The treaty threatened Saigon's security and had to be forced onto an unwilling South Vietnamese president.<br><strong>Details in the source that tell me this:</strong> "Thieu only signed after intense private threats... accord permitted over 145,000 North Vietnamese".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Washington&#39;s main priority was pulling out US troops and recovering captured servicemen.<br><strong>Details in the source that tell me this:</strong> &quot;combat troops will withdraw... within sixty days in exchange for the release of 591 American prisoners&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> The treaty threatened Saigon&#39;s security and had to be forced onto an unwilling South Vietnamese president.<br><strong>Details in the source that tell me this:</strong> &quot;Thieu only signed after intense private threats... accord permitted over 145,000 North Vietnamese&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 4.4 &bull; Paper 3 (1HI0/33) Enquiry</span>
@@ -466,13 +558,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1975 Spring Offensive</div></td>
           <td style="width: 34%; font-weight: 700;">Why did ARVN forces collapse so fast during the 1975 Spring Offensive?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Oil shocks, soaring inflation, and congressional aid cuts starved ARVN forces of fuel and ammunition</li><li>General Van Tien Dung&#39;s 1975 Spring Offensive captured Ban Me Thuot → shattered highland defences</li><li>Thieu&#39;s panicked retreat turned into Highway 7&#39;s &#39;Convoy of Tears&#39; → slaughtered 100,000 soldiers and civilians</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Oil shocks, soaring inflation, and congressional aid cuts starved ARVN forces of fuel and ammunition</li><li>General Van Tien Dung&#39;s <strong>1975</strong> Spring Offensive captured Ban Me Thuot → shattered highland defences</li><li>Thieu&#39;s panicked retreat turned into Highway 7&#39;s &#39;Convoy of Tears&#39; → slaughtered <strong>100,000</strong> soldiers and civilians</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Fall of Saigon</div></td>
           <td style="width: 34%; font-weight: 700;">How did Operation Frequent Wind and Saigon’s fall end the war in 1975?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>With 18 Northern divisions shelling Saigon in April 1975, US Marine helicopters flew 19 hours → lifted over 7,000 offshore</li><li>Before noon on 30 April 1975, North Vietnamese Tank 390 smashed the Presidential Palace gates → forced Saigon&#39;s surrender</li><li>Vietnam united as the Socialist Republic of Vietnam → ended two decades of US intervention in defeat and lasting Vietnam Syndrome</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>With 18 Northern divisions shelling Saigon in <strong>April 1975</strong>, US Marine helicopters flew 19 hours → lifted over <strong>7,000</strong> offshore</li><li>Before noon on <strong>30 April 1975</strong>, North Vietnamese Tank 390 smashed the Presidential Palace gates → forced Saigon&#39;s surrender</li><li>Vietnam united as the Socialist Republic of Vietnam → ended two decades of US intervention in defeat and lasting Vietnam Syndrome</li></ul></td>
         </tr>
 
         <tr>
@@ -490,7 +582,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">US Home Front Collapse</div></td>
           <td style="width: 34%; font-weight: 700;">How did 58,220 US deaths break domestic consensus and create &quot;Vietnam Syndrome&quot;?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Living-room television, high inflation, deficits, and disgust over My Lai and Kent State → turned ordinary Americans decisively against the war</li><li>Mounting losses of 58,220 American dead and over 300,000 wounded → destroyed political willingness in Washington to keep fighting</li><li>Congress cut Saigon’s funds and barred US troops after 1973 → left Americans wary of promises and foreign wars</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Living-room television, high inflation, deficits, and disgust over My Lai and Kent State → turned ordinary Americans decisively against the war</li><li>Mounting losses of <strong>58,220</strong> American dead and over <strong>300,000</strong> wounded → destroyed political willingness in Washington to keep fighting</li><li>Congress cut Saigon’s funds and barred US troops after <strong>1973</strong> → left Americans wary of promises and foreign wars</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -513,7 +605,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason South Vietnam collapsed so rapidly in 1975 was <strong>US congressional funding cuts and legal bans on renewed intervention</strong>. Following Watergate and the November 1973 War Powers Act, which barred presidents from committing troops without congressional approval, Congress slashed military funding to Saigon just as late-1974 global oil price shocks hit South Vietnam's economy. Starved of fuel, spare parts, and artillery shells—and deprived of American B-52 air support—ARVN forces could no longer fight an industrial war. Therefore, US aid cuts and congressional restrictions directly caused South Vietnam to collapse rapidly in 1975.</p><p>A second major cause was <strong>deep-rooted ARVN corruption and panicked command decisions</strong>. For years, Saigon's military legitimacy had been hollowed out by generals stealing American aid and selling fuel on the black market. When communist forces struck the Central Highlands in March 1975, President Nguyen Van Thieu ordered a hasty northern withdrawal that disintegrated into the chaotic 'Convoy of Tears', as fleeing soldiers and terrified civilians clogged shelled highways. Consequently, ARVN corruption and leadership panic shattered defensive cohesion and caused South Vietnam to collapse rapidly.</p><p>Finally, collapse was sealed by <strong>the overwhelming strength of North Vietnam's 1975 Spring Offensive</strong>. Confident post-Watergate Washington would stay out—and aided by 150,000 NVA soldiers left inside South Vietnam by the 1973 Accords—General Van Tien Dung launched tank and heavy artillery divisions against Ban Me Thuot before eighteen divisions encircled Saigon. On 30 April 1975, North Vietnamese Tank 390 smashed into the Presidential Palace as over seven thousand fled in Operation Frequent Wind. As a result, coordinated communist firepower rapidly overwhelmed an isolated Saigon in 1975.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason South Vietnam collapsed so rapidly in 1975 was <strong>US congressional funding cuts and legal bans on renewed intervention</strong>. Following Watergate and the November 1973 War Powers Act, which barred presidents from committing troops without congressional approval, Congress slashed military funding to Saigon just as late-1974 global oil price shocks hit South Vietnam&#39;s economy. Starved of fuel, spare parts, and artillery shells—and deprived of American B-52 air support—ARVN forces could no longer fight an industrial war. Therefore, US aid cuts and congressional restrictions directly caused South Vietnam to collapse rapidly in 1975.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Reason 2</div>
+        <p>A second major cause was <strong>deep-rooted ARVN corruption and panicked command decisions</strong>. For years, Saigon&#39;s military legitimacy had been hollowed out by generals stealing American aid and selling fuel on the black market. When communist forces struck the Central Highlands in March 1975, President Nguyen Van Thieu ordered a hasty northern withdrawal that disintegrated into the chaotic &#39;Convoy of Tears&#39;, as fleeing soldiers and terrified civilians clogged shelled highways. Consequently, ARVN corruption and leadership panic shattered defensive cohesion and caused South Vietnam to collapse rapidly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, collapse was sealed by <strong>the overwhelming strength of North Vietnam&#39;s 1975 Spring Offensive</strong>. Confident post-Watergate Washington would stay out—and aided by 150,000 NVA soldiers left inside South Vietnam by the 1973 Accords—General Van Tien Dung launched tank and heavy artillery divisions against Ban Me Thuot before eighteen divisions encircled Saigon. On 30 April 1975, North Vietnamese Tank 390 smashed into the Presidential Palace as over seven thousand fled in Operation Frequent Wind. As a result, coordinated communist firepower rapidly overwhelmed an isolated Saigon in 1975.</p>
+      </div>
         </div>
       </div>
 
@@ -532,11 +638,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong> Deep swamps and tropical heat inflicted severe exhaustion and painful medical injuries on US infantrymen.<br><strong>Details in the source that tell me this:</strong> "waded chest-deep... through leech-infested Mekong swamps... boots rotting off our blistered feet".</p><p><strong>(ii) What I can infer:</strong> Constant fear of hidden mines and doubt over the war's purpose broke soldiers' morale and discipline.<br><strong>Details in the source that tell me this:</strong> "unrelenting mental dread... disillusionment, heroin use, and refusal to risk lives on pointless patrols".</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong> Deep swamps and tropical heat inflicted severe exhaustion and painful medical injuries on US infantrymen.<br><strong>Details in the source that tell me this:</strong> &quot;waded chest-deep... through leech-infested Mekong swamps... boots rotting off our blistered feet&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong> Constant fear of hidden mines and doubt over the war&#39;s purpose broke soldiers&#39; morale and discipline.<br><strong>Details in the source that tell me this:</strong> &quot;unrelenting mental dread... disillusionment, heroin use, and refusal to risk lives on pointless patrols&quot;.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 4 Assessment &bull; Linked Digital Capstone: lesson_4_4</span>
@@ -563,7 +678,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Source B is highly useful for an enquiry into why the United States failed to win the Vietnam War because it captures the low-tech logistical determination that defeated US airpower. The photograph shows Vietnamese porters in pith helmets and sandals using wooden pole extensions to steer reinforced bicycles piled with heavy crates and sacks along the Ho Chi Minh Trail. From my own knowledge, even though Washington spent $168 billion and dropped 7.5 million tons of bombs, steady Russian and Chinese missiles, artillery, and supplies rolled south through Laos and Cambodia while US Search and Destroy raids alienated peasants. Preserved in Hanoi's Museum of the Vietnamese Revolution to honour patriotic struggle, the photo naturally celebrates northern endurance, yet offers authentic visual proof of why bombing never broke communist supply lines.</p><p>Source C adds vital political evidence by showing how collapsing domestic support tied Washington's hands. Passed over Nixon's veto on 7 November 1973, the War Powers Resolution restricts presidential action to war declarations, specific laws, or direct attacks, requiring withdrawal 'Within sixty calendar days' without congressional approval. Context confirms that after 58,220 US deaths, My Lai, and Kent State shattered domestic consensus, Congress cut Saigon's aid and barred renewed combat—leaving South Vietnam's corrupt ARVN helpless during Hanoi's 1975 Spring Offensive. As binding federal law, Source C proves how home-front exhaustion sealed America's defeat.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for an enquiry into why the United States failed to win the Vietnam War because it captures the low-tech logistical determination that defeated US airpower. The photograph shows Vietnamese porters in pith helmets and sandals using wooden pole extensions to steer reinforced bicycles piled with heavy crates and sacks along the Ho Chi Minh Trail. From my own knowledge, even though Washington spent $168 billion and dropped 7.5 million tons of bombs, steady Russian and Chinese missiles, artillery, and supplies rolled south through Laos and Cambodia while US Search and Destroy raids alienated peasants. Preserved in Hanoi&#39;s Museum of the Vietnamese Revolution to honour patriotic struggle, the photo naturally celebrates northern endurance, yet offers authentic visual proof of why bombing never broke communist supply lines.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C adds vital political evidence by showing how collapsing domestic support tied Washington&#39;s hands. Passed over Nixon&#39;s veto on 7 November 1973, the War Powers Resolution restricts presidential action to war declarations, specific laws, or direct attacks, requiring withdrawal &#39;Within sixty calendar days&#39; without congressional approval. Context confirms that after 58,220 US deaths, My Lai, and Kent State shattered domestic consensus, Congress cut Saigon&#39;s aid and barred renewed combat—leaving South Vietnam&#39;s corrupt ARVN helpless during Hanoi&#39;s 1975 Spring Offensive. As binding federal law, Source C proves how home-front exhaustion sealed America&#39;s defeat.</p>
+      </div>
         </div>
       </div>
 
@@ -580,7 +704,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The main difference is that Interpretation 1 argues the USA failed primarily on the battlefield in Vietnam due to communist nationalist resilience, guerrilla tactics, and the Ho Chi Minh Trail, whereas Interpretation 2 blames collapsing domestic political will and congressional cuts in Washington alongside Saigon's weakness. Interpretation 1 insists "conventional industrial firepower could not break the nationalist determination" and highlights "relentless low-tech transport along the Ho Chi Minh Trail". Conversely, Interpretation 2 argues defeat "lay not in the jungles", citing "58,220 American deaths", "the 1973 War Powers Resolution", and the "corrupt and unpopular Saigon regime".</p></p>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues the USA failed primarily on the battlefield in Vietnam due to communist nationalist resilience, guerrilla tactics, and the Ho Chi Minh Trail, whereas Interpretation 2 blames collapsing domestic political will and congressional cuts in Washington alongside Saigon&#39;s weakness. Interpretation 1 insists &quot;conventional industrial firepower could not break the nationalist determination&quot; and highlights &quot;relentless low-tech transport along the Ho Chi Minh Trail&quot;. Conversely, Interpretation 2 argues defeat &quot;lay not in the jungles&quot;, citing &quot;58,220 American deaths&quot;, &quot;the 1973 War Powers Resolution&quot;, and the &quot;corrupt and unpopular Saigon regime&quot;.</p>
         </div>
       </div>
 
@@ -596,7 +720,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Interpretations 1 and 2 give different views because the historians gave weight to different primary sources from opposite sides of the conflict. Interpretation 1 focused on Vietnamese logistics evidence like Source B, the photograph of porters pushing heavily laden bicycles along the Ho Chi Minh Trail, supporting its argument about "relentless low-tech transport along the Ho Chi Minh Trail". Conversely, Interpretation 2 focused on American congressional records like Source C, the November 1973 War Powers Resolution forcing presidents to "terminate any use of United States Armed Forces" within sixty days without approval, backing its focus on collapsing political backing in Washington.</p></p>
+          <p class="wagoll-single-p">Interpretations 1 and 2 give different views because the historians gave weight to different primary sources from opposite sides of the conflict. Interpretation 1 focused on Vietnamese logistics evidence like Source B, the photograph of porters pushing heavily laden bicycles along the Ho Chi Minh Trail, supporting its argument about &quot;relentless low-tech transport along the Ho Chi Minh Trail&quot;. Conversely, Interpretation 2 focused on American congressional records like Source C, the November 1973 War Powers Resolution forcing presidents to &quot;terminate any use of United States Armed Forces&quot; within sixty days without approval, backing its focus on collapsing political backing in Washington.</p>
         </div>
       </div>
 
@@ -616,12 +740,31 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;"><p>I agree with Interpretation 2 to a moderate extent because, while congressional restrictions and Saigon's corruption sealed South Vietnam's rapid collapse in 1975, domestic support in Washington only broke down because communist guerrilla endurance made battlefield victory impossible.</p><p>Interpretation 2 presents a strong political explanation that US defeat "lay not in the jungles of Southeast Asia, but in the collapse of domestic political will and congressional backing in Washington". The historian conveys this view through a sharp geographical contrast—dismissing "the jungles" upfront and pairing stark human and financial statistics ("$168 billion war bill", "58,220 American deaths") with Washington's loss of consensus. From my own knowledge, Living Room War television coverage of Tet (1968), My Lai (1969), and Kent State (1970) fuelled mass anti-war protests, while $168 billion in war spending fuelled 1970s inflation and diverted billions from Lyndon Johnson's Great Society programmes. Once Congress overrode Nixon's veto to pass "the 1973 War Powers Resolution" and cut funding amid late-1974 oil price shocks, Saigon's corrupt ARVN—riddled with officers selling military fuel on the black market—disintegrated into the 'Convoy of Tears' during General Van Tien Dung's 1975 Spring Offensive.</p><p>However, Interpretation 1 exposes a major gap in Interpretation 2 by showing why Washington lost home-front backing in the first place: "conventional industrial firepower could not break the nationalist determination and guerrilla strategy of the communist forces". Its emphatic culmination—"Above all, relentless low-tech transport along the Ho Chi Minh Trail"—highlights asymmetric endurance over American technology. Context confirms that while young US draftees served twelve-month tours plagued by heroin use, combat refusals, and fragging, Vietnamese fighters fought a generational independence struggle and absorbed over one million deaths. Using 250km Cu Chi tunnels, close-range ambushes, and punji traps, guerrillas blunted US firepower while Search and Destroy 'Zippo' burnings and twenty million gallons of Agent Orange alienated peasants, and heavy US bombing failed to halt Russian and Chinese missiles, artillery, and trucks along the Ho Chi Minh Trail.</p><p>In conclusion, judged by root versus immediate causes, I agree with Interpretation 2 to a moderate extent. Congressional aid cuts, the War Powers Resolution, and Saigon's corruption (Interpretation 2) delivered the final political collapse in 1973–75, yet American political will only fractured because Vietnamese nationalist tenacity, guerrilla tactics, and the Ho Chi Minh Trail (Interpretation 1) prevented US military victory.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Introduction — Line of Argument</div>
+        <p>I agree with Interpretation 2 to a moderate extent because, while congressional restrictions and Saigon&#39;s corruption sealed South Vietnam&#39;s rapid collapse in 1975, domestic support in Washington only broke down because communist guerrilla endurance made battlefield victory impossible.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 presents a strong political explanation that US defeat &quot;lay not in the jungles of Southeast Asia, but in the collapse of domestic political will and congressional backing in Washington&quot;. The historian conveys this view through a sharp geographical contrast—dismissing &quot;the jungles&quot; upfront and pairing stark human and financial statistics (&quot;$168 billion war bill&quot;, &quot;58,220 American deaths&quot;) with Washington&#39;s loss of consensus. From my own knowledge, Living Room War television coverage of Tet (1968), My Lai (1969), and Kent State (1970) fuelled mass anti-war protests, while $168 billion in war spending fuelled 1970s inflation and diverted billions from Lyndon Johnson&#39;s Great Society programmes. Once Congress overrode Nixon&#39;s veto to pass &quot;the 1973 War Powers Resolution&quot; and cut funding amid late-1974 oil price shocks, Saigon&#39;s corrupt ARVN—riddled with officers selling military fuel on the black market—disintegrated into the &#39;Convoy of Tears&#39; during General Van Tien Dung&#39;s 1975 Spring Offensive.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 2 — Competing Factor</div>
+        <p>However, Interpretation 1 exposes a major gap in Interpretation 2 by showing why Washington lost home-front backing in the first place: &quot;conventional industrial firepower could not break the nationalist determination and guerrilla strategy of the communist forces&quot;. Its emphatic culmination—&quot;Above all, relentless low-tech transport along the Ho Chi Minh Trail&quot;—highlights asymmetric endurance over American technology. Context confirms that while young US draftees served twelve-month tours plagued by heroin use, combat refusals, and fragging, Vietnamese fighters fought a generational independence struggle and absorbed over one million deaths. Using 250km Cu Chi tunnels, close-range ambushes, and punji traps, guerrillas blunted US firepower while Search and Destroy &#39;Zippo&#39; burnings and twenty million gallons of Agent Orange alienated peasants, and heavy US bombing failed to halt Russian and Chinese missiles, artillery, and trucks along the Ho Chi Minh Trail.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1d4ed8;">
+        <div class="wagoll-para-tag" style="color: #1d4ed8;">Paragraph 3 — Further Criteria</div>
+        <p>In conclusion, judged by root versus immediate causes, I agree with Interpretation 2 to a moderate extent. Congressional aid cuts, the War Powers Resolution, and Saigon&#39;s corruption (Interpretation 2) delivered the final political collapse in 1973–75, yet American political will only fractured because Vietnamese nationalist tenacity, guerrilla tactics, and the Ho Chi Minh Trail (Interpretation 1) prevented US military victory.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

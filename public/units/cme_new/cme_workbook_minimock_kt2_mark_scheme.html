@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -66,9 +97,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>
+          <p class="wagoll-single-p">One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Question 1(b) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>
+          <p class="wagoll-single-p">One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 &quot;shuttle diplomacy&quot;, brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>
         </div>
       </div>
 
@@ -83,14 +114,46 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p>
-<p style="margin: 0 0 8px 0;">Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>
+      </div>
         </div>
       </div>
     </div>
     
   <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+    <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

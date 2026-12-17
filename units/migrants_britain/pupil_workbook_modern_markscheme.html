@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,145 +70,379 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+          Migration in Modern Britain, c1900–present
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
-        Migration in Modern Britain, c1900–present
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">HMT Empire Windrush at Sea — Tilbury Arrival, 22 June 1948 (c1948)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did British governments actively recruit Commonwealth workers after 1948 yet pass increasingly strict immigration controls from 1962 onward?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (HMT Empire Windrush at Sea — Tilbury Arrival, 22 June 1948 (c1948)) — Class Discussion:</strong> <em>Why did British governments actively recruit Commonwealth workers after 1948 yet pass increasingly strict immigration controls from 1962 onward?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">World Wars, Decolonisation, EU Membership &amp; Immigration Laws, c1900–present</td>
+          <td>Arthur Balfour&#39;s government passed the <strong>1905</strong> Aliens Act → Britain&#39;s first peacetime immigration law, ending <strong>80 years</strong> of open borders</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts, c1900–present</td>
+          <td>Launched in <strong>1948</strong> lacking <strong>50,000</strong> nurses → Irish and Caribbean women trained on wards, plus South Asian doctors</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</td>
+          <td>Post-Blitz jobs at hospitals, railways, docks, and tobacco factories → drew <strong>3,000</strong> Caribbean British citizens to Bristol by <strong>1962</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study: Experience of Asian Migrants in Leicester from 1945</td>
+          <td>After <strong>1945</strong> Leicester hosiery, shoe, and foundry factories needed workers → young men from Punjab, Gujarat, and Kashmir arrived</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">World Wars, Decolonisation, EU Membership &amp; Immigration Laws, c1900–present</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the role of the government in migration in modern Britain (c1900–present) was different from the role of the government in nineteenth-century Britain (c1826–1900). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1905–1919</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Aliens Act (1905) change British government control over migration?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Arthur Balfour&#39;s government passed the <strong>1905</strong> <strong>Aliens Act</strong> → Britain&#39;s first peacetime immigration law, ending <strong>80 years</strong> of open borders</li><li>Port officers barred steerage arrivals lacking <strong>£5,</strong> ill, or with criminal records → rich cabin passengers entered unchecked</li><li>Liberal MPs protected refugees fleeing persecution → <strong>1914</strong> and <strong>1919</strong> wartime laws added police registration and work permits</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1948</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the two World Wars bring refugees and allied servicemen to Britain?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Britain sheltered <strong>250,000</strong> Belgian refugees in <strong>1914</strong> → after <strong>1938</strong> Kristallnacht, Kindertransport rescued nearly 10,000 Jewish children</li><li>Caribbean RAF crew, Indian seamen, and <strong>200,000</strong> Polish troops including No. 303 Squadron → fought beside Britain in WWII</li><li>Soviet rule made returning to Poland dangerous → Attlee&#39;s <strong>1947</strong> <strong>Polish Resettlement Act</strong> helped <strong>160,000</strong> Poles settle in Britain</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1981</div></td>
+        <td style="width: 32%; font-weight: 700;">How did laws between 1948 and 1981 curb free Commonwealth entry?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Attlee&#39;s <strong>1948</strong> <strong>British Nationality Act</strong> created CUKC citizenship → gave <strong>800 million</strong> Commonwealth subjects legal rights to live in Britain</li><li>Macmillan&#39;s <strong>1962</strong> Commonwealth Immigrants Act required scarce work vouchers → led solo workers to bring families before doors closed</li><li>The <strong>1968</strong> Act restricted Kenyan Asians and Heath&#39;s <strong>1971</strong> Act required UK ancestry → <strong>1981</strong> ended automatic birthright citizenship</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1947–1975</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did decolonisation and labour shortages draw Commonwealth migrants after 1947?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Post-war Britain lacked over one million workers → Irish workers formed the largest migrant group alongside Europe and Commonwealth</li><li>HMT Empire Windrush docked at Tilbury on <strong>22 June 1948</strong> → symbolised <strong>500,000</strong> Caribbean citizens recruited for NHS and transport</li><li><strong>1947</strong> Partition and 1960s Mangla Dam displacement → pushed Punjabi, Gujarati, Mirpuri, and Sylheti workers into British foundries and mills</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How did EU membership, Brexit, and refugees reshape settlement after 1973?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After EEC entry in <strong>1973</strong>, 800,000 Eastern Europeans arrived from <strong>2004</strong> → <strong>2016</strong> Brexit led to a 2021 points system</li><li>Polish, Lithuanian, and Slovak workers picked crops and packed food in rural towns like Boston → changed old settlement maps</li><li>Under the <strong>1951</strong> UN Convention → Britain sheltered Hungarians, Ugandan Asians, Vietnamese, Bosnians, Syrians, Afghans, and Ukrainians</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the role of the government in migration in modern Britain (c1900–present) was different from the role of the government in nineteenth-century Britain (c1826–1900). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One fundamental difference was the shift from open laissez-faire borders to strict statutory immigration control. Between 1826 and 1900, Victorian governments enforced zero peacetime passport checks or border refusals, allowing Irish, German, Italian, and Russian Jewish migrants to land freely. By contrast, from the Aliens Act (1905) through the Commonwealth Immigrants Acts (1962 and 1968), Immigration Act (1971), British Nationality Act (1981), and post-2020 Brexit points visas, twentieth- and twenty-first-century governments actively regulated who could enter, work, and claim citizenship.</p>
+          <p class="wagoll-single-p">One fundamental difference was the shift from open laissez-faire borders to strict statutory immigration control. Between 1826 and 1900, Victorian governments enforced zero peacetime passport checks or border refusals, allowing Irish, German, Italian, and Russian Jewish migrants to land freely. By contrast, from the Aliens Act (1905) through the Commonwealth Immigrants Acts (1962 and 1968), Immigration Act (1971), British Nationality Act (1981), and post-2020 Brexit points visas, twentieth- and twenty-first-century governments actively regulated who could enter, work, and claim citizenship.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why patterns of migration to Britain changed so rapidly in the period c1945–present. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why patterns of migration to Britain changed so rapidly in the period c1945–present. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; post-war reconstruction and decolonisation &bull; European Union (EU) membership</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, acute post-war labour shortages combined with decolonisation and the 1948 British Nationality Act pulled Commonwealth citizens to rebuild Britain between 1948 and 1962. Facing a deficit of over one million workers in bombed cities, the newly launched NHS (1948), London Transport, Midlands foundries, and northern textile mills actively recruited overseas, while 1947 Indian Partition and high Caribbean unemployment pushed British subjects aboard ships like <em>HMT Empire Windrush</em> (June 1948). Therefore, post-war labour shortages and the 1948 British Nationality Act rapidly drew large-scale Commonwealth migration to Britain.</p>
-<p style="margin: 0 0 8px 0;">Second, Parliament’s own shifting immigration and nationality legislation repeatedly redirected migration flows. Whereas the 1947 Polish Resettlement Act settled 160,000 wartime allies, the Commonwealth Immigrants Acts of 1962 and 1968, 1971 Immigration Act, and 1981 British Nationality Act curbed primary Black and Asian labour entry—first triggering family reunification to ‘beat the ban’ and then shifting Britain’s labour supply toward Europe. Consequently, shifting parliamentary laws repeatedly redirected both the scale and the geographic origins of modern migration.</p>
-<p style="margin: 0 0 8px 0;">Finally, Britain’s 1973 EEC entry, 2004 EU enlargement, and global humanitarian crises transformed both origins and settlement geography. Opening Britain’s labour market to eight Eastern European states in May 2004 brought over 800,000 Polish and Lithuanian workers into rural food-processing towns like Boston as well as cities, until the 2016–21 Brexit shift introduced a global points system alongside UN Convention refugees from Uganda (1972), Vietnam, Somalia, Syria, and Ukraine. As a result, European integration, Brexit, and international crises explain why patterns of migration changed so rapidly across c1945–present.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, acute post-war labour shortages combined with decolonisation and the 1948 British Nationality Act pulled Commonwealth citizens to rebuild Britain between 1948 and 1962. Facing a deficit of over one million workers in bombed cities, the newly launched NHS (1948), London Transport, Midlands foundries, and northern textile mills actively recruited overseas, while 1947 Indian Partition and high Caribbean unemployment pushed British subjects aboard ships like <em>HMT Empire Windrush</em> (June 1948). Therefore, post-war labour shortages and the 1948 British Nationality Act rapidly drew large-scale Commonwealth migration to Britain.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, Parliament’s own shifting immigration and nationality legislation repeatedly redirected migration flows. Whereas the 1947 Polish Resettlement Act settled 160,000 wartime allies, the Commonwealth Immigrants Acts of 1962 and 1968, 1971 Immigration Act, and 1981 British Nationality Act curbed primary Black and Asian labour entry—first triggering family reunification to ‘beat the ban’ and then shifting Britain’s labour supply toward Europe. Consequently, shifting parliamentary laws repeatedly redirected both the scale and the geographic origins of modern migration.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Britain’s 1973 EEC entry, 2004 EU enlargement, and global humanitarian crises transformed both origins and settlement geography. Opening Britain’s labour market to eight Eastern European states in May 2004 brought over 800,000 Polish and Lithuanian workers into rural food-processing towns like Boston as well as cities, until the 2016–21 Brexit shift introduced a global points system alongside UN Convention refugees from Uganda (1972), Vietnam, Somalia, Syria, and Ukraine. As a result, European integration, Brexit, and international crises explain why patterns of migration changed so rapidly across c1945–present.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts, c1900–present</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which migrant campaigns for equal rights in modern Britain (c1945–present) were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How did migrants sustain Britain’s NHS, public transport, and post-war economy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Launched in <strong>1948</strong> lacking <strong>50,000</strong> nurses → Irish and Caribbean women trained on wards, plus South Asian doctors</li><li>From <strong>1956</strong> London Transport recruited in Barbados → lent travel fares to over <strong>4,500</strong> bus conductors and Tube staff</li><li>Irish workers built motorways, Poles and Italians worked brickworks and mines → South Asian night shifts kept Midlands foundries competitive</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1919–2018</div></td>
+        <td style="width: 32%; font-weight: 700;">What anti-immigration hostility and policing failures hit migrants after 1919?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1919</strong> white sailors rioted across nine ports, killing Charles Wotten → <strong>1925</strong> Order registered Black Britons as aliens</li><li>Post-<strong>1948</strong> signs read No Blacks, No Dogs, No Irish → Enoch Powell&#39;s <strong>1968</strong> Rivers of Blood speech emboldened the National Front</li><li>Sus stops sparked <strong>1981</strong> Brixton riots → <strong>1999</strong> Macpherson Report exposed institutional racism before <strong>2018</strong>&#39;s Windrush Scandal</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1978</div></td>
+        <td style="width: 32%; font-weight: 700;">How did equal rights movements win Race Relations laws between 1965 and 1976?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>IWA, WISC, and CARD backed by Bristol&#39;s <strong>1963</strong> boycott → pushed Harold Wilson to pass the <strong>1965</strong> <strong>Race Relations Act</strong></li><li>Because <strong>1965</strong> skipped housing and jobs, the <strong>1968</strong> Act banned them → the <strong>1976</strong> Act banned indirect discrimination under the CRE</li><li>Anti-fascists blocked the National Front at Lewisham in <strong>1977</strong> → Rock Against Racism united <strong>100,000</strong> music fans in <strong>1978</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1976–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Jayaben Desai’s Grunwick Strike and post-1987 MPs change British politics?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>August 1976</strong> Ugandan-Indian worker Jayaben Desai led the Willesden <strong>Grunwick strike</strong> → drew miners, postmen, and <strong>20,000</strong> unionists</li><li>The <strong>1987</strong> election broke decades without minority MPs → Diane Abbott, Paul Boateng, Bernie Grant, and Keith Vaz won seats</li><li>By the 2020s over sixty-five minority MPs sat in Parliament → Sadiq Khan became London Mayor and Rishi Sunak Prime Minister</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How have modern migrants reshaped British culture and urban high streets?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Refugee Ernst Chain co-developed penicillin and Sir Ludwig Guttmann started the Paralympics → Two-Tone, bhangra, and Zadie Smith reshaped culture</li><li>Inner-city streets became famous cultural centres → Windrush Square, Southall Broadway, Manchester&#39;s Curry Mile, and Banglatown</li><li>Purpose-built landmarks including Regent&#39;s Park Mosque, Southall&#39;s Gurdwara, and Neasden&#39;s stone Swaminarayan Mandir → transformed British skylines</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which migrant campaigns for equal rights in modern Britain in the period c1945–present were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One strong similarity was how migrants combined grassroots public mobilisation, print, and white working-class alliances to challenge legal injustice. In c1700–c1900, Olaudah Equiano toured British industrial cities publishing his 1789 narrative against slavery while Black tailor William Cuffay led cross-racial Chartist rallies in 1848. Similarly, after 1945 Paul Stephenson’s 1963 Bristol Bus Boycott, Claudia Jones’s West Indian Gazette, and Jayaben Desai’s 1976–78 Grunwick Strike mobilised public boycotts and 20,000 trade unionists to win anti-discrimination reforms like the Race Relations Acts (1965–76).</p>
+          <p class="wagoll-single-p">One strong similarity was how migrants combined grassroots public mobilisation, print, and white working-class alliances to challenge legal injustice. In c1700–c1900, Olaudah Equiano toured British industrial cities publishing his 1789 narrative against slavery while Black tailor William Cuffay led cross-racial Chartist rallies in 1848. Similarly, after 1945 Paul Stephenson’s 1963 Bristol Bus Boycott, Claudia Jones’s West Indian Gazette, and Jayaben Desai’s 1976–78 Grunwick Strike mobilised public boycotts and 20,000 trade unionists to win anti-discrimination reforms like the Race Relations Acts (1965–76).</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘The passing of the Race Relations Acts of 1965, 1968 and 1976 solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘The passing of the Race Relations Acts (1965, 1968 and 1976) solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; ending the legal colour bar in public places, housing and employment &bull; policing, institutional racism and the Windrush Scandal</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The Race Relations Acts of 1965, 1968, and 1976 were vital statutory landmarks that dismantled Britain’s legalised public ‘colour bar’, yet judged by real protection against street fascism, workplace inequality, and policing bias, claiming they ‘solved’ racism seriously exaggerates what civil conciliation laws achieved before and after 1976.</p>
-<p style="margin: 0 0 8px 0;">First, the three Acts undeniably removed open legal discrimination from British public and commercial life. Before 1965, landlords routinely posted ‘No Blacks, No Dogs, No Irish’ notices and employers excluded Black staff as at the Bristol Omnibus Company until 1963. Following the Bristol Bus Boycott and CARD campaigning, the 1965 Act outlawed discrimination in pubs, hotels, and public transport and created the Race Relations Board; the 1968 Act brought housing and employment under the law; and the 1976 Act tackled subtle indirect discrimination through the Commission for Racial Equality, helping lay foundations for minority political breakthroughs from 1987 onward. Therefore, the Acts dismantled open private discrimination, partially supporting the statement.</p>
-<p style="margin: 0 0 8px 0;">Second, however, Parliament’s laws could not stop street racism, workplace exploitation, or contradictory border messages. Passing restrictive Commonwealth Immigrants Acts in 1962 and 1968 alongside race laws undercut anti-racist ideals, while Enoch Powell’s April 1968 ‘Rivers of Blood’ speech fuelled 1970s National Front marches—forcing anti-fascists to confront them at Lewisham (1977) and unite 100,000 fans via Rock Against Racism (1978). Simultaneously, South Asian workers in Leicester (1974) and Jayaben Desai’s ‘Strikers in Saris’ at Grunwick (1976–78) still had to strike with 20,000 unionists for fair pay and dignity. Consequently, continuing street fascism and workplace unfairness proved the Acts had not solved racism.</p>
-<p style="margin: 0 0 8px 0;">Finally, the Acts left state authorities largely unpoliced, allowing deeper institutional racism to persist into the twenty-first century. Aggressive police ‘sus’ stop-and-search powers ignited the 1981 Brixton uprising; the 1999 Macpherson Report into Stephen Lawrence’s racist murder exposed police ‘institutional racism’; and the government’s ‘Hostile Environment’ produced the 2018 Windrush Scandal, wrongly stripping lawful pre-1973 Commonwealth citizens of jobs and NHS care. As a result, ongoing institutional failings proved racism remained deeply unresolved.</p>
-<p style="margin: 0 0 8px 0;">Overall, measured against pre-1965 ‘No Blacks’ signs, the 1965–76 Race Relations Acts ended blatant private colour bars, yet continuing street hostility, workplace struggles, and state institutional racism show they began change rather than solving the problem.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>The Race Relations Acts of 1965, 1968, and 1976 were vital statutory landmarks that dismantled Britain’s legalised public ‘colour bar’, yet judged by real protection against street fascism, workplace inequality, and policing bias, claiming they ‘solved’ racism seriously exaggerates what civil conciliation laws achieved before and after 1976.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, the three Acts undeniably removed open legal discrimination from British public and commercial life. Before 1965, landlords routinely posted ‘No Blacks, No Dogs, No Irish’ notices and employers excluded Black staff as at the Bristol Omnibus Company until 1963. Following the Bristol Bus Boycott and CARD campaigning, the 1965 Act outlawed discrimination in pubs, hotels, and public transport and created the Race Relations Board; the 1968 Act brought housing and employment under the law; and the 1976 Act tackled subtle indirect discrimination through the Commission for Racial Equality, helping lay foundations for minority political breakthroughs from 1987 onward. Therefore, the Acts dismantled open private discrimination, partially supporting the statement.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, Parliament’s laws could not stop street racism, workplace exploitation, or contradictory border messages. Passing restrictive Commonwealth Immigrants Acts in 1962 and 1968 alongside race laws undercut anti-racist ideals, while Enoch Powell’s April 1968 ‘Rivers of Blood’ speech fuelled 1970s National Front marches—forcing anti-fascists to confront them at Lewisham (1977) and unite 100,000 fans via Rock Against Racism (1978). Simultaneously, South Asian workers in Leicester (1974) and Jayaben Desai’s ‘Strikers in Saris’ at Grunwick (1976–78) still had to strike with 20,000 unionists for fair pay and dignity. Consequently, continuing street fascism and workplace unfairness proved the Acts had not solved racism.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, the Acts left state authorities largely unpoliced, allowing deeper institutional racism to persist into the twenty-first century. Aggressive police ‘sus’ stop-and-search powers ignited the 1981 Brixton uprising; the 1999 Macpherson Report into Stephen Lawrence’s racist murder exposed police ‘institutional racism’; and the government’s ‘Hostile Environment’ produced the 2018 Windrush Scandal, wrongly stripping lawful pre-1973 Commonwealth citizens of jobs and NHS care. As a result, ongoing institutional failings proved racism remained deeply unresolved.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, measured against pre-1965 ‘No Blacks’ signs, the 1965–76 Race Relations Acts ended blatant private colour bars, yet continuing street hostility, workplace struggles, and state institutional racism show they began change rather than solving the problem.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 4.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the experience of Caribbean migrants in mid-twentieth-century Bristol was similar to the experience of Irish migrants in nineteenth-century Liverpool. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1948–1962</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Post-Blitz jobs at hospitals, railways, docks, and tobacco factories → drew <strong>3,000</strong> Caribbean British citizens to Bristol by <strong>1962</strong></li><li>Council five-year rules, bank mortgage bans, and No Coloureds signs in Clifton and Redland → shut Black families out of suburbs</li><li>Pooling weekly pardner savings to buy bomb-damaged Georgian terraces → families built St Paul&#39;s churches and Grosvenor Road shops</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1955–1963</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Bristol Omnibus Company and local union enforce a colour bar?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>State-owned since <strong>1950</strong> and desperate for crews → Bristol Omnibus Company hired Black staff in canteens yet barred bus crews</li><li>In <strong>1955</strong> local TGWU busmen voted to strike if any Black conductor worked → white crews feared losing overtime pay</li><li>In <strong>April 1963</strong> General Manager Ian Patey defended the ban → claimed white crews would quit if Black staff joined</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">April–May 1963</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roy Hackett and Jamaican Bristolians formed WIDC → named youth worker <strong>Paul Stephenson</strong> spokesman to challenge the bus ban</li><li>In <strong>April 1963</strong> Stephenson booked qualified <strong>Guy Bailey</strong> an interview without mentioning race → managers lied that jobs were gone</li><li>On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong> → Black residents walked, students marched, and Tony Benn backed them</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">28 Aug – Sept 1963</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the Bristol bus colour bar defeated in August and September 1963?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Press shame, lost fares, church protests, and TGWU chief Frank Cousins → pushed Bristol busmen to drop the ban</li><li>On 27 August 500 busmen voted down the bar → next day, matching King&#39;s Washington speech, Patey ended it</li><li>On <strong>17 September 1963</strong> Sikh graduate <strong>Raghbir Singh</strong> became Bristol&#39;s first non-white conductor → Jamaican and Pakistani crews followed</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–present</div></td>
+        <td style="width: 32%; font-weight: 700;">What lasting impact did Bristol’s campaigners have on law and Carnival?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stephenson&#39;s <strong>1964</strong> Bay Horse pub sit-in exposed pub bars → Harold Wilson fulfilled pledges via <strong>1965</strong> and <strong>1968</strong> Race Relations Acts</li><li>Carmen Beckford, Roy Hackett, and Owen Henry launched St Paul&#39;s Festival in <strong>1968</strong> → grew into Carnival alongside the Bamboo Club</li><li>Though the <strong>1980</strong> St Paul&#39;s police-raid uprising showed tension endured → pioneers won OBEs and a <strong>2013</strong> union apology</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the experience of Caribbean migrants in mid-twentieth-century Bristol was similar to the experience of Irish migrants in nineteenth-century Liverpool. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was residential clustering in run-down inner-city housing alongside informal job exclusion. In nineteenth-century Liverpool, impoverished Irish arrivals crowded into Vauxhall and Scotland Road courts while facing Protestant sectarianism over skilled dock jobs. Similarly, in mid-twentieth-century Bristol, council waiting rules and private ‘No Coloureds’ housing bans concentrated 3,000 Caribbean migrants into war-damaged St Paul’s terraces while the Bristol Omnibus Company and local TGWU barred Black applicants from better-paid bus crew posts until August 1963.</p>
+          <p class="wagoll-single-p">One clear similarity was residential clustering in run-down inner-city housing alongside informal job exclusion. In nineteenth-century Liverpool, impoverished Irish arrivals crowded into Vauxhall and Scotland Road courts while facing Protestant sectarianism over skilled dock jobs. Similarly, in mid-twentieth-century Bristol, council waiting rules and private ‘No Coloureds’ housing bans concentrated 3,000 Caribbean migrants into war-damaged St Paul’s terraces while the Bristol Omnibus Company and local TGWU barred Black applicants from better-paid bus crew posts until August 1963.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Paul Stephenson, Guy Bailey and the West Indian Development Council &bull; support from students, politicians and the media</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, shrewd grassroots leadership by the West Indian Development Council (Roy Hackett, Owen Henry, Audley Evans, and Prince Brown) and spokesman Paul Stephenson created an irrefutable test case and disciplined community unity. By booking qualified Boys’ Brigade officer Guy Bailey an interview over the phone without mentioning his race—on a day newspaper adverts begged for conductors—Stephenson stripped General Manager Ian Patey of every excuse except skin colour, rallying nearly 100 per cent of Bristol’s 3,000 Caribbean residents to walk or cycle for four months. Consequently, proving undeniable racial discrimination united Bristol’s Caribbean community behind a disciplined, four-month boycott.</p>
-<p style="margin: 0 0 8px 0;">Second, building a broad cross-racial coalition amplified moral pressure far beyond fare losses alone. Because Black residents comprised under one per cent of Bristol’s population, financial boycott alone could not bankrupt the company; instead, May Day marches by Bristol University students, vocal backing from Bristol MP Tony Benn and Opposition leader Harold Wilson, church letters in the <em>Evening Post</em>, and diplomatic intervention by cricketer Sir Learie Constantine turned a local grievance into an international scandal. Therefore, building a broad cross-racial coalition turned a local boycott into a national moral scandal the company could not ignore.</p>
-<p style="margin: 0 0 8px 0;">Finally, the public status of the Bristol Omnibus Company and intervention by national trade-union leadership broke the institutional deadlock. Because the company was state-owned under the Transport Holding Company, open apartheid-style policies embarrassed Whitehall, prompting TGWU General Secretary Frank Cousins to override the local Bristol branch’s 1955 stance—persuading 500 busmen on 27–28 August 1963 to vote the colour bar out of existence. As a result, Whitehall embarrassment and national union intervention broke local resistance and ended the colour bar in August 1963.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, shrewd grassroots leadership by the West Indian Development Council (Roy Hackett, Owen Henry, Audley Evans, and Prince Brown) and spokesman Paul Stephenson created an irrefutable test case and disciplined community unity. By booking qualified Boys’ Brigade officer Guy Bailey an interview over the phone without mentioning his race—on a day newspaper adverts begged for conductors—Stephenson stripped General Manager Ian Patey of every excuse except skin colour, rallying nearly 100 per cent of Bristol’s 3,000 Caribbean residents to walk or cycle for four months. Consequently, proving undeniable racial discrimination united Bristol’s Caribbean community behind a disciplined, four-month boycott.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, building a broad cross-racial coalition amplified moral pressure far beyond fare losses alone. Because Black residents comprised under one per cent of Bristol’s population, financial boycott alone could not bankrupt the company; instead, May Day marches by Bristol University students, vocal backing from Bristol MP Tony Benn and Opposition leader Harold Wilson, church letters in the <em>Evening Post</em>, and diplomatic intervention by cricketer Sir Learie Constantine turned a local grievance into an international scandal. Therefore, building a broad cross-racial coalition turned a local boycott into a national moral scandal the company could not ignore.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the public status of the Bristol Omnibus Company and intervention by national trade-union leadership broke the institutional deadlock. Because the company was state-owned under the Transport Holding Company, open apartheid-style policies embarrassed Whitehall, prompting TGWU General Secretary Frank Cousins to override the local Bristol branch’s 1955 stance—persuading 500 busmen on 27–28 August 1963 to vote the colour bar out of existence. As a result, Whitehall embarrassment and national union intervention broke local resistance and ended the colour bar in August 1963.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f766e;">
+    <div class="q-card break-page" style="border-color: #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -250,47 +515,120 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 4.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study: Experience of Asian Migrants in Leicester from 1945</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the experience of Asian migrants in Leicester from 1945 was similar to the experience of Huguenot migrants in seventeenth-century England. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1967</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did South Asian migrants first settle in Leicester between 1945 and 1967?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After <strong>1945</strong> Leicester hosiery, shoe, and foundry factories needed workers → young men from Punjab, Gujarat, and Kashmir arrived</li><li>Newcomers rented Victorian terraces in <strong>Highfields</strong> and Spinney Hills → brought wives and children after the <strong>1962</strong> voucher Act</li><li>Families opened Leicester&#39;s first gurdwara, mosque, temple, and spice shops → reached <strong>12,000</strong> South Asian residents by <strong>1967</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Leicester Council’s 1972 Uganda Argus advert famously backfire?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kenyan Africanisation brought <strong>6,000</strong> arrivals in <strong>1968</strong> → in <strong>1972</strong> Idi Amin gave Ugandan Asians ninety days to leave with £55</li><li>Fearing housing strain → Leicester City Council placed a <strong>15 September 1972</strong> advert in Kampala telling refugees to stay away</li><li>The advert revealed Leicester already had a thriving Asian community → drew <strong>6,000</strong> refugees within months and <strong>10,000</strong> by <strong>1978</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1974–1979</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Leicester’s workers fight factory quotas and the National Front?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>May 1974</strong> five hundred Asian workers struck at Imperial Typewriters → protested higher quotas and missing bonuses</li><li>Local TGWU officials refused strike pay while <strong>National Front</strong> marchers jeered → NF later won 18.5 per cent in <strong>1976</strong></li><li>In <strong>April 1979</strong> the Indian Workers&#39; Association, churches, and <strong>5,000</strong> Anti-Nazi League marchers united → <strong>National Front</strong> collapsed locally</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1973–1995</div></td>
+        <td style="width: 32%; font-weight: 700;">How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Shut out of council flats, extended families worked night shifts and pooled wages → bought run-down Belgrave homes marked for demolition</li><li>Using council repair grants, entrepreneurs reopened boarded shops on <strong>Belgrave Road</strong> → created Britain&#39;s Golden Mile of gold and saris</li><li>Weekend shoppers travelled from across Britain to Gujarati restaurants → Asian knitwear firms rescued Leicester&#39;s declining textile industry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1983–present</div></td>
+        <td style="width: 32%; font-weight: 700;">How had Asian migration transformed Leicester’s Diwali and politics by 1987?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1983</strong> the council co-funded Belgrave Road&#39;s Diwali switch-on → grew to <strong>35,000</strong> spectators alongside the <strong>1988</strong> Jain Centre</li><li>In <strong>1987</strong> Leicester chose its first Asian Lord Mayor Gordhan Parmar → elected Keith Vaz MP for Leicester East</li><li>By <strong>2021</strong> roughly 43 per cent of Leicester identified as British Asian → refugees warned away in <strong>1972</strong> regenerated the city</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the experience of Asian migrants in Leicester from 1945 was similar to the experience of Huguenot migrants in seventeenth-century England. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was how persecuted refugees arriving with few possessions used commercial and craft expertise to regenerate a run-down urban district. After 1685, French Huguenots fleeing Louis XIV turned semi-rural Spitalfields into Europe’s premier silk-weaving district, multiplying English silk exports twentyfold. Similarly, after Idi Amin confiscated their property in 1972, Ugandan Asian families pooled savings and Kampala business skills to rescue Belgrave Road from planned slum demolition—creating Leicester’s prosperous ‘Golden Mile’ of gold, sari, and knitwear firms.</p>
+          <p class="wagoll-single-p">One striking similarity was how persecuted refugees arriving with few possessions used commercial and craft expertise to regenerate a run-down urban district. After 1685, French Huguenots fleeing Louis XIV turned semi-rural Spitalfields into Europe’s premier silk-weaving district, multiplying English silk exports twentyfold. Similarly, after Idi Amin confiscated their property in 1972, Ugandan Asian families pooled savings and Kampala business skills to rescue Belgrave Road from planned slum demolition—creating Leicester’s prosperous ‘Golden Mile’ of gold, sari, and knitwear firms.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘Asian migrants in Leicester after 1945 overcame hostility primarily through their own economic enterprise.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘Asian migrants in Leicester after 1945 overcame hostility primarily through their own economic enterprise.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; East African Asian businesses and the ‘Golden Mile’ on Belgrave Road &bull; anti-racist campaigns and changes in local politics</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Economic enterprise—especially turning derelict Belgrave Road into the ‘Golden Mile’ and reviving local knitwear firms—was indeed the essential proof that overturned fears of an economic ‘burden’ after 1972, yet measured against active factory discrimination and far-right electoral surges, hostility was only defeated because business enterprise worked alongside workplace strikes, anti-fascist mobilisation, and civic politics.</p>
-<p style="margin: 0 0 8px 0;">First, family enterprise decisively disproved initial municipal hostility and transformed Leicester’s economy. In September 1972 Leicester City Council placed its famous <em>Uganda Argus</em> advert warning Ugandan Asians away from stretched housing and schools—a notice that backfired by highlighting Leicester’s established Highfields community and drawing around 10,000 newcomers by 1978. Although Idi Amin had seized their savings, Kenyan and Ugandan ‘twice migrants’ brought fluent English, accounting skills, and extended family credit: working night shifts to buy cheap terraces earmarked for slum demolition, they reopened boarded-up shops along Belgrave Road into Britain’s ‘Golden Mile’ of gold jewellers, sari boutiques, and restaurants while Asian-owned knitwear firms rescued local textiles. Therefore, Asian economic enterprise proved critics wrong and anchored prosperity, strongly supporting the statement.</p>
-<p style="margin: 0 0 8px 0;">Second, however, business success could not by itself defeat shopfloor exploitation or violent street racism in the 1970s. Inside Imperial Typewriters in May 1974, 500 mostly South Asian women and men had to strike for twelve weeks against discriminatory output quotas, lower bonuses, and union exclusion. On the streets, after the far-right National Front won 18.5 per cent of Leicester’s vote in May 1976—missing a seat by sixty-three votes—it took united campaigning by the Indian Workers’ Association, churches, youth groups, and 5,000 Anti-Nazi League marchers in April 1979 to break the NF’s hold. Consequently, industrial courage and anti-fascist solidarity were equally vital to overcoming hostility.</p>
-<p style="margin: 0 0 8px 0;">Finally, political and cultural participation locked equality into Town Hall institutions. Younger councillors shifted council policy toward improvement grants, funded Belgrave Road’s huge Diwali lights from 1983 (now drawing over 35,000 spectators), supported Europe’s first Jain Centre (1988), and saw Leicester inaugurate Asian Lord Mayor Gordhan Parmar and elect MP Keith Vaz in 1987. As a result, municipal representation permanently cemented acceptance across Leicester.</p>
-<p style="margin: 0 0 8px 0;">Overall, economic enterprise supplied the material proof that won long-term respect, yet workplace strikes, anti-fascist marches, and Town Hall representation were equally essential in defeating hostility directly.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Economic enterprise—especially turning derelict Belgrave Road into the ‘Golden Mile’ and reviving local knitwear firms—was indeed the essential proof that overturned fears of an economic ‘burden’ after 1972, yet measured against active factory discrimination and far-right electoral surges, hostility was only defeated because business enterprise worked alongside workplace strikes, anti-fascist mobilisation, and civic politics.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, family enterprise decisively disproved initial municipal hostility and transformed Leicester’s economy. In September 1972 Leicester City Council placed its famous <em>Uganda Argus</em> advert warning Ugandan Asians away from stretched housing and schools—a notice that backfired by highlighting Leicester’s established Highfields community and drawing around 10,000 newcomers by 1978. Although Idi Amin had seized their savings, Kenyan and Ugandan ‘twice migrants’ brought fluent English, accounting skills, and extended family credit: working night shifts to buy cheap terraces earmarked for slum demolition, they reopened boarded-up shops along Belgrave Road into Britain’s ‘Golden Mile’ of gold jewellers, sari boutiques, and restaurants while Asian-owned knitwear firms rescued local textiles. Therefore, Asian economic enterprise proved critics wrong and anchored prosperity, strongly supporting the statement.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, business success could not by itself defeat shopfloor exploitation or violent street racism in the 1970s. Inside Imperial Typewriters in May 1974, 500 mostly South Asian women and men had to strike for twelve weeks against discriminatory output quotas, lower bonuses, and union exclusion. On the streets, after the far-right National Front won 18.5 per cent of Leicester’s vote in May 1976—missing a seat by sixty-three votes—it took united campaigning by the Indian Workers’ Association, churches, youth groups, and 5,000 Anti-Nazi League marchers in April 1979 to break the NF’s hold. Consequently, industrial courage and anti-fascist solidarity were equally vital to overcoming hostility.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, political and cultural participation locked equality into Town Hall institutions. Younger councillors shifted council policy toward improvement grants, funded Belgrave Road’s huge Diwali lights from 1983 (now drawing over 35,000 spectators), supported Europe’s first Jain Centre (1988), and saw Leicester inaugurate Asian Lord Mayor Gordhan Parmar and elect MP Keith Vaz in 1987. As a result, municipal representation permanently cemented acceptance across Leicester.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, economic enterprise supplied the material proof that won long-term respect, yet workplace strikes, anti-fascist marches, and Town Hall representation were equally essential in defeating hostility directly.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -396,7 +734,7 @@
         <div class="stem-line">Explain one way in which the government’s response to refugees from Europe after the Second World War (1947) was different from its response to Commonwealth citizens from Africa in 1968. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament funded hostels, language classes, and employment to help ~150,000 Polish soldiers and families settle permanently in Britain. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 within days to strip non-‘patrial’ citizens of automatic entry.</p>
+          <p class="wagoll-single-p">One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament funded hostels, language classes, and employment to help ~150,000 Polish soldiers and families settle permanently in Britain. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 within days to strip non-‘patrial’ citizens of automatic entry.</p>
         </div>
 
         <div class="sub-q-header">
@@ -406,11 +744,11 @@
         <div class="stem-line">Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of Asian migrants on Leicester in the 1970s. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees revived Sandwich’s silted port economy by introducing lucrative ‘new draperies’ and market gardening. Similarly, after 1972 East African Asian families bought vacant hosiery and knitwear factories in Leicester and transformed run-down Belgrave Road into the thriving ‘Golden Mile’.</p>
+          <p class="wagoll-single-p">One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees revived Sandwich’s silted port economy by introducing lucrative ‘new draperies’ and market gardening. Similarly, after 1972 East African Asian families bought vacant hosiery and knitwear factories in Leicester and transformed run-down Belgrave Road into the thriving ‘Golden Mile’.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -425,7 +763,7 @@
         <div class="stem-line">3 &nbsp;Explain one way in which the reasons for Jewish migration to Britain in 1938–39 were similar to the reasons for Jewish migration to Britain in 1881–1905. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One powerful similarity was flight as refugees escaping state-backed antisemitic violence and persecution in mainland Europe. Between 1881 and 1905, over 120,000 Russian and Polish Jews fled Tsarist pogroms and the restrictive 1882 May Laws across the Pale of Settlement. Similarly, in 1938–39 following Nazi Germany’s November Pogrom (Kristallnacht) and Nuremberg persecution, nearly 10,000 Jewish children were sent to Britain via the Kindertransport for physical survival.</p>
+          <p class="wagoll-single-p">One powerful similarity was flight as refugees escaping state-backed antisemitic violence and persecution in mainland Europe. Between 1881 and 1905, over 120,000 Russian and Polish Jews fled Tsarist pogroms and the restrictive 1882 May Laws across the Pale of Settlement. Similarly, in 1938–39 following Nazi Germany’s November Pogrom (Kristallnacht) and Nuremberg persecution, nearly 10,000 Jewish children were sent to Britain via the Kindertransport for physical survival.</p>
         </div>
       </div>
 
@@ -438,14 +776,50 @@
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; arrival of Ugandan Asians in 1972 &bull; hosiery factories and Belgrave Road businesses</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, post-war industrial demand in Leicester’s hosiery, knitwear, and footwear factories attracted early Punjabi and Gujarati workers from India and Pakistan in the 1950s–60s, laying down vital kinship, housing, and religious networks in Highfields and Spinney Hills before larger East African arrivals began.</p>
-<p style="margin: 0 0 8px 0;">Second, the arrival of thousands of Kenyan and Ugandan Asians—especially after Idi Amin’s 90-day expulsion order in August 1972—injected exceptional commercial experience, professional qualifications, and English-speaking family enterprise. Ironically, Leicester City Council’s September 1972 advert in the <em>Uganda Argus</em> warning refugees away only advertised that Leicester already possessed established Gujarati temples, mosques, and schools, drawing ~10,000 Ugandan Asians by the end of the 1970s.</p>
-<p style="margin: 0 0 8px 0;">Finally, Asian entrepreneurs pooled family capital and long hours to rescue derelict inner-city textile mills and transform decaying Belgrave Road into the celebrated ‘Golden Mile’ of sari emporia, goldsmiths, and restaurants—turning initial council hostility into civic pride, Asian city councillors, and Europe’s largest Diwali street celebrations outside India.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, post-war industrial demand in Leicester’s hosiery, knitwear, and footwear factories attracted early Punjabi and Gujarati workers from India and Pakistan in the 1950s–60s, laying down vital kinship, housing, and religious networks in Highfields and Spinney Hills before larger East African arrivals began.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, the arrival of thousands of Kenyan and Ugandan Asians—especially after Idi Amin’s 90-day expulsion order in August 1972—injected exceptional commercial experience, professional qualifications, and English-speaking family enterprise. Ironically, Leicester City Council’s September 1972 advert in the <em>Uganda Argus</em> warning refugees away only advertised that Leicester already possessed established Gujarati temples, mosques, and schools, drawing ~10,000 Ugandan Asians by the end of the 1970s.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Asian entrepreneurs pooled family capital and long hours to rescue derelict inner-city textile mills and transform decaying Belgrave Road into the celebrated ‘Golden Mile’ of sari emporia, goldsmiths, and restaurants—turning initial council hostility into civic pride, Asian city councillors, and Europe’s largest Diwali street celebrations outside India.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

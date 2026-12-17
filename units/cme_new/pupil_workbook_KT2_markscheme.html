@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,147 +70,371 @@
     <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.5rem;">
+          Key Topic 2: Cairo Conference, the Six Day War, Occupied Territories, Black September &amp; Yom Kippur
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/P5)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.5rem;">
-        Key Topic 2: Cairo Conference, the Six Day War, Occupied Territories, Black September & Yom Kippur
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History (1HI0/P5)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Paratroopers at the Western Wall, Old City of Jerusalem (7 June 1967)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • Edexcel 1HI0/P5 &bull; 5 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did Israel’s six-day victory in June 1967 solve its narrow pre-war borders yet create a far deeper conflict over the occupied territories?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Paratroopers at the Western Wall, Old City of Jerusalem (7 June 1967)) — Class Discussion:</strong> <em>Why did Israel’s six-day victory in June 1967 solve its narrow pre-war borders yet create a far deeper conflict over the occupied territories?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson begins on a fresh printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, followed by the <strong>Centrefold Mind-Map Key</strong> and <strong>Closed-Book Mini-Mock</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 2.1: Cairo Conference (1964), PLO/Fatah, Samu Raid &amp; 7 April 1967</td>
+          <td>Nasser hosted thirteen Arab leaders in <strong>January 1964</strong> to oppose Israeli River Jordan water plans without stumbling into premature war</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 2.2: Actions of the USSR, Nasser &amp; the USA, and Key Events of the Six Day War (1967)</td>
+          <td>On <strong>13 May 1967</strong>, the USSR falsely warned Cairo of Israeli troops near Syria → UN observers found none</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 2.3: Occupied Territories, Khartoum, UN Resolution 242, Suez &amp; Settlements</td>
+          <td><strong>June 1967</strong> left Israel governing Sinai, Gaza, the West Bank, the Golan Heights, and East Jerusalem</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 2.4: PFLP Hijackings (1970), Expulsion from Jordan, Black September &amp; Munich (1972)</td>
+          <td>On <strong>21 March 1968</strong>, Israeli tanks crossed the River Jordan to smash Yasser Arafat’s Fatah base at Karameh</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Key Topic 2.5: War of Attrition, Sadat’s Diplomacy &amp; The Yom Kippur War (1969–73)</td>
+          <td>Nasser waged the <strong>War of Attrition</strong> along the Suez Canal → shelled Israeli bunkers daily so <strong>1967</strong> lines would not freeze</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT2.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Key Topic 2.1: Cairo Conference (1964), PLO/Fatah, Samu Raid & 7 April 1967</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 2.1: Cairo Conference (1964), PLO/Fatah, Samu Raid &amp; 7 April 1967</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did the 1964 Cairo Conference, Fatah raids, and Syrian clashes push the region toward war?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan 1964</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Arab leaders meet in Cairo and establish the PLO in January 1964?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nasser hosted thirteen Arab leaders in <strong>January 1964</strong> to oppose Israeli River Jordan water plans without stumbling into premature war</li><li>Nasser warned fellow Arab rulers that their regular armies were not yet strong enough to defeat Israel in open battle</li><li>In <strong>May 1964</strong>, Ahmad Shukeiri founded the PLO in East Jerusalem → gave displaced Palestinians an official national voice</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1964–1966</div></td>
+        <td style="width: 32%; font-weight: 700;">How did rival River Jordan water plans trigger cross-border military strikes?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Israel’s <strong>1964</strong> <strong>National Water Carrier</strong> pumped Sea of Galilee water south to irrigate the Negev desert</li><li>Syria and Jordan launched the Headwater Diversion Plan to cut off northern River Jordan tributaries</li><li>Israeli tanks and jets bombed Syrian earth-moving machinery in <strong>1965–66</strong> → destroyed the diversion channels</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1965–1966</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Fatah launch raids into Israel, and how did Syria’s regime back them?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Arafat’s <strong>Fatah</strong> launched independent guerrilla sabotage from <strong>January 1965</strong> → aimed to spark wider Arab-Israeli war</li><li>Syria’s radical <strong>1966</strong> military regime armed, trained, and sheltered <strong>Fatah</strong> fighters for cross-border raids</li><li>Syrian gunners atop the Golan Heights shelled Hula Valley kibbutzim → prompted fierce Israeli warnings</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">13 Nov 1966</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>4,000</strong> Israeli troops, tanks, and jets struck Samu on <strong>13 November 1966</strong> after a <strong>Fatah</strong> mine</li><li>Killed 15 Jordanian soldiers and demolished over 100 homes → humiliated pro-Western King Hussein</li><li>Furious West Bank Palestinian riots threatened Hussein’s throne → forced him to harden rhetoric against Israel</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">7 April 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 7 April 1967 air battle humiliate Syria and escalate tension?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ploughing disputed demilitarised fields sparked Golan shelling and Israeli Mirage air strikes on <strong>7 April 1967</strong></li><li>Israeli pilots shot down six Syrian MiG-21s for zero losses and buzzed the skies over Damascus</li><li>Public humiliation drove Damascus to demand Nasser activate the <strong>November 1966</strong> Egyptian-Syrian defence pact</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 3: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of Israel’s raid on Samu (1966). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of Israel’s raid on Samu (1966). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of Israel’s massive reprisal raid on Samu in the Jordanian West Bank on 13 November 1966 was violent anti-government rioting that destabilised King Hussein’s monarchy. Because 4,000 IDF soldiers supported by tanks flattened over 100 houses and killed 15 Jordanian soldiers in retaliation for a Fatah landmine, West Bank Palestinians rioted accusing Hussein of failing to defend them. To survive politically, King Hussein had to abandon secret moderation and harden his public stance toward Israel.</p>
+          <p class="wagoll-single-p">One consequence of Israel’s massive reprisal raid on Samu in the Jordanian West Bank on 13 November 1966 was violent anti-government rioting that destabilised King Hussein’s monarchy. Because 4,000 IDF soldiers supported by tanks flattened over 100 houses and killed 15 Jordanian soldiers in retaliation for a Fatah landmine, West Bank Palestinians rioted accusing Hussein of failing to defend them. To survive politically, King Hussein had to abandon secret moderation and harden his public stance toward Israel.</p>
         </div>
       </div>
 
       <!-- Page 3: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Cairo Conference (1964) and the growth of Fatah for escalating tension in the Middle East in the years 1964–67. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Cairo Conference (1964) and the growth of Fatah for escalating tension in the Middle East in the years 1964–67. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the January 1964 Arab League Summit in Cairo turned water disputes and Palestinian nationalism into coordinated Arab policy against Israel. Alarmed by Israel’s completion of the National Water Carrier pumping water from the Sea of Galilee to the Negev, Arab leaders launched the Headwater Diversion Plan in Syria and Jordan and established the Palestine Liberation Organisation (PLO) committed to armed struggle. Between 1965 and 1966, Israeli tank and air strikes bombed Syrian earth-moving equipment, making armed border clashes routine.</p>
-<p style="margin: 0 0 8px 0;">Second, the growth of Yasser Arafat’s Fatah movement drove a relentless cycle of guerrilla sabotage and massive Israeli reprisals that destabilised Israel’s neighbours. Launching raids from January 1965 and backed from 1966 by Syria’s radical military regime alongside Golan Heights artillery shelling, Fatah landmines provoked Israel’s November 1966 assault on Samu in Jordan and contributed to the 7 April 1967 dogfight in which Israeli Mirage jets shot down six Syrian MiG-21s over Damascus — pushing Syria to demand Egyptian military action.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the January 1964 Arab League Summit in Cairo turned water disputes and Palestinian nationalism into coordinated Arab policy against Israel. Alarmed by Israel’s completion of the National Water Carrier pumping water from the Sea of Galilee to the Negev, Arab leaders launched the Headwater Diversion Plan in Syria and Jordan and established the Palestine Liberation Organisation (PLO) committed to armed struggle. Between 1965 and 1966, Israeli tank and air strikes bombed Syrian earth-moving equipment, making armed border clashes routine.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the growth of Yasser Arafat’s Fatah movement drove a relentless cycle of guerrilla sabotage and massive Israeli reprisals that destabilised Israel’s neighbours. Launching raids from January 1965 and backed from 1966 by Syria’s radical military regime alongside Golan Heights artillery shelling, Fatah landmines provoked Israel’s November 1966 assault on Samu in Jordan and contributed to the 7 April 1967 dogfight in which Israeli Mirage jets shot down six Syrian MiG-21s over Damascus — pushing Syria to demand Egyptian military action.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT2.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Key Topic 2.2: Actions of the USSR, Nasser & the USA, and Key Events of the Six Day War (1967)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 2.2: Actions of the USSR, Nasser &amp; the USA, and Key Events of the Six Day War (1967)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did superpower miscalculation and Nasser’s brinkmanship trigger Israel’s Six Day War victory?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">13–22 May 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>13 May 1967</strong>, the USSR falsely warned Cairo of Israeli troops near Syria → UN observers found none</li><li>Unable to look weak as Pan-Arab leader, Nasser marched <strong>100,000</strong> troops into Sinai and expelled UNEF on 16 May</li><li>On <strong>22 May 1967</strong>, Nasser closed the <strong>Straits of Tiran</strong> to Israeli shipping → crossed Israel’s explicit red line for war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">30 May–4 June 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Jordan Pact and failed US diplomacy convince Israel to strike?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hussein’s 30 May Defence Pact placed Jordan’s army under Egyptian command while Iraqi troops entered Jordan</li><li>President Johnson urged restraint yet failed to assemble an international fleet to reopen Tiran</li><li>Besieged Israel appointed Moshe Dayan Defence Minister on 1 June alongside Rabin to strike first</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5 June 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Operation Focus win total air supremacy within three hours on 5 June?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At 7:45 am on <strong>5 June 1967</strong>, nearly 200 Israeli jets flew low under radio silence to evade radar</li><li>First-wave planes tore up concrete runways with French penetration bombs → trapped Egyptian fighters on the tarmac for cannon fire</li><li>Within three hours, Israel destroyed over 300 Egyptian planes and crippled Syrian and Jordanian airbases that afternoon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5–8 June 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Israeli forces capture Gaza, East Jerusalem, and the West Bank?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tal, Yoffe, and Sharon smashed Gaza and Abu Ageila defences, routing retreating Egyptians at Mitla Pass</li><li>Deceived by false Egyptian victory claims, Hussein shelled West Jerusalem despite Israeli pleas for neutrality</li><li>Israeli paratroopers captured East Jerusalem and the <strong>Western Wall</strong> on 7 June, clearing the <strong>West Bank</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">9–10 June 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did storming the Golan Heights complete Israel’s victory by 10 June?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On 9–<strong>10 June 1967</strong>, Moshe Dayan sent Israeli infantry and armoured bulldozers uphill to storm Syria’s fortified Golan Heights</li><li>Losing fewer than <strong>1,000</strong> soldiers, Israel captured Quneitra, tripled its territory, and placed over one million Palestinians under occupation</li><li>Defeat hardened Arab defiance → at Khartoum in <strong>September 1967</strong>, Arab leaders vowed no peace, no recognition, and no negotiations</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 5: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the events of 7 April 1967. [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the events of 7 April 1967. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the aerial battle of 7 April 1967 was military humiliation for Syria that drew the Soviet Union and Egypt into the May 1967 crisis. Because Israeli Mirage jets shot down six Syrian MiG-21 fighters without loss and chased planes over Damascus, Syrian leaders pressed Cairo for help under their defence pact. Fearing for its Syrian ally, the Soviet Union passed a false intelligence warning to Nasser on 13 May claiming Israeli brigades were massing on Syria’s border, prompting Egypt to mobilise 100,000 troops into Sinai.</p>
+          <p class="wagoll-single-p">One consequence of the aerial battle of 7 April 1967 was military humiliation for Syria that drew the Soviet Union and Egypt into the May 1967 crisis. Because Israeli Mirage jets shot down six Syrian MiG-21 fighters without loss and chased planes over Damascus, Syrian leaders pressed Cairo for help under their defence pact. Fearing for its Syrian ally, the Soviet Union passed a false intelligence warning to Nasser on 13 May claiming Israeli brigades were massing on Syria’s border, prompting Egypt to mobilise 100,000 troops into Sinai.</p>
         </div>
       </div>
 
       <!-- Page 5: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events leading up to and during the Six Day War (1967). [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events leading up to and during the Six Day War (1967). [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The closure of the Straits of Tiran (22 May 1967) &bull; Israel’s pre-emptive air strike (5 June 1967)</div>
         <div class="clue-box"><strong>Edexcel Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements • Level 2 (3–5m): Chronological description with implicit links • <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">On 13 May 1967, a false Soviet intelligence warning alleging an Israeli troop buildup against Syria prompted Egyptian President Nasser to march 100,000 troops into Sinai and expel UNEF peacekeepers on 16 May. Escalating further, Nasser closed the Straits of Tiran to Israeli shipping on 22 May and signed a Joint Defence Pact with Jordan’s King Hussein on 30 May; when US President Lyndon B. Johnson failed to reopen Tiran by sea, Israel appointed Moshe Dayan Defence Minister to prepare a pre-emptive strike.</p>
-<p style="margin: 0 0 8px 0;">At 07:45 on 5 June 1967, the Israeli Air Force launched Operation Focus, flying beneath radar to crater Egyptian runways and destroy over 300 Egyptian aircraft on the ground within three hours. Shielded by total air supremacy between 5 and 8 June, Israeli armoured divisions under Tal, Yoffe, and Sharon routed Egyptian forces through the Mitla Pass to the Suez Canal, while Jordanian shelling of West Jerusalem triggered an Israeli counter-attack that captured East Jerusalem’s Old City and the West Bank by 7 June.</p>
-<p style="margin: 0 0 8px 0;">With Egypt and Jordan defeated, Dayan ordered a final assault on 9 June up the fortified Syrian Golan Heights, seizing Quneitra before a UN Security Council ceasefire took effect on 10 June 1967. In six days Israel tripled the territory under its control—occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights—placing over one million Palestinians under military occupation.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>On 13 May 1967, a false Soviet intelligence warning alleging an Israeli troop buildup against Syria prompted Egyptian President Nasser to march 100,000 troops into Sinai and expel UNEF peacekeepers on 16 May. Escalating further, Nasser closed the Straits of Tiran to Israeli shipping on 22 May and signed a Joint Defence Pact with Jordan’s King Hussein on 30 May; when US President Lyndon B. Johnson failed to reopen Tiran by sea, Israel appointed Moshe Dayan Defence Minister to prepare a pre-emptive strike.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>At 07:45 on 5 June 1967, the Israeli Air Force launched Operation Focus, flying beneath radar to crater Egyptian runways and destroy over 300 Egyptian aircraft on the ground within three hours. Shielded by total air supremacy between 5 and 8 June, Israeli armoured divisions under Tal, Yoffe, and Sharon routed Egyptian forces through the Mitla Pass to the Suez Canal, while Jordanian shelling of West Jerusalem triggered an Israeli counter-attack that captured East Jerusalem’s Old City and the West Bank by 7 June.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>With Egypt and Jordan defeated, Dayan ordered a final assault on 9 June up the fortified Syrian Golan Heights, seizing Quneitra before a UN Security Council ceasefire took effect on 10 June 1967. In six days Israel tripled the territory under its control—occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights—placing over one million Palestinians under military occupation.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT2.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Key Topic 2.3: Occupied Territories, Khartoum, UN Resolution 242, Suez & Settlements</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 2.3: Occupied Territories, Khartoum, UN Resolution 242, Suez &amp; Settlements</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did the 1967 territorial conquests and UN Resolution 242 produce deadlock rather than peace?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did annexing East Jerusalem and new refugees transform the conflict?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>June 1967</strong> left Israel governing Sinai, Gaza, the West Bank, the Golan Heights, and East Jerusalem</li><li>Between <strong>300,000</strong> and <strong>350,000</strong> Palestinians fled into Jordan and Syria → many lost their homes for the second time since <strong>1948</strong></li><li>After capturing the Old City and Western Wall, Israel’s Knesset annexed East Jerusalem → the UN condemned the move as invalid</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 Sept 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Arab leaders adopt the &quot;Three Noes&quot; at the Khartoum Summit in 1967?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eight Arab heads of state met in Sudan stunned by <strong>1967</strong> losses → refused talks from military weakness</li><li>Syria and Algeria demanded military defiance → outweighed moderates such as King Hussein who favoured diplomacy</li><li>Pledging no peace, recognition, or negotiations → convinced Israelis that trading captured <strong>land for peace</strong> was impossible</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">22 Nov 1967</div></td>
+        <td style="width: 32%; font-weight: 700;">How did UN Resolution 242 define &quot;Land for Peace&quot;, and why was it disputed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>22 November 1967</strong>, <strong>UN Resolution 242</strong> linked Israeli withdrawal from occupied land to secure, recognised borders for every state</li><li>Lord Caradon omitted the in English so Israel sought border tweaks → Arab states cited the French text</li><li>The PLO rejected Resolution 242 because it never named Palestinian statehood and called Palestinians merely the refugee problem</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1967–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Allon Plan and West Bank settlements obstruct a two-state deal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under Israeli Military Rule, Labour built Jordan Valley farm settlements as buffers while proposing to return hill towns</li><li>Religious-nationalist activists in Gush Emunim campaigned to settle the biblical hills of Judea and Samaria permanently</li><li>After Begin’s Likud won in <strong>1977</strong>, state subsidies expanded West Bank settlements and army roads → sliced up future Palestinian land</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mines and sunken ships closed the Suez Canal from <strong>1967</strong> → turned the waterway into a static front</li><li>Haim Bar-Lev built a 20-metre sand wall and concrete bunkers → strengthened Israeli hold along the east bank</li><li>Nasser launched artillery duels and raids to prevent permanent borders → bred dangerous Israeli military complacency</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 7: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the continued dispute over the Suez Canal after the 1967 war. [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the continued dispute over the Suez Canal after the 1967 war. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the continued dispute over the Suez Canal after June 1967 was the prolonged closure of the waterway and the outbreak of the War of Attrition (1969–70). Because the Suez Canal remained blocked by sunken wrecks while Israel constructed the 20-metre sand ramparts and bunkers of the Bar-Lev Line along the east bank, Egypt lost vital canal revenues and feared Sinai’s occupation becoming permanent. From March 1969, Nasser launched heavy artillery bombardments and commando raids across the canal to wear down Israeli resolve.</p>
+          <p class="wagoll-single-p">One consequence of the continued dispute over the Suez Canal after June 1967 was the prolonged closure of the waterway and the outbreak of the War of Attrition (1969–70). Because the Suez Canal remained blocked by sunken wrecks while Israel constructed the 20-metre sand ramparts and bunkers of the Bar-Lev Line along the east bank, Egypt lost vital canal revenues and feared Sinai’s occupation becoming permanent. From March 1969, Nasser launched heavy artillery bombardments and commando raids across the canal to wear down Israeli resolve.</p>
         </div>
       </div>
 
       <!-- Page 7: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of UN Resolution 242 (1967) for Arab-Israeli relations after the Six Day War. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of UN Resolution 242 (1967) for Arab-Israeli relations after the Six Day War. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, UN Security Council Resolution 242 (22 November 1967) was important because it established the enduring "Land for Peace" diplomatic framework for future Middle East negotiations. Passed unanimously after Arab leaders issued the Khartoum Summit’s uncompromising "Three Noes" (1 September 1967), British-drafted Resolution 242 linked Israeli military withdrawal from conquered territory to Arab recognition of every regional state’s right to live in peace within secure and recognised borders, creating the benchmark later used in Egyptian, Jordanian, and Palestinian peace talks.</p>
-<p style="margin: 0 0 8px 0;">Second, deliberate ambiguity in Resolution 242’s wording entrenched diplomatic deadlock with Arab states and alienated the PLO. Calling in English for withdrawal from "territories occupied" rather than "the territories" allowed Israel to argue for defensible border adjustments while building the Bar-Lev Line and Allon Plan settlements, whereas Arab governments demanded total pre-war withdrawal; meanwhile, referring to Palestinians merely as a "refugee problem" ignored Palestinian statehood, prompting the PLO to reject Resolution 242 and escalate armed struggle.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, UN Security Council Resolution 242 (22 November 1967) was important because it established the enduring &quot;Land for Peace&quot; diplomatic framework for future Middle East negotiations. Passed unanimously after Arab leaders issued the Khartoum Summit’s uncompromising &quot;Three Noes&quot; (1 September 1967), British-drafted Resolution 242 linked Israeli military withdrawal from conquered territory to Arab recognition of every regional state’s right to live in peace within secure and recognised borders, creating the benchmark later used in Egyptian, Jordanian, and Palestinian peace talks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, deliberate ambiguity in Resolution 242’s wording entrenched diplomatic deadlock with Arab states and alienated the PLO. Calling in English for withdrawal from &quot;territories occupied&quot; rather than &quot;the territories&quot; allowed Israel to argue for defensible border adjustments while building the Bar-Lev Line and Allon Plan settlements, whereas Arab governments demanded total pre-war withdrawal; meanwhile, referring to Palestinians merely as a &quot;refugee problem&quot; ignored Palestinian statehood, prompting the PLO to reject Resolution 242 and escalate armed struggle.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 2 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -257,86 +512,212 @@
         </tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT2.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Key Topic 2.4: PFLP Hijackings (1970), Expulsion from Jordan, Black September & Munich (1972)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 2.4: PFLP Hijackings (1970), Expulsion from Jordan, Black September &amp; Munich (1972)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did PLO militancy, expulsion from Jordan, and Munich shape international attitudes to Palestine?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 1968–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>21 March 1968</strong>, Israeli tanks crossed the River Jordan to smash Yasser Arafat’s Fatah base at Karameh</li><li>Forewarned Fatah fighters and Jordanian guns stood firm → Israel wrecked the camp yet lost <strong>28 soldiers</strong></li><li>Celebrated across refugee camps as bold defiance, Karameh boosted Fatah recruits and made Arafat PLO Chairman in <strong>February 1969</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">6 Sept 1970</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>George Habash’s Marxist PFLP challenged Arafat → used international skyjackings to seize global media attention</li><li>Operatives including Leila Khaled targeted four Western airliners → demanded release of Palestinian prisoners in Europe and Israel</li><li>Evacuating 300 hostages before blowing up three empty jets at Dawson’s Field → humiliated King Hussein</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1970–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did King Hussein expel the PLO in Black September, and where did it move?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Armed checkpoints, illegal taxes, and street defiance in Amman → turned PLO militias into a state-within-a-state</li><li>King Hussein ordered his Bedouin army into action on <strong>16 September 1970</strong> → shelled camps and repulsed Syrian tanks</li><li>Completed PLO expulsion from Jordan by mid-<strong>1971</strong> → relocated guerrilla headquarters and fighters into Lebanon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5–6 Sept 1972</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during the Black September attack at the 1972 Munich Olympics?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eight <strong>Black September</strong> gunmen scaled Munich’s village fence → killed two Israelis and took nine hostages</li><li>Attackers demanded Israel free over 200 jailed Palestinians → turned global games into a televised hostage drama</li><li>Bungled West German police rescue at Fürstenfeldbruck airfield → killed all nine hostages, leaving eleven murdered</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1972–1973</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Israel retaliate, and how did Munich shape attitudes to Palestine?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Golda Meir bombed PLO camps in Lebanon and Syria → authorised Mossad’s secret Operation Wrath of God</li><li>Israeli agents assassinated <strong>Black September</strong> planners across Europe → mistakenly shot an innocent waiter in Lillehammer</li><li>Western states fiercely condemned Olympic terrorism → refused official diplomatic contact with the PLO</li><li>Massive television reach forced world leaders to recognise → Palestine could no longer remain a mere refugee issue</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 11: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the expulsion of the PLO from Jordan (1970). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the expulsion of the PLO from Jordan (1970). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of King Hussein’s expulsion of the PLO from Jordan during Black September (1970–71) was the relocation of the PLO’s political leadership and thousands of armed fighters to Beirut and southern Lebanon. Driven out of Jordan after tank battles in Amman claimed thousands of lives, the PLO established a new armed base in Lebanese refugee camps while forming the underground Black September faction to avenge its defeat. This shifted cross-border raids and Israeli retaliation onto Israel’s northern border with Lebanon.</p>
+          <p class="wagoll-single-p">One consequence of King Hussein’s expulsion of the PLO from Jordan during Black September (1970–71) was the relocation of the PLO’s political leadership and thousands of armed fighters to Beirut and southern Lebanon. Driven out of Jordan after tank battles in Amman claimed thousands of lives, the PLO established a new armed base in Lebanese refugee camps while forming the underground Black September faction to avenge its defeat. This shifted cross-border raids and Israeli retaliation onto Israel’s northern border with Lebanon.</p>
         </div>
       </div>
 
       <!-- Page 11: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Explain the Importance [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of Black September and the Munich Olympics (1972) for international attitudes towards the Palestine issue. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of Black September and the Munich Olympics (1972) for international attitudes towards the Palestine issue. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions • Level 2 (3–5m): Descriptive account with limited link to importance • <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Black September attack at the Munich Olympics on 5 September 1972 forced the Palestinian national struggle onto global television screens, making it impossible for world leaders to ignore Palestinian statelessness. When eight militants stormed the Olympic Village demanding the release of over 200 Palestinian prisoners — killing two Israelis immediately before all nine hostages died in a botched German rescue at Fürstenfeldbruck airfield — hundreds of millions of viewers saw that Palestinians demanded national recognition rather than refugee charity alone.</p>
-<p style="margin: 0 0 8px 0;">Second, however, killing 11 Israeli athletes and coaches provoked fierce international condemnation of terrorism and hardened Western and Israeli refusal to negotiate with the PLO. World governments tightened airport and Olympic security and backed Prime Minister Golda Meir’s air strikes and Mossad’s covert Operation Wrath of God assassinations across Europe and Beirut. Seeing that overseas terror tarnished Palestinian legitimacy, Yasser Arafat increasingly looked toward winning diplomatic recognition at the United Nations by 1974.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Black September attack at the Munich Olympics on 5 September 1972 forced the Palestinian national struggle onto global television screens, making it impossible for world leaders to ignore Palestinian statelessness. When eight militants stormed the Olympic Village demanding the release of over 200 Palestinian prisoners — killing two Israelis immediately before all nine hostages died in a botched German rescue at Fürstenfeldbruck airfield — hundreds of millions of viewers saw that Palestinians demanded national recognition rather than refugee charity alone.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, however, killing 11 Israeli athletes and coaches provoked fierce international condemnation of terrorism and hardened Western and Israeli refusal to negotiate with the PLO. World governments tightened airport and Olympic security and backed Prime Minister Golda Meir’s air strikes and Mossad’s covert Operation Wrath of God assassinations across Europe and Beirut. Seeing that overseas terror tarnished Palestinian legitimacy, Yasser Arafat increasingly looked toward winning diplomatic recognition at the United Nations by 1974.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">KT2.5 &bull; Textbook pp. 12–13</span>
       </div>
-      <div class="q-title">Key Topic 2.5: War of Attrition, Sadat’s Diplomacy & The Yom Kippur War (1969–73)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Key Topic 2.5: War of Attrition, Sadat’s Diplomacy &amp; The Yom Kippur War (1969–73)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 12):</strong> Why did Sadat launch the 1973 Yom Kippur War, and how did its aftermath reshape diplomacy?
       </div>
 
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–Aug 1970</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Nasser wage the War of Attrition, and how did fighting end in 1970?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nasser waged the <strong>War of Attrition</strong> along the Suez Canal → shelled Israeli bunkers daily so <strong>1967</strong> lines would not freeze</li><li>Cairo aimed to drain Israel’s citizen reserves and force superpowers to press Israel into leaving Sinai</li><li>Israeli jets bombed near Cairo until Brezhnev sent Soviet missiles and pilots → led to a US-brokered <strong>1970</strong> ceasefire</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1971–July 1972</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sadat offered in <strong>February 1971</strong> to reopen Suez for a Sinai pullback → confident Golda Meir brushed it aside</li><li>Frustrated that Moscow put détente ahead of Sinai, Sadat stunned the world in <strong>July 1972</strong> by expelling <strong>15,000</strong> Soviet advisers</li><li>Sadat planned a limited war with Syria using mobile SAM and anti-tank missiles → aimed to blunt Israeli jets</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">6 Oct 1973</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Attacked at 14:00 on <strong>Yom Kippur</strong> during Ramadan → caught demobilised Israel off guard after intelligence misread drills</li><li>Under a <strong>2,000</strong>-gun barrage, Egyptian engineers used high-pressure water monitors → washed open Bar-Lev sand walls in hours</li><li>Hundreds of Syrian tanks surged across the Golan Heights → stretched Israeli forces in a two-front existential crisis</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14–22 Oct 1973</div></td>
+        <td style="width: 32%; font-weight: 700;">How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>As Israeli shells ran low against Soviet-backed Egypt and Syria, Nixon airlifted <strong>22,000</strong> tonnes of US weapons on 14 October</li><li>On 15–16 October, General Ariel Sharon crossed the Suez Canal → trapped Egypt’s Third Army on the east bank</li><li>When Moscow threatened intervention and Nixon raised US nuclear alert, both superpowers moved fast to halt fighting</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1973–1974</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>17 October 1973</strong>, Arab oil ministers cut output and banned sales → hit Western nations supporting Israel</li><li>World oil prices jumped fourfold → caused fuel shortages, long petrol queues, and rising prices across the West</li><li>On 22 October, UN Resolution 338 ordered a ceasefire → called for direct peace talks under Resolution 242</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
       <!-- Page 13: Q1 [4m] -->
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Yom Kippur War (1973). [4 marks]</div>
         </div>
-        <div class="stem-line">Explain one consequence of the Yom Kippur War (1973). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OAPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.</p>
+          <p class="wagoll-single-p">One consequence of the Yom Kippur War (October 1973) was the shattering of the myth of Israeli military invulnerability, creating the conditions for US-led peace talks. Because Egyptian troops breached the Bar-Lev Line and Syrian tanks broke into the Golan Heights while inflicting heavy Israeli losses, Anwar Sadat restored Arab pride even after Israel counter-crossed the Suez Canal. Combined with OAPEC’s oil embargo and UN Resolution 338, this shock forced Israel and the USA into serious negotiations.</p>
         </div>
       </div>
 
       <!-- Page 13: Q2 or Q3 [8m] -->
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 2: Narrative Account [8 marks • 12 mins]</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing Egyptian relations with Israel, the USA and the USSR in the years 1969–73. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing Egyptian relations with Israel, the USA and the USSR in the years 1969–73. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The War of Attrition (1969–70) &bull; The Yom Kippur War (October 1973)</div>
         <div class="clue-box"><strong>Edexcel Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements • Level 2 (3–5m): Chronological description with implicit links • <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.</p>
-<p style="margin: 0 0 8px 0;">After Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.</p>
-<p style="margin: 0 0 8px 0;">On 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OAPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>In March 1969, Nasser launched the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line becoming permanent, trading artillery fire across Israel’s Bar-Lev Line. When Israeli jets bombed deep inside Egypt, Moscow deployed surface-to-air missiles and Soviet pilots to defend Cairo, raising fears of superpower conflict that prompted a US-brokered ceasefire in August 1970.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>After Anwar Sadat succeeded Nasser in September 1970, Golda Meir and Washington ignored his 1971 offer to reopen Suez in return for Sinai withdrawal, while Moscow withheld offensive strike aircraft during Cold War détente. Consequently, Sadat expelled 15,000 Soviet military advisers in July 1972 to show Washington Egypt’s independence, while coordinating a limited war with Syria using Soviet anti-tank and anti-aircraft missiles to break the diplomatic freeze.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>On 6 October 1973 (Yom Kippur), Egyptian troops crossed the Suez Canal using high-pressure water cannon as Syria attacked the Golan Heights. Heavy early IDF losses prompted Nixon’s Operation Nickel Grass airlift on 14 October to match Soviet flights, enabling Ariel Sharon to cross the canal and encircle Egypt’s Third Army; after Soviet intervention threats triggered a brief US nuclear alert alongside OAPEC’s 17 October oil embargo, Washington and Moscow enforced UN Resolution 338, pivoting Sadat toward US mediation.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Cold Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -355,9 +736,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>
+          <p class="wagoll-single-p">One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Question 1(b) — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>
+          <p class="wagoll-single-p">One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 &quot;shuttle diplomacy&quot;, brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>
         </div>
       </div>
 
@@ -372,10 +753,45 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p>
-<p style="margin: 0 0 8px 0;">Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Israel’s consolidation of military and civilian control over the lands captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped cause the 1973 Yom Kippur War. By formally annexing East Jerusalem, building the fortified Bar-Lev Line along the blocked Suez Canal, and establishing Allon Plan outposts and West Bank settlements while rejecting Sadat’s 1971 Sinai peace offer, Israel convinced Arab states that UN Resolution 242 would never be implemented peacefully. Consequently, Egypt and Syria launched both the 1969–70 War of Attrition and the surprise attack of 6 October 1973 to break Israel’s grip by force.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, military occupation over more than one million Palestinians alongside 300,000 new refugees fuelled militant Palestinian resistance that destabilised the wider region. With Palestinians denied self-determination under Israeli rule, recruits poured into Fatah and the PFLP after the 1968 Battle of Karameh, leading to the 1970 Dawson’s Field hijackings, Jordan’s Black September civil war, and the 1972 Munich Olympics massacre. Israeli air strikes and Operation Wrath of God ensured the Palestinian issue remained an explosive barrier to regional peace.</p>
+      </div>
         </div>
       </div>
     </div>
+  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

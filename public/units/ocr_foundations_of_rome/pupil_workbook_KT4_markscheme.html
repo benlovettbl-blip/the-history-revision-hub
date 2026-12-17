@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Foundations of Rome, 753–440 BC — Key Topic 4: Secessions, Tribunes and the Twelve Tables
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Foundations of Rome, 753–440 BC — Key Topic 4: Secessions, Tribunes and the Twelve Tables
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Ancient Bridge over the Aniene beside Mons Sacer (Sacred Mount) (Via Nomentana Approach, Rome)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT4 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why was peaceful military secession to Mons Sacer far more effective for plebeians than rioting inside the streets of Rome?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Ancient Bridge over the Aniene beside Mons Sacer (Sacred Mount) (Via Nomentana Approach, Rome)) — Class Discussion:</strong> <em>Why was peaceful military secession to Mons Sacer far more effective for plebeians than rioting inside the streets of Rome?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Sicinius, First Secession and Plebeian Soldier Leverage, 494–491 BC</td>
+          <td>Plebeians boycotted the <strong>494 BC</strong> call-up as three enemies attacked → Senate named trusted Manius Valerius Dictator</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Volero Publilius (471 BC) and the Appius Claudius Family, 486–470 BC</td>
+          <td>Three-time consul <strong>Spurius Cassius</strong> proposed sharing public land in <strong>486 BC</strong> → senators accused him of kingship and executed him</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Decemvirates, Twelve Tables, Second Secession and 440s Reforms, 462–440 BC</td>
+          <td>In <strong>462 BC</strong>, Tribune Terentilius Harsa demanded written laws → envoys later sailed to Athens to study Solon&#39;s code</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Textbook pp. 22–23</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">494 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Dictator Manius Valerius resign after defeating three foreign armies?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plebeians boycotted the <strong>494 BC</strong> call-up as three enemies attacked → Senate named trusted Manius Valerius Dictator</li><li>After ten legions beat all three foes → Appius Claudius led hardline senators to reject freeing veterans from nexum</li><li>Valerius resigned in disgust → consuls kept armed legions outside Rome under their military oath to block protests</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">494 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Lucius Sicinius Vellutus carry out the First Secession in 494 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Angry soldiers bound by their military oath debated killing consuls → veteran <strong>Lucius Sicinius Vellutus</strong> stopped them from crime</li><li>Sicinius led legions across the River Anio to <strong>Mons Sacer</strong> → dug a disciplined camp taking only daily bread</li><li>Town workers slipped out to join the soldiers → left terrified patricians inside an unguarded, empty city</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">494 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Menenius Agrippa persuade striking soldiers to negotiate?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>With shops shut and enemies near, moderate senators overruled Appius Claudius → sent ten envoys under <strong>Menenius Agrippa</strong></li><li>Menenius told of hands and teeth starving the idle belly → every limb grew weak when food stopped flowing</li><li>Seeing that Senate and soldiers needed each other to survive → Sicinius agreed to open talks for legal protection</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">494 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What powers and protections made the new Tribunes of the Plebs effective?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plebeians elected annual Tribunes closed to patricians → gave ordinary Romans their own leaders including Sicinius</li><li>Tribunes used auxilium to rescue citizens from lictors → used intercessio veto to block unfair magistrate orders</li><li>The <strong>lex sacrata</strong> oath made tribunes sacrosanct under curse → two Plebeian Aediles guarded archives and grain at Ceres&#39; temple</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">493–491 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What changed and what stayed the same for plebeians right after 494 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Unploughed fields during the walkout triggered severe famine in <strong>492 BC</strong> → left poor plebeians desperate for grain</li><li>Exiled after demanding plebs give up Tribunes for grain → Coriolanus led Volscian armies right to Rome&#39;s gates</li><li>Veturia and Volumnia shamed Coriolanus back → yet patricians still kept every consulship, unwritten law, and conquered acre</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the hill outside Rome occupied by seceding plebeian soldiers during the First Secession in 494 BC. [1]<br>(b) Name the senatorial envoy who persuaded the plebeians to return during the First Secession of 494 BC. [1]<br>(c) Identify two powers or protections given to the new plebeian officials created in 494 BC. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the hill outside Rome occupied by seceding plebeian soldiers during the First Secession in 494 BC. [1]<br>(b) Name the senatorial envoy who persuaded the plebeians to return during the First Secession of 494 BC. [1]<br>(c) Identify two powers or protections given to the new plebeian officials created in 494 BC. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Use crisp Latin/constitutional terms on Q1(c) for rapid full marks.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Mons Sacer (the Sacred Mount). [1]</p><p><strong>(b)</strong> Menenius Agrippa. [1]</p><p><strong>(c)</strong> The power of <em>auxilium</em> (rescuing citizens) and <em>intercessio</em> veto [1], plus sacrosanct protection under the sworn <em>lex sacrata</em> [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Mons Sacer (the Sacred Mount). [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Menenius Agrippa. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The power of <em>auxilium</em> (rescuing citizens) and <em>intercessio</em> veto [1], plus sacrosanct protection under the sworn <em>lex sacrata</em> [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the events and immediate political outcome of the First Secession of the Plebeians in 494 BC. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the events and immediate political outcome of the First Secession of the Plebeians in 494 BC. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Connect the broken promise to Manius Valerius -&gt; Sicinius’ march to Mons Sacer -&gt; Menenius Agrippa -&gt; Tribunes &amp; Lex Sacrata.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>In 494 BC, after ten legions enlisted under Dictator Manius Valerius to defeat Sabines, Volsci, and Aequi, Appius Claudius' hardliners blocked debt relief, prompting Valerius to resign while consuls kept legions under oath outside Rome. Instead of bloodshed, soldier-leader Lucius Sicinius Vellutus led the troops peacefully to fortify Mons Sacer, leaving patrician Rome unguarded. Alarmed senators sent Menenius Agrippa, whose Fable of the Belly and the Limbs opened talks. Plebeians returned only after winning sacrosanct Tribunes of the Plebs (plus two Aventine Plebeian Aediles) wielding <em>auxilium</em>, <em>intercessio</em> veto, and protection under the sworn <em>lex sacrata</em>.</p>
+            <p class="wagoll-single-p">In 494 BC, after ten legions enlisted under Dictator Manius Valerius to defeat Sabines, Volsci, and Aequi, Appius Claudius&#39; hardliners blocked debt relief, prompting Valerius to resign while consuls kept legions under oath outside Rome. Instead of bloodshed, soldier-leader Lucius Sicinius Vellutus led the troops peacefully to fortify Mons Sacer, leaving patrician Rome unguarded. Alarmed senators sent Menenius Agrippa, whose Fable of the Belly and the Limbs opened talks. Plebeians returned only after winning sacrosanct Tribunes of the Plebs (plus two Aventine Plebeian Aediles) wielding <em>auxilium</em>, <em>intercessio</em> veto, and protection under the sworn <em>lex sacrata</em>.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Textbook pp. 24–25</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> How did Volero Publilius reform plebeian elections in 471 BC despite Claudian opposition?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">486–473 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did agrarian land bills fail violently between 486 and 473 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Three-time consul <strong>Spurius Cassius</strong> proposed sharing public land in <strong>486 BC</strong> → senators accused him of kingship and executed him</li><li>Patricians sent loyal <strong>clientes</strong> into the Comitia Curiata → elected tame tribunes to veto colleagues trying to help plebeians</li><li>In <strong>473 BC</strong>, tribune <strong>Gnaeus Genucius</strong> was found dead on trial morning → terrified surviving tribunes into silence</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">473–472 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did former centurion Volero Publilius spark reform in 473 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ordered to serve as a common soldier in <strong>473 BC</strong> → former centurion <strong>Volero Publilius</strong> refused demotion and resisted arrest</li><li>Volero hurled back the lictor trying to flog him → angry citizens snapped the fasces and chased consuls indoors</li><li>Voters elected Volero Tribune of the Plebs for <strong>472 BC</strong> → he chose voting reform instead of bloody revenge</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">471 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 471 BC reform free plebeian elections from patrons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Volero moved tribune elections into the <strong>Concilium Plebis</strong> by home district → barred patricians and ended patron rigging</li><li>Re-elected for <strong>471 BC</strong> with Gaius Laetorius → added Aedile elections, plebiscita debates, and five Tribunes of the Plebs</li><li>Alarmed senators blocked Volero in <strong>472 BC</strong> → elected fierce hardliner Appius Claudius as consul to fight back in <strong>471 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">471 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Consul Appius Claudius clash with Laetorius, and who prevented bloodshed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Like his father in <strong>495 BC</strong>, young Appius Claudius insulted plebeians → clashed head-on with blunt tribune Gaius Laetorius</li><li>Appius sent a lictor to arrest Laetorius → Laetorius sent attendants to arrest the consul as plebs seized the Capitol</li><li>Calm co-consul Titus Quinctius Capitolinus led Appius inside the Curia → convinced senators to pass the <strong>Lex Publilia</strong> peacefully</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">471–470 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Appius Claudius’ feud with plebeian soldiers end in 471–470 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>To deny hated Appius a triumph against the Volsci → Roman soldiers threw weapons away and retreated to camp</li><li>Outside Rome&#39;s provocatio zone, Appius beheaded centurions → executed every tenth soldier by lot in brutal <strong>decimation</strong></li><li>Tribunes put Appius on trial in <strong>470 BC</strong> → refusing to beg for mercy, he died before judgment day</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.56 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of the struggle over the reforms of 471 BC is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.56 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of the struggle over the reforms of 471 BC is. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote Passage A on client voting and Claudian hostility, testing both against fifth-century social structure and annalistic family stereotypes! Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">At the start of Passage A, we learn that Volero Publilius chose strategic constitutional reform over personal revenge.</span> Putting <mark class="ocr-quote-green">"public welfare ahead of private resentment"</mark>, he proposed electing tribunes in the <mark class="ocr-quote-green">"Tribal Assembly"</mark>. <span class="ocr-ao1-span">After Genucius' suspicious 473 BC death and Volero's own near-flogging, shifting voting out of the <em>Comitia Curiata</em> tackled the root problem rather than merely prosecuting two consuls.</span></p><p><span class="ocr-ao2-span">In the middle, Passage A explains why patricians fought the bill so fiercely:</span> it <mark class="ocr-quote-green">"stripped patricians entirely of their power to create whatever tribunes they wished through the votes of their clients"</mark>. <span class="ocr-ao1-span">Because great clans like the Claudii (5,000 followers) and Fabii dominated clan assemblies, local residential tribes empowered independent smallholders and five tribunes.</span></p><p><span class="ocr-ao2-span">Finally,</span> <mark class="ocr-quote-green">"Appius Claudius, son of Appius—hated and hating the plebs"</mark> <span class="ocr-ao2-span">claiming tribunes held</span> <mark class="ocr-quote-green">"zero right of command"</mark> <span class="ocr-ao2-span">mixes real crisis with family stereotyping.</span> <span class="ocr-ao1-span">While Appius clashed with Laetorius and decimated troops, later annalists painted every Claudius identically, yet Titus Quinctius still passed the law.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>At the start of Passage A, we learn that Volero Publilius chose strategic constitutional reform over personal revenge.</span> Putting <mark class="ocr-quote-green">&quot;public welfare ahead of private resentment&quot;</mark>, he proposed electing tribunes in the <mark class="ocr-quote-green">&quot;Tribal Assembly&quot;</mark>. After Genucius&#39; suspicious 473 BC death and Volero&#39;s own near-flogging, shifting voting out of the <em>Comitia Curiata</em> tackled the root problem rather than merely prosecuting two consuls.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>In the middle, Passage A explains why patricians fought the bill so fiercely:</span> it <mark class="ocr-quote-green">&quot;stripped patricians entirely of their power to create whatever tribunes they wished through the votes of their clients&quot;</mark>. Because great clans like the Claudii (5,000 followers) and Fabii dominated clan assemblies, local residential tribes empowered independent smallholders and five tribunes.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally,</span> <mark class="ocr-quote-green">&quot;Appius Claudius, son of Appius—hated and hating the plebs&quot;</mark> claiming tribunes held</span> <mark class="ocr-quote-green">&quot;zero right of command&quot;</mark> mixes real crisis with family stereotyping.</span> While Appius clashed with Laetorius and decimated troops, later annalists painted every Claudius identically, yet Titus Quinctius still passed the law.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 4 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -154,34 +340,34 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">471 BC Law<br><span style="color:#0369a1;">Cassius, Volero &amp; Lex Publilia</span> (KT 4.2)</td>
-        <td>After Spurius Cassius was executed over ager publicus (485 BC) and Tribune Gnaeus Genucius died mysteriously (473 BC), former centurion Volero Publilius threw off consular lictors.</td>
-        <td>Independent rural smallholders could now elect fearless tribunes free from patrician patron-client control.</td>
+        <td>After Spurius Cassius’ execution (485 BC) and Tribune Gnaeus Genucius’ mysterious death (473 BC), centurion Volero Publilius defied consular lictors.</td>
+        <td>Independent rural smallholders could now elect fearless tribunes free from noble patron-client pressure.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 4</td>
         <td style="font-weight: 700;">471–470 BC<br><span style="color:#0369a1;">Appius, Mutiny and Decimation</span> (KT 4.2)</td>
-        <td>Mirroring his father’s 495 BC harshness, Consul Appius Claudius tried to arrest Tribune Laetorius until moderate co-consul Titus Quinctius Capitolinus calmed the Senate.</td>
-        <td>Claudian extremism proved hated generals lost wars—driving tribunes next to demand written limits on consular power.</td>
+        <td>Like his father in 495 BC, Consul Appius Claudius tried arresting Tribune Laetorius until co-consul Titus Quinctius Capitolinus intervened.</td>
+        <td>Claudian extremism showed hated generals lost wars—pushing tribunes to demand written limits on consuls.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">451–449 BC<br><span style="color:#0369a1;">Twelve Tables and 2nd Secession</span> (KT 4.3)</td>
-        <td>After Terentilius Harsa (462 BC) and a 454 BC Athens embassy, the 451 BC First Decemvirate wrote Ten Tables fairly, before Appius Claudius Crassus’ Second Decemvirate paraded 120 lictors and banned intermarriage in Table XI.</td>
-        <td>Turning Rome into a ghost town forced the ‘ten Tarquins’ to abdicate and restored ten Tribunes of the Plebs.</td>
+        <td>After Terentilius Harsa (462 BC) and 454 BC Athens envoys, 451 BC’s First Decemvirate wrote Ten Tables—then Appius Claudius Crassus’ Second Decemvirate banned intermarriage in Table XI.</td>
+        <td>Emptying Rome forced the ‘ten Tarquins’ to resign and restored ten Tribunes of the Plebs.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">449–440 BC<br><span style="color:#0369a1;">Valerio-Horatian &amp; 440s Reforms</span> (KT 4.3)</td>
-        <td>Restoring civic concordia required statutory legal guarantees rather than fragile vigilante oaths alone.</td>
-        <td>Authentic archaic Twelve Tables Latin confirms real legal codification even where Verginia mirrors 509 BC Lucretia—leaving Rome an enduring Republic by 440 BC.</td>
+        <td>Restoring civic concordia demanded statutory legal guarantees rather than fragile vigilante oaths alone.</td>
+        <td>Archaic Twelve Tables Latin confirms real codification even where Verginia echoes Lucretia—leaving Rome an enduring Republic by 440 BC.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 4.3 &bull; Textbook pp. 26–27</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> How far had the Twelve Tables and Valerio-Horatian laws transformed Rome by 440 BC?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">462–451 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did plebeian tribunes demand written laws from 462 BC onward?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>462 BC</strong>, Tribune Terentilius Harsa demanded written laws → envoys later sailed to Athens to study Solon&#39;s code</li><li>Rome paused consuls and tribunes in <strong>451 BC</strong> → appointed the First <strong>Decemvirate</strong> under seemingly gentle Appius Claudius Crassus</li><li>Rotating twelve fasces fairly, they published Ten Tables → citizens voted a Second <strong>Decemvirate</strong> in <strong>450 BC</strong> to finish</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">450–449 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Appius Claudius Crassus and the Second Decemvirate provoke outrage?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>450 BC</strong> Appius Crassus packed the Second <strong>Decemvirate</strong> → paraded 120 armed lictors, banned intermarriage, and kept power</li><li>Decemvirs murdered outspoken hero Siccius Dentatus → Appius rigged a fake slavery ruling to seize plebeian girl <strong>Verginia</strong></li><li>To save her freedom, centurion father Lucius Verginius stabbed <strong>Verginia</strong> → rode straight to the army at Mount Algidus</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">449 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What drove soldiers and citizens into the Second walkout of 449 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roused by Verginius and Icilius, both frontier legions marched back → occupied Rome&#39;s Aventine Hill in united defiance</li><li>Soldiers trusted only patrician critics Valerius Potitus and Horatius Barbatus → refused to deal with stubborn Decemvirs</li><li>Both armies and civilians marched across the Anio to Mons Sacer → terrified senators forced the Decemvirs to resign</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">449–440 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Valerio-Horatian Laws and 440s reforms reshape the Republic?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Valerius and Horatius restored Tribunes and provocatio by law → made plebiscita binding and mounted the bronze <strong>Twelve Tables</strong></li><li>In <strong>445 BC</strong> Lex Canuleia allowed patrician-plebeian marriage → <strong>444 BC</strong> compromise created <strong>Military Tribunes with Consular Power</strong></li><li>Patricians kept citizen lists under new Censors in <strong>443 BC</strong> → <strong>440 BC</strong> famine soon tested fragile Roman unity</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">451–440 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How reliable is our historical evidence for Rome between 451 and 440 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Although the <strong>390 BC</strong> Gallic fire melted the bronzes → Cicero&#39;s generation still memorised harsh fifth-century <strong>Twelve Tables</strong> clauses</li><li><strong>Verginia</strong>&#39;s knife tragedy mirrors Lucretia in <strong>509 BC</strong> → shows Livy shaped stories using neat repeating patterns</li><li>Making plebiscita binding on all Romans in <strong>449 BC</strong> → likely copies the much later <strong>287 BC</strong> Lex Hortensia</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 4.2 &amp; 4.6 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain how far plebeian political and social power had improved between 462 and 440 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 4.2 &amp; 4.6 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain how far plebeian political and social power had improved between 462 and 440 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Weigh major constitutional &amp; legal milestones (Twelve Tables, Valerio-Horatian Laws, Lex Canuleia, Consular Tribunes) against continuing patrician limits (nexum, Censorship, consulship closed)! Section A Q4 (15m): Integrate Passage A quotes directly with own knowledge—do NOT waste time evaluating Livy’s or Dionysius’s bias.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p>Between 462 and 440 BC, plebeians achieved transformative legal and social breakthroughs that embedded their rights inside Roman law, yet sharp political and economic barriers still protected patrician dominance by 440 BC.</p><p>Legally and constitutionally, progress was dramatic. Answering Gaius Terentilius Harsa's 462 BC campaign—and sending envoys to Athens in 454 BC—the Decemvirates codified the Twelve Tables (451–450 BC) on bronze in the Forum, ending arbitrary unwritten rulings. When Appius Claudius Crassus' tyrannical Second Decemvirate provoked Verginia's death and the 449 BC Second Secession from Mount Algidus to Mons Sacer, Consuls Valerius and Horatius restored ten Tribunes, outlawed any office without <em>provocatio</em>, granted statutory sacrosanctity, archived Senate decrees at Ceres' temple, and made tribal <em>plebiscita</em> binding. Thus, plebeian legal protection improved immensely.</p><p>Socially and politically, Passage A's start and middle prove wealthy plebeians finally cracked patrician caste exclusivity in 445–444 BC. When tribunes <mark class="ocr-quote-green">"blocked the military levy"</mark>, Gaius Canuleius repealed Table XI's marriage ban despite patrician cries over <mark class="ocr-quote-green">"noble bloodlines"</mark> and <mark class="ocr-quote-green">"family auspices"</mark>, while opening <mark class="ocr-quote-green">"Military Tribunes with Consular Power"</mark> to both Orders.</p><p>Nevertheless, Passage A's ending exposes stubborn continuity: senators succeeded in <mark class="ocr-quote-green">"leaving the consulship itself untouched"</mark>, promptly hived off census control into a strictly patrician Censorship (443 BC), and kept winning Consular Tribune elections through 440 BC. Meanwhile, the Twelve Tables kept thirty-day debt grace and 15-pound fetters, leaving poor plebeians vulnerable during the 440 BC famine. Overall, legal equality and elite intermarriage improved substantially, while patricians clung to executive power and economic control.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Between 462 and 440 BC, plebeians achieved transformative legal and social breakthroughs that embedded their rights inside Roman law, yet sharp political and economic barriers still protected patrician dominance by 440 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Legally and constitutionally, progress was dramatic. Answering Gaius Terentilius Harsa&#39;s 462 BC campaign—and sending envoys to Athens in 454 BC—the Decemvirates codified the Twelve Tables (451–450 BC) on bronze in the Forum, ending arbitrary unwritten rulings. When Appius Claudius Crassus&#39; tyrannical Second Decemvirate provoked Verginia&#39;s death and the 449 BC Second Secession from Mount Algidus to Mons Sacer, Consuls Valerius and Horatius restored ten Tribunes, outlawed any office without <em>provocatio</em>, granted statutory sacrosanctity, archived Senate decrees at Ceres&#39; temple, and made tribal <em>plebiscita</em> binding. Thus, plebeian legal protection improved immensely.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Socially and politically, Passage A&#39;s start and middle prove wealthy plebeians finally cracked patrician caste exclusivity in 445–444 BC. When tribunes <mark class="ocr-quote-green">&quot;blocked the military levy&quot;</mark>, Gaius Canuleius repealed Table XI&#39;s marriage ban despite patrician cries over <mark class="ocr-quote-green">&quot;noble bloodlines&quot;</mark> and <mark class="ocr-quote-green">&quot;family auspices&quot;</mark>, while opening <mark class="ocr-quote-green">&quot;Military Tribunes with Consular Power&quot;</mark> to both Orders.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Nevertheless, Passage A&#39;s ending exposes stubborn continuity: senators succeeded in <mark class="ocr-quote-green">&quot;leaving the consulship itself untouched&quot;</mark>, promptly hived off census control into a strictly patrician Censorship (443 BC), and kept winning Consular Tribune elections through 440 BC. Meanwhile, the Twelve Tables kept thirty-day debt grace and 15-pound fetters, leaving poor plebeians vulnerable during the 440 BC famine. Overall, legal equality and elite intermarriage improved substantially, while patricians clung to executive power and economic control.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -270,17 +524,17 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">471 BC Law: Spurius Cassius Executed, Volero’s Uprising &amp; the 471 BC Lex Publilia</td>
-        <td>Elected Tribune for 472–471 BC alongside Gaius Laetorius, Volero passed the 471 BC Lex Publilia transferring election of five Tribunes and Aediles from client-packed curiae to the geographic, patrician-free Concilium Plebis. → Independent rural smallholders could now elect fearless tribunes free from patrician patron-client control.</td>
+        <td>Tribune for 472–471 BC with Gaius Laetorius, Volero passed the 471 BC Lex Publilia moving election of five Tribunes and Aediles from curiae to the patrician-free Concilium Plebis. → Independent rural smallholders could now elect fearless tribunes free from noble patron-client pressure.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">451–449 BC: First &amp; Second Decemvirates, Twelve Tables, Verginia &amp; Second Secession</td>
-        <td>Following hero Siccius Dentatus’ camp murder and Appius’ false slave claim on Verginia, centurion father Lucius Verginius stabbed her to save her freedom and led both armies with Icilius to the Aventine and Mons Sacer (449 BC). → Turning Rome into a ghost town forced the ‘ten Tarquins’ to abdicate and restored ten Tribunes of the Plebs.</td>
+        <td>Following Siccius Dentatus’ murder and Appius’ claim on Verginia, Lucius Verginius stabbed his daughter and led armies with Icilius to Aventine and Mons Sacer (449 BC). → Emptying Rome forced the ‘ten Tarquins’ to resign and restored ten Tribunes of the Plebs.</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -290,11 +544,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Capstone Synoptic Essay! Span AT LEAST TWO (ideally three/four) eras—Kingship (KT1–KT2) AND Early/Secured Republic (KT3–KT4)—weighing elite continuity against genuine constitutional transformation! Q5* (20m + 5 SPaG): Avoid narrative storytelling—argue analytically across AT LEAST TWO ERAS between 753 and 440 BC.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>Assessing Roman government from 753 to 440 BC by who held top office versus how power was limited reveals a vital distinction: wealth and aristocratic birth undeniably kept executive leadership inside a narrow elite, yet claiming Rome changed 'only in name' ignores the revolutionary shift from unchecked monarchy to law-bound Republican accountability.</p><p>Strong elite continuity certainly ran across the entire period. Under the legendary and Etruscan kings (753–509 BC), Romulus' hereditary <em>patres</em> filled the Senate, while Servius Tullius' Census and 193-century <em>Comitia Centuriata</em> weighted votes so 98 wealthy equites and Class I centuries could outvote poorer citizens before propertyless <em>capite censi</em> spoke. When Lucius Junius Brutus expelled Tarquinius Superbus in 509 BC, patrician consuls retained royal <em>imperium</em> on campaign, closed ranks to monopolise sacred auspices and the 300-strong Senate, and enforced <em>nexum</em> chains. Even down to 440 BC, patricians kept the consulship and new 443 BC Censorship closed, dominated Consular Tribune elections, and destroyed agrarian champion Spurius Cassius (485 BC) on charges of aiming at kingship.</p><p>Yet dismissing 509 BC and 494–440 BC as a mere name-change misses structural limits no king had ever accepted. In 509 BC, Rome replaced lifelong, unaccountable kingship—where Superbus had tried capital cases alone behind bodyguards—with two equal consuls holding mutual veto, strict one-year terms, the non-political <em>Rex Sacrorum</em>, and Publius Valerius Publicola's <em>provocatio</em> citizen appeal inside Rome. Even the emergency Dictatorship was capped strictly at six months.</p><p>Equally transformative, between 494 and 440 BC citizen-soldiers used disciplined secessions to Mons Sacer (494 and 449 BC) to build permanent counter-institutions. Plebeians won ten sacrosanct Tribunes of the Plebs protected by the <em>lex sacrata</em> and elected freely by geographic tribes in the <em>Concilium Plebis</em> (471 BC <em>Lex Publilia</em>), forced patricians to publish written law in the Twelve Tables (451–449 BC) after Terentilius Harsa's campaign, locked <em>plebiscita</em> and <em>provocatio</em> into the 449 BC Valerio-Horatian Laws, and legalised patrician-plebeian intermarriage under Gaius Canuleius in 445 BC.</p><p>Overall, therefore, while a narrow patrician aristocracy still dominated Rome's highest offices and wealth in 440 BC, the substance of Roman government had changed profoundly—from personal royal whim to annual elections, written bronze laws, and tribunician veto.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Assessing Roman government from 753 to 440 BC by who held top office versus how power was limited reveals a vital distinction: wealth and aristocratic birth undeniably kept executive leadership inside a narrow elite, yet claiming Rome changed &#39;only in name&#39; ignores the revolutionary shift from unchecked monarchy to law-bound Republican accountability.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Strong elite continuity certainly ran across the entire period. Under the legendary and Etruscan kings (753–509 BC), Romulus&#39; hereditary <em>patres</em> filled the Senate, while Servius Tullius&#39; Census and 193-century <em>Comitia Centuriata</em> weighted votes so 98 wealthy equites and Class I centuries could outvote poorer citizens before propertyless <em>capite censi</em> spoke. When Lucius Junius Brutus expelled Tarquinius Superbus in 509 BC, patrician consuls retained royal <em>imperium</em> on campaign, closed ranks to monopolise sacred auspices and the 300-strong Senate, and enforced <em>nexum</em> chains. Even down to 440 BC, patricians kept the consulship and new 443 BC Censorship closed, dominated Consular Tribune elections, and destroyed agrarian champion Spurius Cassius (485 BC) on charges of aiming at kingship.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet dismissing 509 BC and 494–440 BC as a mere name-change misses structural limits no king had ever accepted. In 509 BC, Rome replaced lifelong, unaccountable kingship—where Superbus had tried capital cases alone behind bodyguards—with two equal consuls holding mutual veto, strict one-year terms, the non-political <em>Rex Sacrorum</em>, and Publius Valerius Publicola&#39;s <em>provocatio</em> citizen appeal inside Rome. Even the emergency Dictatorship was capped strictly at six months.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Equally transformative, between 494 and 440 BC citizen-soldiers used disciplined secessions to Mons Sacer (494 and 449 BC) to build permanent counter-institutions. Plebeians won ten sacrosanct Tribunes of the Plebs protected by the <em>lex sacrata</em> and elected freely by geographic tribes in the <em>Concilium Plebis</em> (471 BC <em>Lex Publilia</em>), forced patricians to publish written law in the Twelve Tables (451–449 BC) after Terentilius Harsa&#39;s campaign, locked <em>plebiscita</em> and <em>provocatio</em> into the 449 BC Valerio-Horatian Laws, and legalised patrician-plebeian intermarriage under Gaius Canuleius in 445 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, while a narrow patrician aristocracy still dominated Rome&#39;s highest offices and wealth in 440 BC, the substance of Roman government had changed profoundly—from personal royal whim to annual elections, written bronze laws, and tribunician veto.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

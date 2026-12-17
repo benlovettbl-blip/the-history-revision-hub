@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Persian Empire, 559–465 BC — Key Topic 4: Xerxes I and the Invasion of Greece
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Persian Empire, 559–465 BC — Key Topic 4: Xerxes I and the Invasion of Greece
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section A (Period Study)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Greek Hoplite Fighting a Persian Warrior (Attic Red-Figure Kylix) (c. 480–470 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT4 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>How reliable is an Athenian symposium cup painted right after 480 BC as evidence for why Persian infantry struggled in narrow Greek passes?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Greek Hoplite Fighting a Persian Warrior (Attic Red-Figure Kylix) (c. 480–470 BC)) — Class Discussion:</strong> <em>How reliable is an Athenian symposium cup painted right after 480 BC as evidence for why Persian infantry struggled in narrow Greek passes?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Accession of Xerxes, Crushing Revolts and the Persian Army, 486–481 BC</td>
+          <td><strong>Artobazanes</strong> was born before Darius became king → Xerxes was born while Darius ruled to Cyrus&#39; daughter Atossa</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The 480 BC Invasion — Preparation, Journey, Thermopylae and Sack of Athens</td>
+          <td>To skip stormy Mount Athos cliffs → Xerxes dug a 1.2-mile canal wide enough for two triremes</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Salamis, Completing Persepolis and the Battle of Eurymedon, 480–465 BC</td>
+          <td><strong>Themistocles</strong> warned Eurybiades open seas suited Persia → threatened to sail 200 Athenian ships to Italy</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Textbook pp. 22–23</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Xerxes secure his throne and assemble Persia’s vast invasion army?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Royal Succession</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Xerxes secure the throne ahead of Artobazanes in 486 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Artobazanes</strong> was born before Darius became king → Xerxes was born while Darius ruled to Cyrus&#39; daughter Atossa</li><li>Exiled Spartan king <strong>Demaratus</strong> advised Xerxes to cite Spartan custom → reigning-king birth outranked an older brother</li><li>Xerxes&#39; Harem Inscription claims Darius chose him peacefully → kept power inside Cyrus&#39; family in <strong>486 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Crushing Revolts</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Xerxes handle the suppression of revolts in Babylonia and Egypt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>485 BC</strong>, Xerxes crushed Egypt&#39;s revolt → installed his harsher brother Achaemenes as satrap</li><li>General <strong>Megabyzus</strong> crushed two Babylonian revolts in <strong>484 BC</strong> → split the giant province and punished rebels</li><li>Clay tablets show Esagila stayed open after <strong>484 BC</strong> → disproves Herodotus&#39; claim Xerxes destroyed Babylon</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Decimal Army &amp; Immortals</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the Persian military organised around the 10,000 Immortals?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Iran&#39;s standing army marched in decimal units of 10, 100, <strong>1,000</strong>, and <strong>10,000</strong> → made command tidy</li><li>Every dead or sick Immortal was replaced at once → kept the elite unit at ten thousand</li><li>Gold and silver pomegranate spears marked the royal guard → backed by troops and ships from twenty satrapies</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Weapons &amp; Tactics</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the strengths and limits of Persian fighting techniques?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Front troops planted tall wicker <strong>spara</strong> shields → massed archers fired clouds of reed arrows behind them</li><li>Persian, Median, and Bactrian cavalry swept open flanks → infantry closed in with short spears and axes</li><li>Wearing felt caps and linen rather than bronze → Persian troops struggled in narrow valleys against hoplites</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Susa War Council</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Xerxes side with Mardonius over Artabanus to invade Greece?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cousin Mardonius urged invading Greece to avenge Sardis and Marathon → hoped to rule Europe himself</li><li>Wise uncle Artabanus warned against pride → feared narrow seas and hungry ground could trap huge armies</li><li>Beyond Herodotus&#39; night dreams, a new king had to honour Darius&#39; vow → prove himself in conquest</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Who was Xerxes I’s mother, linking him directly to Cyrus the Great? [1]<br>(b) Name the elder half-brother of Xerxes who also claimed the succession before Darius’ death. [1]<br>(c) State two rebellions that Xerxes suppressed between 486 and 484 BC before invading Greece. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Who was Xerxes I’s mother, linking him directly to Cyrus the Great? [1]<br>(b) Name the elder half-brother of Xerxes who also claimed the succession before Darius’ death. [1]<br>(c) State two rebellions that Xerxes suppressed between 486 and 484 BC before invading Greece. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Exact SPaG-ready names: Atossa, Artobazanes, and Egypt + Babylonia.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Queen Atossa (daughter of Cyrus the Great). [1]</p><p><strong>(b)</strong> Artobazanes. [1]</p><p><strong>(c)</strong> The revolt in Egypt (486–485 BC) [1] and the two revolts in Babylonia (484 BC) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Queen Atossa (daughter of Cyrus the Great). [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Artobazanes. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> The revolt in Egypt (486–485 BC) [1] and the two revolts in Babylonia (484 BC) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main features of Persian military organisation and fighting techniques under Darius and Xerxes. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main features of Persian military organisation and fighting techniques under Darius and Xerxes. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Pack in decimal units (10–10,000), the 10,000 Immortals, wicker spara shields + composite bows + shorter spears/light armour, elite cavalry, and Phoenician/Egyptian/Ionian fleets.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>The Persian army was organised on a decimal system of 10, 100, 1,000, and 10,000 men centred on a permanent Iranian standing core, led by the elite 10,000 Immortals (<em>Amrtaka</em>) whose numbers were instantly replenished whenever a soldier died or fell ill. Around this core, royal levies mobilised multi-ethnic troops from twenty satrapies alongside powerful Phoenician, Egyptian, and Ionian trireme fleets. In battle, Persian fighting techniques relied on mobility and firepower on open plains: front ranks planted woven wicker <em>spara</em> shields while massed archers loosed heavy arrow volleys before Median, Persian, and Bactrian cavalry outflanked the enemy—though lighter quilted linen and shorter spears left infantry vulnerable in narrow close combat against bronze Greek hoplites.</p>
+            <p class="wagoll-single-p">The Persian army was organised on a decimal system of 10, 100, 1,000, and 10,000 men centred on a permanent Iranian standing core, led by the elite 10,000 Immortals (<em>Amrtaka</em>) whose numbers were instantly replenished whenever a soldier died or fell ill. Around this core, royal levies mobilised multi-ethnic troops from twenty satrapies alongside powerful Phoenician, Egyptian, and Ionian trireme fleets. In battle, Persian fighting techniques relied on mobility and firepower on open plains: front ranks planted woven wicker <em>spara</em> shields while massed archers loosed heavy arrow volleys before Median, Persian, and Bactrian cavalry outflanked the enemy—though lighter quilted linen and shorter spears left infantry vulnerable in narrow close combat against bronze Greek hoplites.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Textbook pp. 24–25</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">483–480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Persian preparation overcome earlier sea and supply hazards?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>To skip stormy Mount Athos cliffs → Xerxes dug a 1.2-mile canal wide enough for two triremes</li><li>Workers bridged the River Strymon → stockpiled grain and salted meat across Thrace and Macedon</li><li>After a storm snapped his first cables → Xerxes whipped the sea and bridged <strong>Hellespont</strong> with <strong>674 ships</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring–Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the journey to Greece lead to the stand at Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Leaving Sardis in spring <strong>480 BC</strong>, Xerxes&#39; army crossed the <strong>Hellespont</strong> for seven days → realistic size 80,<strong>000–150</strong>,000</li><li>Feeding Xerxes&#39; travelling court nearly bankrupted Thracian towns → proved supply was Persia&#39;s hardest problem</li><li>Thirty-one Greek states united at Corinth → chose twin bottlenecks at <strong>Thermopylae</strong> pass and <strong>Artemisium</strong> sea</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Leonidas defeat Xerxes’ assaults on the first two days at Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Demaratus warned Xerxes that Spartans combed their long hair → meant they were ready to fight to death</li><li>Inside the narrow pass, Medes and Cissians&#39; wicker shields broke → beaten by locked bronze shields and long spears</li><li>Spartans faked retreats then spun round on Hydarnes&#39; Immortals → terrified Xerxes leaped three times from his throne</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Ephialtes enable Xerxes to win the Battle of Thermopylae?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Malian guide <strong>Ephialtes</strong> led Hydarnes&#39; Immortals along the Anopaea path → brushed past Phocian guards behind Greeks</li><li><strong>Leonidas</strong> sent most allies south to survive → stayed with 300 Spartans, 700 Thespians, and 400 Thebans</li><li>After <strong>Leonidas</strong> fell and spears broke on the hillock → Persian arrows overwhelmed them and opened Greece</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Athens survive evacuation during Xerxes’ sack of Athens?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Themistocles argued Delphi&#39;s wooden wall meant 200 triremes → persuaded Athenians to abandon their city</li><li>Women and children sailed to Troezen and Salamis → able-bodied Athenian men manned the waiting warships</li><li>Persians scaled the Acropolis cliff near Aglaurus&#39; shrine → killed holdouts and burned temples to avenge Sardis</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 7.211–213 (Fighting in the Pass of Thermopylae, August 480 BC)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Herodotus, Histories 7.211–213 (Fighting in the Pass of Thermopylae, August 480 BC)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Quote Passage A in green on Days 1–2 (narrow space, shorter spears, Spartan feigned retreats) + Ephialtes, AND add vital missing details (heavy Greek bronze armour, parallel sea guard at Artemisium, Phocians on Anopaea, and Leonidas dismissing allies to hold Day 3 with 700 Thespians!). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">Passage A first explains well why Persia’s numbers failed during Days 1–2.</span> Hydarnes’ elite <mark class="ocr-quote-green">"Immortals"</mark> failed inside <mark class="ocr-quote-green">"a narrow space using shorter spears than the Greeks"</mark>—<span class="ocr-ao1-span">though own knowledge adds that locked bronze shields and armour outmatched Persian wicker <em>spara</em> shields inside the fifty-foot pass, while 271 Greek ships at Artemisium blocked Persian coastal landings.</span></p><p><span class="ocr-ao2-span">Middle details convincingly highlight superior Spartan battlefield discipline.</span> Showing Spartans <mark class="ocr-quote-green">"pretended to flee"</mark> then <mark class="ocr-quote-green">"spun round"</mark> to strike pursuers <span class="ocr-ao1-span">fits King Leonidas’ trained 300 Spartans (who combed their hair outside the rebuilt Phocian wall), forcing Xerxes to leap thrice from his throne.</span></p><p><span class="ocr-ao2-span">Finally, Passage A pinpoints the turning point while omitting Day 3’s climax.</span> Though <mark class="ocr-quote-green">"Ephialtes"</mark> betrayed <mark class="ocr-quote-green">"the path leading over the mountain"</mark>, <span class="ocr-ao1-span">it stops before Hydarnes brushed past 1,000 Phocian guards on the Anopaea track, Leonidas sent most Peloponnesian allies south, and 300 Spartans, 700 Thespians, and 400 Thebans fell under Persian arrows.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Passage A first explains well why Persia’s numbers failed during Days 1–2.</span> Hydarnes’ elite <mark class="ocr-quote-green">&quot;Immortals&quot;</mark> failed inside <mark class="ocr-quote-green">&quot;a narrow space using shorter spears than the Greeks&quot;</mark>— though own knowledge adds that locked bronze shields and armour outmatched Persian wicker <em>spara</em> shields inside the fifty-foot pass, while 271 Greek ships at Artemisium blocked Persian coastal landings.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Middle details convincingly highlight superior Spartan battlefield discipline.</span> Showing Spartans <mark class="ocr-quote-green">&quot;pretended to flee&quot;</mark> then <mark class="ocr-quote-green">&quot;spun round&quot;</mark> to strike pursuers fits King Leonidas’ trained 300 Spartans (who combed their hair outside the rebuilt Phocian wall), forcing Xerxes to leap thrice from his throne.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Passage A pinpoints the turning point while omitting Day 3’s climax.</span> Though <mark class="ocr-quote-green">&quot;Ephialtes&quot;</mark> betrayed <mark class="ocr-quote-green">&quot;the path leading over the mountain&quot;</mark>, it stops before Hydarnes brushed past 1,000 Phocian guards on the Anopaea track, Leonidas sent most Peloponnesian allies south, and 300 Spartans, 700 Thespians, and 400 Thebans fell under Persian arrows.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 4 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -140,8 +326,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 1</td>
         <td style="font-weight: 700;">486–484 BC<br><span style="color:#0369a1;">Xerxes’ Accession &amp; Revolts</span> (KT 4.1)</td>
-        <td>Born to reigning Darius and Cyrus’ daughter Atossa (backed by Demaratus and XPf), Xerxes I succeeded peacefully ahead of Artobazanes in 486 BC.</td>
-        <td>Swiftly restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes was a decisive ruler before marching west.</td>
+        <td>Born to reigning Darius and Cyrus’ daughter Atossa (Demaratus; XPf), Xerxes I succeeded peacefully ahead of Artobazanes in 486 BC.</td>
+        <td>Restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes decisive before marching west.</td>
       </tr>
 
       <tr>
@@ -168,8 +354,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">Sept 480 BC<br><span style="color:#0369a1;">The Battle of Salamis</span> (KT 4.3)</td>
-        <td>Ignoring Queen Artemisia, Xerxes believed Sicinnus’ night message that Greeks were fleeing and kept tired crews rowing all night to seal the channels.</td>
-        <td>Losing naval mastery forced Xerxes back to Sardis leaving Mardonius, whom Pausanias killed at Plataea alongside Mycale in 479 BC.</td>
+        <td>Ignoring Queen Artemisia, Xerxes trusted Sicinnus’ ruse that Greeks were fleeing, rowing tired crews all night to block the straits.</td>
+        <td>Losing naval mastery drove Xerxes to Sardis, leaving Mardonius to fall under Pausanias at Plataea beside Mycale (479 BC).</td>
       </tr>
 
       <tr>
@@ -181,7 +367,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 4.3 &bull; Textbook pp. 26–27</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Themistocles lure Xerxes into the narrow Straits of Salamis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Themistocles</strong> warned Eurybiades open seas suited Persia → threatened to sail 200 Athenian ships to Italy</li><li>Queen <strong>Artemisia</strong> urged Xerxes to avoid sea battle → march on Corinth to scatter Greek allies</li><li>Slave Sicinnus secretly told Xerxes Greeks were fleeing → exhausted Persian rowers patrolled all night</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 480 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the larger Persian fleet lose the Battle of Salamis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Xerxes watched from Mount Aegaleos → 380 Greek triremes drove bronze rams straight into Persia&#39;s crowded front</li><li>Persia&#39;s larger fleet jammed hull-against-hull → eager rear captains crushed retreating Phoenician and Cypriot oars</li><li>Xerxes&#39; brother Ariabignes died fighting and Aristides cleared Psyttaleia → Greeks trapped wrecks like tunny-fish</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">480–479 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Plataea and Mycale in 479 BC end the invasion of Greece?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing for Hellespont bridges and Asia Minor → Xerxes took <strong>Artemisia</strong>&#39;s advice and returned to Sardis</li><li>In <strong>479 BC</strong>, Spartan regent Pausanias led united hoplites at Plataea → killed Mardonius on horseback</li><li>The same day at Cape Mycale, Greeks stormed Persia&#39;s beached camp → sparked a second Ionian revolt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">479–465 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Xerxes’ completion of Darius’ building projects demonstrate?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>While Greeks claimed Xerxes hid in palace intrigue → he ruled nineteen of twenty provinces in steady peace</li><li>Xerxes finished Darius&#39; Apadana and built the <strong>Gate of All Nations</strong> → guarded by colossal winged bulls</li><li>Raising Hadish Palace and starting the Hall of a Hundred Columns → proved Persia stayed vastly rich</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 469–465 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What followed the Battle of Eurymedon up to Xerxes’ death in 465 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Around 469 or <strong>466 BC</strong>, Athenian commander <strong>Cimon</strong> captured <strong>200 ships</strong> → routed Persia&#39;s land camp same day</li><li>Plutarch claimed Eurymedon forced a peace barring Persian ships → historians still debate if a formal treaty existed</li><li>In August <strong>465 BC</strong>, guard chief Artabanus assassinated Xerxes → Persia&#39;s massive empire still survived intact</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Cimon 13 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain how far defeats against the Greeks between 480 and 465 BC weakened Xerxes I’s rule over the Persian Empire. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Cimon 13 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain how far defeats against the Greeks between 480 and 465 BC weakened Xerxes I’s rule over the Persian Empire. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Balance real western naval/Aegean rollback (Salamis, Plataea, Mycale, Delian League, Eurymedon in Passage A) against unbroken core strength (Athens burned for Sardis, Egypt/Babylon quiet after 484 BC, Persepolis Gate of All Nations &amp; 100 Columns). Remember: ZERO provenance/reliability marks on Period Study Q3/Q4, and Section A has NO prescribed sources booklet.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p><span class="ocr-ao2-span">Along Persia’s western Aegean borderlands, Passage A confirms Greek victories permanently ended westward expansion between 480 and 465 BC.</span> After Greek bronze rams smashed Xerxes’ crowded fleet at <mark class="ocr-quote-green">"Salamis at sea"</mark> (480 BC) and Pausanias’ hoplites killed Mardonius at <mark class="ocr-quote-green">"Plataea on land"</mark> alongside Mycale (479 BC), Persia lost Thrace, Macedon, and coastal Ionian tribute to Athens’ Delian League. <span class="ocr-ao1-span">When Xerxes later massed 200 Phoenician ships, Cimon’s <mark class="ocr-quote-green">"two victories in a single day"</mark> at Eurymedon kept royal fleets <mark class="ocr-quote-green">"aloof from Greece"</mark> east of the <mark class="ocr-quote-green">"Chelidonian islands"</mark>.</span></p><p><span class="ocr-ao2-span">From Susa and Persepolis, however, these distant setbacks barely shook Xerxes’ royal prestige.</span> <span class="ocr-ao1-span">In 480 BC, Xerxes had killed Spartan King Leonidas at Thermopylae and burned the Athenian Acropolis in direct payback for Sardis before marching home calmly to Sardis on Queen Artemisia’s advice—allowing him to claim Darius’ vow fulfilled.</span></p><p><span class="ocr-ao2-span">Above all, internal peace and monumental building prove Persia’s core remained wealthy and secure up to 465 BC.</span> <span class="ocr-ao1-span">Having crushed Egypt (485 BC) and Babylon (484 BC) early on, Xerxes ruled nineteen provinces without major revolts, completing Darius’ Apadana and raising the Gate of All Nations (XPa), Hadish palace, and Hall of a Hundred Columns.</span></p><p><span class="ocr-ao2-span">Overall, Greek defeats rolled back Persia’s far-western Aegean frontier, yet left Xerxes’ vast empire from Egypt to India intact until guard chief Artabanus assassinated him in August 465 BC.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Along Persia’s western Aegean borderlands, Passage A confirms Greek victories permanently ended westward expansion between 480 and 465 BC.</span> After Greek bronze rams smashed Xerxes’ crowded fleet at <mark class="ocr-quote-green">&quot;Salamis at sea&quot;</mark> (480 BC) and Pausanias’ hoplites killed Mardonius at <mark class="ocr-quote-green">&quot;Plataea on land&quot;</mark> alongside Mycale (479 BC), Persia lost Thrace, Macedon, and coastal Ionian tribute to Athens’ Delian League. When Xerxes later massed 200 Phoenician ships, Cimon’s <mark class="ocr-quote-green">&quot;two victories in a single day&quot;</mark> at Eurymedon kept royal fleets <mark class="ocr-quote-green">&quot;aloof from Greece&quot;</mark> east of the <mark class="ocr-quote-green">&quot;Chelidonian islands&quot;</mark>.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>From Susa and Persepolis, however, these distant setbacks barely shook Xerxes’ royal prestige.</span> In 480 BC, Xerxes had killed Spartan King Leonidas at Thermopylae and burned the Athenian Acropolis in direct payback for Sardis before marching home calmly to Sardis on Queen Artemisia’s advice—allowing him to claim Darius’ vow fulfilled.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Above all, internal peace and monumental building prove Persia’s core remained wealthy and secure up to 465 BC.</span> Having crushed Egypt (485 BC) and Babylon (484 BC) early on, Xerxes ruled nineteen provinces without major revolts, completing Darius’ Apadana and raising the Gate of All Nations (XPa), Hadish palace, and Hall of a Hundred Columns.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, Greek defeats rolled back Persia’s far-western Aegean frontier, yet left Xerxes’ vast empire from Egypt to India intact until guard chief Artabanus assassinated him in August 465 BC.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -265,7 +519,7 @@
         <tbody>
       <tr>
         <td style="font-weight: 700; width: 36%;">486–484 BC: Born in the Purple and Crushing Egypt and Babylonia</td>
-        <td>Putting core provinces first, Xerxes crushed Egypt by 485 BC (under brother Achaemenes), sent Megabyzus to crush Babylonia (484 BC), and issued the Daiva Inscription. → Swiftly restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes was a decisive ruler before marching west.</td>
+        <td>Securing core lands first, Xerxes crushed Egypt (485 BC, under Achaemenes) and sent Megabyzus against Babylonia (484 BC), issuing the Daiva Inscription. → Restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes decisive before marching west.</td>
       </tr>
 
       <tr>
@@ -275,12 +529,12 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">Sept 480 BC: Sicinnus’ Ruse and Greek Trireme Victory in the Narrow Straits</td>
-        <td>Jammed inside narrow water under Xerxes’ gaze on Mount Aegaleos, crowded Persian ships sheared oars and were shattered by ~378 heavier Greek bronze rams (Aeschylus, 472 BC). → Losing naval mastery forced Xerxes back to Sardis leaving Mardonius, whom Pausanias killed at Plataea alongside Mycale in 479 BC.</td>
+        <td>Jammed under Xerxes’ gaze on Mount Aegaleos, crowded Persian ships were shattered by ~378 heavier Greek bronze rams (Aeschylus, 472 BC). → Losing naval mastery drove Xerxes to Sardis, leaving Mardonius to fall under Pausanias at Plataea beside Mycale (479 BC).</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -290,11 +544,55 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Ultimate whole-course J198/01 Section A capstone essay! Cover ALL FOUR kings (Cyrus, Cambyses, Darius, Xerxes) across expansion, treatment of subject cultures, and royal architecture/religion to smash Level 5! Write thematically comparing kings side-by-side (never king-by-king biographies), stop strictly at 465 BC, avoid Parthenon confusion, and earn up to +5 SPaG!</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>To judge whether Cyrus the Great and Darius I were great empire-builders while Cambyses II and Xerxes I were failures between 559 and 465 BC, we must measure all four kings against the same criteria: territorial expansion and security, provincial governance, and royal building. Comparing all four thematically shows that while Cyrus and Darius were Persia’s most transformative architects, calling Cambyses and Xerxes "failures" echoes hostile Greek stories rather than imperial reality.</p><p>In military expansion and frontier defence, all four reigns blended triumph with setbacks. Cyrus (559–530 BC) rose from Anshan to conquer Media (550 BC), Lydia (c. 546 BC), and Babylon (539 BC), yet died fighting Queen Tomyris’ Massagetae. Similarly, Darius (522–486 BC) crushed nine rebels, annexed gold-rich India (360 talents yearly), Samos, and Thrace, yet retreated from Scythia (c. 513 BC) and lost at Marathon (490 BC). Far from failing, Cambyses (530–522 BC) forged Persia’s first Mediterranean fleet and Arabian camel-supply across Sinai to conquer mighty Egypt at Pelusium and Memphis (525 BC), losing only desert pushes toward Kush and Siwa. Even Xerxes (486–465 BC), though beaten at Salamis (480 BC), Plataea (479 BC), and Cimon’s Eurymedon (c. 466 BC), crushed Egypt and Babylon (485–484 BC), cut Mount Athos, bridged the Hellespont, won Thermopylae, and burned Athens for Sardis.</p><p>In provincial governance and treatment of subject cultures, continuity again outweighs contrast. Cyrus’ celebrated toleration—sparing Astyages, issuing the Cyrus Cylinder, and freeing Jewish exiles in 538 BC—was actively copied by Cambyses, whose Udjahorresnet statue ("Mesuti-Re") and 524 BC Saqqara Apis Stele refute Herodotus’ bull-stabbing myth even if temple subsidy cuts angered priests. Darius institutionalised this order across twenty fixed-tribute satrapies, gold Darics, and the 1,677-mile Royal Road; while Xerxes kept nineteen satrapies peaceful after 484 BC, despite Herodotus’ claims of harshness and his stern Daiva Inscription (XPh).</p><p>Finally, royal monuments confirm unbroken Achaemenid strength up to 465 BC. Cyrus pioneered multicultural stone building at Pasargadae, and Darius launched Susa, the Egyptian canal, and Persepolis; yet Xerxes completed Darius’ Apadana and built the Gate of All Nations (XPa) and Hall of a Hundred Columns—leaving an intact superpower at his assassination in 465 BC. Overall, therefore, Cyrus founded and Darius institutionalised the empire, but Cambyses’ conquest of Egypt and Xerxes’ preservation of the imperial core prove neither was a failure.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>To judge whether Cyrus the Great and Darius I were great empire-builders while Cambyses II and Xerxes I were failures between 559 and 465 BC, we must measure all four kings against the same criteria: territorial expansion and security, provincial governance, and royal building. Comparing all four thematically shows that while Cyrus and Darius were Persia’s most transformative architects, calling Cambyses and Xerxes &quot;failures&quot; echoes hostile Greek stories rather than imperial reality.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>In military expansion and frontier defence, all four reigns blended triumph with setbacks. Cyrus (559–530 BC) rose from Anshan to conquer Media (550 BC), Lydia (c. 546 BC), and Babylon (539 BC), yet died fighting Queen Tomyris’ Massagetae. Similarly, Darius (522–486 BC) crushed nine rebels, annexed gold-rich India (360 talents yearly), Samos, and Thrace, yet retreated from Scythia (c. 513 BC) and lost at Marathon (490 BC). Far from failing, Cambyses (530–522 BC) forged Persia’s first Mediterranean fleet and Arabian camel-supply across Sinai to conquer mighty Egypt at Pelusium and Memphis (525 BC), losing only desert pushes toward Kush and Siwa. Even Xerxes (486–465 BC), though beaten at Salamis (480 BC), Plataea (479 BC), and Cimon’s Eurymedon (c. 466 BC), crushed Egypt and Babylon (485–484 BC), cut Mount Athos, bridged the Hellespont, won Thermopylae, and burned Athens for Sardis.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>In provincial governance and treatment of subject cultures, continuity again outweighs contrast. Cyrus’ celebrated toleration—sparing Astyages, issuing the Cyrus Cylinder, and freeing Jewish exiles in 538 BC—was actively copied by Cambyses, whose Udjahorresnet statue (&quot;Mesuti-Re&quot;) and 524 BC Saqqara Apis Stele refute Herodotus’ bull-stabbing myth even if temple subsidy cuts angered priests. Darius institutionalised this order across twenty fixed-tribute satrapies, gold Darics, and the 1,677-mile Royal Road; while Xerxes kept nineteen satrapies peaceful after 484 BC, despite Herodotus’ claims of harshness and his stern Daiva Inscription (XPh).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, royal monuments confirm unbroken Achaemenid strength up to 465 BC. Cyrus pioneered multicultural stone building at Pasargadae, and Darius launched Susa, the Egyptian canal, and Persepolis; yet Xerxes completed Darius’ Apadana and built the Gate of All Nations (XPa) and Hall of a Hundred Columns—leaving an intact superpower at his assassination in 465 BC. Overall, therefore, Cyrus founded and Darius institutionalised the empire, but Cambyses’ conquest of Egypt and Xerxes’ preservation of the imperial core prove neither was a failure.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

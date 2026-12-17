@@ -151,13 +151,43 @@
     body { margin: 0; }
     .kt-break { page-break-before: always; break-before: page; }
   }
+  
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #15803d; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #15803d; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
 </style>
 </head>
 <body>
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 4: Economic and Social Changes, 1924–41
@@ -189,7 +219,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 4: Economic and Social Changes, 1924–41 (1924–1941)</span>
@@ -262,7 +292,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 4.1 &bull; Paper 3 Section A Enquiry</span>
@@ -290,31 +320,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1929</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Stalin end the NEP and launch collective farming in 1929?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stalin ended the NEP in 1928–29 → needed cheap state bread for millions of new city workers</li><li>Moscow needed surplus wheat exports to buy Western machinery → pushed giant collective kolkhoz farms with shared tractors</li><li>Merging tiny family strips into kolkhozes → shattered private capitalist farming and peasant independence</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[13.1] Between <strong>1928</strong> and <strong>1929</strong>, Stalin abruptly ended Lenin’s NEP to transform Soviet agriculture.</li><li>His Five-Year Plans needed millions of new city workers fed on cheap state bread.</li><li>Moscow also had to export surplus wheat abroad to buy Western machinery.</li><li>[13.2] Stalin’s reasons for collectivisation were ideological too.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1929 – 1932</div></td>
           <td style="width: 34%; font-weight: 700;">How were collectives organised and controlled through tractor stations?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Moscow sent 25,000 urban activists and OGPU police into villages → forced over ninety per cent of land into kolkhozes</li><li>On every kolkhoz, state grain quotas came first → peasants split whatever small workday pay remained</li><li>2,500 Machine Tractor Stations rented out tractors for high fees → housed political officers watching every harvest</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[13.3] The organisation of collectives relied on fierce coercion.</li><li>In late <strong>1929</strong>, Moscow sent <strong>25,000</strong> fanatical urban activists alongside OGPU police into villages.</li><li>Peasants were forced to sign away strips, ploughs and horses into giant kolkhozes —covering over ninety per cent of farmland by <strong>1937</strong>.</li><li>[13.4] On a kolkhoz, state grain quotas always came first while families shared leftover workday pay.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1929 – 1933</div></td>
           <td style="width: 34%; font-weight: 700;">How did the attack on the kulaks harm farming during collectivisation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stalin ordered kulaks wiped out in December 1929 → trapped anyone owning two cows or a tin roof</li><li>OGPU squads shot resisters and packed 1.8 million people onto cattle trains → exiled them to Siberia and Kazakhstan</li><li>Deporting Russia&#39;s hardest-working farmers wrecked local knowledge → crippled kolkhoz harvests across the USSR</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[13.5] To frighten hesitant villagers, Stalin launched a ruthless attack on the kulaks in <strong>December 1929</strong>, ordering them liquidated as a class.</li><li>Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof.</li><li>Jealous neighbours and Party quotas soon condemned ordinary hardworking families.</li><li>[13.6] OGPU squads smashed doors, stripped families of warm coats and shot resisters.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1930 – 1933</div></td>
           <td style="width: 34%; font-weight: 700;">How did peasants oppose collectivisation and damage farm output?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Women led pitchfork bab&#39;i bunty riots while villagers burned barns → soldiers hesitated to shoot protesting mothers</li><li>Peasants slaughtered livestock rather than hand animals over unpaid → horses halved and sheep fell by two-thirds</li><li>Alarmed in March 1930, Stalin blamed local bosses in Dizzy with Success → briefly paused before forcing everyone back</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[13.7] Collectivisation faced widespread opposition across Soviet villages.</li><li>Women often led bab’i bunty surrounding officials with pitchforks because soldiers hesitated to shoot mothers.</li><li>Elsewhere, angry villagers burned kolkhoz barns and murdered Party enforcers.</li><li>[13.8] Most devastatingly, peasants butchered their animals rather than surrender them unpaid.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1932 – 1933</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the 1932–33 Ukrainian famine so deadly for villages?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Blaming Ukrainian sabotage, Moscow enforced impossible grain quotas in 1932–33 → killed up to seven million people</li><li>The Law of Five Ears punished gleaning with shooting → NKVD troops cordoned railways to trap starving families</li><li>While four million Ukrainians starved, ships exported grain abroad → state seizures doubled to feed factory towns</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[13.9] The grim peak struck in <strong>1932–33</strong> with the catastrophic Famine in Ukraine, Kazakhstan and southern Russia.</li><li>Suspecting Ukrainian sabotage despite falling yields, Moscow kept enforcing impossible grain quotas.</li><li>Blacklisted villages lost food supplies, and the &quot;Law of Five Ears&quot; punished picking fallen wheat with shooting.</li><li>[13.10] NKVD troops cordoned railways to trap starving families while ships exported wheat overseas for factory machines.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -337,7 +367,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was Stalin’s violent attack on the kulaks. Ordering their “liquidation as a class” in December 1929, OGPU squads branded hardworking farmers owning two cows as kulaks, shot resisters, and crammed roughly 1.8 million people onto cattle trains bound for Siberia, the Urals, and Kazakhstan. Stripping villages of experienced agricultural organisers wrecked farming skills across new kolkhozes. Therefore, destroying productive farmers crippled harvests and drove livestock losses between 1929 and 1933.</p><p>A second reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was excessive state grain quotas. Determined to feed growing factory cities and export wheat for Western machinery, Moscow doubled grain seizures even as yields lagged. In 1932–33, officials blacklisted struggling Ukrainian villages, imposed the “Law of Five Ears” punishing picking fallen wheat with shooting, and used NKVD troops to cordon railways—causing the Holodomor where up to seven million died, including four million in Ukraine. Consequently, state seizures turned declining harvests into catastrophic famine.</p><p>A final reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was widespread peasant resistance and chaotic organisation. Rather than hand animals unpaid to 25,000 unskilled urban activists or rent costly tractors from Machine Tractor Stations, peasants rioted and butchered livestock—halving horses to 16 million, nearly halving cattle, and cutting sheep by two-thirds. As a result, mass slaughter and mismanagement deepened agricultural collapse, explaining why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was Stalin’s violent attack on the kulaks. Ordering their “liquidation as a class” in December 1929, OGPU squads branded hardworking farmers owning two cows as kulaks, shot resisters, and crammed roughly 1.8 million people onto cattle trains bound for Siberia, the Urals, and Kazakhstan. Stripping villages of experienced agricultural organisers wrecked farming skills across new kolkhozes. Therefore, destroying productive farmers crippled harvests and drove livestock losses between 1929 and 1933.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was excessive state grain quotas. Determined to feed growing factory cities and export wheat for Western machinery, Moscow doubled grain seizures even as yields lagged. In 1932–33, officials blacklisted struggling Ukrainian villages, imposed the “Law of Five Ears” punishing picking fallen wheat with shooting, and used NKVD troops to cordon railways—causing the Holodomor where up to seven million died, including four million in Ukraine. Consequently, state seizures turned declining harvests into catastrophic famine.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason collectivisation led to catastrophic famine and livestock losses between 1929 and 1933 was widespread peasant resistance and chaotic organisation. Rather than hand animals unpaid to 25,000 unskilled urban activists or rent costly tractors from Machine Tractor Stations, peasants rioted and butchered livestock—halving horses to 16 million, nearly halving cattle, and cutting sheep by two-thirds. As a result, mass slaughter and mismanagement deepened agricultural collapse, explaining why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933.</p>
+      </div>
         </div>
       </div>
 
@@ -356,11 +400,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that Moscow refused to lower state demands when harvests dropped, shown by forced procurement staying at 22.8 million tons in 1931 and bouncing back to 22.7 million tons in 1933 even as harvests fell.</p><p>Second, I can infer that Ukrainian farmers were stripped heavily to feed the rest of the USSR, supported by 4.234 million tons taken from Ukraine in 1932 and 6.261 million tons in 1933.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Moscow refused to lower state demands when harvests dropped, shown by forced procurement staying at 22.8 million tons in 1931 and bouncing back to 22.7 million tons in 1933 even as harvests fell.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that Ukrainian farmers were stripped heavily to feed the rest of the USSR, supported by 4.234 million tons taken from Ukraine in 1932 and 6.261 million tons in 1933.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 4.2 &bull; Paper 3 Section A Enquiry</span>
@@ -388,31 +441,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1931</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Stalin launch rapid industrialisation and replace the NEP?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Lagging behind Britain, Germany, and the USA → Stalin warned Russia had ten years before enemies crushed it</li><li>Socialism in One Country needed domestic steel, tractors, and tanks → built heavy industry without foreign capitalist loans</li><li>Replacing small NEP workshops grew the industrial working class → proved Soviet planning beat Western Depression unemployment</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[14.1] Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP.</li><li>By <strong>1928</strong> Soviet iron and coal lagged far behind Britain, Germany and the USA.</li><li>In <strong>1931</strong> Stalin warned: &quot;We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.&quot; [14.2] Economically, &quot;Socialism in One Country&quot; needed steel, tractors and tanks made at home without capitalist loans.</li><li>Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">How did Gosplan steer the three Five-Year Plans between 1928 and 1941?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Central agency Gosplan replaced free market prices → set binding tonnage quotas for every Soviet coal mine and mill</li><li>The 1928–32 First Plan built coal, iron, and steel → the 1933–37 Second Plan expanded railways, power, and Metro</li><li>Hitler&#39;s rise forced the 1938–41 Third Plan into tanks and aircraft → cut short by Germany&#39;s 1941 invasion</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[14.3] Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans.</li><li>Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill.</li><li>Managers were even ordered to hit First Plan goals in four years.</li><li>[14.4] The First Plan prioritised heavy foundations: coal, iron, steel and oil.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1940</div></td>
           <td style="width: 34%; font-weight: 700;">What major successes did Stalin’s Five-Year Plans achieve by 1941?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By 1940 Soviet coal quadrupled to 166 million tonnes → steel reached 18 million and electricity grew tenfold</li><li>Giant works rose at Magnitogorsk, Kuznetsk, and the Dnieproges dam → lifted the USSR to Europe&#39;s second giant</li><li>Building steel and tractor plants east of the Urals → protected war output when Germany invaded in 1941</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[14.5] By crude output, the Five-Year Plans achieved remarkable successes.</li><li>Between <strong>1928</strong> and <strong>1940</strong>, Soviet coal quadrupled from <strong>35 million</strong> to 166 million tonnes while steel soared to 18 million tonnes.</li><li>Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant.</li><li>[14.6] Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1929 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">What failures and human costs hid behind Five-Year Plan output?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Measuring targets by weight led factories to make huge unusable bolts and brittle tractors → managers faked books</li><li>Chasing steel targets starved ordinary shops → clothes, shoes, and soap stayed scarce across Soviet cities</li><li>25,000 Gulag prisoners died digging the Belomor Canal by hand → ended up too shallow for battleships</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[14.7] Yet behind booming Five-Year Plan totals lay major failures.</li><li>Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts.</li><li>Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short.</li><li>[14.8] Megaprojects also relied heavily on lethal Gulag forced labour.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1935 – 1940</div></td>
           <td style="width: 34%; font-weight: 700;">What was the Stakhanovite Movement, and how did factory workers react to it?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In August 1935 Alexei Stakhanov cut 102 tonnes in one shift → helpers secretly cleared coal behind him</li><li>Stakhanovite stars won medals, cash bonuses, and scarce Moscow flats → pushed to inspire non-stop effort</li><li>Gosplan raised daily factory targets up to thirty per cent → angry workers sometimes smashed Stakhanovites&#39; tools</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[14.9] In <strong>August 1935</strong>, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota.</li><li>Seizing this feat, Stalin launched the Stakhanovite Movement.</li><li>Record-breakers won medals, bonuses and scarce Moscow flats to inspire non-stop socialist effort.</li><li>[14.10] Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -435,7 +488,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was central planning by Gosplan. Rejecting market prices, Gosplan set binding tonnage quotas across three Five-Year Plans, sacrificing consumer goods like shoes and soap to pour capital into heavy foundations. Building giant sites such as Magnitogorsk steelworks, Kuznetsk mines, and the Dnieproges dam—and placing plants safely east of the Urals—helped Soviet coal quadruple from 35 million to 166 million tonnes and electricity surge nearly tenfold by 1940. Therefore, concentrated state planning drove rapid industrial growth despite shortages and brittle output.</p><p>A second reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was the Stakhanovite Movement. After Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one shift in August 1935, Stalin rewarded record-breakers with medals, bonuses, and scarce flats. Although Stakhanov’s shift was staged with extra helpers and angry workers sometimes smashed tools, Gosplan raised targets up to thirty per cent across mines and factories. Consequently, relentless piece-rate pressure squeezed higher output despite resentment, explaining why rapid growth continued despite serious failures.</p><p>A final reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was massive labour mobilisation and lethal Gulag coercion. Driven by Stalin’s 1931 warning to catch up with Western powers in ten years, Moscow directed millions of collective-farm peasants into new industrial cities while deploying forced prison labour on megaprojects such as the Belomor Canal, where 126,000 zeks worked and 25,000 died. As a result, unlimited labour and state coercion produced rapid industrial growth despite colossal waste and human suffering.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was central planning by Gosplan. Rejecting market prices, Gosplan set binding tonnage quotas across three Five-Year Plans, sacrificing consumer goods like shoes and soap to pour capital into heavy foundations. Building giant sites such as Magnitogorsk steelworks, Kuznetsk mines, and the Dnieproges dam—and placing plants safely east of the Urals—helped Soviet coal quadruple from 35 million to 166 million tonnes and electricity surge nearly tenfold by 1940. Therefore, concentrated state planning drove rapid industrial growth despite shortages and brittle output.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was the Stakhanovite Movement. After Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one shift in August 1935, Stalin rewarded record-breakers with medals, bonuses, and scarce flats. Although Stakhanov’s shift was staged with extra helpers and angry workers sometimes smashed tools, Gosplan raised targets up to thirty per cent across mines and factories. Consequently, relentless piece-rate pressure squeezed higher output despite resentment, explaining why rapid growth continued despite serious failures.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures was massive labour mobilisation and lethal Gulag coercion. Driven by Stalin’s 1931 warning to catch up with Western powers in ten years, Moscow directed millions of collective-farm peasants into new industrial cities while deploying forced prison labour on megaprojects such as the Belomor Canal, where 126,000 zeks worked and 25,000 died. As a result, unlimited labour and state coercion produced rapid industrial growth despite colossal waste and human suffering.</p>
+      </div>
         </div>
       </div>
 
@@ -454,11 +521,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that workers endured life-threatening cold and fatal neglect of safety, shown by “illiterate peasants in bark shoes” pouring concrete at “forty degrees below zero without proper gloves or safety harnesses.”</p><p>Second, I can infer that Soviet propaganda masked constant workplace deaths to drive production forward, supported by “loudspeakers blasted triumphant music” even as men “slipped off high steel girders to their deaths.”</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that workers endured life-threatening cold and fatal neglect of safety, shown by “illiterate peasants in bark shoes” pouring concrete at “forty degrees below zero without proper gloves or safety harnesses.”</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that Soviet propaganda masked constant workplace deaths to drive production forward, supported by “loudspeakers blasted triumphant music” even as men “slipped off high steel girders to their deaths.”</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 4.3 &bull; Paper 3 Section A Enquiry</span>
@@ -486,31 +562,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1938</div></td>
           <td style="width: 34%; font-weight: 700;">What were daily living conditions like inside overcrowded 1930s towns?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Twenty million peasants doubled city populations by 1939 → Gosplan built steel mills instead of new flats</li><li>City families squeezed into single kommunalka rooms → shared one stove, toilet, and corridor with strangers</li><li>Magnitogorsk workers froze in mud barracks without water → rationing from 1929–35 forced hours in bread queues</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[15.1] Between <strong>1926</strong> and <strong>1939</strong>, the USSR’s urban population doubled as twenty million peasants moved into expanding towns.</li><li>Yet Gosplan poured concrete into steel mills rather than flats.</li><li>In Moscow and Leningrad, families squeezed into cramped kommunalki —sharing one stove, toilet and corridor between crowded single rooms.</li><li>[15.2] In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1932 – 1940</div></td>
           <td style="width: 34%; font-weight: 700;">How did factory working conditions and discipline tighten between 1930 and 1940?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>To stop workers quitting harsh plants, Moscow introduced urban internal passports in 1932 → added labour books in 1938</li><li>Unemployment pay ended in 1930 and strikes stayed banned → broken tools risked arrest for sabotage</li><li>June 1940 decrees imposed seven-day shifts → made arriving over twenty minutes late a prison crime</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[15.3] Early working conditions mixed full employment with exhausting hours and strict control.</li><li>High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports in <strong>December 1932</strong>.</li><li>From <strong>1938</strong>, bosses held every worker’s labour book to prevent quitting without permission.</li><li>[15.4] Workplace penalties grew tougher as European war approached.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1929 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">Why were living conditions much harsher in the countryside than in towns?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Collective farmers were denied 1932 internal passports → legally tied families to their kolkhoz without manager permits</li><li>Villagers received no fixed cash wages → survived on leftover grain after state quotas and tractor fees</li><li>Most villages lacked electricity, paved roads, or hospitals by 1940 → families lived off tiny half-acre cottage gardens</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[15.5] Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens.</li><li>Collective farmers were denied <strong>1932</strong> internal passports, tying families legally to their kolkhoz unless granted rare manager permits.</li><li>[15.6] Villagers received no fixed wages—only leftover grain after state quotas and tractor fees.</li><li>Most rural districts lacked electricity, paved roads or hospitals even by <strong>1940</strong>.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1930s</div></td>
           <td style="width: 34%; font-weight: 700;">How did Stalinism create differing experiences across Soviet social groups?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Stalin condemned equal pay in 1931 → sharp wealth gaps grew despite 1936 classless claims</li><li>Senior Party nomenklatura, top engineers, and officers thrived → enjoyed chauffeur cars, country dachas, and special clinics</li><li>Curtained closed stores sold elites butter and silk → while collective farmers and Gulag prisoners stayed at the bottom</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[15.7] Despite claiming classlessness in the <strong>1936</strong> Constitution, Stalinism brought starkly differing experiences across social groups after Stalin attacked equal pay in <strong>1931</strong>.</li><li>At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites.</li><li>[15.8] Above average labourers rose a new elite of engineers, army officers and senior Party officials.</li><li>Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country dachas and Kremlin clinics.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1933 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">What genuine living standard gains did many urban workers see by 1940?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Between 1928 and 1940 doctor numbers tripled and hospital beds doubled → cut typhus and cholera sharply</li><li>Full employment wiped out dole queues → factory sports halls, cheap cinema, and Crimean health passes grew</li><li>Opened in May 1935, chandelier-lit Moscow Metro stations → gave tired commuters marble Palaces for the People</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[15.9] Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities.</li><li>Between <strong>1928</strong> and <strong>1940</strong>, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera.</li><li>Full employment also wiped out 1920s dole queues.</li><li>[15.10] Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -533,7 +609,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was acute housing and food shortages in towns. Between 1926 and 1939, twenty million migrants doubled the urban population while Gosplan funded blast furnaces instead of flats. Consequently, city families squeezed into cramped <em>kommunalki</em> sharing one stove or endured freezing mud barracks at Magnitogorsk without running water, while rationing until 1935 caused exhausting bread queues. Therefore, rapid urbanisation severely lowered everyday living standards despite new public monuments like the 1935 Moscow Metro.</p><p>A second reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was harsh workplace laws and the passport system. Ending unemployment pay in 1930 and banning strikes, Moscow introduced urban internal passports in December 1932 and employer-held labour books in 1938 to stop job-hopping, while June 1940 decrees criminalised arriving twenty minutes late. Worse still, collective farmers were denied passports, tying them legally to their kolkhoz. Consequently, strict state coercion worsened working conditions for ordinary citizens across town and country.</p><p>A final reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was rural neglect and widening inequality after Stalin attacked equal pay in 1931. While doctors tripled and Stakhanovites or <em>nomenklatura</em> officials enjoyed country dachas and curtained “closed stores”, most villages lacked paved roads or electricity by 1940 and survived on tiny half-acre plots without fixed wages. As a result, unequal rewards and neglected villages left living conditions bleak for ordinary citizens despite urban welfare gains.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was acute housing and food shortages in towns. Between 1926 and 1939, twenty million migrants doubled the urban population while Gosplan funded blast furnaces instead of flats. Consequently, city families squeezed into cramped <em>kommunalki</em> sharing one stove or endured freezing mud barracks at Magnitogorsk without running water, while rationing until 1935 caused exhausting bread queues. Therefore, rapid urbanisation severely lowered everyday living standards despite new public monuments like the 1935 Moscow Metro.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was harsh workplace laws and the passport system. Ending unemployment pay in 1930 and banning strikes, Moscow introduced urban internal passports in December 1932 and employer-held labour books in 1938 to stop job-hopping, while June 1940 decrees criminalised arriving twenty minutes late. Worse still, collective farmers were denied passports, tying them legally to their kolkhoz. Consequently, strict state coercion worsened working conditions for ordinary citizens across town and country.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains was rural neglect and widening inequality after Stalin attacked equal pay in 1931. While doctors tripled and Stakhanovites or <em>nomenklatura</em> officials enjoyed country dachas and curtained “closed stores”, most villages lacked paved roads or electricity by 1940 and survived on tiny half-acre plots without fixed wages. As a result, unequal rewards and neglected villages left living conditions bleak for ordinary citizens despite urban welfare gains.</p>
+      </div>
         </div>
       </div>
 
@@ -552,11 +642,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that Soviet city housing suffered desperate overcrowding and lack of privacy, shown by “Thirty-two people” sharing a “six-room flat and one gas ring” with timed “five minutes in the lavatory.”</p><p>Second, I can infer that scarcity bred daily mistrust and tension among neighbours, supported by residents hanging their own pan on a wall nail and fitting “little padlocks on tea canisters.”</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Soviet city housing suffered desperate overcrowding and lack of privacy, shown by “Thirty-two people” sharing a “six-room flat and one gas ring” with timed “five minutes in the lavatory.”</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that scarcity bred daily mistrust and tension among neighbours, supported by residents hanging their own pan on a wall nail and fitting “little padlocks on tea canisters.”</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 4.4 &bull; Paper 3 Section A Enquiry</span>
@@ -584,31 +683,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1930 – 1936</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Falling birth rates and homeless street orphans alarmed Stalin → closed Zhenotdel in 1930 to push traditional families</li><li>The June 1936 Family Code banned most abortions → raised divorce fees sharply from 50 to 300 roubles</li><li>Mothers raising large families won state cash grants → posters praised loyal motherhood alongside factory shifts</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[16.1] By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged.</li><li>Determined to build stable homes raising workers and soldiers, Stalin abolished Zhenotdel in <strong>1930</strong>.</li><li>Policy swung sharply back toward traditional family life.</li><li>[16.2] Unveiled in <strong>June 1936</strong>, Stalin’s Family Code outlawed abortion except for severe medical danger.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Five-Year Plans change women’s work and create a double burden?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Labour shortages lifted women workers from under three million to thirteen million → filled 43 per cent of factory jobs</li><li>Tractor star Pasha Angelina won praise → yet managers still paid most women less in textile and cleaning jobs</li><li>Poorly funded crèches and laundries left working wives carrying a double burden → factory work plus queues and housework</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[16.3] Economically, Stalinism transformed women’s employment dramatically across every city.</li><li>Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by <strong>1940</strong>.</li><li>Women filled 43 per cent of industrial roles and 79 per cent of doctors.</li><li>[16.4] Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">Why did women’s real political power remain weak inside Stalin’s USSR?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Closing Zhenotdel ended women&#39;s own Party voice → female Communist Party membership stayed below 15 per cent</li><li>Women held 19 per cent of seats in the ceremonial Supreme Soviet → mostly worked on local welfare panels</li><li>Stalin&#39;s Politburo, NKVD command, and Red Army leadership stayed 100 per cent male → Kollontai was posted abroad</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[16.5] Despite posters hailing &quot;Soviet Women Equals&quot;, the true political position of women stayed sharply restricted across the USSR.</li><li>Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent.</li><li>[16.6] Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels.</li><li>However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928 – 1938</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Stalin abandon Lenin’s 1920s tolerance of nationalities during the 1930s?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Lenin&#39;s 1920s Korenizatsiya backed minority languages → Stalin reversed it toward strict Russian dominance</li><li>Moscow arrested Ukrainian writers, closed Yiddish schools, and devastated nomadic Kazakhs → branded local pride bourgeois nationalism</li><li>In 1938 Moscow made Russian compulsory in every republic&#39;s schools → pushed Russification across the USSR</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[16.7] During the 1920s, Lenin’s Korenizatsiya encouraged minority languages and schools across republics.</li><li>Under Stalin, however, rapid centralisation reversed tolerance toward Russian dominance and fierce persecution of ethnic minorities.</li><li>[16.8] Following the <strong>1932–33</strong> Ukrainian Holodomor, Moscow attacked minority pride as &quot;bourgeois nationalism&quot;.</li><li>Police arrested thousands of Ukrainian writers, closed Yiddish schools and devastated nomadic Kazakhs during collectivisation.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1935 – 1941</div></td>
           <td style="width: 34%; font-weight: 700;">How did NKVD operations target ethnic minorities between 1935 and 1941?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fearing Japanese spies in autumn 1937, NKVD trains deported 172,000 Soviet Koreans → sent them to Kazakhstan and Uzbekistan</li><li>NKVD National Operations in 1937–38 hunted border minorities → shot over 110,000 ethnic Poles simply by heritage</li><li>After 1939 Nazi-Soviet annexations → Moscow deported 400,000 Polish and Baltic families east before June 1941</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[16.9] Between <strong>1935</strong> and <strong>1941</strong>, Stalin widened terror to entire ethnic border communities.</li><li>Fearing Japanese spies in autumn <strong>1937</strong>, NKVD trains deported <strong>172,000</strong> Soviet Koreans wholesale from the Far East into Kazakhstan and Uzbekistan.</li><li>Thousands perished during their first freezing steppe winter.</li><li>[16.10] Simultaneously, <strong>1937–38</strong> NKVD &quot;National Operations&quot; hunted Poles, Germans, Finns, Latvians and Estonians—shooting over <strong>110,000</strong> ethnic Poles simply by heritage.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -631,7 +730,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the vast expansion of female employment. Five-Year Plan labour shortages lifted female workers from under three million to over thirteen million by 1940, filling 43 per cent of industrial jobs and 79 per cent of doctor posts, celebrated through heroines like Pasha Angelina. However, women remained clustered in lower-paid textile and cleaning work, while scarce crèches and laundries left mothers carrying an exhausting “double burden” of shiftwork and queues. Therefore, economic opportunities came paired with heavy daily limits for Soviet women.</p><p>A second reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the conservative 1936 Family Code. Faced with homeless orphans and falling birth rates, Moscow swung back toward traditional family life in June 1936 by outlawing abortion except in medical emergencies and raising divorce fees steeply from 50 to 300 roubles. While cash grants rewarded large-family mothers, banning abortion stripped away earlier bodily freedoms. Consequently, pronatalist state priorities imposed strict personal limits on women alongside workplace advances.</p><p>A final reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the loss of independent political influence. Abolishing Zhenotdel in 1930 ended any Party lobby for female rights and kept female Party membership below 15 per cent. Although women filled 19 per cent of ceremonial Supreme Soviet seats, Stalin’s decisive Politburo, NKVD, and Red Army leadership remained completely male while Alexandra Kollontai stayed posted abroad. As a result, political exclusion ensured women experienced strict limits despite major advances between 1928 and 1941.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the vast expansion of female employment. Five-Year Plan labour shortages lifted female workers from under three million to over thirteen million by 1940, filling 43 per cent of industrial jobs and 79 per cent of doctor posts, celebrated through heroines like Pasha Angelina. However, women remained clustered in lower-paid textile and cleaning work, while scarce crèches and laundries left mothers carrying an exhausting “double burden” of shiftwork and queues. Therefore, economic opportunities came paired with heavy daily limits for Soviet women.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the conservative 1936 Family Code. Faced with homeless orphans and falling birth rates, Moscow swung back toward traditional family life in June 1936 by outlawing abortion except in medical emergencies and raising divorce fees steeply from 50 to 300 roubles. While cash grants rewarded large-family mothers, banning abortion stripped away earlier bodily freedoms. Consequently, pronatalist state priorities imposed strict personal limits on women alongside workplace advances.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941 was the loss of independent political influence. Abolishing Zhenotdel in 1930 ended any Party lobby for female rights and kept female Party membership below 15 per cent. Although women filled 19 per cent of ceremonial Supreme Soviet seats, Stalin’s decisive Politburo, NKVD, and Red Army leadership remained completely male while Alexandra Kollontai stayed posted abroad. As a result, political exclusion ensured women experienced strict limits despite major advances between 1928 and 1941.</p>
+      </div>
         </div>
       </div>
 
@@ -650,11 +763,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that Stalin’s regime punished entire ethnic communities collectively on suspicion rather than individual guilt, shown by ordering “immediate eviction of the entire Korean population” simply to “prevent Japanese espionage infiltration.”</p><p>Second, I can infer that deportations were enforced with total police control to stop anyone returning, supported by “sealing empty districts closely against escape” across the Far Eastern borderlands.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Stalin’s regime punished entire ethnic communities collectively on suspicion rather than individual guilt, shown by ordering “immediate eviction of the entire Korean population” simply to “prevent Japanese espionage infiltration.”</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that deportations were enforced with total police control to stop anyone returning, supported by “sealing empty districts closely against escape” across the Far Eastern borderlands.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 4 Assessment &bull; Linked Digital Capstone: lesson_4_2</span>
@@ -681,8 +803,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B is very useful because this 1932 photograph of the Dnieproges dam physically demonstrates the immense scale of First Five-Year Plan engineering—hundreds of workers, cranes, and temporary railways transforming Soviet power output. Because it is an official state photograph released to celebrate Soviet industrial triumph, it omits forced labour, safety accidents, and consumer shortages; yet that propagandistic origin accurately reveals the real heavy-industry infrastructure Stalin built far from western borders.</p>
-<p style="margin: 0 0 8px 0;">Source C adds vital counter-evidence as a confidential June 1932 dispatch from the British Embassy in Moscow to London. Because it was written privately for diplomatic intelligence rather than public anti-Soviet propaganda, its observations of impossible Gosplan targets, transport chaos, falsified statistics, and worker exhaustion are highly reliable—though British diplomats in 1932 saw early urban strain before the Second Plan improved technical skills and armaments by 1937.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is very useful because this 1932 photograph of the Dnieproges dam physically demonstrates the immense scale of First Five-Year Plan engineering—hundreds of workers, cranes, and temporary railways transforming Soviet power output. Because it is an official state photograph released to celebrate Soviet industrial triumph, it omits forced labour, safety accidents, and consumer shortages; yet that propagandistic origin accurately reveals the real heavy-industry infrastructure Stalin built far from western borders.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C adds vital counter-evidence as a confidential June 1932 dispatch from the British Embassy in Moscow to London. Because it was written privately for diplomatic intelligence rather than public anti-Soviet propaganda, its observations of impossible Gosplan targets, transport chaos, falsified statistics, and worker exhaustion are highly reliable—though British diplomats in 1932 saw early urban strain before the Second Plan improved technical skills and armaments by 1937.</p>
+      </div>
         </div>
       </div>
 
@@ -699,7 +829,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The main difference between the two interpretations is over whether the Five-Year Plans represented a triumph of modernisation or an inefficient and destructive ordeal. Interpretation 1 concludes that Stalin’s plans rapidly turned the USSR into the world’s second industrial superpower capable of surviving invasion in 1941. By contrast, Interpretation 2 contends that impossible Gosplan targets caused hoarding, shoddy goods, collapsed real wages, and reliance on deadly Gulag forced labour.</p>
+          <p class="wagoll-single-p">The main difference between the two interpretations is over whether the Five-Year Plans represented a triumph of modernisation or an inefficient and destructive ordeal. Interpretation 1 concludes that Stalin’s plans rapidly turned the USSR into the world’s second industrial superpower capable of surviving invasion in 1941. By contrast, Interpretation 2 contends that impossible Gosplan targets caused hoarding, shoddy goods, collapsed real wages, and reliance on deadly Gulag forced labour.</p>
         </div>
       </div>
 
@@ -715,7 +845,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretations 1 and 2 give different views because the historians measured success using different criteria reflected in Sources B and C. Interpretation 1 focuses on heavy-industry output, infrastructure, and strategic defence—achievements captured physically in photographs of Dnieproges like Source B—whereas Interpretation 2 weighs inefficiency, falsified targets, and the human cost suffered by families and labourers, matching the private complaints detailed in Source C.</p>
+          <p class="wagoll-single-p">Interpretations 1 and 2 give different views because the historians measured success using different criteria reflected in Sources B and C. Interpretation 1 focuses on heavy-industry output, infrastructure, and strategic defence—achievements captured physically in photographs of Dnieproges like Source B—whereas Interpretation 2 weighs inefficiency, falsified targets, and the human cost suffered by families and labourers, matching the private complaints detailed in Source C.</p>
         </div>
       </div>
 
@@ -735,9 +865,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation 1 makes a compelling case when judged strictly by heavy-industry output and national military survival. Stalin launched the First Five-Year Plan in 1928 believing the USSR lagged 50 to 100 years behind capitalist powers and would be crushed unless it industrialised in ten years. Through Gosplan’s central targets, coal output leaped from 35 million tonnes in 1928 to over 160 million by 1940, steel multiplied fourfold, and electricity surged sevenfold. Entire industrial cities such as Magnitogorsk in the Urals grew from tiny settlements to 250,000 residents, deliberately sited deep inside eastern regions safe from western armies alongside Kuznetsk and the Turksib railway. Moreover, unlike Britain and the USA during the 1930s Great Depression, the Soviet Union had zero unemployment, trained millions of engineers (including 40% women by 1940), and trebled armaments output under the Second and Third Five-Year Plans—laying the industrial base that resisted Germany after June 1941.</p>
-<p style="margin: 0 0 8px 0;">However, Interpretation 2 convincingly demonstrates that Shuter’s verdict glosses over staggering economic waste and human misery. Gosplan’s unrealistic revisions encouraged factory managers to exaggerate outputs, hoard scarce steel, and sacrifice quality, while severe purges of skilled engineers after 1936 damaged the Third Plan. Crucially, rapid heavy industry came at the direct expense of workers and peasants. Real wages fell sharply after 1928, rationing and shortages of shoes or soap persisted, and exploding cities like Moscow suffered acute overcrowding in communal flats with one family per room and harsh internal passports introduced in 1932. Discipline turned brutal: absent workers faced dismissal, prison, or the Gulag, where forced labourers built the Belomor Canal and northern mines at the cost of tens of thousands of lives, while grain seizures from collectivised peasants caused the catastrophic 1932–33 famine to buy foreign factory machinery.</p>
-<p style="margin: 0 0 8px 0;">Ultimately, I only partly agree with Interpretation 1. Economically and militarily, Stalin achieved his overriding goal of turning the USSR into an industrialised superpower capable of rearming by 1941; yet socially and humanly, those achievements were bought through widespread inefficiency, crushed living standards, and forced labour that no headline steel statistic can conceal.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Introduction — Line of Argument</div>
+        <p>Interpretation 1 makes a compelling case when judged strictly by heavy-industry output and national military survival. Stalin launched the First Five-Year Plan in 1928 believing the USSR lagged 50 to 100 years behind capitalist powers and would be crushed unless it industrialised in ten years. Through Gosplan’s central targets, coal output leaped from 35 million tonnes in 1928 to over 160 million by 1940, steel multiplied fourfold, and electricity surged sevenfold. Entire industrial cities such as Magnitogorsk in the Urals grew from tiny settlements to 250,000 residents, deliberately sited deep inside eastern regions safe from western armies alongside Kuznetsk and the Turksib railway. Moreover, unlike Britain and the USA during the 1930s Great Depression, the Soviet Union had zero unemployment, trained millions of engineers (including 40% women by 1940), and trebled armaments output under the Second and Third Five-Year Plans—laying the industrial base that resisted Germany after June 1941.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Stated Factor</div>
+        <p>However, Interpretation 2 convincingly demonstrates that Interpretation 1’s verdict glosses over staggering economic waste and human misery. Gosplan’s unrealistic revisions encouraged factory managers to exaggerate outputs, hoard scarce steel, and sacrifice quality, while severe purges of skilled engineers after 1936 damaged the Third Plan. Crucially, rapid heavy industry came at the direct expense of workers and peasants. Real wages fell sharply after 1928, rationing and shortages of shoes or soap persisted, and exploding cities like Moscow suffered acute overcrowding in communal flats with one family per room and harsh internal passports introduced in 1932. Discipline turned brutal: absent workers faced dismissal, prison, or the Gulag, where forced labourers built the Belomor Canal and northern mines at the cost of tens of thousands of lives, while grain seizures from collectivised peasants caused the catastrophic 1932–33 famine to buy foreign factory machinery.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Competing Factor</div>
+        <p>Ultimately, I only partly agree with Interpretation 1. Economically and militarily, Stalin achieved his overriding goal of turning the USSR into an industrialised superpower capable of rearming by 1941; yet socially and humanly, those achievements were bought through widespread inefficiency, crushed living standards, and forced labour that no headline steel statistic can conceal.</p>
+      </div>
         </div>
       </div>
     </div>

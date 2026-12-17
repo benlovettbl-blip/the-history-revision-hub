@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Foundations of Rome, 753–440 BC — Key Topic 3: Birth and Survival of the Roman Republic
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Foundations of Rome, 753–440 BC — Key Topic 3: Birth and Survival of the Roman Republic
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Curia and Civic Heart of the Roman Forum (Republican Comitium Precinct, Rome)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Did the 509 BC revolution create genuine liberty for ordinary Romans, or mainly hand royal power to patrician senators?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Curia and Civic Heart of the Roman Forum (Republican Comitium Precinct, Rome)) — Class Discussion:</strong> <em>Did the 509 BC revolution create genuine liberty for ordinary Romans, or mainly hand royal power to patrician senators?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Expulsion of Superbus, Consulship and Senate, 509 BC</td>
+          <td>During the <strong>509 BC</strong> siege of Ardea → Prince Sextus Tarquinius assaulted loyal wife <strong>Lucretia</strong> at night in Collatia</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Silva Arsia, Lars Porsena and Lake Regillus, 509–493 BC</td>
+          <td>Exiled Superbus persuaded Etruscan Veii and Tarquinii to attack in <strong>509 BC</strong> → clashed with Rome near <strong>Silva Arsia</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Patrician-Plebeian Tensions and Early Republican Evidence, 509–494 BC</td>
+          <td>After admitting Sabine <strong>Appius Claudius Sabinus</strong> around <strong>504 BC</strong> → patrician families shut outsiders out of their noble circle</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 16–17</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Lucretia’s death trigger Superbus’ removal and the early Roman Republic?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Sextus Tarquinius&#39; crime at Collatia spark an oath against kingship?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>During the <strong>509 BC</strong> siege of Ardea → Prince Sextus Tarquinius assaulted loyal wife <strong>Lucretia</strong> at night in Collatia</li><li>After telling her father, husband Collatinus, Valerius, and Brutus → <strong>Lucretia</strong> stabbed herself so none could copy dishonour</li><li>Dropping his foolish survival mask, Brutus raised the bloody knife → swore to drive Tarquinius Superbus out of Rome</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Brutus expel Tarquinius Superbus without a bloody battle inside Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>As Tribune of the Celeres, Brutus lawfully called citizens to the Forum → condemned Sextus&#39; crime and Superbus&#39; forced labour</li><li>Citizens voted to strip Tarquinius Superbus of kingship and banish his family → Spurius Lucretius guarded Rome&#39;s gates</li><li>Brutus rode a side road to win over the Ardea legions → barred gates forced the Tarquins into exile at Caere</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the early Republic divide royal power across Consuls, priests, and Senate?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brutus made citizens swear never again to allow one-man <strong>regnum</strong> → replaced lifetime kings with two annual elected <strong>consuls</strong></li><li><strong>Consuls</strong> served one year and could veto each other → swapped the twelve axe-bearing fasces every month</li><li>A non-political <strong>Rex Sacrorum</strong> handled royal sacrifices → new <strong>conscripti</strong> horsemen rebuilt the shrunk Senate back to 300 advisers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What threat forced Brutus to execute his own plotting sons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Citizens feared the Tarquin family name → Brutus urged co-consul Collatinus to resign peacefully and replace him with Valerius</li><li>Tarquin envoys plotted with young nobles → enslaved witness Vindicius caught Brutus&#39; own sons writing treasonous letters</li><li>Sitting on his magistrate chair, Brutus watched his sons beheaded → Rome freed Vindicius and dedicated Tarquin land to Mars</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509–497 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Publius Valerius Publicola reassure citizens that consuls were not kings?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Valerius tore down his hilltop house overnight → ended rumours he wanted to act like a king</li><li>He ordered lictors to lower fasces and remove axes inside Rome → earned the nickname Publicola, Friend of the People</li><li>Valerius banned taking office without election and granted <strong>provocatio</strong> → let citizens appeal a consul&#39;s death sentence in Rome</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the town Tarquinius Superbus was besieging when the removal of the monarchy began in 509 BC. [1]<br>(b) Name the purely religious priest created in 509 BC to perform the former king’s sacred duties. [1]<br>(c) Identify two constitutional limits placed on the power of the early Roman consuls in 509 BC. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the town Tarquinius Superbus was besieging when the removal of the monarchy began in 509 BC. [1]<br>(b) Name the purely religious priest created in 509 BC to perform the former king’s sacred duties. [1]<br>(c) Identify two constitutional limits placed on the power of the early Roman consuls in 509 BC. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Keep Q1 answers crisp: exact constitutional terms earn instant AO1 credit.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Ardea. [1]</p><p><strong>(b)</strong> The <em>Rex Sacrorum</em>. [1]</p><p><strong>(c)</strong> Consuls served for strictly one year (annuality) [1], and two equal consuls shared power so either could veto the other (collegiality) [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Ardea. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The <em>Rex Sacrorum</em>. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Consuls served for strictly one year (annuality) [1], and two equal consuls shared power so either could veto the other (collegiality) [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main steps taken in 509 BC to establish the Consulship and Senate and secure the early Republic after the removal of Tarquinius Superbus. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main steps taken in 509 BC to establish the Consulship and Senate and secure the early Republic after the removal of Tarquinius Superbus. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Write in continuous prose covering at least three distinct measures across oath/institutions, crushing treason, and citizen rights.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>After expelling Tarquinius Superbus in 509 BC, Lucius Junius Brutus bound citizens by oath never to permit <em>regnum</em> in Rome, oversaw the election of two annual consuls, and enrolled equestrian <em>conscripti</em> to restore the Senate to 300 advisers. When co-consul Tarquinius Collatinus aroused suspicion by his royal surname, Brutus urged him into peaceful exile, and after enslaved witness Vindicius exposed a royalist plot, Brutus executed his own sons Titus and Tiberius. Finally, Publius Valerius Publicola demolished his elevated Velian house, lowered axe-less <em>fasces</em> before the assembly, and enacted <em>provocatio</em> citizen appeal inside Rome.</p>
+            <p class="wagoll-single-p">After expelling Tarquinius Superbus in 509 BC, Lucius Junius Brutus bound citizens by oath never to permit <em>regnum</em> in Rome, oversaw the election of two annual consuls, and enrolled equestrian <em>conscripti</em> to restore the Senate to 300 advisers. When co-consul Tarquinius Collatinus aroused suspicion by his royal surname, Brutus urged him into peaceful exile, and after enslaved witness Vindicius exposed a royalist plot, Brutus executed his own sons Titus and Tiberius. Finally, Publius Valerius Publicola demolished his elevated Velian house, lowered axe-less <em>fasces</em> before the assembly, and enacted <em>provocatio</em> citizen appeal inside Rome.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 18–19</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at the Battle of Silva Arsia when Veii and Tarquinii attacked?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Exiled Superbus persuaded Etruscan Veii and Tarquinii to attack in <strong>509 BC</strong> → clashed with Rome near <strong>Silva Arsia</strong></li><li>Consul Brutus and royal prince Arruns Tarquinius charged straight at each other → both speared through and died together</li><li>Hearing god Silvanus announce one extra Etruscan dead → panicked invaders fled at night while Valerius claimed victory</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 508 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Horatius Cocles, Scaevola, and Cloelia resist Lars Porsena&#39;s invasion?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Clusium&#39;s <strong>Lars Porsena</strong> stormed the Janiculum in <strong>508 BC</strong> → <strong>Horatius Cocles</strong> held the wooden bridge until it fell</li><li>Caught after stabbing a clerk, Gaius Mucius burned his right hand → warned 300 Romans swore to kill Porsena</li><li>Hostage <strong>Cloelia</strong> swam the Tiber leading girls home → impressed Porsena freed her and Rome raised her horseback statue</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">508–504 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do historians doubt Livy’s account of Lars Porsena’s peaceful withdrawal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Polybius wrote Horatius drowned in full armour → Roman senator Tacitus openly admitted Rome actually surrendered to Porsena</li><li>Pliny quoted a treaty banning Romans from iron except in farming → strong proof that Porsena disarmed Rome</li><li>Around <strong>504 BC</strong> Latins and Aristodemus of Cumae routed Porsena&#39;s son at Aricia → broke Etruscan power and freed Rome</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 499/496 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Dictator Aulus Postumius defeat Octavius Mamilius at Lake Regillus?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dropped by Porsena, Superbus rallied thirty Latin League cities → joined his son-in-law Octavius Mamilius against Rome</li><li>The Senate created a temporary six-month <strong>Dictator</strong> above citizen appeal → let one general command swiftly in crisis</li><li>At Lake Regillus, <strong>Dictator</strong> Aulus Postumius ordered cavalry to fight on foot → vowed Castor and Pollux a temple and won</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">495–493 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tarquin’s death at Cumae and the Foedus Cassianum reshape Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Defeated Superbus fled to Greek Cumae and died in <strong>495 BC</strong> → ended royal plots to retake Rome</li><li>Facing hill-tribe raids, Consul Spurius Cassius forged the <strong>493 BC</strong> <strong>Foedus Cassianum</strong> → promised mutual help and equal war spoils</li><li>Once Superbus died, patricians stopped fearing plebeian betrayal → harsh lenders quickly turned on common Roman soldiers</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.12–13 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of the invasion of Lars Porsena and why he made peace with Rome is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.12–13 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of the invasion of Lars Porsena and why he made peace with Rome is. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Test Passage A’s claims directly against Polybius, Tacitus, Pliny, and the Battle of Aricia! Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">From the start of Passage A, we learn how Romans turned desperate resistance during Porsena's blockade into a heroic national code.</span> Mucius declares <mark class="ocr-quote-green">"both to act bravely and to suffer bravely is the Roman way"</mark> and warns of <mark class="ocr-quote-green">"three hundred leading Roman youths"</mark>. <span class="ocr-ao1-span">While Rome genuinely endured famine under Clusium's siege from the Janiculum Hill (c. 508 BC), this speech echoes later patriotic ideals rather than verbatim sixth-century words.</span></p><p><span class="ocr-ao2-span">In the middle, thrusting his right hand into</span> <mark class="ocr-quote-green">"the sacrificial flames"</mark> <span class="ocr-ao2-span">for</span> <mark class="ocr-quote-green">"great glory"</mark> <span class="ocr-ao2-span">serves as an origin story for a noble Roman family.</span> <span class="ocr-ao1-span">It explained how the Mucii gained the surname <em>Scaevola</em> ('Left-Handed'), just as Horatius Cocles and Cloelia masked harsher realities—Polybius even wrote Horatius drowned!</span></p><p><span class="ocr-ao2-span">Finally, the ending claim that</span> <mark class="ocr-quote-green">"astounded Porsena"</mark> <span class="ocr-ao2-span">sent</span> <mark class="ocr-quote-green">"peace envoys to Rome of his own accord"</mark> <span class="ocr-ao2-span">disguises Roman defeat.</span> <span class="ocr-ao1-span">Tacitus states Rome surrendered, Pliny cites an iron-weapon ban, and Porsena truly withdrew after Arruns fell at Aricia (c. 504 BC).</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>From the start of Passage A, we learn how Romans turned desperate resistance during Porsena&#39;s blockade into a heroic national code.</span> Mucius declares <mark class="ocr-quote-green">&quot;both to act bravely and to suffer bravely is the Roman way&quot;</mark> and warns of <mark class="ocr-quote-green">&quot;three hundred leading Roman youths&quot;</mark>. While Rome genuinely endured famine under Clusium&#39;s siege from the Janiculum Hill (c. 508 BC), this speech echoes later patriotic ideals rather than verbatim sixth-century words.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>In the middle, thrusting his right hand into</span> <mark class="ocr-quote-green">&quot;the sacrificial flames&quot;</mark> for</span> <mark class="ocr-quote-green">&quot;great glory&quot;</mark> serves as an origin story for a noble Roman family.</span> It explained how the Mucii gained the surname <em>Scaevola</em> (&#39;Left-Handed&#39;), just as Horatius Cocles and Cloelia masked harsher realities—Polybius even wrote Horatius drowned!</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, the ending claim that</span> <mark class="ocr-quote-green">&quot;astounded Porsena&quot;</mark> sent</span> <mark class="ocr-quote-green">&quot;peace envoys to Rome of his own accord&quot;</mark> disguises Roman defeat.</span> Tacitus states Rome surrendered, Pliny cites an iron-weapon ban, and Porsena truly withdrew after Arruns fell at Aricia (c. 504 BC).</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 3 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -140,8 +326,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 1</td>
         <td style="font-weight: 700;">509 BC Coup<br><span style="color:#0369a1;">Lucretia’s Knife &amp; Brutus’ Oath</span> (KT 3.1)</td>
-        <td>After an Ardea camp wine bet found Lucretia spinning wool at Collatia, Sextus Tarquinius coerced her at swordpoint with threats of slave-slander.</td>
-        <td>Exiling Superbus to Caere ended 244 traditional years of Roman kingship without civil slaughter.</td>
+        <td>After an Ardea wine bet found Lucretia spinning at Collatia, Sextus Tarquinius coerced her with threats of slave-slander.</td>
+        <td>Exiling Superbus to Caere ended 244 years of Roman kingship without civil slaughter.</td>
       </tr>
 
       <tr>
@@ -154,15 +340,15 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">509–504 BC<br><span style="color:#0369a1;">Silva Arsia &amp; Porsena’s Invasion</span> (KT 3.2)</td>
-        <td>After Brutus and Arruns Tarquinius speared each other dead at Silva Arsia (509 BC), King Lars Porsena of Clusium stormed the Janiculum (c. 508 BC).</td>
-        <td>Clusium’s defeat at Aricia freed Rome without restoring Tarquin, leaving Superbus only his Latin allies.</td>
+        <td>After Brutus and Arruns Tarquinius killed each other at Silva Arsia (509 BC), Lars Porsena of Clusium seized the Janiculum (c. 508 BC).</td>
+        <td>Clusium’s defeat at Aricia freed Rome without restoring Tarquin, leaving Superbus only Latin allies.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 4</td>
         <td style="font-weight: 700;">496–493 BC<br><span style="color:#0369a1;">Lake Regillus &amp; Foedus Cassianum</span> (KT 3.2)</td>
         <td>Mobilised by Superbus’ son-in-law Octavius Mamilius of Tusculum, the Latin League marched to restore the exiled king.</td>
-        <td>Equal mutual defence with the Latins secured Rome externally—yet Tarquin’s death ended patrician restraint toward debtors.</td>
+        <td>Mutual Latin defence secured Rome externally—yet Tarquin’s death ended patrician restraint toward debtors.</td>
       </tr>
 
       <tr>
@@ -175,13 +361,13 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">c. 500 BC Stone<br><span style="color:#0369a1;">Annalists vs Lapis Satricanus</span> (KT 3.3)</td>
-        <td>Livy (2.21; 6.1) admits pre-390 BC records were sparse and annalists projected Gracchan (133 BC) land battles and Claudian/Valerian family biases backward.</td>
-        <td>Material evidence proves historical figures and economic crisis were real—explaining why legions walked out in 494 BC.</td>
+        <td>Livy (2.21; 6.1) admits pre-390 BC records were sparse and annalists projected Gracchan (133 BC) land clashes and family biases backward.</td>
+        <td>Material evidence confirms economic crisis and historical actors—explaining why legions walked out in 494 BC.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 20–21</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> Why did the young Republic divide patricians and plebeians so bitterly?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">509–495 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did patricians dominate politics, religion, and law after 509 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After admitting Sabine <strong>Appius Claudius Sabinus</strong> around <strong>504 BC</strong> → patrician families shut outsiders out of their noble circle</li><li><strong>Patricians</strong> kept every consulship, Senate seat, and priesthood → claimed only their clans could read divine auspices</li><li>Both poor farmers and wealthy non-noble <strong>plebeians</strong> were shut out → faced unwritten laws judged solely by patrician consuls</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">495 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did frontier warfare after 495 BC plunge plebeian farmers into debt bondage?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Citizen-farmers fought summer wars unpaid and bought their own armour → missed harvest while raiders burned their cottages</li><li>Returning to ruined farms, <strong>plebeians</strong> borrowed at high interest → had to pay seed costs and wartime <strong>tributum</strong> property tax</li><li>Unable to repay steep loans, ruined farmers fell into <strong>nexum</strong> → worked in chains inside patrician creditors&#39; private dungeons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">495 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Servilius and Appius Claudius clash over veteran debtors in 495 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A scarred former centurion burst into the <strong>495 BC</strong> Forum → showed twenty-eight war wounds alongside fresh creditor whip-marks</li><li>As Volscian armies attacked, moderate consul Publius Servilius paused debt arrests → grateful debtors enlisted and defeated the Volsci</li><li>Hardline consul <strong>Appius Claudius Sabinus</strong> chained victorious veterans on their return → shattered plebeian trust in the Senate</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 200–25 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why must historians treat Livy and Dionysius’ accounts of 509–494 BC cautiously?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Livy and Dionysius wrote five hundred years later → blamed the <strong>390 BC</strong> Gallic Sack for destroying early records</li><li>Later <strong>annalists</strong> copied boastful noble funeral speeches → praised every Valerius as good and painted every Appius Claudius evil</li><li>Writers after <strong>133 BC</strong> saw Gracchan land fights → pushed second-century homeless veteran issues back onto fifth-century Rome</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 500–484 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What contemporary stone evidence anchors the early Republic in real history?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Early Fasti Consulares lists include plebeian names before <strong>485 BC</strong> → prove <strong>patricians</strong> closed their monopoly slowly, not in <strong>509 BC</strong></li><li>Temples like Saturn and Ceres match dated archaeology → followed by a drop in Greek pottery imports showing hard times</li><li>Found in <strong>1977</strong>, the <strong>500 BC</strong> <strong>Lapis Satricanus</strong> names Poplios Valesios → proves Publius Valerius really existed with armed companions</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.21 &amp; 2.23 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, explain why the foundation of the Republic had such a contrasting impact upon patricians and plebeians between 509 and 494 BC. [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 2.21 &amp; 2.23 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, explain why the foundation of the Republic had such a contrasting impact upon patricians and plebeians between 509 and 494 BC. [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Compare patrician gains (office, Senate, auspices, creditor courts) directly against plebeian economic and political vulnerability. Section A Q4 (15m): Integrate Passage A quotes directly with own knowledge—do NOT waste time evaluating Livy’s or Dionysius’s bias.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p>Between 509 and 494 BC, the birth of the Republic produced starkly opposite results because abolishing monarchy removed the king's check over noble clans, turning patricians into a closed ruling elite while exposing plebeians to unpaid war and debt bondage.</p><p>For patricians, 509 BC unlocked total institutional dominance over Roman government. Without a reigning monarch, patrician families—though initially admitting Sabine leader Appius Claudius Sabinus—monopolised the dual consulship, emergency dictatorship, 300-seat Senate, divine auspices, and unwritten customary law inside private courts. Passage A's opening reveals how calculated their early restraint was: senators <mark class="ocr-quote-green">"courted with utmost gentleness"</mark> commoners only until <mark class="ocr-quote-green">"Tarquinius had died at Cumae"</mark> in 495 BC, after which patricians wielded unchecked class authority.</p><p>For ordinary plebeians, conversely, freedom from Etruscan kings brought heavy economic distress. As Passage A's middle and end illustrate, unpaid hoplite campaigns left <mark class="ocr-quote-green">"crops... ruined"</mark> and cottages burned while <mark class="ocr-quote-green">"wartime tributum"</mark> and <mark class="ocr-quote-green">"compounding interest"</mark> drove veterans into a <mark class="ocr-quote-green">"creditor's prison workhouse"</mark> via <em>nexum</em>. Because wealthy plebeians were also shut out of high office—even if early Fasti lists show patrician monopoly closed gradually by 485 BC—grievances united rich and poor plebeians alike.</p><p>Finally, 495 BC exposed plebeian helplessness when Appius Claudius Sabinus re-chained Volscian-war veterans freed briefly by Publius Servilius. Overall, 509 BC enriched and empowered patricians at the direct expense of unprotected plebeian debtors, making the 494 BC revolt almost inevitable.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Between 509 and 494 BC, the birth of the Republic produced starkly opposite results because abolishing monarchy removed the king&#39;s check over noble clans, turning patricians into a closed ruling elite while exposing plebeians to unpaid war and debt bondage.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>For patricians, 509 BC unlocked total institutional dominance over Roman government. Without a reigning monarch, patrician families—though initially admitting Sabine leader Appius Claudius Sabinus—monopolised the dual consulship, emergency dictatorship, 300-seat Senate, divine auspices, and unwritten customary law inside private courts. Passage A&#39;s opening reveals how calculated their early restraint was: senators <mark class="ocr-quote-green">&quot;courted with utmost gentleness&quot;</mark> commoners only until <mark class="ocr-quote-green">&quot;Tarquinius had died at Cumae&quot;</mark> in 495 BC, after which patricians wielded unchecked class authority.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>For ordinary plebeians, conversely, freedom from Etruscan kings brought heavy economic distress. As Passage A&#39;s middle and end illustrate, unpaid hoplite campaigns left <mark class="ocr-quote-green">&quot;crops... ruined&quot;</mark> and cottages burned while <mark class="ocr-quote-green">&quot;wartime tributum&quot;</mark> and <mark class="ocr-quote-green">&quot;compounding interest&quot;</mark> drove veterans into a <mark class="ocr-quote-green">&quot;creditor&#39;s prison workhouse&quot;</mark> via <em>nexum</em>. Because wealthy plebeians were also shut out of high office—even if early Fasti lists show patrician monopoly closed gradually by 485 BC—grievances united rich and poor plebeians alike.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, 495 BC exposed plebeian helplessness when Appius Claudius Sabinus re-chained Volscian-war veterans freed briefly by Publius Servilius. Overall, 509 BC enriched and empowered patricians at the direct expense of unprotected plebeian debtors, making the 494 BC revolt almost inevitable.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -265,12 +519,12 @@
         <tbody>
       <tr>
         <td style="font-weight: 700; width: 36%;">509 BC Coup: Crime at Collatia, Barring Rome’s Gates &amp; Expelling Tarquinius Superbus</td>
-        <td>When Lucretia stabbed her heart before witnesses, Lucius Junius Brutus swore over the bloody blade against regnum, convened the Forum as Tribune of the Celeres, barred Rome’s gates, and won over the Ardea army. → Exiling Superbus to Caere ended 244 traditional years of Roman kingship without civil slaughter.</td>
+        <td>When Lucretia stabbed herself before witnesses, Lucius Junius Brutus swore against regnum, convened Rome as Tribune of Celeres, barred gates, and won the Ardea army. → Exiling Superbus to Caere ended 244 years of Roman kingship without civil slaughter.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">509–504 BC: Brutus Slain at Silva Arsia &amp; Lars Porsena: Hero Legends vs Surrender</td>
-        <td>Livy celebrates Horatius Cocles at the bridge (drowning in Polybius), Mucius Scaevola’s burned hand, and hostage Cloelia swimming the Tiber—yet Tacitus and Pliny admit Rome surrendered and lost iron weapons until Latins and Aristodemus beat Arruns at Aricia (c. 504 BC). → Clusium’s defeat at Aricia freed Rome without restoring Tarquin, leaving Superbus only his Latin allies.</td>
+        <td>Livy hails Horatius Cocles (drowned in Polybius), Mucius Scaevola, and Cloelia—yet Tacitus and Pliny admit Rome surrendered weapons until Latins and Aristodemus beat Arruns at Aricia (c. 504 BC). → Clusium’s defeat at Aricia freed Rome without restoring Tarquin, leaving Superbus only Latin allies.</td>
       </tr>
 
       <tr>
@@ -280,7 +534,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
@@ -290,11 +544,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Span AT LEAST TWO eras (KT1 Origins, KT2 Etruscan Kings, and KT3 Early Republic 509–494 BC) pairing specific excavations/inscriptions against Livy and Dionysius! Q5* (20m + 5 SPaG): Avoid narrative storytelling—argue analytically across AT LEAST TWO ERAS between 753 and 440 BC.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>Judging literary accounts against archaeology and inscriptions from 753 to 494 BC shows the claim goes far too far. While Livy and Dionysius clearly invented speeches, heroic legends, and anachronistic details across every era, material evidence repeatedly corroborates Rome's underlying urban growth, monarchy, and early Republican transition.</p><p>Undeniably, excavations and critical texts expose significant literary invention across all three periods. For 753–616 BC, Livy's Preface admits Aeneas, Mars, and the she-wolf are 'poetic tales', and Palatine post-holes, 1200–1000 BC Forum pottery, and Villanovan hut urns reveal slow village synoecism beside the Tiber Island ford rather than one founding day in 753 BC. In the Etruscan era (616–509 BC), sixth-century Rome lacked coined bronze <em>asses</em> for Servius' Census, the stone 'Servian Wall' dates to the fourth century BC, and Superbus' Gabii poppies copy Herodotus. Similarly, for 509–494 BC, Livy blames the c. 390 BC Gallic Sack for burning early records, helping explain why Tacitus and Pliny refute Livy's victorious spin on Lars Porsena and why annalists echoing Gracchan land battles shaped 495 BC speeches.</p><p>Yet physical evidence equally proves historians preserved authentic structural realities. For 616–509 BC, late seventh-century Forum pebble paving, early Cloaca Maxima drains, Sant'Omobono sanctuaries, and the huge 62-by-53-metre Capitoline Temple tufa podium confirm monumental Tarquin urbanism. Better still, the mid-sixth-century <em>Lapis Niger</em> inscription in the Forum explicitly names a sacred king (<em>RECEI</em>), Dionysius saw Superbus' Gabii oxhide shield treaty, and Vulci's François Tomb fresco confirms Etruscan warlord <em>Macstrna</em> (Mastarna) and 'Gnaeus Tarquinius of Rome'.</p><p>Even for 509–494 BC, contemporary evidence anchors literary figures in real history. Caere's Pyrgi Gold Tablets (c. 500 BC), dated temples of Saturn (497 BC), Castor (484 BC), and Aventine Ceres (493 BC), early Fasti lists, and especially the c. 500 BC <em>Lapis Satricanus</em>—dedicated to Mars by the <em>suodales</em> of <em>Poplios Valesios</em> (Publius Valerius)—confirm real early Republican leaders, albeit leading aristocratic warbands rather than polished Augustan debates.</p><p>Overall, therefore, archaeological discoveries strip away Roman historians' speeches, moralising plots, and chronological tidiness, but firmly disprove the idea that they invented almost everything.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Judging literary accounts against archaeology and inscriptions from 753 to 494 BC shows the claim goes far too far. While Livy and Dionysius clearly invented speeches, heroic legends, and anachronistic details across every era, material evidence repeatedly corroborates Rome&#39;s underlying urban growth, monarchy, and early Republican transition.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Undeniably, excavations and critical texts expose significant literary invention across all three periods. For 753–616 BC, Livy&#39;s Preface admits Aeneas, Mars, and the she-wolf are &#39;poetic tales&#39;, and Palatine post-holes, 1200–1000 BC Forum pottery, and Villanovan hut urns reveal slow village synoecism beside the Tiber Island ford rather than one founding day in 753 BC. In the Etruscan era (616–509 BC), sixth-century Rome lacked coined bronze <em>asses</em> for Servius&#39; Census, the stone &#39;Servian Wall&#39; dates to the fourth century BC, and Superbus&#39; Gabii poppies copy Herodotus. Similarly, for 509–494 BC, Livy blames the c. 390 BC Gallic Sack for burning early records, helping explain why Tacitus and Pliny refute Livy&#39;s victorious spin on Lars Porsena and why annalists echoing Gracchan land battles shaped 495 BC speeches.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet physical evidence equally proves historians preserved authentic structural realities. For 616–509 BC, late seventh-century Forum pebble paving, early Cloaca Maxima drains, Sant&#39;Omobono sanctuaries, and the huge 62-by-53-metre Capitoline Temple tufa podium confirm monumental Tarquin urbanism. Better still, the mid-sixth-century <em>Lapis Niger</em> inscription in the Forum explicitly names a sacred king (<em>RECEI</em>), Dionysius saw Superbus&#39; Gabii oxhide shield treaty, and Vulci&#39;s François Tomb fresco confirms Etruscan warlord <em>Macstrna</em> (Mastarna) and &#39;Gnaeus Tarquinius of Rome&#39;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Even for 509–494 BC, contemporary evidence anchors literary figures in real history. Caere&#39;s Pyrgi Gold Tablets (c. 500 BC), dated temples of Saturn (497 BC), Castor (484 BC), and Aventine Ceres (493 BC), early Fasti lists, and especially the c. 500 BC <em>Lapis Satricanus</em>—dedicated to Mars by the <em>suodales</em> of <em>Poplios Valesios</em> (Publius Valerius)—confirm real early Republican leaders, albeit leading aristocratic warbands rather than polished Augustan debates.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, archaeological discoveries strip away Roman historians&#39; speeches, moralising plots, and chronological tidiness, but firmly disprove the idea that they invented almost everything.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

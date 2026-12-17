@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Alexander the Great, 356–323 BC — Key Topic 4: India, Gedrosia, Mutinies and Death in Babylon
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Alexander the Great, 356–323 BC — Key Topic 4: India, Gedrosia, Mutinies and Death in Babylon
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Silver &quot;Porus Medallion&quot; (5-Shekel / Decadrachm) (c. 326–323 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT4 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>What does this contemporary silver medallion reveal about how frightening Indian war elephants were to Alexander’s cavalry in 326 BC?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Silver &quot;Porus Medallion&quot; (5-Shekel / Decadrachm) (c. 326–323 BC)) — Class Discussion:</strong> <em>What does this contemporary silver medallion reveal about how frightening Indian war elephants were to Alexander’s cavalry in 326 BC?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Return Journey, Mass Marriages at Susa and Army Relations, 325–324 BC</td>
+          <td>Marching across the Gedrosian coast to dig wells for <strong>Nearchus</strong>&#39; fleet → also let Alexander try outdoing King Cyrus</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Hephaestion’s Death and Royal Grief, 324–323 BC</td>
+          <td>Childhood friends from Pella and Mieza → crowned Achilles&#39; and <strong>Patroclus</strong>&#39; tombs together at Troy in <strong>334 BC</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Alexander’s Death in Babylon and Differing Explanations, 323 BC</td>
+          <td>Babylon&#39;s Chaldean priests warned Alexander against entering facing west → he suspected greed over temple funds and entered anyway</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 4.1 &bull; Textbook pp. 22–23</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 325 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What difficulties did Alexander’s army suffer in the Gedrosian Desert?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Marching across the Gedrosian coast to dig wells for <strong>Nearchus</strong>&#39; fleet → also let Alexander try outdoing King Cyrus</li><li>Monsoon winds delayed ships while cliffs pushed Alexander inland → trapped his column for sixty days of heat</li><li>Starving men secretly killed baggage animals → exhausted soldiers, women, and children perished in wind-blown sand</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">325–324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander inspire thirsty troops yet punish corrupt satraps?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Given one helmet of water, Alexander poured it onto the sand → lifted morale by sharing every soldier&#39;s thirst</li><li>A sudden flash flood swept down a dry riverbed → drowned sleeping camp-followers, women, and children</li><li>Returning to Persia in <strong>324 BC</strong>, Alexander restored Cyrus&#39; tomb → executed corrupt governors like Susa&#39;s satrap <strong>Abulites</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Who married whom during the five-day mass marriages at Susa in 324 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Already wed to Roxane, Alexander married <strong>Stateira</strong> and Parysatis → joined both royal Persian lines to his throne</li><li>Inside a ninety-couch pavilion, brides kissed grooms by Persian custom → Hephaestion wed Darius&#39; younger daughter <strong>Drypetis</strong></li><li>Craterus, Ptolemy, <strong>Nearchus</strong>, and eighty companions wed Iranian brides → received rich dowries to merge elite families</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did soldiers resent the arrival of 30,000 epigoni despite debt gifts?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander stacked twenty thousand talents on camp tables → cleared soldiers&#39; loans without recording any names</li><li>Ten thousand soldiers married to Asian women received royal gifts → briefly smoothed anger after Susa&#39;s weddings</li><li>Thirty thousand drilled Asian epigoni and new eastern cavalry → made veterans fear Alexander planned to replace them</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander break the Opis mutiny and reconcile his veterans?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sent home as old and unfit, veterans jeered about father Ammon → furious Alexander executed thirteen ringleaders</li><li>Alexander locked his palace and formed Persian Foot Companions → starving, weeping veterans begged outside the gates</li><li>Calling weeping troops his kinsmen at a nine-thousand-guest feast → Alexander sent ten thousand veterans home with Craterus</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Which desert did Alexander march through on his return journey to Babylon in 325 BC? [1]<br>(b) Name ONE of the two royal Persian princesses Alexander himself married at Susa in 324 BC. [1]<br>(c) State three ways Alexander rewarded or reconciled his army at Susa and during the 324 BC mutiny. [3]</div>
           </div>
-          
-          <div class="stem-line">(a) Which desert did Alexander march through on his return journey to Babylon in 325 BC? [1]<br>(b) Name ONE of the two royal Persian princesses Alexander himself married at Susa in 324 BC. [1]<br>(c) State three ways Alexander rewarded or reconciled his army at Susa and during the 324 BC mutiny. [3]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Either Stateira (called Barsine in Arrian 7.4) or Parysatis earns the mark on (b)!</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> The Gedrosian Desert. [1]</p><p><strong>(b)</strong> Stateira (called Barsine by Arrian) or Parysatis. [1]</p><p><strong>(c)</strong> He gave wedding gifts to 10,000 soldiers married to Asian women [1]; stacked 20,000 talents to clear debts anonymously [1]; and hosted a 9,000-man feast at Opis, calling veterans "kinsmen" [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> The Gedrosian Desert. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Stateira (called Barsine by Arrian) or Parysatis. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> He gave wedding gifts to 10,000 soldiers married to Asian women [1]; stacked 20,000 talents to clear debts anonymously [1]; and hosted a 9,000-man feast at Opis, calling veterans &quot;kinsmen&quot; [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Alexander encountered such severe difficulties on his return journey to Babylon and when re-establishing control in 325–324 BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Alexander encountered such severe difficulties on his return journey to Babylon and when re-establishing control in 325–324 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Cover BOTH physical/logistical ordeal in Gedrosia AND political/military disorder back in Persia (satraps + Opis). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, extreme desert conditions and competitive hubris made the autumn 325 BC Gedrosian return catastrophic. Marching along Balochistan’s barren coast to dig supply wells for Admiral Nearchus’ fleet and outdo Cyrus, Alexander saw monsoon winds delay the ships while cliffs forced his overcrowded column sixty days inland, losing pack horses, supplies, and camp-followers to starvation and a sudden flash flood.</p><p>Second, years of absence deep in India caused widespread administrative breakdown across Persia. Convinced Alexander would never return alive, both Persian and Macedonian satraps—including Abulites at Susa—plundered temples, hired private mercenaries, and even looted Cyrus’ tomb at Pasargadae, forcing Alexander to execute corrupt governors across 324 BC.</p><p>Third, integrating Iranian elites and troops provoked fierce Macedonian resistance at Opis in summer 324 BC. Staging Persian-style Susa weddings, enrolling Bactrian horsemen into the Companions, and parading 30,000 sarissa-armed Asian <em>epigoni</em> convinced veterans they were being replaced, erupting into mutiny when Alexander offered to discharge older men.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, extreme desert conditions and competitive hubris made the autumn 325 BC Gedrosian return catastrophic. Marching along Balochistan’s barren coast to dig supply wells for Admiral Nearchus’ fleet and outdo Cyrus, Alexander saw monsoon winds delay the ships while cliffs forced his overcrowded column sixty days inland, losing pack horses, supplies, and camp-followers to starvation and a sudden flash flood.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, years of absence deep in India caused widespread administrative breakdown across Persia. Convinced Alexander would never return alive, both Persian and Macedonian satraps—including Abulites at Susa—plundered temples, hired private mercenaries, and even looted Cyrus’ tomb at Pasargadae, forcing Alexander to execute corrupt governors across 324 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, integrating Iranian elites and troops provoked fierce Macedonian resistance at Opis in summer 324 BC. Staging Persian-style Susa weddings, enrolling Bactrian horsemen into the Companions, and parading 30,000 sarissa-armed Asian <em>epigoni</em> convinced veterans they were being replaced, erupting into mutiny when Alexander offered to discharge older men.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 4.2 &bull; Textbook pp. 24–25</span>
@@ -112,37 +249,97 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">356–333 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Troy and Issus illustrate Alexander’s bond with Hephaestion?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Childhood friends from Pella and Mieza → crowned Achilles&#39; and <strong>Patroclus</strong>&#39; tombs together at Troy in <strong>334 BC</strong></li><li>When Darius&#39; mother bowed to taller <strong>Hephaestion</strong> at Issus → Alexander smiled and called him another Alexander</li><li>Unlike other senior Macedonians, <strong>Hephaestion</strong> never opposed Persian customs → stayed the one friend Alexander trusted completely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">331–324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Hephaestion rise higher than Parmenio, Cleitus, and Callisthenes?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Gaugamela and Philotas&#39; fall → <strong>Hephaestion</strong> led cavalry, bridged rivers, backed proskynesis, and became <strong>Chiliarch</strong></li><li>Married to Darius&#39; daughter Drypetis, <strong>Hephaestion</strong> clashed with Craterus → both even drew swords in India</li><li>Alexander called <strong>Hephaestion</strong> lover of Alexander and Craterus lover of the king → separated private love from tradition</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused Hephaestion’s fatal relapse on the seventh day at Ecbatana?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After heavy drinking at <strong>Ecbatana</strong>&#39;s Greek festival → thirty-two-year-old <strong>Hephaestion</strong> fell ill with a seven-day burning fever</li><li>While doctor <strong>Glaucias</strong> watched the theatre, hungry <strong>Hephaestion</strong> broke his diet → ate chicken and drank chilled wine</li><li>Rushing back from boys&#39; stadium races → Alexander arrived moments after his dearest friend died</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 324 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander mourn Hephaestion, and what detail does Arrian doubt?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Weeping over <strong>Hephaestion</strong>&#39;s corpse for three days → Alexander cut his hair, cropped horses&#39; manes, and silenced music</li><li>Alexander put out the Persian sacred fire → most writers say he also executed doctor <strong>Glaucias</strong> for neglect</li><li>Critics claimed he burned Asclepius&#39; healing temple → Arrian doubts this un-Greek tale as slander fitting Xerxes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">324–323 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander send envoys to Zeus Ammon after Hephaestion died?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander crushed fierce Cossaean hill-tribes in winter → Plutarch grimly called it a blood offering for <strong>Hephaestion</strong></li><li>Refusing to name another <strong>Chiliarch</strong> → Alexander kept <strong>Hephaestion</strong>&#39;s name on his cavalry unit while Perdiccas carried him home</li><li>Zeus Ammon refused full godhood yet allowed Hero sacrifices → Alexander planned a giant ten-thousand-talent pyre</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q17 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q17 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 7.14 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage A about the depth and nature of Alexander’s feelings for Hephaestion? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 7.14 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage A about the depth and nature of Alexander’s feelings for Hephaestion? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Link 1 point to personal/Homeric devastation AND 1 point to state/religious immortalisation.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A reveals Hephaestion’s death devastated Alexander on an intense Homeric scale: feeling <mark class="ocr-quote-green">"just as Achilles would rather have died before Patroclus"</mark>, he collapsed into total physical neglect and <mark class="ocr-quote-green">"tasted no food and took no care of his body for three days"</mark>. Moreover, keeping <mark class="ocr-quote-green">"Hephaestion’s Chiliarchy"</mark> permanently unfilled, ordering a <mark class="ocr-quote-green">"10,000-talent pyre"</mark>, and securing Ammon’s sanction to worship Hephaestion <mark class="ocr-quote-green">"as a Hero"</mark> prove Alexander turned private devotion into lasting imperial state religion.</p>
+            <p class="wagoll-single-p">Passage A reveals Hephaestion’s death devastated Alexander on an intense Homeric scale: feeling <mark class="ocr-quote-green">&quot;just as Achilles would rather have died before Patroclus&quot;</mark>, he collapsed into total physical neglect and <mark class="ocr-quote-green">&quot;tasted no food and took no care of his body for three days&quot;</mark>. Moreover, keeping <mark class="ocr-quote-green">&quot;Hephaestion’s Chiliarchy&quot;</mark> permanently unfilled, ordering a <mark class="ocr-quote-green">&quot;10,000-talent pyre&quot;</mark>, and securing Ammon’s sanction to worship Hephaestion <mark class="ocr-quote-green">&quot;as a Hero&quot;</mark> prove Alexander turned private devotion into lasting imperial state religion.</p>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 7.14 (Same Prescribed Source)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate and convincing Arrian’s handling of his sources is here. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 7.14 (Same Prescribed Source)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate and convincing Arrian’s handling of his sources is here. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Praise Arrian’s explicit source-bias awareness (&quot;goodwill or malice&quot;) THEN critique his circular hero-worship on Asclepius! Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A shows strong critical method: Arrian explicitly recognises earlier authors distorted Ecbatana stories <mark class="ocr-quote-green">"according to their goodwill or malice"</mark>, and convincingly verifies Alexander cutting his hair against his lifelong <mark class="ocr-quote-green">"rivalry with Achilles"</mark> shown at Troy (1.12).</p><p>However, his pro-Alexander bias weakens his rejection of razing Asclepius’ temple: dismissing it as <mark class="ocr-quote-green">"barbarian arrogance of Xerxes... completely out of keeping with Alexander"</mark> ignores that Alexander had already burned Persepolis, speared Cleitus, and allegedly <mark class="ocr-quote-green">"hanged physician Glaucias"</mark>. Overall, Arrian evaluates source bias shrewdly, yet his hero-worship still tints what he rejects.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Passage A shows strong critical method: Arrian explicitly recognises earlier authors distorted Ecbatana stories <mark class="ocr-quote-green">&quot;according to their goodwill or malice&quot;</mark>, and convincingly verifies Alexander cutting his hair against his lifelong <mark class="ocr-quote-green">&quot;rivalry with Achilles&quot;</mark> shown at Troy (1.12).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, his pro-Alexander bias weakens his rejection of razing Asclepius’ temple: dismissing it as <mark class="ocr-quote-green">&quot;barbarian arrogance of Xerxes... completely out of keeping with Alexander&quot;</mark> ignores that Alexander had already burned Persepolis, speared Cleitus, and allegedly <mark class="ocr-quote-green">&quot;hanged physician Glaucias&quot;</mark>. Overall, Arrian evaluates source bias shrewdly, yet his hero-worship still tints what he rejects.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 4 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -182,8 +379,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">May 323 BC<br><span style="color:#0369a1;">Babylon Omens &amp; Medius’ Banquet</span> (KT 4.3)</td>
-        <td>Spooked by Chaldean warnings and a prisoner sitting on his empty throne (Plutarch 73–74; Arrian 7.24), Alexander slammed Cassander’s head against a wall over proskynesis.</td>
-        <td>Losing his speech completely, dying Alexander lifted his head painfully to greet weeping Macedonian soldiers with his eyes.</td>
+        <td>Spooked by Chaldean warnings and a throne-sitting prisoner (Plutarch 73–74; Arrian 7.24), Alexander slammed Cassander’s head against a wall over proskynesis.</td>
+        <td>Speechless, dying Alexander raised his head to greet weeping Macedonian soldiers silently with his eyes.</td>
       </tr>
 
       <tr>
@@ -195,7 +392,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 4.3 &bull; Textbook pp. 26–27</span>
@@ -205,37 +402,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 323 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What dark omens met Alexander upon returning to Babylon in 323 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Babylon&#39;s Chaldean priests warned Alexander against entering facing west → he suspected greed over temple funds and entered anyway</li><li>Fighting ravens, a liverless sacrifice, and a blown diadem → convinced superstitious onlookers that royal death loomed</li><li>An escaped prisoner silently sat on Alexander&#39;s golden throne in royal robes → shocked priests read it as doom</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 323 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander slam Cassander’s head against the wall in Babylon?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Olympias&#39; angry letters turned Alexander against regent Antipater → Craterus rode west to replace him</li><li>Antipater&#39;s son <strong>Cassander</strong> laughed at Persians performing proskynesis → Alexander slammed his head into a palace wall</li><li>Even amid dark court fear, Alexander dredged Babylon&#39;s harbour → gathered warships to invade coastal Arabia next</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–June 323 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What do the Royal Journals record about Alexander’s twelve-day illness?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Drinking late at Medius&#39; party in late May <strong>323 BC</strong> → Alexander developed an escalating twelve-day fever</li><li><strong>Royal Journals</strong> record Alexander bathing and sacrificing daily from his couch → still planning Arabian sailing dates</li><li>Speechless in cooler palace gardens, Alexander let weeping soldiers file past → greeted each man with his eyes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">June 323 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What differing explanations surrounded Alexander’s death in June 323 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Asked who should inherit his empire, dying Alexander whispered <strong>kratisto</strong> → left his crown to the strongest</li><li>Most credible evidence points to Mesopotamia&#39;s fever → striking a body worn down by old battle wounds and wine</li><li>Olympias blamed Antipater and Styx poison in a mule&#39;s hoof → Plutarch and Arrian dismiss it as later propaganda</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">323 BC onwards</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened to Alexander’s empire after his death aged thirty-two?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dying at thirty-two with Roxane still pregnant → left no adult heir to hold Alexander&#39;s vast empire together</li><li>Rival generals fought over his empire immediately → Ptolemy even hijacked Alexander&#39;s embalmed corpse for Alexandria</li><li>Arrian urges judging Alexander by extraordinary conquests → not solely by his hot temper or Persian dress</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Alexander 77 (Prescribed Set Source)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate and convincing Plutarch’s rejection of the poison rumour is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Plutarch, Life of Alexander 77 (Prescribed Set Source)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate and convincing Plutarch’s rejection of the poison rumour is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Praise Plutarch’s forensic dating (5 years later + Olympias’ vendetta) while questioning his &quot;uncorrupted corpse&quot; miracle! Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Plutarch’s dismissal of murder is historically convincing: noting <mark class="ocr-quote-green">"nobody suspected poison at the time"</mark> and that the <mark class="ocr-quote-green">"ass’s hoof"</mark> Styx tale surfaced <mark class="ocr-quote-green">"five years later"</mark> exposes it as Successor-War propaganda used by Olympias against Antipater’s clan, corroborated by the Royal Journals’ 12-day fever in Arrian 7.25.</p><p>However, his closing proof—that the corpse lay <mark class="ocr-quote-green">"pure, fresh, and uncorrupted"</mark> for days in Babylon’s scorching heat—reflects heroic myth-making (or embalming) rather than medical proof. Overall, Plutarch is highly convincing in exposing political fabrication, despite one romanticised closing detail.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Plutarch’s dismissal of murder is historically convincing: noting <mark class="ocr-quote-green">&quot;nobody suspected poison at the time&quot;</mark> and that the <mark class="ocr-quote-green">&quot;ass’s hoof&quot;</mark> Styx tale surfaced <mark class="ocr-quote-green">&quot;five years later&quot;</mark> exposes it as Successor-War propaganda used by Olympias against Antipater’s clan, corroborated by the Royal Journals’ 12-day fever in Arrian 7.25.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, his closing proof—that the corpse lay <mark class="ocr-quote-green">&quot;pure, fresh, and uncorrupted&quot;</mark> for days in Babylon’s scorching heat—reflects heroic myth-making (or embalming) rather than medical proof. Overall, Plutarch is highly convincing in exposing political fabrication, despite one romanticised closing detail.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why differing explanations emerged surrounding Alexander’s death in Babylon in 323 BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why differing explanations emerged surrounding Alexander’s death in Babylon in 323 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Explain BOTH medical/circumstantial reasons (banquet + wounds + omens) AND political propaganda motives (Olympias vs Antipater). Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Alexander’s unexpected collapse at thirty-two right after drinking late at Medius of Larissa’s banquet bred competing medical theories. Although the official Royal Journals traced a twelve-day fever hitting a body weakened by his Mallian lung wound, Hephaestion’s loss, and heavy wine, ancient audiences struggled to accept an invincible hero dying quietly in bed.</p><p>Second, literary appetite for tragic omens encouraged dramatic assassination legends. Surrounded by Chaldean warnings not to enter Babylon facing west, a prisoner sitting on the empty golden throne, and a wind-blown diadem, sensational writers invented Alexander draining a giant "cup of Heracles" and shrieking as if speared—fitting heroic tragedy better than gradual fever.</p><p>Third, real court tensions and post-323 BC Successor Wars turned suspicion into political propaganda. Because Alexander had ordered Craterus to replace Antipater, slammed Cassander’s head against a wall, and employed Antipater’s son Iolaus as royal cup-bearer, Olympias later exploited plausible court fear by spreading the Styx-water poison tale to purge Antipater’s supporters.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Alexander’s unexpected collapse at thirty-two right after drinking late at Medius of Larissa’s banquet bred competing medical theories. Although the official Royal Journals traced a twelve-day fever hitting a body weakened by his Mallian lung wound, Hephaestion’s loss, and heavy wine, ancient audiences struggled to accept an invincible hero dying quietly in bed.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, literary appetite for tragic omens encouraged dramatic assassination legends. Surrounded by Chaldean warnings not to enter Babylon facing west, a prisoner sitting on the empty golden throne, and a wind-blown diadem, sensational writers invented Alexander draining a giant &quot;cup of Heracles&quot; and shrieking as if speared—fitting heroic tragedy better than gradual fever.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, real court tensions and post-323 BC Successor Wars turned suspicion into political propaganda. Because Alexander had ordered Craterus to replace Antipater, slammed Cassander’s head against a wall, and employed Antipater’s son Iolaus as royal cup-bearer, Olympias later exploited plausible court fear by spreading the Styx-water poison tale to purge Antipater’s supporters.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -303,12 +574,12 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">May 323 BC: Chaldean Warnings, Cassander’s Terror &amp; Onset of the Twelve-Day Fever</td>
-        <td>While assembling ships to invade Arabia, Alexander drank late with Medius of Larissa and fell into an escalating twelve-day fever logged in the Royal Journals. → Losing his speech completely, dying Alexander lifted his head painfully to greet weeping Macedonian soldiers with his eyes.</td>
+        <td>Preparing ships for Arabia, Alexander drank late with Medius of Larissa and contracted a twelve-day fever logged in the Royal Journals. → Speechless, dying Alexander raised his head to greet weeping Macedonian soldiers silently with his eyes.</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +589,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Cross-reference Plutarch 73–77 AND Arrian 7.24–26 (Royal Journals + Aristobulus/Ptolemy), weighing Antipater’s real motive in Plutarch 74! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p>Natural infectious fever—aggravated by India wounds, Hephaestion’s loss, and heavy drinking—is overwhelmingly the most credible cause of Alexander’s death in June 323 BC, though genuine fear inside Antipater’s family explains why poison suspicions lingered despite the implausible mule-hoof legend.</p><p>Near-contemporary court records powerfully support natural illness. Independently quoting the official <mark class="ocr-quote-green">Royal Journals</mark> alongside eyewitnesses Ptolemy and Aristobulus, <mark class="ocr-quote-green">Plutarch 75–76</mark> and <mark class="ocr-quote-green">Arrian 7.25–26</mark> trace a gradual twelve-day Mesopotamian fever after Medius of Larissa’s feast: daily baths, litter sacrifices, Arabian fleet briefings to Nearchus, consulting Serapis’ temple, and speechless farewells <mark class="ocr-quote-green">"signing with his eyes"</mark>. While soldiers feared bodyguards hid his death (<mark class="ocr-quote-green">Arrian 7.26</mark>)—showing official diaries could be spun—both Plutarch’s biography and Arrian’s military history converge on slow medical decline.</p><p>Conversely, ancient assassination stories fail strict source scrutiny. <mark class="ocr-quote-green">Plutarch 75</mark> dismisses the dramatic "cup of Heracles" spear-shriek as <mark class="ocr-quote-green">"invented for a dramatic finale"</mark>, and <mark class="ocr-quote-green">Plutarch 77</mark> exposes the Styx-water <mark class="ocr-quote-green">"ass’s hoof"</mark> plot because <mark class="ocr-quote-green">"nobody suspected poison at the time"</mark> until Olympias weaponised it <mark class="ocr-quote-green">"five years later"</mark> against Antipater and Aristotle. Even though Plutarch’s claim of a <mark class="ocr-quote-green">"pure, fresh, and uncorrupted"</mark> corpse reflects romantic folklore, <mark class="ocr-quote-green">Arrian 7.27</mark> likewise treats poison as malicious rumour.</p><p>Saying poison is "completely unthinkable", however, overlooks real court peril in 323 BC. <mark class="ocr-quote-green">Plutarch 74</mark> shows Craterus ordered to replace Antipater and Alexander slamming Cassander’s head against a wall while Antipater’s son Iolaus served as royal cup-bearer—plausible danger given Parmenio’s assassination and Callisthenes’ arrest (<mark class="ocr-quote-green">Arrian 4.12–14</mark>). Yet no 4th-century BC poison mimicked a twelve-day intermittent fever.</p><p>Overall, Antipater’s family had real motive and palace opportunity, which explains why later Successor propaganda sounded believable to contemporaries after 323 BC. Nevertheless, independent agreement between Plutarch, Arrian, and the Royal Journals—paired with the delayed, theatrical nature of poison rumours—confirms natural illness, worsened by relentless campaigning and wine, remains the only historically credible explanation.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Natural infectious fever—aggravated by India wounds, Hephaestion’s loss, and heavy drinking—is overwhelmingly the most credible cause of Alexander’s death in June 323 BC, though genuine fear inside Antipater’s family explains why poison suspicions lingered despite the implausible mule-hoof legend.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Near-contemporary court records powerfully support natural illness. Independently quoting the official <mark class="ocr-quote-green">Royal Journals</mark> alongside eyewitnesses Ptolemy and Aristobulus, <mark class="ocr-quote-green">Plutarch 75–76</mark> and <mark class="ocr-quote-green">Arrian 7.25–26</mark> trace a gradual twelve-day Mesopotamian fever after Medius of Larissa’s feast: daily baths, litter sacrifices, Arabian fleet briefings to Nearchus, consulting Serapis’ temple, and speechless farewells <mark class="ocr-quote-green">&quot;signing with his eyes&quot;</mark>. While soldiers feared bodyguards hid his death (<mark class="ocr-quote-green">Arrian 7.26</mark>)—showing official diaries could be spun—both Plutarch’s biography and Arrian’s military history converge on slow medical decline.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Conversely, ancient assassination stories fail strict source scrutiny. <mark class="ocr-quote-green">Plutarch 75</mark> dismisses the dramatic &quot;cup of Heracles&quot; spear-shriek as <mark class="ocr-quote-green">&quot;invented for a dramatic finale&quot;</mark>, and <mark class="ocr-quote-green">Plutarch 77</mark> exposes the Styx-water <mark class="ocr-quote-green">&quot;ass’s hoof&quot;</mark> plot because <mark class="ocr-quote-green">&quot;nobody suspected poison at the time&quot;</mark> until Olympias weaponised it <mark class="ocr-quote-green">&quot;five years later&quot;</mark> against Antipater and Aristotle. Even though Plutarch’s claim of a <mark class="ocr-quote-green">&quot;pure, fresh, and uncorrupted&quot;</mark> corpse reflects romantic folklore, <mark class="ocr-quote-green">Arrian 7.27</mark> likewise treats poison as malicious rumour.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Saying poison is &quot;completely unthinkable&quot;, however, overlooks real court peril in 323 BC. <mark class="ocr-quote-green">Plutarch 74</mark> shows Craterus ordered to replace Antipater and Alexander slamming Cassander’s head against a wall while Antipater’s son Iolaus served as royal cup-bearer—plausible danger given Parmenio’s assassination and Callisthenes’ arrest (<mark class="ocr-quote-green">Arrian 4.12–14</mark>). Yet no 4th-century BC poison mimicked a twelve-day intermittent fever.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, Antipater’s family had real motive and palace opportunity, which explains why later Successor propaganda sounded believable to contemporaries after 323 BC. Nevertheless, independent agreement between Plutarch, Arrian, and the Royal Journals—paired with the delayed, theatrical nature of poison rumours—confirms natural illness, worsened by relentless campaigning and wine, remains the only historically credible explanation.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

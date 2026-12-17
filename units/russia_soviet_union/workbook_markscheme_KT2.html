@@ -151,13 +151,43 @@
     body { margin: 0; }
     .kt-break { page-break-before: always; break-before: page; }
   }
+  
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #15803d; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #15803d; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
 </style>
 </head>
 <body>
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 2: The Bolsheviks in Power, 1917–24
@@ -189,7 +219,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 2: The Bolsheviks in Power, 1917–24 (1917–1924)</span>
@@ -262,7 +292,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 2.1 &bull; Paper 3 Section A Enquiry</span>
@@ -290,31 +320,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Oct–Nov 1917</div></td>
           <td style="width: 34%; font-weight: 700;">How did early Bolshevik decrees strengthen Lenin’s grip on power in 1917?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 26 October 1917 Lenin formed Sovnarkom → ruled Russia through a new Bolshevik Council of People&#39;s Commissars</li><li>Decrees on Peace and Land backed an immediate armistice → legalised peasant seizures of noble and Church estates</li><li>New decrees gave workers an eight-hour day and unemployment insurance → ended noble titles and granted women legal equality</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[5.1] On <strong>26 October 1917</strong>, Lenin formed a new Bolshevik cabinet called Sovnarkom, the Council of People’s Commissars.</li><li>Issuing early Bolshevik decrees of November–<strong>December 1917</strong> brought urgent popularity across Russia.</li><li>The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers.</li><li>[5.2] Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Nov–Dec 1917</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Bolsheviks weaken political opposition before winter 1917?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Within days Sovnarkom closed hostile newspapers and banned the liberal Kadets → silenced peaceful political rivals</li><li>Only a few Left Socialist Revolutionaries gained junior posts → kept real power inside Bolshevik hands</li><li>Created on 7 December 1917 under Felix Dzerzhinsky → the Cheka hunted rivals outside normal courts</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[5.3] Popular decrees came paired with swift removal of political opposition.</li><li>Within days of taking Petrograd, Sovnarkom shut down hostile newspapers and outlawed the liberal Constitutional Democratic Party, known as the Kadets.</li><li>Only a handful of Left Socialist Revolutionaries briefly entered junior posts.</li><li>[5.4] On <strong>7 December 1917</strong>, Lenin set up the Cheka, a secret political police force headed by Felix Dzerzhinsky.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Jan 1918</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Lenin shut down the Constituent Assembly after only one day?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over forty million citizens voted in November 1917 → Socialist Revolutionaries won 370 seats to the Bolsheviks&#39; 175</li><li>When the Constituent Assembly met on 5 January 1918 → delegates refused to hand power to Sovnarkom</li><li>Bolshevik guards shot twelve street marchers and locked the palace → ended multi-party democracy after one day</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[5.5] Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide Constituent Assembly to go ahead in <strong>November 1917</strong>.</li><li>Over forty million citizens voted, making it the freest election in Russian history.</li><li>However, peasant voters overwhelmingly backed the Socialist Revolutionaries, who won <strong>370 seats</strong> compared to just 175 for the Bolsheviks.</li><li>[5.6] When the Constituent Assembly finally met at the Tauride Palace on <strong>5 January 1918</strong>, delegates rejected Lenin’s demand to surrender power to Sovnarkom.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Mar 1918</div></td>
           <td style="width: 34%; font-weight: 700;">What were Lenin’s reasons for signing Brest-Litovsk and its main terms?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Trotsky walked out of talks and German troops swept east → Lenin warned refusal would destroy Bolshevik rule</li><li>Signed on 3 March 1918, Brest-Litovsk stripped Russia → gave away Poland, Finland, Ukraine, and the Baltic states</li><li>Brest-Litovsk crushed output → cost 34 per cent of population, 54 per cent of industry, and 3 billion gold roubles</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[5.7] Lenin’s core reasons for seeking the Treaty of Brest-Litovsk were survival and keeping his promise of peace.</li><li>Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in <strong>February 1918</strong>.</li><li>Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight.</li><li>[5.8] Signed on <strong>3 March 1918</strong>, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Spring 1918</div></td>
           <td style="width: 34%; font-weight: 700;">What was Brest-Litovsk’s significance and how did Russians and Allies react?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Furious Left Socialist Revolutionaries quit Sovnarkom → later shot the German ambassador hoping to restart war</li><li>Russian officers felt betrayed over losing Ukraine → Britain and France feared freed German troops on the Western Front</li><li>Brest-Litovsk let Lenin shift the capital to Moscow → yet united patriotic Whites and Allied armies against him</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[5.9] Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad.</li><li>Furious Left Socialist Revolutionaries resigned from Sovnarkom and later shot the German ambassador to restart war.</li><li>Russian officers saw handing away Ukraine as betrayal while cities faced fresh hunger.</li><li>[5.10] Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -337,7 +367,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was the total collapse of the Russian army. Following the October 1917 Decree on Land, millions of peasant soldiers deserted the front to claim village estates rather than remain in German trenches. When Trotsky walked out of negotiations hoping German workers would revolt, German armies swept rapidly eastward in February 1918 against almost zero resistance. Therefore, military helplessness forced Soviet negotiators to accept harsh terms, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p><p>A second reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was their political commitment to Bolshevik promises of peace. Lenin had gained vital support in 1917 through his April Theses and the Decree on Peace, promising weary troops an end to fighting. Although Left Communists argued for revolutionary war, Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule within weeks, just as war exhaustion had toppled Nicholas II and Kerensky. Consequently, keeping power required honouring peace pledges, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p><p>A final reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was the urgent need for breathing space against domestic threats and economic collapse. Russia’s food trade and railways lay broken, while closing the Constituent Assembly in January 1918 had outraged opponents who were mobilising inside Russia. As a result, surrendering 34 per cent of Russia’s population and 89 per cent of its coalfields bought survival time to move the capital to Moscow, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was the total collapse of the Russian army. Following the October 1917 Decree on Land, millions of peasant soldiers deserted the front to claim village estates rather than remain in German trenches. When Trotsky walked out of negotiations hoping German workers would revolt, German armies swept rapidly eastward in February 1918 against almost zero resistance. Therefore, military helplessness forced Soviet negotiators to accept harsh terms, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was their political commitment to Bolshevik promises of peace. Lenin had gained vital support in 1917 through his April Theses and the Decree on Peace, promising weary troops an end to fighting. Although Left Communists argued for revolutionary war, Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule within weeks, just as war exhaustion had toppled Nicholas II and Kerensky. Consequently, keeping power required honouring peace pledges, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918 was the urgent need for breathing space against domestic threats and economic collapse. Russia’s food trade and railways lay broken, while closing the Constituent Assembly in January 1918 had outraged opponents who were mobilising inside Russia. As a result, surrendering 34 per cent of Russia’s population and 89 per cent of its coalfields bought survival time to move the capital to Moscow, explaining why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.</p>
+      </div>
         </div>
       </div>
 
@@ -356,11 +400,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that Soviet Russia suffered massive territorial losses along its entire western frontier, shown by the red “Ceded area” covering Warsaw and Riga and vast “Self determined areas” separating Finland and Ukraine.</p><p>Second, I can infer that the capital Petrograd became acutely vulnerable to German attack, supported by the new border line sitting immediately beside Petrograd and much closer to Moscow.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that Soviet Russia suffered massive territorial losses along its entire western frontier, shown by the red “Ceded area” covering Warsaw and Riga and vast “Self determined areas” separating Finland and Ukraine.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that the capital Petrograd became acutely vulnerable to German attack, supported by the new border line sitting immediately beside Petrograd and much closer to Moscow.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 2.2 &bull; Paper 3 Section A Enquiry</span>
@@ -388,31 +441,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Summer 1918</div></td>
           <td style="width: 34%; font-weight: 700;">What were the main causes of the Civil War and who fought in it?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In May 1918 the armed Czech Legion seized the Trans-Siberian Railway → sparked full-scale Russian Civil War</li><li>Tsarist generals Denikin, Yudenich, and Kolchak led White armies → united only by hatred of Bolshevism</li><li>Peasant Green armies fought Reds and Whites alike → Ukraine, Poland, and Baltic forces fought Moscow for independence</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[6.1] The causes of the Russian Civil War grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures.</li><li>Fighting erupted in <strong>May 1918</strong> when <strong>40,000</strong> armed Czech prisoners of war—known as the Czech Legion—seized the Trans-Siberian Railway after clashing with local Soviets.</li><li>Soon anti-Bolshevik forces known as the Whites assembled around tsarist generals Anton Denikin, Nikolai Yudenich and Alexander Kolchak.</li><li>[6.2] Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1918 – 1920</div></td>
           <td style="width: 34%; font-weight: 700;">What was the nature of the Civil War and why did foreign intervention fail?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Cavalry and armoured trains fought fast battles along railway lines → ten million died, mostly from typhus and hunger</li><li>Red and White troops tortured prisoners and burned villages → horrific pogroms massacred Jewish communities across Ukraine</li><li>Britain, France, Japan, and the USA backed Whites half-heartedly → pulled out by 1920 and handed Reds patriot propaganda</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[6.3] Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains.</li><li>Both Red and White troops tortured prisoners, burned rebellious villages and massacred Jewish communities in horrific pogroms across Ukraine.</li><li>Around ten million people perished, mostly from typhus, cold and starvation rather than bullets.</li><li>[6.4] Foreign intervention complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1918 – 1920</div></td>
           <td style="width: 34%; font-weight: 700;">How did Leon Trotsky turn the Red Army into a disciplined winning force?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>War Commissar Leon Trotsky built a five-million conscript Red Army → recruited 50,000 experienced former tsarist officers</li><li>Political commissars watched every officer while Moscow held families hostage → restored strict ranks and shot deserters</li><li>Trotsky lived aboard a fortified armoured train for two years → rushed boots, radios, and courage to Tsaritsyn and Kazan</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[6.5] Appointed Commissar for War in <strong>March 1918</strong>, Leon Trotsky rebuilt chaotic Red Guards into a five-million-strong conscript Red Army.</li><li>Defying angry fellow Bolsheviks, Trotsky recruited around <strong>50,000</strong> experienced former tsarist officers to command troops effectively.</li><li>To stop betrayal, Bolshevik political commissars shadowed every commander, while officers’ families were held hostage in Moscow.</li><li>[6.6] Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1919 – 1920</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Red strengths combine with White weaknesses to ensure victory?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Reds held Moscow, Petrograd, armaments factories, and railway hubs → shifted troops quickly along short internal rail lines</li><li>White generals fought far apart in Siberia, Estonia, and the south → quarrelled and rarely attacked together</li><li>White armies looted villages and gave land back to landlords → made peasants fear a White victory</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[6.7] Geography and unity gave Lenin decisive reasons for Bolshevik victory.</li><li>The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs.</li><li>Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd.</li><li>[6.8] Conversely, White defeat flowed from bitter disunity and social blindness.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1920 – 1921</div></td>
           <td style="width: 34%; font-weight: 700;">What were the key consequences of the Civil War by 1921?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Baron Wrangel&#39;s Whites fled Crimea in November 1920 → sealed Communist survival across Russia by 1921</li><li>Industrial output dropped to one-fifth of 1913 levels → broken railways, coal mines, and ironworks left cities starving</li><li>Defeat outside Warsaw in August 1920 ended hopes of European revolution → left a hardened military dictatorship alone</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[6.9] By <strong>November 1920</strong>, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by <strong>1921</strong>.</li><li>Fighting in Central Asia and the Far East dragged into <strong>1922</strong>.</li><li>Yet the consequences were devastating: industrial output fell to one-fifth of <strong>1913</strong> levels, railways lay broken, and coal and iron production collapsed.</li><li>[6.10] Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -435,7 +488,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason the Bolsheviks won the Russian Civil War (1918–21) was the leadership of Leon Trotsky as Commissar for War. From March 1918, Trotsky forged disorganised Red Guards into a disciplined five-million-strong conscript Red Army by recruiting around 50,000 experienced former tsarist officers shadowed by Bolshevik political commissars. Travelling constantly aboard his fortified armoured train with printing presses and spare boots to crisis fronts such as Kazan, Tsaritsyn, and Petrograd, he enforced ruthless discipline including executing deserters. Therefore, Trotsky’s military leadership turned chaos into victory, explaining why the Bolsheviks won the Russian Civil War (1918–21).</p><p>A second reason the Bolsheviks won the Russian Civil War (1918–21) was their geographical control of central Russia. Holding the heartland around Moscow and Petrograd gave the Reds Russia’s main munitions factories, dense industrial manpower, and a central railway network radiating outward. Using short internal rail lines—supplied by War Communism—Bolshevik armies could rush troops swiftly from eastern to southern fronts against Kolchak, Denikin, and Yudenich. Consequently, central geographic and industrial advantages proved decisive in why the Bolsheviks won the Russian Civil War (1918–21).</p><p>A final reason the Bolsheviks won the Russian Civil War (1918–21) was the fatal disunity and unpopularity of the White forces. Separated across Siberia, southern Russia, and Estonia, monarchist and socialist Whites rarely coordinated attacks, while half-hearted Allied intervention from Britain and France ended by 1920 and gave Lenin easy nationalist propaganda. Crucially, White officers alienated villagers by restoring estates to former landlords, convincing peasants to back the Reds as the lesser evil. As a result, White political blunders ensured the Bolsheviks won the Russian Civil War (1918–21).</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason the Bolsheviks won the Russian Civil War (1918–21) was the leadership of Leon Trotsky as Commissar for War. From March 1918, Trotsky forged disorganised Red Guards into a disciplined five-million-strong conscript Red Army by recruiting around 50,000 experienced former tsarist officers shadowed by Bolshevik political commissars. Travelling constantly aboard his fortified armoured train with printing presses and spare boots to crisis fronts such as Kazan, Tsaritsyn, and Petrograd, he enforced ruthless discipline including executing deserters. Therefore, Trotsky’s military leadership turned chaos into victory, explaining why the Bolsheviks won the Russian Civil War (1918–21).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason the Bolsheviks won the Russian Civil War (1918–21) was their geographical control of central Russia. Holding the heartland around Moscow and Petrograd gave the Reds Russia’s main munitions factories, dense industrial manpower, and a central railway network radiating outward. Using short internal rail lines—supplied by War Communism—Bolshevik armies could rush troops swiftly from eastern to southern fronts against Kolchak, Denikin, and Yudenich. Consequently, central geographic and industrial advantages proved decisive in why the Bolsheviks won the Russian Civil War (1918–21).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason the Bolsheviks won the Russian Civil War (1918–21) was the fatal disunity and unpopularity of the White forces. Separated across Siberia, southern Russia, and Estonia, monarchist and socialist Whites rarely coordinated attacks, while half-hearted Allied intervention from Britain and France ended by 1920 and gave Lenin easy nationalist propaganda. Crucially, White officers alienated villagers by restoring estates to former landlords, convincing peasants to back the Reds as the lesser evil. As a result, White political blunders ensured the Bolsheviks won the Russian Civil War (1918–21).</p>
+      </div>
         </div>
       </div>
 
@@ -454,11 +521,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that White propaganda depicted Bolshevik rule as monstrous and murderous, shown by Trotsky towering over Moscow’s Kremlin as a giant red devil above heaps of yellow skulls.</p><p>Second, I can infer that White artists appealed to religious and anti-revolutionary hatred to rally support, supported by Trotsky wearing a star necklace while armed troops execute a bound prisoner beside his printed order.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that White propaganda depicted Bolshevik rule as monstrous and murderous, shown by Trotsky towering over Moscow’s Kremlin as a giant red devil above heaps of yellow skulls.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that White artists appealed to religious and anti-revolutionary hatred to rally support, supported by Trotsky wearing a star necklace while armed troops execute a bound prisoner beside his printed order.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 2.3 &bull; Paper 3 Section A Enquiry</span>
@@ -486,31 +562,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">July–Sept 1918</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the Bolsheviks kill Nicholas II and launch the Red Terror in 1918?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>As Czech troops neared Yekaterinburg in July 1918 → Bolsheviks shot Nicholas II and his family in Ipatiev House</li><li>Fanny Kaplan shot Lenin and Uritsky was murdered → Dzerzhinsky&#39;s Cheka unleashed the Red Terror</li><li>Cheka squads jailed class enemies, priests, and strikers without trial → shot roughly 140,000 victims by 1922</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[7.1] As Czech Legion forces neared Yekaterinburg in <strong>July 1918</strong>, local Bolsheviks feared White rescue of a monarchist symbol.</li><li>On 16–17 July, Moscow sanctioned the execution of Tsar Nicholas II and his family.</li><li>Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</li><li>[7.2] Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1918 – 1920</div></td>
           <td style="width: 34%; font-weight: 700;">What were the reasons for War Communism and what harsh policies did it impose?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Losing Ukraine and rising inflation threatened army hunger → Lenin launched War Communism to supply troops and factories</li><li>War Communism nationalised factories and banned strikes → outlawed private trade and imposed strict class rationing</li><li>Armed detachments raided villages under prodrazverstka → seized peasant grain by force without paying fair value</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[7.3] By summer <strong>1918</strong>, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army.</li><li>Lenin launched War Communism from both military emergency and socialist zeal.</li><li>The state took total control to push weapons and bread directly to soldiers.</li><li>[7.4] Under War Communism, the state nationalised factories, banned strikes and forced labour brigades.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1920 – 1922</div></td>
           <td style="width: 34%; font-weight: 700;">What were the effects and unpopularity of War Communism by 1921?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After squads seized spring seed grain, peasants slaughtered cattle and hid crops → sowed barely half as much food</li><li>The 1921 Volga drought cut harvests in half → catastrophic famine killed five million before American aid arrived</li><li>Bread cuts sparked factory strikes across icy cities → peasants rose up in the fierce Tambov rebellion</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[7.5] Although War Communism fed Red soldiers, its effects and bitter unpopularity nearly toppled the Bolsheviks.</li><li>Furious at armed squads seizing even spring seed grain, peasants killed cattle and hid crops.</li><li>Soon villagers sowed barely half as much food as before.</li><li>[7.6] Severe drought then struck the Volga basin in <strong>1921</strong>, cutting harvests below half of pre-war norms.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">March 1921</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the March 1921 Kronstadt Mutiny such a shock for Lenin’s government?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Once hailed as the revolution&#39;s glory, 16,000 Kronstadt sailors mutinied in March 1921 → backed angry strikers and peasants</li><li>Sailors demanded secret Soviet elections, free speech, and ending grain seizures → rallied behind Soviets without Bolsheviks</li><li>Tukhachevsky led 50,000 Red troops across melting ice to crush Kronstadt → proved War Communism had to end</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[7.7] The sharpest shock struck in <strong>March 1921</strong> at the island naval base of Kronstadt outside Petrograd.</li><li>Once praised as the &quot;pride and glory of the Revolution&quot;, <strong>16,000</strong> sailors mutinied after seeing Petrograd strikes.</li><li>Angry crews heard peasants’ outrage over forced grain seizures.</li><li>[7.8] The Kronstadt Mutiny demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—&quot;Soviets without Bolsheviks&quot;.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1919 – 1922</div></td>
           <td style="width: 34%; font-weight: 700;">How did centralisation, the Politburo and the USSR transform Soviet rule?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Local Soviets became rubber stamps → real power moved into the five-member Politburo under Lenin, Trotsky, and Stalin</li><li>At the March 1921 Congress, Lenin passed a Ban on Factions → silenced public disagreement inside the Party</li><li>Moscow formed the USSR in December 1922 → let republics keep local culture while Moscow controlled army and police</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[7.9] Beneath all crises lay growing centralisation of Soviet government.</li><li>Local Soviets became rubber stamps as real authority passed from Sovnarkom into the five-member Politburo —including Lenin, Trotsky and Stalin.</li><li>At the Tenth Party Congress in <strong>March 1921</strong>, Lenin also passed a &quot;Ban on Factions&quot;, silencing public disagreement inside the Party.</li><li>[7.10] Central Party control absorbed former borderlands through the formal creation of the USSR —the Union of Soviet Socialist Republics—in <strong>December 1922</strong>.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -533,7 +609,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason War Communism became so unpopular in Soviet Russia by 1921 was brutal grain requisitioning in the countryside. Under <em>prodrazverstka</em>, armed Bolshevik detachments raided villages to seize harvests and even spring seed grain at gunpoint. Furious peasants slaughtered livestock, sowed barely half their normal crops, and rose in rebellions such as the Tambov uprising; when drought hit the Volga basin in 1921, five million citizens perished in catastrophic famine. Therefore, rural devastation turned peasants fiercely against Moscow, explaining why War Communism became so unpopular in Soviet Russia by 1921.</p><p>A second reason War Communism became so unpopular in Soviet Russia by 1921 was harsh state control and deprivation in cities. Nationalising factories, banning private trade, outlawing strikes, and forcing labour brigades stripped workers of basic rights while hyperinflation ruined wages. Exhausted urban families endured freezing barracks and tiny class-based bread rations, prompting widespread factory strikes in Petrograd by early 1921. Consequently, broken living standards alienated industrial workers, showing why War Communism became so unpopular in Soviet Russia by 1921.</p><p>A final reason War Communism became so unpopular in Soviet Russia by 1921 was political disillusionment exposed by the Kronstadt Mutiny. In March 1921, 16,000 sailors at the Kronstadt naval base—once hailed as the pride of the Revolution—mutinied after seeing Petrograd strikes and hearing peasant outrage. Demanding “Soviets without Bolsheviks”, secret elections, and free speech before 50,000 Red troops stormed the fortress, they proved even loyal revolutionaries rejected dictatorship. As a result, economic ruin and political tyranny combined to make War Communism deeply unpopular in Soviet Russia by 1921.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason War Communism became so unpopular in Soviet Russia by 1921 was brutal grain requisitioning in the countryside. Under <em>prodrazverstka</em>, armed Bolshevik detachments raided villages to seize harvests and even spring seed grain at gunpoint. Furious peasants slaughtered livestock, sowed barely half their normal crops, and rose in rebellions such as the Tambov uprising; when drought hit the Volga basin in 1921, five million citizens perished in catastrophic famine. Therefore, rural devastation turned peasants fiercely against Moscow, explaining why War Communism became so unpopular in Soviet Russia by 1921.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason War Communism became so unpopular in Soviet Russia by 1921 was harsh state control and deprivation in cities. Nationalising factories, banning private trade, outlawing strikes, and forcing labour brigades stripped workers of basic rights while hyperinflation ruined wages. Exhausted urban families endured freezing barracks and tiny class-based bread rations, prompting widespread factory strikes in Petrograd by early 1921. Consequently, broken living standards alienated industrial workers, showing why War Communism became so unpopular in Soviet Russia by 1921.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason War Communism became so unpopular in Soviet Russia by 1921 was political disillusionment exposed by the Kronstadt Mutiny. In March 1921, 16,000 sailors at the Kronstadt naval base—once hailed as the pride of the Revolution—mutinied after seeing Petrograd strikes and hearing peasant outrage. Demanding “Soviets without Bolsheviks”, secret elections, and free speech before 50,000 Red troops stormed the fortress, they proved even loyal revolutionaries rejected dictatorship. As a result, economic ruin and political tyranny combined to make War Communism deeply unpopular in Soviet Russia by 1921.</p>
+      </div>
         </div>
       </div>
 
@@ -552,11 +642,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that the Kronstadt sailors wanted to restore democratic Soviet rule rather than overthrow socialism, shown by calling for “new elections by secret ballot” and free speech for “Left socialist parties.”</p><p>Second, I can infer that the sailors championed rural anger against Bolshevik grain policies, supported by their demand to “Give peasants full freedom over their own land.”</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that the Kronstadt sailors wanted to restore democratic Soviet rule rather than overthrow socialism, shown by calling for “new elections by secret ballot” and free speech for “Left socialist parties.”</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that the sailors championed rural anger against Bolshevik grain policies, supported by their demand to “Give peasants full freedom over their own land.”</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 2.4 &bull; Paper 3 Section A Enquiry</span>
@@ -584,31 +683,31 @@
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">March 1921</div></td>
           <td style="width: 34%; font-weight: 700;">What were Lenin’s reasons for introducing the New Economic Policy in 1921?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Revolts and ruined farms forced Lenin to launch the NEP in March 1921 → called it one step backward</li><li>Armed grain raids stopped immediately → peasants paid a fixed tax and sold surplus grain at open markets</li><li>Small workshops under twenty staff went private → the state kept the commanding heights of banks, mines, and railways</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[8.1] Lenin’s core reasons for launching the New Economic Policy in <strong>March 1921</strong> were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny.</li><li>War Communism had wrecked output and turned peasants hostile.</li><li>Calling the move &quot;one step backward to take two steps forward&quot;, Lenin needed immediate incentives to encourage farmers to sow grain again.</li><li>[8.2] Under the NEP, armed grain requisitioning stopped immediately.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1921 – 1925</div></td>
           <td style="width: 34%; font-weight: 700;">What were the economic effects of the NEP on farms, shops and factories?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Grain harvests jumped from 37 to over 72 million tonnes by 1925 → ended city starvation as cafés reopened</li><li>Private traders called Nepmen and richer kulak farmers thrived → angered Red Army veterans beside unemployed workers</li><li>Costly factory goods made peasants hold back cheap grain → sparked Trotsky&#39;s 1923 Scissors Crisis until prices fell</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[8.3] The NEP brought rapid effects on the economy.</li><li>Grain harvests recovered from <strong>37 million</strong> tonnes in <strong>1921</strong> to over 72 million tonnes by <strong>1925</strong>, ending urban starvation as cafés reopened.</li><li>Private middlemen known as Nepmen handled small trade, while richer peasants—often called kulaks —leased extra land.</li><li>[8.4] Different reactions divided Soviet cities and Party members.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1921 – 1924</div></td>
           <td style="width: 34%; font-weight: 700;">How far did Bolshevik social changes improve the lives of women by 1924?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>New laws brought civil marriage, easy divorce, and equal pay → legalised abortion on demand in 1920</li><li>Aleksandra Kollontai and Inessa Armand led Zhenotdel → trained women delegates and pushed for public nurseries</li><li>NEP layoffs hit women hardest and postcard divorces abandoned mothers → Central Asian villages resisted unveiling</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[8.5] Early Bolshevik social changes brought dramatic legal gains for women.</li><li>New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay.</li><li>In <strong>1920</strong>, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries.</li><li>[8.6] Led by Aleksandra Kollontai and Inessa Armand, Zhenotdel trained female delegates and campaigned for equal rights up to <strong>1924</strong>.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1918 – 1924</div></td>
           <td style="width: 34%; font-weight: 700;">How did Bolshevik education tackle illiteracy and win youth loyalty?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In December 1919 Lunacharsky and Lenin launched Likbez → literate citizens taught reading in factories, huts, and barracks</li><li>Sovnarkom scrapped school fees, banned beating, and created Rabfaks → helped factory youths reach university</li><li>Young Pioneers and Komsomol blended summer camps with Marxist atheism → built loyal youth devotion to Communism</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[8.7] Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism.</li><li>In <strong>December 1919</strong>, Bolshevik leader Lenin launched Likbez —the Campaign to Liquidate Illiteracy.</li><li>Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks.</li><li>[8.8] In education, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools.</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1921 – 1924</div></td>
           <td style="width: 34%; font-weight: 700;">How did Soviet culture balance bold art with state control under Lenin?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Calling cinema the top art, Lenin backed Agitprop trucks → screened Sergei Eisenstein&#39;s films across villages</li><li>Mayakovsky&#39;s poems and Constructivist architects filled streets with bold murals → designed geometric clubs for factory workers</li><li>Lunacharsky allowed bold art if loyal → yet from 1922 Glavlit censored books and deported critics abroad</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>[8.9] Early Bolshevik culture combined experimental art with persuasive propaganda called Agitprop.</li><li>Calling cinema &quot;the most important of all arts&quot;, Lenin backed mobile film trucks screening Sergei Eisenstein’s dramas in villages.</li><li>Poets like Mayakovsky and Constructivist architects designed bold street murals and geometric workers’ clubs.</li><li>[8.10] Lunacharsky protected writers and theatres provided they did not attack Soviet rule.</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -631,7 +730,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One key reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was Zhenotdel and legal reforms for women. Early family codes introduced civil marriage, promised equal pay, granted easy divorce, and made Soviet Russia the first nation to legalise abortion in 1920, while Aleksandra Kollontai and Inessa Armand trained female activists through Zhenotdel. However, everyday life lagged behind paper rights as “postcard divorces” abandoned mothers without promised crèches and conservative Central Asian villages violently resisted unveiling. Therefore, ambitious laws collided with social reality, bringing both opportunities and limits for women between 1917 and 1924.</p><p>A second reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was the Likbez literacy campaign and youth schooling reforms. Launched in December 1919 under Commissar Lunacharsky, Likbez sent teachers into factory clubs and barracks, while Sovnarkom abolished fees, banned corporal punishment, and created worker faculties (<em>Rabfaks</em>) to lift young workers toward university. Yet the Young Pioneers (founded 1922) and Komsomol paired exciting camps with ideological indoctrination in Marxist atheism and Communist obedience. Consequently, mass education widened horizons while tightening political control over young people.</p><p>A final reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was economic strain under the NEP and growing state censorship. Although 1920s cities funded Agitprop cinema and experimental workers’ clubs, NEP cost-cutting triggered heavy female unemployment, leaving single mothers vulnerable. Meanwhile, Glavlit began censoring books and deporting critical thinkers from 1922. As a result, economic and political pressures restricted real liberation, creating mixed outcomes for women and young people (1917–24).</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Reason 1</div>
+        <p>One key reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was Zhenotdel and legal reforms for women. Early family codes introduced civil marriage, promised equal pay, granted easy divorce, and made Soviet Russia the first nation to legalise abortion in 1920, while Aleksandra Kollontai and Inessa Armand trained female activists through Zhenotdel. However, everyday life lagged behind paper rights as “postcard divorces” abandoned mothers without promised crèches and conservative Central Asian villages violently resisted unveiling. Therefore, ambitious laws collided with social reality, bringing both opportunities and limits for women between 1917 and 1924.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Reason 2</div>
+        <p>A second reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was the Likbez literacy campaign and youth schooling reforms. Launched in December 1919 under Commissar Lunacharsky, Likbez sent teachers into factory clubs and barracks, while Sovnarkom abolished fees, banned corporal punishment, and created worker faculties (<em>Rabfaks</em>) to lift young workers toward university. Yet the Young Pioneers (founded 1922) and Komsomol paired exciting camps with ideological indoctrination in Marxist atheism and Communist obedience. Consequently, mass education widened horizons while tightening political control over young people.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A final reason Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24) was economic strain under the NEP and growing state censorship. Although 1920s cities funded Agitprop cinema and experimental workers’ clubs, NEP cost-cutting triggered heavy female unemployment, leaving single mothers vulnerable. Meanwhile, Glavlit began censoring books and deporting critical thinkers from 1922. As a result, economic and political pressures restricted real liberation, creating mixed outcomes for women and young people (1917–24).</p>
+      </div>
         </div>
       </div>
 
@@ -650,11 +763,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>First, I can infer that industrial workers felt cheated by widening social inequality under the NEP, shown by contrasting his sister queuing for bread with “silk-hatted Nepmen” dining on “pastries in Arbat cafés.”</p><p>Second, I can infer that veterans viewed private trading as a betrayal of revolutionary ideals, supported by his bitter question: “Did we bleed against Kolchak so new shopkeepers could grow fat?”</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, I can infer that industrial workers felt cheated by widening social inequality under the NEP, shown by contrasting his sister queuing for bread with “silk-hatted Nepmen” dining on “pastries in Arbat cafés.”</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, I can infer that veterans viewed private trading as a betrayal of revolutionary ideals, supported by his bitter question: “Did we bleed against Kolchak so new shopkeepers could grow fat?”</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 2 Assessment &bull; Linked Digital Capstone: lesson_2_2</span>
@@ -681,8 +803,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B is highly useful because Dmitry Moor’s June 1920 recruitment poster directly shows how the Bolsheviks mobilised workers to volunteer for the Red Army, placing smoking factories visibly behind the soldier to highlight industrial production. As state propaganda issued by the Revolutionary Military Council, it exaggerates popular enthusiasm and hides harsh forced conscription, yet its wide distribution proves how clearly the Reds communicated one unified purpose.</p>
-<p style="margin: 0 0 8px 0;">Source C is similarly valuable as first-hand testimony from White Southern commander General Anton Denikin, writing just two years after defeat. Although Denikin naturally writes to defend his military reputation by blaming Cossack parochialism and inconsistent Allied aid, his admission that White officers “alienated the peasants by restoring landlords’ estates” powerfully confirms historical context: unlike Lenin’s Land Decree, White rule threatened rural gains, costing them vital peasant recruits.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful because Dmitry Moor’s June 1920 recruitment poster directly shows how the Bolsheviks mobilised workers to volunteer for the Red Army, placing smoking factories visibly behind the soldier to highlight industrial production. As state propaganda issued by the Revolutionary Military Council, it exaggerates popular enthusiasm and hides harsh forced conscription, yet its wide distribution proves how clearly the Reds communicated one unified purpose.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is similarly valuable as first-hand testimony from White Southern commander General Anton Denikin, writing just two years after defeat. Although Denikin naturally writes to defend his military reputation by blaming Cossack parochialism and inconsistent Allied aid, his admission that White officers “alienated the peasants by restoring landlords’ estates” powerfully confirms historical context: unlike Lenin’s Land Decree, White rule threatened rural gains, costing them vital peasant recruits.</p>
+      </div>
         </div>
       </div>
 
@@ -699,7 +829,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The main difference between the two interpretations is over what proved decisive in the Bolshevik victory. Interpretation 1 argues the Reds won mainly because they held central Russia’s factories, population, and radiating railway hub, letting them shift troops rapidly. Interpretation 2 contends instead that White political incompetence—fighting disunited campaigns and angering peasants—combined with Trotsky’s disciplined five-million-man Red Army and Red Terror decided the war.</p>
+          <p class="wagoll-single-p">The main difference between the two interpretations is over what proved decisive in the Bolshevik victory. Interpretation 1 argues the Reds won mainly because they held central Russia’s factories, population, and radiating railway hub, letting them shift troops rapidly. Interpretation 2 contends instead that White political incompetence—fighting disunited campaigns and angering peasants—combined with Trotsky’s disciplined five-million-man Red Army and Red Terror decided the war.</p>
         </div>
       </div>
 
@@ -715,7 +845,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One reason Interpretations 1 and 2 give different views is that the historians focused on different factors reflected in the sources. Interpretation 1 examines material and logistical strengths—like the industrial factories powering the Red Army depicted behind the soldier in Source B—whereas Interpretation 2 emphasises political leadership and White divisions, matching General Denikin’s confession in Source C that White generals distrusted each other and alienated the peasantry.</p>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians focused on different factors reflected in the sources. Interpretation 1 examines material and logistical strengths—like the industrial factories powering the Red Army depicted behind the soldier in Source B—whereas Interpretation 2 emphasises political leadership and White divisions, matching General Denikin’s confession in Source C that White generals distrusted each other and alienated the peasantry.</p>
         </div>
       </div>
 
@@ -735,9 +865,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">There is strong historical support for Interpretation 2 because White divisions and anti-peasant policies virtually guaranteed that they could never convert battlefield advances into lasting rule. White forces were a loose coalition of monarchists, Kadets, and separatists scattered thousands of miles apart across Siberia (Kolchak), southern Russia (Denikin), and Estonia (Yudenich). Because Kolchak and Denikin distrusted each other, they failed to coordinate offensives in 1919, allowing the Reds to defeat each general in turn. Moreover, White restoration of landlords’ property terrified peasants, while Allied intervention from Britain, France, Japan, and the USA proved half-hearted after November 1918, enabling Lenin to rally nationalist Russians against “foreign invaders”. Crucially, Trotsky forged the Red Army from chaotic militias into a five-million-strong force aboard his armoured train, drafting former tsarist officers watched by Bolshevik commissars and shooting deserters alongside Felix Dzerzhinsky’s Cheka.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, Interpretation 1 rightly insists that Trotsky’s leadership and White blunders operated inside decisive structural limits. Holding central European Russia gave the Bolsheviks Moscow, Petrograd, nearly all tsarist armaments depots, most textile and coal output, and roughly 70 million inhabitants. Because Russia’s railway network radiated outward from Moscow, Trotsky could rush elite reinforcements across internal lines far faster than the Whites could communicate around the outer rim. Equally decisive was War Communism: by nationalising factories, rationing city bread, and sending Cheka squads to requisition peasant grain, Lenin ensured the Red Army stayed armed and fed even as millions starved in the countryside.</p>
-<p style="margin: 0 0 8px 0;">On balance, I partly agree with Interpretation 2: while White disunity and alienating peasants handed the Bolsheviks an enormous political advantage, central geography and industrial railways gave the Reds the vital logistical survival margin without which Trotsky could never have fought on multiple fronts simultaneously.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Introduction — Line of Argument</div>
+        <p>There is strong historical support for Interpretation 2 because White divisions and anti-peasant policies virtually guaranteed that they could never convert battlefield advances into lasting rule. White forces were a loose coalition of monarchists, Kadets, and separatists scattered thousands of miles apart across Siberia (Kolchak), southern Russia (Denikin), and Estonia (Yudenich). Because Kolchak and Denikin distrusted each other, they failed to coordinate offensives in 1919, allowing the Reds to defeat each general in turn. Moreover, White restoration of landlords’ property terrified peasants, while Allied intervention from Britain, France, Japan, and the USA proved half-hearted after November 1918, enabling Lenin to rally nationalist Russians against “foreign invaders”. Crucially, Trotsky forged the Red Army from chaotic militias into a five-million-strong force aboard his armoured train, drafting former tsarist officers watched by Bolshevik commissars and shooting deserters alongside Felix Dzerzhinsky’s Cheka.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 1 — Stated Factor</div>
+        <p>Nevertheless, Interpretation 1 rightly insists that Trotsky’s leadership and White blunders operated inside decisive structural limits. Holding central European Russia gave the Bolsheviks Moscow, Petrograd, nearly all tsarist armaments depots, most textile and coal output, and roughly 70 million inhabitants. Because Russia’s railway network radiated outward from Moscow, Trotsky could rush elite reinforcements across internal lines far faster than the Whites could communicate around the outer rim. Equally decisive was War Communism: by nationalising factories, rationing city bread, and sending Cheka squads to requisition peasant grain, Lenin ensured the Red Army stayed armed and fed even as millions starved in the countryside.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #15803d;">
+        <div class="wagoll-para-tag" style="color: #15803d;">Paragraph 2 — Competing Factor</div>
+        <p>On balance, I partly agree with Interpretation 2: while White disunity and alienating peasants handed the Bolsheviks an enormous political advantage, central geography and industrial railways gave the Reds the vital logistical survival margin without which Trotsky could never have fought on multiple fronts simultaneously.</p>
+      </div>
         </div>
       </div>
     </div>

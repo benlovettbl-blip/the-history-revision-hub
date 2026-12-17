@@ -29,6 +29,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1b365d; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1b365d; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -37,364 +68,1088 @@
     <button onclick="window.print()" style="background: #1b365d; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;">Print Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Publication (Not Endorsed by AQA)
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Publication (Not Endorsed by AQA)
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Norman England, c1066&ndash;c1100 (AQA 8145/2B/A)</h1>
+        <div style="font-size: 0.9rem; color: #f8fafc;">
+          Matches 32-Page Gold-Standard Pupil Workbook Page-for-Page (Pages 1&ndash;32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Norman England, c1066&ndash;c1100 (AQA 8145/2B/A)</h1>
-      <div style="font-size: 0.9rem; color: #f8fafc;">
-        Matches 32-Page Gold-Standard Pupil Workbook Page-for-Page (Pages 1&ndash;32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #1b365d;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #1b365d;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">32p Master Booklet • AQA 8145/2B/A &bull; 12 Enquiries</span>
       </div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Front Cover Page 1 — Class Discussion:</strong> <em>How did Duke William of Normandy conquer Anglo-Saxon England in 1066 and reshape landholding, castles, and Church governance by 1100?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Causes of Norman Conquest — Claimants and Claims (1066)</td>
+          <td><strong>Edward the Confessor</strong> left no sons or daughters → left England&#39;s crown up for grabs</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Military Aspects — Stamford Bridge, Hastings &amp; Tactics (1066)</td>
+          <td>Hardrada and Tostig beat Edwin and Morcar at Gate Fulford → forced Harold to march north fast</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Establishing Control — Harrying, Castles &amp; Revolts (1067–1075)</td>
+          <td>Fewer than <strong>10,000</strong> Normans ruled two million English → needed fast strongholds to survive</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">William’s Government &amp; William II’s Inheritance (1087–c1100)</td>
+          <td>William spent over half his reign defending Normandy → needed strong deputies to govern England</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Feudalism, Landholding, Lordship &amp; Patronage</td>
+          <td>William claimed all English land personally → kept a fifth and leased the rest as fiefs</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Law, Justice, Forest Laws &amp; the Domesday Book</td>
+          <td>Normans kept shire courts, hundred courts, and the <strong>tithing</strong> system → held every village group accountable</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Continuity &amp; Change in Rural Villages (c1066–c1100)</td>
+          <td>Barons wanted profitable farms → peasants kept rotating wheat, barley, oats, and fallow in open strips</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">Norman Towns, Trade, Guilds &amp; Social Consequences</td>
+          <td>Building castles cleared hundreds of houses in York and Oxford → battered towns right after <strong>1066</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 18–19</td>
+          <td style="width: 34%; font-weight: 700;">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</td>
+          <td>England had devout bishops like Wulfstan of Worcester and fine Gospels → ordinary people worshipped in English</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–21</td>
+          <td style="width: 34%; font-weight: 700;">Cathedrals, Romanesque Architecture, Wealth &amp; Education</td>
+          <td>Domesday Book showed bishops and monasteries owned <strong>26%</strong> of England → more than the king&#39;s own estates</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 22–23</td>
+          <td style="width: 34%; font-weight: 700;">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</td>
+          <td><strong>Pope Gregory VII</strong> pushed Gregorian Reform and demanded William&#39;s feudal homage in <strong>1080</strong> → claimed papal power over kings</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–25</td>
+          <td style="width: 34%; font-weight: 700;">Norman Monasticism, Cluniac Orders &amp; Monastic Life</td>
+          <td>English abbots fought at Hastings and sheltered Hereward → by <strong>1087</strong> only three native abbots survived</td>
+        </tr></tbody>
+      </table>
     </div>
-    <div class="q-card">
+    </div>
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">Part 1.1 &bull; Enquiry 01 &bull; Textbook pp. 4–5</span>
       </div>
       <div class="q-title">Causes of Norman Conquest — Claimants and Claims (1066)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did Edward’s death trigger a four-way struggle for the English throne in 1066?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 2):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (5 Jan 1066):</strong> Why did the death of Edward the Confessor spark a 1066 succession crisis?</li><li><strong>Stage 2 (Jan 1066):</strong> Why did the Witan pass over Edgar Ætheling despite his royal blood?</li><li><strong>Stage 3 (6 Jan 1066):</strong> What were the strengths and dangers of Harold Godwinson’s claim in 1066?</li><li><strong>Stage 4 (Spring–Sept 1066):</strong> Why did Harald Hardrada believe he had a right to invade England?</li><li><strong>Stage 5 (Jan–Sept 1066):</strong> How did William of Normandy build support for his expedition?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5 Jan 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the death of Edward the Confessor spark a 1066 succession crisis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Edward the Confessor</strong> left no sons or daughters → left England&#39;s crown up for grabs</li><li>England was rich and well taxed → drew ambitious rivals from across the North Sea</li><li>Edward commended England to Earl Harold on his deathbed → clashed with earlier Norman promises</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Witan pass over Edgar Ætheling despite his royal blood?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Edgar Ætheling</strong> was Edmund Ironside&#39;s grandson → held the strongest Anglo-Saxon royal blood claim</li><li>Raised far away in Hungary → Edgar lacked English estates, loyal thegns, and battle experience</li><li>Invasion fleets threatened England in <strong>1066</strong> → the <strong>Witan</strong> chose an experienced warrior instead</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">6 Jan 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the strengths and dangers of Harold Godwinson’s claim in 1066?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Crowned King Harold II on <strong>6 January 1066</strong> → held <strong>Witan</strong> backing and more land than Edward</li><li>Harold had crushed Welsh raiders → English lords trusted his battlefield leadership over foreign rivals</li><li>William accused Harold of breaking a <strong>1064</strong> relic oath → Stigand and exiled Tostig weakened him</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring–Sept 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Harald Hardrada believe he had a right to invade England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hardrada claimed England via a <strong>1042</strong> deal → tied his nephew Magnus to Danish king Harthacnut</li><li>A battle-scarred former Constantinople bodyguard → Hardrada commanded loyalty across the Viking world</li><li>Exiled Earl Tostig joined Hardrada&#39;s 300 longships → drew Harold&#39;s army away from the south coast</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan–Sept 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William of Normandy build support for his expedition?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Related through Queen Emma, William claimed Edward promised him the throne in <strong>1051</strong> → backed by Harold&#39;s <strong>1064</strong> oath</li><li>William promised to remove Stigand and reform England&#39;s Church → won Pope Alexander II&#39;s consecrated banner</li><li>Papal backing drew knights from Normandy, Brittany, and Flanders → built 700 transport ships</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Q1 Convincing (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Q1 Convincing (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         </div>
-        <div class="stem-line">How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q1 Tariff (8 Marks — AO4; Strictly Zero Provenance):</strong> Level 1 (1–2m): Simple assertion about Interpretation A. Level 2 (3–4m cap): Paraphrases or explains one point using basic contextual knowledge without testing claims. Level 3 (5–6m): Detailed evaluation testing claims inside Interpretation A against accurate Norman context. <strong>Level 4 (7–8m): Complex, balanced judgement evaluating both accurate and exaggerated/omitted claims in Interpretation A using precise contextual knowledge (zero provenance credit).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A is convincing in recognising two genuine flaws that weakened King Harold II’s position in January 1066. First, unlike young Edgar Ætheling—the great-nephew of Edward the Confessor and grandson of Edmund Ironside—Harold held no hereditary Anglo-Saxon royal bloodline. Second, Harold’s hasty coronation on 6 January, with controversial Archbishop Stigand officiating beside Westminster Abbey, exposed him to fierce Norman propaganda. Duke William insisted Edward had promised him the crown in 1051 and used Harold’s alleged 1064 oath over saintly relics to win Pope Alexander II’s consecrated papal banner.</p>
-<p style="margin: 0 0 8px 0;">However, Interpretation A’s conclusion that Harold seized power illegally without English noble backing is largely unconvincing. In Anglo-Saxon custom, the Witan held legitimate authority to elect an adult defender rather than follow strict primogeniture. Facing immediate invasion threats from Harald Hardrada and Duke William, England’s council rejected fourteen-year-old Edgar—raised in Hungary without estates or soldiers—specifically because Harold controlled more land in Wessex than the crown itself and had proved his generalship in Wales.</p>
-<p style="margin: 0 0 8px 0;">Moreover, eyewitnesses beside Edward’s deathbed confirmed the dying king commended England and Queen Edith to Harold’s protection—a traditional deathbed bequest carrying genuine legal force. Thus, while lacking royal blood left Harold vulnerable to papal and Norman attack, Interpretation A understates the strong legal, military, and Witan support behind his 1066 accession.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Interpretation A is convincing in noting that Harold Godwinson lacked hereditary royal blood. Unlike young Edgar Ætheling, who was Edward the Confessor’s great-nephew and grandson of former king Edmund Ironside, Harold came from an earl’s family. His position also looked shaky to outsiders because Norman writers claimed he had sworn a sacred oath on saintly relics in 1064 to back Duke William’s claim, while controversial Archbishop Stigand stood beside his coronation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, calling Harold’s claim “entirely weak and illegal” with reluctant nobles is unconvincing. In Anglo-Saxon England, the Witan chose an adult warrior rather than fourteen-year-old Edgar, who grew up in Hungary without estates or loyal thegns. Harold held more land than King Edward, had defeated Welsh raiders, and received Edward’s dying commendation on 5 January 1066, giving him strong legal and noble backing overall.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">Part 1.2 &bull; Enquiry 02 &bull; Textbook pp. 6–7</span>
       </div>
       <div class="q-title">Military Aspects — Stamford Bridge, Hastings &amp; Tactics (1066)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 4):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (25 Sept 1066):</strong> How did Harold win Stamford Bridge, and what price did his army pay?</li><li><strong>Stage 2 (28 Sept – 13 Oct 1066):</strong> Why were castles one of William’s key military innovations upon landing?</li><li><strong>Stage 3 (14 Oct Morning):</strong> Why did Anglo-Saxon tactics hold the Normans at bay for so long at Hastings?</li><li><strong>Stage 4 (14 Oct Afternoon):</strong> How did Norman cavalry, archers, and feigned retreats break the shieldwall?</li><li><strong>Stage 5 (14 Oct Late Afternoon):</strong> Why did King Harold’s death on Senlac Ridge break English resistance?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">25 Sept 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Harold win Stamford Bridge, and what price did his army pay?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Hardrada and Tostig beat Edwin and Morcar at Gate Fulford → forced Harold to march north fast</li><li>Harold marched 190 miles in four days → caught unarmoured Vikings off guard at <strong>Stamford Bridge</strong></li><li><strong>Housecarls</strong> killed Hardrada and Tostig on 25 September → yet Harold lost irreplaceable elite warriors</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">28 Sept – 13 Oct 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were castles one of William’s key military innovations upon landing?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Southerly winds carried William to Pevensey Bay on 28 September → found the Sussex coast unguarded</li><li>Normans built pre-cut timber castles at Pevensey and Hastings → secured safe bases inside England</li><li>Burning Harold&#39;s Sussex estates goaded the king → marched south rapidly without fresh northern troops</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 Oct Morning</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Anglo-Saxon tactics hold the Normans at bay for so long at Hastings?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold anchored his <strong>shieldwall</strong> on steep Senlac Ridge → Anderida forest and mud protected his flanks</li><li>Armoured <strong>housecarls</strong> swung long Danish battle-axes in front → backed by part-time fyrd spearmen</li><li>Norman foot soldiers and Breton knights charged uphill → bounced back down off locked timber shields</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 Oct Afternoon</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman cavalry, archers, and feigned retreats break the shieldwall?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Breton troops panicked at death rumours → William lifted his helmet and cut down pursuers</li><li>Norman <strong>cavalry</strong> pretended to flee downhill → tricked eager fyrdmen into breaking the <strong>shieldwall</strong></li><li>Norman <strong>archers</strong> shot high into the air → rained arrows down onto weary defenders&#39; heads</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 Oct Late Afternoon</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did King Harold’s death on Senlac Ridge break English resistance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Four knights broke through to the golden dragon banner → killed Harold, Gyrth, and Leofwine</li><li>Loyal <strong>housecarls</strong> died around Harold&#39;s body → surviving fyrdmen fled into Anderida forest at dusk</li><li>William circled London and accepted surrender at Berkhamsted → took the crown on Christmas Day</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Q2 Importance (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Q2 Importance (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q2 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Simple descriptive assertions. Level 2 (3–4m cap): Descriptive storytelling or explains one basic reason without wider importance. Level 3 (5–6m): Developed explanation of multiple consequences using named Norman examples. <strong>Level 4 (7–8m): Complex analysis weighing immediate significance at the time and longer-term impact across Norman rule.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Rapid-build motte-and-bailey castles proved vital military innovations during the opening fortnight of Duke William’s campaign. Unlike Anglo-Saxon England’s large walled burhs, which took years to raise and many men to defend, Norman engineers shipped pre-cut timber fortifications across the Channel and threw up strongholds instantly inside Pevensey’s Roman walls and atop Hastings hill. These secure bases guarded William’s seven hundred transport ships and supply lifeline back to Normandy, allowing knights to raid Sussex and force exhausted King Harold into attacking before northern reinforcements arrived.</p>
-<p style="margin: 0 0 8px 0;">On the battlefield of Hastings itself, combined-arms innovations—mounted shock cavalry working closely with massed archers and crossbowmen—proved decisive against a traditional infantry shieldwall. Trained Norman warhorses carried knights fighting as coordinated squadrons, whereas English warriors dismounted to fight on foot. When steep terrain blunted morning charges, William turned mounted mobility into disciplined feigned retreats, drawing impatient fyrdmen down Senlac Ridge while overhead archery thinned the front rank.</p>
-<p style="margin: 0 0 8px 0;">Together, castles secured the invasion foothold before 14 October and combined-arms tactics won the battle, leaving William free to build chains of castles across conquered England afterward.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Pre-cut timber castles were crucial first because they secured Duke William’s beachhead and forced King Harold into a premature battle. Unlike Anglo-Saxon England, which relied on large walled burhs rather than private strongholds, Normans built motte-and-bailey forts rapidly inside Pevensey’s Roman walls and atop a steep mound at Hastings after landing on 28 September. These forts guarded William’s ships while Norman knights burned Sussex villages around Harold’s estates, provoking Harold into rushing south without waiting for northern levies.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, Norman combined-arms military innovations decided the Battle of Hastings itself. While English housecarls and fyrd spearmen fought statically on foot behind locked timber shields, William paired mounted cavalry with massed archers. After lifting his helmet to stop Breton panic at midday, William used deliberate cavalry feigned retreats and plunging high-angle archery to break the shieldwall, killing Harold and winning England.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">Part 1.3 &bull; Enquiry 03 &bull; Textbook pp. 8–9</span>
       </div>
       <div class="q-title">Establishing Control — Harrying, Castles &amp; Revolts (1067–1075)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did King William I turn military victory at Hastings into permanent mastery across England?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 6):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1067–1070s):</strong> How did motte-and-bailey castles help Normans establish and maintain control?</li><li><strong>Stage 2 (1067–1068):</strong> How did William crush early revolts at Exeter and by Edwin and Morcar?</li><li><strong>Stage 3 (1069–1070):</strong> Why did William unleash the Harrying of the North, and what were its effects?</li><li><strong>Stage 4 (1070–1071):</strong> How did Hereward the Wake resist at Ely, and how did William defeat him?</li><li><strong>Stage 5 (1075):</strong> Why did the 1075 Revolt of the Earls fail so quickly?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1067–1070s</div></td>
+        <td style="width: 32%; font-weight: 700;">How did motte-and-bailey castles help Normans establish and maintain control?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fewer than <strong>10,000</strong> Normans ruled two million English → needed fast strongholds to survive</li><li>Forced villagers built 500 motte-and-bailey castles in weeks → cleared houses in York and Lincoln</li><li>William created <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford → let barons build castles freely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1067–1068</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William crush early revolts at Exeter and by Edwin and Morcar?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heavy Danegeld taxes and Bishop Odo&#39;s land grabs in <strong>1067</strong> → sparked English raids and rebellions</li><li>Gytha rallied <strong>Exeter</strong> against royal tribute in <strong>1068</strong> → William undermined its walls and won surrender</li><li><strong>Edwin and Morcar</strong> rebelled over broken marriage promises → surrendered once castles rose at Warwick and Nottingham</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1069–1070</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did William unleash the Harrying of the North, and what were its effects?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Northern rebels backed Edgar Ætheling and King Sweyn&#39;s 200 Danish ships → killed Normans at York</li><li>William paid the Danes silver to sail away → left northern English rebels isolated</li><li>Normans burned barns, smashed ploughs, and killed cattle across Yorkshire → chroniclers claimed <strong>100,000</strong> starved</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–1071</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Hereward the Wake resist at Ely, and how did William defeat him?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Disinherited thegn <strong>Hereward the Wake</strong> raided Peterborough Abbey with Danes → hid in the Isle of Ely</li><li>William paid off the Danes and built a two-mile wooden bridge → closed in on Ely</li><li>Fearing lost estates, local monks showed Normans secret marsh paths in <strong>1071</strong> → captured Morcar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1075</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1075 Revolt of the Earls fail so quickly?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ralph de Gael and Roger de Breteuil plotted at a Norfolk wedding → aimed to split England three ways</li><li>English <strong>Earl Waltheof</strong> lost nerve and confessed to Archbishop Lanfranc → exposed the plot early</li><li>Loyal English fyrd and Norman bishops pinned Roger behind the Severn → crushed Ralph before Danes arrived</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Q3 Account (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Q3 Account (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q3 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Isolated chronological facts. Level 2 (3–4m cap): Unlinked chronological story or simple sequence without causal explanation. Level 3 (5–6m): Developed narrative analysis linking causes, turning points, and consequences. <strong>Level 4 (7–8m): Complex causal account tracing cumulative shifts and turning points across the specified period.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between 1067 and 1068, King William I met scattered early revolts with speed, tactical concessions, and instant fortification. After Eadric the Wild raided the Welsh frontier in 1067 and Gytha rallied Exeter against heavy taxes in early 1068, William marched swiftly through winter mud, took Exeter after an eighteen-day siege on fair terms, and built Rougemont Castle. Weeks later, raising castles at Warwick and Nottingham forced Earls Edwin and Morcar to yield without major bloodshed.</p>
-<p style="margin: 0 0 8px 0;">However, when Edgar Ætheling joined King Sweyn’s two hundred Danish ships to slaughter York’s garrison in 1069, William escalated to total terror. He bribed the Danes with silver, rebuilt York’s mottes, and ordered the 1069–70 Harrying of the North—starving Yorkshire into wasteland before bridging two miles of Cambridgeshire marshland and bribing local monks to crush Hereward the Wake’s final native stand at Ely in 1071.</p>
-<p style="margin: 0 0 8px 0;">By 1075, this castle-backed authority proved strong enough to survive betrayal from within. When disgruntled Norman earls Ralph and Roger plotted the Revolt of the Earls alongside Waltheof, Archbishop Lanfranc and loyal English fyrd forces quickly blocked the rebels, leading to Waltheof’s 1076 execution and final peace.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between 1067 and 1068, William met early resistance sparked by Danegeld taxes and Bishop Odo’s land grabs with rapid marches, mercy, and castles. After Eadric the Wild raided Hereford and Gytha held Exeter, William marched with English fyrd troops, undermined Exeter’s walls over eighteen days, and granted generous terms. Building castles at Warwick and Nottingham then swiftly forced Edwin and Morcar to yield.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, when Edgar Ætheling and two hundred Danish ships stormed York in 1069, William escalated to total force. He bribed the Danes with silver, rebuilt York’s mottes, and starved Yorkshire in the 1069–70 Harrying before building a two-mile wooden bridge and using monks’ secret paths to crush Hereward at Ely in 1071. By 1075, castles and loyal fyrd forces let regent Lanfranc defeat the Revolt of the Earls, culminating in Waltheof’s 1076 execution.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">Part 1.4 &bull; Enquiry 04 &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">William’s Government &amp; William II’s Inheritance (1087–c1100)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 8):</strong> How did William I govern England, and how securely did William II Rufus rule?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 8):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–1087):</strong> How did writs and the royal treasury support King William’s government?</li><li><strong>Stage 2 (1066–1087):</strong> How did William I use patronage and spectacle to maintain his authority?</li><li><strong>Stage 3 (Sept 1087):</strong> Why did William I’s 1087 deathbed inheritance spark immediate trouble?</li><li><strong>Stage 4 (1088):</strong> Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?</li><li><strong>Stage 5 (1088–c1100):</strong> What were the main features of William II Rufus’s rule between 1088 and c1100?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1087</div></td>
+        <td style="width: 32%; font-weight: 700;">How did writs and the royal treasury support King William’s government?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William spent over half his reign defending Normandy → needed strong deputies to govern England</li><li><strong>Royal writs</strong> stamped with the double-sided Great Seal → carried the king&#39;s orders through shire courts</li><li>Danegeld silver filled the <strong>royal treasury</strong> at Winchester Castle → paid for castles and hired soldiers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1087</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William I use patronage and spectacle to maintain his authority?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William spread barons&#39; estates across different counties → stopped rivals building huge single-county power bases</li><li>Wearing his crown at Winchester, Westminster, and Gloucester → showed royal majesty three times each year</li><li>When Odo hired knights in <strong>1082</strong> without permission → William jailed him as Earl of Kent</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1087</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did William I’s 1087 deathbed inheritance spark immediate trouble?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William suffered fatal saddle injuries burning Mantes in <strong>1087</strong> → died at Rouen on 9 September</li><li>Norman law gave rebellious Robert Normandy → William sent loyal William Rufus to claim England</li><li>Youngest son Henry received <strong>5,000</strong> pounds of silver → left Anglo-Norman barons serving two rival masters</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1088</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Freed Bishop Odo and major barons rebelled in <strong>1088</strong> → wanted weak <strong>Robert Curthose</strong> as king</li><li>Promising lower taxes and fair laws → William Rufus rallied thousands of English fyrd troops</li><li><strong>Robert Curthose</strong> never sailed from Normandy → Rufus starved Odo out of Pevensey and Rochester castles</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1088–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main features of William II Rufus’s rule between 1088 and c1100?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rufus built Carlisle castle against Scotland → paid Robert <strong>10,000</strong> marks in <strong>1096</strong> to govern Normandy</li><li>Minister <strong>Ranulf Flambard</strong> drove up feudal reliefs and Danegeld → kept empty bishoprics&#39; rents for the king</li><li>An arrow killed Rufus hunting in the <strong>New Forest</strong> in <strong>1100</strong> → Henry seized Winchester&#39;s treasury</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Q1 Convincing (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Q1 Convincing (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">How convincing is Interpretation A about William II Rufus’s rule in England (1087–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         </div>
-        <div class="stem-line">How convincing is Interpretation A about William II Rufus’s rule in England (1087–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q1 Tariff (8 Marks — AO4; Strictly Zero Provenance):</strong> Level 1 (1–2m): Simple assertion about Interpretation A. Level 2 (3–4m cap): Paraphrases or explains one point using basic contextual knowledge without testing claims. Level 3 (5–6m): Detailed evaluation testing claims inside Interpretation A against accurate Norman context. <strong>Level 4 (7–8m): Complex, balanced judgement evaluating both accurate and exaggerated/omitted claims in Interpretation A using precise contextual knowledge (zero provenance credit).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A is convincing in capturing the bitter unpopularity surrounding William II Rufus’s financial policies after 1088. Once secure on the throne, Rufus quickly broke the promises of mild laws and lower taxes that had rallied English soldiers to his side. Alongside despised royal clerk Ranulf Flambard, Rufus imposed heavy Danegeld taxes to fund mercenaries and London’s Tower curtain wall, charged crushing feudal reliefs when barons inherited lands, and famously left Canterbury and other abbeys vacant to pocket their rents—provoking scathing verdicts from monastic chroniclers upon his 1100 New Forest death.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, Interpretation A’s dismissal of William Rufus as an "utter failure" who lost control of his borders is largely unconvincing. In 1088, when his uncle Bishop Odo rallied powerful Anglo-Norman magnates behind Robert Curthose, young Rufus proved decisive: he rallied thousands of loyal English fyrd troops, starved Odo out of Pevensey and Rochester castles, and banished his chief rival cleanly.</p>
-<p style="margin: 0 0 8px 0;">Far from losing border authority, Rufus proved a formidable warrior king. He forced Scottish King Malcolm III into submission, annexed Cumbria, fortified Carlisle castle, and even raised ten thousand marks in 1096 to lease Normandy cleanly while Robert left on crusade. Therefore, while Rufus ruled harshly and alienated churchmen, Interpretation A ignores his remarkable military and political grip across Britain until 1100.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Interpretation A is convincing about the bitter anger provoked by William II Rufus’s greed. Once safe after 1088, Rufus broke his promises of lower taxes and better laws. Alongside hated minister Ranulf Flambard, he squeezed heirs with huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents, leading monks to rejoice when an arrow killed him in the New Forest in August 1100.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, calling Rufus an “utter failure” who lost his borders and survived solely by bullying the Church is unconvincing. In 1088, Rufus rallied thousands of native English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles. Far from losing border control, Rufus forced Scottish King Malcolm III into submission, built Carlisle castle on the northern frontier, and raised ten thousand marks in 1096 to hold Normandy.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">Part 2.1 &bull; Enquiry 05 &bull; Textbook pp. 12–13</span>
       </div>
       <div class="q-title">Feudalism, Landholding, Lordship &amp; Patronage</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 10):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–1086):</strong> What were the roles and rights of the king and tenants-in-chief under feudalism?</li><li><strong>Stage 2 (1066–c1100):</strong> How did knight service supply the Norman army without a permanent royal payroll?</li><li><strong>Stage 3 (1066–c1100):</strong> How did the feudal system affect ordinary Anglo-Saxon peasants?</li><li><strong>Stage 4 (1066–c1100):</strong> Why did Norman inheritance rules give the king powerful control over barons?</li><li><strong>Stage 5 (1066–1086):</strong> How completely did the Norman aristocracy replace the Anglo-Saxon elite by 1086?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the roles and rights of the king and tenants-in-chief under feudalism?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William claimed all English land personally → kept a fifth and leased the rest as fiefs</li><li>Around 200 <strong>tenants-in-chief</strong> knelt in <strong>homage</strong> → collected peasant rents and held local manor courts</li><li>Top lords held privileged lordship → owed royal taxes, counsel, and trained soldiers in wartime</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did knight service supply the Norman army without a permanent royal payroll?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Tenants-in-chief</strong> split fiefs into smaller manors for knights → paid for costly warhorses and chainmail</li><li>Knights owed <strong>40 days</strong> unpaid fighting yearly plus castle guard → gave kings <strong>5,000</strong> horsemen</li><li>By the 1090s, lords often paid scutage tax → let Rufus hire tougher full-time mercenaries</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the feudal system affect ordinary Anglo-Saxon peasants?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Over <strong>90%</strong> of people were peasants → free English ceorls sank into tied unfree <strong>villeins</strong></li><li><strong>Villeins</strong> worked two or three days weekly on the lord&#39;s demesne → owed extra harvest boon-days</li><li><strong>Villeins</strong> paid fees to marry, leave, or use the lord&#39;s mill → though chattel slavery declined</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Norman inheritance rules give the king powerful control over barons?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Norman <strong>primogeniture</strong> gave the eldest son all family land → kept barons rich enough for <strong>knight service</strong></li><li>Heirs had to pay a cash relief to reclaim land → Rufus and Flambard drove fees sky-high</li><li>The king controlled child heirs via wardship and noble marriages → treason meant instant <strong>forfeiture</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">How completely did the Norman aristocracy replace the Anglo-Saxon elite by 1086?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After failed revolts from <strong>1067</strong> to <strong>1075</strong> → William branded English lords traitors and seized their lands</li><li>By <strong>1086</strong>, native English lords held under five per cent of land → only two minor English barons survived</li><li>Just eleven Norman families held half of England&#39;s wealth → disinherited thegns turned outlaw or fled abroad</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Q2 Importance (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Q2 Importance (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q2 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Simple descriptive assertions. Level 2 (3–4m cap): Descriptive storytelling or explains one basic reason without wider importance. Level 3 (5–6m): Developed explanation of multiple consequences using named Norman examples. <strong>Level 4 (7–8m): Complex analysis weighing immediate significance at the time and longer-term impact across Norman rule.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Feudal landholding was fundamentally important because it turned conquered English soil into both political loyalty and reliable military force. Because the king claimed ultimate ownership of every acre, William I used land patronage selectively—rewarding roughly two hundred Norman tenants-in-chief with estates scattered across multiple counties so none could easily mount regional rebellion outside the Welsh Marches. In return for holding land, barons knelt in homage and supplied forty days of annual knight service, giving the Crown around five thousand armoured cavalrymen without emptying the Winchester treasury.</p>
-<p style="margin: 0 0 8px 0;">Equally important, Norman inheritance customs handed monarchs continuous financial and dynastic leverage over noble families. Enforcing primogeniture ensured estates passed intact to the eldest son rather than splitting into tiny farms too poor to equip knights. Crucially, whenever a tenant-in-chief died, his fief reverted to the Crown until his heir paid a heavy feudal relief—money William II Rufus and Ranulf Flambard drove sharply higher—while wardship allowed the king to run minors’ estates and sell wealthy widows’ marriages.</p>
-<p style="margin: 0 0 8px 0;">Combined with instant forfeiture for treason, feudal landholding and inheritance laws ensured baronial wealth remained permanently dependent on royal goodwill.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Feudal landholding was vitally important first because it converted English territory directly into military security and political control. Claiming personal ownership of every acre, William I kept a fifth for royal estates and split the rest among around two hundred tenants-in-chief who knelt in homage. Through subinfeudation, barons endowed knights owing forty days of annual cavalry service and castle guard at Dover or Rochester, supplying five thousand knights—or scutage silver under Rufus to hire mercenaries—without draining royal treasure.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, Norman inheritance laws gave monarchs lasting financial and dynastic power over great nobles. Primogeniture kept estates intact with eldest sons so families could still afford knight service. Meanwhile, Crown rights over reliefs—cash taxes driven sky-high by Rufus and Flambard—wardship of minors, arranged marriages, and instant forfeiture for treason kept tenants-in-chief dependent on royal favour.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">Part 2.2 &bull; Enquiry 06 &bull; Textbook pp. 14–15</span>
       </div>
       <div class="q-title">Law, Justice, Forest Laws &amp; the Domesday Book</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 12):</strong> How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 12):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–c1100):</strong> Why did Normans keep much of the Anglo-Saxon government and justice system?</li><li><strong>Stage 2 (1066–c1100):</strong> How did trial by battle and the murdrum fine protect Norman conquerors?</li><li><strong>Stage 3 (1079–c1100):</strong> What were the purpose and impact of royal Forest laws?</li><li><strong>Stage 4 (1085–1086):</strong> Why and how did William I carry out the Domesday Book survey (1085–1086)?</li><li><strong>Stage 5 (Aug 1086–c1100):</strong> What was Domesday’s significance for Norman royal control?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Normans keep much of the Anglo-Saxon government and justice system?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Normans kept shire courts, hundred courts, and the <strong>tithing</strong> system → held every village group accountable</li><li>Norman sheriffs replaced English earls → ran local policing, taxes, and shire courts smoothly</li><li>Suspects still faced red-hot iron or cold water → both peoples trusted God to show guilt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did trial by battle and the murdrum fine protect Norman conquerors?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Normans introduced <strong>trial by battle</strong> → opponents fought until dusk believing God backed the truthful side</li><li>William replaced family wergild payouts with royal fines → stepped up hanging and mutilation</li><li>If a Norman was murdered and hidden past five days → the whole hundred paid up to 46 marks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1079–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the purpose and impact of royal Forest laws?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Royal <strong>Forest laws</strong> covered nearly a third of England → protected deer and wild boar for kings</li><li><strong>Forest laws</strong> gave William hunting leisure and royal cash → raised heavy woodland court fines</li><li>Villagers lost firewood and crop fences while poachers faced blinding → sparked deep English hatred</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1085–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">Why and how did William I carry out the Domesday Book survey (1085–1086)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A threatened <strong>1085</strong> Danish-Flemish invasion needed costly mercenaries → pushed William to check England&#39;s wealth</li><li>Seven teams of royal commissioners inspected <strong>13,418</strong> settlements in eight months → missed only far-north counties</li><li>Local priests, reeves, and villagers swore under oath → counted ploughs, peasants, and tax values</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1086–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What was Domesday’s significance for Norman royal control?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Great and Little Domesday exposed under-taxed manors → stopped barons hiding income from Danegeld and reliefs</li><li>English people called it Domesday, Day of Final Judgement → nobody could appeal against its record</li><li>At Salisbury in <strong>August 1086</strong>, knights swore direct loyalty to William → sealed twenty years of seizures</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Q3 Account (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Q3 Account (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q3 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Isolated chronological facts. Level 2 (3–4m cap): Unlinked chronological story or simple sequence without causal explanation. Level 3 (5–6m): Developed narrative analysis linking causes, turning points, and consequences. <strong>Level 4 (7–8m): Complex causal account tracing cumulative shifts and turning points across the specified period.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Following the 1066 conquest, Norman rulers blended familiar English local law with harsh measures protecting a small conquering elite. Everyday policing stayed anchored in Anglo-Saxon tithings, shire courts, and priest-led trial by ordeal. Yet Normans added baronial honorial courts, warrior trial by battle, and the feared murdrum fine—fining entire hundreds up to forty-six silver marks if a slain Norman’s killer vanished—while diverting old wergild compensation straight into the royal treasury.</p>
-<p style="margin: 0 0 8px 0;">By the 1070s and 1080s, royal Forest laws intensified resentment across rural society. Turning nearly a third of England—most visibly Hampshire’s New Forest—into fenced royal deer reserves barred villagers from clearing brushwood, fencing fields, carrying bows, or keeping unclipped hunting dogs. Poachers risked blinding or mutilation, while even wealthy barons faced stiff forest court fines.</p>
-<p style="margin: 0 0 8px 0;">By 1086, the intrusive Domesday Book survey extended royal reach into every hamlet, leaving chroniclers mourning that not one ox, cow, or pig escaped royal ink—tightening Crown grip across both manor and forest down to c1100.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Immediately after 1066, Norman kings blended familiar Anglo-Saxon policing with harsh conquerors’ laws that deepened fear across English hundreds. While shire courts, hundred courts, tithings, and trial by ordeal continued, Normans added baronial honorial courts, warrior trial by battle, and higher execution and mutilation rates. Replacing family wergild with royal fines and imposing up to forty-six silver marks in murdrum fines on hundreds hiding a Norman’s killer forced villages to police themselves under collective threat.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>From the 1070s onward, expanding Forest laws across nearly a third of England—led by Hampshire’s New Forest—caused bitter rural hardship. Villagers lost cleared hamlets and parish churches, were banned from carrying bows, cutting firewood, or fencing crops against deer, and faced blinding for killing stags. By 1086, Domesday Book sealed these pressures by auditing wealth down to individual villagers.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 14–15</span>
         <span class="spec-pill">Part 2.3 &bull; Enquiry 07 &bull; Textbook pp. 16–17</span>
       </div>
       <div class="q-title">Continuity &amp; Change in Rural Villages (c1066–c1100)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 14):</strong> How much did daily life really change for ordinary peasants in Norman villages?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 14):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (c1066–c1100):</strong> Why did farming routines show strong continuity across rural England after 1066?</li><li><strong>Stage 2 (c1066–c1100):</strong> What did village peasant work and daily food look like?</li><li><strong>Stage 3 (c1066–c1100):</strong> How did peasant housing compare with parish stone churches?</li><li><strong>Stage 4 (1066–1086):</strong> Why did Norman rule hit some rural regions far harder than others?</li><li><strong>Stage 5 (c1086–c1100):</strong> Was rural village life marked more by continuity or change?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 14 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did farming routines show strong continuity across rural England after 1066?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Barons wanted profitable farms → peasants kept rotating wheat, barley, oats, and fallow in open strips</li><li>Norman knights rarely spoke English → English reeves led eight-ox plough teams across clay fields</li><li>Parish church bells still marked prayer, lambing, and harvest → kept daily village routines familiar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What did village peasant work and daily food look like?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Men ploughed and hedged while women brewed ale, milked, and reaped → children scared off crows</li><li>Families ate dark barley bread, cheese, and vegetable <strong>pottage</strong> → drank weak ale instead of ditch water</li><li>Royal Forest laws banned hunting wild venison or rabbits → left peasant diets nearly meat-free</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did peasant housing compare with parish stone churches?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Villagers built oak-framed wattle-and-daub cottages under steep thatch → showed little change after <strong>1066</strong></li><li>Without chimneys or glass windows, smoke filled rooms → cows and pigs slept indoors in winter</li><li>Norman lords spent tithes and penance cash → rebuilt wooden Saxon churches in carved limestone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Norman rule hit some rural regions far harder than others?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>New lords raised cash rents, mill fees, and oven tolls → squeezed free ceorls into unfree villeins</li><li>Domesday shows lords pushed up manor profits → drained village silver away to fund French wars</li><li>Armies scarred Sussex, Welsh borders, and Yorkshire → a third of Yorkshire remained waste in <strong>1086</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1086–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Was rural village life marked more by continuity or change?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A villager waking in <strong>1095</strong> → still knew ox teams, open strips, barley bread, and English speech</li><li>Above the village sat a French-speaking lord or stone tower → demanding extra labour and higher rents</li><li>Harsh royal Forest rules and ruined Yorkshire valleys → proved conquest reshaped village freedom unevenly</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Q1 Convincing (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Q1 Convincing (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">How convincing is Interpretation A about continuity and change in village life under the Normans? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         </div>
-        <div class="stem-line">How convincing is Interpretation A about continuity and change in village life under the Normans? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q1 Tariff (8 Marks — AO4; Strictly Zero Provenance):</strong> Level 1 (1–2m): Simple assertion about Interpretation A. Level 2 (3–4m cap): Paraphrases or explains one point using basic contextual knowledge without testing claims. Level 3 (5–6m): Detailed evaluation testing claims inside Interpretation A against accurate Norman context. <strong>Level 4 (7–8m): Complex, balanced judgement evaluating both accurate and exaggerated/omitted claims in Interpretation A using precise contextual knowledge (zero provenance credit).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A is strongly convincing regarding the everyday physical routines of quiet lowland villages. Norman barons needed productive manors rather than ruined harvests, so open-field strip rotation of wheat, barley, and oats stayed intact under native English reeves guiding teams of eight yoked oxen. Likewise, daily diet and shelter showed real continuity: families still ate coarse rye or barley bread and boiled oat-and-pea pottage inside cramped, smoky wattle-and-daub cottages shared with winter livestock.</p>
-<p style="margin: 0 0 8px 0;">However, Interpretation A’s claim that peasants "barely noticed the Norman Conquest" seriously ignores harsh social, economic, and regional changes. Even on untouched Midlands and southern manors, Norman lords squeezed rents steeply upward, enforced profitable watermill and oven monopolies, and forced formerly free English ceorls and sokemen down into tied unfree villeins who could not leave or marry without paying fines.</p>
-<p style="margin: 0 0 8px 0;">Above all, villagers across huge regions felt the Conquest violently. Harsh Forest laws across nearly a third of England barred peasants from cutting firewood or hunting deer on pain of blinding—clearing hamlets inside the New Forest—while the 1069–70 Harrying of the North starved entire valleys, leaving roughly one-third of Yorkshire still recorded as empty "waste" in 1086. Thus, beneath familiar ploughs and huts, Norman rule brought heavy loss of freedom and regional trauma.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Interpretation A is convincing about everyday physical continuity in quiet lowland villages. Because Norman lords needed profitable manors, peasants still rotated wheat, barley, oats, and fallow pasture across two or three open fields in scattered strips under English reeves leading eight yoked oxen. Diets of coarse barley or rye bread, vegetable pottage, salted herring, and weak ale stayed plain, while families still lived in smoky wattle-and-daub cottages beside village bells.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, claiming villagers “barely noticed” the Conquest is unconvincing. Even on untouched manors, Norman lords raised cash rents, imposed mill and bread-oven fees, and pushed free English ceorls into tied unfree villeins, while rebuilding timber churches in limestone. Furthermore, Forest laws blocked hunting, 1066 marches scorched Sussex, Kent, and Berkshire, and the 1069–70 Harrying left a third of Yorkshire “waste” in 1086.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 16–17</span>
         <span class="spec-pill">Part 2.4 &bull; Enquiry 08 &bull; Textbook pp. 18–19</span>
       </div>
       <div class="q-title">Norman Towns, Trade, Guilds &amp; Social Consequences</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 16):</strong> How did Norman rule transform English towns, commerce, architecture, and everyday language?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 16):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–c1100):</strong> Why did many Norman towns grow rapidly despite early castle clearances?</li><li><strong>Stage 2 (c1066–c1100):</strong> How did linking Normandy redirect English markets, trade, and commerce?</li><li><strong>Stage 3 (c1066–c1100):</strong> How did guilds and burgage tenure give townspeople advantages over rural peasants?</li><li><strong>Stage 4 (1070–c1100):</strong> How did Norman stone buildings and Jewish settlers change English towns?</li><li><strong>Stage 5 (1066–c1100):</strong> What social and economic consequences reshaped language and society?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did many Norman towns grow rapidly despite early castle clearances?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Building castles cleared hundreds of houses in York and Oxford → battered towns right after <strong>1066</strong></li><li>Peace and stone building sites drew carpenters, masons, and bakers → spurred rapid town growth by <strong>1090</strong></li><li>Lords founded 21 new towns with French quarters in Norwich and Hereford → London passed <strong>15,000</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did linking Normandy redirect English markets, trade, and commerce?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Seeking silver tolls, kings licensed weekly markets and Saint&#39;s-day fairs → grew towns like Boston and Southampton</li><li>Linking England to Normandy faded old Danish and Norwegian routes → shifted trade south across the Channel</li><li>Ports exported Lincoln and Cotswold wool to Flanders → imported Gascon wine, cloth, and pale Caen limestone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did guilds and burgage tenure give townspeople advantages over rural peasants?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Under <strong>burgage tenure</strong>, free burgesses paid fixed cash rent → could sell workshops and collect borough taxes</li><li>Runaway villeins who lived in a chartered town for a year and a day → won legal freedom</li><li>Merchant and craft guilds checked weights and cloth quality → trained apprentices and paid sick members&#39; funerals</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman stone buildings and Jewish settlers change English towns?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stone keeps, cathedral naves, and fireproof merchant houses → transformed skylines in London, Lincoln, and Southampton</li><li>Church rules barred Christians from charging interest → William invited <strong>Jewish financiers</strong> across from Rouen</li><li>Jewish lenders funded castles, abbeys, and <strong>wool trade</strong> under royal protection → yet faced rising suspicion</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What social and economic consequences reshaped language and society?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wool exports and building enriched town traders and royal treasurers → while silver funded Normandy wars</li><li>Rulers spoke <strong>Anglo-Norman French</strong> while monks and scribes wrote in Latin → pushed Old English out of power</li><li>Over <strong>90%</strong> still spoke Old English → peasants kept cows and sheep while barons ate beef and mutton</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Q2 Importance (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Q2 Importance (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]</div>
         </div>
-        <div class="stem-line">Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q2 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Simple descriptive assertions. Level 2 (3–4m cap): Descriptive storytelling or explains one basic reason without wider importance. Level 3 (5–6m): Developed explanation of multiple consequences using named Norman examples. <strong>Level 4 (7–8m): Complex analysis weighing immediate significance at the time and longer-term impact across Norman rule.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Changes in language after 1066 were hugely important because they erected an everyday barrier between rulers and ruled across Anglo-Saxon and Norman society. Replacing native earls and abbots meant royal courts, castles, and honorial trials operated in Anglo-Norman French, while royal scribes and cathedral monks abandoned Old English in favour of Latin for writs, Domesday Book, and Church records. Because over ninety per cent of ordinary people kept speaking Old English, language marked class status visibly—leaving lasting contrasts where peasants raised "cows" and "sheep" while lords ate "beef" and "mutton".</p>
-<p style="margin: 0 0 8px 0;">Simultaneously, sharp social and economic changes altered opportunities between town and country. While rural ceorls sank into unfree villeins paying steeper rents and Forest fines, urban burgesses gained freer burgage tenure for cash rent and organised protective craft guilds. Inviting Jewish financiers from Rouen supplied credit for monumental stone buildings and wool commerce with Flanders.</p>
-<p style="margin: 0 0 8px 0;">Together, linguistic division and contrasting social mobility reshaped English identity permanently—separating a French-speaking elite from English-speaking communities while forging vibrant, multicultural towns.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Language changes after 1066 were hugely important because they hardened a visible class divide between conquerors and conquered. Royal courts, baronial halls, and law courts operated in Anglo-Norman French, while Church monks and treasury scribes replaced Old English with Latin. Because over ninety per cent of people kept speaking Old English, status showed even in everyday words, as English peasants tended “cows” and “sheep” outdoors while Norman elites dined on “beef” and “mutton”.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, social and economic changes reshaped opportunity unevenly between countryside and town. While rural villeins lost freedom and saw silver drain toward Normandy’s wars, towns grew through twenty-one new boroughs, licensed markets, wool exports to Flanders, and credit from Rouen Jewish families in London, Lincoln, and Norwich. Burgage tenure and craft guilds also gave free burgesses rare independence and urban prosperity.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 18–19</span>
         <span class="spec-pill">Part 3.1 &bull; Enquiry 09 &bull; Textbook pp. 20–21</span>
       </div>
       <div class="q-title">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 18):</strong> Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 18):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (Before 1066):</strong> What strengths and weaknesses marked the Anglo-Saxon Church before 1066?</li><li><strong>Stage 2 (1070):</strong> Why and how did William carry out the Normanisation of English bishops in 1070?</li><li><strong>Stage 3 (1070–1089):</strong> What abuses did Archbishop Lanfranc attack through his Church reforms?</li><li><strong>Stage 4 (1072–1076):</strong> Why were councils, synods, and separate Church courts important reforms?</li><li><strong>Stage 5 (1072–1089):</strong> How did moving bishoprics and the 1072 Accord strengthen Canterbury?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 18 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Before 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">What strengths and weaknesses marked the Anglo-Saxon Church before 1066?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>England had devout bishops like Wulfstan of Worcester and fine Gospels → ordinary people worshipped in English</li><li>Rome grew alarmed that English village priests married → passed parish livings down to their sons</li><li>Top bishops broke papal rules through simony, <strong>pluralism</strong>, and <strong>nepotism</strong> → gave William a <strong>1066</strong> reform excuse</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070</div></td>
+        <td style="width: 32%; font-weight: 700;">Why and how did William carry out the Normanisation of English bishops in 1070?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William kept English bishops including Stigand until northern rebels fell → waited four years to strike</li><li>At Easter <strong>1070</strong> with papal legates watching → William deposed <strong>Archbishop Stigand</strong> for <strong>pluralism</strong> and anti-pope ties</li><li>Normans replaced dying or rebel English clergy → left Wulfstan of Worcester the sole English bishop by <strong>1080</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–1089</div></td>
+        <td style="width: 32%; font-weight: 700;">What abuses did Archbishop Lanfranc attack through his Church reforms?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brought from Caen in <strong>1070</strong>, Italian scholar Lanfranc → banned simony, <strong>pluralism</strong>, and <strong>nepotism</strong> across England</li><li>Lanfranc forced bishops to live inside their dioceses → stopped leaders treating cathedrals like family money</li><li>In <strong>1076</strong>, Lanfranc let existing village priests keep wives → banned any future priest or canon from marrying</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1072–1076</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were councils, synods, and separate Church courts important reforms?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Lanfranc held regular councils and synods → set binding national rules for worship and clergy conduct</li><li>William&#39;s <strong>1072–76</strong> decree took spiritual cases off sheriffs → placed them in separate Canon Law courts</li><li><strong>Church courts</strong> tried accused priests plus lay adultery, heresy, and wills → grew Church independence</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1072–1089</div></td>
+        <td style="width: 32%; font-weight: 700;">How did moving bishoprics and the 1072 Accord strengthen Canterbury?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1075</strong>, Lanfranc moved rural sees like Elmham and Sherborne → into fortified towns like Lincoln and Chester</li><li>Placing cathedrals beside royal castles → united bishop and sheriff as twin pillars of town control</li><li>At the <strong>1072</strong> Accord of Winchester → Thomas of York swore obedience to <strong>Archbishop Lanfranc</strong> at Canterbury</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Q3 Account (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Q3 Account (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q3 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Isolated chronological facts. Level 2 (3–4m cap): Unlinked chronological story or simple sequence without causal explanation. Level 3 (5–6m): Developed narrative analysis linking causes, turning points, and consequences. <strong>Level 4 (7–8m): Complex causal account tracing cumulative shifts and turning points across the specified period.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">During his first four years after 1066, King William I moved cautiously, tolerating controversial Archbishop Stigand and native English bishops while crushing military revolts. Once northern defiance collapsed in 1070, however, William invited papal legates to Winchester to depose Stigand for pluralism and uncanonical office, appointing gifted Caen scholar Lanfranc to Canterbury and accelerating rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p>
-<p style="margin: 0 0 8px 0;">From 1070 onward, Archbishop Lanfranc transformed Church morals and administration through regular national councils and synods. His decrees outlawed simony, pluralism, and nepotism while curbing clerical marriage via the 1076 Winchester compromise requiring all new priests to profess celibacy.</p>
-<p style="margin: 0 0 8px 0;">Simultaneously, structural reforms reshaped English Church geography and law down to 1089. The 1072 Accord of Winchester subjected York to Canterbury’s primacy, separate Church courts removed clerical and moral cases from shire courts under archdeacons, and rural bishoprics shifted into major towns such as Lincoln and Norwich—creating a disciplined, French-led Church partnered with Norman kingship.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>During his first four years after 1066, King William moved cautiously, leaving native bishops and even controversial Archbishop Stigand in place while he secured his throne. Once northern rebellions fell in 1070, however, William invited papal legates to Winchester at Easter 1070 to depose Stigand for pluralism and uncanonical status. Appointing Italian scholar Lanfranc triggered swift Normanisation whenever native bishops died or rebelled, leaving Wulfstan of Worcester as the sole English bishop by 1080.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>With French leadership secure, Lanfranc reshaped Church organisation and discipline down to 1089. Regular national councils outlawed simony, pluralism, nepotism, and future clerical marriage via the 1076 compromise. Meanwhile, the 1072 Accord of Winchester forced York under Canterbury’s primacy, William’s 1072–76 decree created separate Church courts under archdeacons, and rural sees shifted into fortified towns like Lincoln and Chester—forging a disciplined, royal-allied Norman Church.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 20–21</span>
         <span class="spec-pill">Part 3.2 &bull; Enquiry 10 &bull; Textbook pp. 22–23</span>
       </div>
       <div class="q-title">Cathedrals, Romanesque Architecture, Wealth &amp; Education</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 20):</strong> How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 20):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–c1100):</strong> Why did the Church hold such huge wealth and political power under Norman rule?</li><li><strong>Stage 2 (1070–c1100):</strong> Why did Normans launch massive cathedral-building programmes across England?</li><li><strong>Stage 3 (1070–c1100):</strong> What were the key physical features of Norman Romanesque architecture?</li><li><strong>Stage 4 (1070–c1100):</strong> How did diocesan administration and parish priests operate under Norman rule?</li><li><strong>Stage 5 (1070–c1100):</strong> How did education change under Norman rule?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Church hold such huge wealth and political power under Norman rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Domesday Book showed bishops and monasteries owned <strong>26%</strong> of England → more than the king&#39;s own estates</li><li>Every villager paid compulsory annual <strong>tithes</strong> of crops and livestock → poured steady wealth into the Church</li><li>As Crown tenants-in-chief, bishops served as regents, judges, chancellors, castle builders → owed hundreds of knights</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Normans launch massive cathedral-building programmes across England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Norman bishops disliked smaller Saxon minsters → rebuilt nearly every English cathedral within one generation</li><li>Rich English estates and imported Barnack or Caen limestone → funded vast cathedrals at Durham, Ely, and Lincoln</li><li>Soaring bell towers beside castles dwarfed wooden cottages → showed God and power spoke Norman</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the key physical features of Norman Romanesque architecture?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Inspired by Caen Abbey → Norman masons used thick stone walls, narrow windows, and rounded arches</li><li>Enormous cylindrical piers held heavy stone galleries → Durham&#39;s <strong>1093</strong> stone <strong>rib vault</strong> amazed Europe</li><li>Stepped doorways carried chevron zigzags and carved beasts → taught villagers about heaven and judgement</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did diocesan administration and parish priests operate under Norman rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bishops split dioceses into archdeaconries and deaneries → Norman archdeacons toured yearly checking priests and books</li><li>Village priests were secular clergy living among villagers → monks following abbey rules were regular clergy</li><li>Most village priests stayed poor Englishmen → yet over <strong>2,000</strong> parish churches gained stone chancels</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did education change under Norman rule?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Trained in Bec and Paris, Norman bishops dropped Old English → taught Latin grammar, rhetoric, and Canon Law</li><li>Cathedral schools at York and Canterbury plus borough grammar schools → trained bright boys and novices</li><li>Schools supplied trained clerks for royal writs, Domesday records, and Church courts → girls studied in nunneries</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Q1 Convincing (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Q1 Convincing (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         </div>
-        <div class="stem-line">How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q1 Tariff (8 Marks — AO4; Strictly Zero Provenance):</strong> Level 1 (1–2m): Simple assertion about Interpretation A. Level 2 (3–4m cap): Paraphrases or explains one point using basic contextual knowledge without testing claims. Level 3 (5–6m): Detailed evaluation testing claims inside Interpretation A against accurate Norman context. <strong>Level 4 (7–8m): Complex, balanced judgement evaluating both accurate and exaggerated/omitted claims in Interpretation A using precise contextual knowledge (zero provenance credit).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Interpretation A is convincing in recognising the genuine cultural losses inflicted on Anglo-Saxon ecclesiastical heritage after 1070. Driven by rapid Normanisation, bishops swept away ancient Saxon minsters and shrines—moving Bishop Wulfstan of Worcester to tears—while replacing vibrant Old English prose, poetry, and classroom teaching entirely with Latin and Anglo-Norman French. Furthermore, vast cathedral wealth—roughly a quarter of England’s land plus compulsory tithes—financed elite buildings while leaving humble village parish priests nearly as poor as peasant neighbours.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, Interpretation A’s claim of "pure destruction" that weakened religion and narrowed education is largely unconvincing. Between 1070 and c1100, Norman cathedral-building programmes transformed towns with monumental Romanesque architecture—showcasing soaring rounded arches, thick cylindrical piers, carved chevron doorways, and Europe’s earliest stone rib vaults at Durham Cathedral (1093)—alongside over two thousand stone village church rebuilds.</p>
-<p style="margin: 0 0 8px 0;">Far from collapsing learning, Norman rule reshaped diocesan administration via active archdeacons and expanded urban cathedral schools at Canterbury, York, Lincoln, and Winchester. Though excluding rural peasants and Old English, these Latin grammar schools raised scholarly standards and trained capable clerks for Church courts and royal government—proving Norman impact blended cultural erasure with dynamic architectural and educational renewal.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Interpretation A is convincing about cultural losses after 1070. Norman bishops disliked smaller Saxon stone minsters and swept away almost every cathedral—including Canterbury, Winchester, and Ely—within one generation. Masters trained at Bec and Paris ended Old English prose teaching in favour of Latin and French, while bishops and abbeys held roughly twenty-six per cent of England’s land plus compulsory tithes while English parish priests remained poor.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, claiming this caused “pure destruction” that weakened religion and narrowed education is unconvincing. Normans erected soaring Romanesque cathedrals in Barnack and Caen limestone—with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—and rebuilt over two thousand village churches in stone. Tighter archdeaconries and expanded Latin cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter also raised standards and trained literate royal clerks.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 22–23</span>
         <span class="spec-pill">Part 3.3 &bull; Enquiry 11 &bull; Textbook pp. 24–25</span>
       </div>
       <div class="q-title">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 22):</strong> Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 22):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1073–1087):</strong> How did William I manage the Papacy while guarding royal power?</li><li><strong>Stage 2 (1087–1093):</strong> How did William II Rufus and Ranulf Flambard exploit the English Church?</li><li><strong>Stage 3 (1093–1094):</strong> Why did forcing Archbishop Anselm into Canterbury anger William II?</li><li><strong>Stage 4 (March 1095):</strong> What happened at the 1095 Council of Rockingham, and what did it reveal?</li><li><strong>Stage 5 (1097–c1100):</strong> How did Anselm’s exile spark Europe’s Investiture Controversy debate?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 22 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1073–1087</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William I manage the Papacy while guarding royal power?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Pope Gregory VII</strong> pushed Gregorian Reform and demanded William&#39;s feudal homage in <strong>1080</strong> → claimed papal power over kings</li><li>William paid traditional Peter&#39;s Pence yet flatly refused homage → insisted past English kings never bowed to Rome</li><li>William barred papal letters, popes, or excommunications without royal leave → Gregory accepted because Lanfranc delivered reform</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1087–1093</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William II Rufus and Ranulf Flambard exploit the English Church?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When Archbishop Lanfranc died in <strong>May 1089</strong> → William II lost the check on royal church greed</li><li>With <strong>Ranulf Flambard</strong>, Rufus kept bishoprics and abbeys empty for years → pocketed their manor rents</li><li>In <strong>1088</strong>, Rufus dragged Bishop William of St Calais before a secular court → denied church immunity</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1093–1094</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did forcing Archbishop Anselm into Canterbury anger William II?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ill at Gloucester in <strong>1093</strong>, Rufus feared hell → forced weeping scholar Anselm into Canterbury</li><li>Once healthy, Rufus rejected Anselm&#39;s 500-pound gift → refused to fill abbeys or hold reform synods</li><li>Anselm insisted on collecting his <strong>pallium</strong> from Pope Urban II → whom Rufus refused to recognise</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">March 1095</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened at the 1095 Council of Rockingham, and what did it reveal?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Rockingham in <strong>1095</strong>, Rufus accused Anselm of treason → for obeying Pope Urban II without royal consent</li><li>Anselm offered land taxes to the king → insisted spiritual obedience belonged straight to St Peter&#39;s successor</li><li>While royal bishops urged surrender, lay barons refused to depose Anselm → forced Rufus into a truce</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1097–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Anselm’s exile spark Europe’s Investiture Controversy debate?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Rufus harassed him over Welsh knights, Anselm sailed into exile in <strong>1097</strong> → Rufus seized Canterbury&#39;s rents</li><li>Rufus rewarded <strong>Ranulf Flambard</strong> with rich Durham in <strong>1099</strong> → kept exploiting vacant church estates</li><li>Living in Rome and Lyons → Anselm backed papal bans on kings investing bishops with ring and staff</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Q2 Importance (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Q2 Importance (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q2 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Simple descriptive assertions. Level 2 (3–4m cap): Descriptive storytelling or explains one basic reason without wider importance. Level 3 (5–6m): Developed explanation of multiple consequences using named Norman examples. <strong>Level 4 (7–8m): Complex analysis weighing immediate significance at the time and longer-term impact across Norman rule.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The March 1095 Council of Rockingham was critically important because it brought the unspoken clash between royal power and rising papal authority into dramatic public view. Under William I, royal customs barring bishops from recognising popes without royal consent had worked smoothly alongside Lanfranc. By demanding to travel for his archbishop’s pallium from Pope Urban II—whom William II Rufus refused to acknowledge—Archbishop Anselm forced an unprecedented constitutional test at Rockingham Castle.</p>
-<p style="margin: 0 0 8px 0;">Equally important, Rockingham exposed deep divisions inside England’s ruling class. When Rufus accused Anselm of treason, Anselm calmly separated earthly royal dues from spiritual obedience owed solely to Rome. While royal-appointed Norman bishops urged Anselm to cave in to the king, lay Norman barons refused to condemn their primate—forcing fierce Rufus into a frustrating truce rather than instant dismissal.</p>
-<p style="margin: 0 0 8px 0;">Although Rufus temporarily manoeuvred to fetch Urban’s pallium himself, Rockingham’s unresolved clash over sovereignty hardened both sides—driving Anselm into 1097–1100 exile in Rome and pulling England directly into Europe’s bitter Investiture Controversy after 1100.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>The March 1095 Council of Rockingham was crucially important first because it forced an open showdown between royal customs and rising papal authority. Under William I, customs barring subjects from recognising a pope without royal permission had held peacefully. When Archbishop Anselm demanded to fetch his woollen pallium from reform Pope Urban II against William II Rufus’s wishes, Rufus accused him of treason at Rockingham Castle. Anselm’s reply—that he owed taxes to Caesar yet spiritual obedience to St Peter’s successor—directly challenged Norman royal supremacy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, Rockingham revealed dangerous divisions among Rufus’s own supporters and escalated the crisis toward Europe’s Investiture Controversy. While royal-appointed bishops urged Anselm to obey the king, lay barons refused to strip an archbishop’s office, forcing an uneasy truce. Soon after, Rufus’s harassment drove Anselm into exile in 1097, aligning England with papal bans on lay investiture.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 24–25</span>
         <span class="spec-pill">Part 3.4 &bull; Enquiry 12 &bull; Textbook pp. 26–27</span>
       </div>
       <div class="q-title">Norman Monasticism, Cluniac Orders &amp; Monastic Life</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 24):</strong> How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page 24):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;"><li><strong>Stage 1 (1066–1086):</strong> Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?</li><li><strong>Stage 2 (1077–c1100):</strong> Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?</li><li><strong>Stage 3 (1077–c1100):</strong> What did Lanfranc’s Monastic Constitutions change inside English abbeys?</li><li><strong>Stage 4 (c1070–c1100):</strong> How did monastic daily life serve both spiritual devotion and local communities?</li><li><strong>Stage 5 (1070–c1100):</strong> How did Norman monasticism transform learning, schools, and Latin usage?</li></ul>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1b365d;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
       </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>English abbots fought at Hastings and sheltered Hereward → by <strong>1087</strong> only three native abbots survived</li><li>William and Lanfranc brought monks from Caen and Bec → tightened loose English Benedictine discipline</li><li>When Glastonbury monks refused continental chanting in <strong>1083</strong> → Abbot Thurstan&#39;s soldiers killed three at the altar</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1077–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Norman conquest sparked a huge revival → English monasteries grew from 60 to over 250 houses</li><li>Haunted by Hastings bloodshed, kings and barons built houses like Battle Abbey → bought prayers against purgatory</li><li>Independent of local lords → Cluniac priories opened at Lewes in <strong>1077</strong> and Castle Acre around <strong>1089</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1077–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Lanfranc’s Monastic Constitutions change inside English abbeys?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Written around <strong>1077</strong> for Canterbury, Lanfranc&#39;s <strong>Monastic Constitutions</strong> → spread strict Cluniac discipline across English abbeys</li><li>Blended with St Benedict&#39;s Rule → rules demanded poverty, chastity, hand-sign silence, and obedience</li><li>Lanfranc banned private pocket money, hunting dogs, and rich meat feasts → even inspected abbots closely</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did monastic daily life serve both spiritual devotion and local communities?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Woken at 2 a.m. for candlelit Matins → monks chanted eight daily Latin prayer offices until nightfall</li><li>Monks ate silent bread, beans, and fish → confessed and disciplined rule-breakers at daily Chapter meetings</li><li>Gatehouse almoners fed poor villagers while infirmaries treated the sick with herbal gardens → nuns taught noble girls</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1070–c1100</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman monasticism transform learning, schools, and Latin usage?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Scribes copied manuscripts on calfskin vellum in warmed scriptoria → imported texts from France and Italy</li><li>Rich libraries at Canterbury, Durham, and St Albans → trained child oblates and future bishops</li><li>Except at Peterborough Abbey until <strong>1154</strong>, Old English writing faded → Eadmer and Orderic Vitalis wrote Latin histories</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Q3 Account (8m)</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Q3 Account (8m)</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 2B Q3 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Isolated chronological facts. Level 2 (3–4m cap): Unlinked chronological story or simple sequence without causal explanation. Level 3 (5–6m): Developed narrative analysis linking causes, turning points, and consequences. <strong>Level 4 (7–8m): Complex causal account tracing cumulative shifts and turning points across the specified period.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Immediately after 1066, Norman rulers viewed native Anglo-Saxon abbeys with suspicion because abbots had fought at Hastings and sheltered Hereward at Ely. Consequently, William I and Lanfranc conducted a sweeping replacement of Anglo-Saxon abbots until only three survived by 1087—causing fierce resentment that boiled into bloodshed in 1083 when Abbot Thurstan’s soldiers killed three protesting Glastonbury monks.</p>
-<p style="margin: 0 0 8px 0;">Once Norman superiors took charge, internal monastic daily life underwent rigorous reform. Around 1077, Lanfranc’s Monastic Constitutions enforced uniform Benedictine poverty, silent hand-signs, and eight daily Latin prayer services beginning at 2 a.m., alongside gatehouse alms and herb infirmaries. Simultaneously, baronial piety expanded England’s sixty monasteries toward over two hundred and fifty houses through new Benedictine foundations like Battle Abbey and French Cluniac orders at Lewes (1077) and Castle Acre (c1089).</p>
-<p style="margin: 0 0 8px 0;">By c1100, abbey scriptoria and schools had largely replaced Old English prose—outside Peterborough—with European Latin usage, leaving reformed monasteries larger, stricter, and deeply tied to continental learning.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Immediately after 1066, William I and Lanfranc mistrusted English abbeys because abbots fought at Hastings and sheltered Hereward at Ely. Replacing Anglo-Saxon abbots left only three native abbots by 1087 and provoked fierce resentment, culminating at Glastonbury Abbey in 1083 when Abbot Thurstan’s soldiers shot three protesting monks beside the altar over continental chanting.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Once Norman leadership settled, monastic life expanded rapidly and grew far stricter. Around 1077, Lanfranc’s Monastic Constitutions imposed silence, poverty, eight daily Latin prayer offices from 2 a.m., gatehouse alms, and herbal infirmary care across Benedictine houses. Meanwhile, pious barons multiplied England’s sixty houses past two hundred and fifty through Battle Abbey and Cluniac priories at Lewes and Castle Acre, while scriptoria shifted writing almost entirely from Old English into European Latin histories.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card break-page">
       <div class="page-pill-row">
         <span class="page-pill">Printed Pages 26–27 &bull; Master Centrefold Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across Parts 1–3 (c1066–c1100)</span>
@@ -470,7 +1225,7 @@
         </tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card break-page">
       <div class="page-pill-row">
         <span class="page-pill">Printed Pages 28–29 &bull; Master Consolidation Workout Key</span>
         <span class="spec-pill">Task A (10m) + Task B (4m) + Synoptic Q2/Q3 Drills (16m)</span>
@@ -484,17 +1239,39 @@
         </ul>
       </div>
       <div class="sub-q-block">
-        <div class="sub-q-header"><span>Page 29 &bull; Drill 1: Q2 Importance (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
-        <div class="stem-line">Explain what was important about the Domesday Book for Norman control of England. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p>Compiled in 1086 after William I’s midwinter 1085 council at Gloucester, the Domesday Book was immediately important for strengthening royal taxation and defence under invasion threat. Confronted by King Cnut IV of Denmark’s planned invasion, William despatched commissioners across shires and hundreds to list every hide, plough-team, mill, peasant, and cash render in red and black Latin ink—preventing tax evasion and fixing accurate Danegeld assessments.</p><p>In the longer term, Great and Little Domesday cemented Norman feudal tenure across the whole kingdom. By recording pre-1066 landholders alongside post-Conquest French tenants-in-chief, Domesday settled boundary disputes in favour of Norman lords, provided an enduring written title deed presented at Salisbury (August 1086), and demonstrated how completely Anglo-Saxon estates had passed into Norman royal custody.</p></div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 29 &bull; Drill 1: Q2 Importance (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
+          <div class="stem-line">Explain what was important about the Domesday Book for Norman control of England. [8 marks]</div>
+        </div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Compiled in 1086 after William I’s midwinter 1085 council at Gloucester, the Domesday Book was immediately important for strengthening royal taxation and defence under invasion threat. Confronted by King Cnut IV of Denmark’s planned invasion, William despatched commissioners across shires and hundreds to list every hide, plough-team, mill, peasant, and cash render in red and black Latin ink—preventing tax evasion and fixing accurate Danegeld assessments.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>In the longer term, Great and Little Domesday cemented Norman feudal tenure across the whole kingdom. By recording pre-1066 landholders alongside post-Conquest French tenants-in-chief, Domesday settled boundary disputes in favour of Norman lords, provided an enduring written title deed presented at Salisbury (August 1086), and demonstrated how completely Anglo-Saxon estates had passed into Norman royal custody.</p>
+      </div></div>
       </div>
       <div class="sub-q-block" style="margin-top: 10px;">
-        <div class="sub-q-header"><span>Page 29 &bull; Drill 2: Q3 Narrative Account (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
-        <div class="stem-line">Write an account of how relations between King William II Rufus and Archbishop Anselm broke down between 1093 and 1097. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p>Relations between King William II Rufus and Archbishop Anselm deteriorated from uneasy compromise in 1093 into open breach and exile by 1097 over money, Church reform, and papal allegiance. After Leaving Canterbury vacant for four years to feed Ranulf Flambard’s treasury, a terrified, dangerously ill Rufus forced Abbot Anselm of Bec to accept the archbishopric in 1093. Once recovered, Rufus quickly resumed exploiting empty church estates and angrily rejected Anselm’s relatively modest contribution towards the 1094 Normandy campaign.</p><p>Dispute then widened into a constitutional showdown at the March 1095 Council of Rockingham over whether Anselm could travel to Rome for his pallium from Pope Urban II rather than an anti-pope. Although Rufus’s court bishops backed the king, barons refused to declare Anselm no longer their spiritual father, forcing a temporary truce in which Urban’s legate placed the pallium on Canterbury’s altar. When Rufus later threatened Anselm with trial over poor Welsh campaign knights in 1097 and blocked reform councils, Anselm abandoned England for exile in Rome until Rufus’s death in 1100.</p></div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 29 &bull; Drill 2: Q3 Narrative Account (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
+          <div class="stem-line">Write an account of how relations between King William II Rufus and Archbishop Anselm broke down between 1093 and 1097. [8 marks]</div>
+        </div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Relations between King William II Rufus and Archbishop Anselm deteriorated from uneasy compromise in 1093 into open breach and exile by 1097 over money, Church reform, and papal allegiance. After Leaving Canterbury vacant for four years to feed Ranulf Flambard’s treasury, a terrified, dangerously ill Rufus forced Abbot Anselm of Bec to accept the archbishopric in 1093. Once recovered, Rufus quickly resumed exploiting empty church estates and angrily rejected Anselm’s relatively modest contribution towards the 1094 Normandy campaign.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Dispute then widened into a constitutional showdown at the March 1095 Council of Rockingham over whether Anselm could travel to Rome for his pallium from Pope Urban II rather than an anti-pope. Although Rufus’s court bishops backed the king, barons refused to declare Anselm no longer their spiritual father, forcing a temporary truce in which Urban’s legate placed the pallium on Canterbury’s altar. When Rufus later threatened Anselm with trial over poor Welsh campaign knights in 1097 and blocked reform councils, Anselm abandoned England for exile in Rome until Rufus’s death in 1100.</p>
+      </div></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #1b365d;">
+    <div class="q-card break-page" style="border: 2px solid #1b365d;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1b365d;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (Q1: 8m + Q3: 8m &bull; 0 SPaG) &bull; Record on Page 32</span>
@@ -502,21 +1279,68 @@
       <div class="q-title">Paper 2B Closed-Book Mini-Mock: Military Conquest &amp; Norman Society</div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header"><span>Page 30 &bull; Q1: How Convincing Is Interpretation A? [8 Marks]</span><span class="tariff-chip">0 Provenance</span></div>
-        <div class="stem-line">How convincing is Interpretation A about why William of Normandy won the Battle of Hastings in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 30 &bull; Q1: How Convincing Is Interpretation A? [8 Marks]</span><span class="tariff-chip">0 Provenance</span></div>
+          <div class="stem-line">How convincing is Interpretation A about why William of Normandy won the Battle of Hastings in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]</div>
+        </div>
         <div class="clue-box"><strong>AQA Paper 2B Q1 Tariff (8 Marks — AO4; Strictly Zero Provenance):</strong> Level 1 (1–2m): Simple assertion about Interpretation A. Level 2 (3–4m cap): Paraphrases or explains one point using basic contextual knowledge without testing claims. Level 3 (5–6m): Detailed evaluation testing claims inside Interpretation A against accurate Norman context. <strong>Level 4 (7–8m): Complex, balanced judgement evaluating both accurate and exaggerated/omitted claims in Interpretation A using precise contextual knowledge (zero provenance credit).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p>Interpretation A is convincing in noting that Harold II’s Anglo-Saxon shieldwall fought doggedly on Senlac Hill and that late afternoon casualties—culminating in Harold’s death—finally collapsed English resistance. Formed of professional housecarls wielding heavy battle-axes beside shire fyrd levies along a tight ridge, England’s unbroken shieldwall withstood repeated early Norman infantry and uphill cavalry charges while William even unmasked his helmet to halt retreating soldiers.</p><p>However, Interpretation A is largely unconvincing because it credits luck and stray arrows alone while ignoring disciplined Norman combined-arms coordination and Harold’s severe exhaustion. Forced to march 250 miles south just days after defeating Harald Hardrada at Stamford Bridge on 25 September, Harold fought before full southern shire levies arrived. Duke William systematically paired archers firing plunging volleys over interlocked shields with disciplined heavy cavalry executing at least two feigned retreats—luring eager English defenders down Senlac Hill to be cut down piecemeal and fatally thinning the shieldwall before Harold fell.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Interpretation A is convincing in noting that Harold II’s Anglo-Saxon shieldwall fought doggedly on Senlac Hill and that late afternoon casualties—culminating in Harold’s death—finally collapsed English resistance. Formed of professional housecarls wielding heavy battle-axes beside shire fyrd levies along a tight ridge, England’s unbroken shieldwall withstood repeated early Norman infantry and uphill cavalry charges while William even unmasked his helmet to halt retreating soldiers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, Interpretation A is largely unconvincing because it credits luck and stray arrows alone while ignoring disciplined Norman combined-arms coordination and Harold’s severe exhaustion. Forced to march 250 miles south just days after defeating Harald Hardrada at Stamford Bridge on 25 September, Harold fought before full southern shire levies arrived. Duke William systematically paired archers firing plunging volleys over interlocked shields with disciplined heavy cavalry executing at least two feigned retreats—luring eager English defenders down Senlac Hill to be cut down piecemeal and fatally thinning the shieldwall before Harold fell.</p>
+      </div></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header"><span>Page 31 &bull; Q3: Lanfranc’s Church Reforms [8 Marks]</span><span class="tariff-chip">Level 4 Narrative Account</span></div>
-        <div class="stem-line">Write an account of the ways in which Archbishop Lanfranc reformed the English Church between 1070 and 1089. [8 marks]</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 31 &bull; Q3: Lanfranc’s Church Reforms [8 Marks]</span><span class="tariff-chip">Level 4 Narrative Account</span></div>
+          <div class="stem-line">Write an account of the ways in which Archbishop Lanfranc reformed the English Church between 1070 and 1089. [8 marks]</div>
+        </div>
         <div class="clue-box"><strong>AQA Paper 2B Q3 Tariff (8 Marks — AO1/AO2):</strong> Level 1 (1–2m): Isolated chronological facts. Level 2 (3–4m cap): Unlinked chronological story or simple sequence without causal explanation. Level 3 (5–6m): Developed narrative analysis linking causes, turning points, and consequences. <strong>Level 4 (7–8m): Complex causal account tracing cumulative shifts and turning points across the specified period.</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p>Archbishop Lanfranc transformed the structure, discipline, and leadership of the English Church between 1070 and 1089 through systematic councils and rapid Norman appointments. Immediately following his consecration after Papal legates deposed pluralist Anglo-Saxon Archbishop Stigand at the 1070 Council of Winchester, Lanfranc filled nearly every vacant bishopric and major abbey with Continental churchmen like Gundulf at Rochester, leaving only respected Wulfstan at Worcester by the 1080s.</p><p>Structural and moral reform followed through royal-backed Church decrees across southern England. To raise clerical standards, Lanfranc banned simony (the sale of Church offices), outlawed future clerical marriages while easing existing married parish priests into celibacy, and established new territorial archdeacons to police parish conduct. Crucially, the 1075 Council of London shifted remote rural sees like Sherborne and Selsey into fortified urban towns such as Old Sarum and Chichester, while William I separated spiritual lawsuits from shire courts into independent ecclesiastical courts answering to bishops rather than sheriffs.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Archbishop Lanfranc transformed the structure, discipline, and leadership of the English Church between 1070 and 1089 through systematic councils and rapid Norman appointments. Immediately following his consecration after Papal legates deposed pluralist Anglo-Saxon Archbishop Stigand at the 1070 Council of Winchester, Lanfranc filled nearly every vacant bishopric and major abbey with Continental churchmen like Gundulf at Rochester, leaving only respected Wulfstan at Worcester by the 1080s.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1b365d;">
+        <div class="wagoll-para-tag" style="color: #1b365d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Structural and moral reform followed through royal-backed Church decrees across southern England. To raise clerical standards, Lanfranc banned simony (the sale of Church offices), outlawed future clerical marriages while easing existing married parish priests into celibacy, and established new territorial archdeacons to police parish conduct. Crucially, the 1075 Council of London shifted remote rural sees like Sherborne and Selsey into fortified urban towns such as Old Sarum and Chichester, while William I separated spiritual lawsuits from shire courts into independent ecclesiastical courts answering to bishops rather than sheriffs.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher; not endorsed by AQA.
+    AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher; not endorsed by AQA.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

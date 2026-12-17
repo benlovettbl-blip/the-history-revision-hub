@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,145 +70,387 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">18th- &amp; 19th-Century Warfare, c1700–c1900</h1>
+        <div style="font-size: 0.9rem; color: #fff1f2;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">18th- & 19th-Century Warfare, c1700–c1900</h1>
-      <div style="font-size: 0.9rem; color: #fff1f2;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 12 / 1HI0/12)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #991b1b;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Battle of Waterloo (18 June 1815) — Oil Painting by William Sadler II (c1815–1820)</span>
+        <span class="page-pill" style="background: #991b1b;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did telegraph cables and newspaper war reporting transform Victorian army accountability faster than any earlier conflict?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Battle of Waterloo (18 June 1815) — Oil Painting by William Sadler II (c1815–1820)) — Class Discussion:</strong> <em>Why did telegraph cables and newspaper war reporting transform Victorian army accountability faster than any earlier conflict?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Industrialisation, Rifled Weaponry &amp; the Decline of the Cavalry, c1700–c1900</td>
+          <td>Before <strong>1800</strong> gunsmiths hand-filed every Brown Bess lock → broken gun parts could never be swapped across <strong>rifles</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Cardwell’s Army Reforms, Civilians &amp; War Reporting, c1700–c1900</td>
+          <td>Recruiting sergeants tricked poor men into twelve or twenty-one years → harsh flogging and low pay bred bad reputations</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Battle of Waterloo (18 June 1815)</td>
+          <td>Wellington’s <strong>68,000</strong> Allied troops faced <strong>72,000</strong> French at Waterloo → aimed to hold until Blücher’s 48,000 Prussians arrived</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study — The Battle of Balaclava (25 October 1854)</td>
+          <td>Balaclava port fed troops besieging Sevastopol → on <strong>25 October 1854</strong>, <strong>25,000</strong> Russians attacked to seize those docks</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Industrialisation, Rifled Weaponry &amp; the Decline of the Cavalry, c1700–c1900</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which army transport and supply changed between c1700 and c1900. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1750–1860</div></td>
+        <td style="width: 32%; font-weight: 700;">How did industrialisation transform weapons between 1750 and 1870?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Before <strong>1800</strong> gunsmiths hand-filed every Brown Bess lock → broken gun parts could never be swapped across <strong>rifles</strong></li><li>Lathes at Enfield and Woolwich Arsenal stamped identical triggers and stocks → launched cheap <strong>mass production of weapons</strong></li><li>Henry Bessemer’s <strong>1856</strong> process forged tough cheap steel → stopped brittle gun bursts and strengthened barrels</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1800–1890</div></td>
+        <td style="width: 32%; font-weight: 700;">How did rifles, new bullets, and breech-loading transform infantry combat?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brown Bess muskets missed past eighty yards → early Baker <strong>rifles</strong> took minutes to hammer tight lead balls down</li><li>Minié’s hollow conical bullets dropped in fast and expanded on firing → <strong>1853</strong> Enfield stayed deadly past 600 yards</li><li>After <strong>1866</strong> brass cartridges in Snider and Lee-Metford <strong>rifles</strong> → troops loaded lying flat and fired ten rounds a minute</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1855–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did field guns and heavy artillery evolve between 1700 and 1900?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Waterloo brass guns reached barely <strong>1,000</strong> yards → from <strong>1855</strong> William Armstrong built rifled steel guns loaded from behind</li><li>Recoil buffers stopped guns jumping off aim → smokeless cordite kept batteries hidden without white smoke clouds</li><li>By <strong>1900</strong> <strong>heavy artillery</strong> fired accurately at 10 kilometres → hit targets far out of direct human sight</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1854–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did steam transport reshape military logistics in the nineteenth century?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Iron steamships crossed the Mediterranean in two weeks regardless of headwinds → electric telegraphs flashed orders from London</li><li>Mud starved Crimean pack horses in <strong>1854</strong> → Samuel Morton Peto built the Grand Crimean Central Railway</li><li>Trains brought vast winter shells and rations inland → tied huge modern armies tightly to fragile rail lines</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1815–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the cavalry steadily decline between 1700 and 1900?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1700</strong> to <strong>1900</strong> foot soldiers still made up three-quarters of British forces → showed strong army continuity</li><li><strong>Rifles</strong>, shells, and 500-round Maxim guns fired past <strong>1,000</strong> yards → swept tall horse targets off battlefields</li><li>In the <strong>1899–1902</strong> Boer War, riders swapped scarlet for khaki → fought mostly as mobile mounted scouts</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which army transport and supply changed between c1700 and c1900. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Army transport changed from muscle and wind power in c1700 to coal-fired steam engines by c1900. In c1700, soldiers walked behind horse wagons and waited weeks on headwinds inside wooden sailing ships. By c1900, iron steamships crossed the Mediterranean in two weeks regardless of wind, while military railways—such as Samuel Morton Peto’s 1855 Grand Crimean Central Railway at Balaclava—hauled heavy winter rations and siege shells directly inland.</p>
+          <p class="wagoll-single-p">Army transport changed from muscle and wind power in c1700 to coal-fired steam engines by c1900. In c1700, soldiers walked behind horse wagons and waited weeks on headwinds inside wooden sailing ships. By c1900, iron steamships crossed the Mediterranean in two weeks regardless of wind, while military railways—such as Samuel Morton Peto’s 1855 Grand Crimean Central Railway at Balaclava—hauled heavy winter rations and siege shells directly inland.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘Industrialisation was the main reason why warfare changed in the years c1700–c1900.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘Industrialisation was the main reason why warfare changed in the years c1700–c1900.’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; steam-powered transport &bull; mass production of weapons</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I strongly agree that industrialisation was the main reason warfare changed between c1700 and c1900. Measured by the leap in battlefield lethality, weapon range, and campaign speed from Waterloo (1815) to the Boer War (1899–1902), industrial factories and steam engines drove nearly every major shift, even though scientific chemistry and Cardwell’s government reforms shaped how industrial armies were led.</p>
-<p style="margin: 0 0 8px 0;">First, the <strong>mass production of weapons</strong> transformed what ordinary soldiers carried and made traditional cavalry charges obsolete. Before 1800, gunsmiths filed Brown Bess muskets individually by hand, meaning broken parts could not be swapped. Factory lathes at the Royal Small Arms Factory at Enfield and Woolwich Arsenal stamped tens of thousands of identical triggers and stocks cheaply, while Henry Bessemer’s 1856 process forged tough steel barrels. Equipped with 1853 Minié rifles (lethal past 600 yards), brass-cartridge breech-loading Snider and Lee-Metford rifles (ten aimed rounds a minute), 500-round-a-minute Maxim guns, and ten-kilometre Armstrong rifled artillery, armies forced Boer War cavalry to swap scarlet coats for khaki scouts. Therefore, industrial mass production fundamentally transformed combat.</p>
-<p style="margin: 0 0 8px 0;">Second, <strong>steam-powered transport</strong> ended centuries of dependence on marching feet, pack horses, and winds. Coal-fired iron steamships carried troops across the Mediterranean in two weeks regardless of headwinds, while electric telegraphs sped orders from London. On land, after Crimean mud starved horses dragging shells from Balaclava in 1854, Samuel Morton Peto built the Grand Crimean Central Railway, dragging supplies uphill cleanly—though armies grew tied to fragile railheads. Consequently, steam power revolutionised logistics and strategic reach.</p>
-<p style="margin: 0 0 8px 0;">However, <strong>scientific chemistry and Cardwell’s administrative reforms</strong> also changed warfare alongside heavy industry. Chemical discoveries produced artillery recoil buffers and smokeless cordite, hiding Boer Mauser riflemen without white smoke clouds betraying their spots. Meanwhile, Edward Cardwell’s 1868–74 reforms banned peacetime flogging, introduced six-year enlistment, and ended commission purchase in 1871 so Sandhurst-trained professionals led these industrialised forces effectively.</p>
-<p style="margin: 0 0 8px 0;">Overall, while chemical explosives and Cardwell’s reforms refined ammunition and command, industrialisation was undeniably the primary reason warfare changed so radically between c1700 and c1900 by creating mass-produced lethal firearms and steam logistics.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I strongly agree that industrialisation was the main reason warfare changed between c1700 and c1900. Measured by the leap in battlefield lethality, weapon range, and campaign speed from Waterloo (1815) to the Boer War (1899–1902), industrial factories and steam engines drove nearly every major shift, even though scientific chemistry and Cardwell’s government reforms shaped how industrial armies were led.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, the <strong>mass production of weapons</strong> transformed what ordinary soldiers carried and made traditional cavalry charges obsolete. Before 1800, gunsmiths filed Brown Bess muskets individually by hand, meaning broken parts could not be swapped. Factory lathes at the Royal Small Arms Factory at Enfield and Woolwich Arsenal stamped tens of thousands of identical triggers and stocks cheaply, while Henry Bessemer’s 1856 process forged tough steel barrels. Equipped with 1853 Minié rifles (lethal past 600 yards), brass-cartridge breech-loading Snider and Lee-Metford rifles (ten aimed rounds a minute), 500-round-a-minute Maxim guns, and ten-kilometre Armstrong rifled artillery, armies forced Boer War cavalry to swap scarlet coats for khaki scouts. Therefore, industrial mass production fundamentally transformed combat.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, <strong>steam-powered transport</strong> ended centuries of dependence on marching feet, pack horses, and winds. Coal-fired iron steamships carried troops across the Mediterranean in two weeks regardless of headwinds, while electric telegraphs sped orders from London. On land, after Crimean mud starved horses dragging shells from Balaclava in 1854, Samuel Morton Peto built the Grand Crimean Central Railway, dragging supplies uphill cleanly—though armies grew tied to fragile railheads. Consequently, steam power revolutionised logistics and strategic reach.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>However, <strong>scientific chemistry and Cardwell’s administrative reforms</strong> also changed warfare alongside heavy industry. Chemical discoveries produced artillery recoil buffers and smokeless cordite, hiding Boer Mauser riflemen without white smoke clouds betraying their spots. Meanwhile, Edward Cardwell’s 1868–74 reforms banned peacetime flogging, introduced six-year enlistment, and ended commission purchase in 1871 so Sandhurst-trained professionals led these industrialised forces effectively.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while chemical explosives and Cardwell’s reforms refined ammunition and command, industrialisation was undeniably the primary reason warfare changed so radically between c1700 and c1900 by creating mass-produced lethal firearms and steam logistics.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Cardwell’s Army Reforms, Civilians &amp; War Reporting, c1700–c1900</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which public attitudes to war were shaped differently in c1700 compared with c1900. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1700–1868</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did British recruitment and leadership face criticism before 1870?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Recruiting sergeants tricked poor men into twelve or twenty-one years → harsh flogging and low pay bred bad reputations</li><li>Wealthy nobles bought army commissions for thousands of pounds → kept skilled poorer officers out of command</li><li>Crimean failures, Indian Mutiny shocks, and Prussia’s rapid victory over France → proved amateur leadership needed urgent reform</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1868–1881</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Cardwell’s reforms professionalise recruitment and officer training?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Edward Cardwell banned peacetime flogging in <strong>1868</strong> and ended ration stoppages → made army life much fairer</li><li>The <strong>1870</strong> Enlistment Act brought six years active service plus six in paid Reserve → built trained backups</li><li>In <strong>1871</strong> Cardwell ended rank purchase via Sandhurst exams → linked twin battalions to proud local county depots</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1700–1900</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the civilian experience of war shift between 1700 and 1900?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Culloden in <strong>1746</strong>, mainland Britons faced no land battles → new barracks at Aldershot ended forced home lodging</li><li>William Pitt launched Income Tax in <strong>1799</strong> to beat France → ballots drafted locals into coastal volunteer militias</li><li>When peace returned in <strong>1815</strong>, iron and cloth orders collapsed → threw thousands of workers and veterans out of work</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1854–1856</div></td>
+        <td style="width: 32%; font-weight: 700;">How did war reporting and photography alter attitudes in the Crimean War?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Telegraph wires carried <strong>William Howard Russell</strong>’s uncensored Times reports → told breakfast readers the grim truth from Crimea</li><li>Russell exposed freezing camps and filthy Scutari wards → Lord Aberdeen resigned and public funds backed Florence Nightingale</li><li>Sent by Queen Victoria, <strong>Roger Fenton</strong>’s slow wet glass plates needed stillness → showed calm views without dead bodies</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1899–1902</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Boer War press coverage turn celebration into moral outrage?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cheap penny papers like the Daily Mail stoked fierce war cheer → crowds went wild when Mafeking was relieved</li><li>Emily Hobhouse exposed burned Boer farms and camps holding <strong>115,000</strong> civilians → around <strong>28,000</strong> died of disease</li><li>Over half of poor city volunteers failed height and teeth checks → pushed Britain toward welfare reforms</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which public attitudes to war were shaped differently in c1700 compared with c1900. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Public attitudes shifted from slow, limited awareness in c1700 to rapid mass engagement by c1900 through modern media. In c1700, Britons lacked telegraphs, photography, and mass dailies, learning of battles weeks later through brief official notices. By c1900, following William Howard Russell’s Crimean dispatches and Roger Fenton’s photos, cheap penny papers like the Daily Mail stirred street jingoism during the Boer War before Emily Hobhouse’s camp reports shocked public opinion.</p>
+          <p class="wagoll-single-p">Public attitudes shifted from slow, limited awareness in c1700 to rapid mass engagement by c1900 through modern media. In c1700, Britons lacked telegraphs, photography, and mass dailies, learning of battles weeks later through brief official notices. By c1900, following William Howard Russell’s Crimean dispatches and Roger Fenton’s photos, cheap penny papers like the Daily Mail stirred street jingoism during the Boer War before Emily Hobhouse’s camp reports shocked public opinion.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Cardwell’s reforms transformed the British Army between 1868 and 1881. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Cardwell’s reforms transformed the British Army between 1868 and 1881. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; ending commission purchase &bull; short six-year service</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was <strong>ending commission purchase</strong>. Before 1871, rich aristocrats and dukes bought officer commissions openly for thousands of pounds regardless of military skill, leaving an amateur leadership exposed by Crimean blunders, Indian Mutiny shocks, and Prussia’s rapid victories over France. War Secretary Edward Cardwell bypassed the House of Lords in 1871 so officer cadets qualified through professional exams at Sandhurst. Therefore, ending commission purchase transformed the British Army by replacing aristocratic wealth with merit-based command.</p>
-<p style="margin: 0 0 8px 0;">A second reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was introducing <strong>short six-year service</strong>. Previously, recruiting sergeants trapped desperate recruits into grim twenty-one-year or twelve-year stretches inside bleak barracks with heavy drinking and rough reputations. Under Cardwell’s 1870 Army Enlistment Act, active duty fell to six years followed by six paid years in the civilian Reserve, making enlistment far more appealing to steady working men. Consequently, short six-year service transformed the British Army by improving recruitment quality and creating a large trained reserve.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was <strong>better soldier welfare and county battalion links</strong>. Banning peacetime flogging in 1868 and abolishing unfair ration stoppages removed brutal stigma from army life, while tying twin battalions to local county depots meant recruits served proudly alongside neighbours from their home county rather than random strangers. As a result, modernised discipline and regional pride permanently transformed the British Army.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One major reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was <strong>ending commission purchase</strong>. Before 1871, rich aristocrats and dukes bought officer commissions openly for thousands of pounds regardless of military skill, leaving an amateur leadership exposed by Crimean blunders, Indian Mutiny shocks, and Prussia’s rapid victories over France. War Secretary Edward Cardwell bypassed the House of Lords in 1871 so officer cadets qualified through professional exams at Sandhurst. Therefore, ending commission purchase transformed the British Army by replacing aristocratic wealth with merit-based command.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was introducing <strong>short six-year service</strong>. Previously, recruiting sergeants trapped desperate recruits into grim twenty-one-year or twelve-year stretches inside bleak barracks with heavy drinking and rough reputations. Under Cardwell’s 1870 Army Enlistment Act, active duty fell to six years followed by six paid years in the civilian Reserve, making enlistment far more appealing to steady working men. Consequently, short six-year service transformed the British Army by improving recruitment quality and creating a large trained reserve.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why Cardwell’s reforms transformed the British Army between 1868 and 1881 was <strong>better soldier welfare and county battalion links</strong>. Banning peacetime flogging in 1868 and abolishing unfair ration stoppages removed brutal stigma from army life, while tying twin battalions to local county depots meant recruits served proudly alongside neighbours from their home county rather than random strangers. As a result, modernised discipline and regional pride permanently transformed the British Army.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 3.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
       <div class="q-title">Case Study — The Battle of Waterloo (18 June 1815)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which defensive terrain tactics at Agincourt (1415) were similar to defensive terrain tactics at Waterloo (1815). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11:30am, 18 June 1815</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Wellington’s ground choice and weather aid the Allied defence?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Wellington’s <strong>68,000</strong> Allied troops faced <strong>72,000</strong> French at Waterloo → aimed to hold until Blücher’s <strong>48,000</strong> Prussians arrived</li><li>Wellington hid troops on Mont-Saint-Jean’s back <strong>reverse slope</strong> → sheltered redcoats safely from direct French cannon sight</li><li>Heavy overnight rain soaked clay fields → forced Napoleon to delay attacking until 11:30am, buying Wellington vital hours</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11:30am–3:00pm, 1815</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were Hougoumont and the Scots Greys charge both crucial and costly?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Coldstream Guards slammed <strong>Hougoumont</strong>’s timber gates → walled farm soaked up thousands of French attackers all day</li><li>Wet mud swallowed French cannonballs instead of letting them bounce → saved hidden Allied ranks from heavy losses</li><li>Scots Greys smashed d’Erlon’s <strong>18,000</strong> columns and took <strong>3,000</strong> prisoners → galloped too far and fell to French lancers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4:00pm–5:30pm, 1815</div></td>
+        <td style="width: 32%; font-weight: 700;">Why couldn’t French cavalry break Wellington’s British infantry squares?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Seeing wounded carts move back at four o’clock, Marshal Ney mistook it for retreat → ordered <strong>9,000</strong> riders uphill</li><li>Twenty hollow four-deep squares bristled with Brown Bess muskets and socket bayonets → horses swerved between walls</li><li>Charging without infantry or horse-artillery support → French horsemen broke across twelve doomed waves under British fire</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">6:00pm–8:30pm, 1815</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Allied endurance and Prussian arrival defeat Napoleon’s Imperial Guard?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At 6pm riflemen at La Haye Sainte ran out of bullets → French cannon rolled close to pound Wellington’s centre</li><li>Blücher slammed <strong>48,000</strong> Prussians into Plancenoit behind Napoleon → Marshal Grouchy stayed twenty miles away chasing a decoy</li><li>At 7:30pm hidden Foot Guards stood up in tall wheat → point-blank volleys broke Napoleon’s elite Imperial Guard</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">18 June 1815 &amp; Outcome</div></td>
+        <td style="width: 32%; font-weight: 700;">Which factors weighed heaviest in explaining the outcome of Waterloo (1815)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roughly <strong>50,000</strong> soldiers fell across two square miles → Britain exiled abdicated Napoleon permanently to distant St Helena</li><li>Wellington called Waterloo the nearest-run thing → France nearly broke his thin centre line at 6pm</li><li>Reverse-slope shelter, steady infantry squares, and Blücher’s Prussians → together decided Allied victory at Waterloo</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which defensive terrain tactics at Agincourt (1415) were similar to defensive terrain tactics at Waterloo (1815). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">At both Agincourt (1415) and Waterloo (1815), British commanders used rain-soaked mud and natural terrain shelter to blunt larger French armies. At Agincourt, Henry V narrowed his front between woods and used wet clay mud plus angled oak stakes to trap charging French cavalry. Similarly, at Waterloo, heavy overnight rain slowed Napoleon’s attack until 11:30am and swallowed French cannonballs, while Wellington hid redcoats behind the Mont-Saint-Jean reverse slope.</p>
+          <p class="wagoll-single-p">At both Agincourt (1415) and Waterloo (1815), British commanders used rain-soaked mud and natural terrain shelter to blunt larger French armies. At Agincourt, Henry V narrowed his front between woods and used wet clay mud plus angled oak stakes to trap charging French cavalry. Similarly, at Waterloo, heavy overnight rain slowed Napoleon’s attack until 11:30am and swallowed French cannonballs, while Wellington hid redcoats behind the Mont-Saint-Jean reverse slope.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 5 / 6 &bull; Evaluative Judgement (30 mins &bull; 16 Marks + 4 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 5 / 6 • Evaluative Judgement (30 mins • 16 Marks + 4 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘The arrival of foreign allies was the main reason why the Duke of Wellington won the Battle of Waterloo (1815).’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">‘The arrival of foreign allies was the main reason why the Duke of Wellington won the Battle of Waterloo (1815).’ How far do you agree? Explain your answer. [16 marks + 4 SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Marshal Blücher’s Prussian army &bull; the Duke of Wellington’s tactics</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">I only partly agree that the arrival of foreign allies (the Prussians) was the main reason the Duke of Wellington won the Battle of Waterloo (1815). Judging by which factor kept the Allied army unbroken through seven hours of assault before delivering the knockout blow, <strong>Wellington’s defensive tactics</strong> were slightly more fundamental, because without them no Allied line would have survived long enough for Blücher to save.</p>
-<p style="margin: 0 0 8px 0;">First, <strong>Marshal Blücher’s Prussian army</strong> undeniably supplied the decisive late-afternoon turning point. Despite losing at Ligny and being seventy-two years old, Blücher marched 48,000 Prussians through mud to attack Plancenoit behind Napoleon’s right flank after 4pm. When brave riflemen at La Haye Sainte ran out of ammunition at 6pm and French cannon pushed close to Wellington’s centre, Prussian pressure siphoned off French reserves so Napoleon could not exploit the gap cleanly. Therefore, Prussian intervention made final victory certain rather than just a narrow survival.</p>
-<p style="margin: 0 0 8px 0;">Second, the <strong>Duke of Wellington’s tactics</strong> prevented French victory throughout the afternoon. Placing redcoats behind the Mont-Saint-Jean reverse slope shielded them from Napoleon’s heavy cannon barrage, while Coldstream Guards slammed Hougoumont’s timber gates to soak up thousands of Frenchmen. At 4pm, Wellington formed twenty hollow four-deep infantry squares armed with Brown Bess muskets and socket bayonets, breaking twelve waves of Marshal Ney’s 9,000 unsupported horsemen before hidden Foot Guards rose from tall wheat to shatter the Imperial Guard at 7:30pm. Consequently, Wellington’s tactical discipline kept the ridge intact until Prussian help struck.</p>
-<p style="margin: 0 0 8px 0;">In addition, costly delays alongside <strong>French command mistakes and heavy weather</strong> also weakened Napoleon’s assault. Heavy overnight rain turned Belgian wheatfields into thick clay mud, forcing Napoleon to delay until 11:30am—handing Wellington priceless hours—and swallowing roundshot rather than letting cannonballs bounce, while Marshal Grouchy chased a Prussian decoy corps twenty miles away with 33,000 French troops.</p>
-<p style="margin: 0 0 8px 0;">Overall, Waterloo truly was, as Wellington wrote, "the nearest-run thing": while Blücher’s 48,000 Prussians delivered the decisive strategic hammer blow after 4pm, Wellington’s reverse-slope shelter and steadfast bayonet squares were the essential foundation that made Allied victory possible.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>I only partly agree that the arrival of foreign allies (the Prussians) was the main reason the Duke of Wellington won the Battle of Waterloo (1815). Judging by which factor kept the Allied army unbroken through seven hours of assault before delivering the knockout blow, <strong>Wellington’s defensive tactics</strong> were slightly more fundamental, because without them no Allied line would have survived long enough for Blücher to save.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>First, <strong>Marshal Blücher’s Prussian army</strong> undeniably supplied the decisive late-afternoon turning point. Despite losing at Ligny and being seventy-two years old, Blücher marched 48,000 Prussians through mud to attack Plancenoit behind Napoleon’s right flank after 4pm. When brave riflemen at La Haye Sainte ran out of ammunition at 6pm and French cannon pushed close to Wellington’s centre, Prussian pressure siphoned off French reserves so Napoleon could not exploit the gap cleanly. Therefore, Prussian intervention made final victory certain rather than just a narrow survival.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Second, the <strong>Duke of Wellington’s tactics</strong> prevented French victory throughout the afternoon. Placing redcoats behind the Mont-Saint-Jean reverse slope shielded them from Napoleon’s heavy cannon barrage, while Coldstream Guards slammed Hougoumont’s timber gates to soak up thousands of Frenchmen. At 4pm, Wellington formed twenty hollow four-deep infantry squares armed with Brown Bess muskets and socket bayonets, breaking twelve waves of Marshal Ney’s 9,000 unsupported horsemen before hidden Foot Guards rose from tall wheat to shatter the Imperial Guard at 7:30pm. Consequently, Wellington’s tactical discipline kept the ridge intact until Prussian help struck.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>In addition, costly delays alongside <strong>French command mistakes and heavy weather</strong> also weakened Napoleon’s assault. Heavy overnight rain turned Belgian wheatfields into thick clay mud, forcing Napoleon to delay until 11:30am—handing Wellington priceless hours—and swallowing roundshot rather than letting cannonballs bounce, while Marshal Grouchy chased a Prussian decoy corps twenty miles away with 33,000 French troops.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, Waterloo truly was, as Wellington wrote, &quot;the nearest-run thing&quot;: while Blücher’s 48,000 Prussians delivered the decisive strategic hammer blow after 4pm, Wellington’s reverse-slope shelter and steadfast bayonet squares were the essential foundation that made Allied victory possible.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Centre-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -250,45 +523,110 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 3.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study — The Battle of Balaclava (25 October 1854)</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #991b1b;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which cavalry fared differently at Naseby (1645) compared with the Battle of Balaclava (1854). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 1854</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Balaclava vital, and how did terrain hamper Lord Raglan?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Balaclava port fed troops besieging Sevastopol → on <strong>25 October 1854</strong>, <strong>25,000</strong> Russians attacked to seize those docks</li><li>Sixty-six-year-old <strong>Lord Raglan</strong> had not led battle troops since <strong>1815</strong> → watched high from 600ft Sapouné Ridge</li><li>Cavalry chiefs Lucan and Cardigan sat in blind valley dips → could not see over hills like Raglan</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Morning, 25 Oct 1854</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did British foot and Heavy Cavalry stop Russia’s morning attacks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Russians took Turkish forts on Causeway Heights → started dragging captured British naval guns away down the ridge</li><li>Campbell’s 93rd Highlanders stood in two lines → Minié rifles halted Russian cavalry at three times Waterloo range</li><li>General Scarlett led 800 <strong>Heavy Brigade</strong> riders uphill → scattered <strong>2,000</strong> surprised Russian horsemen in eight minutes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11:00am, 25 Oct 1854</div></td>
+        <td style="width: 32%; font-weight: 700;">How did poor leadership and unclear orders cause the Charge?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Untrained brothers-in-law Lucan and Cardigan bought their ranks → hated each other fiercely in the blind valleys</li><li>At 11am <strong>Lord Raglan</strong> sent a vague order to save the guns → forgot to name Causeway Heights</li><li>Angry aide Captain Nolan failed to explain and pointed down North Valley → Lucan ordered Cardigan straight ahead</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11:10am, 25 Oct 1854</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened during the Charge of the Light Brigade down North Valley?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Lord Cardigan led ~670 Light Brigade riders down a 1.25-mile valley → Russian guns fired from three sides</li><li>Captain Nolan rode across trying to stop the wrong turn → shrapnel killed him within seconds</li><li>Despite ~<strong>245 casualties</strong> and 360 dead horses, riders reached the guns → French Chasseurs d’Afrique covered their retreat</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1854–1856</div></td>
+        <td style="width: 32%; font-weight: 700;">What was Balaclava’s outcome, and why did it shake old leadership?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Balaclava ended in stalemate → Britain saved its supply port while Russia kept Causeway Heights and paved roads</li><li>Alfred Tennyson’s famous poem honoured soldiers’ courage → turned a military blunder into a tale of noble duty</li><li>Peers protected Lord Cardigan from trial → public outrage discredited bought ranks and backed Cardwell’s <strong>1871</strong> merit reforms</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which cavalry fared differently at Naseby (1645) compared with the Battle of Balaclava (1854). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Cavalry shifted from a battle-winning shock arm at Naseby (1645) to a vulnerable target against industrial firepower by Balaclava (1854). At Naseby, Cromwell regrouped his Ironsides to shatter Charles I’s foot flanks against slow smoothbore muskets. By contrast, at Balaclava, the 93rd Highlanders’ long-range Minié rifles stopped Russian horse in just two ranks, while three-sided Russian artillery crossfire cut down ~245 casualties out of 670 Light Brigade riders.</p>
+          <p class="wagoll-single-p">Cavalry shifted from a battle-winning shock arm at Naseby (1645) to a vulnerable target against industrial firepower by Balaclava (1854). At Naseby, Cromwell regrouped his Ironsides to shatter Charles I’s foot flanks against slow smoothbore muskets. By contrast, at Balaclava, the 93rd Highlanders’ long-range Minié rifles stopped Russian horse in just two ranks, while three-sided Russian artillery crossfire cut down ~245 casualties out of 670 Light Brigade riders.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; purchase of officer commissions &bull; Crimean war reporting by W.H. Russell</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One central reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was abolishing the <strong>purchase of officer commissions</strong>. Wealthy peers had bought senior ranks regardless of competence, seen catastrophically at Balaclava on 25 October 1854 when feuding brothers-in-law Lord Lucan and Lord Cardigan misread Lord Raglan’s vague fourth order and sent ~670 Light Brigade riders down North Valley into crossfire. When Cardwell bypassed the Lords in 1871, cadets had to earn places through Sandhurst exams. Therefore, ending commission purchase transformed recruitment and training in the British army by grounding command in merit.</p>
-<p style="margin: 0 0 8px 0;">A second reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>Crimean war reporting by W.H. Russell</strong>. Using electric telegraphs, The Times correspondent sent uncensored dispatches exposing starving troops in ragged trousers at Balaclava, Scutari neglect, and aristocratic blunders directly to British voters. Outrage forced Lord Aberdeen’s government to resign and discredited amateurism so Parliament backed army reform. Consequently, Russell’s Crimean war reporting pushed Cardwell’s reforms to transform recruitment and training.</p>
-<p style="margin: 0 0 8px 0;">A third and final reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>short enlistment and humane discipline</strong>. Banning peacetime flogging in 1868, ending unfair ration stoppages, introducing six active plus six Reserve years in the 1870 Army Enlistment Act, and linking county twin battalions drew steadier volunteers into structured depot training. As a result, modernised service conditions ensured Cardwell’s reforms transformed recruitment and training permanently.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>One central reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was abolishing the <strong>purchase of officer commissions</strong>. Wealthy peers had bought senior ranks regardless of competence, seen catastrophically at Balaclava on 25 October 1854 when feuding brothers-in-law Lord Lucan and Lord Cardigan misread Lord Raglan’s vague fourth order and sent ~670 Light Brigade riders down North Valley into crossfire. When Cardwell bypassed the Lords in 1871, cadets had to earn places through Sandhurst exams. Therefore, ending commission purchase transformed recruitment and training in the British army by grounding command in merit.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>A second reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>Crimean war reporting by W.H. Russell</strong>. Using electric telegraphs, The Times correspondent sent uncensored dispatches exposing starving troops in ragged trousers at Balaclava, Scutari neglect, and aristocratic blunders directly to British voters. Outrage forced Lord Aberdeen’s government to resign and discredited amateurism so Parliament backed army reform. Consequently, Russell’s Crimean war reporting pushed Cardwell’s reforms to transform recruitment and training.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>A third and final reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>short enlistment and humane discipline</strong>. Banning peacetime flogging in 1868, ending unfair ration stoppages, introducing six active plus six Reserve years in the 1870 Army Enlistment Act, and linking county twin battalions drew steadier volunteers into structured depot training. As a result, modernised service conditions ensured Cardwell’s reforms transformed recruitment and training permanently.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -377,18 +715,18 @@
         <div class="stem-line">Explain one way in which reporting of British wars changed between Waterloo (1815) and the Crimean War (1854–56). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">News of Waterloo (1815) travelled slowly via mounted officers’ official dispatches celebrating gallant victory days later, shielding readers from squalor and errors. By the Crimean War (1854–56), electric telegraphs flashed William Howard Russell’s biting Times criticisms of frozen camps and Light Brigade incompetence to London within days, alongside Roger Fenton’s authentic glass-plate photographs.</p>
+          <p class="wagoll-single-p">News of Waterloo (1815) travelled slowly via mounted officers’ official dispatches celebrating gallant victory days later, shielding readers from squalor and errors. By the Crimean War (1854–56), electric telegraphs flashed William Howard Russell’s biting Times criticisms of frozen camps and Light Brigade incompetence to London within days, alongside Roger Fenton’s authentic glass-plate photographs.</p>
         </div>
 
         <div class="sub-q-header"><span>Page 13 &bull; 4-Mark Exam Drill 2</span><span class="tariff-chip">4 Marks</span></div>
         <div class="stem-line">Explain one way in which officer recruitment before 1871 differed from Cardwell’s post-1871 British army. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Before 1871, wealthy aristocrats simply bought officer commissions from captains up to colonels regardless of military competence, while poor privates signed brutal 21-year life terms under lash punishments. Under Cardwell’s reforms (1868–81), purchase was abolished in 1871 in favour of competitive exams, short service (6 years active + 6 reserve) broadened recruiting, and peacetime flogging ended permanently in 1881.</p>
+          <p class="wagoll-single-p">Before 1871, wealthy aristocrats simply bought officer commissions from captains up to colonels regardless of military competence, while poor privates signed brutal 21-year life terms under lash punishments. Under Cardwell’s reforms (1868–81), purchase was abolished in 1871 in favour of competitive exams, short service (6 years active + 6 reserve) broadened recruiting, and peacetime flogging ended permanently in 1881.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -398,21 +736,61 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 14 &bull; Question 3: Cross-Period Comparison [4 Marks]</span><span class="tariff-chip">AO1: 2m + AO2: 2m</span></div>
         <div class="stem-line">3 &nbsp;Explain one way in which infantry weapons by 1871 differed from those used by Wellington’s soldiers in 1815. [4 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Soldiers at Waterloo in 1815 fought mostly with smoothbore Brown Bess flintlock muskets accurate under 80–100 yards, standing upright in shoulder-to-shoulder four-rank squares to reload down muzzles. By 1871, troops carried brass-cartridge breech-loading Martini-Henry rifles accurate past 900 yards that let soldiers fire fast while lying flat behind cover.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Soldiers at Waterloo in 1815 fought mostly with smoothbore Brown Bess flintlock muskets accurate under 80–100 yards, standing upright in shoulder-to-shoulder four-rank squares to reload down muzzles. By 1871, troops carried brass-cartridge breech-loading Martini-Henry rifles accurate past 900 yards that let soldiers fire fast while lying flat behind cover.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 15 &bull; Question 4 • Explain Why (12 Marks) (Unscaffolded)</span><span class="tariff-chip">12 Marks (AO1: 6 + AO2: 6)</span></div>
         <div class="stem-line">4 &nbsp;Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; purchase of officer commissions &bull; Crimean war reporting by W.H. Russell</div>
-        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div><p style="margin: 0 0 8px 0;">Edward Cardwell’s 1868–74 army reforms transformed British recruitment and professionalism under fierce public pressure triggered by <strong>Crimean war reporting</strong> and glaring abuses inside <strong>purchase of officer commissions</strong>.</p>
-<p style="margin: 0 0 8px 0;">First, <strong>Crimean war reporting by W.H. Russell</strong> and Roger Fenton’s camera shattered Victorian complacency. Telegraphed Times exposures of starvation beside Balaclava’s overloaded harbour, medical filth at Scutari, and upper-class command failures in the Charge of the Light Brigade convinced Parliament that gentleman-amateur armies threatened Britain’s empire.</p>
-<p style="margin: 0 0 8px 0;">Second, abolishing <strong>purchase of officer commissions</strong> in 1871 dismantled aristocratic incompetence. Previously, rich nobles purchased ranks over battle-tested veterans; opening commissions to merit and Sandhurst examinations—paired with Prussia’s shocking 1870 French defeat—proved professional leadership mattered far more than family land.</p>
-<p style="margin: 0 0 8px 0;">Finally, cutting bleak 21-year "for life" terms into six-year short service plus reserve pay, abolishing army branding and harsh peacetime flogging, and linking paired battalions to local county depots made soldiering far more respectable for working-class volunteers nationwide.</p></div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
+        <p>Edward Cardwell’s 1868–74 army reforms transformed British recruitment and professionalism under fierce public pressure triggered by <strong>Crimean war reporting</strong> and glaring abuses inside <strong>purchase of officer commissions</strong>.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
+        <p>First, <strong>Crimean war reporting by W.H. Russell</strong> and Roger Fenton’s camera shattered Victorian complacency. Telegraphed Times exposures of starvation beside Balaclava’s overloaded harbour, medical filth at Scutari, and upper-class command failures in the Charge of the Light Brigade convinced Parliament that gentleman-amateur armies threatened Britain’s empire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Second, abolishing <strong>purchase of officer commissions</strong> in 1871 dismantled aristocratic incompetence. Previously, rich nobles purchased ranks over battle-tested veterans; opening commissions to merit and Sandhurst examinations—paired with Prussia’s shocking 1870 French defeat—proved professional leadership mattered far more than family land.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 4</div>
+        <p>Finally, cutting bleak 21-year &quot;for life&quot; terms into six-year short service plus reserve pay, abolishing army branding and harsh peacetime flogging, and linking paired battalions to local county depots made soldiering far more respectable for working-class volunteers nationwide.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

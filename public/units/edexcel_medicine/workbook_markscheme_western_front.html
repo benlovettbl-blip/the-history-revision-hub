@@ -36,6 +36,36 @@
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -119,7 +149,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–7</span>
         <span class="spec-pill">KT 5.1 &bull; Paper 1 Section A Historic Environment</span>
@@ -171,7 +201,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Somme &amp; Cambrai</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Somme and Cambrai casualties force medical evacuation reforms?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>57,470 British casualties fell on 1 July 1916 at the Somme → swamped stretcher teams, aid posts, and trains</li><li>Over 400 tanks attacked at Cambrai in November 1917 → created sudden mass casualties needing urgent triage</li><li>Mass battles forced the army to add motor ambulances, forward operating huts, and stored blood at Cambrai</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>57,470</strong> British casualties fell on <strong>1 July 1916</strong> at the Somme → swamped stretcher teams, aid posts, and trains</li><li>Over <strong>400 tanks</strong> attacked at Cambrai in <strong>November 1917</strong> → created sudden mass casualties needing urgent triage</li><li>Mass battles forced the army to add motor ambulances, forward operating huts, and stored blood at Cambrai</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -191,13 +221,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for showing why trench layout delayed evacuation in Flanders. The vertical aerial photograph reveals narrow zig-zagging communication trenches and thousands of overlapping shell craters near Ypres. From my own knowledge, zig-zag traverses stopped shell blasts travelling down trenches, yet tight right-angle corners made manoeuvring a six-foot canvas stretcher extremely hard and forced bearers onto exposed ground under sniper fire. Taken on 3 January 1918 by Belgian Military Aviation for military mapping rather than home-front propaganda, it provides an accurate overhead view—though from 1,500 metres altitude it cannot reveal ground-level mud depth or bearer exhaustion.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is highly useful because it supplies that ground-level medical reality during Third Ypres in October 1917. The RAMC officer records that heavy shelling obliterated communication trenches into &quot;liquid clay three to four feet deep&quot;, forcing six bearers six hours to carry one casualty two miles while walking wounded drowned in flooded craters. This matches my knowledge of Passchendaele’s shattered farmland drainage and autumn rains, which delayed casualties reaching Casualty Clearing Stations before gas gangrene set in. As an official RAMC Field Ambulance War Diary (WO 95) logging operational bottlenecks for senior commanders, it is candid and reliable, though one bogged-down Flanders sector is not typical of firmer chalk ground at Arras.</p>
       </div>
         </div>
@@ -229,7 +259,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–11</span>
         <span class="spec-pill">KT 5.2 &bull; Paper 1 Section A Historic Environment</span>
@@ -257,13 +287,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Mud &amp; Trench Foot</div></td>
           <td style="width: 34%; font-weight: 700;">How did freezing mud and tight boots cause trench foot and gangrene?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Soldiers stood for days in freezing Flanders ditches in winter 1914–1915 → chilled feet severely</li><li>Wet boots and tightly wrapped wool puttees cut off blood flow → toes and heels swelled and went numb</li><li>Trench foot rotted into gangrene across 20,000 first-winter casualties → surgeons had to amputate limbs</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Soldiers stood for days in freezing Flanders ditches in winter <strong>1914–1915</strong> → chilled feet severely</li><li>Wet boots and tightly wrapped wool puttees cut off blood flow → toes and heels swelled and went numb</li><li>Trench foot rotted into gangrene across <strong>20,000</strong> first-winter casualties → surgeons had to amputate limbs</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Prevention &amp; Whale Oil</div></td>
           <td style="width: 34%; font-weight: 700;">Why did mandatory officer inspections succeed where voluntary advice had failed?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Daily rubbing with ten gallons of battalion whale oil → coated skin in a water-repellent protective barrier</li><li>Clean dry-sock issues and paired buddy-system foot massages → restored circulation and spotted early numbness daily</li><li>Twice-daily officer inspections backed by court-martial penalties for high unit rates → slashed trench foot by 1917</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Daily rubbing with ten gallons of battalion whale oil → coated skin in a water-repellent protective barrier</li><li>Clean dry-sock issues and paired buddy-system foot massages → restored circulation and spotted early numbness daily</li><li>Twice-daily officer inspections backed by court-martial penalties for high unit rates → slashed trench foot by <strong>1917</strong></li></ul></td>
         </tr>
 
         <tr>
@@ -281,7 +311,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Shell Shock (NYDN)</div></td>
           <td style="width: 34%; font-weight: 700;">How did army responses to shell shock shift toward Craiglockhart care?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Days of heavy shelling and dugout cave-ins caused over 80,000 shell-shock cases → coded NYDN to limit panic</li><li>Shaken men had no visible wounds yet suffered constant shaking, lost speech, nightmares, and paralysed limbs</li><li>Early punishment as cowardice shifted slowly toward forward rest centres → Craiglockhart offered quiet talking care</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Days of heavy shelling and dugout cave-ins caused over <strong>80,000</strong> shell-shock cases → coded NYDN to limit panic</li><li>Shaken men had no visible wounds yet suffered constant shaking, lost speech, nightmares, and paralysed limbs</li><li>Early punishment as cowardice shifted slowly toward forward rest centres → Craiglockhart offered quiet talking care</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -301,13 +331,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is useful for showing the cramped, damp living conditions that bred non-combat trench illnesses. It depicts exhausted soldiers of the Cheshire Regiment sleeping huddled tightly together in waterproof groundsheets on a damp Somme trench floor. From my own knowledge, standing in wet mud starved toes of blood and caused gangrenous trench foot, while men sleeping pressed together in unwashed woollen uniforms allowed body lice to spread trench fever to 15% of frontline troops. Taken by official War Office photographer Ernest Brooks under censorship to preserve morale, it avoids showing rotting feet or shell shock, and one dry July 1916 snapshot does not show freezing winter flooding.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is highly useful for showing how the British Army enforced prevention against trench foot. The 2nd Battalion Standing Orders command every soldier to rub whale oil on his feet, carry two pairs of dry socks, and change them every 24 hours under platoon officer supervision. From my own knowledge, over 20,000 British soldiers caught trench foot in winter 1914–15, so compulsory officer-checked routines, duckboards, and the buddy system sharply cut amputations. As genuine December 1915 War Office orders (WO 95), Source B reliably reveals official military policy, though written orders only prove what commanders instructed—not whether dry socks reached men under heavy bombardment—and omit dysentery or lice.</p>
       </div>
         </div>
@@ -339,7 +369,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–15</span>
         <span class="spec-pill">KT 5.3 &bull; Paper 1 Section A Historic Environment</span>
@@ -379,19 +409,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Apr–Dec 1915</div></td>
           <td style="width: 34%; font-weight: 700;">How did the rapid evolution of chemical respirators counter suffocating gases?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Chlorine released at Ypres in April 1915 formed hydrochloric acid in wet lungs → drowned men in internal fluid</li><li>Defenceless Allied troops soaked cloth pads in ammonia-rich urine → countered acidic chlorine vapours in emergency</li><li>Colourless phosgene introduced in December 1915 was six times deadlier → triggered fatal lung collapse up to 48 hours later</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Chlorine released at Ypres in <strong>April 1915</strong> formed hydrochloric acid in wet lungs → drowned men in internal fluid</li><li>Defenceless Allied troops soaked cloth pads in ammonia-rich urine → countered acidic chlorine vapours in emergency</li><li>Colourless phosgene introduced in <strong>December 1915</strong> was six times deadlier → triggered fatal lung collapse up to 48 hours later</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Late 1915–1916</div></td>
           <td style="width: 34%; font-weight: 700;">How did introducing the steel Brodie helmet in 1915 cut fatal head wounds?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Soft peaked cloth caps in 1914 offered zero overhead protection → falling shrapnel caused epidemic skull fractures</li><li>Trench earthworks shielded torsos while heads peered over sandbag walls → concentrated fatal wounds in skulls</li><li>pressed steel Brodie helmets issued from late 1915 deflected overhead shrapnel → cut fatal head trauma by 80 percent</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Soft peaked cloth caps in <strong>1914</strong> offered zero overhead protection → falling shrapnel caused epidemic skull fractures</li><li>Trench earthworks shielded torsos while heads peered over sandbag walls → concentrated fatal wounds in skulls</li><li>pressed steel Brodie helmets issued from late <strong>1915</strong> deflected overhead shrapnel → cut fatal head trauma by 80 percent</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1916–1918</div></td>
           <td style="width: 34%; font-weight: 700;">Why was mustard gas far harder to counter than chlorine or phosgene?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Oily mustard gas shells at Ypres in July 1917 soaked through wool → blistered skin, blinded eyes, and burned airways</li><li>Liquid lingered in muddy shell holes for days → forced special washing and uniform decontamination stations</li><li>Charcoal-canister Small Box Respirators issued from 1916 protected lungs → kept all gas under 3 percent of British deaths</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Oily mustard gas shells at Ypres in <strong>July 1917</strong> soaked through wool → blistered skin, blinded eyes, and burned airways</li><li>Liquid lingered in muddy shell holes for days → forced special washing and uniform decontamination stations</li><li>Charcoal-canister Small Box Respirators issued from <strong>1916</strong> protected lungs → kept all gas under 3 percent of British deaths</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -411,13 +441,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for showing how quickly British anti-gas protection developed by July 1916. Ernest Brooks’s photograph (IWM Q 4002) shows a Somme Vickers machine-gun crew wearing mass-produced Phenate-Hexamine (PH) flannel hoods tucked inside their tunics, fitted with glass eyepieces and rubber exhalation valves to neutralise chlorine and phosgene. From my own knowledge, improved gas masks helped keep poison gas below 3% of total British fatalities, though PH eyepieces misted up and were replaced by the charcoal-canister Small Box Respirator from late 1916. As a posed War Office photograph taken to reassure home-front readers, it clearly shows official equipment without revealing mask discomfort or later 1917 mustard gas burns.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful for showing the initial panic and clinical symptoms of Germany’s first chlorine attack at Second Ypres on 22 April 1915. The eyewitness RAMC Medical Officer describes greenish-yellow gas filling trenches, soldiers turning blue and drowning in lung fluid, and medics ordering urine-soaked cloths because troops had zero respirators. This matches my knowledge that chlorine reacted with lung moisture to form hydrochloric acid, catching British troops defenceless before fabric hoods arrived. Written by an RAMC doctor for medical colleagues, it provides accurate eyewitness detail, though its April 1915 date predates deadlier phosgene (December 1915) and blistering mustard gas (July 1917).</p>
       </div>
         </div>
@@ -449,7 +479,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–19</span>
         <span class="spec-pill">KT 5.4 &bull; Paper 1 Section A Historic Environment</span>
@@ -489,7 +519,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Dressing Stations</div></td>
           <td style="width: 34%; font-weight: 700;">How did Advanced Dressing Stations and motor ambulances speed triage?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Tented Advanced Dressing Stations half a mile back ran systematic triage → treated shock and redressed severe wounds</li><li>Medical staff injected preventative anti-tetanus serum across incoming casualties → virtually eliminated deadly lockjaw</li><li>Motor ambulances introduced on paved roads from early 1915 → slashed travel times and prevented horse-wagon jolting</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Tented Advanced Dressing Stations half a mile back ran systematic triage → treated shock and redressed severe wounds</li><li>Medical staff injected preventative anti-tetanus serum across incoming casualties → virtually eliminated deadly lockjaw</li><li>Motor ambulances introduced on paved roads from early <strong>1915</strong> → slashed travel times and prevented horse-wagon jolting</li></ul></td>
         </tr>
 
         <tr>
@@ -521,13 +551,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for showing the extreme physical strain on stretcher bearers at the start of the chain of evacuation. The August 1917 photograph shows seven mud-caked bearers wading knee-deep across churned ground at Passchendaele to carry one wounded soldier in the open. From my own knowledge, battalions had only 16 stretcher bearers working in four-man squads, so waterlogged craters required extra haulers and turned short carries into six-hour ordeals that risked fatal shock and wound sepsis. Taken by official War Photographer John Warwick Brooke under military censorship, it avoids graphic injuries yet captures authentic Passchendaele mud, though dry chalk sectors like Arras made stretcher carries far easier.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful for explaining the exact clinical role and limits of a Regimental Aid Post (RAP). Captain Dunn records working 200 yards behind the frontline trench in a collapsed dugout, carrying out rapid triage with tourniquets, sterile gauze, anti-tetanus serum, and morphine instead of surgery. This matches my knowledge that poorly lit, dirty RAPs lacked running water and could only stabilise casualties before transferring urgent cases to Advanced Dressing Stations and Casualty Clearing Stations 7–12 miles back. Written in Dunn’s private wartime diary rather than for propaganda, it is candid and technically accurate, though one 1916 battalion diary omits ambulance trains, canal barges, and coastal Base Hospitals.</p>
       </div>
         </div>
@@ -556,29 +586,29 @@
           <div class="wagoll-label">Grade 9 Follow-Up Models (4 / 4 Marks each):</div>
           <p class="wagoll-single-p"><strong>Detail in Source C that I would follow up:</strong><br>“urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”<br><br><strong>Question I would ask:</strong><br>What percentage of casualties arriving at No. 10 CCS during Third Ypres were classified as urgent surgical cases, and how many survived emergency operations?<br><br><strong>Type of source I could use:</strong><br>No. 10 Casualty Clearing Station admission, triage, and surgical theatre registers from Remy Siding (August–November 1917).<br><br><strong>How this might help answer my question:</strong><br>These hospital registers record exact casualty numbers in each triage category, the types of emergency operations performed, and post-operative survival statistics before transfer to Base Hospitals.</p>
           <div style="border-top: 1px dashed #cbd5e1; margin: 8px 0;"></div>
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Opening Argument</div>
         <p><strong>Detail in Source D that I would follow up:</strong><br>“our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais... drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Analytical Development</div>
         <p><strong>Question I would ask:</strong><br>How many casualties did FANY convoys evacuate in the Calais sector between 1916 and 1918, and what other support duties did they run?</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Analytical Development</div>
         <p><strong>Type of source I could use:</strong><br>Official FANY Convoy logbooks and British Red Cross transport reports for the Calais sector (1916–1918).</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 4</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 4 — Sustained Verdict</div>
         <p><strong>How this might help answer my question:</strong><br>Convoy logbooks record exact mileage, numbers of casualties carried from ambulance trains, vehicle repairs, and extra FANY duties such as mobile bath units.</p>
       </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 20–23</span>
         <span class="spec-pill">KT 5.5 &bull; Paper 1 Section A Historic Environment</span>
@@ -612,13 +642,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Carrel-Dakin Tubes</div></td>
           <td style="width: 34%; font-weight: 700;">How did continuous chemical irrigation solve the problem of deep wound infection?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Deep lacerations beside major arteries risked fatal bleeding if fully excised → needed a safe internal chemical wash</li><li>Carrel and Dakin&#39;s 1915 sterilised sodium hypochlorite solution → killed soil bacteria without destroying white blood cells</li><li>Continuous flushing through stitched-in perforated rubber tubes → washed toxins from deep cavities and saved limbs</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Deep lacerations beside major arteries risked fatal bleeding if fully excised → needed a safe internal chemical wash</li><li>Carrel and Dakin&#39;s <strong>1915</strong> sterilised sodium hypochlorite solution → killed soil bacteria without destroying white blood cells</li><li>Continuous flushing through stitched-in perforated rubber tubes → washed toxins from deep cavities and saved limbs</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Thomas Splint</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Thomas splint stop broken thigh bones causing fatal blood loss?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>80% of British troops with broken thigh bones died in 1914–1915 from blood loss and shock</li><li>On bumpy stretcher carries, thigh muscles pulled sharp bone ends together → sliced the main thigh artery</li><li>Robert Jones rolled out the Thomas splint from December 1915 → pulled legs straight, raising survival to 82%</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>80%</strong> of British troops with broken thigh bones died in <strong>1914–1915</strong> from blood loss and shock</li><li>On bumpy stretcher carries, thigh muscles pulled sharp bone ends together → sliced the main thigh artery</li><li>Robert Jones rolled out the Thomas splint from <strong>December 1915</strong> → pulled legs straight, raising survival to <strong>82%</strong></li></ul></td>
         </tr>
 
         <tr>
@@ -650,13 +680,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into how fractured limbs were treated because it clearly illustrates the mechanical design of the Thomas Splint. The diagram shows the padded ring braced against the upper thigh, straight steel side rods running past the foot, and a surgeon pulling traction straps taut so broken femur ends could not grind together or sever the main thigh artery. Contextually, this matches the RAMC’s mass retraining from December 1915, when stretcher-bearers and Regimental Aid Post orderlies were taught to fit the splint on the battlefield before evacuation. Because Source A comes from a contemporary c.1916 RAMC surgical training manual intended to instruct medical staff, its technical detail is highly accurate—yet its spotless hospital bed and calm orderly hide the mud, darkness, and shellfire that made fitting a splint in a frontline aid post far harder in practice.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it provides authoritative statistical proof of the Thomas Splint’s impact on battlefield survival. Writing in 1917, Sir Robert Jones contrasts 1914–15—when over 80% of broken thigh bone casualties died from heavy bleeding, surgical shock, and gas gangrene—with 1916–17, when battlefield splinting cut mortality to under 20%. This corroborates contextual knowledge of Arras (April 1917), where forward splinting drastically cut both deaths and emergency amputations. As Inspector of Military Orthopaedics with access to army-wide casualty returns, Jones’s figures are deeply credible, although his personal pride in his uncle Hugh Owen Thomas’s invention focuses on limb fractures rather than wider surgical bottlenecks such as chest or brain trauma.</p>
       </div>
         </div>
@@ -688,7 +718,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 24–27</span>
         <span class="spec-pill">KT 5.6 &bull; Paper 1 Section A Historic Environment</span>
@@ -716,31 +746,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1914–1915</div></td>
           <td style="width: 34%; font-weight: 700;">How did sodium citrate liberate blood transfusion from donor-to-patient tubing?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1914 person-to-person transfusions required donor and patient linked side by side → impossible inside shelled frontline posts</li><li>Human blood clotted within minutes outside veins → blocked syringes and killed recipients if clots entered vessels</li><li>Richard Lewisohn proved 0.2 percent sodium citrate safely stopped clotting → enabled indirect flask transfusions hours later</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1914</strong> person-to-person transfusions required donor and patient linked side by side → impossible inside shelled frontline posts</li><li>Human blood clotted within minutes outside veins → blocked syringes and killed recipients if clots entered vessels</li><li>Richard Lewisohn proved 0.2 percent sodium citrate safely stopped clotting → enabled indirect flask transfusions hours later</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1916–1917</div></td>
           <td style="width: 34%; font-weight: 700;">Why was glucose addition essential to prevent red blood cell breakdown?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Citrated blood still deteriorated within 48 hours as red blood cells starved → prevented stockpiling before big battles</li><li>Peyton Rous and J. R. Turner added citrate-dextrose glucose solution in 1916 → nourished red blood cells outside veins</li><li>Combining citrate-dextrose with insulated ice-chest refrigeration → preserved safe universal blood for up to four weeks</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Citrated blood still deteriorated within 48 hours as red blood cells starved → prevented stockpiling before big battles</li><li>Peyton Rous and J. R. Turner added citrate-dextrose glucose solution in <strong>1916</strong> → nourished red blood cells outside veins</li><li>Combining citrate-dextrose with insulated ice-chest refrigeration → preserved safe universal blood for up to four weeks</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Nov 1917</div></td>
           <td style="width: 34%; font-weight: 700;">Why did pre-stored blood transform surgical survival during surprise assaults?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Captain Oswald Robertson built the world&#39;s first blood bank before Cambrai in November 1917 → stockpiled 22 bottles</li><li>Universal Type O blood mixed with citrate and glucose sat in sawdust-iced ammunition boxes → stayed viable at the front</li><li>Robertson transfused twenty critically haemorrhaging casualties and eleven survived → proved pre-stored blood saved previously hopeless cases</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Captain Oswald Robertson built the world&#39;s first blood bank before Cambrai in <strong>November 1917</strong> → stockpiled 22 bottles</li><li>Universal Type O blood mixed with citrate and glucose sat in sawdust-iced ammunition boxes → stayed viable at the front</li><li>Robertson transfused twenty critically haemorrhaging casualties and eleven survived → proved pre-stored blood saved previously hopeless cases</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1917–1918</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Penetrating cranial trauma killed over half of brain-injured soldiers in 1914 → considered almost inoperable early in war</li><li>Harvey Cushing operated under local anaesthetic at Passchendaele in 1917 → avoided brain swelling caused by general anaesthesia</li><li>Surgical electromagnets gently drew deep metal fragments out of neural tracks → cut brain-surgery mortality from 54 to 29 percent</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Penetrating cranial trauma killed over half of brain-injured soldiers in <strong>1914</strong> → considered almost inoperable early in war</li><li>Harvey Cushing operated under local anaesthetic at Passchendaele in <strong>1917</strong> → avoided brain swelling caused by general anaesthesia</li><li>Surgical electromagnets gently drew deep metal fragments out of neural tracks → cut brain-surgery mortality from 54 to 29 percent</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1917–1918</div></td>
           <td style="width: 34%; font-weight: 700;">How did the tubed pedicle technique prevent skin grafts from rotting and dying?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Harold Gillies opened specialist Queen&#39;s Hospital at Sidcup in 1917 → performed over 11,000 facial reconstruction operations</li><li>Healthy chest or forehead skin was stitched into a hollow tube → kept natural blood circulation alive while grafting</li><li>Severing the pedicle only once new facial vessels grew → prevented grafts rotting and restored speech, eating, and dignity</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Harold Gillies opened specialist Queen&#39;s Hospital at Sidcup in <strong>1917</strong> → performed over <strong>11,000</strong> facial reconstruction operations</li><li>Healthy chest or forehead skin was stitched into a hollow tube → kept natural blood circulation alive while grafting</li><li>Severing the pedicle only once new facial vessels grew → prevented grafts rotting and restored speech, eating, and dignity</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -760,13 +790,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful as physical evidence showing that indirect citrated blood transfusions were standardised portable army kit by 1917. It shows a fitted wooden case containing a graduated 500 cc glass bottle, tubing, needles, and War Department printed directions for citrated blood. From my own knowledge, 1914 direct syringe transfusions clotted rapidly and forced donors to lie beside patients until Richard Lewisohn proved 0.2% sodium citrate stopped clotting in 1915. As an authentic 1917 British Army artefact in the Science Museum, it is free from personal bias and proves War Office standardisation, though an empty kit cannot reveal how many shocked soldiers survived or how blood was refrigerated.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is exceptionally useful for explaining the 1917 Cambrai blood bank breakthrough. Captain Oswald Robertson describes storing 22 units of universal Group O blood in advance inside glass bottles with sodium citrate (to stop clotting) and dextrose glucose (to feed red cells) packed in iced boxes at CCS No. 48. This matches my knowledge of Rous and Turner’s 1916 citrate-glucose method, which kept blood safe for four weeks and saved 11 of 20 critically shocked soldiers at Cambrai. Written by Robertson himself in the <em>British Medical Journal</em> (June 1918) for peer scrutiny, its clinical details are trustworthy, though one 22-unit trial late in the war does not show conditions across 1914–16.</p>
       </div>
         </div>

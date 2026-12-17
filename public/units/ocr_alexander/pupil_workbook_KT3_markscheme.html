@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          Alexander the Great, 356–323 BC — Key Topic 3: Gaugamela, Persepolis and the Eastern Satrapies
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        Alexander the Great, 356–323 BC — Key Topic 3: Gaugamela, Persepolis and the Eastern Satrapies
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/01 Section D (Alexander, 356–323 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Babylonian Astronomical Diary Recording Gaugamela (BM 36761) (October 331 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT3 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why is a contemporary Babylonian clay tablet so valuable for testing later Greek accounts of Gaugamela by Arrian and Plutarch?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Babylonian Astronomical Diary Recording Gaugamela (BM 36761) (October 331 BC)) — Class Discussion:</strong> <em>Why is a contemporary Babylonian clay tablet so valuable for testing later Greek accounts of Gaugamela by Arrian and Plutarch?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Pursuits of Darius and Bessus, Parmenio and Murder of Cleitus, 330–328 BC</td>
+          <td>Alexander chased Darius III non-stop through the Caspian Gates → scouts reported Bactrian satrap <strong>Bessus</strong> had chained him</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Persian Dress, Proskynesis and Callisthenes, 330–327 BC</td>
+          <td>After Darius III died, Alexander dropped Aristotle&#39;s anti-barbarian view → aimed to rule Asia permanently</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Aornus Rock, Indus Valley Campaign and Mutiny at the Hyphasis, 327–325 BC</td>
+          <td><strong>Aornus Rock</strong> held springs, woods, and crops for a thousand defenders → seemed impossible for an army to starve</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 3.1 &bull; Textbook pp. 16–17</span>
@@ -72,37 +130,116 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 330 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Bessus’ murder of Darius III reshape Alexander’s claim to Asia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Alexander chased Darius III non-stop through the Caspian Gates → scouts reported Bactrian satrap <strong>Bessus</strong> had chained him</li><li>Near Hecatompylus, <strong>Bessus</strong>&#39; allies stabbed Darius in a wagon → fled east before Alexander&#39;s horsemen arrived</li><li>Covering Darius with his cloak for royal burial at Persepolis → turned Alexander into Asia&#39;s rightful avenger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 330 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander execute Philotas and assassinate Parmenio in 330 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cavalry chief <strong>Philotas</strong> stayed silent about Dimnus&#39; minor plot → was tortured and executed by the Macedonian army</li><li>Fearing revenge by seventy-year-old <strong>Parmenio</strong> guarding treasure at Ecbatana → royal riders raced on camels and murdered him</li><li>Shocked veterans watched Cleitus and Hephaestion share <strong>Philotas</strong>&#39; post → proved trust between king and nobles was cracking</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">329 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander capture Bessus after crossing the Hindu Kush?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Bessus</strong> called himself Artaxerxes V in Bactria → Alexander marched through <strong>Hindu Kush</strong> frostbite to surprise him</li><li><strong>Bessus</strong> burned his boats across the Oxus → Alexander ferried troops over in five days on stuffed tent-covers</li><li><strong>Spitamenes</strong> handed <strong>Bessus</strong> over in a wooden collar → Alexander mutilated his face before Spitamenes sparked a fierce revolt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 328 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What sparked the furious banquet argument with Cleitus at Maracanda?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At <strong>Maracanda</strong>, drunken flatterers praised Alexander above Heracles and Philip → mocked Macedonian officers beaten by <strong>Spitamenes</strong></li><li>Bactria&#39;s new governor Cleitus defended Philip II → angrily rebuked flatterers for mocking Macedonians in front of Asians</li><li>Cleitus thrust out his right arm → boasted this very hand saved Alexander from Spithridates at the Granicus</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Autumn 328 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander murder Cleitus, and how did Anaxarchus end his grief?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ptolemy pushed Cleitus out, yet Cleitus walked back quoting Euripides → Alexander snatched a spear and killed him</li><li>Sobering instantly, Alexander tried to stab his own throat → lay weeping three days without food or drink</li><li>Philosopher Anaxarchus claimed a king&#39;s acts are always lawful → pulled Alexander from grief into harsher autocratic rule</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q16(a)–(c) [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the satrap who murdered Darius III in 330 BC and claimed the Persian throne. [1]<br>(b) Name the city in Central Asia where Alexander killed Cleitus in 328 BC. [1]<br>(c) Give three causes of the fatal banquet argument between Alexander and Cleitus in 328 BC. [3]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the satrap who murdered Darius III in 330 BC and claimed the Persian throne. [1]<br>(b) Name the city in Central Asia where Alexander killed Cleitus in 328 BC. [1]<br>(c) Give three causes of the fatal banquet argument between Alexander and Cleitus in 328 BC. [3]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Combine heavy drinking with ideological triggers (belittling Philip, Ammon/Persian dress, mocking defeated generals).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p><strong>(a)</strong> Bessus. [1]</p><p><strong>(b)</strong> Maracanda. [1]</p><p><strong>(c)</strong> Heavy wine-drinking after skipping Dionysus’ sacrifice [1]; court flatterers mocking Philip II and ambushed Macedonian commanders [1]; and Cleitus’ fury over Ammon’s sonship and Persian dress despite saving Alexander at Granicus [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Bessus. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Maracanda. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Heavy wine-drinking after skipping Dionysus’ sacrifice [1]; court flatterers mocking Philip II and ambushed Macedonian commanders [1]; and Cleitus’ fury over Ammon’s sonship and Persian dress despite saving Alexander at Granicus [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Explain why Alexander’s relationships with senior Macedonian companions deteriorated between 330 and 328 BC. [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Explain why Alexander’s relationships with senior Macedonian companions deteriorated between 330 and 328 BC. [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Compare BOTH Parmenio/Philotas (330 BC) AND Cleitus at Maracanda (328 BC) to show structural + personal causes. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Alexander’s transformation into Great King of Asia alienated Philip II’s older Macedonian guard. Adopting Persian white-striped tunics, belts, and Median court ushers while claiming Zeus Ammon as his father offended veterans like Cleitus, who felt Macedonian blood and battle wounds had been used to erase Philip’s memory.</p><p>Second, growing fear of treason destroyed noble trust across the upper command. When Companion commander Philotas failed twice to report Dimnus’ minor plot in Drangiana (autumn 330 BC), Alexander tortured and executed him before sending camel-riders across the desert to assassinate seventy-year-old Parmenio at Ecbatana without trial, proving past loyalty no longer guaranteed safety.</p><p>Third, exhausting guerrilla warfare against Spitamenes and sycophantic court flattery pushed friction to breaking point by 328 BC. Drinking heavily at Maracanda, flatterers mocking Philip II and ambushed Macedonian commanders provoked Cleitus’ bitter outburst and Alexander’s fatal spear-thrust, leaving Alexander even more autocratic once Anaxarchus justified every royal act.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Alexander’s transformation into Great King of Asia alienated Philip II’s older Macedonian guard. Adopting Persian white-striped tunics, belts, and Median court ushers while claiming Zeus Ammon as his father offended veterans like Cleitus, who felt Macedonian blood and battle wounds had been used to erase Philip’s memory.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, growing fear of treason destroyed noble trust across the upper command. When Companion commander Philotas failed twice to report Dimnus’ minor plot in Drangiana (autumn 330 BC), Alexander tortured and executed him before sending camel-riders across the desert to assassinate seventy-year-old Parmenio at Ecbatana without trial, proving past loyalty no longer guaranteed safety.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, exhausting guerrilla warfare against Spitamenes and sycophantic court flattery pushed friction to breaking point by 328 BC. Drinking heavily at Maracanda, flatterers mocking Philip II and ambushed Macedonian commanders provoked Cleitus’ bitter outburst and Alexander’s fatal spear-thrust, leaving Alexander even more autocratic once Anaxarchus justified every royal act.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 3.2 &bull; Textbook pp. 18–19</span>
@@ -112,37 +249,97 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Changing Aims</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander’s view of Persians shift after Darius III died?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Darius III died, Alexander dropped Aristotle&#39;s anti-barbarian view → aimed to rule Asia permanently</li><li>Forty thousand Macedonians could not hold millions alone → Alexander named Persian noble Mazaeus governor of Babylon</li><li>Training thirty thousand young Asian <strong>epigoni</strong> in Greek and sarissa pikes → deeply alarmed Macedonian veterans</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Dress &amp; Roxane</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Persian dress and marrying Roxane serve Alexander’s empire?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Skipping baggy trousers, Alexander mixed the Persian diadem and striped tunic → used Darius&#39; seal for Asian orders</li><li>After daring climbers took icy Sogdian Rock in <strong>327 BC</strong> → Alexander captured noble Oxyartes&#39; daughter <strong>Roxane</strong></li><li>Marrying <strong>Roxane</strong> by local bread custom won Oxyartes&#39; loyalty → settled Sogdiana while angering Macedonian veterans</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Proskynesis Clash</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did proskynesis mean polite respect to Persians yet hubris to Greeks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>To Persians, bowing low or blowing a kiss in <strong>proskynesis</strong> → meant polite respect to a king, never worship</li><li>To free Greeks and Macedonians, bowing flat belonged only to Olympian gods → looked like slavish hubris</li><li>Soldiers suspected Alexander wanted <strong>proskynesis</strong> → to force acceptance that Zeus Ammon was his true father</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Callisthenes’ Stand</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Callisthenes oppose Anaxarchus and the golden goblet test?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When <strong>Anaxarchus</strong> urged worshipping Alexander above Heracles → historian <strong>Callisthenes</strong> reminded him he led free Greeks</li><li>Seeing veterans back <strong>Callisthenes</strong>, Alexander tested <strong>proskynesis</strong> with a golden goblet → rewarding bowed guests with a kiss</li><li><strong>Callisthenes</strong> drank without bowing and lost his royal kiss → joked he left poorer by just a kiss</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Pages’ Plot</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Hermolaus’ boar-hunt plot bring down Callisthenes in 327 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Whipped for spearing a boar before the king → Royal Page <strong>Hermolaus</strong> plotted to murder sleeping Alexander</li><li>Alexander stayed drinking until dawn and foiled the ambush → pages condemned Persian customs before being stoned</li><li>Linked to <strong>Hermolaus</strong> despite thin proof, <strong>Callisthenes</strong> died in custody → Ptolemy says hanged, Aristobulus says illness</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q17 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q17 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage B: Arrian, Campaigns of Alexander 4.12 (Prescribed Set Source)</div>
+            <div class="stem-line">What can we learn from Passage B about opposition at court to Alexander’s attempt to introduce proskynesis? [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage B: Arrian, Campaigns of Alexander 4.12 (Prescribed Set Source)</div>
-          <div class="stem-line">What can we learn from Passage B about opposition at court to Alexander’s attempt to introduce proskynesis? [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Make 2 clear points quoting both Leonnatus’ Macedonian reaction AND Callisthenes’ refusal.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage B reveals that hostility to <em>proskynesis</em> united senior Macedonian officers and Greek intellectuals alike: when a Persian bumped his chin on the floor, bodyguard <mark class="ocr-quote-green">"Leonnatus mocked the posture as undignified"</mark>, risking royal fury to express aristocratic contempt for Eastern servility. Furthermore, Callisthenes’ public refusal to bow during the goblet ritual—loudly quipping <mark class="ocr-quote-green">"I go away poorer by a kiss!"</mark>—shows opposition was confident enough to force Alexander into backing down rather than enforcing bowing on Europeans.</p>
+            <p class="wagoll-single-p">Passage B reveals that hostility to <em>proskynesis</em> united senior Macedonian officers and Greek intellectuals alike: when a Persian bumped his chin on the floor, bodyguard <mark class="ocr-quote-green">&quot;Leonnatus mocked the posture as undignified&quot;</mark>, risking royal fury to express aristocratic contempt for Eastern servility. Furthermore, Callisthenes’ public refusal to bow during the goblet ritual—loudly quipping <mark class="ocr-quote-green">&quot;I go away poorer by a kiss!&quot;</mark>—shows opposition was confident enough to force Alexander into backing down rather than enforcing bowing on Europeans.</p>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 4.9.7 &amp; 4.11 (Prescribed Set Source)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Arrian’s presentation of the proskynesis dispute is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Arrian, Campaigns of Alexander 4.9.7 &amp; 4.11 (Prescribed Set Source)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Arrian’s presentation of the proskynesis dispute is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Balance accurate Greek religious anxiety over Ammon against 2nd-century AD Roman rhetorical speech-writing and Persian social reality! Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Passage A accurately captures genuine Greco-Macedonian outrage: linking <em>proskynesis</em> to <mark class="ocr-quote-green">"Ammon rather than Philip"</mark> genuinely offended troops who reserved prostration for <mark class="ocr-quote-green">"divine temples, altars"</mark>, corroborated by Leonnatus’ mockery in Arrian 4.12 and Cleitus’ outburst in Plutarch 50.</p><p>However, writing ~460 years later under Roman emperors—when Stoics debated emperor-worship and Rome fought Parthian kings—Arrian crafts a polished rhetorical speech for Callisthenes and misreads Persian etiquette as <mark class="ocr-quote-green">"slaves"</mark> worshipping a mortal. Overall, Passage A is accurate on Greek motives for opposition, but distorted on Persian custom and Callisthenes’ exact words.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Passage A accurately captures genuine Greco-Macedonian outrage: linking <em>proskynesis</em> to <mark class="ocr-quote-green">&quot;Ammon rather than Philip&quot;</mark> genuinely offended troops who reserved prostration for <mark class="ocr-quote-green">&quot;divine temples, altars&quot;</mark>, corroborated by Leonnatus’ mockery in Arrian 4.12 and Cleitus’ outburst in Plutarch 50.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, writing ~460 years later under Roman emperors—when Stoics debated emperor-worship and Rome fought Parthian kings—Arrian crafts a polished rhetorical speech for Callisthenes and misreads Persian etiquette as <mark class="ocr-quote-green">&quot;slaves&quot;</mark> worshipping a mortal. Overall, Passage A is accurate on Greek motives for opposition, but distorted on Persian custom and Callisthenes’ exact words.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 3 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -195,7 +392,7 @@
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 3.3 &bull; Textbook pp. 20–21</span>
@@ -205,37 +402,111 @@
         <strong>Enquiry Question:</strong> 
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 326 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Alexander eager to besiege the sheer Aornus Rock in 326 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Aornus Rock</strong> held springs, woods, and crops for a thousand defenders → seemed impossible for an army to starve</li><li>Local tales claimed even Heracles failed at Aornus → fired Alexander&#39;s pothos to beat his mythic ancestor</li><li>Paying eighty talents to local guides → Ptolemy climbed a secret path to seize an upper ridge</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 326 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander’s siege warfare capture the summit of Aornus Rock?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Each soldier cut one hundred stakes for a huge earth ramp → pushed forward two hundred yards Day 1</li><li>Firing catapults, slings, and arrows from the mound → Macedonians captured a facing ridge on Day 4</li><li>Spotting defenders&#39; fake surrender for a night escape → Alexander led seven hundred hypaspists first up the cliff</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 326 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Alexander defeat King Porus, and how did Ptolemy’s coin show it?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Leaving Craterus as a decoy, Alexander crossed the Hydaspes seventeen miles upstream → surprised Porus in a storm</li><li>Javelin-men drove wounded war elephants back into Porus&#39; ranks → forced the defeated king to surrender</li><li>Alexander restored Porus as an ally and built <strong>Bucephala</strong> → Ptolemy later struck coins with an elephant scalp</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Summer 326 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Alexander’s veterans mutiny at the River Hyphasis in 326 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Seventy days of monsoon rain rusted armour → rumours of vast Ganges armies with bigger elephants terrified troops</li><li>Weeping troops stayed silent until general <strong>Coenus</strong> begged → pleaded for scarred veterans to see Macedonia again</li><li>Three days sulking in his tent failed to move troops → Alexander blamed river omens and turned back</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Early 325 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened when Alexander leaped inside the Mallian citadel wall?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Building a thousand ships on the Hydaspes → Alexander fought south through the Malli tribe toward the ocean</li><li>When scaling ladders snapped behind him → Alexander leaped alone inside the Mallian fort and took an arrow</li><li>Peucestas shielded the collapsed king with Troy&#39;s sacred buckler → terrified troops broke in and surgeons saved him</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q18 [5 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q18 [5 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Source B: Silver Tetradrachm Minted by Ptolemy I (BM 1987,0649.508 — Prescribed Set Artefact)</div>
+            <div class="stem-line">Using details from Source B, evaluate how accurate you think this coin’s presentation of Alexander’s Indus Valley campaign is. [5 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Source B: Silver Tetradrachm Minted by Ptolemy I (BM 1987,0649.508 — Prescribed Set Artefact)</div>
-          <div class="stem-line">Using details from Source B, evaluate how accurate you think this coin’s presentation of Alexander’s Indus Valley campaign is. [5 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Discuss BOTH obverse (elephant scalp + Ammon horn) and reverse (Athena + eagle), weighing Indian triumph vs hiding the Hyphasis mutiny! Do not confuse &quot;accurate&quot; (historically true) with &quot;reliable&quot;—credit Arrian when he admits source uncertainty (&quot;I cannot say for certain&quot;).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (5 / 5 Marks):</div>
-            <p>Minted c. 319–305 BC by Indian campaign veteran Ptolemy I, Source B accurately captures the prestige of defeating Porus’ war elephants—symbolised by the <mark class="ocr-quote-green">"elephant-scalp headdress"</mark> and corroborated by Arrian 4.30’s elephant hunt—alongside Alexander’s real devotion to Zeus Ammon (<mark class="ocr-quote-green">"ram’s horn"</mark>).</p><p>However, wrapping Alexander in Zeus’ <mark class="ocr-quote-green">"scaly aegis"</mark> beside <mark class="ocr-quote-green">"Athena Alkidemos"</mark> and Ptolemy’s <mark class="ocr-quote-green">"eagle on thunderbolt"</mark> is selective Ptolemaic propaganda: it depicts an unconquered god of India while erasing the Hyphasis mutiny and Mallian wound to legitimise Ptolemy’s Egyptian throne. Overall, Source B reliably reflects Alexander’s Indian prestige, but omits military setbacks.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Minted c. 319–305 BC by Indian campaign veteran Ptolemy I, Source B accurately captures the prestige of defeating Porus’ war elephants—symbolised by the <mark class="ocr-quote-green">&quot;elephant-scalp headdress&quot;</mark> and corroborated by Arrian 4.30’s elephant hunt—alongside Alexander’s real devotion to Zeus Ammon (<mark class="ocr-quote-green">&quot;ram’s horn&quot;</mark>).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>However, wrapping Alexander in Zeus’ <mark class="ocr-quote-green">&quot;scaly aegis&quot;</mark> beside <mark class="ocr-quote-green">&quot;Athena Alkidemos&quot;</mark> and Ptolemy’s <mark class="ocr-quote-green">&quot;eagle on thunderbolt&quot;</mark> is selective Ptolemaic propaganda: it depicts an unconquered god of India while erasing the Hyphasis mutiny and Mallian wound to legitimise Ptolemy’s Egyptian throne. Overall, Source B reliably reflects Alexander’s Indian prestige, but omits military setbacks.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q19 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q19 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Compare how Alexander used siege warfare at Tyre (332 BC) and at the Aornus Rock (326 BC). How similar were his methods and actions? [10 marks]</div>
           </div>
-          
-          <div class="stem-line">Compare how Alexander used siege warfare at Tyre (332 BC) and at the Aornus Rock (326 BC). How similar were his methods and actions? [10 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Classic OCR Q19 similarity/difference question (AO1 + AO2)! Compare motives (Heracles!), engineering ramps, and post-siege violence. Pure AO1+AO2: avoid narrative retelling; keep Granicus, Issus, and Gaugamela details strictly separate and never import Cyrus/Xerxes or Athens (Pericles).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p>First, Alexander’s motives and frontline ruthlessness were strikingly similar at Tyre (332 BC) and the Aornus Rock (326 BC). Both sieges invoked his ancestor Heracles—Tyre barred him from Melqart-Heracles’ temple, while local legend boasted Heracles failed at Aornus—and in both final assaults Alexander climbed first with elite hypaspists before killing or enslaving defeated defenders.</p><p>Second, Alexander relied on identical landscape-altering engineering and artillery to overcome natural obstacles. At Tyre he drove a stone mole with fifty-metre catapult towers across the sea channel; at Aornus he ordered every soldier to cut 100 stakes to advance a timber mound two hundred yards daily under catapult and slinger cover.</p><p>Third, geography forced sharp differences in duration, naval power, and scale. Maritime Tyre demanded seven gruelling months and over 200 defecting Phoenician and Cypriot warships armed with chained battering rams, whereas inland Aornus collapsed in barely a week once Ptolemy fortified an upper ridge and defenders tried fleeing at night.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>First, Alexander’s motives and frontline ruthlessness were strikingly similar at Tyre (332 BC) and the Aornus Rock (326 BC). Both sieges invoked his ancestor Heracles—Tyre barred him from Melqart-Heracles’ temple, while local legend boasted Heracles failed at Aornus—and in both final assaults Alexander climbed first with elite hypaspists before killing or enslaving defeated defenders.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Alexander relied on identical landscape-altering engineering and artillery to overcome natural obstacles. At Tyre he drove a stone mole with fifty-metre catapult towers across the sea channel; at Aornus he ordered every soldier to cut 100 stakes to advance a timber mound two hundred yards daily under catapult and slinger cover.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Third, geography forced sharp differences in duration, naval power, and scale. Maritime Tyre demanded seven gruelling months and over 200 defecting Phoenician and Cypriot warships armed with chained battering rams, whereas inland Aornus collapsed in barely a week once Ptolemy fortified an upper ridge and defenders tried fleeing at night.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -308,7 +579,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)</span>
@@ -318,11 +589,60 @@
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Weigh Arrian 4.28–30 + Ptolemy’s Elephant Tetradrachm (brilliant siege/battle victories + Indus frontier) against the Hyphasis mutiny, Mallian lung wound, and Arrian 7.4! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks (10 AO1/AO2 + 10 AO3 Set Sources)):</div>
-        <p>Alexander’s Indian campaign achieved dazzling tactical victories at Aornus Rock and the Hydaspes that secured his Indus frontier, yet pushing beyond sensible borders degenerated into reckless <em>pothos</em> that triggered mutiny and nearly cost his life.</p><p>Early operations up to the Hydaspes clearly showed strategic skill. Because Darius I had ruled the Indus, pacifying Punjab secured Persia’s eastern border. In <mark class="ocr-quote-green">Arrian 4.28–30</mark>, Alexander storms Aornus in days by placing Ptolemy on an upper ridge and ordering troops to <mark class="ocr-quote-green">"cut 100 stakes to build a great mound"</mark>, before crossing the flooded Hydaspes to defeat King Porus’ 200 elephants and restore Porus "like a king". While <mark class="ocr-quote-green">Arrian</mark> spotlights <mark class="ocr-quote-green">Ptolemy’s</mark> own memoirs on the ridge, <mark class="ocr-quote-green">Plutarch 60</mark> and <mark class="ocr-quote-green">Ptolemy’s Elephant-Scalp Tetradrachm</mark> corroborate both the shock of defeating war elephants and smart frontier diplomacy.</p><p>Yet heroic obsession clearly drove decisions even amid success. <mark class="ocr-quote-green">Arrian 4.28</mark> admits Alexander targeted Aornus because myth claimed <mark class="ocr-quote-green">"not even Heracles son of Zeus could capture it"</mark>—a boast Arrian himself sceptically doubts as local flattery! Similarly, while <mark class="ocr-quote-green">Ptolemy’s Tetradrachm</mark> wraps Alexander in Zeus’ <mark class="ocr-quote-green">"scaly aegis"</mark> alongside <mark class="ocr-quote-green">"Athena Alkidemos"</mark> as unconquered lord of India, that posthumous coin propaganda conceals the bloody cost of facing Porus’ beasts and naming a city after dead Bucephalas.</p><p>Beyond the Hydaspes, reckless ambition broke army consent entirely. After seventy days of rotting monsoon rains and reports of huge Nanda elephant armies across the Ganges (<mark class="ocr-quote-green">Arrian 5.25–28</mark>; <mark class="ocr-quote-green">Plutarch 62</mark>), Coenus’ mutiny at the Hyphasis forced Alexander to retreat behind twelve face-saving altars. Worse still, <mark class="ocr-quote-green">Arrian 6.9–10</mark> and <mark class="ocr-quote-green">Plutarch 63</mark>—though differing slightly over who stood beside him—confirm he leaped virtually alone into the Mallian citadel, taking a lung arrow that terrified the army.</p><p>Overall, conquering Aornus and turning Porus into an Indus ally showed brilliant tactical adaptability, as Ptolemy’s coin and Arrian confirm. Yet refusing to halt until forced by the Hyphasis mutiny proves insatiable personal obsession drove the campaign’s second half.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Alexander’s Indian campaign achieved dazzling tactical victories at Aornus Rock and the Hydaspes that secured his Indus frontier, yet pushing beyond sensible borders degenerated into reckless <em>pothos</em> that triggered mutiny and nearly cost his life.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>Early operations up to the Hydaspes clearly showed strategic skill. Because Darius I had ruled the Indus, pacifying Punjab secured Persia’s eastern border. In <mark class="ocr-quote-green">Arrian 4.28–30</mark>, Alexander storms Aornus in days by placing Ptolemy on an upper ridge and ordering troops to <mark class="ocr-quote-green">&quot;cut 100 stakes to build a great mound&quot;</mark>, before crossing the flooded Hydaspes to defeat King Porus’ 200 elephants and restore Porus &quot;like a king&quot;. While <mark class="ocr-quote-green">Arrian</mark> spotlights <mark class="ocr-quote-green">Ptolemy’s</mark> own memoirs on the ridge, <mark class="ocr-quote-green">Plutarch 60</mark> and <mark class="ocr-quote-green">Ptolemy’s Elephant-Scalp Tetradrachm</mark> corroborate both the shock of defeating war elephants and smart frontier diplomacy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>Yet heroic obsession clearly drove decisions even amid success. <mark class="ocr-quote-green">Arrian 4.28</mark> admits Alexander targeted Aornus because myth claimed <mark class="ocr-quote-green">&quot;not even Heracles son of Zeus could capture it&quot;</mark>—a boast Arrian himself sceptically doubts as local flattery! Similarly, while <mark class="ocr-quote-green">Ptolemy’s Tetradrachm</mark> wraps Alexander in Zeus’ <mark class="ocr-quote-green">&quot;scaly aegis&quot;</mark> alongside <mark class="ocr-quote-green">&quot;Athena Alkidemos&quot;</mark> as unconquered lord of India, that posthumous coin propaganda conceals the bloody cost of facing Porus’ beasts and naming a city after dead Bucephalas.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Beyond the Hydaspes, reckless ambition broke army consent entirely. After seventy days of rotting monsoon rains and reports of huge Nanda elephant armies across the Ganges (<mark class="ocr-quote-green">Arrian 5.25–28</mark>; <mark class="ocr-quote-green">Plutarch 62</mark>), Coenus’ mutiny at the Hyphasis forced Alexander to retreat behind twelve face-saving altars. Worse still, <mark class="ocr-quote-green">Arrian 6.9–10</mark> and <mark class="ocr-quote-green">Plutarch 63</mark>—though differing slightly over who stood beside him—confirm he leaped virtually alone into the Mallian citadel, taking a lung arrow that terrified the army.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, conquering Aornus and turning Porus into an Indus ally showed brilliant tactical adaptability, as Ptolemy’s coin and Arrian confirm. Yet refusing to halt until forced by the Hyphasis mutiny proves insatiable personal obsession drove the campaign’s second half.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

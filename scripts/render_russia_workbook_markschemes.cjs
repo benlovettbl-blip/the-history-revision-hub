@@ -18,6 +18,13 @@ const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
 const {
+  cleanEsc,
+  cleanStrip,
+  highlightScanAnchors,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
+const {
   COVER_DETAILS,
   RUSSIA_SPINE_CANVAS,
 } = require('./render_russia_twopage_workbook.cjs');
@@ -45,30 +52,11 @@ const CAPSTONE_LESSON_BY_KT = {
   KT4: 'lesson_4_2',
 };
 
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
+const esc = cleanEsc;
+const stripTags = cleanStrip;
 
-function stripTags(s) {
-  return String(s ?? '')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function formatProseHtml(text) {
-  return String(text || '')
-    .trim()
-    .split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p style="margin: 0 0 8px 0;">${p.includes('<p') ? p : esc(stripTags(p))}</p>`)
-    .join('\n');
+function formatProseHtml(text, mode = 'short') {
+  return formatSpacedModelHtml(text, '#15803d', mode);
 }
 
 function renderStageCribTable(lessonData, startPage) {
@@ -77,7 +65,7 @@ function renderStageCribTable(lessonData, startPage) {
   const rowsHtml = (lessonData.workbook_stages || [])
     .map((st, idx) => {
       const cribObj = stageCribArr[idx] || {};
-      const bullets = (cribObj.passage || []).map((p) => `<li>${esc(p.bullet)}</li>`).join('');
+      const bullets = (cribObj.passage || []).map((p) => `<li>${highlightScanAnchors(p.bullet)}</li>`).join('');
       const badge = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
       const qText = (st.questionHeading || st.question || '').trim();
       return `
@@ -121,7 +109,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
     .trim();
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. ${p1}–${p3}</span>
         <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 3 Section A Enquiry</span>
@@ -151,7 +139,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          ${formatProseHtml(q2.model || '')}
+          ${formatProseHtml(q2.model || '', 'explain_why_12')}
         </div>
       </div>
 
@@ -195,7 +183,7 @@ function renderTimelineKeySection(ktId, ktNum, ktMeta) {
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic ${ktNum}: ${esc(ktMeta.title)} (${esc(ktMeta.dateRange)})</span>
@@ -220,7 +208,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
   const capLessonId = CAPSTONE_LESSON_BY_KT[ktId];
 
   return `
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic ${ktNum} Assessment &bull; Linked Digital Capstone: ${esc(capLessonId)}</span>
@@ -247,7 +235,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(sb.q3a.model || '')}
+          ${formatProseHtml(sb.q3a.model || '', 'utility_8m')}
         </div>
       </div>
 
@@ -300,7 +288,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          ${formatProseHtml(sb.q3d.model || '')}
+          ${formatProseHtml(sb.q3d.model || '', 'evaluative_essay_16m')}
         </div>
       </div>
     </div>`;
@@ -513,6 +501,7 @@ function buildHtmlDocument(title, bodyHtml) {
     body { margin: 0; }
     .kt-break { page-break-before: always; break-before: page; }
   }
+  ${buildGcseNqtPrintCss('#15803d')}
 </style>
 </head>
 <body>

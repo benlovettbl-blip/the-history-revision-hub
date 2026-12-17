@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,29 +70,60 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+          Notting Hill, c1948–c1970 (Historic Environment)
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 20-Page Printed Pupil Workbook Page-for-Page (Pages 1–20) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
-        Notting Hill, c1948–c1970 (Historic Environment)
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 20-Page Printed Pupil Workbook Page-for-Page (Pages 1–20) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #0f766e;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Portobello Road Market, Notting Hill W11 — Heartbeat of the Community (2008 (depicting c1950s–present corridor))</span>
+        <span class="page-pill" style="background: #0f766e;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1A • Historic Environment &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>How did W11’s Caribbean community transform overcrowded slum streets into an enduring hub of Carnival and British civil rights?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Portobello Road Market, Notting Hill W11 — Heartbeat of the Community (2008 (depicting c1950s–present corridor))) — Class Discussion:</strong> <em>How did W11’s Caribbean community transform overcrowded slum streets into an enduring hub of Carnival and British civil rights?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Pages 2–3 key the <strong>Revision Timeline Spine</strong>, followed by dedicated pages for each Historic Environment case study pairing <strong>5-Stage Verso factual cribs</strong> with full <strong>Q2(a) Utility</strong>, <strong>Q1 Feature</strong>, and <strong>Q2(b) Follow-Up</strong> keys.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–7</td>
+          <td style="width: 34%; font-weight: 700;">Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick &amp; Portobello Road</td>
+          <td>Post-war rebuilding created urgent jobs at Paddington Station, St Mary&#39;s Hospital, and London Transport → drew <strong>1948</strong> Act Caribbean citizens</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–11</td>
+          <td style="width: 34%; font-weight: 700;">Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music &amp; ‘Pardner’ Schemes</td>
+          <td>Excluded from pubs and cramped on landing gas rings → W11 grocers imported green plantain, ackee, callaloo, and pepper sauces</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–15</td>
+          <td style="width: 34%; font-weight: 700;">Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane &amp; Mosley’s 1959 Campaign</td>
+          <td>Ladbroke Road patrols used the <strong>1824</strong> sus law to arrest Black workers on suspicion → dismissed assaults as ordinary rows</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–19</td>
+          <td style="width: 34%; font-weight: 700;">Black Activism &amp; Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine &amp; Sources</td>
+          <td>Deported from McCarthy-era America to London in <strong>1955</strong> → Trinidad-born <strong>Claudia Jones</strong> became W11&#39;s tireless Black activist pioneer</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card" style="border-color: #0f766e;">
+    <div class="q-card break-page" style="border-color: #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 2–3 &bull; Revision Timeline &amp; Mind-Map Key</span>
         <span class="spec-pill">Key Topic 5 Notting Hill Milestones (1948–1970)</span>
@@ -120,53 +182,116 @@
       </tr></tbody>
       </table>
     </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 4–7</span>
           <span class="spec-pill">KT 5.1 &bull; Paper 1 Section A: Notting Hill Historic Environment &bull; Textbook pp. 4–5</span>
         </div>
-        <div class="q-title">Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick &amp; Portobello Road</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 4):</strong> Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f766e;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1958</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did post-war Caribbean migrants settle heavily in Notting Hill after 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Post-war rebuilding created urgent jobs at Paddington Station, St Mary&#39;s Hospital, and London Transport → drew <strong>1948</strong> Act Caribbean citizens</li><li>Tall 1850s terraces around Ladbroke Grove, Colville, and Golborne had decayed → stood near Irish and Gypsy neighbours</li><li>While landlords elsewhere posted No Blacks signs → W11 rooming houses near Paddington rented rooms to Caribbean rail and bus workers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950s–1960s</div></td>
+        <td style="width: 32%; font-weight: 700;">What severe problems of housing did families face inside W11’s HMOs?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kensington Council demanded five years&#39; residency and banks refused mortgages → newcomers rented single rooms inside multi-occupied HMOs</li><li>Pearl Jephcott&#39;s A Troubled Area → found 15–25 tenants sharing one cold basement tap and landing gas rings</li><li>Families cooked beside paraffin heaters and shared one broken yard toilet → infant deaths ran five times South Kensington&#39;s rate</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1954–1962</div></td>
+        <td style="width: 32%; font-weight: 700;">How did slum landlord Peter Rachman exploit the 1957 Rent Act?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1957</strong> <strong>Rent Act</strong> lifted rent caps once sitting tenants left → <strong>Peter Rachman</strong> bought eighty houses through hidden shell firms</li><li>Rachman&#39;s men used Alsatian dogs, smashed toilets, and pulled off roof tiles → forced out <strong>£1</strong>-a-week protected white tenants</li><li>Put broken furniture inside to charge Caribbean workers <strong>£4</strong>–£6 weekly → <strong>1963</strong> exposure sparked harassment bans in <strong>1964–65</strong> Rent Acts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1962–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Minister Bruce Kenrick moved to W11 in <strong>1962</strong> → borrowed <strong>£10</strong> in <strong>December 1963</strong> to launch the Notting Hill Housing Trust</li><li>Using public gifts and council loans, NHHT bought Colville and Golborne houses → rehoused nearly <strong>1,000</strong> Black, Irish, and English residents</li><li>Building on W11, Kenrick co-founded Shelter in <strong>1966</strong> → the <strong>1967</strong> Summer Project surveyed <strong>5,000</strong> homes to prove slum scale</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Caribbean migration and the 1960s transform Portobello Road market?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Portobello stalls from Chepstow Villas to Golborne Road → adapted to sell green bananas, yams, dasheen, okra, and salted cod</li><li>Southern antique arcades drew Swinging Sixties collectors, actors, and musicians → browsing military jackets and Jamaican ska records</li><li>Within half a mile, rich Saturday boutique shoppers passed families going home to damp Colville HMOs → exposed stark London inequality</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 5–6 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 5–6 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into the housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into the housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + W11 Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the specific enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is useful for showing the physical layout of the 1850s Victorian terraced houses in Notting Hill that shaped post-war overcrowding. The photograph shows four- and five-storey stucco terraces with tall upper windows and narrow basement steps originally built for single wealthy families. From contextual knowledge, once middle-class owners moved away, landlords like Peter Rachman bought over eighty houses around Colville and Powis Square and split each floor into expensive single rooms after the 1957 Rent Act lifted rent controls. However, because Source A is a modern street photograph showing neatly painted, wealthier homes, it cannot reveal the damp walls, paraffin heaters, or broken shared toilets inside 1950s HMOs.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source B</strong> is very useful because sociologist Pearl Jephcott supplies precise inside evidence that Source A misses. She records nineteen adults and eleven children packed into eleven rooms in one Colville house with no bath, one basement cold tap, and one unbolted yard lavatory, while basic furniture kept West Indian tenants paying £4 10s a week afraid of the Rent Tribunal. From my own knowledge, landlords used that “furnished” loophole because furnished rooms lacked legal protection against sudden eviction. Because Jephcott carried out systematic LSE fieldwork across Colville and Golborne in 1962–63 to document real living conditions rather than write sensational headlines, her figures are highly reliable.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is useful for showing the physical layout of the 1850s Victorian terraced houses in Notting Hill that shaped post-war overcrowding. The photograph shows four- and five-storey stucco terraces with tall upper windows and narrow basement steps originally built for single wealthy families. From contextual knowledge, once middle-class owners moved away, landlords like Peter Rachman bought over eighty houses around Colville and Powis Square and split each floor into expensive single rooms after the 1957 Rent Act lifted rent controls. However, because Source A is a modern street photograph showing neatly painted, wealthier homes, it cannot reveal the damp walls, paraffin heaters, or broken shared toilets inside 1950s HMOs.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is very useful because sociologist Pearl Jephcott supplies precise inside evidence that Source A misses. She records nineteen adults and eleven children packed into eleven rooms in one Colville house with no bath, one basement cold tap, and one unbolted yard lavatory, while basic furniture kept West Indian tenants paying £4 10s a week afraid of the Rent Tribunal. From my own knowledge, landlords used that “furnished” loophole because furnished rooms lacked legal protection against sudden eviction. Because Jephcott carried out systematic LSE fieldwork across Colville and Golborne in 1962–63 to document real living conditions rather than write sensational headlines, her figures are highly reliable.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]</div>
           <div class="model-box">
             
         <div class="wagoll-label" style="">(a) Houses in Multiple Occupation (HMOs) in Notting Hill (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p>
+        <p class="wagoll-single-p">One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(b) the Notting Hill Housing Trust (NHHT) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p>
+        <p class="wagoll-single-p">One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(c) Portobello Road Market in Notting Hill (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub.</p>
+        <p class="wagoll-single-p">One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub.</p>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 7 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 7 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -194,53 +319,116 @@
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 8–11</span>
           <span class="spec-pill">KT 5.2 &bull; Paper 1 Section A: Notting Hill Historic Environment &bull; Textbook pp. 6–7</span>
         </div>
-        <div class="q-title">Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music &amp; ‘Pardner’ Schemes</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 8):</strong> How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f766e;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950s–1960s</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Caribbean shops, grocers, and cafes flourish across W11?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Excluded from pubs and cramped on landing gas rings → W11 grocers imported green plantain, ackee, callaloo, and pepper sauces</li><li>Cafes, barbershops, and tailors acted as community living rooms → shift workers shared letters, job tips, roti, and curried goat</li><li>In <strong>1959</strong> Trinidadian veteran Frank Crichlow opened El Rio coffee bar on Westbourne Park Road → built a warm W11 hub</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1960–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did All Saints Road and the Mangrove anchor community life?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>All Saints Road</strong> turned into the Village or Frontline → lined with Black barbershops, island travel agents, tailors, and record stalls</li><li>In <strong>March 1968</strong> Frank Crichlow opened the Mangrove at 8 <strong>All Saints Road</strong> → served hot Trinidadian meals late at night</li><li>The Mangrove doubled as a welfare desk for rooms and lawyers → Nina Simone and Jimi Hendrix dined beside nurses</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950s–1960s</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did basement shebeens and clubs emerge, and why did police raid them?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>West End colour bars and 11 p.m. closing shut out shift staff → locals ran basement blues dances and <strong>shebeens</strong></li><li>Duke Vin built Britain&#39;s first sound system in <strong>1955</strong> and <strong>Count Suckle</strong> spun 45s → drew white Mods and musicians</li><li>Noise complaints and police hostility toward mixed crowds → sparked heavy W11 police raids smashing speakers and seizing records</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did calypso, steel pan, and ska music reshape Notting Hill’s soundscape?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Lord Kitchener</strong> sang London Is the Place for Me on Windrush → recorded witty calypsos about landladies and Tube trains</li><li><strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans → led <strong>1,000</strong> dancing neighbours down Portobello in <strong>September 1966</strong></li><li>Basing Street studios off Ladbroke Grove → made Island Records the home of Jamaican bluebeat, ska, and reggae</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">How did mutual ‘pardner’ schemes help Black workers buy W11 houses?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Refused bank loans, Jamaicans formed pardner pools and Trinidadians sou-sou → West African rotating savings built on personal honour</li><li>Ten to thirty earners paid <strong>£5</strong> each Friday → one member collected <strong>£100</strong>–<strong>£150</strong> interest-free each week</li><li>Disciplined pardner draws → funded deposits on W11 freehold houses, boat fares for children, and <strong>All Saints Road</strong> shops</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 9–10 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 9–10 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into the influence of Caribbean culture and self-help on life in Notting Hill, c1948–c1970? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into the influence of Caribbean culture and self-help on life in Notting Hill, c1948–c1970? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + W11 Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the specific enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is useful for showing the physical setting of Notting Hill’s Caribbean cultural quarter around Talbot Road and All Saints Road. The street photograph captures Victorian terraced ground-floor shops, basement levels, and an independent record shop standing beside All Saints Church. From contextual knowledge, All Saints Road became known as ‘the Frontline’ because Black-owned barbershops, record stalls, island travel agents, and Frank Crichlow’s Mangrove Restaurant (opened at No. 8 in March 1968) turned those streets into a proud community hub, while Island Records’ Basing Street studios sat nearby. However, as a 2010 photograph, Source A shows long-term neighbourhood continuity rather than direct 1950s–60s cafe interiors or Saturday night crowds.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source B</strong> strongly complements Source A by showing inside 1960s basement nightlife and police attitudes. This 1961 Metropolitan Police F Division report records forty to eighty West Indians and young white women packing basement rooms on Powis Terrace and Talbot Road until 4 a.m., dancing to custom-built amplified gramophones playing Jamaican records over curried goat and bottled beer. From contextual knowledge, Duke Vin and Count Suckle built these sound systems because West End dancehall colour bars and 11 p.m. pub closing shut out late-shift workers. Written internally to justify licensing patrols rather than public propaganda, Source B reliably confirms cross-cultural Swinging Sixties nightlife while exposing police suspicion toward unlicensed Black venues.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is useful for showing the physical setting of Notting Hill’s Caribbean cultural quarter around Talbot Road and All Saints Road. The street photograph captures Victorian terraced ground-floor shops, basement levels, and an independent record shop standing beside All Saints Church. From contextual knowledge, All Saints Road became known as ‘the Frontline’ because Black-owned barbershops, record stalls, island travel agents, and Frank Crichlow’s Mangrove Restaurant (opened at No. 8 in March 1968) turned those streets into a proud community hub, while Island Records’ Basing Street studios sat nearby. However, as a 2010 photograph, Source A shows long-term neighbourhood continuity rather than direct 1950s–60s cafe interiors or Saturday night crowds.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> strongly complements Source A by showing inside 1960s basement nightlife and police attitudes. This 1961 Metropolitan Police F Division report records forty to eighty West Indians and young white women packing basement rooms on Powis Terrace and Talbot Road until 4 a.m., dancing to custom-built amplified gramophones playing Jamaican records over curried goat and bottled beer. From contextual knowledge, Duke Vin and Count Suckle built these sound systems because West End dancehall colour bars and 11 p.m. pub closing shut out late-shift workers. Written internally to justify licensing patrols rather than public propaganda, Source B reliably confirms cross-cultural Swinging Sixties nightlife while exposing police suspicion toward unlicensed Black venues.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]</div>
           <div class="model-box">
             
         <div class="wagoll-label" style="">(a) All Saints Road in Notting Hill during the 1960s (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p>
+        <p class="wagoll-single-p">One feature of All Saints Road was that it grew into the commercial and cultural hub (‘the Frontline’) of Notting Hill’s Caribbean community, lined with Black-owned barbershops, ska record stalls, and domino clubs. From March 1968 it was anchored at No. 8 by Frank Crichlow’s Mangrove Restaurant, which served Trinidadian food and gave informal housing and legal advice.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(b) ‘pardner’ schemes in the Caribbean community (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p>
+        <p class="wagoll-single-p">One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">(c) Caribbean Cafes, Clubs & Barbershops (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">(c) Caribbean Cafes, Clubs &amp; Barbershops (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie.</p>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 11 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 11 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -249,7 +437,7 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“Uniform patrols pay frequent visits to break up these noisy gatherings.”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 & RBKC Archives).</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 &amp; RBKC Archives).</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately.</td></tr>
           </tbody>
         </table>
@@ -268,53 +456,116 @@
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 12–15</span>
           <span class="spec-pill">KT 5.3 &bull; Paper 1 Section A: Notting Hill Historic Environment &bull; Textbook pp. 8–9</span>
         </div>
-        <div class="q-title">Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane &amp; Mosley’s 1959 Campaign</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 12):</strong> Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f766e;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1950s</div></td>
+        <td style="width: 32%; font-weight: 700;">How did ‘sus’ policing and fascist groups raise tension in W11?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ladbroke Road patrols used the <strong>1824</strong> sus law to arrest Black workers on suspicion → dismissed assaults as ordinary rows</li><li>Oswald Mosley held Latimer Road rallies → Colin Jordan&#39;s <strong>White Defence League</strong> opened headquarters at 74 Princedale Road</li><li>Plastering Keep Britain White posters → fascists incited white <strong>Teddy Boys</strong> to hunt Black residents after pub closing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Aug – 5 Sept 1958</div></td>
+        <td style="width: 32%; font-weight: 700;">What sparked the August 1958 Notting Hill Riots, and how did events unfold?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After clashes in Nottingham → W11 riots began on <strong>29 August 1958</strong> when white youths abused Majbritt and Raymond Morrison</li><li>Next evening gangs returned with iron bars → mobs of <strong>300–400</strong> white men smashed windows and threw petrol bombs</li><li>Police arrested defenders too → Black residents rallied in Blenheim Crescent cafés to push mobs back before 140 arrests</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1958</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the courts and politicians react to the 1958 Notting Hill Riots?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Norman Manley flew to W11 → on 15 September Judge Cyril Salmon jailed nine white attackers for four years each</li><li>Police reports dismissed riots as hooliganism by ruffians of both colours → arrested forty Black men carrying defensive items</li><li>Tabloid papers and MPs blamed Black migration numbers rather than racism → built pressure for the <strong>1962</strong> Commonwealth Immigrants Act</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">17 May – 6 June 1959</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the local community react to the murder of Kelso Cochrane in May 1959?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>17 May 1959</strong> → six white youths fatally stabbed Antiguan carpenter <strong>Kelso Cochrane</strong> at Southam Street and Golborne Road</li><li>Though Cochrane still had his cash and fascist slogans lined nearby walls → detectives called it attempted robbery and convicted nobody</li><li>Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee → <strong>1,200</strong> Black and white mourners marched silently</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">October 1959</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did North Kensington voters reject Oswald Mosley in October 1959?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>October 1959</strong> former fascist Sir Oswald Mosley fought North Kensington → demanded an end to Black migration</li><li>Activists registered Black voters with <strong>1948</strong> citizenship rights → anti-fascist Irish and English neighbours who remembered the Blitz backed Labour</li><li>On <strong>8 October 1959</strong> Labour&#39;s George Rogers won easily → Mosley finished last with 8.1 per cent and lost his deposit</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 13–14 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 13–14 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into racism, policing, and community responses in Notting Hill in 1958–59? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into racism, policing, and community responses in Notting Hill in 1958–59? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + W11 Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the specific enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is useful for showing the exact location and long-term community impact of Kelso Cochrane’s killing in North Kensington. The Nubian Jak Community Trust blue plaque at 59 Golborne Road records that the Antiguan carpenter was fatally wounded on that site in 1959 and explains that his death “outraged and unified the community”. From contextual knowledge, that unity took practical form when Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee, over 1,200 Black and white mourners marched silently to Kensal Green Cemetery on 6 June 1959, and local voters humiliated fascist Oswald Mosley with just 8.1 per cent of the vote in October. Created decades later as a public memorial with Kensington Housing Trust, Source A reliably shows lasting civic pride, though its commemorative purpose leaves out the intense fear and policing disputes of May 1959.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source B</strong> supplies that missing contemporary perspective on racism and policing in May–June 1959. Claudia Jones’s editorial contrasts Cochrane’s untouched wallet and clothes on Southam Street and nearby “Keep Britain White” slogans from Colin Jordan’s White Defence League against senior detectives’ swift claim of “attempted robbery”. From contextual knowledge, police had already downplayed the August 1958 riots as mere “hooliganism” and nobody was ever convicted of Cochrane’s murder. Although written in Britain’s leading Black newspaper with a campaigning purpose to challenge police denial, Source B is invaluable contemporary evidence of Caribbean distrust toward Notting Hill Police Station.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is useful for showing the exact location and long-term community impact of Kelso Cochrane’s killing in North Kensington. The Nubian Jak Community Trust blue plaque at 59 Golborne Road records that the Antiguan carpenter was fatally wounded on that site in 1959 and explains that his death “outraged and unified the community”. From contextual knowledge, that unity took practical form when Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee, over 1,200 Black and white mourners marched silently to Kensal Green Cemetery on 6 June 1959, and local voters humiliated fascist Oswald Mosley with just 8.1 per cent of the vote in October. Created decades later as a public memorial with Kensington Housing Trust, Source A reliably shows lasting civic pride, though its commemorative purpose leaves out the intense fear and policing disputes of May 1959.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> supplies that missing contemporary perspective on racism and policing in May–June 1959. Claudia Jones’s editorial contrasts Cochrane’s untouched wallet and clothes on Southam Street and nearby “Keep Britain White” slogans from Colin Jordan’s White Defence League against senior detectives’ swift claim of “attempted robbery”. From contextual knowledge, police had already downplayed the August 1958 riots as mere “hooliganism” and nobody was ever convicted of Cochrane’s murder. Although written in Britain’s leading Black newspaper with a campaigning purpose to challenge police denial, Source B is invaluable contemporary evidence of Caribbean distrust toward Notting Hill Police Station.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]</div>
           <div class="model-box">
             
         <div class="wagoll-label" style="">(a) the Notting Hill Riots (August–September 1958) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p>
+        <p class="wagoll-single-p">One feature of the 1958 Notting Hill Riots was seven nights of racist mob violence (29 August–5 September) sparked after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison at Latimer Road. Crowds of 300–400 Teddy Boys armed with iron bars and milk-bottle petrol bombs attacked Black homes on Bramley Road until Caribbean residents defended Blenheim Crescent and Justice Salmon jailed nine white attackers for four years.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(b) the community reaction to the murder of Kelso Cochrane (May–June 1959) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p>
+        <p class="wagoll-single-p">One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(c) Oswald Mosley’s 1959 Election Defeat (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).</p>
+        <p class="wagoll-single-p">One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).</p>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 15 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 15 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -323,7 +574,7 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“within hours senior police officers assured reporters the killing was merely an attempted robbery”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–Dec 1959).</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 &amp; HO 325, May–Dec 1959).</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in press briefings.</td></tr>
           </tbody>
         </table>
@@ -342,53 +593,116 @@
       </div>
         </div>
       </div>
-      <div class="q-card">
+      <div class="q-card lesson-card">
         <div class="page-pill-row">
           <span class="page-pill">Printed Workbook pp. 16–19</span>
           <span class="spec-pill">KT 5.4 &bull; Paper 1 Section A: Notting Hill Historic Environment &bull; Textbook pp. 10–11</span>
         </div>
-        <div class="q-title">Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources</div>
-        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+        <div class="q-title">Black Activism &amp; Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine &amp; Sources</div>
+        <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
           <strong>Enquiry Question (Page 16):</strong> How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?
         </div>
 
+        
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #0f766e;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1958–1964</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Deported from McCarthy-era America to London in <strong>1955</strong> → Trinidad-born <strong>Claudia Jones</strong> became W11&#39;s tireless Black activist pioneer</li><li><strong>Claudia Jones</strong> and Amy Ashwood Garvey → launched Britain&#39;s first major monthly Black newspaper, the <strong>West Indian Gazette</strong>, in <strong>1958</strong></li><li>Reaching <strong>15,000</strong> readers, the Gazette united different islanders → led defence after Cochrane&#39;s murder and opposed the <strong>1962</strong> Bill</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1959–1970+</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>30 January 1959</strong> <strong>Claudia Jones</strong> staged the indoor Caribbean Carnival at St Pancras Town Hall → paid arrested youths&#39; fines</li><li>In <strong>September 1966</strong> Rhaune Laslett invited Russ Henderson&#39;s steelband to her Notting Hill Fayre → led <strong>1,000</strong> dancers down Portobello Road</li><li>Expanded in the 1970s by Leslie Palmer with Jamaican sound systems → grew into Europe&#39;s iconic outdoor <strong>Notting Hill Carnival</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1970</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Frank Crichlow and the British Black Panthers march on 9 August 1970?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Led from <strong>1969</strong> by Altheia Jones-LeCointe, Darcus Howe, and Barbara Beese → <strong>British Black Panthers</strong> ran youth schools, bookshops, and patrols</li><li>PC Pulley raided the Mangrove Restaurant twelve times in eighteen months → found zero drugs yet stripped its night licence</li><li>On <strong>9 August 1970</strong>, 150 Mangrove marchers met 500 police → clashes led to riot charges against nine organisers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct–Dec 1971</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the 1971 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Prosecutors revived riot charges at the Old Bailey → in <strong>October 1971</strong> defendants challenged 63 jurors to seat two Black Londoners</li><li>Darcus Howe and Altheia Jones-LeCointe acted as their own lawyers → across <strong>55 days</strong> exposed PC Pulley&#39;s witness collusion</li><li>On <strong>16 December 1971</strong> the jury cleared all nine of incitement → Judge Clarke made Britain&#39;s first admission of police racism</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">KT 5.2 Method</div></td>
+        <td style="width: 32%; font-weight: 700;">How do historians combine local and national sources to investigate Notting Hill?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Historians check local Kensington News → beside the <strong>West Indian Gazette</strong>, Housing Trust files, memoirs, and street photos</li><li>National newspapers, Home Office files, <strong>1951–71</strong> census tables, Gallup polls, and BBC or ITN film → show wider British views</li><li>Weighing police defensive bias or census undercounting → helps historians form targeted follow-up questions and choose better archives</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Pages 17–18 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
-            <span class="tariff-chip">8 Marks (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Pages 17–18 &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+              <span class="tariff-chip">8 Marks (AO3)</span>
+            </div>
+            <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notting Hill, 1959–70? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           </div>
-          <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notting Hill, 1959–70? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + W11 Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the specific enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            <p style="margin: 0 0 8px 0;"><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p>
-<p style="margin: 0 0 8px 0;"><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1971. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1971. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
-            <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+              <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
+            </div>
+            <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]</div>
           </div>
-          <div class="stem-line">Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]</div>
           <div class="model-box">
             
         <div class="wagoll-label" style="">(a) Claudia Jones and the 1959 Caribbean Carnival (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p>
+        <p class="wagoll-single-p">One feature of Claudia Jones’s 1959 Caribbean Carnival was that it was staged indoors at St Pancras Town Hall on 30 January 1959 (and broadcast on BBC TV) to rebuild community morale after the August 1958 Notting Hill Riots. Featuring calypso, steelbands, and a Carnival Queen contest, it raised money for fined Black youths’ legal defence and laid cultural roots for the outdoor Notting Hill Carnival.</p>
 
         <div class="wagoll-label" style="margin-top: 8px;">(b) the trial of the ‘Mangrove Nine’ (1971) (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p>
+        <p class="wagoll-single-p">One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing.</p>
 
-        <div class="wagoll-label" style="margin-top: 8px;">(c) 1966 Outdoor Fayre & Steelband Parade (2 / 2 Marks):</div>
-        <p style="margin: 0 0 8px 0;">One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s September 1966 street festival (the Notting Hill Fayre), bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.</p>
+        <div class="wagoll-label" style="margin-top: 8px;">(c) 1966 Outdoor Fayre &amp; Steelband Parade (2 / 2 Marks):</div>
+        <p class="wagoll-single-p">One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s September 1966 street festival (the Notting Hill Fayre), bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.</p>
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page 19 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
-            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 19 &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
+              <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+            </div>
           </div>
           
       <div style="margin-top: 8px;">
@@ -397,7 +711,7 @@
           <tbody>
             <tr><th style="width: 32%;">1. Detail in Source C [1m]</th><td>“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</td></tr>
             <tr><th>2. Question I would ask [1m]</th><td>On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 &amp; RBKC Archives).</td></tr>
             <tr><th>4. How this helps answer [1m]</th><td>Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Howe and Jones-LeCointe.</td></tr>
           </tbody>
         </table>
@@ -417,7 +731,31 @@
         </div>
       </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Foundations of Rome, 753–440 BC — Key Topic 1: The Legendary Kings and Origins of Rome
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Foundations of Rome, 753–440 BC — Key Topic 1: The Legendary Kings and Origins of Rome
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Aeneas Carrying Anchises from Troy (Attic Black-Figure Amphora) (c. 520–510 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>Why did Roman historians combine the noble Trojan refugee Aeneas with the fierce wolf-raised twins Romulus and Remus?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Aeneas Carrying Anchises from Troy (Attic Black-Figure Amphora) (c. 520–510 BC)) — Class Discussion:</strong> <em>Why did Roman historians combine the noble Trojan refugee Aeneas with the fierce wolf-raised twins Romulus and Remus?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Aeneas, Romulus and Archaeological Origins, c. 1000–753 BC</td>
+          <td>Trojan prince <strong>Aeneas</strong> fled burning Troy around <strong>1184 BC</strong> → sailed to Latium with his elderly father Anchises</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Romulus&#39; Institutions, Sabines, Senate and Army, 753–716 BC</td>
+          <td>Needing citizens, Romulus opened a Capitoline <strong>Asylum</strong> → welcomed landless men, debtors, and runaways as free Romans</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Numa Pompilius, Tullus Hostilius and Ancus Marcius, 715–616 BC</td>
+          <td>Senators chose Sabine <strong>Numa Pompilius</strong> to end the interregnum → he insisted on bird augury before taking the crown</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
@@ -72,63 +130,191 @@
         <strong>Enquiry Question:</strong> How do Aeneas and Romulus myths compare with Palatine archaeology and geography?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Mythic c. 1184–800 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Aeneas myth link fallen Troy to Rome&#39;s Latin ancestors?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Trojan prince <strong>Aeneas</strong> fled burning Troy around <strong>1184 BC</strong> → sailed to Latium with his elderly father Anchises</li><li>King Latinus married his daughter Lavinia to <strong>Aeneas</strong> → united Trojans and locals into one Latin people at Lavinium</li><li><strong>Aeneas</strong>&#39; son Ascanius founded <strong>Alba Longa</strong> → its long list of kings bridged the 400-year gap to <strong>753 BC</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 21 April 753 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Romulus and Remus clash fatally over the Palatine walls?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Cruel Amulius ordered Rhea Silvia&#39;s twins drowned in the Tiber → a she-wolf fed them until Faustulus raised them</li><li>Remus spotted six vultures on the Aventine Hill → Romulus claimed twelve on the Palatine Hill during <strong>augury</strong></li><li>Remus mockingly leaped over Romulus&#39; low wall → furious Romulus struck his twin brother dead on the spot</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 200–25 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why are Livy and Dionysius problematic witnesses for 753 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Livy and Dionysius wrote under Augustus after <strong>30 BC</strong> → stood seven hundred years after Rome&#39;s traditional birth</li><li>Both historians relied on oral songs, priestly lists, and <strong>Fabius Pictor</strong> → earliest written history began around <strong>200 BC</strong></li><li>Livy admitted early myths were poetic moral tales → Dionysius reshaped stories to prove Romans had noble Greek roots</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 1000–700 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How does Iron Age archaeology contradict a single founding day in 753 BC?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Pottery shards in the Forum valley date to <strong>1200–1000</strong> BC → prove early farmers lived there long before <strong>753 BC</strong></li><li>Eighth-century post-holes on the Palatine Hill and Villanovan hut urns → reveal simple thatched huts, not marble palaces</li><li>Around <strong>800–700</strong> BC villages stopped burying dead in the Forum → turned it into a shared marketplace through synoecism</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">8th Century BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Which geographical features helped early Rome grow into a trading hub?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Steep Palatine and Capitoline tufa bluffs rose above marshes → gave settlers fresh springs and easily defended high ground</li><li><strong>Tiber Island</strong> formed the lowest shallow river ford → forced Etruscan and Latin traders to cross right beneath Rome</li><li>The <strong>Via Salaria</strong> carried coastal salt inland through Rome → fifteen miles upriver kept townsfolk safe from sea pirates</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) Name the hero in the first of Rome&#39;s two foundation myths, before Romulus, whose family founded Alba Longa. [1]<br>(b) On which hill did Romulus claim to see twelve vultures during his augury contest in the foundation myth? [1]<br>(c) State two geographical advantages of Rome&#39;s location. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) Name the hero in the first of Rome's two foundation myths, before Romulus, whose family founded Alba Longa. [1]<br>(b) On which hill did Romulus claim to see twelve vultures during his augury contest in the foundation myth? [1]<br>(c) State two geographical advantages of Rome's location. [2]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Keep Q1 answers crisp and exact—single classical names score full marks on 1-mark items.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Aeneas. [1]</p><p><strong>(b)</strong> The Palatine Hill. [1]</p><p><strong>(c)</strong> Tiber Island created the lowest natural river ford linking Etruria and Latium [1], while lying fifteen miles inland protected Rome from sea pirates alongside the Via Salaria salt road [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Aeneas. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> The Palatine Hill. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Tiber Island created the lowest natural river ford linking Etruria and Latium [1], while lying fifteen miles inland protected Rome from sea pirates alongside the Via Salaria salt road [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline the main events of the Romulus foundation myth up to the founding of Rome. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline the main events of the Romulus foundation myth up to the founding of Rome. [6 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Write Q2 in continuous prose (never bullet points), sequencing Alba Longa, the she-wolf rescue, and the Palatine augury clash.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>At Alba Longa, ruthless Amulius deposed King Numitor and forced Rhea Silvia to become a celibate Vestal priestess, yet she bore twins Romulus and Remus, naming war-god Mars as father. Amulius ordered the infants drowned in the flooded Tiber, but a she-wolf nursed them ashore until shepherd Faustulus raised them. Once grown, the twins killed Amulius, restored Numitor, and returned to build a city where they had landed. To choose its ruler by augury, Remus saw six vultures first from the Aventine Hill while Romulus claimed twelve on the Palatine; when Remus mocked his brother by leaping the low wall, Romulus struck him dead.</p>
+            <p class="wagoll-single-p">At Alba Longa, ruthless Amulius deposed King Numitor and forced Rhea Silvia to become a celibate Vestal priestess, yet she bore twins Romulus and Remus, naming war-god Mars as father. Amulius ordered the infants drowned in the flooded Tiber, but a she-wolf nursed them ashore until shepherd Faustulus raised them. Once grown, the twins killed Amulius, restored Numitor, and returned to build a city where they had landed. To choose its ruler by augury, Remus saw six vultures first from the Aventine Hill while Romulus claimed twelve on the Palatine; when Remus mocked his brother by leaping the low wall, Romulus struck him dead.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Romulus' Institutions, Sabines, Senate and Army, 753–716 BC</div>
+      <div class="q-title">Romulus&#39; Institutions, Sabines, Senate and Army, 753–716 BC</div>
       <div style="font-size: 0.86rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question:</strong> How did Romulus shape Rome’s Senate, Sabine union, religion, and citizen army?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 753 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Romulus grow Rome&#39;s population and organise its first government?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Needing citizens, Romulus opened a Capitoline <strong>Asylum</strong> → welcomed landless men, debtors, and runaways as free Romans</li><li>To look royal and awe crowds → Romulus walked with twelve Etruscan <strong>lictors</strong> carrying bundles of rods called fasces</li><li>Romulus chose one hundred <strong>patres</strong> as a lifelong Senate → their descendants formed Rome&#39;s noble patrician class</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 750 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Rome&#39;s conflict with the Sabines end in shared citizenship?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Neighbours refused marriage ties → Romans seized unmarried Sabine women during the Consualia harvest games</li><li>Sabine king Titus Tatius took the Capitoline citadel → Tarpeia opened the gate for gold rings and died under shields</li><li>Hersilia and Sabine mothers stepped between armies with their babies → Romulus and Tatius shared kingship and united both peoples</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 750–720 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Roman tradition describe Romulus&#39; organisation of the army?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Romulus grouped citizens into Ramnes, Tities, and Luceres tribes → split them into thirty voting wards called <strong>curiae</strong></li><li>Each tribe supplied a thousand foot soldiers and hundred riders → built an early legion of <strong>3,300</strong> men</li><li>Three hundred mounted <strong>Celeres</strong> guarded Romulus constantly → archaeologists say real eighth-century warbands were much smaller</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 740–720 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Romulus combine religious vows with victories over neighbours?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Romulus killed King Acron in single combat → carried his armour to Jupiter Feretrius as Rome&#39;s first <strong>spolia opima</strong></li><li>Romulus vowed temples like Jupiter Stator during battle → tied military survival tightly to Roman religion</li><li>Romulus beat Etruscan Fidenae and Veii → won Tiber farmland, salt-works, and a hundred-year peace truce</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 716–715 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What two rival explanations did Livy record for Romulus&#39; disappearance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>During a sudden thunderstorm at the Goat&#39;s Marsh → Romulus vanished while reviewing his troops around <strong>716 BC</strong></li><li>Proculus Julius claimed Romulus rose as god <strong>Quirinus</strong> → dark rumours said angry senators tore him limb from limb</li><li>The hundred <strong>patres</strong> ruled a year in five-day turns → plebeians grumbled that one king became a hundred masters</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.13 &amp; 1.16 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Romulus’ relationship with the Sabines and his death is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.13 &amp; 1.16 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how accurate you think Passage A’s account of Romulus’ relationship with the Sabines and his death is. [10 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Test Passage A's dramatic Forum peacemaking and Goat's Marsh disappearance against Iron Age archaeology and late Republican political retrojection. Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Test Passage A&#39;s dramatic Forum peacemaking and Goat&#39;s Marsh disappearance against Iron Age archaeology and late Republican political retrojection. Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">At the start of Passage A, the dramatic rescue by the Sabine women reveals how Romans remembered absorbing neighbours after bitter fighting.</span> Mothers rushed <mark class="ocr-quote-green">"between the battle lines with hair unbound"</mark>, begging <mark class="ocr-quote-green">"fathers on one side and husbands on the other"</mark> to spare both families. <span class="ocr-ao1-span">While Hersilia's speech is legendary folklore—later stamped on Titurius Sabinus' 89 BC denarius—Sabine hills, cults, and the Tities tribe confirm real Latin-Sabine mixing.</span></p><p><span class="ocr-ao2-span">In the middle, turning war into</span> <mark class="ocr-quote-green">"a single state"</mark> <span class="ocr-ao2-span">shows Rome's habit of granting citizenship to former enemies rather than destroying them.</span> <span class="ocr-ao1-span">Romulus shared kingship with Titus Tatius and enrolled Sabines as Quirites, laying a pattern of inclusive expansion across Latium.</span></p><p><span class="ocr-ao2-span">Finally, the Goat's Marsh storm—vanishing inside</span> <mark class="ocr-quote-green">"so dense a cloud"</mark> <span class="ocr-ao2-span">versus whispers he was</span> <mark class="ocr-quote-green">"torn to pieces by the hands of the senators themselves"</mark>—<span class="ocr-ao2-span">exposes early tension between king and nobles.</span> <span class="ocr-ao1-span">Deification explained the Sabine-Roman god Quirinus, whereas the murder rumour echoed resentment over Romulus favouring his 300 Celeres and later Caesar's 44 BC murder.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>At the start of Passage A, the dramatic rescue by the Sabine women reveals how Romans remembered absorbing neighbours after bitter fighting.</span> Mothers rushed <mark class="ocr-quote-green">&quot;between the battle lines with hair unbound&quot;</mark>, begging <mark class="ocr-quote-green">&quot;fathers on one side and husbands on the other&quot;</mark> to spare both families. While Hersilia&#39;s speech is legendary folklore—later stamped on Titurius Sabinus&#39; 89 BC denarius—Sabine hills, cults, and the Tities tribe confirm real Latin-Sabine mixing.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>In the middle, turning war into</span> <mark class="ocr-quote-green">&quot;a single state&quot;</mark> shows Rome&#39;s habit of granting citizenship to former enemies rather than destroying them.</span> Romulus shared kingship with Titus Tatius and enrolled Sabines as Quirites, laying a pattern of inclusive expansion across Latium.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, the Goat&#39;s Marsh storm—vanishing inside</span> <mark class="ocr-quote-green">&quot;so dense a cloud&quot;</mark> versus whispers he was</span> <mark class="ocr-quote-green">&quot;torn to pieces by the hands of the senators themselves&quot;</mark>— exposes early tension between king and nobles.</span> Deification explained the Sabine-Roman god Quirinus, whereas the murder rumour echoed resentment over Romulus favouring his 300 Celeres and later Caesar&#39;s 44 BC murder.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 1 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -154,8 +340,8 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">c. 750 BC<br><span style="color:#0369a1;">Asylum, Sabines &amp; 100 Patres</span> (KT 1.2)</td>
-        <td>Opening a Capitoline asylum swelled male numbers, yet neighbours spurned intermarriage until Romulus seized Sabine maidens at the Consualia festival.</td>
-        <td>Shared citizenship established Rome’s enduring habit of absorbing former enemies to multiply military manpower.</td>
+        <td>Opening a Capitoline asylum drew landless men, yet neighbours refused intermarriage until Romulus seized Sabine maidens at the Consualia.</td>
+        <td>Shared citizenship established Rome’s enduring habit of absorbing enemies to multiply manpower.</td>
       </tr>
 
       <tr>
@@ -175,13 +361,13 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">672–616 BC<br><span style="color:#0369a1;">Horatii, Alba Longa &amp; Ostia Port</span> (KT 1.3)</td>
-        <td>After Rome’s Horatii triplets defeated Alba’s Curiatii (and surviving Horatius won Rome’s first provocatio treason appeal after slaying his sister), Mettius Fufetius’ treachery doomed Alba Longa.</td>
-        <td>Stretching from the Alban Hills down to coastal salt pans, growing Rome attracted wealthy Etruscan migrants from Tarquinii.</td>
+        <td>After Rome’s Horatii beat Alba’s Curiatii (and Horatius won Rome’s first provocatio treason appeal), Mettius Fufetius’ treachery doomed Alba Longa.</td>
+        <td>Stretching from the Alban Hills to coastal salt pans drew wealthy Etruscan migrants from Tarquinii.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> How did Numa, Tullus Hostilius, and Ancus Marcius expand royal Rome?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 715–673 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Numa Pompilius use religious reforms and diplomacy to keep peace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Senators chose Sabine <strong>Numa Pompilius</strong> to end the interregnum → he insisted on bird augury before taking the crown</li><li>Guided by goddess Egeria, Numa created the <strong>Pontifex Maximus</strong> → also set up Vestal Virgins, Salii, and a lunar calendar</li><li>Numa shared spare farmland with poor citizens → shut the <strong>Temple of Janus</strong> doors across forty-three years of peace</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 673–642 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tullus Hostilius defeat and absorb Rome&#39;s mother-city Alba Longa?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rome&#39;s Horatii triplets fought Alba Longa&#39;s Curiatii → surviving Publius Horatius ran to split and kill three wounded foes</li><li>Alban leader Mettius Fufetius tricked Rome against Fidenae and Veii → Tullus had him torn apart between four chariots</li><li>Tullus flattened Alba Longa except its temples → moved its people to the Caelian Hill and built Curia Hostilia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 670 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What legal precedent emerged from Publius Horatius&#39; murder trial?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Publius Horatius saw sister Horatia weeping for her dead Alban fiancé → stabbed her dead at the Capena Gate</li><li>Tullus appointed two duumviri judges for treason → they condemned Horatius to death for murdering his own sister</li><li>Tullus allowed <strong>provocatio</strong> appeal to the people → the citizen assembly freed Horatius after his father begged for mercy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 642–616 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Ancus Marcius combine sacred law with Latin conquest?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fourth king Ancus Marcius posted Numa&#39;s sacred rituals on whitewashed oak boards → made religious rules public in the Forum</li><li>Adopting fetial rites, envoys demanded stolen goods within thirty-three days → threw a bloody spear before starting war</li><li>Ancus captured Politorium and three Latin towns → settled thousands of conquered Latins on Rome&#39;s Aventine Hill</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 642–616 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Ancus Marcius secure Rome&#39;s western bank and river mouth?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Ancus fortified the Janiculum Hill across the Tiber → stopped northern Etruscans seizing high ground overlooking Rome</li><li>He built the <strong>Pons Sublicius</strong> without iron nails → defenders could pull up planks swiftly during an attack</li><li>Taking the Maesian Forest from Veii → Ancus reached the Tiber mouth, founded Ostia, and laid out salt pans</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.26 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, how different were the reigns and priorities of Numa Pompilius, Tullus Hostilius, and Ancus Marcius? [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.26 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, how different were the reigns and priorities of Numa Pompilius, Tullus Hostilius, and Ancus Marcius? [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Use the second-order concept of SIMILARITY &amp; DIFFERENCE: contrast Numa (pure peace/religion) vs Tullus (fierce war/legal shift in Passage A) vs Ancus (deliberate synthesis of both!). Section A Q4 (15m): Integrate Passage A quotes directly with own knowledge—do NOT waste time evaluating Livy’s or Dionysius’s bias.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p>Between 715 and 616 BC, Roman tradition frames a sharp contrast between peaceful Numa and warlike Tullus before Ancus Marcius deliberately combined both approaches—yet beneath different priorities, all three shared the goal of building Roman civic institutions.</p><p>Numa and Tullus differed starkly in foreign and religious priorities. Elected from Sabine Cures, Numa ended conflict for forty-three years behind the shut doors of Janus, instituting the Pontifex Maximus, Vestals, <em>flamines</em>, Salii, and lunar calendar to foster peace. Conversely, Tullus courted war with Alba Longa—settled by Horatius in Passage A's opening (<mark class="ocr-quote-green">"bearing his triple spoils"</mark>)—then executed traitor Mettius Fufetius and razed Alba while neglecting religion until plague and lightning killed him. Clearly, Numa prioritised sacred peace where Tullus prioritised military supremacy.</p><p>Yet Passage A's middle and end prove Tullus shared Numa's concern for lawful order rather than mere brutality. Shrewdly <mark class="ocr-quote-green">"unwilling to act himself as author of so grim a sentence"</mark> when Horatius slew his sister, Tullus created <mark class="ocr-quote-green">"two judges (duumviri)"</mark> for <mark class="ocr-quote-green">"treason (perduellio)"</mark> and permitted <mark class="ocr-quote-green">"appeal (provocatio) ... before the people"</mark>—which acquitted Horatius <mark class="ocr-quote-green">"more from admiration of his valour than the justice of his cause"</mark>. Like Numa's laws and Tullus' own Caelian resettlement and Curia Hostilia, this anchored royal rule in public assent.</p><p>Ancus Marcius explicitly bridged both poles: posting Numa's rituals on oak boards and creating thirty-three-day fetial 'just war' spears while storming Politorium for the Aventine, bridging the Tiber via the Pons Sublicius to the Janiculum, and founding Ostia. Overall, their methods swung from pure peace to aggressive war before Ancus fused sacred law and conquest into one durable model.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Between 715 and 616 BC, Roman tradition frames a sharp contrast between peaceful Numa and warlike Tullus before Ancus Marcius deliberately combined both approaches—yet beneath different priorities, all three shared the goal of building Roman civic institutions.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Numa and Tullus differed starkly in foreign and religious priorities. Elected from Sabine Cures, Numa ended conflict for forty-three years behind the shut doors of Janus, instituting the Pontifex Maximus, Vestals, <em>flamines</em>, Salii, and lunar calendar to foster peace. Conversely, Tullus courted war with Alba Longa—settled by Horatius in Passage A&#39;s opening (<mark class="ocr-quote-green">&quot;bearing his triple spoils&quot;</mark>)—then executed traitor Mettius Fufetius and razed Alba while neglecting religion until plague and lightning killed him. Clearly, Numa prioritised sacred peace where Tullus prioritised military supremacy.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Yet Passage A&#39;s middle and end prove Tullus shared Numa&#39;s concern for lawful order rather than mere brutality. Shrewdly <mark class="ocr-quote-green">&quot;unwilling to act himself as author of so grim a sentence&quot;</mark> when Horatius slew his sister, Tullus created <mark class="ocr-quote-green">&quot;two judges (duumviri)&quot;</mark> for <mark class="ocr-quote-green">&quot;treason (perduellio)&quot;</mark> and permitted <mark class="ocr-quote-green">&quot;appeal (provocatio)... before the people&quot;</mark>—which acquitted Horatius <mark class="ocr-quote-green">&quot;more from admiration of his valour than the justice of his cause&quot;</mark>. Like Numa&#39;s laws and Tullus&#39; own Caelian resettlement and Curia Hostilia, this anchored royal rule in public assent.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Ancus Marcius explicitly bridged both poles: posting Numa&#39;s rituals on oak boards and creating thirty-three-day fetial &#39;just war&#39; spears while storming Politorium for the Aventine, bridging the Tiber via the Pons Sublicius to the Janiculum, and founding Ostia. Overall, their methods swung from pure peace to aggressive war before Ancus fused sacred law and conquest into one durable model.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -270,7 +524,7 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">c. 750 BC: Capitoline Asylum, Sabine Women’s Peace &amp; Romulus’ 100 Senators</td>
-        <td>After Tarpeia’s betrayal opened the Capitol to King Titus Tatius, Hersilia and the Sabine women stepped bravely between spears to forge a dual kingdom alongside 3 tribes, 30 curiae, and 100 patres in the Senate. → Shared citizenship established Rome’s enduring habit of absorbing former enemies to multiply military manpower.</td>
+        <td>After Tarpeia betrayed the Capitol to Titus Tatius, Hersilia and the Sabine women halted fighting—forging dual kingship, 3 tribes, 30 curiae, and 100 patres in the Senate. → Shared citizenship established Rome’s enduring habit of absorbing enemies to multiply manpower.</td>
       </tr>
 
       <tr>
@@ -280,21 +534,70 @@
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
       </div>
       <div class="q-title">End-of-Topic Evaluative Essay Mark Scheme &amp; Level-5 WAGOLL</div>
-      <div class="stem-line">Q5* &nbsp;'Religious and legal changes mattered more than warfare in shaping Rome across both the legendary kings and the Etruscan kings (753–509 BC).' How far do you agree? You must refer to at least two eras. [20 marks + 5 SPaG]</div>
+      <div class="stem-line">Q5* &nbsp;&#39;Religious and legal changes mattered more than warfare in shaping Rome across both the legendary kings and the Etruscan kings (753–509 BC).&#39; How far do you agree? You must refer to at least two eras. [20 marks + 5 SPaG]</div>
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> Synthesise ALL FOUR legendary kings across KT1 (Romulus, Numa, Tullus, Ancus), showing how warfare and inclusive conquest expanded Rome physically while religion legitimised kingship, law, and diplomacy. Q5* (20m + 5 SPaG): Avoid narrative storytelling—argue analytically across AT LEAST TWO ERAS between 753 and 440 BC.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>Comparing religion and law against warfare from 753 to 509 BC shows neither force eclipsed the other: if we measure physical territory and manpower, warfare mattered more, whereas if we measure internal unity and political legitimacy across both eras, religion and law were decisive.</p><p>In the legendary era (753–616 BC), religion and law turned fragile hill settlements into a cohesive community. Romulus anchored rule in Palatine bird augury, Jupiter Feretrius, and the 100-member Senate, while Numa Pompilius spent forty-three peaceful years founding the Pontifex Maximus, Vestal Virgins, <em>flamines</em>, Salii, and twelve-month calendar behind Janus' shut doors. Tullus Hostilius created <em>duumviri</em> courts and citizen <em>provocatio</em> appeal during Horatius' trial, and Ancus Marcius posted rituals on oak boards alongside thirty-three-day fetial spears so wars became lawful 'just wars'. Even so, without Romulus defeating Caenina and Veii, Tullus razing Alba Longa to populate the Caelian Hill, and Ancus storming Politorium to bridge the Janiculum and found Ostia, Rome would have stayed a minor village.</p><p>A similar balance persisted under the Etruscan monarchy (616–509 BC), though war wealth and hoplite warfare drove Rome's urban leap. Tarquinius Priscus used Apiolae and Sabine spoils to drain the Forum via the Cloaca Maxima and lay out the Circus Maximus; Servius Tullius' victories over Veii secured his unvoted crown while he reorganised soldiers into a bronze hoplite phalanx; and Tarquinius Superbus financed the Capitoline Temple of Jupiter Optimus Maximus with Volscian plunder from Suessa Pometia, Gabii, and colonies at Signia and Circeii.</p><p>Yet religion and law still dictated whether Etruscan kings endured. Augur Attus Navius' whetstone miracle forced Priscus to expand existing cavalry centuries to 1,800 rather than alter sacred tribes; Servius Tullius' Census and federal Aventine Temple of Diana permanently tied legal wealth classes and Latin worship to Rome; and when Superbus trampled legal <em>provocatio</em>, forced free citizens into sewer labour, and ignored senatorial consent, even brilliant military triumphs and acquiring the Sibylline Books could not prevent revolution in 509 BC.</p><p>Overall, therefore, warfare generated the land, wealth, and population that made Rome Latium's dominant power across both eras, yet state religion and legal legitimacy proved equally vital—giving kings sacred authority when respected, and dooming Superbus when violated.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Comparing religion and law against warfare from 753 to 509 BC shows neither force eclipsed the other: if we measure physical territory and manpower, warfare mattered more, whereas if we measure internal unity and political legitimacy across both eras, religion and law were decisive.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>In the legendary era (753–616 BC), religion and law turned fragile hill settlements into a cohesive community. Romulus anchored rule in Palatine bird augury, Jupiter Feretrius, and the 100-member Senate, while Numa Pompilius spent forty-three peaceful years founding the Pontifex Maximus, Vestal Virgins, <em>flamines</em>, Salii, and twelve-month calendar behind Janus&#39; shut doors. Tullus Hostilius created <em>duumviri</em> courts and citizen <em>provocatio</em> appeal during Horatius&#39; trial, and Ancus Marcius posted rituals on oak boards alongside thirty-three-day fetial spears so wars became lawful &#39;just wars&#39;. Even so, without Romulus defeating Caenina and Veii, Tullus razing Alba Longa to populate the Caelian Hill, and Ancus storming Politorium to bridge the Janiculum and found Ostia, Rome would have stayed a minor village.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>A similar balance persisted under the Etruscan monarchy (616–509 BC), though war wealth and hoplite warfare drove Rome&#39;s urban leap. Tarquinius Priscus used Apiolae and Sabine spoils to drain the Forum via the Cloaca Maxima and lay out the Circus Maximus; Servius Tullius&#39; victories over Veii secured his unvoted crown while he reorganised soldiers into a bronze hoplite phalanx; and Tarquinius Superbus financed the Capitoline Temple of Jupiter Optimus Maximus with Volscian plunder from Suessa Pometia, Gabii, and colonies at Signia and Circeii.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Yet religion and law still dictated whether Etruscan kings endured. Augur Attus Navius&#39; whetstone miracle forced Priscus to expand existing cavalry centuries to 1,800 rather than alter sacred tribes; Servius Tullius&#39; Census and federal Aventine Temple of Diana permanently tied legal wealth classes and Latin worship to Rome; and when Superbus trampled legal <em>provocatio</em>, forced free citizens into sewer labour, and ignored senatorial consent, even brilliant military triumphs and acquiring the Sibylline Books could not prevent revolution in 509 BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, warfare generated the land, wealth, and population that made Rome Latium&#39;s dominant power across both eras, yet state religion and legal legitimacy proved equally vital—giving kings sacred authority when respected, and dooming Superbus when violated.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

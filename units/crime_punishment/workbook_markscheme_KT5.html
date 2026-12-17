@@ -29,13 +29,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -46,7 +69,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 5: Whitechapel, c1870–c1900: Crime, Policing &amp; the Inner City
@@ -66,7 +89,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–7</span>
         <span class="spec-pill">KT 5.1 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -100,25 +123,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1875–1881</div></td>
           <td style="width: 34%; font-weight: 700;">How far did the 1881 Peabody Estate solve Whitechapel’s slum crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the 1875 Artisans’ Dwellings Act → George Peabody built 286 clean flats off Royal Mint Street in 1881</li><li>Weekly rents of three to six shillings in advance with strict rules → shut out penniless dockers and matchbox makers</li><li>Demolishing old rookeries pushed evicted poor families into neighbouring lodging houses → worsened nearby crowding</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the <strong>1875</strong> Artisans’ Dwellings Act → George Peabody built 286 clean flats off Royal Mint Street in <strong>1881</strong></li><li>Weekly rents of three to six shillings in advance with strict rules → shut out penniless dockers and matchbox makers</li><li>Demolishing old rookeries pushed evicted poor families into neighbouring lodging houses → worsened nearby crowding</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did Whitechapel workhouses deter destitute families?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel workhouses at South Grove and Baker’s Row split husbands, wives, and children → forced inmates into rough uniforms</li><li>Vagrants picked tarred oakum rope or broke stones for watery gruel → locals feared the workhouse like a prison</li><li>Doctor Thomas Barnardo opened a ragged school and home in 1870 → fed, clothed, and trained homeless street children</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel workhouses at South Grove and Baker’s Row split husbands, wives, and children → forced inmates into rough uniforms</li><li>Vagrants picked tarred oakum rope or broke stones for watery gruel → locals feared the workhouse like a prison</li><li>Doctor Thomas Barnardo opened a ragged school and home in <strong>1870</strong> → fed, clothed, and trained homeless street children</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1886–1889</div></td>
           <td style="width: 34%; font-weight: 700;">What did Charles Booth’s 1889 survey reveal about East End poverty?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Families stitched coats and glued matchboxes fourteen hours daily in airless rooms → earned twopence per gross during 1880s slumps</li><li>Charles Booth’s 1886–89 survey checked every East End home → shocked Britain by proving 35.7% lived in poverty</li><li>Booth’s 1889 map shaded Flower and Dean Street and Dorset Street black → marked the lowest semi-criminal class</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Families stitched coats and glued matchboxes fourteen hours daily in airless rooms → earned twopence per gross during 1880s slumps</li><li>Charles Booth’s <strong>1886–89</strong> survey checked every East End home → shocked Britain by proving <strong>35.7%</strong> lived in poverty</li><li>Booth’s <strong>1889</strong> map shaded Flower and Dean Street and Dorset Street black → marked the lowest semi-criminal class</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">Which environmental pressures drove Whitechapel residents into crime?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Jobless locals stole food or pawned coats for a fourpence bed → 1,200 poor women turned to street prostitution</li><li>Freezing dark rooms drove workers into bright pubs and gin palaces → cheap strong spirits sparked drunken brawls</li><li>Unlit alleys and maze-like rookery passages → gave muggers easy escape routes away from lone beat constables</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Jobless locals stole food or pawned coats for a fourpence bed → <strong>1,200</strong> poor women turned to street prostitution</li><li>Freezing dark rooms drove workers into bright pubs and gin palaces → cheap strong spirits sparked drunken brawls</li><li>Unlit alleys and maze-like rookery passages → gave muggers easy escape routes away from lone beat constables</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -138,13 +161,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.</p>
       </div>
         </div>
@@ -203,7 +226,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–11</span>
         <span class="spec-pill">KT 5.2 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -237,25 +260,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">How did lodging houses and pubs create a fluctuating population?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 common lodging houses rented 8,500 beds nightly → housed nearly one in four Whitechapel residents</li><li>Single beds cost fourpence while poorest sleepers paid twopence → leaned across a two-penny hangover rope until dawn</li><li>Three shifts of strangers shared warm beds under false names → fluctuating residents felt zero loyalty and avoided police</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 common lodging houses rented <strong>8,500</strong> beds nightly → housed nearly one in four Whitechapel residents</li><li>Single beds cost fourpence while poorest sleepers paid twopence → leaned across a two-penny hangover rope until dawn</li><li>Three shifts of strangers shared warm beds under false names → fluctuating residents felt zero loyalty and avoided police</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1840s–1880s</div></td>
           <td style="width: 34%; font-weight: 700;">What prejudices faced Irish migrants settling in Whitechapel?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Irish families fleeing the 1840s Famine ran out of ship fare in London → crowded into cheap Whitechapel rookeries</li><li>Irish men dug canals, railways, and sewers as navvies → hostile papers painted them as rough, heavy-drinking fighters</li><li>Irish Fenian nationalists bombed London in 1881–85 → led Scotland Yard to form Special Branch in 1883</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Irish families fleeing the 1840s Famine ran out of ship fare in London → crowded into cheap Whitechapel rookeries</li><li>Irish men dug canals, railways, and sewers as navvies → hostile papers painted them as rough, heavy-drinking fighters</li><li>Irish Fenian nationalists bombed London in <strong>1881–85</strong> → led Scotland Yard to form Special Branch in <strong>1883</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1881–1890</div></td>
           <td style="width: 34%; font-weight: 700;">Which crisis drove 1880s Jewish migration from Eastern Europe?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Tsar Alexander II’s 1881 murder, bloody pogroms swept Eastern Europe → 30,000 Jewish refugees fled to London Docks</li><li>Yiddish-speaking families settled tightly around Brick Lane and Petticoat Lane → some streets reached 95% Jewish by 1888</li><li>Jewish charities and the Soup Kitchen gave kosher food and sewing loans → kept crime inside Jewish streets low</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After Tsar Alexander II’s <strong>1881</strong> murder, bloody pogroms swept Eastern Europe → <strong>30,000</strong> Jewish refugees fled to London Docks</li><li>Yiddish-speaking families settled tightly around Brick Lane and Petticoat Lane → some streets reached <strong>95%</strong> Jewish by <strong>1888</strong></li><li>Jewish charities and the Soup Kitchen gave kosher food and sewing loans → kept crime inside Jewish streets low</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1880s–1890s</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did migration and sweatshops spark street tensions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Desperate refugees took tiny sweatshop wages → local workers blamed newcomers for falling pay and rising East End rents</li><li>Saturday Sabbath rest and Sunday trading clashed with Christian rules → Berner Street socialist clubs alarmed police chiefs</li><li>Anti-foreigner hostility boiled into attacks on Jewish people → worsened in 1888 when papers blamed foreigners for Ripper murders</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Desperate refugees took tiny sweatshop wages → local workers blamed newcomers for falling pay and rising East End rents</li><li>Saturday Sabbath rest and Sunday trading clashed with Christian rules → Berner Street socialist clubs alarmed police chiefs</li><li>Anti-foreigner hostility boiled into attacks on Jewish people → worsened in <strong>1888</strong> when papers blamed foreigners for Ripper murders</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -275,13 +298,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.</p>
       </div>
         </div>
@@ -340,7 +363,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–15</span>
         <span class="spec-pill">KT 5.3 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -368,19 +391,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1877–1888</div></td>
           <td style="width: 34%; font-weight: 700;">What weaknesses affected Metropolitan Police recruits and the early CID?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By 1885 only 13,319 Met officers guarded five million Londoners → barely 1,383 walked streets on each shift</li><li>Twenty-four shillings weekly drew rural farmhands and ex-soldiers → hard shifts caused high turnover and drinking on duty</li><li>After three senior detectives took bribes in 1877 → Howard Vincent launched the 250-strong CID in 1878</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>By <strong>1885</strong> only <strong>13,319</strong> Met officers guarded five million Londoners → barely <strong>1,383</strong> walked streets on each shift</li><li>Twenty-four shillings weekly drew rural farmhands and ex-soldiers → hard shifts caused high turnover and drinking on duty</li><li>After three senior detectives took bribes in <strong>1877</strong> → Howard Vincent launched the 250-strong CID in <strong>1878</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1886–1888</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Sir Charles Warren’s military style alienate East End workers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Unlike town council forces, the Met answered to Home Secretary Henry Matthews → let ministers crush London unrest</li><li>Ex-general Sir Charles Warren became Commissioner in 1886 → forced strict army drill and heavy boots on constables</li><li>On 13 November 1887 Warren sent 4,000 police and soldiers into Trafalgar Square → injured hundreds of protesters</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Unlike town council forces, the Met answered to Home Secretary Henry Matthews → let ministers crush London unrest</li><li>Ex-general Sir Charles Warren became Commissioner in <strong>1886</strong> → forced strict army drill and heavy boots on constables</li><li>On <strong>13 November 1887</strong> Warren sent <strong>4,000</strong> police and soldiers into Trafalgar Square → injured hundreds of protesters</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">How was everyday beat policing organised inside Whitechapel’s H Division?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>H Division at Leman Street station had 575 officers for 176,000 East Enders → barely one officer per 300 residents</li><li>Each beat constable marched a fixed route at two-and-a-half miles an hour → watched shops during eight-hour shifts</li><li>Constables carried a wooden truncheon, an 1884 brass whistle, and a bullseye lantern → logged incidents in Occurrence Books</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>H Division at Leman Street station had 575 officers for <strong>176,000</strong> East Enders → barely one officer per 300 residents</li><li>Each beat constable marched a fixed route at two-and-a-half miles an hour → watched shops during eight-hour shifts</li><li>Constables carried a wooden truncheon, an <strong>1884</strong> brass whistle, and a bullseye lantern → logged incidents in Occurrence Books</li></ul></td>
         </tr>
 
         <tr>
@@ -392,7 +415,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did gangs, alcohol, and rackets overwhelm H Division?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Cheap pub alcohol sparked stabbings while 1,200 women in prostitution faced violence → drained H Division’s night shifts</li><li>Pickpocket chains and protection gangs like the Bessarabian Tigers → smashed shops so scared owners never testified</li><li>Police struggled to contain violent demonstrations and anti-Jewish attacks → few English constables could speak Yiddish</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Cheap pub alcohol sparked stabbings while <strong>1,200</strong> women in prostitution faced violence → drained H Division’s night shifts</li><li>Pickpocket chains and protection gangs like the Bessarabian Tigers → smashed shops so scared owners never testified</li><li>Police struggled to contain violent demonstrations and anti-Jewish attacks → few English constables could speak Yiddish</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -412,13 +435,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.</p>
       </div>
         </div>
@@ -477,7 +500,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–19</span>
         <span class="spec-pill">KT 5.4 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -505,13 +528,13 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Aug–Nov 1888</div></td>
           <td style="width: 34%; font-weight: 700;">How did Inspector Abberline’s detectives investigate the 1888 murders?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Inspector Abberline used sketches and Miller’s Court photos → checked over 2,000 lodging-house interviews</li><li>Coroner Wynne Baxter’s inquests checked hospitals and slaughterhouses → police handed out 80,000 handbills door-to-door</li><li>Detectives had no fingerprinting or blood-typing in 1888 → measurement cards and station phones arrived only later</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Inspector Abberline used sketches and Miller’s Court photos → checked over <strong>2,000</strong> lodging-house interviews</li><li>Coroner Wynne Baxter’s inquests checked hospitals and slaughterhouses → police handed out <strong>80,000</strong> handbills door-to-door</li><li>Detectives had no fingerprinting or blood-typing in <strong>1888</strong> → measurement cards and station phones arrived only later</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">30 Sept 1888</div></td>
           <td style="width: 34%; font-weight: 700;">Why did rivalry between the Met and City Police hinder 1888 enquiries?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel’s border split Met Police from City of London Police → H Division also resented central Scotland Yard CID</li><li>On 30 September 1888 Elizabeth Stride died in Met streets → Catherine Eddowes died inside City of London Police territory</li><li>Sir Charles Warren wiped away the Goulston Street chalk clue → feared dawn anti-Jewish riots before City detectives arrived</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel’s border split Met Police from City of London Police → H Division also resented central Scotland Yard CID</li><li>On <strong>30 September 1888</strong> Elizabeth Stride died in Met streets → Catherine Eddowes died inside City of London Police territory</li><li>Sir Charles Warren wiped away the Goulston Street chalk clue → feared dawn anti-Jewish riots before City detectives arrived</li></ul></td>
         </tr>
 
         <tr>
@@ -549,13 +572,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.</p>
       </div>
         </div>
@@ -614,7 +637,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 5 Specification Turning Points (c1870–c1900)</span>
@@ -674,7 +697,7 @@
       </table>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

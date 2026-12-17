@@ -29,13 +29,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -46,7 +69,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 1: Crime and Punishment in Medieval England, c1000–c1500
@@ -66,7 +89,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–4</span>
         <span class="spec-pill">KT 1.1 &bull; Paper 1 Section B Thematic</span>
@@ -112,7 +135,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1000–1066</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Saxon kings replace blood feuds with Wergild fines?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Early blood feuds caused endless revenge killings → Christian kings introduced the Saxon Wergild to keep peace</li><li>Killers paid fixed silver fines straight to the victim’s family → ended violence without prison</li><li>A noble thane cost 1,200 shillings while a peasant ceorl cost 200 → law valued rank unequally</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Early blood feuds caused endless revenge killings → Christian kings introduced the Saxon Wergild to keep peace</li><li>Killers paid fixed silver fines straight to the victim’s family → ended violence without prison</li><li>A noble thane cost <strong>1,200</strong> shillings while a peasant ceorl cost 200 → law valued rank unequally</li></ul></td>
         </tr>
 
         <tr>
@@ -138,18 +161,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, local communities carried the main burden of Anglo-Saxon law enforcement because eleventh-century monarchs lacked the tax revenue or administrative bureaucracy to fund a professional police force. Apart from a single royal shire reeve in each county, kings depended entirely on unpaid collective self-policing. Requiring every free male aged twelve and over to join a ten-man tithing—backed by collective fines if a member fled—and obliging entire villages to drop their farm tools whenever the hue and cry horn sounded ensured thieves were pursued immediately without costing the royal treasury.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, England’s overwhelmingly rural settlement pattern made neighbourly character testimony and compensation practical inside local hundred courts. Because roughly ninety percent of Anglo-Saxons lived in small farming villages of fifty to a hundred inhabitants where everyone knew each other’s reputation, courts could use compurgation, allowing respected oath-helpers to swear to an honest villager’s innocence. Likewise, enforcing the Saxon Wergild—paying 200 shillings for a ceorl or 1,200 shillings for a thane directly to bereaved families—mobilised kinship pressure to end destructive blood feuds peacefully. Thus, tight-knit rural villages made community character testimony and kinship compensation central to keeping order.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, universal Christian belief in an all-seeing God made the Church indispensable whenever human witnesses or oath-helpers could not prove guilt. Anglo-Saxons genuinely believed Almighty God intervened on earth to protect the innocent and expose liars. Consequently, passing repeat offenders or disputed cases to parish priests for trial by hot iron, boiling water, or cold water—unwrapping bandaged burns after three days—gave verdicts supernatural authority that whole villages accepted without further violence.</p>
       </div>
         </div>
@@ -170,7 +193,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 5–7</span>
         <span class="spec-pill">KT 1.2 &bull; Paper 1 Section B Thematic</span>
@@ -216,13 +239,13 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1070–1100</div></td>
           <td style="width: 34%; font-weight: 700;">Why did ending the Saxon Wergild strengthen royal power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>William I ended the Saxon Wergild completely → ruled every serious crime insulted the king’s own authority</li><li>Courts paid Murdrum, forest, and felon fines straight into the royal treasury → left widows with nothing</li><li>The 1086 Domesday Book recorded crown justice profits → turned crime into a direct offence against the state</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>William I ended the Saxon Wergild completely → ruled every serious crime insulted the king’s own authority</li><li>Courts paid Murdrum, forest, and felon fines straight into the royal treasury → left widows with nothing</li><li>The <strong>1086</strong> Domesday Book recorded crown justice profits → turned crime into a direct offence against the state</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1069–1100</div></td>
           <td style="width: 34%; font-weight: 700;">How did Norman punishments reinforce royal deterrence?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1069–70 Norman troops burned Yorkshire crops and villages → caused deadly famine to crush northern rebels</li><li>William first used blinding and castration, then expanded capital punishment → hanging punished poaching, theft, and revolt</li><li>Fugitives over fourteen who fled court became outlaws → could be killed on sight, inspiring Robin Hood tales</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1069–70</strong> Norman troops burned Yorkshire crops and villages → caused deadly famine to crush northern rebels</li><li>William first used blinding and castration, then expanded capital punishment → hanging punished poaching, theft, and revolt</li><li>Fugitives over fourteen who fled court became outlaws → could be killed on sight, inspiring Robin Hood tales</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -243,28 +266,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>The Norman Conquest sharply changed how the monarch controlled justice—redefining crime around royal power, imposing hated Forest Laws, and ending the Saxon Wergild. Nevertheless, claiming it brought &quot;almost total change&quot; goes too far: when judging by everyday village thefts and local policing, Anglo-Saxon customs continued with remarkable stability.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, William I introduced major changes to laws and royal punishments to help roughly ten thousand Normans control two million resentful English subjects. Most famously, William I’s Forest Laws turned nearly thirty percent of England—including the New Forest—into royal hunting reserves, turning traditional peasant hunting and wood-gathering into the ‘social’ crime of poaching, punished by foresters with blinding, castration, or hanging. Simultaneously, Normans widened crimes against authority through the collective Murdrum fine if a slain Norman’s killer escaped within five days, used the 1069–70 Harrying of the North to crush rebellion, introduced noble trial by combat, and ended the Saxon Wergild so all fines went to the royal treasury instead of victims’ kin. Therefore, at the level of royal authority and new laws, the Conquest brought sweeping change.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, everyday local law enforcement showed overwhelming continuity because Anglo-Saxon community policing worked cheaply and effectively. Having no desire to fund a paid police force, Norman rulers kept ten-man tithings—simply renaming them frankpledge—and kept the compulsory hue and cry whenever village goods were stolen. Although Norman sheriffs replaced Saxon shire reeves and manor courts disciplined unfree villeins, ordinary villagers policed their neighbours just as before 1066.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, courtroom trials for ordinary people and everyday punishments stayed rooted in Anglo-Saxon religious and deterrent traditions. Norman priests continued running trials by hot iron, boiling water, and cold water for another 150 years until 1215, while petty theft remained the most common crime and still brought wooden stocks, whipping, mutilation for repeat offenders, and crossroads hanging. Consequently, everyday trials and punishments show strong continuity rather than total change.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I only partially agree with the statement. Judging by royal control and new laws, the Normans brought major change by ending Wergild and punishing rural poaching harshly; yet for ordinary villagers, daily policing through tithings, the hue and cry, and trial by ordeal remained overwhelmingly Anglo-Saxon.</p>
       </div>
         </div>
@@ -285,7 +308,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–10</span>
         <span class="spec-pill">KT 1.3 &bull; Paper 1 Section B Thematic</span>
@@ -313,31 +336,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1166</div></td>
           <td style="width: 34%; font-weight: 700;">How did Henry II’s 1166 Assize unify royal justice?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry II’s 1166 Assize of Clarendon unified royal courts → serious felonies followed one shared Common Law</li><li>Royal justices in eyre rode regular circuits across England → brought crown justice straight to every county</li><li>Twelve local men reported suspects before trial while sheriffs built gaols → written rolls standardised court verdicts</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry II’s <strong>1166</strong> Assize of Clarendon unified royal courts → serious felonies followed one shared Common Law</li><li>Royal justices in eyre rode regular circuits across England → brought crown justice straight to every county</li><li>Twelve local men reported suspects before trial while sheriffs built gaols → written rolls standardised court verdicts</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1194–1285</div></td>
           <td style="width: 34%; font-weight: 700;">What duties did coroners and the parish constable perform?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Richard I created county coroners in 1194 → investigated suspicious deaths and checked sheriffs handed fines to Westminster</li><li>Edward I’s 1285 Statute of Winchester set up parish constables → unpaid farmers served one year leading chases</li><li>Parish constables supervised unpaid night watchmen → guarded town gates from sunset until sunrise</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Richard I created county coroners in <strong>1194</strong> → investigated suspicious deaths and checked sheriffs handed fines to Westminster</li><li>Edward I’s <strong>1285</strong> Statute of Winchester set up parish constables → unpaid farmers served one year leading chases</li><li>Parish constables supervised unpaid night watchmen → guarded town gates from sunset until sunrise</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1327–1361</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the 1361 Justices of the Peace Act weaken manor courts?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1361 Justices of the Peace Act appointed wealthy gentry JPs → gave the king direct reach in shires</li><li>Unpaid JPs met four times yearly at Quarter Sessions → tried thefts, assaults, wages, and price disputes</li><li>Because JPs served the Crown instead of local lords → feudal manor courts lost power across villages</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1361</strong> Justices of the Peace Act appointed wealthy gentry JPs → gave the king direct reach in shires</li><li>Unpaid JPs met four times yearly at Quarter Sessions → tried thefts, assaults, wages, and price disputes</li><li>Because JPs served the Crown instead of local lords → feudal manor courts lost power across villages</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1349–1414</div></td>
           <td style="width: 34%; font-weight: 700;">How did post-1348 laws create new crimes against authority?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After the 1348–49 Black Death killed one-third → the 1351 Statute of Labourers banned demanding higher wages</li><li>Anger at wage caps and poll taxes sparked the 1381 Peasants’ Revolt → frightened kings and lords</li><li>Lollards questioned Church wealth and translated the Bible → the 1401 Heresy Act brought burning at the stake</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After the <strong>1348–49</strong> Black Death killed one-third → the <strong>1351</strong> Statute of Labourers banned demanding higher wages</li><li>Anger at wage caps and poll taxes sparked the <strong>1381</strong> Peasants’ Revolt → frightened kings and lords</li><li>Lollards questioned Church wealth and translated the Bible → the <strong>1401</strong> Heresy Act brought burning at the stake</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1351–1500</div></td>
           <td style="width: 34%; font-weight: 700;">Why was being hanged, drawn, and quartered introduced for treason?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Edward III’s 1351 Treason Act defined high treason → plotting royal death, waging war, or faking coins</li><li>Petty treason covered a wife killing her husband or servant killing a master → guarded household order</li><li>Male traitors were hanged, drawn, and quartered → heads spiked on city gates warned crowds against rebellion</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Edward III’s <strong>1351</strong> Treason Act defined high treason → plotting royal death, waging war, or faking coins</li><li>Petty treason covered a wife killing her husband or servant killing a master → guarded household order</li><li>Male traitors were hanged, drawn, and quartered → heads spiked on city gates warned crowds against rebellion</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -357,18 +380,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, royal authority over law enforcement and courts increased from 1166 because King Henry II unified serious felony trials under one national Common Law. Determined to curb baronial disorder after civil war, Henry’s Assize of Clarendon divided England into circuits visited by travelling royal judges called justices in eyre, while county sheriffs built secure royal gaols. Requiring twelve-man juries of presentment to report suspected felons directly to royal judges ensured murder and robbery answered to the Crown rather than private manor courts. Therefore, Henry II’s reforms directly increased royal authority over courts nationwide.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, thirteenth-century monarchs passed national statutes that brought local community policing under royal supervision as towns grew. In 1194, King Richard I created county coroners to investigate unnatural deaths and check that sheriffs handed royal fines to Westminster. Later, Edward I’s 1285 Statute of Winchester required every parish to appoint an unpaid parish constable for one year to lead the hue and cry and oversee night watchmen at walled town gates. Consequently, although unpaid villagers still made arrests, their duties were strictly directed by royal statute, increasing royal authority over law enforcement.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, fourteenth-century social and religious crises led monarchs to place permanent royal magistrates inside every county through the 1361 Justices of the Peace Act. After the 1348–49 Black Death, gentry JPs met four times a year at Quarter Sessions to enforce national laws such as the 1351 Statute of Labourers, the 1351 Treason Act, and later the 1401 Heresy Act against Lollards. As a result, permanent royal JPs replaced feudal manor courts and increased royal authority over law enforcement and courts across England by 1500.</p>
       </div>
         </div>
@@ -389,7 +412,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 11–13</span>
         <span class="spec-pill">KT 1.4 &bull; Paper 1 Section B Thematic</span>
@@ -417,7 +440,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1070–1215</div></td>
           <td style="width: 34%; font-weight: 700;">Why did King Henry II clash with Becket over Church courts?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The Church owned one-fifth of England’s wealth → ran separate courts for moral sins and accused clergy</li><li>Church courts banned capital punishment → used penance, fines, and pilgrimages to reform a sinner’s soul</li><li>Becket resisted royal trials for priests and was murdered in 1170 → Henry had to let Church courts stay</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The Church owned one-fifth of England’s wealth → ran separate courts for moral sins and accused clergy</li><li>Church courts banned capital punishment → used penance, fines, and pilgrimages to reform a sinner’s soul</li><li>Becket resisted royal trials for priests and was murdered in <strong>1170</strong> → Henry had to let Church courts stay</li></ul></td>
         </tr>
 
         <tr>
@@ -435,13 +458,13 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1215</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Pope Innocent III end trial by ordeal in 1215?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Church scholars warned suspects bribed priests to cool irons → argued demanding miracles tempted God</li><li>In November 1215 Pope Innocent III banned priests from blessing ordeals → Fourth Lateran Council changed courts</li><li>Without priestly prayers to call on God’s judgement → trial by ordeal ended almost overnight across England</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Church scholars warned suspects bribed priests to cool irons → argued demanding miracles tempted God</li><li>In <strong>November 1215</strong> Pope Innocent III banned priests from blessing ordeals → Fourth Lateran Council changed courts</li><li>Without priestly prayers to call on God’s judgement → trial by ordeal ended almost overnight across England</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1219–1500</div></td>
           <td style="width: 34%; font-weight: 700;">How did ending trial by ordeal transform English court trials?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1219 King Henry III’s council replaced ordeals with trial by jury → twelve locals gave verdicts</li><li>Medieval petty jurors already knew the accused’s character → blended neighbourhood gossip with witness facts</li><li>Trial by combat faded while verdicts grew less religious → yet Sanctuary and Benefit of Clergy lasted to 1500</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1219</strong> King Henry III’s council replaced ordeals with trial by jury → twelve locals gave verdicts</li><li>Medieval petty jurors already knew the accused’s character → blended neighbourhood gossip with witness facts</li><li>Trial by combat faded while verdicts grew less religious → yet Sanctuary and Benefit of Clergy lasted to <strong>1500</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -461,18 +484,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, the Catholic Church had a major influence on crime and punishment in the early thirteenth century because it owned one-fifth of England’s wealth and ran separate Church courts outside royal control. Church courts judged parish moral sins like adultery and drunkenness alongside all felonies committed by clerics, favouring soul-saving penances and pilgrimages over hanging. After knights murdered Archbishop Thomas Becket in 1170, Henry II had to let clerical courts survive intact. Consequently, the Church’s independent court system directly limited royal authority over crime and punishment.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, sacred customs of Sanctuary and Benefit of Clergy allowed the Church to shield thousands of suspects from the king’s gallows. Any non-treasonous fugitive who struck a consecrated sanctuary knocker gained forty days’ immunity from the hue and cry before swearing before the coroner to abjure the realm barefoot with a wooden cross. Meanwhile, accused men in royal courts recited the Latin Psalm 51 &quot;neck verse&quot; to claim Benefit of Clergy and transfer to merciful Church courts—a loophole literate laymen exploited while women remained excluded. Therefore, Sanctuary and Benefit of Clergy gave the Church huge practical influence over who was punished.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, papal authority over religious belief enabled Rome to transform English royal trial methods overnight in 1215. Because Church scholars warned that ordeals tempted God and risked bribery, Pope Innocent III banned priests from blessing hot iron, boiling water, cold water, or consecrated bread at the Fourth Lateran Council in November 1215. As a result, trial by ordeal collapsed immediately across England, forcing Henry III’s judges in 1219 to adopt twelve-man petty juries and proving the Church’s decisive influence on punishment and justice.</p>
       </div>
         </div>
@@ -493,7 +516,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic 1 Specification Turning Points (c1000–c1500)</span>
@@ -553,7 +576,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -632,7 +655,7 @@
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 2: Crime and Punishment in Early Modern England, c1500–c1700
@@ -652,7 +675,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–4</span>
         <span class="spec-pill">KT 2.1 &bull; Paper 1 Section B Thematic</span>
@@ -680,31 +703,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1534</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Henry VIII’s Break with Rome fuse heresy and treason?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1534 King Henry VIII declared himself head of the Church of England → expanded crimes against authority</li><li>Leading both state and Church fused heresy with treason → rejecting royal faith became attacking the king</li><li>Catholic Thomas More was beheaded for treason in 1535 → Protestant Anne Askew was burned for heresy in 1546</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1534</strong> King Henry VIII declared himself head of the Church of England → expanded crimes against authority</li><li>Leading both state and Church fused heresy with treason → rejecting royal faith became attacking the king</li><li>Catholic Thomas More was beheaded for treason in <strong>1535</strong> → Protestant Anne Askew was burned for heresy in <strong>1546</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1547–1558</div></td>
           <td style="width: 34%; font-weight: 700;">How did Edward VI and Mary I reverse heresy laws?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Edward VI ended Latin Mass and smashed stone altars → made the English prayer book compulsory in parishes</li><li>Queen Mary I restored the Pope in 1553 → revived heresy laws and burned 283 Protestants at the stake</li><li>John Foxe’s 1563 Book of Martyrs printed vivid woodcuts → turned Mary’s burnings into lasting Protestant anger</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Edward VI ended Latin Mass and smashed stone altars → made the English prayer book compulsory in parishes</li><li>Queen Mary I restored the Pope in <strong>1553</strong> → revived heresy laws and burned 283 Protestants at the stake</li><li>John Foxe’s <strong>1563</strong> Book of Martyrs printed vivid woodcuts → turned Mary’s burnings into lasting Protestant anger</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1559–1603</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Elizabeth I prosecute Catholic priests for treason rather than heresy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Elizabeth I passed a moderate 1559 Religious Settlement → charged Catholic recusants small twelve-penny fines at first</li><li>After the Pope excommunicated Elizabeth in 1570 and plots grew → monthly fines jumped to £20 in 1581</li><li>Parliament made Jesuit priests and helpers guilty of high treason → executed around 180 Catholics including Margaret Clitherow</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Elizabeth I passed a moderate <strong>1559</strong> Religious Settlement → charged Catholic recusants small twelve-penny fines at first</li><li>After the Pope excommunicated Elizabeth in <strong>1570</strong> and plots grew → monthly fines jumped to <strong>£20</strong> in <strong>1581</strong></li><li>Parliament made Jesuit priests and helpers guilty of high treason → executed around 180 Catholics including Margaret Clitherow</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1536–1623</div></td>
           <td style="width: 34%; font-weight: 700;">How did Tudor and Stuart rulers curb Benefit of Clergy and Sanctuary?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Closing monasteries in 1536–1540 shut abbey sanctuaries overnight → Henry VIII limited refuge to eight towns</li><li>In 1623 King James I abolished Sanctuary across England → ended medieval church refuge for felons forever</li><li>Parliament barred murder, burglary, and horse-theft from Benefit of Clergy → branded claimants’ thumbs with M or T</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Closing monasteries in <strong>1536–1540</strong> shut abbey sanctuaries overnight → Henry VIII limited refuge to eight towns</li><li>In <strong>1623</strong> King James I abolished Sanctuary across England → ended medieval church refuge for felons forever</li><li>Parliament barred murder, burglary, and horse-theft from Benefit of Clergy → branded claimants’ thumbs with M or T</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1500–1700</div></td>
           <td style="width: 34%; font-weight: 700;">Why did poaching and coastal smuggling grow across early modern England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Wealthy gentry fenced village commons into private estates → the 1671 Game Act barred poor families from hunting</li><li>Villagers treated poaching as a social crime → sheltered neighbours who snared rabbits to feed families</li><li>Heavy import duties on French brandy, silk, and tea → pushed coastal boatmen to land untaxed goods at night</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Wealthy gentry fenced village commons into private estates → the <strong>1671</strong> Game Act barred poor families from hunting</li><li>Villagers treated poaching as a social crime → sheltered neighbours who snared rabbits to feed families</li><li>Heavy import duties on French brandy, silk, and tea → pushed coastal boatmen to land untaxed goods at night</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -724,18 +747,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor &quot;religious rollercoaster&quot;. Boy-king Edward VI (1547–53) abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.</p>
       </div>
         </div>
@@ -756,7 +779,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 5–7</span>
         <span class="spec-pill">KT 2.2 &bull; Paper 1 Section B Thematic</span>
@@ -784,31 +807,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1500–1580</div></td>
           <td style="width: 34%; font-weight: 700;">Why did vagabondage surge across sixteenth-century England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>England’s population nearly doubled from 2.4 million to 4.1 million → pushed food prices up while wages fell</li><li>Landlords fenced farmland for sheep enclosures → evicted poor tenant families onto country roads without work</li><li>Closing monasteries in 1536–40 shut abbey kitchens → jobless travellers and ex-soldiers crowded highways, scaring villagers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>England’s population nearly doubled from 2.<strong>4 million</strong> to 4.<strong>1 million</strong> → pushed food prices up while wages fell</li><li>Landlords fenced farmland for sheep enclosures → evicted poor tenant families onto country roads without work</li><li>Closing monasteries in <strong>1536–40</strong> shut abbey kitchens → jobless travellers and ex-soldiers crowded highways, scaring villagers</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1495–1576</div></td>
           <td style="width: 34%; font-weight: 700;">How did cheap print and Tudor statutes punish vagabondage?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Harman’s 1567 pamphlet claimed beggars spoke secret slang → scared gentry with tales of soap and fake wounds</li><li>The 1495 Act put vagrants in stocks for three days → the 1547 Act branded a hot V before repeal</li><li>Under the 1572 Vagabonds Act, sturdy beggars were whipped and ear-pierced → hanged if caught begging again</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Harman’s <strong>1567</strong> pamphlet claimed beggars spoke secret slang → scared gentry with tales of soap and fake wounds</li><li>The <strong>1495</strong> Act put vagrants in stocks for three days → the <strong>1547</strong> Act branded a hot V before repeal</li><li>Under the <strong>1572</strong> Vagabonds Act, sturdy beggars were whipped and ear-pierced → hanged if caught begging again</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1553–1601</div></td>
           <td style="width: 34%; font-weight: 700;">How did the 1601 Poor Law distinguish two types of poor?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1597 and 1601 Poor Laws separated helpless poor from idle beggars → funded help through a parish Poor Rate</li><li>Elderly widows, orphans, and disabled neighbours received food, clothes, or cash → stopped genuine hardship turning to crime</li><li>Able-bodied sturdy beggars were whipped and locked in Bridewells → beat hemp and spun wool to reform habits</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1597</strong> and <strong>1601</strong> Poor Laws separated helpless poor from idle beggars → funded help through a parish Poor Rate</li><li>Elderly widows, orphans, and disabled neighbours received food, clothes, or cash → stopped genuine hardship turning to crime</li><li>Able-bodied sturdy beggars were whipped and locked in Bridewells → beat hemp and spun wool to reform habits</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1500–1700</div></td>
           <td style="width: 34%; font-weight: 700;">How did town watchmen and constables police growing towns?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>As London topped 500,000 people by 1700, unpaid parish constables served one year → checked alehouses and arrested suspects</li><li>Town watchmen walked streets until dawn with a lantern, bell, and wooden staff → escorted suspects to JPs</li><li>Householders owed unpaid watch duty → rich merchants paid weak elderly substitutes nicknamed Charlies to patrol instead</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>As London topped <strong>500,000</strong> people by <strong>1700</strong>, unpaid parish constables served one year → checked alehouses and arrested suspects</li><li>Town watchmen walked streets until dawn with a lantern, bell, and wooden staff → escorted suspects to JPs</li><li>Householders owed unpaid watch duty → rich merchants paid weak elderly substitutes nicknamed Charlies to patrol instead</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1600–1700</div></td>
           <td style="width: 34%; font-weight: 700;">Why did urban growth expose weaknesses in community policing?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>While village hue and cry still caught sheep-stealers → crowded London alleys hid thieves and neighbours ignored cries</li><li>From 1692 Parliament offered £40 blood-money rewards for catching highwaymen or burglars → paid private thief-takers</li><li>Unregulated thief-takers like Jonathan Wild ran London theft gangs → betrayed disobedient thieves for the £40 reward</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>While village hue and cry still caught sheep-stealers → crowded London alleys hid thieves and neighbours ignored cries</li><li>From <strong>1692</strong> Parliament offered <strong>£40</strong> blood-money rewards for catching highwaymen or burglars → paid private thief-takers</li><li>Unregulated thief-takers like Jonathan Wild ran London theft gangs → betrayed disobedient thieves for the <strong>£40</strong> reward</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -828,18 +851,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, vagabondage became a major crime concern in sixteenth-century England because rapid population growth and rural enclosures forced thousands of destitute people onto the roads. Between 1500 and 1600, England’s population nearly doubled from 2.4 million to 4.1 million, causing steep food inflation, falling real wages, and severe 1590s harvest failures. Simultaneously, landlords fenced off open arable strips for sheep enclosures requiring far fewer workers, evicting tenant families from their homes. Therefore, rising poverty and landlessness crowded Tudor highways with wandering strangers, alarming settled communities.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, closing monastic charity and lacking a professional police force made authorities terrified of wandering &quot;masterless men&quot;. Henry VIII’s 1536–40 Dissolution of the Monasteries shut the abbey kitchens that had traditionally fed poor travellers, shifting the burden onto resentful parish ratepayers. Because Tudor social order relied on every villager living under a lord or employer, authorities feared jobless migrants and disbanded soldiers as carriers of theft, plague, and disorder. Consequently, institutional breakdown turned homelessness into a perceived threat to authority, making vagabondage a major crime concern.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, newly established London printing presses inflamed gentry fear by portraying beggars as deceitful career criminals. In 1567, Kent JP Thomas Harman published a bestselling pamphlet alleging that &quot;counterfeit cranks&quot; spoke secret slang (&quot;cant&quot;), smeared pig’s blood on bandages, and chewed soap to fake seizures. Convinced by print panics that vagrants were lazy fraudsters, MPs passed harsh laws from the 1572 Vagabonds Act (whipping, ear-piercing, and hanging) to the 1601 Poor Law locking &quot;sturdy beggars&quot; in Bridewells. As a result, print panic directly made vagabondage a major concern for Tudor authorities.</p>
       </div>
         </div>
@@ -860,7 +883,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–10</span>
         <span class="spec-pill">KT 2.3 &bull; Paper 1 Section B Thematic</span>
@@ -888,7 +911,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1603–1605</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Robert Catesby’s Catholic circle plot in 1604–05?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>James I kept recusancy fines and banished priests in 1604 → furious Robert Catesby recruited eleven Catholic plotters</li><li>Plotters planned high treason for 5 November 1605 → aimed to blow up the King, lords, and MPs</li><li>Explosives soldier Guy Fawkes hid thirty-six gunpowder barrels under firewood → sat directly beneath the House of Lords</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>James I kept recusancy fines and banished priests in <strong>1604</strong> → furious Robert Catesby recruited eleven Catholic plotters</li><li>Plotters planned high treason for <strong>5 November 1605</strong> → aimed to blow up the King, lords, and MPs</li><li>Explosives soldier Guy Fawkes hid thirty-six gunpowder barrels under firewood → sat directly beneath the House of Lords</li></ul></td>
         </tr>
 
         <tr>
@@ -900,19 +923,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Jan 1606</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the Plotters’ 1606 punishment designed as public theatre?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Eight plotters were hanged, drawn, and quartered in January 1606 → Fawkes jumped off the ladder to die faster</li><li>Parliament’s Thanksgiving Act ordered annual 5 November church services → kept horror of Catholic treason alive</li><li>The 1606 Popish Recusants Act imposed heavy fines and loyalty oaths → barred Catholics from public office until 1829</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Eight plotters were hanged, drawn, and quartered in <strong>January 1606</strong> → Fawkes jumped off the ladder to die faster</li><li>Parliament’s Thanksgiving Act ordered annual 5 November church services → kept horror of Catholic treason alive</li><li>The <strong>1606</strong> Popish Recusants Act imposed heavy fines and loyalty oaths → barred Catholics from public office until <strong>1829</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1615–1700</div></td>
           <td style="width: 34%; font-weight: 700;">Why did England introduce convict transportation from c1615?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Without long-term prisons, James I introduced transportation to North America from c1615 → bridged whipping and hanging</li><li>Convicts served seven years for lesser felonies or fourteen years for reprieved death sentences → laboured overseas</li><li>Ships sold 50,000 to 80,000 convicts to Virginia and Maryland tobacco planters → removed felons and built colonies</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Without long-term prisons, James I introduced transportation to North America from c1615 → bridged whipping and hanging</li><li>Convicts served seven years for lesser felonies or fourteen years for reprieved death sentences → laboured overseas</li><li>Ships sold <strong>50,000</strong> to <strong>80,000</strong> convicts to Virginia and Maryland tobacco planters → removed felons and built colonies</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1688–1700</div></td>
           <td style="width: 34%; font-weight: 700;">Why did wealthy MPs launch the Bloody Code after 1688?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1688 roughly fifty crimes carried death → marked the start of the Bloody Code to guard property</li><li>Wealthy MPs made stealing shop goods worth five shillings, orchard trees, or sheep → punishable by public hanging</li><li>Actual executions fell slightly as death laws multiplied → judges often pardoned or transported convicts instead</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1688</strong> roughly fifty crimes carried death → marked the start of the Bloody Code to guard property</li><li>Wealthy MPs made stealing shop goods worth five shillings, orchard trees, or sheep → punishable by public hanging</li><li>Actual executions fell slightly as death laws multiplied → judges often pardoned or transported convicts instead</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -932,18 +955,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, the 1605 Gunpowder Plotters suffered gruesome public retribution because Robert Catesby and Guy Fawkes attempted the most catastrophic act of high treason in English history: hiding thirty-six barrels of gunpowder beneath Westminster to assassinate King James I, his heirs, bishops, and MPs at one stroke. After the Monteagle letter exposed the plot, the Stuart state used royal rack torture in the Tower, publicly hanged, drew, and quartered eight survivors in January 1606, and passed the 1605 Thanksgiving and 1606 Popish Recusants Acts. Thus, lacking a standing army or police force, the state relied on extreme public terror to deter future Catholic rebellion.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, King James I introduced transportation to North America from c1615 because England lacked a national prison system and needed a proportionate penalty between whipping and the gallows. County gaols were tiny, disease-ridden holding lock-ups unsuited to long sentences, yet judges hesitated to hang every petty thief. Shipping convicts for seven or fourteen years emptied crowded gaols cheaply while removing offenders 3,000 miles across the Atlantic. In this way, transportation was introduced to give judges a harsh yet non-lethal alternative between whipping and execution.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, economic and imperial priorities shaped both overseas transportation and the start of the Bloody Code in 1688. Newly founded colonies in Virginia and Maryland desperately needed cheap indentured workers to clear forests and harvest tobacco, allowing private merchants to ship 50,000–80,000 convicts at almost zero state cost. Meanwhile, after 1688 wealthy landowner and merchant MPs—anxious to protect private shops, horses, and estates—multiplied capital statutes past fifty offences, launching the Bloody Code. Consequently, colonial labour needs and the protection of propertied wealth drove seventeenth-century shifts toward transportation and wider capital punishment.</p>
       </div>
         </div>
@@ -964,7 +987,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 11–13</span>
         <span class="spec-pill">KT 2.4 &bull; Paper 1 Section B Thematic</span>
@@ -992,7 +1015,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1542–1604</div></td>
           <td style="width: 34%; font-weight: 700;">How did sixteenth-century statutes and James I make witchcraft a felony?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Tudor laws moved witchcraft from calm Church courts to royal assize judges → 1563 Act hanged killers by magic</li><li>Fearing witches raised storms in 1590, James I wrote Daemonologie in 1597 → warned of Satan pacts and familiars</li><li>James I’s 1604 Witchcraft Act made merely consulting evil spirits a capital felony → widened death sentences</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Tudor laws moved witchcraft from calm Church courts to royal assize judges → <strong>1563</strong> Act hanged killers by magic</li><li>Fearing witches raised storms in <strong>1590</strong>, James I wrote Daemonologie in <strong>1597</strong> → warned of Satan pacts and familiars</li><li>James I’s <strong>1604</strong> Witchcraft Act made merely consulting evil spirits a capital felony → widened death sentences</li></ul></td>
         </tr>
 
         <tr>
@@ -1004,19 +1027,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1645–1647</div></td>
           <td style="width: 34%; font-weight: 700;">How did Matthew Hopkins manufacture witchcraft confessions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Matthew Hopkins and John Stearne called themselves Witchfinder General in 1645 → charged towns up to £23 in fees</li><li>Hopkins bypassed illegal rack torture using multi-day sleep deprivation → exhausted women confessed to animal familiars</li><li>Searchers pricked scars for painless Devil’s marks → tossed bound suspects into rivers in the swimming test</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Matthew Hopkins and John Stearne called themselves Witchfinder General in <strong>1645</strong> → charged towns up to <strong>£23</strong> in fees</li><li>Hopkins bypassed illegal rack torture using multi-day sleep deprivation → exhausted women confessed to animal familiars</li><li>Searchers pricked scars for painless Devil’s marks → tossed bound suspects into rivers in the swimming test</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1645–1647</div></td>
           <td style="width: 34%; font-weight: 700;">How were convicted witches punished in England in 1645–47?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>English courts treated witchcraft as a secular felony, not heresy → punished convicted witches by hanging on gallows</li><li>Between 1645 and 1647 Hopkins’s hunts hanged 112 to 200 people → nearly nine in ten victims were women</li><li>Even seventy-year-old vicar John Lowes was hanged → eighteen convicts died together in one morning at Bury St Edmunds</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>English courts treated witchcraft as a secular felony, not heresy → punished convicted witches by hanging on gallows</li><li>Between <strong>1645</strong> and <strong>1647</strong> Hopkins’s hunts hanged 112 to 200 people → nearly nine in ten victims were women</li><li>Even seventy-year-old vicar John Lowes was hanged → eighteen convicts died together in one morning at Bury St Edmunds</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1646–1700</div></td>
           <td style="width: 34%; font-weight: 700;">Why did witchcraft convictions fall sharply after 1660?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1646 vicar John Gaule exposed Hopkins’s fees and sleep torture → returning judges banned the swimming test</li><li>After Charles II chartered the Royal Society in 1660 → judges demanded real physical proof over village superstition</li><li>England’s last witchcraft hanging took place at Exeter in 1685 → Parliament ended witchcraft prosecutions in 1736</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1646</strong> vicar John Gaule exposed Hopkins’s fees and sleep torture → returning judges banned the swimming test</li><li>After Charles II chartered the Royal Society in <strong>1660</strong> → judges demanded real physical proof over village superstition</li><li>England’s last witchcraft hanging took place at Exeter in <strong>1685</strong> → Parliament ended witchcraft prosecutions in <strong>1736</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -1037,28 +1060,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Matthew Hopkins was certainly the immediate trigger who turned scattered East Anglian suspicions into England’s deadliest witch-hunt, sending roughly 112 to 200 people to the gallows in 1645–47. However, I disagree that his actions were the main underlying reason: judging by what enabled his campaign to start and what stopped it, Hopkins only flourished because the English Civil War removed royal judges across an anxious, Puritan region already shaped by James I’s laws.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>In support of the statement, Hopkins’s greed and harsh interrogation methods directly created mass convictions. Charging frightened towns up to £23 per visit alongside John Stearne, the self-styled &quot;Witchfinder General&quot; profited from uncovering large rings of witches. Starting with eighty-year-old widow Elizabeth Clarke at Manningtree in March 1645, Hopkins bypassed England’s ban on rack torture using days of sleep deprivation, pricking for painless &quot;Devil’s marks&quot;, and river swimming tests—extracting delirious confessions of animal familiars like &quot;Vinegar Tom&quot; and seeing eighteen hanged in one day at Bury St Edmunds. Therefore, Hopkins’s interrogation methods directly escalated the death toll.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>However, Hopkins could never have operated unchecked without the judicial breakdown caused by the English Civil War (1642–49). Normally, sceptical royal assize judges restrained local panics; wartime fighting in 1644–45 suspended regular circuits across East Anglia, leaving local magistrates willing to accept sleep-starved confessions. Crucially, as soon as regular assize judges returned in 1646–47 and banned swimming tests alongside vicar John Gaule’s protests, mass trials collapsed immediately. This proves Hopkins’s actions depended entirely on Civil War disruption removing royal legal oversight.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, long-standing laws, Puritan fear, and rural poverty supplied the accusations that invited Hopkins into towns. King James I’s Daemonologie (1597) and capital 1604 Witchcraft Act already ordered hanging for consulting evil spirits. Across strongly Puritan Essex, Suffolk, and Norfolk, wartime taxes and bad harvests strained village charity: when neighbours turned away destitute elderly widows—nearly nine in ten suspects—and then suffered sick cattle or ill children, they blamed witchcraft. Consequently, pre-existing laws, religious anxiety, and poverty created the intense suspicions Hopkins exploited.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while Hopkins’s mercenary tour and sleep deprivation explain why hangings spiked so sharply, he was not the main underlying reason. Judging by what made mass trials possible and ended them, the Civil War’s disruption of assize judges—working upon Puritan fear, poverty, and the 1604 Act—was far more decisive.</p>
       </div>
         </div>
@@ -1079,7 +1102,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic 2 Specification Turning Points (c1500–c1700)</span>
@@ -1139,7 +1162,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -1218,7 +1241,7 @@
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 3: Crime and Punishment in 18th- &amp; 19th-Century Britain
@@ -1238,7 +1261,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–4</span>
         <span class="spec-pill">KT 3.1 &bull; Paper 1 Section B Thematic</span>
@@ -1266,25 +1289,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1700–1780</div></td>
           <td style="width: 34%; font-weight: 700;">Why did highway robbery boom across eighteenth-century roads?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>More stagecoaches crossed dark turnpike roads → wealthy passengers carried gold guineas because few local banks existed</li><li>Cheaper horses and flintlock pistols helped mounted highwaymen rob coaches → easily outran unpaid parish constables</li><li>Gang robber Dick Turpin was hanged at York in 1739 → the 1772 Act made armed robbery a death crime</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>More stagecoaches crossed dark turnpike roads → wealthy passengers carried gold guineas because few local banks existed</li><li>Cheaper horses and flintlock pistols helped mounted highwaymen rob coaches → easily outran unpaid parish constables</li><li>Gang robber Dick Turpin was hanged at York in <strong>1739</strong> → the <strong>1772</strong> Act made armed robbery a death crime</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1805–1840</div></td>
           <td style="width: 34%; font-weight: 700;">What four practical changes ended highway robbery by 1831?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Enclosure Acts fenced open heaths while JPs closed rogue taverns → wiped out highwaymen’s main hideouts</li><li>Growing banks replaced gold coins with banknotes → Bow Street’s 1805 Horse Patrol guarded London turnpikes</li><li>Steam railways from 1830 carried passengers faster than horses → ended mounted highway robbery after 1831</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Enclosure Acts fenced open heaths while JPs closed rogue taverns → wiped out highwaymen’s main hideouts</li><li>Growing banks replaced gold coins with banknotes → Bow Street’s <strong>1805</strong> Horse Patrol guarded London turnpikes</li><li>Steam railways from <strong>1830</strong> carried passengers faster than horses → ended mounted highway robbery after <strong>1831</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1720–1790</div></td>
           <td style="width: 34%; font-weight: 700;">How did high import taxes turn coastal smuggling into a social crime?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Eighteenth-century import duties passed 100% on tea, brandy, and silk → turned lone boatmen into armed smuggling gangs</li><li>Fifty-strong bands like Kent’s Hawkhurst Gang murdered two informers in 1747–48 → overwhelmed tiny customs crews</li><li>Neighbours bought cheap contraband in a classic social crime → collapsed only when Pitt cut tea tax to 12.5% in 1784</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Eighteenth-century import duties passed <strong>100%</strong> on tea, brandy, and silk → turned lone boatmen into armed smuggling gangs</li><li>Fifty-strong bands like Kent’s Hawkhurst Gang murdered two informers in <strong>1747–48</strong> → overwhelmed tiny customs crews</li><li>Neighbours bought cheap contraband in a classic social crime → collapsed only when Pitt cut tea tax to <strong>12.5%</strong> in <strong>1784</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1723</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the 1723 Waltham Black Act shock rural communities?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Poaching gangs in Hampshire smeared soot on faces at night → newspapers nicknamed them Waltham Blacks</li><li>Landowner MPs rushed through the 1723 Waltham Black Act → created over fifty new hanging crimes at once</li><li>Carrying snares or blackening faces carried death → villagers still hid poachers until Robert Peel repealed it in 1823</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Poaching gangs in Hampshire smeared soot on faces at night → newspapers nicknamed them Waltham Blacks</li><li>Landowner MPs rushed through the <strong>1723</strong> Waltham Black Act → created over fifty new hanging crimes at once</li><li>Carrying snares or blackening faces carried death → villagers still hid poachers until Robert Peel repealed it in <strong>1823</strong></li></ul></td>
         </tr>
 
         <tr>
@@ -1310,18 +1333,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.</p>
       </div>
         </div>
@@ -1342,7 +1365,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 5–7</span>
         <span class="spec-pill">KT 3.2 &bull; Paper 1 Section B Thematic</span>
@@ -1370,25 +1393,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1660–1736</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Parliament end witchcraft prosecutions in 1736?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After the 1660 Royal Society, Enlightenment science grew → educated judges and MPs stopped blaming sickness on witches</li><li>The 1736 Witchcraft Act ended witch trials → made pretending to have magic a minor fraud carrying one year’s prison</li><li>Some villagers still feared curses → when a Tring mob drowned Ruth Osborne in 1751, courts hanged the ringleader</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After the <strong>1660</strong> Royal Society, Enlightenment science grew → educated judges and MPs stopped blaming sickness on witches</li><li>The <strong>1736</strong> Witchcraft Act ended witch trials → made pretending to have magic a minor fraud carrying one year’s prison</li><li>Some villagers still feared curses → when a Tring mob drowned Ruth Osborne in <strong>1751</strong>, courts hanged the ringleader</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1830–Feb 1834</div></td>
           <td style="width: 34%; font-weight: 700;">Why did George Loveless form a union in Tolpuddle in 1833–34?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Although Parliament allowed trade unions in 1824–25 → landowners feared farmworkers uniting to demand higher wages</li><li>In Tolpuddle, wages fell to seven shillings a week with six threatened → families faced hunger</li><li>George Loveless and five labourers formed a friendly society in 1833 → swore a blindfolded oath to protect members</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Although Parliament allowed trade unions in <strong>1824–25</strong> → landowners feared farmworkers uniting to demand higher wages</li><li>In Tolpuddle, wages fell to seven shillings a week with six threatened → families faced hunger</li><li>George Loveless and five labourers formed a friendly society in <strong>1833</strong> → swore a blindfolded oath to protect members</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Feb–May 1834</div></td>
           <td style="width: 34%; font-weight: 700;">How did the government convict the Tolpuddle men in 1834?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Magistrate James Frampton and Home Secretary Melbourne used the 1797 Unlawful Oaths Act → banned swearing secret oaths</li><li>Arrested in February 1834, the six men faced wealthy farmers at Dorchester Assizes → ignored Loveless’s plea against starvation</li><li>Judge Williams sentenced all six men to seven years’ transportation to Australia → meant to frighten rural workers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Magistrate James Frampton and Home Secretary Melbourne used the <strong>1797</strong> Unlawful Oaths Act → banned swearing secret oaths</li><li>Arrested in <strong>February 1834</strong>, the six men faced wealthy farmers at Dorchester Assizes → ignored Loveless’s plea against starvation</li><li>Judge Williams sentenced all six men to seven years’ transportation to Australia → meant to frighten rural workers</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1834–1836</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the government pardon the Tolpuddle Martyrs in 1836?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Outraged newspapers hailed the Tolpuddle Martyrs → 100,000 peaceful marchers rallied at Copenhagen Fields in April 1834</li><li>Unions raised money for Dorset families while 800,000 people signed petitions → kept pressure on Parliament for two years</li><li>Home Secretary Lord John Russell granted full free pardons in March 1836 → showed public pressure could beat unfair verdicts</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Outraged newspapers hailed the Tolpuddle Martyrs → <strong>100,000</strong> peaceful marchers rallied at Copenhagen Fields in <strong>April 1834</strong></li><li>Unions raised money for Dorset families while <strong>800,000</strong> people signed petitions → kept pressure on Parliament for two years</li><li>Home Secretary Lord John Russell granted full free pardons in <strong>March 1836</strong> → showed public pressure could beat unfair verdicts</li></ul></td>
         </tr>
 
         <tr>
@@ -1414,18 +1437,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.</p>
       </div>
         </div>
@@ -1446,7 +1469,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–10</span>
         <span class="spec-pill">KT 3.3 &bull; Paper 1 Section B Thematic</span>
@@ -1474,31 +1497,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1749–1805</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Fielding brothers pioneer paid policing at Bow Street?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1749 Henry Fielding replaced corrupt thief-takers → paid six honest Bow Street Runners to investigate robberies</li><li>Blind Sir John Fielding expanded foot patrols after 1754 → inspired the armed 1805 Horse Patrol along turnpikes</li><li>From 1772 Bow Street printed The Hue and Cry → shared wanted descriptions and stolen horses across Britain</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1749</strong> Henry Fielding replaced corrupt thief-takers → paid six honest Bow Street Runners to investigate robberies</li><li>Blind Sir John Fielding expanded foot patrols after <strong>1754</strong> → inspired the armed <strong>1805</strong> Horse Patrol along turnpikes</li><li>From <strong>1772</strong> Bow Street printed The Hue and Cry → shared wanted descriptions and stolen horses across Britain</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1822–1827</div></td>
           <td style="width: 34%; font-weight: 700;">How did Robert Peel reform the Bloody Code and gaols in the 1820s?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>As Home Secretary in 1823–27, Robert Peel ended hanging for over 100 crimes → repealed the 1723 Black Act</li><li>Guided by Elizabeth Fry, Peel’s 1823 Gaols Act paid gaolers salaries → added female warders, doctors, and ended leg-irons</li><li>The 1823 Act covered only 130 town gaols → had no government prison inspectors until 1835</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>As Home Secretary in <strong>1823–27</strong>, Robert Peel ended hanging for over 100 crimes → repealed the <strong>1723</strong> Black Act</li><li>Guided by Elizabeth Fry, Peel’s <strong>1823</strong> Gaols Act paid gaolers salaries → added female warders, doctors, and ended leg-irons</li><li>The <strong>1823</strong> Act covered only 130 town gaols → had no government prison inspectors until <strong>1835</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1829</div></td>
           <td style="width: 34%; font-weight: 700;">How did Peel design the 1829 Met to win public consent?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Peel’s 1829 Metropolitan Police Act hired 1,000 paid constables → patrolled seventeen London divisions outside the City</li><li>To avoid looking like soldiers, Peelers wore navy-blue tailcoats and top hats → carried only a wooden truncheon and rattle</li><li>Commissioners Rowan and Mayne stressed visible beats and fair politeness → gradually overcame early hostility and high turnover</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Peel’s <strong>1829</strong> Metropolitan Police Act hired <strong>1,000</strong> paid constables → patrolled seventeen London divisions outside the City</li><li>To avoid looking like soldiers, Peelers wore navy-blue tailcoats and top hats → carried only a wooden truncheon and rattle</li><li>Commissioners Rowan and Mayne stressed visible beats and fair politeness → gradually overcame early hostility and high turnover</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1835–1856</div></td>
           <td style="width: 34%; font-weight: 700;">Why was policing uneven across Britain until the 1856 Police Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Local taxpayers hated extra rates → fewer than half of towns and counties set up forces under 1835 and 1839 Acts</li><li>Chartist protests, fast railway thieves, and ending transportation → forced Parliament to make local policing nationwide</li><li>The 1856 County and Borough Police Act made police compulsory everywhere → added inspectors and 25% Treasury funding</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Local taxpayers hated extra rates → fewer than half of towns and counties set up forces under <strong>1835</strong> and <strong>1839</strong> Acts</li><li>Chartist protests, fast railway thieves, and ending transportation → forced Parliament to make local policing nationwide</li><li>The <strong>1856</strong> County and Borough Police Act made police compulsory everywhere → added inspectors and <strong>25%</strong> Treasury funding</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1842–1900</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Scotland Yard establish the plain-clothes CID in 1878?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Blue uniforms warned clever fraudsters away → Scotland Yard formed an eight-man Detective Branch in 1842 despite spy fears</li><li>Trust collapsed in 1877 when three senior detectives took bribes → forced a clean fresh start at Scotland Yard</li><li>Barrister Howard Vincent founded the CID in 1878 with 250 detectives → used telegraphs, photos, and crime files</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Blue uniforms warned clever fraudsters away → Scotland Yard formed an eight-man Detective Branch in <strong>1842</strong> despite spy fears</li><li>Trust collapsed in <strong>1877</strong> when three senior detectives took bribes → forced a clean fresh start at Scotland Yard</li><li>Barrister Howard Vincent founded the CID in <strong>1878</strong> with 250 detectives → used telegraphs, photos, and crime files</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -1519,28 +1542,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
       </div>
         </div>
@@ -1561,7 +1584,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 11–13</span>
         <span class="spec-pill">KT 3.4 &bull; Paper 1 Section B Thematic</span>
@@ -1589,31 +1612,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1810–1868</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Britain end the Bloody Code and public executions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By 1810 the Bloody Code listed 222 hanging crimes → juries freed petty thieves while crime still climbed</li><li>Drunk crowds of 50,000 pickpocketed and cheered around scaffolds → proved public execution failed as a deterrent</li><li>After Peel’s repeals left just four death crimes by 1861 → the 1868 Act moved hangings inside prison walls</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>By <strong>1810</strong> the Bloody Code listed 222 hanging crimes → juries freed petty thieves while crime still climbed</li><li>Drunk crowds of <strong>50,000</strong> pickpocketed and cheered around scaffolds → proved public execution failed as a deterrent</li><li>After Peel’s repeals left just four death crimes by <strong>1861</strong> → the <strong>1868</strong> Act moved hangings inside prison walls</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1787–1868</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Britain start and then end transportation to Australia?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After America broke away in 1776 and river hulks overflowed → eleven First Fleet ships sailed to Australia in 1787</li><li>Over eighty years Britain sent over 160,000 convicts to Australia → one-sixth were women building distant colonies</li><li>Free Australians opposed convict dumping while 1851 gold rushes broke deterrence → last ship sailed in 1868</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After America broke away in <strong>1776</strong> and river hulks overflowed → eleven First Fleet ships sailed to Australia in <strong>1787</strong></li><li>Over eighty years Britain sent over <strong>160,000</strong> convicts to Australia → one-sixth were women building distant colonies</li><li>Free Australians opposed convict dumping while <strong>1851</strong> gold rushes broke deterrence → last ship sailed in <strong>1868</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1773–1823</div></td>
           <td style="width: 34%; font-weight: 700;">How did John Howard and Elizabeth Fry pioneer prison reform?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1777 John Howard exposed fee-charging gaolers and deadly typhus → championed salaried warders, clean water, and separate cells</li><li>Quaker Elizabeth Fry found 300 women and children on bare Newgate stone → set up a school and paid sewing</li><li>Fry appointed female matrons and gave evidence to MPs in 1818 → directly shaped Robert Peel’s 1823 Gaols Act</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1777</strong> John Howard exposed fee-charging gaolers and deadly typhus → championed salaried warders, clean water, and separate cells</li><li>Quaker Elizabeth Fry found 300 women and children on bare Newgate stone → set up a school and paid sewing</li><li>Fry appointed female matrons and gave evidence to MPs in <strong>1818</strong> → directly shaped Robert Peel’s <strong>1823</strong> Gaols Act</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1842–1855</div></td>
           <td style="width: 34%; font-weight: 700;">What were the strengths and weaknesses of Pentonville’s Separate System?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened in 1842 for 520 inmates → Pentonville’s four wings enforced twenty-three hours alone daily</li><li>Heated cells with washbasins and toilets wiped out typhus → kept hardened crooks from corrupting young first-timers</li><li>Peaked cloth masks and lonely chapel stalls caused severe loneliness → triggered twenty-two mental breakdowns and suicides</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened in <strong>1842</strong> for 520 inmates → Pentonville’s four wings enforced twenty-three hours alone daily</li><li>Heated cells with washbasins and toilets wiped out typhus → kept hardened crooks from corrupting young first-timers</li><li>Peaked cloth masks and lonely chapel stalls caused severe loneliness → triggered twenty-two mental breakdowns and suicides</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1865–1898</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the 1865 Prisons Act shift prisons to the Silent System?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Street-robbery panics ended faith in gentle reform → Sir Edmund Du Cane’s 1865 Prisons Act brought the harsh Silent System</li><li>Inmates slept on wooden plank beds and ate bland gruel → worked in strict silence under Home Office control</li><li>Pointless toil on the treadwheel, cell crank, and tarred oakum → placed pure deterrence above prisoner reform</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Street-robbery panics ended faith in gentle reform → Sir Edmund Du Cane’s <strong>1865</strong> Prisons Act brought the harsh Silent System</li><li>Inmates slept on wooden plank beds and ate bland gruel → worked in strict silence under Home Office control</li><li>Pointless toil on the treadwheel, cell crank, and tarred oakum → placed pure deterrence above prisoner reform</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -1634,28 +1657,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.</p>
       </div>
         </div>
@@ -1676,7 +1699,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic 3 Specification Turning Points (c1700–c1900)</span>
@@ -1736,7 +1759,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -1815,7 +1838,7 @@
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 4: Crime and Punishment in Modern Britain, c1900–present
@@ -1835,7 +1858,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–4</span>
         <span class="spec-pill">KT 4.1 &bull; Paper 1 Section B Thematic</span>
@@ -1875,19 +1898,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1970s–2005</div></td>
           <td style="width: 34%; font-weight: 700;">How did modern weapons and media change crimes against authority?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Modern terrorism continued treason like the 1605 Plot → compact explosives and live TV broadcast fear into homes instantly</li><li>From the 1970s to 1990s, IRA car bombs → struck mainland British cities over Northern Ireland</li><li>On 7 July 2005, Al-Qaeda-inspired suicide bombers hit three Tube trains and a bus → killed fifty-two commuters</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Modern terrorism continued treason like the <strong>1605</strong> Plot → compact explosives and live TV broadcast fear into homes instantly</li><li>From the 1970s to 1990s, IRA car bombs → struck mainland British cities over Northern Ireland</li><li>On <strong>7 July 2005</strong>, Al-Qaeda-inspired suicide bombers hit three Tube trains and a bus → killed fifty-two commuters</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1934–Present</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Parliament create strict new driving offences from 1934?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over seven thousand annual road deaths led to 1934 driving tests → added a 30 mph town speed limit</li><li>The 1967 Road Safety Act set strict drink-driving blood limits → armed traffic police with roadside breathalysers</li><li>Strict rules on drink-driving, seat belts, speed cameras, and mobile phones → turned once-ignored habits into shunned offences</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over seven thousand annual road deaths led to <strong>1934</strong> driving tests → added a 30 mph town speed limit</li><li>The <strong>1967</strong> Road Safety Act set strict drink-driving blood limits → armed traffic police with roadside breathalysers</li><li>Strict rules on drink-driving, seat belts, speed cameras, and mobile phones → turned once-ignored habits into shunned offences</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1965–2006</div></td>
           <td style="width: 34%; font-weight: 700;">What shifting values reshaped race, drug, and 1967 social laws?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1965 and 1968 Race Relations Acts banned racial discrimination → 2005 laws gave tougher sentences for hate crimes</li><li>The 1971 Misuse of Drugs Act created strict Class A, B, and C drug crimes → targeted rising addiction</li><li>The 1967 Sexual Offences and Abortion Acts decriminalised private adult acts → showed shifting values can unmake crimes</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1965</strong> and <strong>1968</strong> Race Relations Acts banned racial discrimination → <strong>2005</strong> laws gave tougher sentences for hate crimes</li><li>The <strong>1971</strong> Misuse of Drugs Act created strict Class A, B, and C drug crimes → targeted rising addiction</li><li>The <strong>1967</strong> Sexual Offences and Abortion Acts decriminalised private adult acts → showed shifting values can unmake crimes</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -1907,18 +1930,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, rapid advances in transport and computer technology forced Parliament to define entirely new statutory offences to protect public safety and property. As millions of petrol cars crowded British roads and annual fatalities topped 7,000, the 1934 Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit, followed by mandatory MOTs, insurance, the 1967 Road Safety Act’s roadside breathalyser against drink-driving, and bans on hand-held mobile phones. Similarly, home internet access since the 1990s compelled lawmakers to criminalise computer hacking, phishing fraud, and digital copyright theft. Therefore, new transport and digital technologies repeatedly forced Parliament to define fresh statutory offences to protect public safety and property.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, Britain’s growth into a multicultural, more equal society prompted new race and hate-crime legislation to protect minority citizens. Following Commonwealth migration and civil-rights campaigning, Parliament passed the 1965 and 1968 Race Relations Acts making racial discrimination in housing, jobs, and public services unlawful. Public outrage over racist violence later produced the 2005 Criminal Justice Act—requiring courts to impose harsher sentences for hate crimes targeting race, religion, or sexuality—and the 2006 Racial and Religious Hatred Act. As a result, Britain’s shift toward racial equality directly expanded legal definitions of hate crime.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, evolving twentieth-century attitudes toward public health and private morality both created drug offences and decriminalised formerly illegal acts. Rising alarm over youth addiction led to the 1971 Misuse of Drugs Act, criminalising possession and supply across Class A, B, and C substances. Conversely, more liberal attitudes toward adult privacy and women’s rights led MPs in 1967 to pass the Sexual Offences Act (decriminalising private homosexual acts for men over twenty-one) and the Abortion Act, proving shifting social values continually redrew legal boundaries.</p>
       </div>
         </div>
@@ -1939,7 +1962,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 5–7</span>
         <span class="spec-pill">KT 4.2 &bull; Paper 1 Section B Thematic</span>
@@ -1967,31 +1990,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1982–Present</div></td>
           <td style="width: 34%; font-weight: 700;">How did Neighbourhood Watch in 1982 revive community policing?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1982 Mollington residents launched Britain’s first Neighbourhood Watch → used window stickers and phone trees against burglars</li><li>Over 150,000 Watch groups formed, mostly in wealthy suburbs → struggling inner-city estates lacked steady volunteers</li><li>The 2002 Police Reform Act created salaried PCSOs → put visible foot patrols back into tougher neighbourhoods</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1982</strong> Mollington residents launched Britain’s first Neighbourhood Watch → used window stickers and phone trees against burglars</li><li>Over <strong>150,000</strong> Watch groups formed, mostly in wealthy suburbs → struggling inner-city estates lacked steady volunteers</li><li>The <strong>2002</strong> Police Reform Act created salaried PCSOs → put visible foot patrols back into tougher neighbourhoods</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1919–Present</div></td>
           <td style="width: 34%; font-weight: 700;">Why did complex modern crimes require increasing specialisation?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Women joined London patrols in 1919 and won equal pay in 1970s → diversity grew after 1999</li><li>Complex offences demanded specialist squads → Fraud Squads, dog handlers, and Armed Response Units replaced generalist bobbies</li><li>Special Branch, cybercrime teams, and the National Crime Agency → hunt terrorists and international trafficking gangs</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Women joined London patrols in <strong>1919</strong> and won equal pay in 1970s → diversity grew after <strong>1999</strong></li><li>Complex offences demanded specialist squads → Fraud Squads, dog handlers, and Armed Response Units replaced generalist bobbies</li><li>Special Branch, cybercrime teams, and the National Crime Agency → hunt terrorists and international trafficking gangs</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1930s–Present</div></td>
           <td style="width: 34%; font-weight: 700;">What transport and digital tools transformed police response times?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From the 1930s police cars, two-way radios, and 1937’s 999 emergency number → slashed response times to minutes</li><li>Opened in 1974, the Police National Computer linked stations nationwide → checked records and stolen plates in seconds</li><li>Thermal helicopters, town CCTV cameras, and motorway ANPR number-plate scanners → track fast-moving suspects nationwide</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>From the 1930s police cars, two-way radios, and <strong>1937</strong>’s 999 emergency number → slashed response times to minutes</li><li>Opened in <strong>1974</strong>, the Police National Computer linked stations nationwide → checked records and stolen plates in seconds</li><li>Thermal helicopters, town CCTV cameras, and motorway ANPR number-plate scanners → track fast-moving suspects nationwide</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1901–1995</div></td>
           <td style="width: 34%; font-weight: 700;">How did 1901 fingerprints and 1984 DNA revolutionise crime detection?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1901 Scotland Yard opened its Fingerprint Branch → added blood-type tests, ballistics, and fibre checks to catch killers</li><li>In September 1984 Sir Alec Jeffreys discovered DNA profiling at Leicester → read unique genetic codes from tiny traces</li><li>Mass DNA testing cleared an innocent teen and convicted Colin Pitchfork in 1988 → led to 1995’s National DNA Database</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In <strong>1901</strong> Scotland Yard opened its Fingerprint Branch → added blood-type tests, ballistics, and fibre checks to catch killers</li><li>In <strong>September 1984</strong> Sir Alec Jeffreys discovered DNA profiling at Leicester → read unique genetic codes from tiny traces</li><li>Mass DNA testing cleared an innocent teen and convicted Colin Pitchfork in <strong>1988</strong> → led to <strong>1995</strong>’s National DNA Database</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1980s–Present</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways does modern policing prioritise crime prevention?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Police advised homes on deadlocks, alarms, street lights, and CCTV → car immobilisers cut burglary and car theft after 1995</li><li>Uniformed PCSOs and Neighbourhood Watch teams tackle minor nuisance early → stop petty trouble turning into serious crime</li><li>Cyber teams teach e-safety against phishing → officers work with schools and councils under Prevent to stop extremism</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Police advised homes on deadlocks, alarms, street lights, and CCTV → car immobilisers cut burglary and car theft after <strong>1995</strong></li><li>Uniformed PCSOs and Neighbourhood Watch teams tackle minor nuisance early → stop petty trouble turning into serious crime</li><li>Cyber teams teach e-safety against phishing → officers work with schools and councils under Prevent to stop extremism</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2012,28 +2035,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>Science and technology transformed modern British policing, turning invisible genetic traces and nationwide digital databases into decisive investigative tools. Judging by both speed of response and courtroom proof, I largely agree that science and technology was the single most important factor, even though specialist police squads and community prevention remained vital partners.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>In strong support of the statement, forensic science and digital communications revolutionised detection and response speed. In 1901 Scotland Yard’s Fingerprint Branch replaced guesswork with unique ridge matching, surpassed in 1984 when Sir Alec Jeffreys discovered DNA profiling at Leicester University—clearing an innocent teenager, convicting Colin Pitchfork in 1988, and launching the 1995 National DNA Database. Equally, 1930s radio patrol cars and the 1937 999 system cut emergency response times to minutes, while the 1974 Police National Computer, CCTV, motorway ANPR scanners, and 1967 breathalysers tracked offenders nationwide. Therefore, science and technology directly transformed police accuracy and speed.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>However, scientific tools could only convict complex offenders alongside increasing police specialisation and wider recruitment. Recruiting women officers from 1919 enabled sensitive investigations of assaults on women and children. Moreover, modern threats required expert squads: Fraud and Cybercrime units trace online fraudsters, Armed Response and Dog units handle lethal weapons, and Special Branch alongside the National Crime Agency dismantle terror cells and trafficking rings. Even in the 1988 Pitchfork inquiry, DNA only caught the killer after detectives followed a human tip-off that he paid a colleague to fake his blood test. Consequently, technology still relied on skilled specialist detectives to secure convictions.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Moreover, community prevention stopped millions of offences before forensic tests were needed. Launched at Mollington in 1982, Neighbourhood Watch promoted property marking and local vigilance—though membership lagged in inner cities, prompting salaried PCSOs in 2002 to restore visible foot patrols lost to fast patrol cars. Similarly, electronic car immobilisers, home deadlocks, and school mentorship under Prevent deterred offences early. Thus, community partnerships prevented crimes without relying solely on laboratory technology.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I largely agree that science and technology was the most important factor in improving modern law enforcement. Judging by scale and courtroom impact, DNA profiling, the 1974 PNC, ANPR, and 999 systems achieved investigative reach unimaginable in 1900—while creating the very cyber and forensic specialists who used them.</p>
       </div>
         </div>
@@ -2049,24 +2072,24 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, police methods of catching criminals changed rapidly after 1900 because breakthroughs in forensic science gave detectives reliable courtroom proof without eyewitnesses. In 1901, Scotland Yard established the Metropolitan Fingerprint Branch using unique skin ridges, soon adding blood-type testing, firearm ballistics, and microscopic fibre analysis. Most decisively, in September 1984 Sir Alec Jeffreys at Leicester University discovered DNA profiling from tiny traces of blood, saliva, or hair—clearing an innocent teenager, convicting murderer Colin Pitchfork in 1988, and creating the 1995 National DNA Database. Therefore, forensic breakthroughs rapidly transformed police detection into scientific identification.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, revolutions in vehicles, communications, and computing dramatically speeded up police response and nationwide tracking. From the 1930s, motorised patrol cars, motorbikes, two-way radios, and London’s 1937 999 emergency call system let officers reach emergencies within minutes. Opened in 1974, the Police National Computer (PNC) gave patrols instant access to millions of criminal records and stolen vehicles, reinforced today by town-centre CCTV and motorway ANPR scanners. Consequently, faster transport and digital databases rapidly changed how police caught criminals and prevented crime.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, complex modern offences and rising property crime forced forces to combine specialist units with proactive community prevention. Forces recruited women officers from 1919 and formed Fraud, Cybercrime, Armed Response, Special Branch, and National Crime Agency (NCA) squads. Simultaneously, authorities launched Neighbourhood Watch at Mollington in 1982, salaried PCSOs in 2002, electronic car immobilisers, and the Prevent programme with local schools to stop offences early. As a result, modern threats pushed police methods toward specialist detection and active crime prevention.</p>
       </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–10</span>
         <span class="spec-pill">KT 4.3 &bull; Paper 1 Section B Thematic</span>
@@ -2094,31 +2117,31 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1916–1926</div></td>
           <td style="width: 34%; font-weight: 700;">Why were First World War conscientious objectors treated so harshly?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the 1916 Military Service Acts, 16,000 men refused combat → biased military tribunals gave only 400 full exemptions</li><li>While 12,000 alternativists drove ambulances → 1,500 absolutists refused all war orders and suffered Dartmoor hard labour</li><li>Seventy-three absolutists died from harsh treatment → objectors received white feathers and lost voting rights until 1926</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the <strong>1916</strong> Military Service Acts, <strong>16,000</strong> men refused combat → biased military tribunals gave only 400 full exemptions</li><li>While <strong>12,000</strong> alternativists drove ambulances → <strong>1,500</strong> absolutists refused all war orders and suffered Dartmoor hard labour</li><li>Seventy-three absolutists died from harsh treatment → objectors received white feathers and lost voting rights until <strong>1926</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1939–1945</div></td>
           <td style="width: 34%; font-weight: 700;">Why did official treatment of conscientious objectors soften in 1939?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From April 1939 ministers barred army officers from tribunals → judge-led civilian panels handled over 59,000 objectors</li><li>Civilian tribunals exempted nearly three-quarters of applicants → sent objectors to farm work, hospitals, or bomb disposal</li><li>Though official treatment softened, newspapers still abused pacifists → local councils sacked objectors from teaching jobs</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>From <strong>April 1939</strong> ministers barred army officers from tribunals → judge-led civilian panels handled over <strong>59,000</strong> objectors</li><li>Civilian tribunals exempted nearly three-quarters of applicants → sent objectors to farm work, hospitals, or bomb disposal</li><li>Though official treatment softened, newspapers still abused pacifists → local councils sacked objectors from teaching jobs</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1922–Present</div></td>
           <td style="width: 34%; font-weight: 700;">How did Alexander Paterson and open prisons reform jail regimes?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Commissioner Alexander Paterson ended crop haircuts, arrow uniforms, oakum, and silence → 1948 Act banned hard labour and flogging</li><li>New Hall Camp in 1933 and Ford Open Prison removed locked bars → trusted low-risk inmates with schooling and jobs</li><li>Violent inmates stayed in high-security wings → yet newspapers attacked open prisons as soft holiday camps</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Commissioner Alexander Paterson ended crop haircuts, arrow uniforms, oakum, and silence → <strong>1948</strong> Act banned hard labour and flogging</li><li>New Hall Camp in <strong>1933</strong> and Ford Open Prison removed locked bars → trusted low-risk inmates with schooling and jobs</li><li>Violent inmates stayed in high-security wings → yet newspapers attacked open prisons as soft holiday camps</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1902–1982</div></td>
           <td style="width: 34%; font-weight: 700;">What milestones shaped specialised treatment of young offenders?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened at Borstal in 1902 and expanded in 1908 → separated boys aged sixteen to twenty-one from hardened adult convicts</li><li>Laws banned hanging under-eighteens in 1933 → raised the age of criminal responsibility from seven to ten by 1963</li><li>The 1948 Act created short detention centres → 1982 reforms replaced Borstals with Young Offender Institutions</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Opened at Borstal in <strong>1902</strong> and expanded in <strong>1908</strong> → separated boys aged sixteen to twenty-one from hardened adult convicts</li><li>Laws banned hanging under-eighteens in <strong>1933</strong> → raised the age of criminal responsibility from seven to ten by <strong>1963</strong></li><li>The <strong>1948</strong> Act created short detention centres → <strong>1982</strong> reforms replaced Borstals with Young Offender Institutions</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1907–Present</div></td>
           <td style="width: 34%; font-weight: 700;">Why did governments expand non-custodial alternatives to prison?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1907 Probation Act kept minor offenders in work → 1967 added parole boards and suspended sentences</li><li>From 1972 Community Service Orders made non-violent offenders work up to 300 unpaid hours → repaired local parks and halls</li><li>Since the 1990s electronic tagging enforces home curfews → restorative justice lets offenders meet victims face to face</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1907</strong> Probation Act kept minor offenders in work → <strong>1967</strong> added parole boards and suspended sentences</li><li>From <strong>1972</strong> Community Service Orders made non-violent offenders work up to 300 unpaid hours → repaired local parks and halls</li><li>Since the 1990s electronic tagging enforces home curfews → restorative justice lets offenders meet victims face to face</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2138,18 +2161,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, authorities treated conscientious objectors less harshly in the Second World War because politicians were ashamed of the cruel prison deaths caused in 1916–18. Under the March 1916 Military Service Act, roughly 1,500 absolutists were locked in solitary silence or forced into granite-quarry hard labour at Dartmoor and Dyce, leaving seventy-three dead and others stripped of the vote until 1926. Post-war accounts by Quakers like Stephen Hobhouse and Prison Commissioner Alexander Paterson convinced ministers that harsh imprisonment was morally wrong and ineffective. Therefore, learning from First World War brutality directly led authorities to treat objectors less harshly.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, in April 1939 the government redesigned the tribunal system so conscientious objectors faced impartial civilian judges rather than military officers. In 1916–18, pro-army tribunals dismissed moral objections as cowardice and gave unconditional exemption to barely 400 out of 16,000 applicants. By contrast, Second World War civilian tribunals banned military representatives completely, granting full or conditional exemption to nearly three-quarters of over 59,000 male and female applicants and using prison strictly as a last resort. Consequently, fairer civilian tribunals directly ensured objectors were treated less harshly in 1939–45.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, fighting Nazi dictatorship and facing severe Home Front labour shortages made constructive war work far more sensible than jail. Ministers argued that respecting freedom of conscience contrasted British liberty with Nazi tyranny, while conditional exemptions placed objectors into vital farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal. As a result, wartime labour needs and democratic values ensured conscientious objectors were treated less harshly by authorities.</p>
       </div>
         </div>
@@ -2170,7 +2193,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 11–13</span>
         <span class="spec-pill">KT 4.4 &bull; Paper 1 Section B Thematic</span>
@@ -2198,7 +2221,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1908–1953</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Timothy Evans’s 1950 hanging shake faith in capital justice?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1908 Children Act barred hanging under-sixteens → the 1933 Act raised the minimum execution age to eighteen</li><li>Timothy Evans was hanged in 1950 for murdering his wife and baby → shocked Britain when the real killer emerged</li><li>In 1953 police found six strangled women hidden by witness John Christie → Evans won a pardon in 1966</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1908</strong> Children Act barred hanging under-sixteens → the <strong>1933</strong> Act raised the minimum execution age to eighteen</li><li>Timothy Evans was hanged in <strong>1950</strong> for murdering his wife and baby → shocked Britain when the real killer emerged</li><li>In <strong>1953</strong> police found six strangled women hidden by witness John Christie → Evans won a pardon in <strong>1966</strong></li></ul></td>
         </tr>
 
         <tr>
@@ -2210,19 +2233,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1953–1955</div></td>
           <td style="width: 34%; font-weight: 700;">How did the hangings of Bentley and Ruth Ellis fuel public protest?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 MPs backed clemency, yet Home Secretary Maxwell Fyfe refused a reprieve → Bentley hanged on 28 January 1953</li><li>In July 1955 Ruth Ellis became the last woman hanged in Britain → shot her violent partner after a miscarriage</li><li>Mandatory murder laws ignored years of domestic abuse → fifty thousand petitioners and newspapers condemned the rigid death penalty</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 MPs backed clemency, yet Home Secretary Maxwell Fyfe refused a reprieve → Bentley hanged on <strong>28 January 1953</strong></li><li>In <strong>July 1955</strong> Ruth Ellis became the last woman hanged in Britain → shot her violent partner after a miscarriage</li><li>Mandatory murder laws ignored years of domestic abuse → fifty thousand petitioners and newspapers condemned the rigid death penalty</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1957–1969</div></td>
           <td style="width: 34%; font-weight: 700;">How did Parliament dismantle hanging between 1957 and 1969?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1957 Homicide Act added a mental-health defence → cut hanging to five murder types including shooting or killing police</li><li>Shooting a victim meant hanging while cold-blooded poisoning meant prison → failed to settle arguments after 1964’s last hangings</li><li>Sydney Silverman’s 1965 Act suspended murder hangings for five years → MPs voted permanent abolition in 1969</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The <strong>1957</strong> Homicide Act added a mental-health defence → cut hanging to five murder types including shooting or killing police</li><li>Shooting a victim meant hanging while cold-blooded poisoning meant prison → failed to settle arguments after <strong>1964</strong>’s last hangings</li><li>Sydney Silverman’s <strong>1965</strong> Act suspended murder hangings for five years → MPs voted permanent abolition in <strong>1969</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1965–1998</div></td>
           <td style="width: 34%; font-weight: 700;">What double milestone completed capital punishment reform in 1998?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>MPs voted to end hanging even while sixty percent of voters backed it → put human rights and safety first</li><li>The 1998 Crime and Disorder Act and Human Rights Act → finally scrapped paper death penalties for treason and piracy</li><li>Sister Iris Bentley campaigned forty years for a 1993 pardon → Lord Chief Justice Bingham quashed Derek’s conviction in 1998</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>MPs voted to end hanging even while sixty percent of voters backed it → put human rights and safety first</li><li>The <strong>1998</strong> Crime and Disorder Act and Human Rights Act → finally scrapped paper death penalties for treason and piracy</li><li>Sister Iris Bentley campaigned forty years for a <strong>1993</strong> pardon → Lord Chief Justice Bingham quashed Derek’s conviction in <strong>1998</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2243,28 +2266,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
         <p>The hanging of nineteen-year-old Derek Bentley at Wandsworth in January 1953 was an unforgettable shock that exposed the cruelty of mandatory death sentences and turned over 200 MPs against the Home Secretary’s reprieve system. Nevertheless, judging by how long executions continued afterwards and what finally secured the 1965 vote, I disagree that Bentley’s case alone was the main reason: abolition depended on cumulative 1950s scandals, the failed 1957 Homicide Act, and changing liberal attitudes led by Sydney Silverman.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
         <p>In support of the statement, the Derek Bentley case dramatised the injustice of capital murder law vividly. On 2 November 1952, Bentley—who had epilepsy, severe learning difficulties, and a mental age of ten—was unarmed and already under arrest on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the disputed words, &quot;Let him have it, Chris&quot;. Because the 1933 Act barred hanging under-eighteens, gunman Craig was imprisoned while unarmed Bentley died under joint enterprise on 28 January 1953 despite the jury’s mercy plea and a 200-MP motion, exposing reprieves as a cruel lottery.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
         <p>However, Bentley’s execution cannot be the sole main reason because hangings continued for eleven more years while two other 1950s cases and the failed 1957 Homicide Act destroyed faith in the gallows. Months after Bentley died, John Christie’s arrest at 10 Rillington Place proved Timothy Evans—hanged in 1950—had been completely innocent, proving hanging risked irreversible mistakes. Then in 1955, hanging abused mother Ruth Ellis shocked fifty thousand petitioners. Crucially, the compromise 1957 Homicide Act still kept hanging for five categories including killing a police officer, until absurd anomalies between panic shooting and cold-blooded poisoning discredited the law completely.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
         <p>Above all, the decisive long-term driver was changing parliamentary values toward human rights and rehabilitation, steered by Labour MP Sydney Silverman. Building on age limits in 1908 and 1933, post-war MPs increasingly viewed execution as barbaric and ineffective at deterring murder. Tellingly, when Silverman’s 1965 Murder (Abolition of Death Penalty) Act passed on a free vote—made permanent in 1969 and completed in 1998—opinion polls still showed over sixty percent of voters backed hanging, proving principled MPs delivered legal change.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, the Derek Bentley case was a vital emotional spark, yet because Parliament kept hanging until 1965, cumulative 1950s miscarriages, the broken 1957 Act, and changing liberal attitudes among MPs led by Sydney Silverman were the main reason abolition passed.</p>
       </div>
         </div>
@@ -2280,24 +2303,24 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
         <p>First, three deeply controversial 1950s executions shattered confidence that mandatory hanging was either safe or morally fair. In January 1953, unarmed nineteen-year-old Derek Bentley—who had epilepsy and a mental age of ten—was hanged at Wandsworth under joint enterprise despite a jury mercy plea, while sixteen-year-old gunman Christopher Craig lived, prompting 200 MPs to protest the Home Secretary’s reprieve &quot;lottery&quot;. That same year, serial killer John Christie’s arrest proved Timothy Evans (hanged in 1950) had been completely innocent, while the 1955 hanging of abused mother Ruth Ellis horrified newspapers and moderates. Therefore, these three shocking cases severely undermined parliamentary and public confidence in capital punishment.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
         <p>Second, the failure of the government’s compromise 1957 Homicide Act convinced undecided MPs that capital punishment could not be fixed by half-measures. Hoping to save hanging, the 1957 Act introduced diminished responsibility and limited executions to five categories of capital murder, including shooting or killing a police officer. Instead, this produced indefensible legal anomalies—hanging someone who shot a victim in panic while sparing a cold-blooded poisoner—proving total abolition was the only coherent reform.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, changing post-war liberal attitudes toward human rights and rehabilitation empowered parliamentary reformers led by Labour MP Sydney Silverman. Influenced by post-1945 human-rights values and statistics showing abolitionist countries suffered zero murder surge, cross-party MPs grew willing to lead rather than follow punitive opinion polls. Following Labour’s 1964 election victory, the government granted parliamentary time for Silverman’s Private Member’s Bill, passing the 1965 Murder (Abolition of Death Penalty) Act on a free vote (made permanent in 1969). Consequently, changing parliamentary values and Silverman’s persistence directly translated moral opposition into abolition in 1965.</p>
       </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Page 14 &bull; Center-Spine Mind-Map Key</span>
         <span class="spec-pill">Key Topic 4 Specification Turning Points (c1900–present)</span>
@@ -2357,7 +2380,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 15 &bull; Synoptic Consolidation Key</span>
         <span class="spec-pill">12 Marks Total (Task A Chronology: 6m &bull; Task B Matrix: 6m)</span>
@@ -2436,7 +2459,7 @@
 
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 5: Whitechapel, c1870–c1900: Crime, Policing &amp; the Inner City
@@ -2456,7 +2479,7 @@
       </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–7</span>
         <span class="spec-pill">KT 5.1 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -2490,25 +2513,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1875–1881</div></td>
           <td style="width: 34%; font-weight: 700;">How far did the 1881 Peabody Estate solve Whitechapel’s slum crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the 1875 Artisans’ Dwellings Act → George Peabody built 286 clean flats off Royal Mint Street in 1881</li><li>Weekly rents of three to six shillings in advance with strict rules → shut out penniless dockers and matchbox makers</li><li>Demolishing old rookeries pushed evicted poor families into neighbouring lodging houses → worsened nearby crowding</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the <strong>1875</strong> Artisans’ Dwellings Act → George Peabody built 286 clean flats off Royal Mint Street in <strong>1881</strong></li><li>Weekly rents of three to six shillings in advance with strict rules → shut out penniless dockers and matchbox makers</li><li>Demolishing old rookeries pushed evicted poor families into neighbouring lodging houses → worsened nearby crowding</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did Whitechapel workhouses deter destitute families?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel workhouses at South Grove and Baker’s Row split husbands, wives, and children → forced inmates into rough uniforms</li><li>Vagrants picked tarred oakum rope or broke stones for watery gruel → locals feared the workhouse like a prison</li><li>Doctor Thomas Barnardo opened a ragged school and home in 1870 → fed, clothed, and trained homeless street children</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel workhouses at South Grove and Baker’s Row split husbands, wives, and children → forced inmates into rough uniforms</li><li>Vagrants picked tarred oakum rope or broke stones for watery gruel → locals feared the workhouse like a prison</li><li>Doctor Thomas Barnardo opened a ragged school and home in <strong>1870</strong> → fed, clothed, and trained homeless street children</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1886–1889</div></td>
           <td style="width: 34%; font-weight: 700;">What did Charles Booth’s 1889 survey reveal about East End poverty?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Families stitched coats and glued matchboxes fourteen hours daily in airless rooms → earned twopence per gross during 1880s slumps</li><li>Charles Booth’s 1886–89 survey checked every East End home → shocked Britain by proving 35.7% lived in poverty</li><li>Booth’s 1889 map shaded Flower and Dean Street and Dorset Street black → marked the lowest semi-criminal class</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Families stitched coats and glued matchboxes fourteen hours daily in airless rooms → earned twopence per gross during 1880s slumps</li><li>Charles Booth’s <strong>1886–89</strong> survey checked every East End home → shocked Britain by proving <strong>35.7%</strong> lived in poverty</li><li>Booth’s <strong>1889</strong> map shaded Flower and Dean Street and Dorset Street black → marked the lowest semi-criminal class</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">Which environmental pressures drove Whitechapel residents into crime?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Jobless locals stole food or pawned coats for a fourpence bed → 1,200 poor women turned to street prostitution</li><li>Freezing dark rooms drove workers into bright pubs and gin palaces → cheap strong spirits sparked drunken brawls</li><li>Unlit alleys and maze-like rookery passages → gave muggers easy escape routes away from lone beat constables</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Jobless locals stole food or pawned coats for a fourpence bed → <strong>1,200</strong> poor women turned to street prostitution</li><li>Freezing dark rooms drove workers into bright pubs and gin palaces → cheap strong spirits sparked drunken brawls</li><li>Unlit alleys and maze-like rookery passages → gave muggers easy escape routes away from lone beat constables</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2528,13 +2551,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.</p>
       </div>
         </div>
@@ -2593,7 +2616,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–11</span>
         <span class="spec-pill">KT 5.2 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -2627,25 +2650,25 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">How did lodging houses and pubs create a fluctuating population?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 common lodging houses rented 8,500 beds nightly → housed nearly one in four Whitechapel residents</li><li>Single beds cost fourpence while poorest sleepers paid twopence → leaned across a two-penny hangover rope until dawn</li><li>Three shifts of strangers shared warm beds under false names → fluctuating residents felt zero loyalty and avoided police</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 200 common lodging houses rented <strong>8,500</strong> beds nightly → housed nearly one in four Whitechapel residents</li><li>Single beds cost fourpence while poorest sleepers paid twopence → leaned across a two-penny hangover rope until dawn</li><li>Three shifts of strangers shared warm beds under false names → fluctuating residents felt zero loyalty and avoided police</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1840s–1880s</div></td>
           <td style="width: 34%; font-weight: 700;">What prejudices faced Irish migrants settling in Whitechapel?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Irish families fleeing the 1840s Famine ran out of ship fare in London → crowded into cheap Whitechapel rookeries</li><li>Irish men dug canals, railways, and sewers as navvies → hostile papers painted them as rough, heavy-drinking fighters</li><li>Irish Fenian nationalists bombed London in 1881–85 → led Scotland Yard to form Special Branch in 1883</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Irish families fleeing the 1840s Famine ran out of ship fare in London → crowded into cheap Whitechapel rookeries</li><li>Irish men dug canals, railways, and sewers as navvies → hostile papers painted them as rough, heavy-drinking fighters</li><li>Irish Fenian nationalists bombed London in <strong>1881–85</strong> → led Scotland Yard to form Special Branch in <strong>1883</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1881–1890</div></td>
           <td style="width: 34%; font-weight: 700;">Which crisis drove 1880s Jewish migration from Eastern Europe?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Tsar Alexander II’s 1881 murder, bloody pogroms swept Eastern Europe → 30,000 Jewish refugees fled to London Docks</li><li>Yiddish-speaking families settled tightly around Brick Lane and Petticoat Lane → some streets reached 95% Jewish by 1888</li><li>Jewish charities and the Soup Kitchen gave kosher food and sewing loans → kept crime inside Jewish streets low</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After Tsar Alexander II’s <strong>1881</strong> murder, bloody pogroms swept Eastern Europe → <strong>30,000</strong> Jewish refugees fled to London Docks</li><li>Yiddish-speaking families settled tightly around Brick Lane and Petticoat Lane → some streets reached <strong>95%</strong> Jewish by <strong>1888</strong></li><li>Jewish charities and the Soup Kitchen gave kosher food and sewing loans → kept crime inside Jewish streets low</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1880s–1890s</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did migration and sweatshops spark street tensions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Desperate refugees took tiny sweatshop wages → local workers blamed newcomers for falling pay and rising East End rents</li><li>Saturday Sabbath rest and Sunday trading clashed with Christian rules → Berner Street socialist clubs alarmed police chiefs</li><li>Anti-foreigner hostility boiled into attacks on Jewish people → worsened in 1888 when papers blamed foreigners for Ripper murders</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Desperate refugees took tiny sweatshop wages → local workers blamed newcomers for falling pay and rising East End rents</li><li>Saturday Sabbath rest and Sunday trading clashed with Christian rules → Berner Street socialist clubs alarmed police chiefs</li><li>Anti-foreigner hostility boiled into attacks on Jewish people → worsened in <strong>1888</strong> when papers blamed foreigners for Ripper murders</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2665,13 +2688,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.</p>
       </div>
         </div>
@@ -2730,7 +2753,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–15</span>
         <span class="spec-pill">KT 5.3 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -2758,19 +2781,19 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1877–1888</div></td>
           <td style="width: 34%; font-weight: 700;">What weaknesses affected Metropolitan Police recruits and the early CID?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By 1885 only 13,319 Met officers guarded five million Londoners → barely 1,383 walked streets on each shift</li><li>Twenty-four shillings weekly drew rural farmhands and ex-soldiers → hard shifts caused high turnover and drinking on duty</li><li>After three senior detectives took bribes in 1877 → Howard Vincent launched the 250-strong CID in 1878</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>By <strong>1885</strong> only <strong>13,319</strong> Met officers guarded five million Londoners → barely <strong>1,383</strong> walked streets on each shift</li><li>Twenty-four shillings weekly drew rural farmhands and ex-soldiers → hard shifts caused high turnover and drinking on duty</li><li>After three senior detectives took bribes in <strong>1877</strong> → Howard Vincent launched the 250-strong CID in <strong>1878</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1886–1888</div></td>
           <td style="width: 34%; font-weight: 700;">Why did Sir Charles Warren’s military style alienate East End workers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Unlike town council forces, the Met answered to Home Secretary Henry Matthews → let ministers crush London unrest</li><li>Ex-general Sir Charles Warren became Commissioner in 1886 → forced strict army drill and heavy boots on constables</li><li>On 13 November 1887 Warren sent 4,000 police and soldiers into Trafalgar Square → injured hundreds of protesters</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Unlike town council forces, the Met answered to Home Secretary Henry Matthews → let ministers crush London unrest</li><li>Ex-general Sir Charles Warren became Commissioner in <strong>1886</strong> → forced strict army drill and heavy boots on constables</li><li>On <strong>13 November 1887</strong> Warren sent <strong>4,000</strong> police and soldiers into Trafalgar Square → injured hundreds of protesters</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">How was everyday beat policing organised inside Whitechapel’s H Division?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>H Division at Leman Street station had 575 officers for 176,000 East Enders → barely one officer per 300 residents</li><li>Each beat constable marched a fixed route at two-and-a-half miles an hour → watched shops during eight-hour shifts</li><li>Constables carried a wooden truncheon, an 1884 brass whistle, and a bullseye lantern → logged incidents in Occurrence Books</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>H Division at Leman Street station had 575 officers for <strong>176,000</strong> East Enders → barely one officer per 300 residents</li><li>Each beat constable marched a fixed route at two-and-a-half miles an hour → watched shops during eight-hour shifts</li><li>Constables carried a wooden truncheon, an <strong>1884</strong> brass whistle, and a bullseye lantern → logged incidents in Occurrence Books</li></ul></td>
         </tr>
 
         <tr>
@@ -2782,7 +2805,7 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1870–1900</div></td>
           <td style="width: 34%; font-weight: 700;">In what ways did gangs, alcohol, and rackets overwhelm H Division?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Cheap pub alcohol sparked stabbings while 1,200 women in prostitution faced violence → drained H Division’s night shifts</li><li>Pickpocket chains and protection gangs like the Bessarabian Tigers → smashed shops so scared owners never testified</li><li>Police struggled to contain violent demonstrations and anti-Jewish attacks → few English constables could speak Yiddish</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Cheap pub alcohol sparked stabbings while <strong>1,200</strong> women in prostitution faced violence → drained H Division’s night shifts</li><li>Pickpocket chains and protection gangs like the Bessarabian Tigers → smashed shops so scared owners never testified</li><li>Police struggled to contain violent demonstrations and anti-Jewish attacks → few English constables could speak Yiddish</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -2802,13 +2825,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.</p>
       </div>
         </div>
@@ -2867,7 +2890,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–19</span>
         <span class="spec-pill">KT 5.4 &bull; Paper 1 Section A: Whitechapel Historic Environment</span>
@@ -2895,13 +2918,13 @@
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Aug–Nov 1888</div></td>
           <td style="width: 34%; font-weight: 700;">How did Inspector Abberline’s detectives investigate the 1888 murders?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Inspector Abberline used sketches and Miller’s Court photos → checked over 2,000 lodging-house interviews</li><li>Coroner Wynne Baxter’s inquests checked hospitals and slaughterhouses → police handed out 80,000 handbills door-to-door</li><li>Detectives had no fingerprinting or blood-typing in 1888 → measurement cards and station phones arrived only later</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Inspector Abberline used sketches and Miller’s Court photos → checked over <strong>2,000</strong> lodging-house interviews</li><li>Coroner Wynne Baxter’s inquests checked hospitals and slaughterhouses → police handed out <strong>80,000</strong> handbills door-to-door</li><li>Detectives had no fingerprinting or blood-typing in <strong>1888</strong> → measurement cards and station phones arrived only later</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 88px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">30 Sept 1888</div></td>
           <td style="width: 34%; font-weight: 700;">Why did rivalry between the Met and City Police hinder 1888 enquiries?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel’s border split Met Police from City of London Police → H Division also resented central Scotland Yard CID</li><li>On 30 September 1888 Elizabeth Stride died in Met streets → Catherine Eddowes died inside City of London Police territory</li><li>Sir Charles Warren wiped away the Goulston Street chalk clue → feared dawn anti-Jewish riots before City detectives arrived</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Whitechapel’s border split Met Police from City of London Police → H Division also resented central Scotland Yard CID</li><li>On <strong>30 September 1888</strong> Elizabeth Stride died in Met streets → Catherine Eddowes died inside City of London Police territory</li><li>Sir Charles Warren wiped away the Goulston Street chalk clue → feared dawn anti-Jewish riots before City detectives arrived</li></ul></td>
         </tr>
 
         <tr>
@@ -2939,13 +2962,13 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
         <p><strong>Source A</strong> is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
         <p><strong>Source B</strong> is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.</p>
       </div>
         </div>
@@ -3004,7 +3027,7 @@
       </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 5 Specification Turning Points (c1870–c1900)</span>
@@ -3064,7 +3087,7 @@
       </table>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

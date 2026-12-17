@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,145 +70,379 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+          Migration in Medieval England, c800–c1500
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
-        Migration in Medieval England, c800–c1500
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">The Coppergate Helmet — Excavated Among Jorvik’s Craft Workshops (c750–775 (excavated 1982))</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">Paper 1B • Thematic Unit &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why were some medieval migrant groups welcomed with royal charters while others faced heavy taxes, violence, or the 1290 Expulsion?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (The Coppergate Helmet — Excavated Among Jorvik’s Craft Workshops (c750–775 (excavated 1982))) — Class Discussion:</strong> <em>Why were some medieval migrant groups welcomed with royal charters while others faced heavy taxes, violence, or the 1290 Expulsion?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</td>
+          <td>Norway&#39;s steep mountains and Denmark&#39;s sandy soils left families short of farmland → pushed Vikings across the North Sea</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500</td>
+          <td>False blood libel rumours spread from <strong>1144</strong> → in <strong>March 1190</strong> mobs killed around 150 Jews inside York&#39;s tower</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</td>
+          <td><strong>Eoforwic</strong> sat where the Ouse and Foss met → let Viking longships reach the North Sea via the Humber</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Case Study: The City of York Under the Vikings (Jorvik), c866–1066</td>
+          <td><strong>Eoforwic</strong> sat where the Ouse and Foss met → let Viking longships reach the North Sea via the Humber</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Section B Thematic &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the pattern of Viking settlement (c800–1066) was different from the pattern of Norman settlement after 1066. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c793–865</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Vikings move from coastal raids to settling in England after 865?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Norway&#39;s steep mountains and Denmark&#39;s sandy soils left families short of farmland → pushed Vikings across the North Sea</li><li>Mild English winters, green pastures, and silver coins → made England an attractive prize after the 793 Lindisfarne raid</li><li>In 865 Halfdan and Ivar brought the <strong>Great Heathen Army</strong> to East Anglia → warriors wintered and stayed to farm</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">878–1042</div></td>
+        <td style="width: 32%; font-weight: 700;">What patterns of settlement shaped the Danelaw after the 878 peace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>King Alfred defeated Guthrum in 878 → agreed a <strong>Danelaw</strong> border from London northwest toward Chester</li><li>Scandinavian soldiers shared out ploughland across fifteen shires → left <strong>1,500</strong> village names ending in -by and -thorpe</li><li>Scandinavian merchants boosted town growth across the <strong>Five Boroughs</strong> → later King Cnut united all England in <strong>1016</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1066 succession crisis bring Normans to conquer England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Childless Edward the Confessor died in <strong>January 1066</strong> → left rival claims between Harold Godwinson and Duke William</li><li>Pope Alexander II gave William a consecrated banner → helped recruit <strong>7,000</strong> Normans, Bretons, and Flemings</li><li>On <strong>14 October 1066</strong> William&#39;s mounted knights killed King Harold at Hastings → opened England to Norman takeover</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1066–1086</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman rule transform landownership across England by 1086?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After crushing <strong>1068–71</strong> rebellions, William seized over <strong>4,000</strong> Saxon estates → gave them to 190 French lords</li><li>By the <strong>1086</strong> <strong>Domesday Book</strong> survey, barely five per cent of land stayed English → peasants ploughed under French masters</li><li>Normans built 500 castles across towns and countryside → French merchants clustered in new boroughs at Norwich and Nottingham</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1070–c1150</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman rule across England differ from earlier Viking settlement?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Scandinavian farmers worked northern and eastern plots → mixed Old Norse words and parish life with Saxon neighbours</li><li>Normans imposed a small French-speaking ruling class everywhere → kept castle halls separate from English villages</li><li>Cross-Channel rule pulled England toward France, Flanders, and Italy → kings invited foreign masons, bankers, and merchants</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the pattern of Viking settlement (c800–1066) was different from the pattern of Norman settlement after 1066. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was the social rank and geographical spread of the settlers. Between 865 and the tenth century, tens of thousands of Viking migrants settled regionally across the northern and eastern Danelaw as ordinary peasant farmers, craftworkers, and traders in ‘-by’ villages and the Five Boroughs. By contrast, after 1066 only 10,000 to 20,000 French-speaking Normans migrated, yet they took control across every shire of England as an elite ruling class owning 95 per cent of land and 500 castles.</p>
+          <p class="wagoll-single-p">One major difference was the social rank and geographical spread of the settlers. Between 865 and the tenth century, tens of thousands of Viking migrants settled regionally across the northern and eastern Danelaw as ordinary peasant farmers, craftworkers, and traders in ‘-by’ villages and the Five Boroughs. By contrast, after 1066 only 10,000 to 20,000 French-speaking Normans migrated, yet they took control across every shire of England as an elite ruling class owning 95 per cent of land and 500 castles.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Vikings and Normans migrated to England in the period c800–c1100. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Vikings and Normans migrated to England in the period c800–c1100. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; fertile farmland and silver wealth &bull; disputed succession to the English monarchy (1066)</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, fertile farmland and silver wealth explain why Scandinavian Vikings shifted from seasonal raiding to permanent migration after 865. Population growth across Norway’s steep fjords and Denmark’s sandy plains left younger sons short of good ploughland, pushing raiders across the North Sea after Lindisfarne (793). By contrast, Anglo-Saxon England possessed mild winters, rich pastures, and sixty mints striking pure silver pennies, persuading the Great Heathen Army of 865 and later families to share out fields across the Danelaw after 878. Therefore, land shortages at home and England’s fertile soil and silver drew thousands of Vikings to settle permanently.</p>
-<p style="margin: 0 0 8px 0;">Second, the disputed succession to the English monarchy triggered large-scale Norman migration in 1066. When childless King Edward the Confessor died in January 1066 and the Witan crowned Harold Godwinson, Duke William of Normandy invaded to enforce Edward’s alleged promise and Harold’s broken oath, recruiting 7,000 Norman, Breton, and Flemish warriors with pledges of rich forfeited English estates. Consequently, royal ambition and promises of confiscated land explain why thousands of Norman knights and lords migrated to England after Hastings.</p>
-<p style="margin: 0 0 8px 0;">Finally, England’s position within Catholic Christendom and thriving urban trade brought continental churchmen, masons, and merchants alongside warriors. Pope Alexander II’s consecrated banner turned William’s invasion into a mission to reform English churches, bringing monks like Lanfranc alongside French merchants and stone-masons who settled in London and new castle boroughs at Norwich, Nottingham, and Shrewsbury. As a result, shared Catholic links and expanding town commerce explain why Vikings and Normans migrated to England across c800–c1100.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, fertile farmland and silver wealth explain why Scandinavian Vikings shifted from seasonal raiding to permanent migration after 865. Population growth across Norway’s steep fjords and Denmark’s sandy plains left younger sons short of good ploughland, pushing raiders across the North Sea after Lindisfarne (793). By contrast, Anglo-Saxon England possessed mild winters, rich pastures, and sixty mints striking pure silver pennies, persuading the Great Heathen Army of 865 and later families to share out fields across the Danelaw after 878. Therefore, land shortages at home and England’s fertile soil and silver drew thousands of Vikings to settle permanently.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, the disputed succession to the English monarchy triggered large-scale Norman migration in 1066. When childless King Edward the Confessor died in January 1066 and the Witan crowned Harold Godwinson, Duke William of Normandy invaded to enforce Edward’s alleged promise and Harold’s broken oath, recruiting 7,000 Norman, Breton, and Flemish warriors with pledges of rich forfeited English estates. Consequently, royal ambition and promises of confiscated land explain why thousands of Norman knights and lords migrated to England after Hastings.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, England’s position within Catholic Christendom and thriving urban trade brought continental churchmen, masons, and merchants alongside warriors. Pope Alexander II’s consecrated banner turned William’s invasion into a mission to reform English churches, bringing monks like Lanfranc alongside French merchants and stone-masons who settled in London and new castle boroughs at Norwich, Nottingham, and Shrewsbury. As a result, shared Catholic links and expanding town commerce explain why Vikings and Normans migrated to England across c800–c1100.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Section B Thematic &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed other European traders and craftsmen (c1270–1500). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1144–1290</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did King Edward I expel England’s Jewish community in 1290?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>False <strong>blood libel</strong> rumours spread from <strong>1144</strong> → in <strong>March 1190</strong> mobs killed around 150 Jews inside York&#39;s tower</li><li>Heavy tallages emptied Jewish savings, and the <strong>1275</strong> <strong>Statute of Jewry</strong> outlawed interest loans → ruined Jewish livelihoods</li><li>Needing a <strong>£116,000</strong> Parliament tax grant and using Lombards instead → Edward I expelled <strong>3,000</strong> Jews in <strong>July 1290</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1348–1381</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the impact of the Black Death on migrant workers after 1348?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bubonic plague killed over a third of England in <strong>1348–50</strong> → created an urgent shortage of farm and workshop workers</li><li>Landlords and masters welcomed Irish farmhands, Scottish labourers, and Dutch cobblers → saw no mass plague scapegoating</li><li>Native weavers resented royal protections for foreign masters → Londoners murdered 40–60 Flemings in the <strong>1381</strong> Peasants&#39; Revolt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1350–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the legal status of ‘alien’ affect migrants in late medieval England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>English law called anyone born abroad an <strong>alien</strong> → barred them from owning freehold land or opening retail shops</li><li>Wealthy newcomers could buy <strong>Letters of Denization</strong> from the Crown → gained property rights while poorer migrants stayed aliens</li><li>Parliament&#39;s <strong>1440</strong> <strong>Alien Subsidy</strong> taxed foreign householders for war → listed over <strong>16,000</strong> migrants, roughly one per cent</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1370–1500</div></td>
+        <td style="width: 32%; font-weight: 700;">What do the 1440 tax rolls reveal about everyday migrant life across England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1440</strong> tax rolls show migrants in every English county → Scottish shepherds north, Irish harvesters in the Midlands</li><li>In Southwark and Westminster outside guild limits → Low Countries families ran breweries, leather yards, and hat stalls</li><li>Migrant women worked as brewsters, silkwomen, and servants → most newcomers joined parish churches and married locally</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c800–c1500</div></td>
+        <td style="width: 32%; font-weight: 700;">How did medieval migrants reshape England’s language, trade, and buildings?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Old Norse gave sky, egg, and jury courts, while Normans added <strong>10,000</strong> French words → shaped Chaucer&#39;s Middle English</li><li>Flemish weavers, Lombard bankers, and Hanseatic ships → turned England into Europe&#39;s leading cloth exporter</li><li>Norman stone keeps, cathedrals, Cistercian abbeys, and Flemish brick guildhalls → permanently changed England&#39;s towns and countryside</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed other European traders and craftsmen (c1270–1500). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the monarchy’s urgent need for royal finance and customs income. Around 1070, King William I invited Jewish financiers from Rouen because Christian usury bans prevented English subjects from lending cash at interest to fund castles and cathedrals. Similarly, between the 1270s and 1474 Kings Edward I, Edward III, and Edward IV granted charters to Italian Lombard bankers and German Hanseatic Steelyard merchants so the Crown could borrow large war loans and collect higher wool and cloth customs duties.</p>
+          <p class="wagoll-single-p">One clear similarity was the monarchy’s urgent need for royal finance and customs income. Around 1070, King William I invited Jewish financiers from Rouen because Christian usury bans prevented English subjects from lending cash at interest to fund castles and cathedrals. Similarly, between the 1270s and 1474 Kings Edward I, Edward III, and Edward IV granted charters to Italian Lombard bankers and German Hanseatic Steelyard merchants so the Crown could borrow large war loans and collect higher wool and cloth customs duties.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 4 • Explain Why (18 mins • 12 Marks)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why European traders, bankers, and craftsmen migrated to England in the period c1070–c1500. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why European traders, bankers, and craftsmen migrated to England in the period c1070–c1500. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the need for royal finance &bull; the English wool industry</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q4 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) &bull; Level 2 (4–6m) &bull; Level 3 (7–9m, capped at 8/12 without own knowledge) &bull; <strong>Level 4 (10–12m): Three analytical PEEL causation paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the English Crown’s constant need for royal finance prompted kings to invite and charter specialist foreign financiers. Because medieval Church law banned Christian usury, William I invited Jewish moneylenders from Rouen around 1070, enabling financiers like Aaron of Lincoln and Licoricia of Winchester to fund castles and abbeys. When heavy tallages exhausted Jewish wealth by the 1270s, Edward I and Edward III recruited Italian Lombard banking houses such as the Riccardi and Bardi to Lombard Street, trading wool customs control for £100,000 war loans. Therefore, royal financial demands directly pulled successive groups of specialist Jewish and Italian bankers into medieval England.</p>
-<p style="margin: 0 0 8px 0;">Second, opportunities in England’s lucrative wool industry and overseas trade acted as a powerful economic magnet. Seeking to turn raw English fleeces into high-value cloth at home while escaping guild conflict and floods in Flanders, Flemish weavers led by John Kempe accepted Edward III’s 1331 and 1337 letters of protection. Simultaneously, German Hanseatic League merchants settled at London’s Steelyard and Boston under the 1303 Carta Mercatoria to exchange Baltic timber and herring for English cloth. As a result, England’s wool industry and royal trade privileges acted as a powerful economic magnet for European weavers and merchants.</p>
-<p style="margin: 0 0 8px 0;">Finally, England’s integration within Catholic Christendom facilitated smooth cross-border movement for skilled churchmen and European artisans. Shared religious and cultural networks brought French Cistercian wool-monks, Oxford scholars, Dutch hopped-beer brewers, and Roman Cosmati mosaic craftsmen into English towns. Consequently, membership of wider Christendom lowered barriers to travel and explained why specialist European traders, bankers, and craftsmen migrated to England in c1070–c1500.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, the English Crown’s constant need for royal finance prompted kings to invite and charter specialist foreign financiers. Because medieval Church law banned Christian usury, William I invited Jewish moneylenders from Rouen around 1070, enabling financiers like Aaron of Lincoln and Licoricia of Winchester to fund castles and abbeys. When heavy tallages exhausted Jewish wealth by the 1270s, Edward I and Edward III recruited Italian Lombard banking houses such as the Riccardi and Bardi to Lombard Street, trading wool customs control for £100,000 war loans. Therefore, royal financial demands directly pulled successive groups of specialist Jewish and Italian bankers into medieval England.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, opportunities in England’s lucrative wool industry and overseas trade acted as a powerful economic magnet. Seeking to turn raw English fleeces into high-value cloth at home while escaping guild conflict and floods in Flanders, Flemish weavers led by John Kempe accepted Edward III’s 1331 and 1337 letters of protection. Simultaneously, German Hanseatic League merchants settled at London’s Steelyard and Boston under the 1303 Carta Mercatoria to exchange Baltic timber and herring for English cloth. As a result, England’s wool industry and royal trade privileges acted as a powerful economic magnet for European weavers and merchants.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, England’s integration within Catholic Christendom facilitated smooth cross-border movement for skilled churchmen and European artisans. Shared religious and cultural networks brought French Cistercian wool-monks, Oxford scholars, Dutch hopped-beer brewers, and Roman Cosmati mosaic craftsmen into English towns. Consequently, membership of wider Christendom lowered barriers to travel and explained why specialist European traders, bankers, and craftsmen migrated to England in c1070–c1500.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Section B Thematic &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and craftsmen in the fourteenth and fifteenth centuries. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 Nov 866</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Ivar the Boneless and Halfdan capture Eoforwic in November 866?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Eoforwic</strong> sat where the Ouse and Foss met → let Viking longships reach the North Sea via the Humber</li><li>Old Roman roads linked the cathedral port to rich Yorkshire farms → made York the prize of northern England</li><li>Rival kings Osberht and Aella split Northumbria → Ivar and Halfdan seized York on 1 November 866 and renamed it <strong>Jorvik</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c876–930</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Viking rulers reshape Jorvik’s streets and Coppergate workshops?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Halfdan shared out Yorkshire farmland in 876 → <strong>Jorvik</strong> grew to 10,<strong>000–15</strong>,000 people, second only to London</li><li>Viking rulers piled earth banks over Roman walls and bridged the Ouse → laid out streets ending in -gate</li><li>Digs at <strong>Coppergate</strong> in <strong>1976–81</strong> uncovered fenced plots → iron-smiths, cobblers, and antler-comb makers worked in front rooms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c880–1000</div></td>
+        <td style="width: 32%; font-weight: 700;">What Coppergate finds prove Jorvik traded from Norway to Samarkand?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>York shipped wool, hides, grain, and Whitby jet down the Ouse → imported Norwegian whetstones and Shetland soapstone</li><li>Foreign ships brought German Pingsdorf wine jars, lava grindstones, and raw Baltic amber → supplied <strong>Jorvik</strong>&#39;s markets</li><li><strong>Coppergate</strong> finds include Byzantine silk, a Red Sea cowrie shell, and a Samarkand coin → prove far-reaching global trade</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c883–954</div></td>
+        <td style="width: 32%; font-weight: 700;">How did religion and coinage blend Norse and English culture in Jorvik?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Jorvik</strong> kings allied with the Archbishop of York → <strong>King Guthfrith</strong> converted around 883 and was buried in York Minster</li><li><strong>Coppergate</strong> silver pennies carried Latin St Peter prayers beside Thor&#39;s hammer → blended Christian and Norse beliefs</li><li><strong>Hogback tombstones</strong> shaped like longhouses and carved crosses → mixed Christian scenes with Viking myths and beasts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">954–1066</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tired of wars hurting trade, York leaders drove out <strong>Eric Bloodaxe</strong> in 954 → joined King Eadred&#39;s united England</li><li>York kept Scandinavian laws and Anglo-Danish earls → by <strong>AD 1000</strong> over seventy per cent of coin-makers had Norse names</li><li>William the Conqueror&#39;s twin castles and <strong>1069–70</strong> harrying broke Anglo-Danish power → street names still keep <strong>Jorvik</strong> alive</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3: Cross-Period Difference [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and craftsmen in the fourteenth and fifteenth centuries. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One sharp difference was their legal security and long-term treatment by the Crown. Thirteenth-century Jewish communities were classed as direct royal property, taxed into poverty through tallages, barred from lending by the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, fifteenth-century German Hanseatic merchants enjoyed diplomatic protection from powerful Baltic trading cities, winning permanent ownership of the London Steelyard and preferential low tariffs under Edward IV’s 1474 Treaty of Utrecht.</p>
+          <p class="wagoll-single-p">One sharp difference was their legal security and long-term treatment by the Crown. Thirteenth-century Jewish communities were classed as direct royal property, taxed into poverty through tallages, barred from lending by the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, fifteenth-century German Hanseatic merchants enjoyed diplomatic protection from powerful Baltic trading cities, winning permanent ownership of the London Steelyard and preferential low tariffs under Edward IV’s 1474 Treaty of Utrecht.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘The most significant impact of migrants in medieval England (c800–c1500) was on trade and the economy.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘The most significant impact of migrants in medieval England (c800–c1500) was on trade and the economy.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Flemish weavers and the cloth trade &bull; the Danelaw and language</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Migrants undoubtedly transformed medieval England’s trade, manufacturing, and royal finance, yet arguing that economic change was their <em>most</em> significant impact underestimates how deeply Viking and Norman settlers reshaped England’s everyday language, landownership, and built environment across every shire—making cultural and political impact equally decisive in permanence and reach.</p>
-<p style="margin: 0 0 8px 0;">In strong support of the statement, European migrants converted England from a raw-material exporter into a commercial and manufacturing power. Invited by King Edward III in 1331 and 1337, skilled Flemish weavers led by John Kempe settled in Norwich, Colchester, and York so finished woollen cloth exports overtook raw fleeces. Simultaneously, Rouen Jewish financiers (c1070–1290) such as Aaron of Lincoln, Italian Lombard bankers on Lombard Street, and German Hanseatic merchants at London’s Steelyard supplied royal war loans, Baltic naval timber, and hopped-beer and brickmaking crafts. Therefore, migrant skills clearly revolutionised medieval trade and the economy, strongly supporting the statement.</p>
-<p style="margin: 0 0 8px 0;">However, in terms of nationwide reach across every social class, cultural and linguistic transformation affected ordinary English households far more deeply than urban trade alone. After King Alfred’s 878 treaty, Scandinavian settlers across the fifteen-shire Danelaw planted over 1,500 ‘-by’ and ‘-thorpe’ villages, contributed twelve-man inquest customs, and embedded core Old Norse words such as ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’. After 1066, Norman rulers added ten thousand French words of law and government—including ‘parliament’, ‘justice’, and ‘castle’—forging Geoffrey Chaucer’s Middle English. Consequently, linguistic and cultural change reshaped daily English life more universally than commerce.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, political conquest and stone architecture permanently altered English power and town skylines for centuries. Following Hastings in 1066, William I’s 1086 Domesday Book recorded 95 per cent of land transferred to around 190 French tenants-in-chief, enforced through 500 castles including London’s White Tower alongside soaring Romanesque cathedrals at Durham and Lincoln and Cistercian wool abbeys across Yorkshire.</p>
-<p style="margin: 0 0 8px 0;">Overall, measured by lasting reach across every village and social rank, economic impact was the chief driver of fourteenth-century urban wealth, yet Viking and Norman transformations of language, governance, and the landscape had the deeper long-term impact on medieval England.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Migrants undoubtedly transformed medieval England’s trade, manufacturing, and royal finance, yet arguing that economic change was their <em>most</em> significant impact underestimates how deeply Viking and Norman settlers reshaped England’s everyday language, landownership, and built environment across every shire—making cultural and political impact equally decisive in permanence and reach.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>In strong support of the statement, European migrants converted England from a raw-material exporter into a commercial and manufacturing power. Invited by King Edward III in 1331 and 1337, skilled Flemish weavers led by John Kempe settled in Norwich, Colchester, and York so finished woollen cloth exports overtook raw fleeces. Simultaneously, Rouen Jewish financiers (c1070–1290) such as Aaron of Lincoln, Italian Lombard bankers on Lombard Street, and German Hanseatic merchants at London’s Steelyard supplied royal war loans, Baltic naval timber, and hopped-beer and brickmaking crafts. Therefore, migrant skills clearly revolutionised medieval trade and the economy, strongly supporting the statement.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, in terms of nationwide reach across every social class, cultural and linguistic transformation affected ordinary English households far more deeply than urban trade alone. After King Alfred’s 878 treaty, Scandinavian settlers across the fifteen-shire Danelaw planted over 1,500 ‘-by’ and ‘-thorpe’ villages, contributed twelve-man inquest customs, and embedded core Old Norse words such as ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’. After 1066, Norman rulers added ten thousand French words of law and government—including ‘parliament’, ‘justice’, and ‘castle’—forging Geoffrey Chaucer’s Middle English. Consequently, linguistic and cultural change reshaped daily English life more universally than commerce.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Furthermore, political conquest and stone architecture permanently altered English power and town skylines for centuries. Following Hastings in 1066, William I’s 1086 Domesday Book recorded 95 per cent of land transferred to around 190 French tenants-in-chief, enforced through 500 castles including London’s White Tower alongside soaring Romanesque cathedrals at Durham and Lincoln and Cistercian wool abbeys across Yorkshire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, measured by lasting reach across every village and social rank, economic impact was the chief driver of fourteenth-century urban wealth, yet Viking and Norman transformations of language, governance, and the landscape had the deeper long-term impact on medieval England.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f766e;">
+    <div class="q-card break-page" style="border-color: #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -250,47 +515,120 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Section B Thematic &bull; Textbook pp. 10–11</span>
       </div>
       <div class="q-title">Case Study: The City of York Under the Vikings (Jorvik), c866–1066</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
-          <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one way in which Viking settlement in ninth- and tenth-century York was similar to Flemish weaver settlement in fourteenth-century English towns. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 Nov 866</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Ivar the Boneless and Halfdan capture Eoforwic in November 866?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Eoforwic</strong> sat where the Ouse and Foss met → let Viking longships reach the North Sea via the Humber</li><li>Old Roman roads linked the cathedral port to rich Yorkshire farms → made York the prize of northern England</li><li>Rival kings Osberht and Aella split Northumbria → Ivar and Halfdan seized York on 1 November 866 and renamed it <strong>Jorvik</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c876–930</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Viking rulers reshape Jorvik’s streets and Coppergate workshops?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Halfdan shared out Yorkshire farmland in 876 → <strong>Jorvik</strong> grew to 10,<strong>000–15</strong>,000 people, second only to London</li><li>Viking rulers piled earth banks over Roman walls and bridged the Ouse → laid out streets ending in -gate</li><li>Digs at <strong>Coppergate</strong> in <strong>1976–81</strong> uncovered fenced plots → iron-smiths, cobblers, and antler-comb makers worked in front rooms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c880–1000</div></td>
+        <td style="width: 32%; font-weight: 700;">What Coppergate finds prove Jorvik traded from Norway to Samarkand?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>York shipped wool, hides, grain, and Whitby jet down the Ouse → imported Norwegian whetstones and Shetland soapstone</li><li>Foreign ships brought German Pingsdorf wine jars, lava grindstones, and raw Baltic amber → supplied <strong>Jorvik</strong>&#39;s markets</li><li><strong>Coppergate</strong> finds include Byzantine silk, a Red Sea cowrie shell, and a Samarkand coin → prove far-reaching global trade</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c883–954</div></td>
+        <td style="width: 32%; font-weight: 700;">How did religion and coinage blend Norse and English culture in Jorvik?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Jorvik</strong> kings allied with the Archbishop of York → <strong>King Guthfrith</strong> converted around 883 and was buried in York Minster</li><li><strong>Coppergate</strong> silver pennies carried Latin St Peter prayers beside Thor&#39;s hammer → blended Christian and Norse beliefs</li><li><strong>Hogback tombstones</strong> shaped like longhouses and carved crosses → mixed Christian scenes with Viking myths and beasts</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">954–1066</div></td>
+        <td style="width: 32%; font-weight: 700;">What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tired of wars hurting trade, York leaders drove out <strong>Eric Bloodaxe</strong> in 954 → joined King Eadred&#39;s united England</li><li>York kept Scandinavian laws and Anglo-Danish earls → by <strong>AD 1000</strong> over seventy per cent of coin-makers had Norse names</li><li>William the Conqueror&#39;s twin castles and <strong>1069–70</strong> harrying broke Anglo-Danish power → street names still keep <strong>Jorvik</strong> alive</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3: Cross-Period Similarity [4 Marks]</span>
+            <span class="tariff-chip">AO1: 2m + AO2: 2m</span>
+          </div>
+          <div class="stem-line">Explain one way in which Viking settlement in ninth- and tenth-century York was similar to Flemish weaver settlement in fourteenth-century English towns. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was how both migrant groups expanded urban craft manufacturing and overseas trade. In ninth- and tenth-century Jorvik, Scandinavian artisans settled along Coppergate to manufacture bone combs, leather shoes, iron tools, and amber jewellery traded across the North Sea. Similarly, in the 1330s Flemish weavers invited by Edward III settled in towns such as Norwich, Colchester, and York itself, training apprentices and boosting finished cloth exports across Europe.</p>
+          <p class="wagoll-single-p">One clear similarity was how both migrant groups expanded urban craft manufacturing and overseas trade. In ninth- and tenth-century Jorvik, Scandinavian artisans settled along Coppergate to manufacture bone combs, leather shoes, iron tools, and amber jewellery traded across the North Sea. Similarly, in the 1330s Flemish weavers invited by Edward III settled in towns such as Norwich, Colchester, and York itself, training apprentices and boosting finished cloth exports across Europe.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)</span>
-          <span class="tariff-chip">20 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 5 • How Far Do You Agree? (25 mins • 16m + 4 SPaG)</span>
+            <span class="tariff-chip">20 Marks</span>
+          </div>
+          <div class="stem-line">‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         </div>
-        <div class="stem-line">‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; rivers, farmland, and Coppergate trade &bull; Northumbrian civil war and religious cooperation</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Section B Q5/Q6 Evaluative Essay Tariff (16 Marks + 4 SPaG = 20 Marks):</strong> Level 1 (1–4m) &bull; Level 2 (5–8m, capped at 8/16 without own knowledge) &bull; Level 3 (9–12m) &bull; <strong>Level 4 (13–16m) + 4 SPaG: Sustained evaluative judgement testing stated factor against rival factors across the specified period + accurate specialist terminology.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (20 / 20 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Economic opportunity was indeed the sustaining engine that turned Jorvik into England’s second largest city between 866 and 1066, yet judged across the two centuries from initial conquest to lasting settlement, it cannot be separated from the political crisis that unlocked York’s gates in 866 and the religious cooperation that kept trade thriving.</p>
-<p style="margin: 0 0 8px 0;">First, in explaining why thousands of Scandinavian families stayed and prospered, geography and commercial opportunity were decisive. Positioned where the tidal Rivers Ouse and Foss met inside the fertile Vale of York, Eoforwic gave shallow-draught cargo ships direct access down the Humber to North Sea markets alongside Roman roads. Once Halfdan divided surrounding ploughland in 876, rural food surpluses supported 10,000 to 15,000 townsfolk along planned ‘-gate’ streets. At Coppergate, smiths, cobblers, wood-turners, and comb-makers traded wool and Whitby jet for Norwegian whetstones, Rhineland wine, Baltic amber, Red Sea cowrie shells, Byzantine silk, and Samarkand silver. Therefore, farmland and international river trade were the main engines of Jorvik’s enduring growth.</p>
-<p style="margin: 0 0 8px 0;">Second, however, military and political opportunism explains why Vikings could settle York at all. Before 866, Northumbria’s civil war between rival English kings Osberht and Aella divided local defenders fatally. Striking on All Saints’ Day, 1 November 866, while citizens filled churches, Ivar the Boneless and Halfdan easily seized York’s Roman walls and defeated both kings in March 867. Consequently, Northumbrian political division was an essential military precondition, showing economic motives alone could not have won Jorvik.</p>
-<p style="margin: 0 0 8px 0;">Finally, religious and civic compromise turned military conquest into stable long-term settlement. King Guthfrith’s Christian conversion around 883, his partnership with the Archbishop of York, St Peter pennies struck beside Thor’s hammer, and York leaders’ 954 decision to expel Eric Bloodaxe and join King Eadred’s England in return for Danelaw autonomy prevented religious strife. As a result, political pragmatism and cultural integration were vital to sustain prosperity.</p>
-<p style="margin: 0 0 8px 0;">Overall, measured across initial capture, stability, and growth, Northumbrian civil war opened York and religious compromise preserved it, yet economic opportunity remained the primary force making Jorvik a thriving Scandinavian city.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Economic opportunity was indeed the sustaining engine that turned Jorvik into England’s second largest city between 866 and 1066, yet judged across the two centuries from initial conquest to lasting settlement, it cannot be separated from the political crisis that unlocked York’s gates in 866 and the religious cooperation that kept trade thriving.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, in explaining why thousands of Scandinavian families stayed and prospered, geography and commercial opportunity were decisive. Positioned where the tidal Rivers Ouse and Foss met inside the fertile Vale of York, Eoforwic gave shallow-draught cargo ships direct access down the Humber to North Sea markets alongside Roman roads. Once Halfdan divided surrounding ploughland in 876, rural food surpluses supported 10,000 to 15,000 townsfolk along planned ‘-gate’ streets. At Coppergate, smiths, cobblers, wood-turners, and comb-makers traded wool and Whitby jet for Norwegian whetstones, Rhineland wine, Baltic amber, Red Sea cowrie shells, Byzantine silk, and Samarkand silver. Therefore, farmland and international river trade were the main engines of Jorvik’s enduring growth.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, military and political opportunism explains why Vikings could settle York at all. Before 866, Northumbria’s civil war between rival English kings Osberht and Aella divided local defenders fatally. Striking on All Saints’ Day, 1 November 866, while citizens filled churches, Ivar the Boneless and Halfdan easily seized York’s Roman walls and defeated both kings in March 867. Consequently, Northumbrian political division was an essential military precondition, showing economic motives alone could not have won Jorvik.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, religious and civic compromise turned military conquest into stable long-term settlement. King Guthfrith’s Christian conversion around 883, his partnership with the Archbishop of York, St Peter pennies struck beside Thor’s hammer, and York leaders’ 954 decision to expel Eric Bloodaxe and join King Eadred’s England in return for Danelaw autonomy prevented religious strife. As a result, political pragmatism and cultural integration were vital to sustain prosperity.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, measured across initial capture, stability, and growth, Northumbrian civil war opened York and religious compromise preserved it, yet economic opportunity remained the primary force making Jorvik a thriving Scandinavian city.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;4m Drills: 8m)</span>
@@ -396,7 +734,7 @@
         <div class="stem-line">Explain one way in which the reasons for Viking migration (c800–c1066) were similar to the reasons for Norman migration (1066–c1100). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>
+          <p class="wagoll-single-p">One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>
         </div>
 
         <div class="sub-q-header">
@@ -406,11 +744,11 @@
         <div class="stem-line">Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and financiers in the fourteenth century. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers—shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.</p>
+          <p class="wagoll-single-p">One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers—shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Section B Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes</span>
@@ -425,7 +763,7 @@
         <div class="stem-line">3 &nbsp;Explain one way in which the impact of Viking settlers on medieval England (c800–1066) was different from the impact of Flemish weavers in the fourteenth century. [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>
+          <p class="wagoll-single-p">One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>
         </div>
       </div>
 
@@ -438,14 +776,50 @@
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; rivers Ouse and Foss and North Sea trade &bull; craft workshops at Coppergate</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, York’s strategic river geography at the confluence of the Ouse and Foss turned Jorvik into the natural maritime crossroads of the Viking world. Captured by the Great Heathen Army in November 866, deep tidal access via the Humber allowed shallow-draught Scandinavian knarr cargo ships to link Jorvik directly with Dublin, Norway, Denmark, Rhineland wine ports, Baltic amber coasts, and even Silk Road silver networks.</p>
-<p style="margin: 0 0 8px 0;">Second, intensive specialist craft production reorganised along planned street tenements such as Coppergate attracted skilled migrant and local artisans alike. Excavations reveal tightly packed timber workshops turning out iron knives, padlocks, double-sided deer-antler combs, turned wooden bowls, leather shoes, glass beads, and high-purity silver pennies struck by royal moneyers—supporting a booming population of 10,000–15,000.</p>
-<p style="margin: 0 0 8px 0;">Finally, pragmatic Anglo-Scandinavian governance and religious accommodation fostered stability that encouraged merchants and families to settle permanently. Rather than destroying English institutions, Scandinavian kings partnered with the Archbishop of York, minted Christian ‘St Peter’ coins, intermarried with Northumbrian families, and farmed fertile Vale of York hinterlands to feed the growing city.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, York’s strategic river geography at the confluence of the Ouse and Foss turned Jorvik into the natural maritime crossroads of the Viking world. Captured by the Great Heathen Army in November 866, deep tidal access via the Humber allowed shallow-draught Scandinavian knarr cargo ships to link Jorvik directly with Dublin, Norway, Denmark, Rhineland wine ports, Baltic amber coasts, and even Silk Road silver networks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, intensive specialist craft production reorganised along planned street tenements such as Coppergate attracted skilled migrant and local artisans alike. Excavations reveal tightly packed timber workshops turning out iron knives, padlocks, double-sided deer-antler combs, turned wooden bowls, leather shoes, glass beads, and high-purity silver pennies struck by royal moneyers—supporting a booming population of 10,000–15,000.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, pragmatic Anglo-Scandinavian governance and religious accommodation fostered stability that encouraged merchants and families to settle permanently. Rather than destroying English institutions, Scandinavian kings partnered with the Archbishop of York, minted Christian ‘St Peter’ coins, intermarried with Northumbrian families, and farmed fertile Vale of York hinterlands to feed the growing city.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

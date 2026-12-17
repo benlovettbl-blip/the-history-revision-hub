@@ -16,6 +16,13 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { PDFDocument } = require('pdf-lib');
+const {
+  cleanEsc,
+  cleanStrip,
+  highlightScanAnchors,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 
 const { buildBookletConfig: buildMedieval } = require('./render_medicine_medieval_twopage_workbook.cjs');
 const { buildBookletConfig: buildRenaissance } = require('./render_medicine_renaissance_twopage_workbook.cjs');
@@ -59,100 +66,11 @@ const WF_ANCHOR_DATES = [
   { date: 'Nov 1917', event: 'Cambrai: Captain Oswald Robertson operates first pre-stored refrigerated Blood Bank' },
 ];
 
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function stripTags(s) {
-  return String(s ?? '')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function sanitizeInlineModelHtml(html) {
-  let s = String(html || '').trim();
-  if (!s) return '';
-  const tokens = [];
-  const keepTag = (tag) => {
-    const idx = tokens.length;
-    tokens.push(tag);
-    return `__SAFE_TAG_${idx}__`;
-  };
-  s = s.replace(/<\/?(strong|em|b|i)\s*>/gi, (m) => keepTag(m.toLowerCase()));
-  s = s.replace(/<br\s*\/?>/gi, () => keepTag('<br>'));
-  s = s.replace(/<[^>]+>/g, ' ');
-  s = s.replace(/\s+/g, ' ').trim();
-  s = s.replace(/\s+([.,;:!?])/g, '$1');
-  s = esc(s);
-  s = s.replace(/__SAFE_TAG_(\d+)__/g, (_, i) => tokens[Number(i)] || '');
-  return s.replace(/(?:\s*<br>\s*){3,}/g, '<br><br>').trim();
-}
-
-function getParagraphLabels(mode, count) {
-  if (mode === 'explain_why_12') {
-    const labels = [
-      'Paragraph 1 — Reason 1',
-      'Paragraph 2 — Reason 2',
-      'Paragraph 3 — Reason 3 (Own Knowledge)',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  if (mode === 'evaluative_essay_16m') {
-    const labels = [
-      'Introduction — Line of Argument',
-      'Paragraph 1 — Stated Factor',
-      'Paragraph 2 — Competing Factor',
-      'Paragraph 3 — Further Factor / Criteria',
-      'Conclusion — Sustained Verdict',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  if (mode === 'utility_8m') {
-    const labels = [
-      'Source A — Content, Provenance & Context',
-      'Source B — Content, Provenance & Context',
-      'Overall Comparison',
-    ];
-    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
-  }
-  return Array.from({ length: count }, (_, i) => `Paragraph ${i + 1}`);
-}
+const esc = cleanEsc;
+const stripTags = cleanStrip;
 
 function formatModelProseHtml(text, mode = 'short') {
-  const raw = String(text || '').trim();
-  if (!raw) return '';
-  let paras = [];
-  if (/<p\b/i.test(raw)) {
-    const matches = [...raw.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => m[1]);
-    if (matches.length) {
-      paras = matches;
-    } else {
-      paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
-    }
-  } else {
-    paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
-  }
-  const cleanParas = paras.map(sanitizeInlineModelHtml).filter(Boolean);
-  if (!cleanParas.length) return '';
-  if (cleanParas.length === 1) {
-    return `<p class="wagoll-single-p">${cleanParas[0]}</p>`;
-  }
-  const labels = getParagraphLabels(mode, cleanParas.length);
-  return cleanParas
-    .map(
-      (p, idx) => `
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">${esc(labels[idx])}</div>
-        <p>${p}</p>
-      </div>`,
-    )
-    .join('\n');
+  return formatSpacedModelHtml(text, '#991b1b', mode);
 }
 
 function renderStageCribTable(lessonId, stages, startPage) {
@@ -164,7 +82,7 @@ function renderStageCribTable(lessonId, stages, startPage) {
   const rowsHtml = (stages || wbStages)
     .map((st, idx) => {
       const cribObj = stageCribArr[idx] || {};
-      const bullets = (cribObj.passage || []).map((p) => `<li>${esc(p.bullet)}</li>`).join('');
+      const bullets = (cribObj.passage || []).map((p) => `<li>${highlightScanAnchors(p.bullet)}</li>`).join('');
       const stData = wbStages[idx] || {};
       const badge = isThematic
         ? st.theme || stData.theme || st.dates || st.date || ''
@@ -226,7 +144,7 @@ function renderThematicLessonMarkScheme(cfg, idxInEra, ktNum) {
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.`;
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. ${p1}–${p3}</span>
         <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -325,7 +243,7 @@ function renderEraBookletBody(eraMeta) {
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">${esc(stripTags(booklet.dateRange))}</span>
@@ -420,7 +338,7 @@ function renderWesternFrontBody() {
     const q1c = (cfg.q1Features && cfg.q1Features.c && cfg.q1Features.c.q) || '';
 
     out += `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. ${p1}–${p4}</span>
         <span class="spec-pill">KT 5.${cfg.lessonNum} &bull; Paper 1 Section A Historic Environment</span>
@@ -520,6 +438,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    ${buildGcseNqtPrintCss('#991b1b')}
   </style>
 </head>
 <body>

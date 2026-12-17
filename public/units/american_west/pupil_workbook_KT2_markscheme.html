@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,139 +70,359 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 2: Development of the Plains, c1862–c1876
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 2: Development of the Plains, c1862–c1876
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">US Peace Commissioners & Lakota Leaders at Fort Laramie, May 1868 (May 1868)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • Edexcel 1HI0/P3 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>Why did the 1868 Second Fort Laramie Treaty appear to be a major triumph for Red Cloud yet contain hidden seeds of future conflict?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (US Peace Commissioners &amp; Lakota Leaders at Fort Laramie, May 1868 (May 1868)) — Class Discussion:</strong> <em>Why did the 1868 Second Fort Laramie Treaty appear to be a major triumph for Red Cloud yet contain hidden seeds of future conflict?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Railroads, the 1862 Homestead Act &amp; Farming Solutions</td>
+          <td>The <strong>1862</strong> <strong>Pacific Railroad Act</strong> chartered Union Pacific and Central Pacific → gave huge loans and chequerboard land grants</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Growth of Ranching, Cowboys &amp; Cattle Barons</td>
+          <td>In <strong>1865</strong> five million Texas Longhorns roamed free → $4 steers fetched $40 in northern meatpacking cities like Chicago</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Law &amp; Order in Cow Towns &amp; Railroad Settlements</td>
+          <td>Temporary <strong>Hell on Wheels</strong> camps followed rail crews west → saloons, brothels, and tricksters brought shootings before courts arrived</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Plains Wars &amp; Changing Indigenous Lives, 1862–75</td>
+          <td>Railroads cut across buffalo migration trails and carried white hide hunters → wrecked Indigenous Plains self-sufficiency</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Railroads, the 1862 Homestead Act & Farming Solutions</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Railroads, the 1862 Homestead Act &amp; Farming Solutions</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Timber Culture Act (1873). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1862–69</div></td>
+        <td style="width: 32%; font-weight: 700;">How did federal backing build the First Transcontinental Railroad?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1862</strong> <strong>Pacific Railroad Act</strong> chartered Union Pacific and Central Pacific → gave huge loans and chequerboard land grants</li><li>Twelve thousand Chinese workers blasted Sierra Nevada tunnels → Irish migrants and veterans laid prairie rails across Nebraska</li><li>Tracks joined at Promontory Summit in <strong>1869</strong> → railroad firms sold <strong>200 million</strong> acres directly to settlers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1862–76</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the aims and limitations of the 1862 Homestead Act?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1862</strong> <strong>Homestead Act</strong> offered 160 acres for a $10 fee → required five years of residence and farming</li><li>On dry plains, 160 acres could not feed a family → equipping a farm still cost nearly $<strong>1,000</strong></li><li>Settlers claimed six million acres by <strong>1876</strong> → yet rich speculators used dummy claimants to grab river land</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1862–73</div></td>
+        <td style="width: 32%; font-weight: 700;">How did homesteaders adapt housing and use the 1873 Timber Culture Act?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Without trees, families built sod houses from grass bricks and burned buffalo chips → roofs leaked mud and harboured snakes</li><li>Scarce clean water spread typhoid fever → insects, blizzards, and isolation pushed many homesteaders to give up</li><li>The <strong>1873</strong> <strong>Timber Culture Act</strong> offered 160 more acres for planting trees → yet drought killed millions of saplings</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1868–76</div></td>
+        <td style="width: 32%; font-weight: 700;">How did new technology and methods make Plains farming viable?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Deere steel ploughs sliced tough grass roots → Halladay wind pumps pulled deep water up to parched Kansas farms</li><li>Joseph Glidden patented <strong>barbed wire</strong> in <strong>November 1874</strong> → let settlers fence crops against roaming cattle without wood</li><li>Russian migrants brought hardy Turkey Red wheat → <strong>dry farming</strong> trapped soil moisture beneath a fine dust layer</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">By 1876</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were railroads even more influential than the Homestead Act?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Railroad agents advertised across Europe and offered credit loans → families bought trackside land faster than free homesteads</li><li>Trains hauled eastern windmills, wire, and timber west → carried prairie grain and cattle east to Chicago markets</li><li>Over half of early homesteaders quit before proving up → yet rails and wire turned buffalo range into farms</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Timber Culture Act (1873). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Timber Culture Act of 1873 was that Plains homesteaders could double their landholdings to a more viable 320 acres. Because 160 dry acres under the 1862 Homestead Act could rarely sustain a family, Congress offered 160 extra free acres to settlers who planted 40 acres of trees as windbreaks. Although drought killed many saplings and speculators abused claims, 320-acre farms helped families survive.</p>
+          <p class="wagoll-single-p">One consequence of the Timber Culture Act of 1873 was that Plains homesteaders could double their landholdings to a more viable 320 acres. Because 160 dry acres under the 1862 Homestead Act could rarely sustain a family, Congress offered 160 extra free acres to settlers who planted 40 acres of trees as windbreaks. Although drought killed many saplings and speculators abused claims, 320-acre farms helped families survive.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Pacific Railroad Act (1862) and the First Transcontinental Railroad (1869) for the settlement of the West. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Pacific Railroad Act (1862) and the First Transcontinental Railroad (1869) for the settlement of the West. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Pacific Railroad Act (1862) and completion of the First Transcontinental Railroad at Promontory Summit in 1869 were important for the settlement of the West because railroad land sales and rapid transport drew hundreds of thousands of migrants onto the Great Plains. Granted 200 million acres of federal land alongside the tracks, companies like the Union Pacific opened land bureaus across Britain, Germany, and Scandinavia offering ten-year credit loans while cutting travel time from a hazardous five-month wagon trek to less than a week. Consequently, federal railroad grants and rapid rail transit directly accelerated the settlement of the West, drawing more Plains families to railroad plots near depots than to isolated free homesteads.</p>
-<p style="margin: 0 0 8px 0;">Second, the expanding railroad network was also important for western settlement because it provided the industrial and commercial lifeline that made treeless Plains farming economically viable. Trains hauled eastern timber, steel sod-buster ploughs, Halladay wind-powered water pumps, and Joseph Glidden’s barbed wire directly out to Kansas and Nebraska farmers so they could overcome tough sod, deep groundwater, and lack of wood. Simultaneously, railroads carried Turkey Red wheat and western cattle back to booming Chicago and eastern markets, turning subsistence prairie plots into profitable commercial farms. Thus, the First Transcontinental Railroad proved decisive for the permanent settlement of the West by linking prairie farms to national markets and turning subsistence homesteads into viable enterprises.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Pacific Railroad Act (1862) and completion of the First Transcontinental Railroad at Promontory Summit in 1869 were important for the settlement of the West because railroad land sales and rapid transport drew hundreds of thousands of migrants onto the Great Plains. Granted 200 million acres of federal land alongside the tracks, companies like the Union Pacific opened land bureaus across Britain, Germany, and Scandinavia offering ten-year credit loans while cutting travel time from a hazardous five-month wagon trek to less than a week. Consequently, federal railroad grants and rapid rail transit directly accelerated the settlement of the West, drawing more Plains families to railroad plots near depots than to isolated free homesteads.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the expanding railroad network was also important for western settlement because it provided the industrial and commercial lifeline that made treeless Plains farming economically viable. Trains hauled eastern timber, steel sod-buster ploughs, Halladay wind-powered water pumps, and Joseph Glidden’s barbed wire directly out to Kansas and Nebraska farmers so they could overcome tough sod, deep groundwater, and lack of wood. Simultaneously, railroads carried Turkey Red wheat and western cattle back to booming Chicago and eastern markets, turning subsistence prairie plots into profitable commercial farms. Thus, the First Transcontinental Railroad proved decisive for the permanent settlement of the West by linking prairie farms to national markets and turning subsistence homesteads into viable enterprises.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Growth of Ranching, Cowboys & Cattle Barons</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Growth of Ranching, Cowboys &amp; Cattle Barons</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1865–66</div></td>
+        <td style="width: 32%; font-weight: 700;">Why could Texas ranchers not drive cattle straight into Missouri in 1865?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1865</strong> five million Texas Longhorns roamed free → $4 steers fetched $40 in northern meatpacking cities like Chicago</li><li>When Texas drovers marched north toward Sedalia in <strong>1866</strong> → angry Missouri homesteaders blocked trails with guns</li><li>Longhorns carried ticks spreading fatal <strong>Texas fever</strong> → Missouri and Kansas passed strict quarantine laws barring Texas herds</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1866–72</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Goodnight, Loving, and McCoy unlock new cattle markets?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Charles Goodnight and Oliver Loving blazed a western trail in <strong>1866</strong> → sold beef to forts and invented the <strong>chuckwagon</strong></li><li>Joseph McCoy built Abilene stockyards on the Kansas Pacific line in <strong>1867</strong> → stood safely west of quarantine borders</li><li>Over 1.<strong>5 million</strong> cattle shipped east from Abilene by <strong>1872</strong> → launched the profitable Beef Bonanza</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1861–76</div></td>
+        <td style="width: 32%; font-weight: 700;">How did John Iliff pioneer open-range ranching in Colorado?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>John Iliff grazed <strong>26,000</strong> steers year-round along the South Platte → proved cattle survived northern winters without drives</li><li>Iliff supplied Denver miners, Union Pacific crews, and Lakota agencies → crossbred tough Longhorns with meatier Hereford bulls</li><li>Eastern investors and refrigerated railcars backed <strong>cattle barons</strong> → vast open-range ranches spread across Wyoming and Montana</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1866–80</div></td>
+        <td style="width: 32%; font-weight: 700;">How did cowboys’ work change as open-range ranches replaced long drives?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Twelve-man crews guided <strong>2,500</strong> cattle for eighteen hours a day → faced stampedes, quicksand, and rustlers for low wages</li><li>Around a quarter of trail riders were Black cowboys → Nat Love and others worked beside Mexican vaqueros</li><li>On northern ranches, cowboys lived in strict bunkhouses → branded spring calves, hauled winter hay, and mended barbed wire</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1870–76</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did bitter disputes erupt between ranchers and homesteaders?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rich <strong>cattle barons</strong> bought narrow strips along streams → fenced off water across huge public grazing ranges</li><li>Homesteaders strung Glidden barbed wire across creeks and trails → ranchers accused smallholders of rustling unbranded calves</li><li>Kansas pushed quarantine lines west to Dodge City by <strong>1876</strong> → angry cowboys cut farmers wire fences at night</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One consequence of Joseph McCoy building 3,000-head stockyards and the Drovers Hotel beside the Kansas Pacific Railroad at Abilene in 1867—just west of the Texas fever quarantine line—was the launch of the Long Drive boom along the Chisholm Trail. By giving Texas ranchers safe rail access to Chicago meatpackers where $4 Longhorns sold for $40, Abilene shipped over 1.5 million cattle east between 1867 and 1872 and sparked the Beef Bonanza.</p></p>
+          <p class="wagoll-single-p">One consequence of Joseph McCoy building 3,000-head stockyards and the Drovers Hotel beside the Kansas Pacific Railroad at Abilene in 1867—just west of the Texas fever quarantine line—was the launch of the Long Drive boom along the Chisholm Trail. By giving Texas ranchers safe rail access to Chicago meatpackers where $4 Longhorns sold for $40, Abilene shipped over 1.5 million cattle east between 1867 and 1872 and sparked the Beef Bonanza.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of McCoy for the development of the cattle industry. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of McCoy for the development of the cattle industry. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Joseph McCoy was important for the development of the cattle industry because his creation of Abilene in 1867 solved the Texas fever quarantine deadlock blocking southern cattle from northern railroads. By building stockyards for 3,000 head, loading chutes, and the Drovers Hotel on the Kansas Pacific Railroad west of settled Kansas farms—and sending agents south to map the Chisholm Trail—McCoy gave Texas ranchers a safe, reliable railhead. Over 1.5 million cattle passed through Abilene by 1872. Therefore, McCoy was pivotal for the development of the cattle industry because Abilene bypassed quarantine barriers and opened lucrative northern rail markets to Texas cattlemen.</p>
-<p style="margin: 0 0 8px 0;">Second, McCoy was also important because Abilene proved the immense profitability of rail-shipped western beef, transforming ranching into a major capitalist industry. Seeing steers bought for $4 in Texas sell for $40 in Chicago drew millions of dollars in eastern and British investment ("Beef Bonanza"), spurred rival Kansas cow towns such as Ellsworth and Dodge City, and accelerated Chicago’s refrigerated meatpacking boom. As a result, McCoy’s enterprise transformed the development of the cattle industry from regional Texas herding into a nationwide commercial boom.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Joseph McCoy was important for the development of the cattle industry because his creation of Abilene in 1867 solved the Texas fever quarantine deadlock blocking southern cattle from northern railroads. By building stockyards for 3,000 head, loading chutes, and the Drovers Hotel on the Kansas Pacific Railroad west of settled Kansas farms—and sending agents south to map the Chisholm Trail—McCoy gave Texas ranchers a safe, reliable railhead. Over 1.5 million cattle passed through Abilene by 1872. Therefore, McCoy was pivotal for the development of the cattle industry because Abilene bypassed quarantine barriers and opened lucrative northern rail markets to Texas cattlemen.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, McCoy was also important because Abilene proved the immense profitability of rail-shipped western beef, transforming ranching into a major capitalist industry. Seeing steers bought for $4 in Texas sell for $40 in Chicago drew millions of dollars in eastern and British investment (&quot;Beef Bonanza&quot;), spurred rival Kansas cow towns such as Ellsworth and Dodge City, and accelerated Chicago’s refrigerated meatpacking boom. As a result, McCoy’s enterprise transformed the development of the cattle industry from regional Texas herding into a nationwide commercial boom.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Law & Order in Cow Towns & Railroad Settlements</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Law &amp; Order in Cow Towns &amp; Railroad Settlements</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1866–72</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did railroads and cattle drives create turbulent new frontier towns?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Temporary <strong>Hell on Wheels</strong> camps followed rail crews west → saloons, brothels, and tricksters brought shootings before courts arrived</li><li>Every autumn, young Texas drovers rode into Kansas <strong>cow towns</strong> → carried full wages and Colt revolvers into saloons</li><li>Confederate Civil War resentments lingered among drovers → turned Abilene and Dodge City saloons into seasonal battlegrounds</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1870–72</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Thomas Smith and Wild Bill Hickok tackle crime in Abilene?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Abilene built a stone jail and passed <strong>gun-control ordinances</strong> → hired ex-policeman Thomas Smith in <strong>1870</strong></li><li>Smith patrolled unarmed and knocked down troublemakers with his fists → kept peace until murdered in <strong>November 1870</strong></li><li>Famous gunfighter <strong>Wild Bill Hickok</strong> gambled often and accidentally shot his deputy → Abilene dismissed him and banned drives</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1866–75</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did railroad companies hire private Pinkerton detectives?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Outlaw gangs like the Reno and James-Younger gangs robbed express trains → blew open payroll safes at lonely stops</li><li>Bandits galloped across county and state lines → local sheriffs had zero legal power to chase them further</li><li>Railroads hired Pinkerton detectives using telegraphs and undercover agents → heavy-handed raids in <strong>1875</strong> angered Missouri locals</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1875–80</div></td>
+        <td style="width: 32%; font-weight: 700;">How did town ordinances and federal courts strengthen western law?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Dodge City enforced a Dead Line gun ban north of the tracks → taxed saloons to pay deputies like Wyatt Earp</li><li>From <strong>1875</strong>, Judge Isaac Parker at Fort Smith commissioned 200 US Deputy Marshals → policed lawless Indian Territory</li><li>Formerly enslaved marshal <strong>Bass Reeves</strong> spoke three Indigenous languages → tracked and arrested over <strong>3,000</strong> felons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">By 1876</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did permanent settlement reduce cow-town crime more than gunfighters?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Homesteaders, shopkeepers, and temperance groups soon outnumbered cowboys → elected councils closed cattle yards and banned guns</li><li>Low deputy pay still tempted officers into saloon rackets → vigilantes lynched captured Reno Gang suspects in <strong>1868</strong></li><li>Boomtown cash often outpaced weak courts → wealthy ranchers soon dragged county sheriffs into violent range feuds</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the growth of cow towns like Abilene between 1867 and 1872 was acute seasonal saloon violence that forced local leaders to pioneer strict gun-control laws. Every autumn armed, freshly paid Texas cowboys flooded saloons, prompting Mayor Joseph McCoy to ban firearms in town and hire marshals Thomas Smith (1870) and Wild Bill Hickok (1871). Ultimately, Hickok’s fatal shootout led residents to ban Texas cattle drives in 1872.</p>
+          <p class="wagoll-single-p">One consequence of the growth of cow towns like Abilene between 1867 and 1872 was acute seasonal saloon violence that forced local leaders to pioneer strict gun-control laws. Every autumn armed, freshly paid Texas cowboys flooded saloons, prompting Mayor Joseph McCoy to ban firearms in town and hire marshals Thomas Smith (1870) and Wild Bill Hickok (1871). Ultimately, Hickok’s fatal shootout led residents to ban Texas cattle drives in 1872.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]</div>
-        <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Marshal Thomas "Bear River" Smith (1870) &bull; banning Texas cattle drives (1872)</div>
+        <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Marshal Thomas &quot;Bear River&quot; Smith (1870) &bull; banning Texas cattle drives (1872)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Attempts to establish law and order in Abilene began in 1870 because booming autumn cattle drives threatened to destroy the town’s respectability and trade. After anarchic seasons in 1867–69 when thousands of armed Texas cowboys rode off the Chisholm Trail with full wages, Colt revolvers, and lingering Civil War bitterness against Northerners, cow-town saloons erupted in frequent shootings. Determined to curb this chaos, Mayor Joseph McCoy built a stone jail, passed gun-control ordinances banning firearms inside town limits, and hired former New York policeman Thomas "Bear River" Smith as town marshal in 1870.</p><p>Smith’s firm, non-lethal policing initially succeeded, as he patrolled unarmed and used his fists rather than gunplay to enforce the firearm ban. However, when Smith was murdered while serving a warrant in November 1870, town leaders panicked that violence would return and shifted toward hiring a feared gunfighter. Consequently, in April 1871 Abilene appointed James Butler "Wild Bill" Hickok at $150 a month plus a share of arrest fines.</p><p>Yet relying on a celebrity gunfighter backfired badly. Hickok spent hours gambling in the Alamo Saloon and, during an October 1871 gunfight with Texas gambler Phil Coe, accidentally shot dead his own deputy, Mike Williams. This fatal blunder convinced growing numbers of settled homesteader families, shopkeepers, churches, and temperance groups that cattle-drive profits were not worth constant bloodshed. As a result, taxpaying voters backed a council that dismissed Hickok and banned Texas cattle drives from Abilene in 1872, pushing the cattle trade westward.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Attempts to establish law and order in Abilene began in 1870 because booming autumn cattle drives threatened to destroy the town’s respectability and trade. After anarchic seasons in 1867–69 when thousands of armed Texas cowboys rode off the Chisholm Trail with full wages, Colt revolvers, and lingering Civil War bitterness against Northerners, cow-town saloons erupted in frequent shootings. Determined to curb this chaos, Mayor Joseph McCoy built a stone jail, passed gun-control ordinances banning firearms inside town limits, and hired former New York policeman Thomas &quot;Bear River&quot; Smith as town marshal in 1870.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Smith’s firm, non-lethal policing initially succeeded, as he patrolled unarmed and used his fists rather than gunplay to enforce the firearm ban. However, when Smith was murdered while serving a warrant in November 1870, town leaders panicked that violence would return and shifted toward hiring a feared gunfighter. Consequently, in April 1871 Abilene appointed James Butler &quot;Wild Bill&quot; Hickok at $150 a month plus a share of arrest fines.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Yet relying on a celebrity gunfighter backfired badly. Hickok spent hours gambling in the Alamo Saloon and, during an October 1871 gunfight with Texas gambler Phil Coe, accidentally shot dead his own deputy, Mike Williams. This fatal blunder convinced growing numbers of settled homesteader families, shopkeepers, churches, and temperance groups that cattle-drive profits were not worth constant bloodshed. As a result, taxpaying voters backed a council that dismissed Hickok and banned Texas cattle drives from Abilene in 1872, pushing the cattle trade westward.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 2 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -244,44 +495,105 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 2.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">Plains Wars & Changing Indigenous Lives, 1862–75</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Plains Wars &amp; Changing Indigenous Lives, 1862–75</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of gold prospecting in 1874 for Indigenous peoples of the Plains. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1862–75</div></td>
+        <td style="width: 32%; font-weight: 700;">How did railroads, cattle, and gold rushes threaten Plains nations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Railroads cut across buffalo migration trails and carried white hide hunters → wrecked Indigenous Plains self-sufficiency</li><li>Open-range cattle stripped prairie grass across Cheyenne, Comanche, and Arapaho hunting grounds → starved wild game</li><li>Montana gold sparked the <strong>Bozeman Trail</strong> across Lakota treaty land → corrupt reservation agents withheld promised food</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1862</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused Little Crow’s War in Minnesota in August 1862?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In summer <strong>1862</strong>, cutworms ruined Dakota crops and agents held back food → Andrew Myrick mocked let them eat grass</li><li>Little Crow reluctantly led starving Dakota warriors against stores and Fort Ridgely → over 600 settlers and soldiers died</li><li>Union troops crushed the uprising → Lincoln hanged 38 Dakota men at Mankato and expelled survivors to Crow Creek</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1864</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Sand Creek Massacre destroy trust across the Plains?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Colorado gold forced Cheyenne chiefs into the <strong>1861</strong> Treaty of Fort Wise → Dog Soldiers raided stagecoaches for food</li><li>Black Kettle camped at Sand Creek under US truce flags → Colonel Chivington attacked at dawn on <strong>29 November 1864</strong></li><li>Militia killed over 150 mostly women and children despite Captain Soule refusal → proved US peace flags meant death</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1866–68</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Red Cloud force Washington to sign the 1868 treaty?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Washington built <strong>Bozeman Trail</strong> forts during talks in <strong>1866</strong> → Red Cloud walked out and united <strong>3,000</strong> warriors</li><li>Crazy Horse lured Captain Fetterman eighty-one soldiers into ambush in <strong>December 1866</strong> → wiped out the whole force</li><li>Washington abandoned the Bozeman forts in <strong>1868</strong> → <strong>second Fort Laramie Treaty</strong> guaranteed Pahá Sápa inside the Great Sioux Reservation</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1869–75</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had peace broken down again across the Black Hills by 1875?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>President Grant appointed Seneca general Ely Parker and Quaker agents → yet branded off-reservation bands as military hostiles</li><li>Congress stopped treating Indigenous nations as independent powers in <strong>1871</strong> → opened the way for imposed federal laws</li><li>Custer <strong>1874</strong> expedition confirmed gold in Pahá Sápa → miners invaded treaty land and Washington ordered bands in by <strong>1876</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of gold prospecting in 1874 for Indigenous peoples of the Plains. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One consequence of gold prospecting following Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p></p>
+          <p class="wagoll-single-p">One consequence of gold prospecting following Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Sand Creek Massacre (1864) for relations between the US government and Indigenous peoples of the Plains. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the Sand Creek Massacre (1864) for relations between the US government and Indigenous peoples of the Plains. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the Sand Creek Massacre of 29 November 1864 was important for relations between the US government and Indigenous peoples of the Plains because it shattered trust in peaceful negotiation and ignited widespread retaliatory warfare. Even though Cheyenne chief Black Kettle had camped at Big Sandy Creek under promised army protection flying a US flag and white truce flag, Colonel John Chivington’s Colorado militia slaughtered over 150 mostly women, children, and elders. Survivors fled to Dog Soldier warrior camps with proof that peace treaties offered zero safety, triggering fierce raids across Colorado stage trails. Consequently, the Sand Creek Massacre shattered diplomatic trust and poisoned relations between the US government and Plains nations, plunging the frontier into retaliatory warfare.</p>
-<p style="margin: 0 0 8px 0;">Second, the atrocity was also important because eyewitness testimony—such as Captain Silas Soule’s refusal to fire—horrified Congress and reshaped federal policy toward reservations. Official inquiries condemned Chivington’s massacre as a national disgrace and convinced lawmakers that frontier volunteer militias were provoking costly wars, leading Washington to establish the 1867–68 Indian Peace Commission, sign the Medicine Lodge and second Fort Laramie treaties, and launch President Grant’s 1869 Peace Policy. Thus, congressional outrage over Sand Creek temporarily redirected relations between the US government and Indigenous peoples away from militia violence towards negotiated reservation treaties.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the Sand Creek Massacre of 29 November 1864 was important for relations between the US government and Indigenous peoples of the Plains because it shattered trust in peaceful negotiation and ignited widespread retaliatory warfare. Even though Cheyenne chief Black Kettle had camped at Big Sandy Creek under promised army protection flying a US flag and white truce flag, Colonel John Chivington’s Colorado militia slaughtered over 150 mostly women, children, and elders. Survivors fled to Dog Soldier warrior camps with proof that peace treaties offered zero safety, triggering fierce raids across Colorado stage trails. Consequently, the Sand Creek Massacre shattered diplomatic trust and poisoned relations between the US government and Plains nations, plunging the frontier into retaliatory warfare.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the atrocity was also important because eyewitness testimony—such as Captain Silas Soule’s refusal to fire—horrified Congress and reshaped federal policy toward reservations. Official inquiries condemned Chivington’s massacre as a national disgrace and convinced lawmakers that frontier volunteer militias were provoking costly wars, leading Washington to establish the 1867–68 Indian Peace Commission, sign the Medicine Lodge and second Fort Laramie treaties, and launch President Grant’s 1869 Peace Policy. Thus, congressional outrage over Sand Creek temporarily redirected relations between the US government and Indigenous peoples away from militia violence towards negotiated reservation treaties.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; Consequence Drills: 8m)</span>
@@ -387,7 +699,7 @@
         <div class="stem-line">Explain one consequence of the Timber Culture Act (1873). [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Timber Culture Act (1873) was that existing homesteaders could double their farms from 160 to 320 acres free of charge if they planted trees across 40 acres. Although dry prairie winds killed many saplings before requirements were eased in 1878, larger 320-acre holdings made semi-arid grain farming far more viable while enabling land speculators to snap up extra public plots.</p>
+          <p class="wagoll-single-p">One consequence of the Timber Culture Act (1873) was that existing homesteaders could double their farms from 160 to 320 acres free of charge if they planted trees across 40 acres. Although dry prairie winds killed many saplings before requirements were eased in 1878, larger 320-acre holdings made semi-arid grain farming far more viable while enabling land speculators to snap up extra public plots.</p>
         </div>
 
         <div class="sub-q-header">
@@ -397,11 +709,11 @@
         <div class="stem-line">Explain one consequence of Little Crow’s War (1862). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of Little Crow’s War in Minnesota between August and December 1862—sparked by withheld annuities and agency starvation—was harsh federal retribution and forced mass expulsion of the Santee Dakota. After military trials, 38 Dakota men were hanged at Mankato in the largest mass execution in US history, and Congress cancelled Dakota treaties, expelling surviving families onto the barren Crow Creek reservation.</p>
+          <p class="wagoll-single-p">One consequence of Little Crow’s War in Minnesota between August and December 1862—sparked by withheld annuities and agency starvation—was harsh federal retribution and forced mass expulsion of the Santee Dakota. After military trials, 38 Dakota men were hanged at Mankato in the largest mass execution in US history, and Congress cancelled Dakota treaties, expelling surviving families onto the barren Crow Creek reservation.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -419,9 +731,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the May 1862 Homestead Act was a major surge in diverse family settlement across the Great Plains, particularly in Nebraska and Kansas after the Civil War ended. By offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans from 1866—over 600,000 claims were filed, turning former open grassland into fenced farm counties.</p>
+          <p class="wagoll-single-p">One consequence of the May 1862 Homestead Act was a major surge in diverse family settlement across the Great Plains, particularly in Nebraska and Kansas after the Civil War ended. By offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans from 1866—over 600,000 claims were filed, turning former open grassland into fenced farm counties.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second consequence was widespread land speculation and high early failure rates on arid plots. Because 160 acres was too dry without expensive wind pumps and fencing, roughly 60% of early claimants failed to "prove up" five years’ residence, while wealthy speculators and cattle barons used dummy claimants and the $1.25-per-acre cash buyout clause to amass huge estates alongside railroad grant lands.</p>
+          <p class="wagoll-single-p">A second consequence was widespread land speculation and high early failure rates on arid plots. Because 160 acres was too dry without expensive wind pumps and fencing, roughly 60% of early claimants failed to &quot;prove up&quot; five years’ residence, while wealthy speculators and cattle barons used dummy claimants and the $1.25-per-acre cash buyout clause to amass huge estates alongside railroad grant lands.</p>
         </div>
       </div>
 
@@ -437,14 +749,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Conflict erupted after the 1862–63 Montana gold rush prompted John Bozeman to blaze the Bozeman Trail straight across Powder River hunting grounds guaranteed to the Lakota Sioux under the 1851 Fort Laramie Treaty. When thousands of white prospectors scattered buffalo herds and the US Army began building Forts Reno, Phil Kearny, and C.F. Smith in summer 1866 while pretending to negotiate, Oglala leader Red Cloud walked out of talks and united Lakota, Cheyenne, and Arapaho warriors.</p>
-<p style="margin: 0 0 8px 0;">Instead of attacking fortified walls head-on, Red Cloud and young war leader Crazy Horse waged a disciplined two-year guerrilla siege along the trail. On 21 December 1866 Crazy Horse lured reckless Captain William Fetterman and 80 soldiers into an ambush ("Fetterman’s Trap"), wiping out the entire detachment and trapping terrified US garrisons inside snowbound forts throughout 1867.</p>
-<p style="margin: 0 0 8px 0;">Unable to defeat Red Cloud militarily while building the Union Pacific Railroad further south, Washington sued for peace in the Second Fort Laramie Treaty (April–November 1868). The US Army abandoned and burned its three Bozeman Trail forts and guaranteed the Great Sioux Reservation (including sacred Pahá Sápa) exclusively to the Sioux—though leaders like Sitting Bull and Crazy Horse refused to sign, distrusting reservation clauses.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — First Factor / Point</div>
+        <p>Conflict erupted after the 1862–63 Montana gold rush prompted John Bozeman to blaze the Bozeman Trail straight across Powder River hunting grounds guaranteed to the Lakota Sioux under the 1851 Fort Laramie Treaty. When thousands of white prospectors scattered buffalo herds and the US Army began building Forts Reno, Phil Kearny, and C.F. Smith in summer 1866 while pretending to negotiate, Oglala leader Red Cloud walked out of talks and united Lakota, Cheyenne, and Arapaho warriors.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Instead of attacking fortified walls head-on, Red Cloud and young war leader Crazy Horse waged a disciplined two-year guerrilla siege along the trail. On 21 December 1866 Crazy Horse lured reckless Captain William Fetterman and 80 soldiers into an ambush (&quot;Fetterman’s Trap&quot;), wiping out the entire detachment and trapping terrified US garrisons inside snowbound forts throughout 1867.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Unable to defeat Red Cloud militarily while building the Union Pacific Railroad further south, Washington sued for peace in the Second Fort Laramie Treaty (April–November 1868). The US Army abandoned and burned its three Bozeman Trail forts and guaranteed the Great Sioux Reservation (including sacred Pahá Sápa) exclusively to the Sioux—though leaders like Sitting Bull and Crazy Horse refused to sign, distrusting reservation clauses.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

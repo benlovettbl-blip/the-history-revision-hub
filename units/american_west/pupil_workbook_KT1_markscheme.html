@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,138 +70,364 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
+          Key Topic 1: The Early Settlement of the West, c1835–c1862
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.48rem;">
-        Key Topic 1: The Early Settlement of the West, c1835–c1862
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option P3 / 1HI0/P3)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Lakota Encampment & Traders at Fort Laramie on the Platte Corridor (c. 1837)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • Edexcel 1HI0/P3 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>Why did peaceful fur-trade encounters at Fort Laramie in 1837 turn into fierce territorial tension once mass pioneer wagon trains arrived in the 1840s?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Lakota Encampment &amp; Traders at Fort Laramie on the Platte Corridor (c. 1837)) — Class Discussion:</strong> <em>Why did peaceful fur-trade encounters at Fort Laramie in 1837 turn into fierce territorial tension once mass pioneer wagon trains arrived in the 1840s?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Indigenous Peoples of the Plains — Beliefs &amp; Ways of Life</td>
+          <td>Plains nations split into bands of thirty to fifty families → groups moved fast and fed everyone</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Migration &amp; Early Settlement, 1836–50</td>
+          <td>The <strong>1837</strong> financial crash closed eastern banks and jobs → pushed struggling families to seek fertile Oregon farms</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Early Settlement Problems &amp; Frontier Lawlessness</td>
+          <td>Young armed men crowded into camps without families or jails → cheap whisky and gambling sparked shootings</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">US Policy, the Permanent Indian Frontier &amp; the 1851 Treaties</td>
+          <td>The <strong>1834</strong> Indian Trade and Intercourse Act drew a <strong>Permanent Indian Frontier</strong> → promised the Plains stayed Indigenous forever</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Indigenous Peoples of the Plains — Beliefs & Ways of Life</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Indigenous Peoples of the Plains — Beliefs &amp; Ways of Life</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the reliance of Indigenous peoples of the Plains on the buffalo. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1835</div></td>
+        <td style="width: 32%; font-weight: 700;">How were Indigenous nations organised across the Great Plains?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plains nations split into bands of thirty to fifty families → groups moved fast and fed everyone</li><li>Bands chose chiefs for wisdom and generosity, not birth → respected elders talked until reaching agreement</li><li>No single chief could force warrior societies to obey → flexible rule kept bands strong yet baffled officials</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1835–50</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the buffalo central to daily survival on the Plains?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Warrior societies policed communal buffalo hunts → stopped lone riders from scaring the vast Tatanka herds away</li><li>Women used every part of the buffalo → left only the heart out of respect to renew herds</li><li>Hides made tipis, rawhide made shields, and pemmican stored winter meat → buffalo supplied daily life without waste</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Seasonal</div></td>
+        <td style="width: 32%; font-weight: 700;">What enabled Plains bands to move rapidly across extreme climates?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bands lived a nomadic life following buffalo across scorching summers and blizzards → homes needed rapid packing</li><li>Women owned and packed each conical tipi in ten minutes → round walls deflected fierce prairie winds</li><li>Pine tipi poles lashed onto horses as an A-frame <strong>travois</strong> → hauled belongings and elderly relatives across grasslands</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sacred Circle</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Indigenous beliefs about land clash with white settlement?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Lakota families revered <strong>Wakan Tanka</strong> → believed rocks, rivers, eagles, and plants shared one sacred circle</li><li>Young people fasted on vision quests for guardian spirits → summer Sun Dances renewed tribal harmony</li><li>Mother Earth was sacred to everyone → no person could buy, fence, or plough soil as private property</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Honour &amp; Raids</div></td>
+        <td style="width: 32%; font-weight: 700;">What shaped Plains attitudes to warfare and personal property?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Plains families measured wealth in horses → respected chiefs gave horses away to widows and poor households</li><li>Warriors raided rival nations in quick skirmishes → aimed to capture horses and stay alive, not seize land</li><li>Tapping an armed foe with a coup stick brought highest honour → escaping unharmed protected the band hunters</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the reliance of Indigenous peoples of the Plains on the buffalo. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of relying on the buffalo was that most Indigenous peoples of the Plains adopted a highly mobile nomadic lifestyle organised around small bands. Because vast buffalo herds migrated seasonally across the grasslands, bands of thirty to fifty families used buffalo-hide tipis that women could dismantle in ten minutes and convert into horse-drawn pole travois. Consequently, whole communities could travel swiftly across extreme Plains climates without building permanent towns or fenced farms.</p>
+          <p class="wagoll-single-p">One consequence of relying on the buffalo was that most Indigenous peoples of the Plains adopted a highly mobile nomadic lifestyle organised around small bands. Because vast buffalo herds migrated seasonally across the grasslands, bands of thirty to fifty families used buffalo-hide tipis that women could dismantle in ten minutes and convert into horse-drawn pole travois. Consequently, whole communities could travel swiftly across extreme Plains climates without building permanent towns or fenced farms.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Indigenous beliefs about land and nature were important for relations with white settlers because they made private land ownership and treaty cessions fundamentally incompatible. Revering Wakan Tanka (the Great Spirit) and viewing Mother Earth as a sacred circle to which humans belonged, Lakota and Cheyenne bands believed no individual or chief had the right to fence, plough, or sell soil for profit. Consequently, when white migrants demanded 160-acre fenced farms and Washington expected signed treaties to extinguish Indigenous title permanently, mutual incomprehension permanently strained relations between Indigenous nations and white settlers.</p>
-<p style="margin: 0 0 8px 0;">Second, these spiritual beliefs were also important because white resource extraction desecrated sacred landscapes and spiritual balance, turning economic competition into armed resistance. Sites such as Pahá Sápa (the Black Hills) were revered by the Lakota as the sacred heart of creation, while hunters left the buffalo heart on the plain to renew the herd rather than slaughtering animals wastefully. Therefore, when white prospectors tore open the Black Hills for gold and commercial hide-hunters slaughtered millions of buffalo, Indigenous warriors fought fiercely to defend their sacred homeland, locking relations with white settlers into bitter armed conflict.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, Indigenous beliefs about land and nature were important for relations with white settlers because they made private land ownership and treaty cessions fundamentally incompatible. Revering Wakan Tanka (the Great Spirit) and viewing Mother Earth as a sacred circle to which humans belonged, Lakota and Cheyenne bands believed no individual or chief had the right to fence, plough, or sell soil for profit. Consequently, when white migrants demanded 160-acre fenced farms and Washington expected signed treaties to extinguish Indigenous title permanently, mutual incomprehension permanently strained relations between Indigenous nations and white settlers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, these spiritual beliefs were also important because white resource extraction desecrated sacred landscapes and spiritual balance, turning economic competition into armed resistance. Sites such as Pahá Sápa (the Black Hills) were revered by the Lakota as the sacred heart of creation, while hunters left the buffalo heart on the plain to renew the herd rather than slaughtering animals wastefully. Therefore, when white prospectors tore open the Black Hills for gold and commercial hide-hunters slaughtered millions of buffalo, Indigenous warriors fought fiercely to defend their sacred homeland, locking relations with white settlers into bitter armed conflict.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">Migration & Early Settlement, 1836–50</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Migration &amp; Early Settlement, 1836–50</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the California Gold Rush (1849). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1836–45</div></td>
+        <td style="width: 32%; font-weight: 700;">What encouraged thousands of migrants to travel west from 1836?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1837</strong> financial crash closed eastern banks and jobs → pushed struggling families to seek fertile Oregon farms</li><li>South Pass opened wagon routes from <strong>1836</strong> → the <strong>1841</strong> Pre-emption Act let settlers buy 160 cheap acres</li><li>John O&#39;Sullivan coined <strong>Manifest Destiny</strong> in <strong>1845</strong> → convinced white Americans God wanted them to settle the continent</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1846–47</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Donner Party expedition end in disaster in 1846–47?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Leaving Missouri in April mattered → wagons needed spring grass early and had to cross mountains before November snow</li><li>The Donner brothers left late and took Hastings Cutoff → hacking through salt desert lost a vital month</li><li>Sierra Nevada blizzards trapped eighty-one migrants at Donner Pass → nearly half died and survivors ate the dead</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1846–47</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Brigham Young organise the Mormon migration of 1846–47?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Mobs persecuted Mormons over polygamy and killed Joseph Smith in <strong>1844</strong> → <strong>Brigham Young</strong> led believers outside US control</li><li>Young drilled wagon companies at Winter Quarters in <strong>1846–47</strong> → split travellers into captains of ten, fifty, and hundred</li><li>The <strong>1847</strong> Pioneer Band built ferries, planted crops, and mapped water → thousands reached Utah safely behind them</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1847–55</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Salt Lake settlement and the 1849 Gold Rush transform the West?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Brigham Young</strong> banned private water rights and dug irrigation ditches → turned dry Salt Lake land into farms</li><li>The <strong>Perpetual Emigrating Fund</strong> brought poor European converts west → built a strong Mormon community in Utah</li><li>Gold at Sutter&#39;s Mill drew <strong>100,000</strong> <strong>Forty-Niners</strong> in <strong>1849</strong> → swelled California non-Indigenous population and trail traffic</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1836–60</div></td>
+        <td style="width: 32%; font-weight: 700;">What problems discouraged early white farmers from settling the Plains?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Nebraska and Kansas had low rainfall, droughts, and hailstorms → starved early farms of reliable crops</li><li>Treeless plains lacked wood for houses, fences, or fuel → deep underground water lay beyond hand-dug wells</li><li>Tangled prairie sod snapped cast-iron ploughs → summer grasshopper swarms and prairie fires ruined harvests in hours</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the California Gold Rush (1849). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the California Gold Rush of 1849 was a dramatic population boom that fast-tracked California into US statehood by 1850. Triggered by James Marshall’s January 1848 discovery at Sutter’s Mill, around 100,000 Forty-Niners arrived in 1849 from eastern states, China, Latin America, and Europe, pushing the non-Indigenous population to 300,000 by 1855. Consequently, California bypassed lengthy territorial status to enter the Union and turned transcontinental wagon trails into busy highways.</p>
+          <p class="wagoll-single-p">One consequence of the California Gold Rush of 1849 was a dramatic population boom that fast-tracked California into US statehood by 1850. Triggered by James Marshall’s January 1848 discovery at Sutter’s Mill, around 100,000 Forty-Niners arrived in 1849 from eastern states, China, Latin America, and Europe, pushing the non-Indigenous population to 300,000 by 1855. Consequently, California bypassed lengthy territorial status to enter the Union and turned transcontinental wagon trails into busy highways.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of the Mormon migration in the years 1846–47. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of the Mormon migration in the years 1846–47. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Winter Quarters (1846–47) &bull; The Great Salt Lake Valley</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The Mormon migration began because escalating violence in the eastern states convinced new church leader Brigham Young that survival required leaving US jurisdiction altogether. Persecuted for communal economics, rapid growth, and polygamy—which culminated in an Illinois mob murdering founder Joseph Smith at Nauvoo in 1844—Young decided in 1846 to lead his followers across the Rockies to the isolated Great Salt Lake Valley, then inside Mexican territory.</p><p>Determined to avoid the disasters that trapped disorganised overland migrants, Young halted at Winter Quarters in Nebraska during 1846–47 to impose strict preparation. He drilled families into disciplined wagon companies led by captains of ten, fifty, and a hundred, enforcing daily rest stops and hygiene rules. This meant that when Young’s advance Pioneer Band set off in spring 1847 along the Mormon Trail, they could build river ferries, log reliable water sources, and plant crops ahead of time so thousands of following families crossed safely.</p><p>As a result, when the Mormons arrived in the arid Salt Lake Valley in 1847, unified church discipline turned harsh desert land into a permanent settlement. Young abolished private water rights, directed communal irrigation ditches from mountain streams, allocated farm plots by family size, and launched the Perpetual Emigrating Fund to bring poor European converts west—ensuring Utah thrived even after the 1848 Mexican Cession brought it under US rule.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>The Mormon migration began because escalating violence in the eastern states convinced new church leader Brigham Young that survival required leaving US jurisdiction altogether. Persecuted for communal economics, rapid growth, and polygamy—which culminated in an Illinois mob murdering founder Joseph Smith at Nauvoo in 1844—Young decided in 1846 to lead his followers across the Rockies to the isolated Great Salt Lake Valley, then inside Mexican territory.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Determined to avoid the disasters that trapped disorganised overland migrants, Young halted at Winter Quarters in Nebraska during 1846–47 to impose strict preparation. He drilled families into disciplined wagon companies led by captains of ten, fifty, and a hundred, enforcing daily rest stops and hygiene rules. This meant that when Young’s advance Pioneer Band set off in spring 1847 along the Mormon Trail, they could build river ferries, log reliable water sources, and plant crops ahead of time so thousands of following families crossed safely.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>As a result, when the Mormons arrived in the arid Salt Lake Valley in 1847, unified church discipline turned harsh desert land into a permanent settlement. Young abolished private water rights, directed communal irrigation ditches from mountain streams, allocated farm plots by family size, and launched the Perpetual Emigrating Fund to bring poor European converts west—ensuring Utah thrived even after the 1848 Mexican Cession brought it under US rule.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Early Settlement Problems & Frontier Lawlessness</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Early Settlement Problems &amp; Frontier Lawlessness</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> Why was early Plains farming so hard, and why were mining camps so lawless?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of rapid population growth in early California mining towns. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1849–52</div></td>
+        <td style="width: 32%; font-weight: 700;">What caused intense lawlessness in early California mining camps?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Young armed men crowded into camps without families or jails → cheap whisky and gambling sparked shootings</li><li>Fierce fights over scarce gold creeks sparked <strong>claim jumping</strong> → armed newcomers stole staked plots by force</li><li>When easy gold faded in <strong>1851–52</strong>, white miners scapegoated Chinese and Mexicans → taxed and drove them off claims</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1848–60</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did official US law enforcement struggle in early western towns?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Washington gave vast territories just three federal judges and one <strong>US Marshal</strong> → prisoners waited months for trial</li><li>Sheriffs earned fees collecting taxes rather than chasing gangs → several frontier officers took bribes from saloon bosses</li><li>Slow horseback messages left camps weeks from state capitals → outlaws slipped across county lines before posses formed</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1850s</div></td>
+        <td style="width: 32%; font-weight: 700;">How did highwaymen and miners’ courts operate in isolated districts?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Armed <strong>road agents</strong> ambushed mountain trails → robbed Wells Fargo stagecoaches hauling wooden boxes of gold dust</li><li>Remote diggings elected claim recorders and held open-air miners&#39; courts → settled disputes quickly without federal judges</li><li>Without jails, miners&#39; courts used whipping, ear-cropping, banishment, or hanging → routinely discriminated against minority defendants</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1851 &amp; 1856</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did San Francisco citizens form Vigilance Committees in the 1850s?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>San Francisco grew from <strong>1,000</strong> to <strong>36,000</strong> by <strong>1852</strong> → Sydney Ducks gangs committed arson while officials stayed corrupt</li><li>Two hundred merchants formed the <strong>1851</strong> <strong>Vigilance Committee</strong> → arrested ninety suspects, hanged four, and banished twenty-eight</li><li>Six thousand armed volunteers revived the <strong>1856</strong> <strong>Vigilance Committee</strong> → executed four men and expelled corrupt politicians</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">By 1861–62</div></td>
+        <td style="width: 32%; font-weight: 700;">How far had law and order improved in early settlements by 1862?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Churches, schools, and growing family towns appeared → voters strengthened demand for lawful courts across California and Oregon</li><li>The transcontinental telegraph opened in <strong>October 1861</strong> → let US Marshals wire wanted notices instantly across thousands of kilometres</li><li>Vigilantes crushed gangs like <strong>Sydney Ducks</strong> yet denied due process → federal power stayed weak in the interior</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of rapid population growth in early California mining towns. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of rapid population growth in early California mining towns was an outbreak of violent claim jumping and saloon shootings that overwhelmed official justice. As 100,000 Forty-Niners crowded into remote camps policed by just one US Marshal and three federal judges, desperate competition for dwindling creek gold meant armed men stole staked plots, formed rough miners’ courts, and scapegoated Chinese and Mexican prospectors.</p>
+          <p class="wagoll-single-p">One consequence of rapid population growth in early California mining towns was an outbreak of violent claim jumping and saloon shootings that overwhelmed official justice. As 100,000 Forty-Niners crowded into remote camps policed by just one US Marshal and three federal judges, desperate competition for dwindling creek gold meant armed men stole staked plots, formed rough miners’ courts, and scapegoated Chinese and Mexican prospectors.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Analytical Narrative Account (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Analytical Narrative Account (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56. [8 marks]</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56. [8 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; the California Gold Rush (1848–49) &bull; the San Francisco Vigilance Committee (1851)</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Q2 Narrative Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Simple statements &bull; Level 2 (3–5m): Chronological description with implicit links (capped at 4/8 without own knowledge beyond stimulus) &bull; <strong>Level 3 (6–8m): Organised beginning–middle–outcome sequence with explicit causal links &amp; own knowledge beyond the two stimulus points.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Lawlessness erupted in California after James Marshall’s January 1848 gold strike at Sutter’s Mill drew 100,000 Forty-Niners into isolated mining camps without families, churches, or jails. Heavy drinking in saloons, fierce rivalry over creek beds, and declining surface gold by 1851–52 sparked widespread claim jumping, shootings, road-agent stagecoach robberies, and racist mob violence against Chinese and Mexican miners.</p><p>This disorder deepened because federal law enforcement could not cope with vast distances and rapid growth. Washington appointed just three federal judges and one US Marshal to cover immense territories, while poorly paid sheriffs sometimes took bribes and slow horseback communication let criminals escape before posses formed. As a result, remote prospectors improvised open-air miners’ courts that imposed swift banishment, whipping, or hanging, though verdicts routinely discriminated against Chinese, Mexican, and Indigenous defendants.</p><p>Meanwhile, in San Francisco—whose population surged from 1,000 in 1848 to 36,000 by 1852—arson and dockside robberies by the Sydney Ducks gang convinced citizens that corrupt officials would never protect trade. Consequently, two hundred wealthy merchants formed the San Francisco Vigilance Committee in June 1851, arresting around ninety suspects, hanging four publicly, and banishing twenty-eight. When political violence surged again in 1856, 6,000 armed volunteers revived the committee at Fort Gunnybags, executing four more men. This meant vigilante justice temporarily crushed urban gangs yet bypassed due process and inspired copycat lynchings across Rocky Mountain mining towns.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>Lawlessness erupted in California after James Marshall’s January 1848 gold strike at Sutter’s Mill drew 100,000 Forty-Niners into isolated mining camps without families, churches, or jails. Heavy drinking in saloons, fierce rivalry over creek beds, and declining surface gold by 1851–52 sparked widespread claim jumping, shootings, road-agent stagecoach robberies, and racist mob violence against Chinese and Mexican miners.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>This disorder deepened because federal law enforcement could not cope with vast distances and rapid growth. Washington appointed just three federal judges and one US Marshal to cover immense territories, while poorly paid sheriffs sometimes took bribes and slow horseback communication let criminals escape before posses formed. As a result, remote prospectors improvised open-air miners’ courts that imposed swift banishment, whipping, or hanging, though verdicts routinely discriminated against Chinese, Mexican, and Indigenous defendants.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Meanwhile, in San Francisco—whose population surged from 1,000 in 1848 to 36,000 by 1852—arson and dockside robberies by the Sydney Ducks gang convinced citizens that corrupt officials would never protect trade. Consequently, two hundred wealthy merchants formed the San Francisco Vigilance Committee in June 1851, arresting around ninety suspects, hanging four publicly, and banishing twenty-eight. When political violence surged again in 1856, 6,000 armed volunteers revived the committee at Fort Gunnybags, executing four more men. This meant vigilante justice temporarily crushed urban gangs yet bypassed due process and inspired copycat lynchings across Rocky Mountain mining towns.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 1 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -243,44 +500,105 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">US Policy, the Permanent Indian Frontier & the 1851 Treaties</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">US Policy, the Permanent Indian Frontier &amp; the 1851 Treaties</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 [4 Marks]</span>
-          <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Explain one consequence of the Indian Appropriations Act (1851). [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1834–48</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US territorial expansion undermine the 1834 frontier policy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1834</strong> Indian Trade and Intercourse Act drew a <strong>Permanent Indian Frontier</strong> → promised the Plains stayed Indigenous forever</li><li>Taking Oregon in <strong>1846</strong>, Texas, and California in <strong>1848</strong> → placed US lands right on the far Pacific side</li><li>Washington switched from sealing off Indian Country → actively pushed migrants to cross straight through the Great Plains</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1840s–51</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did growing wagon traffic create tension with Plains nations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Oxen stripped Platte River grass and settlers chopped scarce cottonwoods → wrecked winter camp grazing and firewood</li><li>Noisy wagon columns scared game and split migrating buffalo → pushed hungry bands into rival hunting grounds</li><li>Migrant camps spread cholera to Pawnee, Cheyenne, and Lakota villages → starving bands demanded livestock tolls from wagons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1851</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the purpose of the 1851 Indian Appropriations Act?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>February 1851</strong> <strong>Indian Appropriations Act</strong> voted $<strong>100,000</strong> → began moving Indigenous nations onto fixed, supervised reservations</li><li>Confining bands onto smaller plots freed surrounding grassland → let white wagon trains cross the Plains more easily</li><li>Federal Indian agents and schools pushed families to farm → shrank hunting grounds and forced dependence on rations</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sept 1851</div></td>
+        <td style="width: 32%; font-weight: 700;">What terms were agreed in the first Fort Laramie Treaty of 1851?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Horse Creek in <strong>1851</strong>, Plains nations promised safe Oregon Trail travel → also allowed Washington to build roads and forts</li><li>Washington mapped fixed tribal territories for Lakota, Cheyenne, and neighbours → promised protection from white trespassers</li><li>Officials promised $<strong>50,000</strong> a year in <strong>annuities</strong> for fifty years → US Senate secretly cut payments to ten years</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1851–59</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Fort Laramie treaty settlement fail to preserve peace?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>English-only talks forced one head chief like Conquering Bear → yet warrior societies never obeyed one single ruler</li><li>Fixed map lines clashed with roaming buffalo herds → young warriors kept raiding rivals while agents delayed rations</li><li>Washington failed to stop <strong>100,000</strong> Pike&#39;s Peak prospectors invading treaty land → wrecked Cheyenne and Arapaho peace</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 [4 Marks]</span>
+            <span class="tariff-chip">Level 1: 1–2m | Level 2: 3–4m (AO1 + AO2)</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Indian Appropriations Act (1851). [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Indian Appropriations Act of February 1851 was the formal creation of government-funded reservations that eroded Indigenous self-sufficiency. By voting $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto restricted, bounded tracts of land, Congress cut bands off from wide-ranging buffalo hunts. Consequently, Indigenous families were pressured to assimilate into Euro-American farming and became increasingly dependent on federal agency food rations to survive.</p>
+          <p class="wagoll-single-p">One consequence of the Indian Appropriations Act of February 1851 was the formal creation of government-funded reservations that eroded Indigenous self-sufficiency. By voting $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto restricted, bounded tracts of land, Congress cut bands off from wide-ranging buffalo hunts. Consequently, Indigenous families were pressured to assimilate into Euro-American farming and became increasingly dependent on federal agency food rations to survive.</p>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Explain Importance (12 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Explain Importance (12 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Explain the importance of the first Fort Laramie Treaty (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]</div>
         </div>
-        <div class="stem-line">Explain the importance of the first Fort Laramie Treaty (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]</div>
         
         <div class="clue-box"><strong>Edexcel Paper 2 Q3 Importance Tariff (8 Marks — AO1: 4, AO2: 4):</strong> Level 1 (1–2m): Generalised assertions &bull; Level 2 (3–5m): Descriptive account with limited link to importance &bull; <strong>Level 3 (6–8m): Two distinct, factually supported analytical paragraphs directly explaining why X mattered for Y.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the first Fort Laramie Treaty of September 1851 was important for the ways of life of Indigenous peoples of the Plains because it ended the unceded freedom of the 1834 Permanent Indian Frontier by mapping fixed borders and permitting US military posts. By guaranteeing safe passage for Oregon Trail migrants and allowing Washington to build roads and army forts inside Plains homelands, signatories accepted permanent white corridors cutting across buffalo migration routes. Furthermore, drawing rigid territorial boundaries for each nation on US maps clashed with nomadic hunting and later allowed Washington to negotiate away Indigenous land piece by piece. Therefore, the 1851 Fort Laramie Treaty fundamentally disrupted the ways of life of Plains peoples by restricting nomadic hunting within fixed US-drawn borders.</p>
-<p style="margin: 0 0 8px 0;">Second, the 1851 treaty was also important because it introduced economic dependency on federal annuities while sowing the seeds of armed conflict. Promising $50,000 a year in food and farming goods—which the US Senate unilaterally slashed from fifty years to ten—began shifting bands from buffalo self-sufficiency toward reliance on corruptible government agencies. Simultaneously, forcing nations to name a single "head chief" like Conquering Bear ignored consensus band leadership and independent warrior societies, guaranteeing accusations of treaty-breaking when young warriors raided or 100,000 Pike’s Peak prospectors invaded Cheyenne land in 1858–59. Consequently, the treaty weakened both the economic independence and traditional consensus governance at the heart of Plains ways of life.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>First, the first Fort Laramie Treaty of September 1851 was important for the ways of life of Indigenous peoples of the Plains because it ended the unceded freedom of the 1834 Permanent Indian Frontier by mapping fixed borders and permitting US military posts. By guaranteeing safe passage for Oregon Trail migrants and allowing Washington to build roads and army forts inside Plains homelands, signatories accepted permanent white corridors cutting across buffalo migration routes. Furthermore, drawing rigid territorial boundaries for each nation on US maps clashed with nomadic hunting and later allowed Washington to negotiate away Indigenous land piece by piece. Therefore, the 1851 Fort Laramie Treaty fundamentally disrupted the ways of life of Plains peoples by restricting nomadic hunting within fixed US-drawn borders.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Second, the 1851 treaty was also important because it introduced economic dependency on federal annuities while sowing the seeds of armed conflict. Promising $50,000 a year in food and farming goods—which the US Senate unilaterally slashed from fifty years to ten—began shifting bands from buffalo self-sufficiency toward reliance on corruptible government agencies. Simultaneously, forcing nations to name a single &quot;head chief&quot; like Conquering Bear ignored consensus band leadership and independent warrior societies, guaranteeing accusations of treaty-breaking when young warriors raided or 100,000 Pike’s Peak prospectors invaded Cheyenne land in 1858–59. Consequently, the treaty weakened both the economic independence and traditional consensus governance at the heart of Plains ways of life.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; Consequence Drills: 8m)</span>
@@ -386,7 +704,7 @@
         <div class="stem-line">Explain one consequence of the belief in Manifest Destiny in the 1840s. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced Providence ordained American rule from coast to coast, settlers and politicians dismissed Plains nations’ unploughed hunting grounds as "unused" wilderness and dismantled the 1834 Permanent Indian Frontier.</p>
+          <p class="wagoll-single-p">One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced Providence ordained American rule from coast to coast, settlers and politicians dismissed Plains nations’ unploughed hunting grounds as &quot;unused&quot; wilderness and dismantled the 1834 Permanent Indian Frontier.</p>
         </div>
 
         <div class="sub-q-header">
@@ -396,11 +714,11 @@
         <div class="stem-line">Explain one consequence of the Donner Party disaster (1846–47). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the Donner Party’s entrapment in Sierra Nevada snows during the winter of 1846–47—in which nearly half of the 87 travellers died and survivors resorted to cannibalism—was a sharp warning to future migrants against untested shortcuts like the Hastings Cutoff. Subsequent wagon trains stuck strictly to established guidebooks, elected experienced trail captains, and timed departures in April–May to clear western mountains before autumn blizzards.</p>
+          <p class="wagoll-single-p">One consequence of the Donner Party’s entrapment in Sierra Nevada snows during the winter of 1846–47—in which nearly half of the 87 travellers died and survivors resorted to cannibalism—was a sharp warning to future migrants against untested shortcuts like the Hastings Cutoff. Subsequent wagon trains stuck strictly to established guidebooks, elected experienced trail captains, and timed departures in April–May to clear western mountains before autumn blizzards.</p>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total &bull; 25 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -418,9 +736,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One consequence of the First Fort Laramie Treaty (September 1851) was an expansion of white overland migration and US military presence across the Great Plains. Because signatory chiefs guaranteed safe passage along the Oregon Trail and permitted the government to build roads and army posts, settler traffic surged westward while new forts brought soldiers directly onto Plains hunting grounds.</p>
+          <p class="wagoll-single-p">One consequence of the First Fort Laramie Treaty (September 1851) was an expansion of white overland migration and US military presence across the Great Plains. Because signatory chiefs guaranteed safe passage along the Oregon Trail and permitted the government to build roads and army posts, settler traffic surged westward while new forts brought soldiers directly onto Plains hunting grounds.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second consequence was that mapping fixed territorial boundaries for each Plains nation laid the legal foundation for future reservation confinement and broken promises. Written solely in English with appointed "head chiefs" who could not control independent warrior societies—and undermined when the US Senate cut $50,000 annuities from 50 years to 10—the treaty bred mutual accusations of bad faith and 1850s conflict.</p>
+          <p class="wagoll-single-p">A second consequence was that mapping fixed territorial boundaries for each Plains nation laid the legal foundation for future reservation confinement and broken promises. Written solely in English with appointed &quot;head chiefs&quot; who could not control independent warrior societies—and undermined when the US Senate cut $50,000 annuities from 50 years to 10—the treaty bred mutual accusations of bad faith and 1850s conflict.</p>
         </div>
       </div>
 
@@ -436,14 +754,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Following fierce anti-Mormon hostility over rapid community growth, bloc voting, and polygamy that culminated in Joseph Smith’s murder in Illinois in June 1844, new leader Brigham Young decided in 1846 to lead 16,000 Latter-day Saints west beyond US jurisdiction. Forced out of Nauvoo in freezing February weather before spring grass grew, Young halted the exhausted exodus along the Missouri River at Winter Quarters (1846–47), where hundreds died of scurvy and fever while Young drilled families into disciplined companies of hundreds, fifties, and tens.</p>
-<p style="margin: 0 0 8px 0;">This thorough preparation enabled a highly organised crossing in spring 1847. In April 1847 Young led a 148-strong advance Pioneer Band equipped with blacksmiths, surveyors, and boat-builders west along the north bank of the Platte River—mapping waterholes, building ferries, and planting crops so following wagon trains could cross safely to the Great Salt Lake Valley by July 1847.</p>
-<p style="margin: 0 0 8px 0;">Once inside the arid Salt Lake basin (ceded by Mexico to the USA in 1848), Young’s religious authority turned survival into permanent settlement. Abolishing private water speculation, the Church dug communal mountain irrigation ditches, allocated farm plots according to family size, and established the Perpetual Emigrating Fund (1849) to finance thousands of European converts into a thriving Utah Territory.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — First Factor / Point</div>
+        <p>Following fierce anti-Mormon hostility over rapid community growth, bloc voting, and polygamy that culminated in Joseph Smith’s murder in Illinois in June 1844, new leader Brigham Young decided in 1846 to lead 16,000 Latter-day Saints west beyond US jurisdiction. Forced out of Nauvoo in freezing February weather before spring grass grew, Young halted the exhausted exodus along the Missouri River at Winter Quarters (1846–47), where hundreds died of scurvy and fever while Young drilled families into disciplined companies of hundreds, fifties, and tens.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>This thorough preparation enabled a highly organised crossing in spring 1847. In April 1847 Young led a 148-strong advance Pioneer Band equipped with blacksmiths, surveyors, and boat-builders west along the north bank of the Platte River—mapping waterholes, building ferries, and planting crops so following wagon trains could cross safely to the Great Salt Lake Valley by July 1847.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Once inside the arid Salt Lake basin (ceded by Mexico to the USA in 1848), Young’s religious authority turned survival into permanent settlement. Abolishing private water speculation, the Church dug communal mountain irrigation ditches, allocated farm plots according to family size, and established the Perpetual Emigrating Fund (1849) to finance thousands of European converts into a thriving Utah Territory.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

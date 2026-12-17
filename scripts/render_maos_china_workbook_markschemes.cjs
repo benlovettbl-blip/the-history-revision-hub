@@ -16,6 +16,13 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { PDFDocument } = require('pdf-lib');
+const {
+  cleanEsc,
+  cleanStrip,
+  highlightScanAnchors,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 const { MAOS_CHINA_KEY_TOPICS_METADATA } = require('./components/maos_china_workbook_metadata.cjs');
 const { MAOS_CHINA_ENQUIRY_CONFIGS } = require('./components/maos_china_enquiry_configs.cjs');
 const MAOS_CHINA_SECTION_B = require('./components/maos_china_section_b_data.cjs');
@@ -46,39 +53,11 @@ const CAPSTONE_LESSON_BY_KT = {
   KT4: 'lesson_4_3',
 };
 
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
+const esc = cleanEsc;
+const stripTags = cleanStrip;
 
-function stripTags(s) {
-  return String(s ?? '')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function formatProseHtml(text) {
-  const raw = String(text || '').trim();
-  if (!raw) return '';
-  if (/<p\b/i.test(raw)) {
-    const matches = raw.match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);
-    if (matches && matches.length) {
-      return matches
-        .map((m) => `<p style="margin: 0 0 8px 0;">${esc(stripTags(m))}</p>`)
-        .join('\n');
-    }
-  }
-  return raw
-    .split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p style="margin: 0 0 8px 0;">${esc(stripTags(p))}</p>`)
-    .join('\n');
+function formatProseHtml(text, mode = 'short') {
+  return formatSpacedModelHtml(text, '#991b1b', mode);
 }
 
 function renderStageCribTable(lessonData, startPage) {
@@ -90,7 +69,7 @@ function renderStageCribTable(lessonData, startPage) {
       const periodContext = (cribObj.context && cribObj.context[0] && cribObj.context[0].bullet) || '';
       const watchOut = cribObj.watch_out || '';
       const passageBullets = (cribObj.passage || [])
-        .map((p) => `<li>${esc(stripTags(p.bullet || ''))}</li>`)
+        .map((p) => `<li>${highlightScanAnchors(p.bullet || '')}</li>`)
         .join('');
       const badge = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
       const qText = (st.questionHeading || st.question || '').trim();
@@ -141,7 +120,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
     .trim();
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. ${p1}–${p3}</span>
         <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 3 (1HI0/32) Enquiry</span>
@@ -171,7 +150,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          ${formatProseHtml(q2Model)}
+          ${formatProseHtml(q2Model, 'explain_why_12')}
         </div>
       </div>
 
@@ -219,7 +198,7 @@ function renderTimelineKeySection(ktId, ktNum, ktMeta) {
     .join('\n');
 
   return `
-    <div class="q-card" style="border-color: #991b1b;">
+    <div class="q-card break-page" style="border-color: #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
         <span class="spec-pill">Key Topic ${ktNum}: ${esc(ktMeta.title)} (${esc(ktMeta.dateRange)})</span>
@@ -245,7 +224,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
   const capLessonId = CAPSTONE_LESSON_BY_KT[ktId];
 
   return `
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic ${ktNum} Assessment &bull; Linked Topic: ${esc(capLessonId)}</span>
@@ -272,7 +251,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(sb.q3a.model || '')}
+          ${formatProseHtml(sb.q3a.model || '', 'utility_8m')}
         </div>
       </div>
 
@@ -325,7 +304,7 @@ function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          ${formatProseHtml(sb.q3d.model || '')}
+          ${formatProseHtml(sb.q3d.model || '', 'evaluative_essay_16m')}
         </div>
       </div>
     </div>`;
@@ -409,13 +388,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #991b1b; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
-    @media print {
-      .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
-    }
+    ${buildGcseNqtPrintCss('#991b1b')}
   </style>
 </head>
 <body>

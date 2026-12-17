@@ -36,6 +36,36 @@
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -75,7 +105,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">c1700–c1900</span>
@@ -93,62 +123,62 @@
         <tbody>
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #1</td>
-        <td style="font-weight: 700; width: 28%;">1796<div style="color: #991b1b;">Edward Jenner &amp;amp; Smallpox Vaccine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.2)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Variolation Risk &amp;amp; Opposition</td>
-        <td><strong>Right Branch &#9656;:</strong> Cowpox Trial &amp;amp; 1853 Law ▸</td>
+        <td style="font-weight: 700; width: 28%;">1796<div style="color: #991b1b;">Edward Jenner &amp; Smallpox Vaccine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.2)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Variolation Risk &amp; Opposition</td>
+        <td><strong>Right Branch &#9656;:</strong> Cowpox Trial &amp; 1853 Law ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #2</td>
-        <td style="font-weight: 700; width: 28%;">1847<div style="color: #991b1b;">James Simpson &amp;amp; Chloroform</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.4)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Dosage Fear &amp;amp; Black Period</td>
+        <td style="font-weight: 700; width: 28%;">1847<div style="color: #991b1b;">James Simpson &amp; Chloroform</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.4)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Dosage Fear &amp; Black Period</td>
         <td><strong>Right Branch &#9656;:</strong> Pain-Free Invasive Surgery ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #3</td>
         <td style="font-weight: 700; width: 28%;">1848<div style="color: #991b1b;">First Public Health Act (Permissive)</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Laissez-Faire &amp;amp; Ratepayers</td>
-        <td><strong>Right Branch &#9656;:</strong> Chadwick Report &amp;amp; Voluntary Act ▸</td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Laissez-Faire &amp; Ratepayers</td>
+        <td><strong>Right Branch &#9656;:</strong> Chadwick Report &amp; Voluntary Act ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #4</td>
-        <td style="font-weight: 700; width: 28%;">1854<div style="color: #991b1b;">John Snow &amp;amp; Broad Street Pump</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Soho Cholera &amp;amp; Miasma Doubt</td>
-        <td><strong>Right Branch &#9656;:</strong> Spot Map &amp;amp; Pump Handle Proof ▸</td>
+        <td style="font-weight: 700; width: 28%;">1854<div style="color: #991b1b;">John Snow &amp; Broad Street Pump</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.5)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Soho Cholera &amp; Miasma Doubt</td>
+        <td><strong>Right Branch &#9656;:</strong> Spot Map &amp; Pump Handle Proof ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #4</td>
-        <td style="font-weight: 700; width: 28%;">1854–59<div style="color: #991b1b;">Florence Nightingale &amp;amp; Nursing</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.3)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Scutari Squalor &amp;amp; Mortality</td>
-        <td><strong>Right Branch &#9656;:</strong> Pavilion Wards &amp;amp; Nurse School ▸</td>
+        <td style="font-weight: 700; width: 28%;">1854–59<div style="color: #991b1b;">Florence Nightingale &amp; Nursing</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.3)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Scutari Squalor &amp; Mortality</td>
+        <td><strong>Right Branch &#9656;:</strong> Pavilion Wards &amp; Nurse School ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #5</td>
         <td style="font-weight: 700; width: 28%;">1861<div style="color: #991b1b;">Louis Pasteur’s Germ Theory</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.1)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Spontaneous Generation Myth</td>
-        <td><strong>Right Branch &#9656;:</strong> Swan-Neck Flasks &amp;amp; Microbes ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Swan-Neck Flasks &amp; Microbes ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #6</td>
-        <td style="font-weight: 700; width: 28%;">1865<div style="color: #991b1b;">Joseph Lister &amp;amp; Carbolic Spray</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.4)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Sepsis &amp;amp; Surgeon Resistance</td>
+        <td style="font-weight: 700; width: 28%;">1865<div style="color: #991b1b;">Joseph Lister &amp; Carbolic Spray</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.4)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Sepsis &amp; Surgeon Resistance</td>
         <td><strong>Right Branch &#9656;:</strong> Antiseptics to Aseptic Theatre ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #7</td>
-        <td style="font-weight: 700; width: 28%;">1875–82<div style="color: #991b1b;">1875 Health Act &amp;amp; Robert Koch</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.5 &amp;bull; 3.1)</span></td>
+        <td style="font-weight: 700; width: 28%;">1875–82<div style="color: #991b1b;">1875 Health Act &amp; Robert Koch</div><span style="font-size: 0.72rem; color: #64748b;">(KT 3.5 • 3.1)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Koch Stains Specific Bacteria</td>
-        <td><strong>Right Branch &#9656;:</strong> Compulsory Sewers &amp;amp; Clean Water ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Compulsory Sewers &amp; Clean Water ▸</td>
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 3.1 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -194,20 +224,20 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1876–1882</div></td>
           <td style="width: 34%; font-weight: 700;">How did Koch’s staining and culture methods prove specificity?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch bred pure single-strain bacteria on solid agar jelly plates → prevented liquid broths cross-contaminating</li><li>Methyl violet chemical stains dyed transparent bacterial walls → made individual microbes stand out clearly</li><li>Isolating and injecting pure anthrax microbes in 1876 → proved one specific bacterium caused one specific disease</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch bred pure single-strain bacteria on solid agar jelly plates → prevented liquid broths cross-contaminating</li><li>Methyl violet chemical stains dyed transparent bacterial walls → made individual microbes stand out clearly</li><li>Isolating and injecting pure anthrax microbes in <strong>1876</strong> → proved one specific bacterium caused one specific disease</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1882–1884</div></td>
           <td style="width: 34%; font-weight: 700;">How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch identified tuberculosis in 1882 → proved Europe’s deadliest lung killer was bacterial, not hereditary</li><li>Isolating comma-shaped cholera in 1883 → vindicated John Snow’s waterborne theory over atmospheric miasma</li><li>High-resolution microphotography photographed stained germs through lenses → gave indisputable visual proof silencing miasma sceptics</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch identified tuberculosis in <strong>1882</strong> → proved Europe’s deadliest lung killer was bacterial, not hereditary</li><li>Isolating comma-shaped cholera in <strong>1883</strong> → vindicated John Snow’s waterborne theory over atmospheric miasma</li><li>High-resolution microphotography photographed stained germs through lenses → gave indisputable visual proof silencing miasma sceptics</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 5–6 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why there was rapid progress in understanding the causes of disease in the period c1860–c1890. [12 marks]</div>
@@ -220,18 +250,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason understanding of the causes of disease improved rapidly between c1860 and c1890 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis germ in 1882 and the comma-shaped cholera germ in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained germs through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1860–c1890 because visual proof and surgical results swept miasma orthodoxy aside.</p>
       </div>
         </div>
@@ -254,7 +284,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 3.2 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -288,7 +318,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1796–1798</div></td>
           <td style="width: 34%; font-weight: 700;">How did Jenner use scientific experimentation to test folklore?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Jenner extracted cowpox pus from milkmaid Sarah Nelmes → inoculated eight-year-old James Phipps in May 1796</li><li>Six weeks later he exposed Phipps repeatedly to live smallpox → tested whether immunity truly held</li><li>Repeating trials across further patients and publishing in 1798 → turned rural dairy folklore into repeatable evidence</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Jenner extracted cowpox pus from milkmaid Sarah Nelmes → inoculated eight-year-old James Phipps in <strong>May 1796</strong></li><li>Six weeks later he exposed Phipps repeatedly to live smallpox → tested whether immunity truly held</li><li>Repeating trials across further patients and publishing in <strong>1798</strong> → turned rural dairy folklore into repeatable evidence</li></ul></td>
         </tr>
 
         <tr>
@@ -300,20 +330,20 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1802–1840</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the British government abandon laissez-faire for vaccination?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Vaccination proved far safer and cheaper than variolation → Parliament awarded Jenner £30,000 in grants</li><li>1840 Vaccination Act funded free infant jabs via local poor rates → widened protection to the poor</li><li>Parliament outlawed smallpox inoculation in 1840 → stopped private practitioners sparking lethal community epidemics</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Vaccination proved far safer and cheaper than variolation → Parliament awarded Jenner <strong>£30,000</strong> in grants</li><li><strong>1840</strong> Vaccination Act funded free infant jabs via local poor rates → widened protection to the poor</li><li>Parliament outlawed smallpox inoculation in <strong>1840</strong> → stopped private practitioners sparking lethal community epidemics</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1853–1871</div></td>
           <td style="width: 34%; font-weight: 700;">Why did making vaccination compulsory spark fierce public protests?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1853 and 1871 Acts fined or jailed non-compliant parents → hit poor working-class families hardest</li><li>Anti-Vaccination League protesters denounced state compulsion as tyranny → defended parental authority over children’s bodies</li><li>1871 Act appointed Poor Law vaccination officers to police birth registers → triggered angry street demonstrations</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1853</strong> and <strong>1871</strong> Acts fined or jailed non-compliant parents → hit poor working-class families hardest</li><li>Anti-Vaccination League protesters denounced state compulsion as tyranny → defended parental authority over children’s bodies</li><li><strong>1871</strong> Act appointed Poor Law vaccination officers to police birth registers → triggered angry street demonstrations</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 8–9 &bull; Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]</span>
+          <span>Pages 8–9 &bull; Question 5/6: Evaluative Essay [16+4 marks • 20 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘Jenner’s development of vaccination was the most significant breakthrough in the prevention of disease in the period c1700–c1900.’ How far do you agree? [16+4 marks]</div>
@@ -327,28 +357,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I partly agree with the statement: Edward Jenner’s 1796 smallpox vaccine was the most decisive single breakthrough against Britain’s deadliest eighteenth-century epidemic killer, yet Louis Pasteur’s 1861 Germ Theory and Victorian public health reforms had a far broader long-term impact across all infectious diseases.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, Jenner’s discovery transformed prevention against smallpox, which claimed roughly 40,000 British lives annually and blinded or scarred survivors. Previously, Suttonian inoculation was costly and rubbed live smallpox pus into skin, killing 2–3% of patients and sparking fresh epidemics. Investigating Gloucestershire folklore in May 1796, Jenner took cowpox from milkmaid Sarah Nelmes to vaccinate eight-year-old James Phipps, proving six weeks later that the boy resisted live smallpox completely. Recognising its value, Parliament granted Jenner £30,000 across 1802–07, outlawed variolation while funding free infant vaccination in the 1840 Act, and enforced compulsory infant vaccination under the 1853 and 1871 Acts despite Anti-Vaccination League protests. Therefore, Jenner’s vaccine saved millions of lives and laid the foundation for eventual global eradication in 1980.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, Jenner’s breakthrough was scientifically limited because it was an isolated observation that could not be copied for other killers. Lacking any knowledge of viruses or the immune system, Jenner could not explain how vaccination worked, causing the Royal Society to reject his 1798 paper while satirist James Gillray mocked cow-headed patients in 1802 and dirty lancets caused early accidents. By contrast, Louis Pasteur’s 1861 Germ Theory—combined with Robert Koch’s bacteriology (1876–83)—revealed that specific microbes caused specific diseases. This universal principle enabled Pasteur to develop lab-cultivated vaccines for chicken cholera, anthrax, and rabies in the 1880s. Consequently, Germ Theory was far more significant scientifically because it unlocked systematic vaccine creation.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, nineteenth-century sanitary engineering and government public health laws prevented far more varied epidemic deaths than vaccination alone. John Snow’s 1854 Broad Street pump map proved cholera was waterborne, Joseph Bazalgette built 82 miles of underground intercepting sewers after the 1858 Great Stink, and Disraeli’s compulsory 1875 Public Health Act forced every town council to supply clean piped water and sewers, crushing cholera and typhoid nationwide. As a result, clean water and sanitation protected whole populations across multiple lethal diseases.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while Jenner achieved the first safe vaccine and conquered Britain’s deadliest single killer, Germ Theory and compulsory public health reform were more significant breakthroughs overall between c1700 and c1900 because they explained and prevented dozens of infectious diseases rather than just one.</p>
       </div>
         </div>
@@ -371,7 +401,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 3.3 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -405,7 +435,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1854–1856</div></td>
           <td style="width: 34%; font-weight: 700;">How did Nightingale use her 1854–56 experience to push hospital reform in Britain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Press reports exposed filthy conditions at Scutari hospital → War Minister Sidney Herbert sent Nightingale with thirty-eight nurses</li><li>Nightingale and the Sanitary Commission scrubbed wards, boiled laundry, and cleared drains → cut hospital mortality sharply</li><li>Returning in 1856 with statistical tables → Nightingale proved bad sanitation in British hospitals killed more than operations</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Press reports exposed filthy conditions at Scutari hospital → War Minister Sidney Herbert sent Nightingale with thirty-eight nurses</li><li>Nightingale and the Sanitary Commission scrubbed wards, boiled laundry, and cleared drains → cut hospital mortality sharply</li><li>Returning in <strong>1856</strong> with statistical tables → Nightingale proved bad sanitation in British hospitals killed more than operations</li></ul></td>
         </tr>
 
         <tr>
@@ -423,14 +453,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1860–1890s</div></td>
           <td style="width: 34%; font-weight: 700;">How did the Nightingale School transform nursing and hospitals across Britain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded at St Thomas’ Hospital in 1860 with £44,000 Nightingale Fund → trained nurses under disciplined matrons</li><li>Trained Nightingale matrons spread strict hygiene across British infirmaries → turned nursing into a respected profession</li><li>Combining pavilion wards, trained nurses, and Lister’s antiseptics → turned Victorian hospitals into clean places of cure</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Founded at St Thomas’ Hospital in <strong>1860</strong> with <strong>£44,000</strong> Nightingale Fund → trained nurses under disciplined matrons</li><li>Trained Nightingale matrons spread strict hygiene across British infirmaries → turned nursing into a respected profession</li><li>Combining pavilion wards, trained nurses, and Lister’s antiseptics → turned Victorian hospitals into clean places of cure</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 11–12 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 11–12 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why the standard of hospital care and nursing improved so significantly in the second half of the nineteenth century. [12 marks]</div>
@@ -443,18 +473,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason hospital care and nursing improved significantly in the second half of the nineteenth century was <strong>Florence Nightingale’s sanitary reform and statistical campaigning</strong>. Sent to Scutari during the 1854–56 Crimean War with thirty-eight nurses, Nightingale worked with the Sanitary Commission to scrub filthy wards, boil linen, and unblock drains, cutting death rates dramatically. Returning to Britain, she used stark polar-area coxcomb charts to prove to Queen Victoria and MPs that poor sanitation killed more men than wounds, while her 1859 bestseller <em>Notes on Nursing</em> demanded clean air, pure water, drainage, cleanliness, and light. Therefore, hospital care and nursing improved significantly because Nightingale proved cleanliness saved lives and forced charity trustees to reform wards.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, hospital care and nursing improved significantly because Nightingale <strong>turned nursing into a trained, respected profession through the Nightingale Training School (1860)</strong>. Previously, untrained poorhouse cleaners mocked as Charles Dickens’s drunken Betsy Prig spread cross-infection across pauper wards. Financed by the £44,000 public Nightingale Fund at St Thomas’ Hospital, educated probationer nurses trained under strict matrons to record temperatures and enforce strict ward hygiene before taking matron posts across Britain. Consequently, the standard of hospital care and nursing improved significantly because skilled, disciplined nurses replaced careless amateurs.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, standards improved significantly through <strong>pavilion-plan hospital architecture and antiseptic science</strong>. Guided by <em>Notes on Hospitals</em> (1859), new infirmaries like rebuilt St Thomas’ replaced cramped buildings with detached single-storey pavilion wings featuring opposite windows for cross-ventilation, washable tiled walls, and isolated fever wards—standards strengthened by Joseph Lister’s carbolic antiseptics after 1865. As a result, hospital care and nursing improved significantly by 1900 because clean buildings and trained staff stopped deadly hospital cross-infection.</p>
       </div>
         </div>
@@ -477,7 +507,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 3.4 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -505,38 +535,38 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">c1700–1846</div></td>
           <td style="width: 34%; font-weight: 700;">Why was surgical speed essential before the discovery of anaesthetics?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Conscious patients writhed in agony while orderlies held them → forced surgeons like Robert Liston to amputate in seconds</li><li>Prolonged pain and heavy blood loss triggered acute surgical shock → caused heart failure on wooden operating tables</li><li>Robert Liston used ether anaesthetic in December 1846 → proved painless surgery worked, though ether irritated lungs and burned</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Conscious patients writhed in agony while orderlies held them → forced surgeons like Robert Liston to amputate in seconds</li><li>Prolonged pain and heavy blood loss triggered acute surgical shock → caused heart failure on wooden operating tables</li><li>Robert Liston used ether anaesthetic in <strong>December 1846</strong> → proved painless surgery worked, though ether irritated lungs and burned</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1847–1853</div></td>
           <td style="width: 34%; font-weight: 700;">How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Simpson and colleagues inhaled chloroform vapour in November 1847 → proved rapid, smooth unconsciousness without ether’s irritation</li><li>Clergy cited Eve’s biblical childbirth curse while doctors feared sudden overdoses → slowed initial acceptance</li><li>Queen Victoria praised chloroform during Prince Leopold’s 1853 birth → swept away religious and social opposition</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Simpson and colleagues inhaled chloroform vapour in <strong>November 1847</strong> → proved rapid, smooth unconsciousness without ether’s irritation</li><li>Clergy cited Eve’s biblical childbirth curse while doctors feared sudden overdoses → slowed initial acceptance</li><li>Queen Victoria praised chloroform during Prince Leopold’s <strong>1853</strong> birth → swept away religious and social opposition</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1847–1865</div></td>
           <td style="width: 34%; font-weight: 700;">Why did conquering surgical pain lead to higher patient death rates?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Unconscious, still patients tempted surgeons into deep, hour-long abdominal operations → exposed internal organs far longer</li><li>Surgeons still wore blood-stained aprons and used unwashed hands and knives → pushed bacteria deep inside wounds</li><li>Post-operative sepsis and hospital gangrene surged between 1847 and 1865 → killed up to half of patients</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Unconscious, still patients tempted surgeons into deep, hour-long abdominal operations → exposed internal organs far longer</li><li>Surgeons still wore blood-stained aprons and used unwashed hands and knives → pushed bacteria deep inside wounds</li><li>Post-operative sepsis and hospital gangrene surged between <strong>1847</strong> and <strong>1865</strong> → killed up to half of patients</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1865–1870s</div></td>
           <td style="width: 34%; font-weight: 700;">How did Lister apply Germ Theory to solve hospital gangrene?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Reading Pasteur’s 1861 Germ Theory → Lister realised living airborne microbes, not chemical air, rotted wounds</li><li>Seeing carbolic acid deodorise Carlisle sewage safely → Lister soaked surgical dressings and instruments in carbolic solution</li><li>Soaked dressings and the carbolic acid spray → slashed Lister’s surgical mortality from 46 to 15 percent</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Reading Pasteur’s <strong>1861</strong> Germ Theory → Lister realised living airborne microbes, not chemical air, rotted wounds</li><li>Seeing carbolic acid deodorise Carlisle sewage safely → Lister soaked surgical dressings and instruments in carbolic solution</li><li>Soaked dressings and the carbolic acid spray → slashed Lister’s surgical mortality from 46 to 15 percent</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1880s–1890s</div></td>
           <td style="width: 34%; font-weight: 700;">What is the crucial difference between antiseptic and aseptic surgery?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Antiseptic surgery used harsh chemicals to kill germs in wounds → aseptic surgery excluded all microbes beforehand</li><li>Caustic carbolic mist cracked hands, irritated lungs, and slickened tools → prompted cleaner sterile alternatives</li><li>140°C steam sterilisers, tiled theatres, sterile gowns, masks, and rubber gloves → achieved germ-free surgery by 1900</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Antiseptic surgery used harsh chemicals to kill germs in wounds → aseptic surgery excluded all microbes beforehand</li><li>Caustic carbolic mist cracked hands, irritated lungs, and slickened tools → prompted cleaner sterile alternatives</li><li>140°C steam sterilisers, tiled theatres, sterile gowns, masks, and rubber gloves → achieved germ-free surgery by <strong>1900</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why surgery became significantly safer in the period c1840–c1900. [12 marks]</div>
@@ -549,18 +579,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason surgery became significantly safer in the period c1800–c1900 was the <strong>conquest of operative pain and shock through anaesthetics, especially chloroform (1847)</strong>. Before 1846, unanaesthetised patients suffered agonising pain and fatal surgical shock while surgeons like Robert Liston amputated legs in under thirty seconds. After ether (1846) irritated lungs and caught fire easily, Edinburgh professor James Young Simpson discovered smoother chloroform in 1847, and Queen Victoria’s endorsement with Dr John Snow in 1853 overcame religious and safety doubts—allowing calm, unhurried operations even though unwashed hands initially triggered a deadly ‘Black Period’ of sepsis (1847–65). Therefore, surgery became significantly safer because chloroform removed lethal pain and shock.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, surgery became significantly safer through <strong>Joseph Lister’s introduction of carbolic acid antisepsis in 1865</strong>. Reading Louis Pasteur’s 1861 Germ Theory, Lister realised airborne microbes—not miasma—caused hospital gangrene and pyaemia, which killed up to half of surgical patients. At Glasgow Royal Infirmary, Lister wrapped eleven-year-old Jamie Greenlees’s open broken leg in carbolic-soaked lint, soaked steel instruments in carbolic solution, and misted theatres with carbolic spray, slashing his ward mortality from 46% down to 15% within three years. Consequently, surgery became significantly safer because chemical antisepsis killed deadly wound bacteria.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, surgery became routinely safe by 1900 through the <strong>shift from harsh antiseptics to germ-free aseptic operating theatres</strong>. Because carbolic spray cracked surgeons’ hands and stung lungs, pioneers from the late 1880s excluded all microbes beforehand by sterilising steel knives in 140°C steam sterilisers and equipping scrubbed teams with sterile rubber gloves, face masks, and white gowns. As a result, surgery became significantly safer between 1800 and 1900 because aseptic hygiene prevented infection from entering wounds.</p>
       </div>
         </div>
@@ -583,7 +613,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–18</span>
         <span class="spec-pill">KT 3.5 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -611,13 +641,13 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1831–1848</div></td>
           <td style="width: 34%; font-weight: 700;">Why did towns refuse to set up health boards under the 1848 Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1848 Public Health Act was voluntary unless mortality topped 23 per 1,000 → councils legally ignored it</li><li>Local ratepayers and landlords hated higher council taxes → blocked expensive new sewers and water pipes</li><li>Dominant laissez-faire beliefs insisted government should not interfere in private housing → stalled municipal reform</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1848</strong> Public Health Act was voluntary unless mortality topped 23 per <strong>1,000</strong> → councils legally ignored it</li><li>Local ratepayers and landlords hated higher council taxes → blocked expensive new sewers and water pipes</li><li>Dominant laissez-faire beliefs insisted government should not interfere in private housing → stalled municipal reform</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1854</div></td>
           <td style="width: 34%; font-weight: 700;">How did Snow use epidemiological mapping to prove water transmission?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Cholera attacked intestines with watery diarrhoea rather than lungs → convinced Snow victims swallowed poisoned water</li><li>Plotting Soho’s 500 fatalities as black bars on a map → showed deaths clustering around Broad Street pump</li><li>Persuading vestrymen to remove the pump handle on 8 September 1854 → halted new Soho cases immediately</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Cholera attacked intestines with watery diarrhoea rather than lungs → convinced Snow victims swallowed poisoned water</li><li>Plotting Soho’s 500 fatalities as black bars on a map → showed deaths clustering around Broad Street pump</li><li>Persuading vestrymen to remove the pump handle on <strong>8 September 1854</strong> → halted new Soho cases immediately</li></ul></td>
         </tr>
 
         <tr>
@@ -629,20 +659,20 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1858–1865</div></td>
           <td style="width: 34%; font-weight: 700;">Why did fear of miasma paradoxically save thousands from cholera?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Sweltering 1858 heat made the sewage-choked Thames reek inside Parliament → panicked MPs into passing sewer laws</li><li>Bazalgette built 82 miles of brick interceptors and 1,000 miles of street sewers → piped waste eastward</li><li>Built to banish miasma smells, removing sewage from drinking water → ended London cholera after 1866</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Sweltering <strong>1858</strong> heat made the sewage-choked Thames reek inside Parliament → panicked MPs into passing sewer laws</li><li>Bazalgette built 82 miles of brick interceptors and <strong>1,000</strong> miles of street sewers → piped waste eastward</li><li>Built to banish miasma smells, removing sewage from drinking water → ended London cholera after <strong>1866</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1875</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the 1875 Act the definitive death blow to laissez-faire?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1875 Public Health Act forced every town council to provide sewers, clean piped water, and street lighting</li><li>Councils had to appoint Medical Officers of Health and sanitary inspectors → enforced legal hygiene standards</li><li>1867 Reform Act enfranchised urban working-class men → pressured Disraeli’s Conservatives to abandon laissez-faire inaction</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>1875</strong> Public Health Act forced every town council to provide sewers, clean piped water, and street lighting</li><li>Councils had to appoint Medical Officers of Health and sanitary inspectors → enforced legal hygiene standards</li><li><strong>1867</strong> Reform Act enfranchised urban working-class men → pressured Disraeli’s Conservatives to abandon laissez-faire inaction</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 17–18 &bull; Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]</span>
+          <span>Pages 17–18 &bull; Question 5/6: Evaluative Essay [16+4 marks • 20 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘The work of Snow was the main reason for improvements in public health in the period c1700–c1900.’ How far do you agree? [16+4 marks]</div>
@@ -656,28 +686,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I disagree that John Snow was the main reason public health improved between c1700 and c1900: while Snow supplied crucial scientific proof in 1854 that cholera was waterborne, national improvements only happened because political self-interest in 1858, democratic votes in 1867, and Germ Theory forced Parliament to pass compulsory laws.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, John Snow’s 1854 Soho investigation gave reformers clear empirical proof that dirty drinking water—not miasma—spread deadly cholera. Following Edwin Chadwick’s 1842 report, Parliament’s permissive 1848 Public Health Act had stalled because laissez-faire politicians and ratepayers resisted higher taxes. During the August 1854 Soho outbreak, Snow plotted deaths on a spot map around the Broad Street pump, noted beer-drinking brewery workers stayed well, and had the handle removed on 8 September, halting local cases. Comparing Southwark and Vauxhall against Lambeth water pipes showed polluted Thames water caused eight times more deaths. Therefore, Snow proved clean piped water was essential to save lives.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, Snow’s discovery did not transform public health immediately because conservative doctors clung to miasma for thirty more years. Instead, political self-interest broke Westminster’s deadlock during the Great Stink of 1858, when summer heat baked untreated sewage in the River Thames until MPs hung chloride-of-lime curtains in Parliament and rushed £3 million through in eighteen days. Engineer Sir Joseph Bazalgette built 82 miles of underground intercepting sewers and over 1,000 miles of street sewers between 1859 and 1865, carrying waste eastward and ending London cholera after 1866. Consequently, political panic and engineering built London’s clean infrastructure.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Finally, nationwide reform depended on working-class voting power and Germ Theory ending laissez-faire across Britain. The 1867 Reform Act gave urban working-class men the vote, pressuring politicians to win support with sanitation, while Pasteur’s 1861 Germ Theory and Koch’s 1883 cholera isolation proved waterborne bacteria caused illness. Prime Minister Disraeli passed the compulsory 1875 Public Health Act, forcing every council to provide sewers, clean piped water, street lighting, and Medical Officers of Health. As a result, democracy and compulsory law turned local theory into national action.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I disagree that Snow was the main driver of reform: although his 1854 work proved clean water mattered, public health improved primarily because the 1858 Great Stink, 1867 franchise, Germ Theory, and 1875 Act compelled councils to act.</p>
       </div>
         </div>

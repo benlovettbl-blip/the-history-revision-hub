@@ -25,13 +25,36 @@
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
     @media print {
       .no-print { display: none !important; }
-      body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
     }
+  
   </style>
 </head>
 <body>
@@ -42,7 +65,7 @@
   
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 4: Life in Nazi Germany, 1933–39
@@ -71,7 +94,7 @@
       </table>
     </div>
   
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">Key Topic 4: Life in Nazi Germany, 1933–39 (1933–1939)</span>
@@ -144,7 +167,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 4.1 &bull; Paper 3 Section A Enquiry</span>
@@ -178,25 +201,25 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Marriage Loans</div></td>
           <td style="width: 34%; font-weight: 700;">How were financial loans used to encourage childbearing and lower unemployment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>June 1933 Marriage Law gave Aryan newlyweds interest-free 1,000-mark furniture loan coupons</li><li>Brides had to leave paid work → vacated jobs for unemployed men and cut official figures</li><li>Each child born cancelled 25% of the loan → four children wiped out the entire debt</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>June 1933</strong> Marriage Law gave Aryan newlyweds interest-free <strong>1,000</strong>-mark furniture loan coupons</li><li>Brides had to leave paid work → vacated jobs for unemployed men and cut official figures</li><li>Each child born cancelled <strong>25%</strong> of the loan → four children wiped out the entire debt</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Mother’s Cross &amp; Lebensborn</div></td>
           <td style="width: 34%; font-weight: 700;">How did honours and breeding centres aim to expand the Aryan population?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Mother&#39;s Cross awarded bronze for four children, silver for six, and gold for eight</li><li>Gold medal mothers won reserved seats and compulsory salutes from Hitler Youth members</li><li>Himmler&#39;s 1935 Lebensborn programme encouraged unmarried Nordic women to bear children by SS officers</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Mother&#39;s Cross awarded bronze for four children, silver for six, and gold for eight</li><li>Gold medal mothers won reserved seats and compulsory salutes from Hitler Youth members</li><li>Himmler&#39;s <strong>1935</strong> Lebensborn programme encouraged unmarried Nordic women to bear children by SS officers</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Eugenic Sterilisation</div></td>
           <td style="width: 34%; font-weight: 700;">How did eugenics legislation enforce biological selection on German families?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>July 1933 Hereditary Health Law set up special courts ordering compulsory sterilisation</li><li>Targeted hereditary blindness, deafness, epilepsy, schizophrenia, and severe alcoholism → barred deemed-unfit births</li><li>Over 400,000 citizens forcibly sterilised, while the 1935 Marital Health Law required fitness certificates</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>July 1933</strong> Hereditary Health Law set up special courts ordering compulsory sterilisation</li><li>Targeted hereditary blindness, deafness, epilepsy, schizophrenia, and severe alcoholism → barred deemed-unfit births</li><li>Over <strong>400,000</strong> citizens forcibly sterilised, while the <strong>1935</strong> Marital Health Law required fitness certificates</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1937–39 Reversal</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the Four-Year Plan force the regime to abandon its domestic ideology?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Rapid rearmament and male conscription under the 1936 Four-Year Plan starved factories of workers</li><li>Marriage-loan wives were allowed back into paid jobs in 1937 without forfeiting their loans</li><li>1938 compulsory Duty Year in farming or textiles helped push working women to 14.6 million</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Rapid rearmament and male conscription under the <strong>1936</strong> Four-Year Plan starved factories of workers</li><li>Marriage-loan wives were allowed back into paid jobs in <strong>1937</strong> without forfeiting their loans</li><li><strong>1938</strong> compulsory Duty Year in farming or textiles helped push working women to 14.<strong>6 million</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -219,7 +242,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One major reason Nazi policies towards women changed in 1933–1939 was <strong>early Nazi commitment to <em>Kinder, Küche, Kirche</em> and boosting the Aryan birth rate</strong>. Believing women belonged in the home while men led politics and war, Gertrud Scholtz-Klink's Nazi Women's League promoted traditional domesticity. The June 1933 Law for the Encouragement of Marriage gave Aryan newlyweds 1,000-mark interest-free loans if brides quit jobs, forgiving 25 per cent per child—helping lift births from 970,000 to 1.4 million by 1939—alongside Mother's Cross medals and Himmler's <em>Lebensborn</em> homes. Therefore, pronatalist ideology initially shaped Nazi policies towards women to push wives out of careers and into motherhood.</p><p>Furthermore, early policies aimed at <strong>excluding women from professions and enforcing racial selection</strong>. From 1933 the regime sacked thousands of female doctors, civil servants, and teachers and capped female university entrants at 10 per cent to free jobs for unemployed men. Simultaneously, the July 1933 Hereditary Health Law established Genetic Health Courts that forcibly sterilised over 400,000 citizens—half of them women—while 1935 marriage certificates enforced biological vetting. Consequently, employment and eugenic goals narrowed Nazi policies towards women into strict domestic and racial roles.</p><p>From 1937, however, policies changed sharply due to <strong>acute labour shortages under Göring's Four-Year Plan rearmament economy</strong>. Rapid military preparation drained factories and farms of workers, forcing Berlin to allow marriage-loan wives back into jobs in 1937 and introduce the Compulsory Duty Year, lifting female employment from 11.6 million to 14.6 million by 1939. As a result, rearmament forced Nazi policies towards women to reverse in favour of mobilising female labour.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One major reason Nazi policies towards women changed in 1933–1939 was <strong>early Nazi commitment to <em>Kinder, Küche, Kirche</em> and boosting the Aryan birth rate</strong>. Believing women belonged in the home while men led politics and war, Gertrud Scholtz-Klink&#39;s Nazi Women&#39;s League promoted traditional domesticity. The June 1933 Law for the Encouragement of Marriage gave Aryan newlyweds 1,000-mark interest-free loans if brides quit jobs, forgiving 25 per cent per child—helping lift births from 970,000 to 1.4 million by 1939—alongside Mother&#39;s Cross medals and Himmler&#39;s <em>Lebensborn</em> homes. Therefore, pronatalist ideology initially shaped Nazi policies towards women to push wives out of careers and into motherhood.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, early policies aimed at <strong>excluding women from professions and enforcing racial selection</strong>. From 1933 the regime sacked thousands of female doctors, civil servants, and teachers and capped female university entrants at 10 per cent to free jobs for unemployed men. Simultaneously, the July 1933 Hereditary Health Law established Genetic Health Courts that forcibly sterilised over 400,000 citizens—half of them women—while 1935 marriage certificates enforced biological vetting. Consequently, employment and eugenic goals narrowed Nazi policies towards women into strict domestic and racial roles.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>From 1937, however, policies changed sharply due to <strong>acute labour shortages under Göring&#39;s Four-Year Plan rearmament economy</strong>. Rapid military preparation drained factories and farms of workers, forcing Berlin to allow marriage-loan wives back into jobs in 1937 and introduce the Compulsory Duty Year, lifting female employment from 11.6 million to 14.6 million by 1939. As a result, rearmament forced Nazi policies towards women to reverse in favour of mobilising female labour.</p>
+      </div>
         </div>
       </div>
 
@@ -238,11 +275,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Nazi propaganda rejected political rights and office careers for women, confining them to domestic motherhood.<br><strong>Details in the source that tell me this:</strong><br>"The German woman does not long for the vote or the office desk. Her holy mission is the creation and preservation of the German family."</p><p><strong>(ii) What I can infer:</strong><br>Motherhood was treated as a tool to raise healthy future soldiers for Hitler.<br><strong>Details in the source that tell me this:</strong><br>"sending healthy soldiers to serve the Führer."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Nazi propaganda rejected political rights and office careers for women, confining them to domestic motherhood.<br><strong>Details in the source that tell me this:</strong><br>&quot;The German woman does not long for the vote or the office desk. Her holy mission is the creation and preservation of the German family.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Motherhood was treated as a tool to raise healthy future soldiers for Hitler.<br><strong>Details in the source that tell me this:</strong><br>&quot;sending healthy soldiers to serve the Führer.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 4.2 &bull; Paper 3 Section A Enquiry</span>
@@ -282,19 +328,19 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Compulsory Membership</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the regime make youth group attendance legally compulsory in 1939?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Scouts, sports clubs, and church leagues were banned so the Hitler Youth held a monopoly</li><li>Despite the December 1936 Hitler Youth Law, stubborn holdouts forced strict compulsory conscription in March 1939</li><li>Relentless military drill alienated teenagers like the Edelweiss Pirates → required legal force as war neared</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Scouts, sports clubs, and church leagues were banned so the Hitler Youth held a monopoly</li><li>Despite the <strong>December 1936</strong> Hitler Youth Law, stubborn holdouts forced strict compulsory conscription in <strong>March 1939</strong></li><li>Relentless military drill alienated teenagers like the Edelweiss Pirates → required legal force as war neared</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Nazi Teachers</div></td>
           <td style="width: 34%; font-weight: 700;">How did the regime ensure that school teachers actively delivered propaganda?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>April 1933 Civil Service Law sacked Jewish, socialist, and democratic teachers from classrooms</li><li>97% of teachers joined the National Socialist Teachers&#39; League by 1937 to keep their jobs</li><li>Mandatory NSLB holiday camps trained staff, while pupil denunciations and lesson salutes enforced zeal</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>April 1933</strong> Civil Service Law sacked Jewish, socialist, and democratic teachers from classrooms</li><li><strong>97%</strong> of teachers joined the National Socialist Teachers&#39; League by <strong>1937</strong> to keep their jobs</li><li>Mandatory NSLB holiday camps trained staff, while pupil denunciations and lesson salutes enforced zeal</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Curriculum &amp; Napolas</div></td>
           <td style="width: 34%; font-weight: 700;">How were academic subjects rewritten to reinforce racial theory and militarism?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Education Minister Bernhard Rust doubled PE to 15% of lessons → history textbooks preached struggle against Jews and eastern living space</li><li>Pupils measured skulls in racial biology → maths problems calculated bombing angles and the cost of caring for disabled people</li><li>SS-supervised Napola boarding schools trained handpicked boys as ruthless future military and party commanders</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Education Minister Bernhard Rust doubled PE to <strong>15%</strong> of lessons → history textbooks preached struggle against Jews and eastern living space</li><li>Pupils measured skulls in racial biology → maths problems calculated bombing angles and the cost of caring for disabled people</li><li>SS-supervised Napola boarding schools trained handpicked boys as ruthless future military and party commanders</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -317,7 +363,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason the Nazi regime prioritised controlling the youth in 1933–1939 was <strong>preparing boys to become fearless soldiers and girls to become healthy Aryan mothers</strong>. Directed by Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> into the Hitler Youth (<em>Hitlerjugend</em>) at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger and swear readiness to die for Hitler. Meanwhile, girls in the League of German Maidens (BDM) combined gymnastics and hikes with cooking, infant care, and racial science (<em>Rassenkunde</em>). Therefore, the Nazis placed high importance on controlling the youth to breed future soldiers and mothers.</p><p>Furthermore, youth control mattered to <strong>replace family and church loyalties with total obedience to Hitler</strong>. After banning independent scouting, sports, and Protestant clubs while harassing Catholic youth groups, the December 1936 Law for the Hitler Youth and March 1939 compulsion decree pushed youth membership to roughly eight million. Filling weekends and evenings with uniformed camps weakened parental and religious authority, even when endless drill bored some teenagers into joining the Edelweiss Pirates. Consequently, monopolising youth movements was vital for securing lifelong ideological loyalty.</p><p>Finally, the regime sought total control through <strong>purging teachers and Nazifying the school curriculum</strong>. Following the April 1933 Civil Service Law sacking Jewish and democratic staff, 97 per cent of teachers joined the National Socialist Teachers' League by 1937, while Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and built elite SS <em>Napolas</em> academies. As a result, controlling schools ensured every generation absorbed Nazi racial beliefs without critical thought.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason the Nazi regime prioritised controlling the youth in 1933–1939 was <strong>preparing boys to become fearless soldiers and girls to become healthy Aryan mothers</strong>. Directed by Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> into the Hitler Youth (<em>Hitlerjugend</em>) at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger and swear readiness to die for Hitler. Meanwhile, girls in the League of German Maidens (BDM) combined gymnastics and hikes with cooking, infant care, and racial science (<em>Rassenkunde</em>). Therefore, the Nazis placed high importance on controlling the youth to breed future soldiers and mothers.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, youth control mattered to <strong>replace family and church loyalties with total obedience to Hitler</strong>. After banning independent scouting, sports, and Protestant clubs while harassing Catholic youth groups, the December 1936 Law for the Hitler Youth and March 1939 compulsion decree pushed youth membership to roughly eight million. Filling weekends and evenings with uniformed camps weakened parental and religious authority, even when endless drill bored some teenagers into joining the Edelweiss Pirates. Consequently, monopolising youth movements was vital for securing lifelong ideological loyalty.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the regime sought total control through <strong>purging teachers and Nazifying the school curriculum</strong>. Following the April 1933 Civil Service Law sacking Jewish and democratic staff, 97 per cent of teachers joined the National Socialist Teachers&#39; League by 1937, while Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and built elite SS <em>Napolas</em> academies. As a result, controlling schools ensured every generation absorbed Nazi racial beliefs without critical thought.</p>
+      </div>
         </div>
       </div>
 
@@ -336,11 +396,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Hitler Youth training imposed punishing physical endurance and used public humiliation to stamp out perceived softness.<br><strong>Details in the source that tell me this:</strong><br>"marching twenty miles with sixty-pound packs until our boots were full of blood. Weaklings were ridiculed before the whole squad."</p><p><strong>(ii) What I can infer:</strong><br>Youth exercises directly mimicked military combat drills in order to prepare teenage boys for battlefield service.<br><strong>Details in the source that tell me this:</strong><br>"Everything was competition: obstacle courses, wrestling, bayonet practice."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Hitler Youth training imposed punishing physical endurance and used public humiliation to stamp out perceived softness.<br><strong>Details in the source that tell me this:</strong><br>&quot;marching twenty miles with sixty-pound packs until our boots were full of blood. Weaklings were ridiculed before the whole squad.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Youth exercises directly mimicked military combat drills in order to prepare teenage boys for battlefield service.<br><strong>Details in the source that tell me this:</strong><br>&quot;Everything was competition: obstacle courses, wrestling, bayonet practice.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 4.3 &bull; Paper 3 Section A Enquiry</span>
@@ -368,31 +437,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">DAF &amp; Smashed Unions</div></td>
           <td style="width: 34%; font-weight: 700;">How did the DAF destroy independent collective bargaining for wages?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>SA and SS squads seized union offices on 2 May 1933 and jailed labour leaders</li><li>Robert Ley&#39;s German Labour Front absorbed workers and bosses together → banned strikes and froze pay</li><li>1935 Arbeitsbuch prevented employees switching jobs without their employer&#39;s written release</li><li>Compulsory DAF deductions cut into take-home pay while tying workers to arms factories</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>SA and SS squads seized union offices on <strong>2 May 1933</strong> and jailed labour leaders</li><li>Robert Ley&#39;s German Labour Front absorbed workers and bosses together → banned strikes and froze pay</li><li><strong>1935</strong> Arbeitsbuch prevented employees switching jobs without their employer&#39;s written release</li><li>Compulsory DAF deductions cut into take-home pay while tying workers to arms factories</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">RAD Labour Service</div></td>
           <td style="width: 34%; font-weight: 700;">How did compulsory RAD service and Autobahn works cut unemployment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Official unemployment fell from over six million in January 1933 to under 300,000 by 1939</li><li>Made compulsory in July 1935 for men aged 18–25, the six-month Reich Labour Service drilled youths with spades in barracks</li><li>Conscripts drained marshes, planted forests, and built 3,500 kilometres of autobahns → gave Goebbels proud newsreels of recovery</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Official unemployment fell from over six million in <strong>January 1933</strong> to under <strong>300,000</strong> by <strong>1939</strong></li><li>Made compulsory in <strong>July 1935</strong> for men aged 18–25, the six-month Reich Labour Service drilled youths with spades in barracks</li><li>Conscripts drained marshes, planted forests, and built <strong>3,500</strong> kilometres of autobahns → gave Goebbels proud newsreels of recovery</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Invisible Unemployment</div></td>
           <td style="width: 34%; font-weight: 700;">Why was the Nazi claim of full employment statistically misleading?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Reintroducing military conscription in March 1935 pulled 1.4 million men off civilian job registers by 1939</li><li>Sacked Jews and married women pushed out of professions were omitted from official jobless counts</li><li>RAD conscripts, concentration camp inmates, and part-time workers counted as employed → created invisible unemployment</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Reintroducing military conscription in <strong>March 1935</strong> pulled 1.<strong>4 million</strong> men off civilian job registers by <strong>1939</strong></li><li>Sacked Jews and married women pushed out of professions were omitted from official jobless counts</li><li>RAD conscripts, concentration camp inmates, and part-time workers counted as employed → created invisible unemployment</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">KdF &amp; Beauty of Labour</div></td>
           <td style="width: 34%; font-weight: 700;">How did leisure schemes compensate workers for lost political rights?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Strength Through Joy offered cheap theatre tickets, sports, hikes, and ocean cruises to loyal workers</li><li>Beauty of Labour promoted cleaner canteens, washrooms, and lighting—though workers often renovated unpaid after shifts</li><li>Five-mark weekly Volkswagen savings promised car ownership, yet factories switched to military production in 1939</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Strength Through Joy offered cheap theatre tickets, sports, hikes, and ocean cruises to loyal workers</li><li>Beauty of Labour promoted cleaner canteens, washrooms, and lighting—though workers often renovated unpaid after shifts</li><li>Five-mark weekly Volkswagen savings promised car ownership, yet factories switched to military production in <strong>1939</strong></li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Four-Year Plan</div></td>
           <td style="width: 34%; font-weight: 700;">How did total rearmament erode real worker purchasing power by 1939?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Göring’s 1936 Four-Year Plan prepared Germany for war → chased Autarky, or economic self-sufficiency, via synthetic rubber, steel, and oil</li><li>Putting guns before butter pushed factory weeks from 43 to nearly 49 hours → curbed butter, meat, and fruit</li><li>Skilled arms workers earned steady overtime → ordinary families worked longer hours with fewer consumer goods and zero union rights</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Göring’s <strong>1936</strong> Four-Year Plan prepared Germany for war → chased Autarky, or economic self-sufficiency, via synthetic rubber, steel, and oil</li><li>Putting guns before butter pushed factory weeks from 43 to nearly 49 hours → curbed butter, meat, and fruit</li><li>Skilled arms workers earned steady overtime → ordinary families worked longer hours with fewer consumer goods and zero union rights</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -415,7 +484,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason workers' standard of living changed in 1933–1939 was <strong>the banning of trade unions and tighter state control under the German Labour Front (DAF)</strong>. After SA and SS squads abolished independent unions on 2 May 1933, Dr Robert Ley's DAF enrolled over twenty million workers and employers, banned strikes, and froze wages, while 1935 workbooks stopped employees switching jobs without permission. Simultaneously, Strength Through Joy (KdF) provided cheap theatre tickets, hikes, and cruises—alongside a 5-mark-a-week Volkswagen scheme delivering zero civilian cars—and Beauty of Labour improved canteens and hot washrooms. Therefore, DAF controls and leisure perks changed workers' living standards by trading trade-union freedoms for subsidised leisure.</p><p>Furthermore, living standards shifted dramatically because <strong>public works and rearmament eliminated mass unemployment</strong>. From over six million jobless in 1933, official unemployment fell below 300,000 by 1939 through Konstantin Hierl's Reich Labour Service (RAD)—compulsory for men aged 18–25 from 1935 on pocket-money pay—building 3,500 kilometres of autobahns, military conscription expanding the army to 1.4 million, and arms spending rising to 26 billion marks (alongside 'invisible unemployment' excluding Jews and women). Consequently, state-driven employment changed living standards by restoring steady work after Depression poverty.</p><p>However, material living standards suffered under <strong>Göring's 1936 Four-Year Plan and 'guns before butter' policies</strong>. Chasing economic self-sufficiency (<em>Autarky</em>) pushed average factory weeks from forty-three to nearly forty-nine hours by 1939 while butter, meat, and fruit imports were curbed or rationed. As a result, rearmament changed living standards unevenly: families gained steady jobs yet worked longer hours with fewer consumer goods.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason workers&#39; standard of living changed in 1933–1939 was <strong>the banning of trade unions and tighter state control under the German Labour Front (DAF)</strong>. After SA and SS squads abolished independent unions on 2 May 1933, Dr Robert Ley&#39;s DAF enrolled over twenty million workers and employers, banned strikes, and froze wages, while 1935 workbooks stopped employees switching jobs without permission. Simultaneously, Strength Through Joy (KdF) provided cheap theatre tickets, hikes, and cruises—alongside a 5-mark-a-week Volkswagen scheme delivering zero civilian cars—and Beauty of Labour improved canteens and hot washrooms. Therefore, DAF controls and leisure perks changed workers&#39; living standards by trading trade-union freedoms for subsidised leisure.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, living standards shifted dramatically because <strong>public works and rearmament eliminated mass unemployment</strong>. From over six million jobless in 1933, official unemployment fell below 300,000 by 1939 through Konstantin Hierl&#39;s Reich Labour Service (RAD)—compulsory for men aged 18–25 from 1935 on pocket-money pay—building 3,500 kilometres of autobahns, military conscription expanding the army to 1.4 million, and arms spending rising to 26 billion marks (alongside &#39;invisible unemployment&#39; excluding Jews and women). Consequently, state-driven employment changed living standards by restoring steady work after Depression poverty.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>However, material living standards suffered under <strong>Göring&#39;s 1936 Four-Year Plan and &#39;guns before butter&#39; policies</strong>. Chasing economic self-sufficiency (<em>Autarky</em>) pushed average factory weeks from forty-three to nearly forty-nine hours by 1939 while butter, meat, and fruit imports were curbed or rationed. As a result, rearmament changed living standards unevenly: families gained steady jobs yet worked longer hours with fewer consumer goods.</p>
+      </div>
         </div>
       </div>
 
@@ -434,11 +517,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Factory workers suffered exhausting hours without extra wages and feared severe penalties if they protested.<br><strong>Details in the source that tell me this:</strong><br>"Men work ten to twelve hours a day without overtime pay, and any complaint to the Labour Front is treated as sabotage."</p><p><strong>(ii) What I can infer:</strong><br>Subsidised leisure schemes helped reduce discontent among younger workers.<br><strong>Details in the source that tell me this:</strong><br>"offering subsidized theatre tickets and weekend excursions through Strength Through Joy"</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Factory workers suffered exhausting hours without extra wages and feared severe penalties if they protested.<br><strong>Details in the source that tell me this:</strong><br>&quot;Men work ten to twelve hours a day without overtime pay, and any complaint to the Labour Front is treated as sabotage.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Subsidised leisure schemes helped reduce discontent among younger workers.<br><strong>Details in the source that tell me this:</strong><br>&quot;offering subsidized theatre tickets and weekend excursions through Strength Through Joy&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 4.4 &bull; Paper 3 Section A Enquiry</span>
@@ -466,31 +558,31 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1933</div></td>
           <td style="width: 34%; font-weight: 700;">How did Nazi boycotts, job purges, and sterilisation begin in 1933?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Social Darwinist propaganda exalted Nordic Aryan Herrenvolk while branding Jews, Slavs, and Roma subhuman Untermenschen</li><li>SA men boycotted Jewish shops on 1 April 1933 before the Civil Service Act purged Jewish judges and teachers</li><li>July 1933 Hereditary Health Courts forcibly sterilised around 400,000 people with disabilities deemed unfit</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Social Darwinist propaganda exalted Nordic Aryan Herrenvolk while branding Jews, Slavs, and Roma subhuman Untermenschen</li><li>SA men boycotted Jewish shops on <strong>1 April 1933</strong> before the Civil Service Act purged Jewish judges and teachers</li><li><strong>July 1933</strong> Hereditary Health Courts forcibly sterilised around <strong>400,000</strong> people with disabilities deemed unfit</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1933–1935</div></td>
           <td style="width: 34%; font-weight: 700;">How did Nazi racial beliefs drive the treatment of minority groups?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Nazi racial theory branded Eastern European Slavs inferior future labourers → excluded minorities from the Aryan community</li><li>Germany’s 30,000 Roma and Sinti faced racial registration, marriage bans, and internment at Berlin-Marzahn before the 1936 Olympics</li><li>Tightening Paragraph 175 in 1935 brought nearly 50,000 convictions → up to 15,000 gay men sent to camps wearing pink triangles</li><li>Alongside forced sterilisations, state films urged citizens to view people with disabilities as costly burdens</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Nazi racial theory branded Eastern European Slavs inferior future labourers → excluded minorities from the Aryan community</li><li>Germany’s <strong>30,000</strong> Roma and Sinti faced racial registration, marriage bans, and internment at Berlin-Marzahn before the <strong>1936</strong> Olympics</li><li>Tightening Paragraph 175 in <strong>1935</strong> brought nearly <strong>50,000</strong> convictions → up to <strong>15,000</strong> gay men sent to camps wearing pink triangles</li><li>Alongside forced sterilisations, state films urged citizens to view people with disabilities as costly burdens</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Sep 1935</div></td>
           <td style="width: 34%; font-weight: 700;">Why did the Nuremberg Laws turn antisemitism into legal statute?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>September 1935 Reich Citizenship Law stripped Jews of German citizenship, voting rights, and public office</li><li>Outlawed marriage and sexual relations between Jews and Aryans as criminal racial defilement</li><li>Defined Jewishness biologically by three or four Jewish grandparents rather than religious practice</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li><strong>September 1935</strong> Reich Citizenship Law stripped Jews of German citizenship, voting rights, and public office</li><li>Outlawed marriage and sexual relations between Jews and Aryans as criminal racial defilement</li><li>Defined Jewishness biologically by three or four Jewish grandparents rather than religious practice</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">9–10 Nov 1938</div></td>
           <td style="width: 34%; font-weight: 700;">How did the November pogrom mark a decisive shift toward violent state terror?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Goebbels exploited diplomat vom Rath&#39;s shooting in Paris to unleash plainclothes SA and SS mobs</li><li>Police and fire brigades stood back on orders while synagogues and Jewish homes burned</li><li>Over 1,000 synagogues burned, 7,500 shops smashed, and 91 Jews murdered on 9–10 November 1938</li><li>30,000 Jewish men deported to Dachau, Buchenwald, and Sachsenhausen to terrorise families into emigrating</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Goebbels exploited diplomat vom Rath&#39;s shooting in Paris to unleash plainclothes SA and SS mobs</li><li>Police and fire brigades stood back on orders while synagogues and Jewish homes burned</li><li>Over <strong>1,000</strong> synagogues burned, <strong>7,500</strong> shops smashed, and 91 Jews murdered on 9–<strong>10 November 1938</strong></li><li><strong>30,000</strong> Jewish men deported to Dachau, Buchenwald, and Sachsenhausen to terrorise families into emigrating</li></ul></td>
         </tr>
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1938–1939</div></td>
           <td style="width: 34%; font-weight: 700;">How did the regime eliminate all remaining Jewish participation in economic life?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Göring confiscated insurance payouts and fined the Jewish community one billion marks for Kristallnacht damage</li><li>Decrees barred Jews from parks, cinemas, and pools while expelling Jewish pupils from state schools</li><li>Compulsory Aryanisation transferred remaining Jewish shops, factories, and property to Aryans at rock-bottom prices</li><li>Heydrich&#39;s Reich Office for Jewish Emigration seized emigrants&#39; wealth as over half fled before September 1939</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Göring confiscated insurance payouts and fined the Jewish community one billion marks for Kristallnacht damage</li><li>Decrees barred Jews from parks, cinemas, and pools while expelling Jewish pupils from state schools</li><li>Compulsory Aryanisation transferred remaining Jewish shops, factories, and property to Aryans at rock-bottom prices</li><li>Heydrich&#39;s Reich Office for Jewish Emigration seized emigrants&#39; wealth as over half fled before <strong>September 1939</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -513,7 +605,21 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One decisive reason persecution escalated in 1933–1939 was <strong>statutory racial exclusion under the September 1935 Nuremberg Laws</strong>. Building on Nazi Social Darwinism—which elevated Aryan <em>Herrenvolk</em> above 'subhuman' <em>Untermenschen</em>—early persecution saw the April 1933 shop boycott and Civil Service Act. In September 1935, however, the Reich Citizenship Law stripped Jewish people of German citizenship and voting rights, turning even decorated veterans into stateless subjects, while the Blood and Honour Law outlawed marriage and sexual relations with Aryans. Follow-up decrees defined Jewish identity by three or four grandparents. Therefore, the Nuremberg Laws escalated persecution from early boycotts into permanent legal segregation.</p><p>Furthermore, persecution escalated into open nationwide violence during <strong>the state-sponsored <em>Kristallnacht</em> pogrom of 9–10 November 1938</strong>. Following a brief pause during the 1936 Berlin Olympics, Joseph Goebbels used Herschel Grynszpan's shooting of a Paris diplomat to unleash plainclothes SA and SS mobs while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and marched 30,000 Jewish men into Dachau, Buchenwald, and Sachsenhausen. Consequently, <em>Kristallnacht</em> escalated anti-Jewish policy from legal discrimination to violent mass terror.</p><p>Finally, persecution widened through <strong>compulsory 'Aryanisation' and parallel targeting of other minorities</strong>. After <em>Kristallnacht</em>, Hermann Göring imposed a one-billion-mark fine, expelled Jewish children from schools, and forced Jewish property transfers ('Aryanisation'), driving half of Germany's 500,000 Jews into penniless exile via Heydrich's Emigration Office. Simultaneously, 400,000 disabled people faced forced sterilisation under the 1933 law, 30,000 Roma and Sinti faced Berlin-Marzahn camp internment, and tightening Paragraph 175 in 1935 sent up to 15,000 gay men to camps. As a result, ideological radicalisation escalated persecution across all excluded minorities.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason persecution escalated in 1933–1939 was <strong>statutory racial exclusion under the September 1935 Nuremberg Laws</strong>. Building on Nazi Social Darwinism—which elevated Aryan <em>Herrenvolk</em> above &#39;subhuman&#39; <em>Untermenschen</em>—early persecution saw the April 1933 shop boycott and Civil Service Act. In September 1935, however, the Reich Citizenship Law stripped Jewish people of German citizenship and voting rights, turning even decorated veterans into stateless subjects, while the Blood and Honour Law outlawed marriage and sexual relations with Aryans. Follow-up decrees defined Jewish identity by three or four grandparents. Therefore, the Nuremberg Laws escalated persecution from early boycotts into permanent legal segregation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, persecution escalated into open nationwide violence during <strong>the state-sponsored <em>Kristallnacht</em> pogrom of 9–10 November 1938</strong>. Following a brief pause during the 1936 Berlin Olympics, Joseph Goebbels used Herschel Grynszpan&#39;s shooting of a Paris diplomat to unleash plainclothes SA and SS mobs while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and marched 30,000 Jewish men into Dachau, Buchenwald, and Sachsenhausen. Consequently, <em>Kristallnacht</em> escalated anti-Jewish policy from legal discrimination to violent mass terror.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, persecution widened through <strong>compulsory &#39;Aryanisation&#39; and parallel targeting of other minorities</strong>. After <em>Kristallnacht</em>, Hermann Göring imposed a one-billion-mark fine, expelled Jewish children from schools, and forced Jewish property transfers (&#39;Aryanisation&#39;), driving half of Germany&#39;s 500,000 Jews into penniless exile via Heydrich&#39;s Emigration Office. Simultaneously, 400,000 disabled people faced forced sterilisation under the 1933 law, 30,000 Roma and Sinti faced Berlin-Marzahn camp internment, and tightening Paragraph 175 in 1935 sent up to 15,000 gay men to camps. As a result, ideological radicalisation escalated persecution across all excluded minorities.</p>
+      </div>
         </div>
       </div>
 
@@ -532,11 +638,20 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p><strong>(i) What I can infer:</strong><br>Public emergency services colluded in the pogrom by allowing Jewish synagogues to burn while safeguarding neighbouring non-Jewish property.<br><strong>Details in the source that tell me this:</strong><br>"ancient synagogues have been reduced to smoking ruins while fire brigades stood by merely protecting adjacent Aryan buildings."</p><p><strong>(ii) What I can infer:</strong><br>Jewish citizens suffered organised street looting and mass arrests carried out openly alongside the police.<br><strong>Details in the source that tell me this:</strong><br>"stormtroopers marched past carrying looted goods and dragging shopkeepers toward waiting police vans."</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p><strong>(i) What I can infer:</strong><br>Public emergency services colluded in the pogrom by allowing Jewish synagogues to burn while safeguarding neighbouring non-Jewish property.<br><strong>Details in the source that tell me this:</strong><br>&quot;ancient synagogues have been reduced to smoking ruins while fire brigades stood by merely protecting adjacent Aryan buildings.&quot;</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p><strong>(ii) What I can infer:</strong><br>Jewish citizens suffered organised street looting and mass arrests carried out openly alongside the police.<br><strong>Details in the source that tell me this:</strong><br>&quot;stormtroopers marched past carrying looted goods and dragging shopkeepers toward waiting police vans.&quot;</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0f284e;">
+    <div class="q-card break-page" style="border-color: #0f284e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
         <span class="spec-pill">Key Topic 4 Assessment &bull; Linked Digital Capstone: lesson_4_3</span>
@@ -563,7 +678,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>Source B is highly useful for showing how Nazi social policy improved perceived security and leisure for workers while masking hidden limits. Published in November 1937 alongside the KdF cogwheel-and-swastika emblem, Robert Ley's report boasts of ending "six million unemployed", giving "nine million comrades" subsidised excursions and cruises to Madeira and Norway, and upgrading washrooms and canteens in "more than 25,000 factories." From my own knowledge, public works building 3,500 kilometres of autobahns and rearmament cut official joblessness below 300,000 by 1939, giving desperate families steady income. However, published as fourth-anniversary propaganda in the <em>Völkischer Beobachter</em>, its celebratory purpose conceals that Beauty of Labour repairs often meant unpaid after-shift labour and none of the 336,000 workers paying 5 marks weekly for a Volkswagen received a car before war began.</p><p>Source C is equally useful because it exposes the loss of freedoms, deductions, and longer hours missing from official publicity. The July 1937 Sopade report states that with unions crushed, wages stay frozen while compulsory dues take "twenty and thirty percent of gross earnings", armaments shifts hit "forty-eight to fifty-four hours a week", and the <em>Arbeitsbuch</em> stops men leaving for better pay. Contextual knowledge confirms unions were smashed on 2 May 1933, average factory hours climbed toward forty-nine by 1939, and Göring's 'guns before butter' Four-Year Plan restricted meat, butter, and fruit. Compiled secretly by exiled SPD agents inclined to highlight resentment, its shop-floor detail still proves rising workload and lost rights.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for showing how Nazi social policy improved perceived security and leisure for workers while masking hidden limits. Published in November 1937 alongside the KdF cogwheel-and-swastika emblem, Robert Ley&#39;s report boasts of ending &quot;six million unemployed&quot;, giving &quot;nine million comrades&quot; subsidised excursions and cruises to Madeira and Norway, and upgrading washrooms and canteens in &quot;more than 25,000 factories.&quot; From my own knowledge, public works building 3,500 kilometres of autobahns and rearmament cut official joblessness below 300,000 by 1939, giving desperate families steady income. However, published as fourth-anniversary propaganda in the <em>Völkischer Beobachter</em>, its celebratory purpose conceals that Beauty of Labour repairs often meant unpaid after-shift labour and none of the 336,000 workers paying 5 marks weekly for a Volkswagen received a car before war began.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it exposes the loss of freedoms, deductions, and longer hours missing from official publicity. The July 1937 Sopade report states that with unions crushed, wages stay frozen while compulsory dues take &quot;twenty and thirty percent of gross earnings&quot;, armaments shifts hit &quot;forty-eight to fifty-four hours a week&quot;, and the <em>Arbeitsbuch</em> stops men leaving for better pay. Contextual knowledge confirms unions were smashed on 2 May 1933, average factory hours climbed toward forty-nine by 1939, and Göring&#39;s &#39;guns before butter&#39; Four-Year Plan restricted meat, butter, and fruit. Compiled secretly by exiled SPD agents inclined to highlight resentment, its shop-floor detail still proves rising workload and lost rights.</p>
+      </div>
         </div>
       </div>
 
@@ -580,7 +704,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>The main difference is that Interpretation 1 argues German workers experienced real improvements in living standards through full employment and leisure schemes, whereas Interpretation 2 argues living standards declined due to lost rights, deductions, and longer hours. Interpretation 1 highlights "tangible improvements in everyday life", citing "guaranteed employment", subsidised KdF holidays, and renovated factory canteens. Conversely, Interpretation 2 dismisses this as "thoroughly misleading", stressing that workers lost strikes, lost "up to thirty percent of pay packets" in deductions, worked "forty-seven hours", and "suffered declining living standards."</p></p>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues German workers experienced real improvements in living standards through full employment and leisure schemes, whereas Interpretation 2 argues living standards declined due to lost rights, deductions, and longer hours. Interpretation 1 highlights &quot;tangible improvements in everyday life&quot;, citing &quot;guaranteed employment&quot;, subsidised KdF holidays, and renovated factory canteens. Conversely, Interpretation 2 dismisses this as &quot;thoroughly misleading&quot;, stressing that workers lost strikes, lost &quot;up to thirty percent of pay packets&quot; in deductions, worked &quot;forty-seven hours&quot;, and &quot;suffered declining living standards.&quot;</p>
         </div>
       </div>
 
@@ -596,7 +720,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;"><p>One reason Interpretations 1 and 2 give different views is that the historians measure living standards using different criteria and weight contrasting primary sources—official Nazi job and leisure statistics versus underground shop-floor reports on rights and take-home pay. Interpretation 1 draws on official evidence like Source B, which emphasises ending six million unemployed, nine million KdF holiday excursions, and 25,000 renovated factories. Conversely, Interpretation 2 weights opposition evidence like Source C, a confidential 1937 Sopade report documenting banned strikes, frozen wages, 20–30 per cent deductions, 48–54-hour weeks, and the restrictive <em>Arbeitsbuch</em>.</p></p>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians measure living standards using different criteria and weight contrasting primary sources—official Nazi job and leisure statistics versus underground shop-floor reports on rights and take-home pay. Interpretation 1 draws on official evidence like Source B, which emphasises ending six million unemployed, nine million KdF holiday excursions, and 25,000 renovated factories. Conversely, Interpretation 2 weights opposition evidence like Source C, a confidential 1937 Sopade report documenting banned strikes, frozen wages, 20–30 per cent deductions, 48–54-hour weeks, and the restrictive <em>Arbeitsbuch</em>.</p>
         </div>
       </div>
 
@@ -616,12 +740,31 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;"><p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p><p>Interpretation 2 offers a convincing critique when measuring workers' freedom and real purchasing power. the historian in Interpretation 2 dismisses Nazi boasts of higher living standards as "thoroughly misleading" because workers "surrendered all basic rights", saw compulsory deductions take "up to thirty percent of pay packets", and worked "forty-seven hours in 1939" while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley's DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring's 1936 Four-Year Plan ('guns before butter') pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. the interpretation conveys this sharp critique through forceful, demythologising language ("thoroughly misleading", "surrendered", "stripped") that exposes coercion behind Nazi propaganda.</p><p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. the historian in Interpretation 1 argues eliminating unemployment replaced "the terror of the Great Depression with guaranteed employment and steady earnings", while Strength Through Joy (KdF) and Beauty of Labour brought "tangible improvements". Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though 'invisible unemployment' excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. the interpretation conveys this pragmatic perspective through positive, everyday phrasing ("tangible improvements", "steady earnings").</p><p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p></p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 offers a convincing critique when measuring workers&#39; freedom and real purchasing power. the historian in Interpretation 2 dismisses Nazi boasts of higher living standards as &quot;thoroughly misleading&quot; because workers &quot;surrendered all basic rights&quot;, saw compulsory deductions take &quot;up to thirty percent of pay packets&quot;, and worked &quot;forty-seven hours in 1939&quot; while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley&#39;s DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring&#39;s 1936 Four-Year Plan (&#39;guns before butter&#39;) pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. the interpretation conveys this sharp critique through forceful, demythologising language (&quot;thoroughly misleading&quot;, &quot;surrendered&quot;, &quot;stripped&quot;) that exposes coercion behind Nazi propaganda.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. the historian in Interpretation 1 argues eliminating unemployment replaced &quot;the terror of the Great Depression with guaranteed employment and steady earnings&quot;, while Strength Through Joy (KdF) and Beauty of Labour brought &quot;tangible improvements&quot;. Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though &#39;invisible unemployment&#39; excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. the interpretation conveys this pragmatic perspective through positive, everyday phrasing (&quot;tangible improvements&quot;, &quot;steady earnings&quot;).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>

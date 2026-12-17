@@ -13,32 +13,19 @@ const path = require('path');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { buildWorkbookData } = require('./render_aqa_norman_england_workbooks.cjs');
+const {
+  cleanEsc,
+  renderGcseStageCribTable,
+  renderGcsePage1OverviewCard,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+  GCSE_PAGE1_AUTOFIT_SCRIPT,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_UNIT_DIR = path.join(ROOT, 'public', 'units', 'aqa_norman_england');
 const UNIT_DIR = path.join(ROOT, 'units', 'aqa_norman_england');
 const PDFS_DIR = path.join(ROOT, 'public', 'pdfs');
-
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function formatProseHtml(text) {
-  return String(text || '')
-    .trim()
-    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
-    .replace(/<\/?p[^>]*>/gi, '')
-    .split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p style="margin: 0 0 8px 0;">${p}</p>`)
-    .join('\n');
-}
 
 function getAqa2BRubric(type) {
   if (type === 'aqa_interpretation_8' || type === 'aqa_interp_convincing_8') {
@@ -54,39 +41,41 @@ function renderLessonSection(l) {
   const qObj = l.qObj;
   const stim = qObj.source_stimuli && qObj.source_stimuli[0]
     ? `<div class="clue-box" style="background: #f8fafc; border-left-color: #1b365d;">
-         <strong>Printed Stimulus (Page ${l.rightPage}):</strong> ${esc(qObj.source_stimuli[0].label || 'Interpretation A')} &mdash; <em>${esc(qObj.source_stimuli[0].provenance || qObj.source_stimuli[0].title || '')}</em>
+         <strong>Printed Stimulus (Page ${l.rightPage}):</strong> ${cleanEsc(qObj.source_stimuli[0].label || 'Interpretation A')} &mdash; <em>${cleanEsc(qObj.source_stimuli[0].provenance || qObj.source_stimuli[0].title || '')}</em>
        </div>`
     : '';
 
-  const spineCheck = l.stages
-    .map((s) => `<li><strong>Stage ${s.step} (${esc(s.date)}):</strong> ${esc(s.question)}</li>`)
-    .join('');
+  const stageCribHtml = renderGcseStageCribTable(
+    'aqa_norman_england',
+    { code: l.prefix, title: l.cleanTitle, num: l.num, id: l.id, slug: l.slug },
+    l.leftPage,
+    '#1b365d',
+  );
 
   return `
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages ${l.leftPage}–${l.rightPage}</span>
-        <span class="spec-pill">${esc(l.prefix)} &bull; Enquiry ${String(l.num).padStart(2, '0')} &bull; Textbook ${l.textbookPages}</span>
+        <span class="spec-pill">${cleanEsc(l.prefix)} &bull; Enquiry ${String(l.num).padStart(2, '0')} &bull; Textbook ${cleanEsc(l.textbookPages)}</span>
       </div>
-      <div class="q-title">${esc(l.cleanTitle)}</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
-        <strong>Enquiry Question (Page ${l.leftPage}):</strong> ${esc(l.enquiry)}
+      <div class="q-title">${cleanEsc(l.cleanTitle)}</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
+        <strong>Enquiry Question (Page ${l.leftPage}):</strong> ${cleanEsc(l.enquiry)}
       </div>
-      <div class="clue-box" style="background: #fffbeb; border-left-color: #b45309;">
-        <strong>Verso Stage Notes Checklist (Page ${l.leftPage}):</strong>
-        <ul style="margin: 4px 0 0 18px; padding: 0;">${spineCheck}</ul>
-      </div>
+      ${stageCribHtml}
       ${stim}
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page ${l.rightPage} &bull; ${esc(l.qTypeLabel)}</span>
-          <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page ${l.rightPage} &bull; ${cleanEsc(l.qTypeLabel)}</span>
+            <span class="tariff-chip">8 Marks &bull; 10 Mins</span>
+          </div>
+          <div class="stem-line">${cleanEsc(qObj.question)}</div>
         </div>
-        <div class="stem-line">${esc(qObj.question)}</div>
         <div class="clue-box">${getAqa2BRubric(qObj.type)}</div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(qObj.model)}
+          ${formatSpacedModelHtml(qObj.model, '#1b365d', 'short')}
         </div>
       </div>
     </div>`;
@@ -98,15 +87,15 @@ function renderCentrefoldKey(cf) {
       .map(
         (n) => `
       <tr>
-        <td><strong>Part ${n.code} (${esc(n.date)})</strong><br>${esc(n.title)}</td>
-        <td>${esc(n.leftCue)}</td>
-        <td>${esc(n.rightCue)}</td>
+        <td><strong>Part ${n.code} (${cleanEsc(n.date)})</strong><br>${cleanEsc(n.title)}</td>
+        <td>${cleanEsc(n.leftCue)}</td>
+        <td>${cleanEsc(n.rightCue)}</td>
       </tr>`,
       )
       .join('');
 
   return `
-    <div class="q-card">
+    <div class="q-card break-page">
       <div class="page-pill-row">
         <span class="page-pill">Printed Pages 26–27 &bull; Master Centrefold Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across Parts 1–3 (c1066–c1100)</span>
@@ -136,7 +125,7 @@ function renderWorkoutKey(wk) {
   const chronoSorted = [...wk.chronologyItems].sort((a, b) => yearSort(a.year) - yearSort(b.year));
   const chronoHtml = chronoSorted
     .map(
-      (c, i) => `<li><strong>Order ${i + 1} (Item ${c.letter}) &mdash; ${esc(c.year)}:</strong> ${esc(c.event)}</li>`,
+      (c, i) => `<li><strong>Order ${i + 1} (Item ${c.letter}) &mdash; ${cleanEsc(c.year)}:</strong> ${cleanEsc(c.event)}</li>`,
     )
     .join('');
 
@@ -152,7 +141,7 @@ function renderWorkoutKey(wk) {
   const q3Waggol = `<p>Relations between King William II Rufus and Archbishop Anselm deteriorated from uneasy compromise in 1093 into open breach and exile by 1097 over money, Church reform, and papal allegiance. After Leaving Canterbury vacant for four years to feed Ranulf Flambard’s treasury, a terrified, dangerously ill Rufus forced Abbot Anselm of Bec to accept the archbishopric in 1093. Once recovered, Rufus quickly resumed exploiting empty church estates and angrily rejected Anselm’s relatively modest contribution towards the 1094 Normandy campaign.</p><p>Dispute then widened into a constitutional showdown at the March 1095 Council of Rockingham over whether Anselm could travel to Rome for his pallium from Pope Urban II rather than an anti-pope. Although Rufus’s court bishops backed the king, barons refused to declare Anselm no longer their spiritual father, forcing a temporary truce in which Urban’s legate placed the pallium on Canterbury’s altar. When Rufus later threatened Anselm with trial over poor Welsh campaign knights in 1097 and blocked reform councils, Anselm abandoned England for exile in Rome until Rufus’s death in 1100.</p>`;
 
   return `
-    <div class="q-card">
+    <div class="q-card break-page">
       <div class="page-pill-row">
         <span class="page-pill">Printed Pages 28–29 &bull; Master Consolidation Workout Key</span>
         <span class="spec-pill">Task A (10m) + Task B (4m) + Synoptic Q2/Q3 Drills (16m)</span>
@@ -162,18 +151,22 @@ function renderWorkoutKey(wk) {
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1b365d;">
         <strong>Task B Causal Chain Exemplars (1 mark per explicit causal link):</strong>
         <ul style="margin: 4px 0 0 18px; padding: 0;">
-          ${wk.causeRows.map((r, i) => `<li><strong>${esc(r.cause)}:</strong> ${esc(causeModels[i])}</li>`).join('')}
+          ${wk.causeRows.map((r, i) => `<li><strong>${cleanEsc(r.cause)}:</strong> ${cleanEsc(causeModels[i])}</li>`).join('')}
         </ul>
       </div>
       <div class="sub-q-block">
-        <div class="sub-q-header"><span>Page 29 &bull; Drill 1: Q2 Importance (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
-        <div class="stem-line">${esc(wk.q2Drill1.question)}</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${q2Waggol}</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 29 &bull; Drill 1: Q2 Importance (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
+          <div class="stem-line">${cleanEsc(wk.q2Drill1.question)}</div>
+        </div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${formatSpacedModelHtml(q2Waggol, '#1b365d', 'short')}</div>
       </div>
       <div class="sub-q-block" style="margin-top: 10px;">
-        <div class="sub-q-header"><span>Page 29 &bull; Drill 2: Q3 Narrative Account (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
-        <div class="stem-line">${esc(wk.q3Drill1.question)}</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${q3Waggol}</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 29 &bull; Drill 2: Q3 Narrative Account (8 Marks)</span><span class="tariff-chip">Level 4 Exemplar</span></div>
+          <div class="stem-line">${cleanEsc(wk.q3Drill1.question)}</div>
+        </div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${formatSpacedModelHtml(q3Waggol, '#1b365d', 'short')}</div>
       </div>
     </div>`;
 }
@@ -184,25 +177,29 @@ function renderMiniMockKey(mm) {
   const q3Waggol = `<p>Archbishop Lanfranc transformed the structure, discipline, and leadership of the English Church between 1070 and 1089 through systematic councils and rapid Norman appointments. Immediately following his consecration after Papal legates deposed pluralist Anglo-Saxon Archbishop Stigand at the 1070 Council of Winchester, Lanfranc filled nearly every vacant bishopric and major abbey with Continental churchmen like Gundulf at Rochester, leaving only respected Wulfstan at Worcester by the 1080s.</p><p>Structural and moral reform followed through royal-backed Church decrees across southern England. To raise clerical standards, Lanfranc banned simony (the sale of Church offices), outlawed future clerical marriages while easing existing married parish priests into celibacy, and established new territorial archdeacons to police parish conduct. Crucially, the 1075 Council of London shifted remote rural sees like Sherborne and Selsey into fortified urban towns such as Old Sarum and Chichester, while William I separated spiritual lawsuits from shire courts into independent ecclesiastical courts answering to bishops rather than sheriffs.</p>`;
 
   return `
-    <div class="q-card" style="border: 2px solid #1b365d;">
+    <div class="q-card break-page" style="border: 2px solid #1b365d;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1b365d;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (Q1: 8m + Q3: 8m &bull; 0 SPaG) &bull; Record on Page 32</span>
       </div>
-      <div class="q-title">${esc(mm.title)}</div>
+      <div class="q-title">${cleanEsc(mm.title)}</div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header"><span>Page 30 &bull; Q1: How Convincing Is Interpretation A? [8 Marks]</span><span class="tariff-chip">0 Provenance</span></div>
-        <div class="stem-line">${esc(mm.q1Stem)}</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 30 &bull; Q1: How Convincing Is Interpretation A? [8 Marks]</span><span class="tariff-chip">0 Provenance</span></div>
+          <div class="stem-line">${cleanEsc(mm.q1Stem)}</div>
+        </div>
         <div class="clue-box">${getAqa2BRubric('aqa_interpretation_8')}</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${q1Waggol}</div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${formatSpacedModelHtml(q1Waggol, '#1b365d', 'short')}</div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header"><span>Page 31 &bull; Q3: Lanfranc’s Church Reforms [8 Marks]</span><span class="tariff-chip">Level 4 Narrative Account</span></div>
-        <div class="stem-line">${esc(mm.q3Stem)}</div>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header"><span>Page 31 &bull; Q3: Lanfranc’s Church Reforms [8 Marks]</span><span class="tariff-chip">Level 4 Narrative Account</span></div>
+          <div class="stem-line">${cleanEsc(mm.q3Stem)}</div>
+        </div>
         <div class="clue-box">${getAqa2BRubric('aqa_account_8')}</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${q3Waggol}</div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>${formatSpacedModelHtml(q3Waggol, '#1b365d', 'short')}</div>
       </div>
     </div>`;
 }
@@ -213,15 +210,29 @@ async function run() {
   fs.mkdirSync(PDFS_DIR, { recursive: true });
 
   const wb = buildWorkbookData();
+  const overviewItems = wb.lessons.map((l) => ({
+    spread: `pp. ${l.leftPage}–${l.rightPage}`,
+    title: `${l.prefix}: ${l.cleanTitle}`,
+    hint: { code: l.prefix, title: l.cleanTitle, num: l.num, id: l.id, slug: l.slug },
+  }));
   let innerHtml = `
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Publication (Not Endorsed by AQA)
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Publication (Not Endorsed by AQA)
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Norman England, c1066&ndash;c1100 (AQA 8145/2B/A)</h1>
+        <div style="font-size: 0.9rem; color: #f8fafc;">
+          Matches 32-Page Gold-Standard Pupil Workbook Page-for-Page (Pages 1&ndash;32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Norman England, c1066&ndash;c1100 (AQA 8145/2B/A)</h1>
-      <div style="font-size: 0.9rem; color: #f8fafc;">
-        Matches 32-Page Gold-Standard Pupil Workbook Page-for-Page (Pages 1&ndash;32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
-      </div>
+      ${renderGcsePage1OverviewCard('aqa_norman_england', overviewItems, {
+        coverLabel: 'Printed Front Cover Page 1',
+        coverPrompt: 'How did Duke William of Normandy conquer Anglo-Saxon England in 1066 and reshape landholding, castles, and Church governance by 1100?',
+        yearBadge: '32p Master Booklet • AQA 8145/2B/A',
+        accentHex: '#1b365d',
+        howToUse: 'Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.',
+      })}
     </div>`;
 
   wb.lessons.forEach((l) => {
@@ -262,6 +273,7 @@ async function run() {
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    ${buildGcseNqtPrintCss('#1b365d')}
   </style>
 </head>
 <body>
@@ -273,6 +285,7 @@ async function run() {
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher; not endorsed by AQA.
   </footer>
+  ${GCSE_PAGE1_AUTOFIT_SCRIPT}
 </body>
 </html>`;
 
@@ -295,8 +308,11 @@ async function run() {
   });
   try {
     const page = await browser.newPage();
-    await page.goto('file:///' + pubHtml.replace(/\\/g, '/'), { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await Promise.race([page.evaluateHandle('document.fonts.ready'), new Promise((r) => setTimeout(r, 1500))]);
+    await page.setViewport({ width: 718, height: 1055, deviceScaleFactor: 1 });
+    await page.emulateMediaType('print');
+    await page.goto('file:///' + pubHtml.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+    await page.evaluateHandle('document.fonts.ready');
+    await page.evaluate(() => window.__autoFitGcsePage1 && window.__autoFitGcsePage1());
     await page.pdf({ path: pdfPath, format: 'A4', printBackground: true, preferCSSPageSize: true });
     await page.close();
   } finally {

@@ -36,6 +36,36 @@
       .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -75,7 +105,7 @@
       </table>
     </div>
 
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
         <span class="spec-pill">c1250–c1500</span>
@@ -93,62 +123,62 @@
         <tbody>
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #1</td>
-        <td style="font-weight: 700; width: 28%;">c.1250<div style="color: #991b1b;">Church Control &amp;amp; Galenic Dogma</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.1)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Sin, Astrology &amp;amp; Censorship</td>
-        <td><strong>Right Branch &#9656;:</strong> Pilgrimage, Prayer &amp;amp; Galen ▸</td>
+        <td style="font-weight: 700; width: 28%;">c.1250<div style="color: #991b1b;">Church Control &amp; Galenic Dogma</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.1)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Sin, Astrology &amp; Censorship</td>
+        <td><strong>Right Branch &#9656;:</strong> Pilgrimage, Prayer &amp; Galen ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #2</td>
-        <td style="font-weight: 700; width: 28%;">c.1280<div style="color: #991b1b;">Four Humours &amp;amp; Theory of Opposites</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.2)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Imbalance &amp;amp; Bad Air (Miasma)</td>
-        <td><strong>Right Branch &#9656;:</strong> Opposites &amp;amp; Uroscopy Charts ▸</td>
+        <td style="font-weight: 700; width: 28%;">c.1280<div style="color: #991b1b;">Four Humours &amp; Theory of Opposites</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.2)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Imbalance &amp; Bad Air (Miasma)</td>
+        <td><strong>Right Branch &#9656;:</strong> Opposites &amp; Uroscopy Charts ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #3</td>
-        <td style="font-weight: 700; width: 28%;">c.1300<div style="color: #991b1b;">Phlebotomy, Purging &amp;amp; Regimens</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.3)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Zodiac Man &amp;amp; Bloodletting</td>
-        <td><strong>Right Branch &#9656;:</strong> Herbal Theriac &amp;amp; Regimen Rules ▸</td>
+        <td style="font-weight: 700; width: 28%;">c.1300<div style="color: #991b1b;">Phlebotomy, Purging &amp; Regimens</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.3)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Zodiac Man &amp; Bloodletting</td>
+        <td><strong>Right Branch &#9656;:</strong> Herbal Theriac &amp; Regimen Rules ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.2 #4</td>
-        <td style="font-weight: 700; width: 28%;">c.1320<div style="color: #991b1b;">Physicians, Apothecaries &amp;amp; Barbers</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.4)</span></td>
+        <td style="font-weight: 700; width: 28%;">c.1320<div style="color: #991b1b;">Physicians, Apothecaries &amp; Barbers</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.4)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Elite University Physicians</td>
-        <td><strong>Right Branch &#9656;:</strong> Barbers, Apothecaries &amp;amp; Women ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Barbers, Apothecaries &amp; Women ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #4</td>
         <td style="font-weight: 700; width: 28%;">c.1340<div style="color: #991b1b;">Monastic Hospitals: ‘Care Not Cure’</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.4)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Infectious Patients Excluded</td>
-        <td><strong>Right Branch &#9656;:</strong> Hospitality, Warmth &amp;amp; Prayer ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Hospitality, Warmth &amp; Prayer ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #5</td>
-        <td style="font-weight: 700; width: 28%;">1345<div style="color: #991b1b;">Planetary Alignment &amp;amp; Miasma Fears</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.1 &amp;bull; 1.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Mars, Jupiter &amp;amp; Saturn Align</td>
-        <td><strong>Right Branch &#9656;:</strong> Corrupted Air &amp;amp; Divine Wrath ▸</td>
+        <td style="font-weight: 700; width: 28%;">1345<div style="color: #991b1b;">Planetary Alignment &amp; Miasma Fears</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.1 • 1.5)</span></td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Mars, Jupiter &amp; Saturn Align</td>
+        <td><strong>Right Branch &#9656;:</strong> Corrupted Air &amp; Divine Wrath ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #6</td>
         <td style="font-weight: 700; width: 28%;">1348<div style="color: #991b1b;">The Black Death Hits England</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.5)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ Bubonic &amp;amp; Pneumonic Plague</td>
-        <td><strong>Right Branch &#9656;:</strong> Flagellants, Lancing &amp;amp; Herbs ▸</td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ Bubonic &amp; Pneumonic Plague</td>
+        <td><strong>Right Branch &#9656;:</strong> Flagellants, Lancing &amp; Herbs ▸</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #7</td>
-        <td style="font-weight: 700; width: 28%;">1349<div style="color: #991b1b;">Edward III’s Cleanliness &amp;amp; Quarantine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.5)</span></td>
+        <td style="font-weight: 700; width: 28%;">1349<div style="color: #991b1b;">Edward III’s Cleanliness &amp; Quarantine</div><span style="font-size: 0.72rem; color: #64748b;">(KT 1.5)</span></td>
         <td><strong>&#9666; Left Branch:</strong> ◂ Overflowing Burial Trenches</td>
-        <td><strong>Right Branch &#9656;:</strong> Street Cleaning &amp;amp; Quarantine ▸</td>
+        <td><strong>Right Branch &#9656;:</strong> Street Cleaning &amp; Quarantine ▸</td>
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–6</span>
         <span class="spec-pill">KT 1.1 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -188,7 +218,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Astrology &amp; Zodiac</div></td>
           <td style="width: 34%; font-weight: 700;">How did physicians use Zodiac Man charts and the 1345 alignment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Zodiac Man parchment charts mapped constellations onto organs → taught that planets governed blood and humours</li><li>Physicians checked lunar and planetary alignments first → avoided bleeding or cutting organs under an unfavourable sign</li><li>Scholars blamed the 1345 conjunction of Mars, Saturn, and Jupiter in Aquarius → claimed it drew poisonous vapours from earth</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Zodiac Man parchment charts mapped constellations onto organs → taught that planets governed blood and humours</li><li>Physicians checked lunar and planetary alignments first → avoided bleeding or cutting organs under an unfavourable sign</li><li>Scholars blamed the <strong>1345</strong> conjunction of Mars, Saturn, and Jupiter in Aquarius → claimed it drew poisonous vapours from earth</li></ul></td>
         </tr>
 
         <tr>
@@ -200,14 +230,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Church Censorship</div></td>
           <td style="width: 34%; font-weight: 700;">Why did church enforcement of Galen prevent medical progress?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Monks hand-copied Latin manuscripts in monastic scriptoria → gave the Church tight control over medical texts</li><li>Galen&#39;s writings praised one purposeful Creator → Church authorities elevated his anatomy into indisputable theological truth</li><li>Franciscan superiors imprisoned Roger Bacon around 1277 for urging direct experiment → intimidated scholars into conformity</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Monks hand-copied Latin manuscripts in monastic scriptoria → gave the Church tight control over medical texts</li><li>Galen&#39;s writings praised one purposeful Creator → Church authorities elevated his anatomy into indisputable theological truth</li><li>Franciscan superiors imprisoned Roger Bacon around <strong>1277</strong> for urging direct experiment → intimidated scholars into conformity</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 5–6 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG &bull; 25 mins]</span>
+          <span>Pages 5–6 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG • 25 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘In the medieval period (c1250–c1500), ideas about the cause of illness were mainly based on religion.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
@@ -221,28 +251,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I partly agree with the statement: religion deeply shaped how medieval people understood <em>why</em> God sent illness, especially during crises, yet everyday medical diagnosis relied just as heavily on rational classical ideas like the Four Humours and miasma.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, religious beliefs dominated popular explanations of disease because the Roman Catholic Church controlled medieval education and daily parish life. Priests taught that sickness stemmed from original sin or divine punishment to test faith and shorten a soul’s suffering in Purgatory. Moral stigma fell harshly on lepers, whom priests declared legally dead and exiled to grey-cloaked Lazar houses. During the 1348 Black Death, communities prioritised prayer, strict fasting, chantry masses, pilgrimages to relics at Canterbury and Walsingham, and barefoot flagellant processions. Therefore, ideas about the cause of illness were strongly based on religion whenever people sought spiritual reasons for epidemics.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, educated university physicians rejected purely supernatural causes and explained physical sickness through Galen’s Theory of the Four Humours. Studying Latin manuscripts copied in monastic scriptoria, doctors believed health depended on balancing blood, phlegm, yellow bile, and black bile. Using a pear-shaped glass matula and a twenty-shade urine wheel, physicians diagnosed humoral imbalances and prescribed bloodletting or Galen’s Theory of Opposites, such as hot pepper for winter phlegm. Because the Church backed Galen—even imprisoning Roger Bacon around 1277 for questioning authority—rational humoralism dominated bedside diagnosis. Consequently, medieval medical ideas were shaped equally by classical natural philosophy rather than religion alone.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, medieval communities relied on non-religious environmental and astrological explanations for widespread contagion. Physicians blamed poisonous bad air, or miasma, drifting from open cesspools and rotting butchery waste, prompting King Edward III in 1349 to ban London offal dumping and councils to burn fragrant tar barrels. Learned doctors also consulted Zodiac Man star charts before bloodletting, and University of Paris scholars famously blamed the 1348 plague on a 1345 planetary alignment in Aquarius. As a result, environmental and astrological theories sat alongside faith as major non-religious explanations.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while the Church set strict boundaries on medieval thought and gave people a religious reason why disease struck, everyday diagnosis and public responses depended just as much on rational humoral, miasmatic, and astrological ideas—making medieval beliefs a dual system of faith and classical science.</p>
       </div>
         </div>
@@ -265,7 +295,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 7–9</span>
         <span class="spec-pill">KT 1.2 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -324,7 +354,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 8–9 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 8–9 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why there was little change in medicine in England during the medieval period (c1250–c1500). [12 marks]</div>
@@ -337,18 +367,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason there was little change in medicine in England during the medieval period was the <strong>Catholic Church’s control over education and its endorsement of Claudius Galen</strong>. Monks copied Galen’s Latin manuscripts in monastic scriptoria while Church-controlled universities at Oxford and Cambridge trained physicians to memorise Galen’s books rather than investigate illness afresh. Because Galen taught that every organ was designed by a single purposeful Creator, his writings matched Christian theology, so challenging Galen was condemned as heresy—as shown when friar Roger Bacon was imprisoned around 1277 for urging practical experiments. Therefore, there was little change in medicine in England during the medieval period because religious censorship stopped doctors from questioning ancient ideas.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, there was little change in medicine because the <strong>Four Humours and Galen’s Theory of Opposites</strong> seemed logical at the sickbed. Physicians matched twenty shades on a urine wheel against blood, phlegm, yellow bile, and black bile, then prescribed bloodletting, emetics, or opposites such as hot pepper for cold winter phlegm. Because patients could visibly see vomit, sweat, and nosebleeds, humoral treatments appeared sensible even when they failed. Consequently, there was little change in medicine in England because widespread trust in humoral balance discouraged doctors from looking for new causes.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, medicine changed little due to <strong>restrictions on human dissection, lack of technology, and monastic ‘care rather than cure’</strong>. Without microscopes, doctors knew nothing of microbes, while rare university dissections merely had a professor read Galen aloud, leaving over 300 animal-dissection errors—such as a two-bone jaw and pores in the heart’s septum—uncorrected. Meanwhile, over 1,100 monastic hospitals like St Bartholomew’s employed no doctors and focused on prayer and rest. As a result, there was little change in medicine in England between c1250 and c1500 because doctors lacked both the tools and clinical training to discover real cures.</p>
       </div>
         </div>
@@ -371,7 +401,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–12</span>
         <span class="spec-pill">KT 1.3 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -399,7 +429,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Religious Rituals</div></td>
           <td style="width: 34%; font-weight: 700;">Why did ordinary people consider prayer more vital than medicine?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Viewing illness as God&#39;s punishment or trial → made spiritual forgiveness essential before any physical remedy could work</li><li>Fasting, confession, and chanted Latin prayers implored saints for mercy → promised spiritual salvation alongside recovery</li><li>Barefoot flagellants whipped their backs with iron-tipped scourges in 1348 → showed apocalyptic fear outweighed bodily pain</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Viewing illness as God&#39;s punishment or trial → made spiritual forgiveness essential before any physical remedy could work</li><li>Fasting, confession, and chanted Latin prayers implored saints for mercy → promised spiritual salvation alongside recovery</li><li>Barefoot flagellants whipped their backs with iron-tipped scourges in <strong>1348</strong> → showed apocalyptic fear outweighed bodily pain</li></ul></td>
         </tr>
 
         <tr>
@@ -430,7 +460,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 11–12 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG &bull; 25 mins]</span>
+          <span>Pages 11–12 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG • 25 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘The main reason why medical care and treatment was ineffective during the medieval period, c1250–c1500, was because medical knowledge was based on Galen’s ideas.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
@@ -444,28 +474,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I partially agree with the statement: basing medical care on Galen’s flawed humoral theories directly caused ineffective and often harmful sickbed treatments, yet Galenic ideas only survived because of Catholic Church control and a complete absence of modern scientific technology.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, relying on Galen’s Theory of the Four Humours and Theory of Opposites made medieval treatments medically ineffective. University-trained physicians blamed fevers and inflammation on excess blood or corrupted bile, ordering barber-surgeons to drain blood with iron fleams, leeches, or heated wet-cupping vessels—even scheduling routine spring bleeding as prevention. When bleeding failed, doctors gave violent vomiting emetics from black hellebore and bowel clysters via pig bladders, alongside costly seventy-ingredient theriac or crushed emeralds during the 1348 Black Death. Although opium and willow bark eased mild pain, draining blood and fluids dangerously weakened frail sufferers. Therefore, medical care was ineffective partly because Galenic treatments attacked imaginary fluid imbalances rather than real infections.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, Galen’s mistakes only remained unchallenged because the Catholic Church held strict control over universities and medical training. Monastic scriptoria hand-copied Galen’s Latin texts because his belief in a single Creator matched Christian scripture, while questioning Galen was condemned as heresy—shown when friar Roger Bacon was imprisoned around 1277 for urging practical observation. Human dissection was rare and used solely to read Galen aloud, leaving over 300 animal errors uncorrected, while over 1,100 monastic hospitals like St Bartholomew’s practised spiritual ‘care rather than cure’ through prayer, broth, and clean linen without physicians. Consequently, Church censorship and religious hospital aims froze medical innovation across c1250–c1500.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Finally, the deepest reason medieval care remained ineffective was the complete absence of microscopes, anaesthetics, antiseptics, and germ theory. Even if doctors had rejected Galen, they could not see <em>Yersinia pestis</em> bacteria or understand how fleas spread bubonic plague, leaving town councils burning pitch and strapping live hens onto buboes. Likewise, barber-surgeons operated without anaesthetics or antiseptics, sealing stumps with boiling elderberry oil or red-hot cautery irons while hospital gangrene killed patients. As a result, lack of scientific tools trapped every healer in guesswork.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, while Galenic remedies directly failed patients at the sickbed, the main underlying reason medieval treatment was ineffective was the lack of scientific technology and germ knowledge—protected and prolonged by Catholic Church censorship.</p>
       </div>
         </div>
@@ -488,7 +518,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 13–15</span>
         <span class="spec-pill">KT 1.4 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -516,7 +546,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Physicians</div></td>
           <td style="width: 34%; font-weight: 700;">Why were university physicians accessible only to the ultra-wealthy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Spent up to ten years studying Latin treatises and astrology at Oxford or Paris → made qualification rare and costly</li><li>Fewer than one hundred university physicians practised in England by 1300 → let them command exorbitant diagnostic fees</li><li>Evaluated uroscopy flasks and star charts while shunning manual surgery → served only royalty, bishops, and great nobles</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Spent up to ten years studying Latin treatises and astrology at Oxford or Paris → made qualification rare and costly</li><li>Fewer than one hundred university physicians practised in England by <strong>1300</strong> → let them command exorbitant diagnostic fees</li><li>Evaluated uroscopy flasks and star charts while shunning manual surgery → served only royalty, bishops, and great nobles</li></ul></td>
         </tr>
 
         <tr>
@@ -534,7 +564,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Monastic Hospitals</div></td>
           <td style="width: 34%; font-weight: 700;">Why did monastic hospitals deliberately avoid medical treatment?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Monks and nuns ran over 1,100 charity hospitals → valued preparing immortal souls for heaven above physical cures</li><li>Admitted travellers, pilgrims, and elderly poor while barring contagious disease → functioned as safe refuges rather than clinics</li><li>Provided clean linen, warm broth, quiet rest, and chapel views of the Host → trusted divine grace to heal</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Monks and nuns ran over <strong>1,100</strong> charity hospitals → valued preparing immortal souls for heaven above physical cures</li><li>Admitted travellers, pilgrims, and elderly poor while barring contagious disease → functioned as safe refuges rather than clinics</li><li>Provided clean linen, warm broth, quiet rest, and chapel views of the Host → trusted divine grace to heal</li></ul></td>
         </tr>
 
         <tr>
@@ -547,7 +577,7 @@
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks &bull; 15 mins]</span>
+          <span>Pages 14–15 &bull; Question 4: Explain Why [12 marks • 15 mins]</span>
           <span class="tariff-chip">12 Marks</span>
         </div>
         <div class="stem-line">Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500. [12 marks]</div>
@@ -560,18 +590,18 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Reason 1</div>
         <p>One major reason hospital care in medieval England was based on ‘care rather than cure’ was <strong>the influence of the Catholic Church and its focus on spiritual salvation</strong>. By 1500, monks and nuns ran over 1,100 charitable hospitals such as St Bartholomew’s and St Thomas’ in London, obeying Christ’s Seven Works of Mercy. Because medieval Christians believed sickness was sent by God to test faith or punish sin, hospital wards were built in direct view of a chapel altar so patients could watch the Mass, confess sins, and prepare their souls for heaven. Therefore, hospital care in medieval England was based on ‘care rather than cure’ because religious orders prioritised saving souls over risky physical medicine.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Reason 2</div>
         <p>Furthermore, hospital care remained ‘care rather than cure’ because of a <strong>shortage of trained physicians and a lack of effective medical knowledge</strong>. Fewer than one hundred university-educated physicians practised across England by 1300, and they charged steep fees to treat wealthy nobles privately rather than working in charity wards. Without microscopes or any germ theory, humoral bleeding and purging could not cure infections, so nuns sensibly provided warm beds, washed linen, quiet rest, and wholesome broth. Consequently, medieval hospital care was based on ‘care rather than cure’ because staff lacked both clinical doctors and real cures.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
         <p>Finally, medieval hospitals practised ‘care rather than cure’ because <strong>strict monastery rules excluded infectious and terminal patients</strong>. To protect resident monks and travellers from epidemics, hospitals turned away plague victims and sent lepers to segregated lazar houses outside town walls. Operating mainly as charitable hostels for weary pilgrims, travellers, and the elderly poor rather than treatment clinics, wards focused on comfort and recovery. As a result, hospital care in medieval England stayed centred on ‘care rather than cure’ throughout c1250–c1500.</p>
       </div>
         </div>
@@ -594,7 +624,7 @@
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–18</span>
         <span class="spec-pill">KT 1.5 &bull; Paper 1 Section B Thematic (1HI0/11)</span>
@@ -622,7 +652,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">June 1348</div></td>
           <td style="width: 34%; font-weight: 700;">How did trade routes unwittingly bring the plague to England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Merchant cog from Gascony anchored at Melcombe Regis in June 1348 → brought hidden Yersinia pestis across the Channel</li><li>Infected black rats and Oriental rat fleas stowed inside wool and grain → escaped onto crowded Dorset quaysides</li><li>Timber houses, rubbish heaps, and river barges multiplied rodents → carried plague along trade arteries into London by autumn</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Merchant cog from Gascony anchored at Melcombe Regis in <strong>June 1348</strong> → brought hidden Yersinia pestis across the Channel</li><li>Infected black rats and Oriental rat fleas stowed inside wool and grain → escaped onto crowded Dorset quaysides</li><li>Timber houses, rubbish heaps, and river barges multiplied rodents → carried plague along trade arteries into London by autumn</li></ul></td>
         </tr>
 
         <tr>
@@ -646,14 +676,14 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1349–1350</div></td>
           <td style="width: 34%; font-weight: 700;">How did losing a third of England’s people weaken feudal serfdom?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Between one-third and one-half of England&#39;s people perished by 1350 → left manors desperate for surviving farm workers</li><li>Acute labour shortages empowered peasants to demand higher cash pay → serfs left harsh lords for rival estates</li><li>Parliament&#39;s 1351 Statute of Labourers tried freezing pay at pre-plague levels → fuelled anger leading to the 1381 Peasants&#39; Revolt</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Between one-third and one-half of England&#39;s people perished by <strong>1350</strong> → left manors desperate for surviving farm workers</li><li>Acute labour shortages empowered peasants to demand higher cash pay → serfs left harsh lords for rival estates</li><li>Parliament&#39;s <strong>1351</strong> Statute of Labourers tried freezing pay at pre-plague levels → fuelled anger leading to the <strong>1381</strong> Peasants&#39; Revolt</li></ul></td>
         </tr></tbody>
       </table>
     </div>
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Pages 17–18 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG &bull; 25 mins]</span>
+          <span>Pages 17–18 &bull; Question 5: Evaluative Essay [16 marks + 4 marks SPaG • 25 mins]</span>
           <span class="tariff-chip">16 Marks + 4 SPaG</span>
         </div>
         <div class="stem-line">‘There was little progress in understanding the cause of disease in the years c1250–c1700.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
@@ -667,28 +697,28 @@
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
           
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
         <p>I largely agree with the statement: in practical terms, understanding of what actually caused infectious disease made very little progress between c1250 and c1700 because miasma and the Four Humours still dominated sickbeds in 1700, even though Renaissance pioneers transformed anatomy and scientific method.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
         <p>On the one hand, everyday beliefs about the causes of disease showed striking continuity from the Middle Ages through the 1665 Great Plague. During the 1348 Black Death, communities blamed God’s wrath, a 1345 planetary conjunction, and foul miasma rising from cesspools and street offal. Three hundred years later in 1665, terrified Londoners still read comets and eclipses as divine vengeance and blamed poisonous miasma—lighting coal and sulphur bonfires, smoking tobacco, carrying sweet pomanders, and slaughtering 200,000 dogs and cats while black rats multiplied unchecked. University doctors likewise continued diagnosing humoral imbalances. Therefore, practical understanding of what caused epidemics and fevers remained almost unchanged across 1250–1700.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
         <p>On the other hand, major breakthroughs in medical training and human anatomy broke Galen’s medieval grip after 1500. Aided by Gutenberg’s printing press and Renaissance Humanism, Andreas Vesalius personally dissected human corpses at Padua and published <em>De Humani Corporis Fabrica</em> (1543), exposing over 300 Galenic animal-dissection errors including invisible pores in the heart’s septum. In 1628, William Harvey’s <em>De Motu Cordis</em> used cold-blooded dissections, tourniquets, and mathematical pump calculations to disprove Galen’s claim that the liver made and burned blood. Consequently, Renaissance science destroyed ancient anatomical infallibility and proved direct observation outweighed blind medieval book-learning.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
         <p>Furthermore, seventeenth-century clinical observation and microscopy laid crucial groundwork for future discoveries about disease causes. Thomas Sydenham’s <em>Observationes Medicae</em> (1676) rejected unique personal humoral mixes, proving illnesses were distinct species with consistent symptoms and separating measles from scarlet fever. Meanwhile, the Royal Society (founded 1660, motto <em>Nullius in Verba</em>) championed repeatable experiments, and Robert Hooke’s <em>Micrographia</em> (1665) alongside Antony van Leeuwenhoek’s 1670s animalcules proved unseen organisms existed—though blurry early lenses suffered chromatic colour fringes that hid how germs caused sickness. As a result, doctors gained better methods without yet spotting the microbial trigger.</p>
       </div>
 
-      <div class="wagoll-para">
-        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
         <p>In conclusion, I largely agree with the statement regarding actual disease causes: although Vesalius, Harvey, Sydenham, and the Royal Society shattered medieval dogma and built empirical science, weak microscopes left miasma and humours undefeated until Pasteur’s 1861 Germ Theory.</p>
       </div>
         </div>

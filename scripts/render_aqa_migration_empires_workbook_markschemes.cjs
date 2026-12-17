@@ -15,39 +15,23 @@ const { pathToFileURL } = require('url');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { ERA_WORKBOOKS } = require('./render_aqa_migration_empires_workbooks.cjs');
+const {
+  cleanEsc,
+  cleanStrip,
+  highlightScanAnchors,
+  getUnitStageAnswers,
+  collectLessonTerms,
+} = require('./components/gcse_markscheme_nqt_helpers.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const UNIT_ID = 'aqa_migration_empires';
 const TOTAL_PAGES = 6;
 const UNIT_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${UNIT_ID}.json`), 'utf8'));
-
-function esc(s) {
-  return String(s ?? '')
-    .replace(/&(?!(?:amp|lt|gt|quot|rsquo|ldquo|rdquo|lsquo|ndash|mdash|bull|#\d+);)/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function stripTags(html) {
-  return String(html || '')
-    .replace(/<p[^>]*>/gi, '')
-    .replace(/<\/p>/gi, ' ')
-    .replace(/<[^>]+>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&rsquo;/g, '’')
-    .replace(/&ndash;/g, '–')
-    .replace(/&mdash;/g, '—')
-    .replace(/&ldquo;/g, '“')
-    .replace(/&rdquo;/g, '”')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
+const STAGE_ANSWERS = getUnitStageAnswers(UNIT_ID).lessons || {};
 
 function tierText(t) {
   if (!t) return '';
-  return stripTags(typeof t === 'string' ? t : t.text || '');
+  return cleanStrip(typeof t === 'string' ? t : t.text || '');
 }
 
 const CSS = `
@@ -56,23 +40,30 @@ const CSS = `
     @page { size: A4 portrait; margin: 0; }
     body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     .ms-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       overflow: hidden; page-break-after: always; break-after: page;
-      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: flex-start;
       background: #ffffff;
     }
     .ms-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     .ms-hdr { border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: baseline; }
     .ms-panel { border: 1.2px solid #cbd5e1; border-radius: 4px; overflow: hidden; margin-bottom: 5px; background: #ffffff; }
-    .ms-bar { background: #0f284e; color: #ffffff; padding: 2.5px 8px; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
+    .ms-bar { background: #0f284e; color: #ffffff; padding: calc(2.5px * var(--s)) 8px; font-size: calc(7.2pt * var(--s)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
     .ms-bar.red { background: #991b1b; }
-    .ms-body { padding: 5px 8px; font-size: 7.5pt; line-height: 1.3; color: #1e293b; }
-    .ms-footer { border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
+    .ms-body { padding: calc(5px * var(--s)) 8px; font-size: calc(7.5pt * var(--s)); line-height: 1.3; color: #1e293b; }
+    .ms-factor-table { width: 100%; border-collapse: collapse; font-size: calc(7.35pt * var(--s)); line-height: 1.28; }
+    .ms-factor-table th, .ms-factor-table td { padding: calc(3.5px * var(--s)) 6px; border: 1px solid #cbd5e1; text-align: left; }
+    .ms-stage-body { font-size: calc(7.25pt * var(--s)); line-height: 1.26; }
+    .ms-exam-body { display: flex; flex-direction: column; gap: calc(4px * var(--s)); font-size: calc(7.25pt * var(--s)); line-height: 1.27; }
+    .ms-p6-essay { font-size: calc(6.95pt * var(--s)); line-height: 1.24; }
+    .ms-p6-recall { display: grid; grid-template-columns: 1fr 1fr; gap: calc(3px * var(--s)) 10px; font-size: calc(6.9pt * var(--s)); line-height: 1.22; }
+    .ms-footer { margin-top: auto; border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
   </style>
 `;
 
 function renderFooter(pNum, era) {
-  return `<div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part ${era.partNum}: ${esc(era.period)}) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${pNum} / ${TOTAL_PAGES}</span></div>`;
+  return `<div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/C Part ${era.partNum}: ${cleanEsc(era.period)}) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${pNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderPage1DiagnosticAndFactors(era) {
@@ -92,10 +83,10 @@ function renderPage1DiagnosticAndFactors(era) {
   return `
   <div class="ms-page">
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
-      <div class="ms-hdr">
+      <div class="ms-hdr" data-department-name="The History Department">
         <div>
-          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Teacher Mark Scheme &amp; Model Solutions &bull; Part ${era.partNum} (${esc(era.period)})</div>
-          <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">${esc(era.title)} — Workbook Answer Key</h1>
+          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;"><span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Model Solutions &bull; Part ${era.partNum} (${cleanEsc(era.period)})</div>
+          <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">${cleanEsc(era.title)} — Workbook Answer Key</h1>
         </div>
         <span style="background:#0f284e;color:#fff;font-size:7.4pt;font-weight:900;padding:2px 8px;border-radius:3px;">Matches 16p Pupil Workbook</span>
       </div>
@@ -104,21 +95,21 @@ function renderPage1DiagnosticAndFactors(era) {
         <div class="ms-bar"><span>Pages 2–3 Answer Key &bull; Anchor Dates Self-Test &amp; Spatial Atlas Tasks</span><span>Pre-Unit &amp; D3-Geo</span></div>
         <div class="ms-body">
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;border-bottom:1px solid #cbd5e1;padding-bottom:5px;margin-bottom:5px;">
-            ${era.anchorDates.map((d) => `<div><strong>${esc(d.date)}:</strong> ${esc(d.event)}</div>`).join('')}
+            ${era.anchorDates.map((d) => `<div><strong>${cleanEsc(d.date)}:</strong> ${cleanEsc(d.event)}</div>`).join('')}
           </div>
-          ${mapAnswers.map(([k, v]) => `<div style="margin-bottom:3px;"><strong>${esc(k)}:</strong> ${esc(v)}</div>`).join('')}
+          ${mapAnswers.map(([k, v]) => `<div style="margin-bottom:3px;"><strong>${cleanEsc(k)}:</strong> ${cleanEsc(v)}</div>`).join('')}
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar red"><span>Page 12 Answer Key &bull; 7-Factor Thematic Workout Exemplar Responses</span><span>Model Factor Examples</span></div>
         <div class="ms-body">
-          <table style="width:100%;border-collapse:collapse;font-size:7.35pt;">
+          <table class="ms-factor-table">
             <thead>
               <tr style="background:#f1f5f9;">
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:27mm;">Factor</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;">Core Part ${era.partNum} Focus</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:54mm;">Accepted Student Example (Col. 3)</th>
+                <th style="width:27mm;">Factor</th>
+                <th>Core Part ${era.partNum} Focus</th>
+                <th style="width:54mm;">Accepted Student Example (Col. 3)</th>
               </tr>
             </thead>
             <tbody>
@@ -126,9 +117,9 @@ function renderPage1DiagnosticAndFactors(era) {
                 .map(
                   ([fac, note], idx) => `
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">${esc(fac)}</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">${esc(note)}</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">${esc(factorSecondExamples[idx] || '')}</td>
+                    <td style="font-weight:800;color:#0f284e;">${cleanEsc(fac)}</td>
+                    <td>${cleanEsc(note)}</td>
+                    <td style="font-weight:700;">${cleanEsc(factorSecondExamples[idx] || '')}</td>
                   </tr>`,
                 )
                 .join('')}
@@ -149,8 +140,10 @@ function renderLessonAnswerPage(era, lessonIdx, localIdx) {
   const wbPages = `${4 + localIdx * 2}–${5 + localIdx * 2}`;
   const lesson = UNIT_DATA.lessons[lessonIdx];
   const stages = lesson.workbook_stages || [];
+  const saStages = STAGE_ANSWERS[lesson.id] || [];
+  const extraTerms = collectLessonTerms(lesson);
   const cw = lesson.concept_widget || {};
-  const dtPrompt = String(cw.discussion_prompt || `Use Stages 1–5 to weigh key drivers in ${lesson.title}.`).replace(/^Class\s+Discussion:\s*/i, '');
+  const dtPrompt = cleanStrip(cw.discussion_prompt || `Use Stages 1–5 to weigh key drivers in ${lesson.title}.`).replace(/^Class\s+Discussion:\s*/i, '');
 
   const epList = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
   const wbExam = epList[0] || {};
@@ -163,41 +156,43 @@ function renderLessonAnswerPage(era, lessonIdx, localIdx) {
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
       <div class="ms-hdr">
         <div>
-          <div style="font-size:7.4pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Workbook Pages ${wbPages} Mark Scheme &bull; ${esc(lesson.key_topic)}</div>
-          <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:13.2pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">${esc(lesson.title.replace(/^KT\s*\d+\.\d+:\s*/i, ''))}</h2>
+          <div style="font-size:7.4pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Workbook Pages ${wbPages} Mark Scheme &bull; ${cleanEsc(lesson.key_topic)}</div>
+          <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:13.2pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">${cleanEsc(lesson.title.replace(/^KT\s*\d+\.\d+:\s*/i, ''))}</h2>
         </div>
         <span style="font-size:7.6pt;font-weight:800;color:#0f284e;">8m Practice + Cornell Notes</span>
       </div>
 
       <div class="ms-panel">
-        <div class="ms-bar"><span>Verso p. ${4 + localIdx * 2} Cornell Model Notes (Questions 1–5 Indicative Triggers)</span><span>Check Student Shorthand</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
+        <div class="ms-bar"><span>Verso p. ${4 + localIdx * 2} Cornell Model Notes (Questions 1–5 Factual Cribs)</span><span>Check Student Shorthand</span></div>
+        <div class="ms-body ms-stage-body">
           ${stages
-            .map(
-              (s, si) => `<div style="margin-bottom:2.2px;"><strong>Q${si + 1} (${esc(s.title)}):</strong> ${esc((s.triggers || []).join(' &bull; '))} &mdash; <em>${esc(s.questionHeading || s.question)}</em></div>`,
-            )
+            .map((s, si) => {
+              const saLead = cleanStrip(saStages[si]?.passage?.[0]?.bullet || '');
+              const noteText = saLead || cleanStrip((s.triggers || []).join(' • '));
+              return `<div style="margin-bottom:2.2px;"><strong>Q${si + 1} (${cleanEsc(s.title)}):</strong> ${highlightScanAnchors(noteText, extraTerms, 2)} &mdash; <em>${cleanEsc(s.questionHeading || s.question)}</em></div>`;
+            })
             .join('')}
         </div>
       </div>
 
       <div class="ms-panel">
         <div class="ms-bar"><span>Recto p. ${5 + localIdx * 2} Top Panel &bull; Topic-Led Deep Thinking Task Key</span><span>Organiser Synthesis</span></div>
-        <div class="ms-body" style="font-size:7.2pt;line-height:1.25;">
-          <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> ${esc(dtPrompt)}</div>
+        <div class="ms-body ms-stage-body">
+          <div style="margin-bottom:2px;"><strong>Class Discussion Focus:</strong> ${cleanEsc(dtPrompt)}</div>
           <div><strong>Credit:</strong> Concrete causal link connecting the monochrome organiser elements to how migration, imperial rule, or British identity changed.</div>
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
-        <div class="ms-bar red"><span>Recto p. ${5 + localIdx * 2} Exam Task (${esc(wbExam.q_num || 'Q1')} &bull; ${esc(wbExam.marks || 8)} Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;font-size:7.1pt;line-height:1.25;">
-          <div style="font-weight:800;color:#0f284e;">Question: ${esc(wbExam.stem || wbExam.question || '')}</div>
+        <div class="ms-bar red"><span>Recto p. ${5 + localIdx * 2} Exam Task (${cleanEsc(wbExam.q_num || 'Q1')} &bull; ${cleanEsc(wbExam.marks || 8)} Marks) &bull; Calibrated Models</span><span>AQA AO1/AO2/AO3</span></div>
+        <div class="ms-body ms-exam-body">
+          <div style="font-weight:800;color:#0f284e;">Question: ${cleanEsc(wbExam.stem || wbExam.question || '')}</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3px 6px;">
-            <strong>Assessment Objective:</strong> ${esc(wbExam.ao || 'AO1/AO2/AO3 (8 Marks)')}
+            <strong>Assessment Objective:</strong> ${cleanEsc(wbExam.ao || 'AO1/AO2/AO3 (8 Marks)')}
           </div>
-          ${midStr ? `<div><strong>Mid-Band Benchmark (Level 3, 5/8):</strong> ${esc(midStr.slice(0, 480))}${midStr.length > 480 ? '&hellip;' : ''}</div>` : ''}
+          ${midStr ? `<div><strong>Mid-Band Benchmark (Level 3, 5/8):</strong> ${cleanEsc(midStr.slice(0, 480))}${midStr.length > 480 ? '&hellip;' : ''}</div>` : ''}
           <div style="border-left:3.5px solid #991b1b;padding:4px 7px;background:#fff7f7;">
-            <strong>Top-Band WAGOLL (Level 4, 8/8):</strong> ${esc(topStr)}
+            <strong>Top-Band WAGOLL (Level 4, 8/8):</strong> ${cleanEsc(topStr)}
           </div>
         </div>
       </div>
@@ -234,19 +229,19 @@ function renderPage6Q4AndRecallKey(era) {
 
       <div class="ms-panel">
         <div class="ms-bar red"><span>Pages 13–14 Question 4 Model Essay (Level 4: 16/16 + 4 SPaG)</span><span>Multi-Factor + Multi-Part</span></div>
-        <div class="ms-body" style="font-size:6.85pt;line-height:1.24;">
-          <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: ${esc(q4.stem || q4.question || '')}</div>
-          <div>${esc(q4TopStr)}</div>
+        <div class="ms-body ms-p6-essay">
+          <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: ${cleanEsc(q4.stem || q4.question || '')}</div>
+          <div>${cleanEsc(q4TopStr)}</div>
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar"><span>Page 15 Answer Key &bull; 16 Rapid Recall Check Answers</span><span>1 Mark Each</span></div>
-        <div class="ms-body" style="display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:6.8pt;line-height:1.22;">
+        <div class="ms-body ms-p6-recall">
           ${recallItems
             .map(
               (item, idx) => `<div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>${idx + 1}. [${esc(item.code)}]:</strong> ${esc(item.a)}
+                <strong>${idx + 1}. [${cleanEsc(item.code)}]:</strong> ${highlightScanAnchors(item.a, [], 2)}
               </div>`,
             )
             .join('')}
@@ -265,7 +260,7 @@ function buildMsHtml(era) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Mark Scheme — Migration, Empires &amp; People Part ${era.partNum}: ${esc(era.title)}</title>
+  <title>Mark Scheme — Migration, Empires &amp; People Part ${era.partNum}: ${cleanEsc(era.title)}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
@@ -303,15 +298,34 @@ async function main() {
       fs.writeFileSync(path.join(srcDir, htmlName), html, 'utf8');
 
       const page = await browser.newPage();
-      await page.setViewport({ width: 1200, height: 1697, deviceScaleFactor: 2 });
+      await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 1 });
+      await page.emulateMediaType('print');
       await page.goto(pathToFileURL(pubHtml).href, { waitUntil: 'networkidle0' });
       await page.evaluateHandle('document.fonts.ready');
 
       const over = await page.evaluate(() =>
-        Array.from(document.querySelectorAll('.ms-page')).map((p, i) => ({
-          page: i + 1,
-          vOver: Math.max(0, Math.round(p.scrollHeight - p.clientHeight)),
-        })),
+        Array.from(document.querySelectorAll('.ms-page')).map((p, i) => {
+          let chosen = 0.9;
+          for (let s = 1.22; s >= 0.9; s -= 0.015) {
+            p.style.setProperty('--s', s.toFixed(3));
+            const pageFits = p.scrollHeight <= p.clientHeight;
+            const inner = p.firstElementChild;
+            const innerFits = !inner || inner.scrollHeight <= inner.clientHeight + 1;
+            const panelsFit = Array.from(p.querySelectorAll('.ms-panel')).every(
+              (el) => el.scrollHeight <= el.clientHeight + 1,
+            );
+            if (pageFits && innerFits && panelsFit) {
+              chosen = s;
+              break;
+            }
+          }
+          p.style.setProperty('--s', chosen.toFixed(3));
+          return {
+            page: i + 1,
+            scale: Number(chosen.toFixed(3)),
+            vOver: Math.max(0, Math.round(p.scrollHeight - p.clientHeight)),
+          };
+        }),
       );
       const bad = over.filter((x) => x.vOver > 0);
       if (bad.length > 0) {

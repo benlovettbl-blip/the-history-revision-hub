@@ -12,18 +12,24 @@
     @page { size: A4 portrait; margin: 0; }
     body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     .ms-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       overflow: hidden; page-break-after: always; break-after: page;
-      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 8mm 10mm 7mm 10mm; display: flex; flex-direction: column; justify-content: flex-start;
       background: #ffffff;
     }
     .ms-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     .ms-hdr { border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: baseline; }
     .ms-panel { border: 1.2px solid #cbd5e1; border-radius: 4px; overflow: hidden; margin-bottom: 5px; background: #ffffff; }
-    .ms-bar { background: #0f284e; color: #ffffff; padding: 2.5px 8px; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
+    .ms-bar { background: #0f284e; color: #ffffff; padding: calc(2.5px * var(--s)) 8px; font-size: calc(7.2pt * var(--s)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; display: flex; justify-content: space-between; }
     .ms-bar.red { background: #991b1b; }
-    .ms-body { padding: 5px 8px; font-size: 7.6pt; line-height: 1.32; color: #1e293b; }
-    .ms-footer { border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
+    .ms-body { padding: calc(5px * var(--s)) 8px; font-size: calc(7.6pt * var(--s)); line-height: 1.32; color: #1e293b; }
+    .ms-factor-table { width: 100%; border-collapse: collapse; font-size: calc(7.4pt * var(--s)); line-height: 1.28; }
+    .ms-factor-table th, .ms-factor-table td { padding: calc(3.5px * var(--s)) 6px; border: 1px solid #cbd5e1; text-align: left; }
+    .ms-exam-body { display: flex; flex-direction: column; gap: calc(4px * var(--s)); }
+    .ms-p6-essay { font-size: calc(7.0pt * var(--s)); line-height: 1.25; }
+    .ms-p6-recall { display: grid; grid-template-columns: 1fr 1fr; gap: calc(3px * var(--s)) 10px; font-size: calc(6.85pt * var(--s)); line-height: 1.22; }
+    .ms-footer { margin-top: auto; border-top: 0.8px solid #cbd5e1; padding-top: 3px; display: flex; justify-content: space-between; font-size: 7.3pt; color: #475569; flex-shrink: 0; }
   </style>
 
 </head>
@@ -31,9 +37,9 @@
   
   <div class="ms-page">
     <div style="flex:1;min-height:0;display:flex;flex-direction:column;">
-      <div class="ms-hdr">
+      <div class="ms-hdr" data-department-name="The History Department">
         <div>
-          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;">Teacher Mark Scheme &amp; Model Solutions &bull; Part 1 (c1170–1381)</div>
+          <div style="font-size:7.6pt;font-weight:900;color:#b91c1c;text-transform:uppercase;"><span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Model Solutions &bull; Part 1 (c1170–1381)</div>
           <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:15pt;font-weight:900;color:#0f284e;margin:1px 0 0 0;">Challenging Authority &amp; Feudalism — Workbook Answer Key</h1>
         </div>
         <span style="background:#0f284e;color:#fff;font-size:7.4pt;font-weight:900;padding:2px 8px;border-radius:3px;">Matches 16p Pupil Workbook</span>
@@ -45,57 +51,57 @@
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;border-bottom:1px solid #cbd5e1;padding-bottom:5px;margin-bottom:5px;">
             <div><strong>1170:</strong> Murder of Becket limits Crown</div><div><strong>1214:</strong> Bouvines defeat sparks revolt</div><div><strong>1215:</strong> Magna Carta sealed 15 June</div><div><strong>1258:</strong> Provisions of Oxford passed</div><div><strong>1265:</strong> Montfort calls burgesses to MPs</div><div><strong>1381:</strong> Wat Tyler &amp; Peasants’ Revolt</div>
           </div>
-          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across c1170–1381 (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication & Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
+          <div style="margin-bottom:3px;"><strong>1. Spatial Pattern:</strong> Identify regional clustering shown on p. 3 D3-Geo Atlas across c1170–1381 (e.g. industrial north/coalfields, capital/Westminster, Midlands, or northern parishes vs southern royal strongholds).</div><div style="margin-bottom:3px;"><strong>2. Communication &amp; Spread:</strong> Credit explained transmission links (manuscripts/criers, Petition letters, Penny Post/rail, or radio/TV newsreels) linking two pinned hubs on the era map.</div><div style="margin-bottom:3px;"><strong>3. Decisive Turning Point:</strong> Credit any justified site selection supported by lasting constitutional, parliamentary, legal, or equality impact beyond the immediate decade.</div>
         </div>
       </div>
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar red"><span>Page 12 Answer Key &bull; 7-Factor Thematic Workout Exemplar Responses</span><span>Model Factor Examples</span></div>
         <div class="ms-body">
-          <table style="width:100%;border-collapse:collapse;font-size:7.4pt;">
+          <table class="ms-factor-table">
             <thead>
               <tr style="background:#f1f5f9;">
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:25mm;">Factor</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;">Core Part 1 Focus</th>
-                <th style="text-align:left;padding:3.5px 6px;border:1px solid #cbd5e1;width:54mm;">Accepted Student Example (Col. 3)</th>
+                <th style="width:25mm;">Factor</th>
+                <th>Core Part 1 Focus</th>
+                <th style="width:54mm;">Accepted Student Example (Col. 3)</th>
               </tr>
             </thead>
             <tbody>
               
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">War</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Normandy loss (1204), Bouvines defeat (1214), and French war debt provoked tax refusal.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1215 Loss of London forced truce</td>
+                    <td style="font-weight:800;color:#0f284e;">War</td>
+                    <td>Normandy loss (1204), Bouvines defeat (1214), and French war debt provoked tax refusal.</td>
+                    <td style="font-weight:700;">1215 Loss of London forced truce</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Religion</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Becket’s martyrdom, Langton’s Clause 39, and John Ball’s sermons justified resisting kings.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1209 Interdict &amp; 1213 Papal submission</td>
+                    <td style="font-weight:800;color:#0f284e;">Religion</td>
+                    <td>Becket’s martyrdom, Langton’s Clause 39, and John Ball’s sermons justified resisting kings.</td>
+                    <td style="font-weight:700;">1209 Interdict &amp; 1213 Papal submission</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">The Economy</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Eleven scutage levies, Poitevin grants, 1351 wage caps, and the 1381 Poll Tax fuelled defiance.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1258 Poitevin grants &amp; tax boycott</td>
+                    <td style="font-weight:800;color:#0f284e;">The Economy</td>
+                    <td>Eleven scutage levies, Poitevin grants, 1351 wage caps, and the 1381 Poll Tax fuelled defiance.</td>
+                    <td style="font-weight:700;">1258 Poitevin grants &amp; tax boycott</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Government</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Baronial councils (1215), Oxford Parliaments (1258), and sheriffs enforcing 1381 repression.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1265 Town burgesses summoned</td>
+                    <td style="font-weight:800;color:#0f284e;">Government</td>
+                    <td>Baronial councils (1215), Oxford Parliaments (1258), and sheriffs enforcing 1381 repression.</td>
+                    <td style="font-weight:700;">1265 Town burgesses summoned</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Ideas</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Customary counsel, lawful judgement of peers, no taxation without consent, and early equality.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1217 Charter of the Forest commons</td>
+                    <td style="font-weight:800;color:#0f284e;">Ideas</td>
+                    <td>Customary counsel, lawful judgement of peers, no taxation without consent, and early equality.</td>
+                    <td style="font-weight:700;">1217 Charter of the Forest commons</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Communication</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Runnymede copies read aloud in counties; John Ball’s rhyming couplets spread across Kent.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">1381 Kent/Essex assembly calls</td>
+                    <td style="font-weight:800;color:#0f284e;">Communication</td>
+                    <td>Runnymede copies read aloud in counties; John Ball’s rhyming couplets spread across Kent.</td>
+                    <td style="font-weight:700;">1381 Kent/Essex assembly calls</td>
                   </tr>
                   <tr>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:800;color:#0f284e;">Individuals</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;">Henry II, King John, Stephen Langton, Henry III, Simon de Montfort, and Wat Tyler.</td>
-                    <td style="padding:3.5px 6px;border:1px solid #cbd5e1;font-weight:700;">Richard II &amp; Mayor Walworth</td>
+                    <td style="font-weight:800;color:#0f284e;">Individuals</td>
+                    <td>Henry II, King John, Stephen Langton, Henry III, Simon de Montfort, and Wat Tyler.</td>
+                    <td style="font-weight:700;">Richard II &amp; Mayor Walworth</td>
                   </tr>
             </tbody>
           </table>
@@ -105,7 +111,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 1 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -121,7 +127,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 4 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (c1170–1199 &bull; Feudalism &amp; Kingship):</strong> Feudal oaths bound barons to provide knights and taxes while serfdom tied villeins to manors, yet Becket’s 1170 murder proved even monarchs faced limits.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1199–1209 &bull; Normandy &amp; John’s Rule):</strong> Losing Normandy in 1204 cost barons ancestral estates, while eleven harsh scutages and ruthless hostages like the Braoses fuelled deep baronial anger.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1208–1214 &bull; Interdict &amp; Bouvines):</strong> Rejecting Stephen Langton triggered a 1208 Interdict, ending in John’s humiliating 1213 tribute to Rome before French victory at Bouvines crushed his tax plans.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jan–May 1215 &bull; Army of God Rebels):</strong> Guided by Langton toward written charter demands, the Army of God renounced homage and entered London on 17 May 1215, cutting John’s cash lifeline.</div><div style="margin-bottom:2.5px;"><strong>Q5 (15 Jun 1215 &bull; Runnymede Resolution):</strong> At Runnymede on 15 June 1215, clerks sealed Magna Carta between Windsor and rebel London, securing temporary peace before mistrust revived fighting.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (c1170–1199 &bull; Feudalism &amp; Kingship):</strong> Feudal oaths bound barons to provide knights and taxes while <strong>serfdom</strong> tied villeins to manors, yet Becket’s <strong>1170</strong> murder proved even monarchs faced limits.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1199–1209 &bull; Normandy &amp; John’s Rule):</strong> Losing Normandy in <strong>1204</strong> cost barons ancestral estates, while eleven harsh scutages and ruthless hostages like the Braoses fuelled deep baronial anger.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1208–1214 &bull; Interdict &amp; Bouvines):</strong> Rejecting Stephen Langton triggered a <strong>1208</strong> Interdict, ending in John’s humiliating <strong>1213</strong> tribute to Rome before French victory at Bouvines crushed his tax plans.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jan–May 1215 &bull; Army of God Rebels):</strong> Guided by Langton toward written charter demands, the <strong>Army of God</strong> renounced homage and entered London on <strong>17 May 1215</strong>, cutting John’s cash lifeline.</div><div style="margin-bottom:2.5px;"><strong>Q5 (15 Jun 1215 &bull; Runnymede Resolution):</strong> At <strong>Runnymede</strong> on <strong>15 June 1215</strong>, clerks sealed Magna Carta between Windsor and rebel London, securing temporary peace before mistrust revived fighting.</div>
         </div>
       </div>
 
@@ -135,7 +141,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 5 Exam Task (8 marks · 10 mins (AQA Paper 2A Q1)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: How useful is Source A to a historian studying King John’s authority and relationship with his barons?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Paragraph 1 — Content Utility: Note John enthroned with sword and orb + mounted warrior reverse, projecting unchecked royal justice and war leadership. &bull; Paragraph 2 — Provenance &amp; Knowledge: Explain that a royal Chancery seal was royal propaganda; it hides baronial anger over 11 scutages, losing Normandy (1204), Bouvines (1214), and losing London (May 1215).
@@ -147,7 +153,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 2 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -163,7 +169,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 6 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (15 Jun 1215 &bull; Terms of Magna Carta):</strong> Magna Carta capped feudal inheritance reliefs, banned extra taxes without baronial counsel, and promised free men lawful trial under Clause 39.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Summer 1215 &bull; Clause 61 &amp; Exclusion):</strong> Unfree villeins gained little protection from Clause 39, while Clause 61 allowed twenty-five barons to seize royal castles if John broke his word.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1215–1216 &bull; First Barons’ War):</strong> Pope Innocent III annulled the charter in August 1215, sparking the siege of Rochester, French invasion under Prince Louis, and war until John died.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1216–1225 &bull; Reissued Under Henry III):</strong> Marshal’s regency reissued Magna Carta without Clause 61, defeated French forces at Lincoln (1217), and secured Henry III’s permanent 1225 confirmation.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1225–Present &bull; Short &amp; Long-Term Impact):</strong> Short-term war quickly followed 1215, yet long-term reissues inspired Edward Coke, American revolutionaries, Chartists, and 1948 global human rights law.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (15 Jun 1215 &bull; Terms of Magna Carta):</strong> Magna Carta capped feudal inheritance reliefs, banned extra taxes without baronial counsel, and promised free men lawful trial under <strong>Clause 39</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Summer 1215 &bull; Clause 61 &amp; Exclusion):</strong> Unfree villeins gained little protection from <strong>Clause 39</strong>, while <strong>Clause 61</strong> allowed twenty-five barons to seize royal castles if John broke his word.</div><div style="margin-bottom:2.5px;"><strong>Q3 (1215–1216 &bull; First Barons’ War):</strong> Pope Innocent III annulled the charter in <strong>August 1215</strong>, sparking the siege of Rochester, French invasion under Prince Louis, and war until John died.</div><div style="margin-bottom:2.5px;"><strong>Q4 (1216–1225 &bull; Reissued Under Henry III):</strong> Marshal’s regency reissued Magna Carta without Clause 61, defeated French forces at Lincoln (<strong>1217</strong>), and secured Henry III’s permanent <strong>1225</strong> confirmation.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1225–Present &bull; Short &amp; Long-Term Impact):</strong> Short-term war quickly followed <strong>1215</strong>, yet long-term reissues inspired Edward Coke, American revolutionaries, Chartists, and <strong>1948</strong> global human rights law.</div>
         </div>
       </div>
 
@@ -177,7 +183,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 7 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of Magna Carta (1215) in the development of British rights and governance.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Paragraph 1 — Short-Term Significance (1215–25): Collapsed after 9 weeks into First Barons’ War, ignored unfree serfs, yet Marshal’s 1216–25 reissues fixed rule-of-law clauses into English statute. &bull; Paragraph 2 — Long-Term Significance (17th–20th Centuries): Clause 39 inspired Edward Coke (1628) against Charles I, American colonists on tax &amp; trial, Chartists, and the 1948 Universal Declaration.
@@ -189,7 +195,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 3 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -205,7 +211,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 8 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1236–1258 &bull; Henry III &amp; Baronial Anger):</strong> Barons resented French royal favourites, costly buildings, and Henry’s 1258 tax demand to fund a Sicilian campaign, marching armed into Westminster.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Jun 1258 &bull; Provisions of Oxford):</strong> The Provisions created a baronial Council of Fifteen to control ministers and ordered three parliaments yearly before Henry obtained papal annulment.</div><div style="margin-bottom:2.5px;"><strong>Q3 (14 May 1264 &bull; Montfort Rules at Lewes):</strong> After Louis IX cancelled the Provisions, Montfort defeated and captured both Henry III and Prince Edward at Lewes, seizing control of England.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jan 1265 &bull; Parliament of 1265):</strong> Needing broader support in January 1265, Montfort summoned knights of the shire plus town burgesses together alongside earls and bishops.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1265–1295 &bull; Evesham &amp; Long-Term Impact):</strong> Montfort died in the short term at Evesham (1265), yet Edward I copied his knights-and-burgesses formula in 1295, launching the House of Commons.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1236–1258 &bull; Henry III &amp; Baronial Anger):</strong> Barons resented French royal favourites, costly buildings, and Henry’s <strong>1258</strong> tax demand to fund a Sicilian campaign, marching armed into Westminster.</div><div style="margin-bottom:2.5px;"><strong>Q2 (Jun 1258 &bull; Provisions of Oxford):</strong> The Provisions created a baronial Council of Fifteen to control ministers and ordered three parliaments yearly before Henry obtained papal annulment.</div><div style="margin-bottom:2.5px;"><strong>Q3 (14 May 1264 &bull; Montfort Rules at Lewes):</strong> After Louis IX cancelled the Provisions, Montfort defeated and captured both <strong>Henry III</strong> and Prince Edward at Lewes, seizing control of England.</div><div style="margin-bottom:2.5px;"><strong>Q4 (Jan 1265 &bull; Parliament of 1265):</strong> Needing broader support in <strong>January 1265</strong>, Montfort summoned <strong>knights of the shire</strong> plus town burgesses together alongside earls and bishops.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1265–1295 &bull; Evesham &amp; Long-Term Impact):</strong> Montfort died in the short term at Evesham (<strong>1265</strong>), yet Edward I copied his knights-and-burgesses formula in <strong>1295</strong>, launching the House of Commons.</div>
         </div>
       </div>
 
@@ -219,7 +225,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 9 Exam Task (8 marks · 10 mins (AQA Paper 2A Q2)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Explain the significance of Simon de Montfort and the Parliament of 1265 in the development of the British political system.</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Short-Term (1265): Summoned out of political desperation after Lewes; collapsed months later when Prince Edward killed Montfort at Evesham. &bull; Long-Term (1295–Present): Proved monarchs needed non-noble towns and counties onside for taxes; copied in Edward I’s 1295 Model Parliament, creating the modern House of Commons.
@@ -231,7 +237,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 4 / 6</span></div>
   </div>
 
   <div class="ms-page">
@@ -247,7 +253,7 @@
       <div class="ms-panel">
         <div class="ms-bar"><span>Verso p. 10 Cornell Model Notes (Questions 1–5 Indicative Answers)</span><span>Check Student Shorthand</span></div>
         <div class="ms-body">
-          <div style="margin-bottom:2.5px;"><strong>Q1 (1348–1377 &bull; Plague &amp; Wage Freeze):</strong> Labour shortages after the 1348 Black Death gave peasants bargaining hope, which Parliament crushed via the 1351 Statute freezing wages.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1377–1381 &bull; Poll Tax &amp; John Ball):</strong> Three unequal Poll Taxes culminating in 1381’s flat shilling combined with John Ball’s equality sermons until Essex villagers expelled collectors in May 1381.</div><div style="margin-bottom:2.5px;"><strong>Q3 (10–14 Jun 1381 &bull; London &amp; Mile End):</strong> Disciplined rebels under Wat Tyler entered London, burned legal tax rolls and Savoy Palace, and won freedom charters from Richard II at Mile End.</div><div style="margin-bottom:2.5px;"><strong>Q4 (15 Jun 1381 &bull; Smithfield &amp; Tyler’s Death):</strong> At Smithfield on 15 June, Mayor Walworth slew Wat Tyler while fourteen-year-old Richard II bravely distracted armed archers until city militia arrived.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1381–1450 &bull; Impact of the Revolt):</strong> Short-term hangings and torn-up charters followed in 1381, yet Parliament dropped Poll Taxes and frightened lords let feudal serfdom fade.</div>
+          <div style="margin-bottom:2.5px;"><strong>Q1 (1348–1377 &bull; Plague &amp; Wage Freeze):</strong> Labour shortages after the <strong>1348</strong> Black Death gave peasants bargaining hope, which Parliament crushed via the <strong>1351</strong> Statute freezing wages.</div><div style="margin-bottom:2.5px;"><strong>Q2 (1377–1381 &bull; Poll Tax &amp; John Ball):</strong> Three unequal Poll Taxes culminating in <strong>1381</strong>’s flat shilling combined with John Ball’s equality sermons until Essex villagers expelled collectors in <strong>May 1381</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q3 (10–14 Jun 1381 &bull; London &amp; Mile End):</strong> Disciplined rebels under <strong>Wat Tyler</strong> entered London, burned legal tax rolls and Savoy Palace, and won freedom charters from Richard II at <strong>Mile End</strong>.</div><div style="margin-bottom:2.5px;"><strong>Q4 (15 Jun 1381 &bull; Smithfield &amp; Tyler’s Death):</strong> At <strong>Smithfield</strong> on 15 June, Mayor Walworth slew <strong>Wat Tyler</strong> while fourteen-year-old Richard II bravely distracted armed archers until city militia arrived.</div><div style="margin-bottom:2.5px;"><strong>Q5 (1381–1450 &bull; Impact of the Revolt):</strong> Short-term hangings and torn-up charters followed in <strong>1381</strong>, yet Parliament dropped Poll Taxes and frightened lords let feudal serfdom fade.</div>
         </div>
       </div>
 
@@ -261,7 +267,7 @@
 
       <div class="ms-panel" style="flex:1;display:flex;flex-direction:column;">
         <div class="ms-bar red"><span>Recto p. 11 Exam Task (8 marks · 10 mins (AQA Paper 2A Q3)) &bull; Indicative Mark Scheme &amp; Model 8/8</span><span>AQA AO1/AO2/AO3</span></div>
-        <div class="ms-body" style="display:flex;flex-direction:column;gap:4px;">
+        <div class="ms-body ms-exam-body">
           <div style="font-weight:800;color:#0f284e;">Question: Compare the barons’ rebellion against King John (1215) with the Peasants’ Revolt (1381). In what ways were they similar?</div>
           <div style="background:#f8fafc;border:1px solid #cbd5e1;padding:3.5px 6px;">
             <strong>Mark Scheme Focus &amp; Indicative Points:</strong> Similarity 1 — Resentment Over Royal Taxation &amp; Unpopular Ministers: Compare John’s 11 scutages (1214) with Richard II’s 1381 third Poll Tax &amp; John of Gaunt. &bull; Similarity 2 — Concessions Under Duress Revoked by the Crown Yet Long-Term Limits: Compare John signing Runnymede (1215) then gaining papal annulment with Richard II granting Mile End charters then revoking them after Smithfield—yet both forced lasting change.
@@ -273,7 +279,7 @@
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 5 / 6</span></div>
   </div>
   
   <div class="ms-page">
@@ -288,7 +294,7 @@
 
       <div class="ms-panel">
         <div class="ms-bar red"><span>Pages 13–14 Question 4 Model Essay (16 / 16 + 4 SPaG)</span><span>Multi-Factor + Multi-Part</span></div>
-        <div class="ms-body" style="font-size:7.0pt;line-height:1.25;">
+        <div class="ms-body ms-p6-essay">
           <div style="font-weight:800;color:#0f284e;margin-bottom:3px;">Q4: Has the economy been the main factor in causing medieval challenges to royal authority between c1170 and 1381? Explain your answer with reference to the economy and other factors.</div>
           <div>Economic pressure repeatedly acted as the sharpest immediate trigger for medieval challenges to royal authority between c1170 and 1381. English barons endured customary feudal service until King John demanded eleven heavy scutage payments alongside extortionate inheritance reliefs, uniting northern nobles in open tax refusal by 1214. The exact same financial mechanism ignited 1258 when Henry III demanded an unprecedented third of baronial revenue to settle his Sicilian debts during famine, and drove 1381 when Parliament locked down post-Black Death wages under the 1351 Statute of Labourers before taxing every adult an identical one-shilling Poll Tax despite deepening rural poverty. Yet economic taxation rarely caused rebellion on its own; war almost always converted financial pain into political crisis. Anglo-Norman barons tolerated royal levies while warfare delivered profitable French lands, only turning against John after losing Normandy in 1204 and suffering decisive defeat at Bouvines in July 1214 ruined royal prestige. Equally, Richard II’s 1381 Poll Tax became intolerable precisely because John of Gaunt’s failing war against France bred deep humiliation and widespread distrust, just as Henry III’s costly Sicilian and Welsh military failures exposed crown incompetence to armed nobles at Oxford in 1258. Crucially, ideas, religion, and determined individuals decided what protesters demanded instead of money alone. Around c1170, Archbishop Thomas Becket’s murder proved religious limits constrained English kingship; in 1215 Archbishop Stephen Langton guided rebel barons toward Clause 39 lawful trial rather than personal baronial vengeance; in 1258–65 Simon de Montfort responded to Poitevin favouritism by introducing knights and urban burgesses into Westminster; and in 1381 John Ball fused biblical equality with Wat Tyler’s disciplined march to demand abolition of serfdom and manorial court rolls. Although baronial charters often met quick royal betrayal, Henry’s 1225 Magna Carta reissue entered permanent law and serfdom gradually vanished after 1381. Economic grievances therefore operated consistently as the vital immediate spark, while military defeat broke crown authority and reforming ideas plus individuals turned crisis into lasting constitutional growth.</div>
         </div>
@@ -296,17 +302,17 @@
 
       <div class="ms-panel" style="flex:1;">
         <div class="ms-bar"><span>Page 15 Answer Key &bull; 16 Rapid Recall Check Answers</span><span>1 Mark Each</span></div>
-        <div class="ms-body" style="display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:6.8pt;line-height:1.22;">
+        <div class="ms-body ms-p6-recall">
           <div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>1. [KT 1.1]:</strong> They were unfree villeins tied to their lord’s manor
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>2. [KT 1.1]:</strong> A cash tax paid instead of personal knight service
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>3. [KT 1.1]:</strong> The 1100 coronation charter of King Henry I
+                <strong>3. [KT 1.1]:</strong> The <strong>1100</strong> coronation charter of King Henry I
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>4. [KT 1.1]:</strong> By pressing his Great Seal in beeswax onto the charter
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>5. [KT 1.2]:</strong> £100
+                <strong>5. [KT 1.2]:</strong> <strong>£100</strong>
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>6. [KT 1.2]:</strong> Jewish moneylenders
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
@@ -316,24 +322,24 @@
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>9. [KT 1.3]:</strong> A papal scheme to buy Sicily’s throne for his son Edmund
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>10. [KT 1.3]:</strong> Secured papal release from his oath in 1261
+                <strong>10. [KT 1.3]:</strong> Secured papal release from his oath in <strong>1261</strong>
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>11. [KT 1.3]:</strong> Two knights of each shire and two burgesses from major towns
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>12. [KT 1.3]:</strong> Summoned two knights and two burgesses in 1295 Model Parliament
+                <strong>12. [KT 1.3]:</strong> Summoned two knights and two burgesses in <strong>1295</strong> Model Parliament
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>13. [KT 1.4]:</strong> Statute of Labourers
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>14. [KT 1.4]:</strong> John Ball
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
-                <strong>15. [KT 1.4]:</strong> Smithfield
+                <strong>15. [KT 1.4]:</strong> Mile End charters persuaded Essex crowds homeward before London militia surrounded remaining Smithfield rebels
               </div><div style="border-bottom:0.6px dotted #cbd5e1;padding-bottom:2px;">
                 <strong>16. [KT 1.4]:</strong> Never impose another flat Poll Tax for six centuries
               </div>
         </div>
       </div>
     </div>
-    <div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
+    <div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part 1: c1170–1381) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page 6 / 6</span></div>
   </div>
 </body>
 </html>

@@ -33,6 +33,37 @@
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -41,28 +72,55 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        </div>
+        <h1 style="margin: 4px 0; font-size: 1.42rem;">
+          The Foundations of Rome, 753–440 BC — Key Topic 2: The Etruscan Kings: Urban Growth, Reform and Tyranny
+        </h1>
+        <div style="font-size: 0.88rem; color: #ecfdf5;">
+          Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
+        </div>
       </div>
-      <h1 style="margin: 4px 0; font-size: 1.42rem;">
-        The Foundations of Rome, 753–440 BC — Key Topic 2: The Etruscan Kings: Urban Growth, Reform and Tyranny
-      </h1>
-      <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; J198/02 Section A (Rome, 753–440 BC)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 16px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">Sarcophagus of the Spouses from Cerveteri (Caere) (c. 520 BC)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT2 • OCR J198 &bull; 3 Enquiries</span>
       </div>
-      <div style="font-size: 0.86rem;"><strong>Cover Class Discussion Prompt:</strong> <em>What does this Etruscan monument reveal about elite wealth and women’s public status during Rome’s sixth-century BC regal period?</em></div>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (Sarcophagus of the Spouses from Cerveteri (Caere) (c. 520 BC)) — Class Discussion:</strong> <em>What does this Etruscan monument reveal about elite wealth and women’s public status during Rome’s sixth-century BC regal period?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with green-highlighted OCR WAGOLLs, followed by the <strong>Centrefold Mind-Map Key (pp. 6–7)</strong>, <strong>Consolidation Workout (p. 10)</strong>, and <strong>Closed-Book Mini-Mock (p. 11)</strong>.
+      </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Tarquinius Priscus, Urban Rome and Etruscan Power, 616–579 BC</td>
+          <td>Barred from office in Etruscan Tarquinii → wealthy Lucumo and his wife <strong>Tanaquil</strong> moved to open-minded Rome</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Servius Tullius: Omens, Reforms and Army Reorganisation, 578–535 BC</td>
+          <td>Harmless flames ringed young Servius&#39; sleeping head → convinced Queen Tanaquil the gods marked him to protect the throne</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Tyranny of Tarquinius Superbus and Evidence for the Etruscan Era, 534–509 BC</td>
+          <td>In <strong>534 BC</strong> Tarquin hurled Servius down the Curia steps → <strong>Tullia</strong> drove her carriage over her father&#39;s body</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
 
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 2.1 &bull; Textbook pp. 10–11</span>
@@ -72,37 +130,102 @@
         <strong>Enquiry Question:</strong> How did Tarquinius Priscus win power and transform Rome into a city?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 616 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tarquinius Priscus gain Rome&#39;s crown as an outsider from Tarquinii?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Barred from office in Etruscan Tarquinii → wealthy Lucumo and his wife <strong>Tanaquil</strong> moved to open-minded Rome</li><li>At the Janiculum Hill an eagle lifted and replaced Lucumo&#39;s cap → <strong>Tanaquil</strong> hailed it as Jupiter&#39;s promise of kingship</li><li>As Lucius Tarquinius Priscus, he funded wars and aided plebeians → sent Ancus&#39; sons hunting and campaigned to win election</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 615 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What political methods did Priscus adopt to secure his royal power?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Old clans resented the outsider king → Priscus added one hundred loyal <strong>patres minores</strong> to double the Senate to 200</li><li>Priscus adopted Etruscan gold crowns, purple robes, and ivory chairs → projected royal majesty with twelve fasces</li><li>Livy attacked Priscus&#39; gifts as bribery → Dionysius praised his generosity for uniting soldiers and plebeians behind the throne</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 610–590 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Priscus physically drain and monumentalise the city of Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Priscus dug the stone-lined <strong>Cloaca Maxima</strong> drain → emptied Tiber floods and turned marshland into a paved Roman Forum</li><li>Around the dry square he built craft shops and wooden porticoes → raised Vestal Virgins from four to six</li><li>Between the Palatine and Aventine hills, he laid out the <strong>Circus Maximus</strong> → hosted chariot races and boxers at Roman Games</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 605–585 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were Priscus&#39; victories politically and economically significant?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Priscus stormed rich Latin Apiolae → used captured plunder to pay for <strong>Circus Maximus</strong> stands and Roman Games</li><li>Floating burning rafts down the Anio smashed the Sabine bridge → forced rich Collatia into total deditio surrender</li><li>Taking Corniculum and nearby towns expanded Roman farmland → war spoils paid for Rome&#39;s stone wall foundations</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 585–579 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Attus Navius check Priscus, and why was Priscus assassinated?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Venerated augur <strong>Attus Navius</strong> blocked Priscus from renaming cavalry tribes → proved religious rules bound even powerful kings</li><li>Navius sliced a stone whetstone with a razor → Priscus kept old tribe names and doubled cavalry to <strong>1,800</strong> equites</li><li>Angry that Priscus favoured Servius Tullius → Ancus&#39; bitter sons hired axe-wielding shepherds to murder the king in <strong>579 BC</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q1(a)–(c) [4 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">(a) From which Etruscan city did Tarquinius Priscus migrate to Rome before gaining power? [1]<br>(b) Name the Roman augur who famously cut a whetstone in half with a razor to oppose Tarquinius Priscus&#39; cavalry plan. [1]<br>(c) State two major building projects begun during the development of the city of Rome under Tarquinius Priscus. [2]</div>
           </div>
-          
-          <div class="stem-line">(a) From which Etruscan city did Tarquinius Priscus migrate to Rome before gaining power? [1]<br>(b) Name the Roman augur who famously cut a whetstone in half with a razor to oppose Tarquinius Priscus' cavalry plan. [1]<br>(c) State two major building projects begun during the development of the city of Rome under Tarquinius Priscus. [2]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Give exact names—Tarquinii (not 'Etruria') for 1(a), Attus Navius for 1(b), and any two from Cloaca Maxima, Circus Maximus, Forum shops/porticoes, stone walls, or Capitoline temple foundations for 1(c).</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Give exact names—Tarquinii (not &#39;Etruria&#39;) for 1(a), Attus Navius for 1(b), and any two from Cloaca Maxima, Circus Maximus, Forum shops/porticoes, stone walls, or Capitoline temple foundations for 1(c).</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (4 / 4 Marks):</div>
-            <p><strong>(a)</strong> Tarquinii. [1]</p><p><strong>(b)</strong> Attus Navius. [1]</p><p><strong>(c)</strong> Draining the Forum marsh via the early Cloaca Maxima sewer [1] and laying out the Circus Maximus for the Roman Games [1].</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (a) — Model Answer</div>
+        <p><strong>(a)</strong> Tarquinii. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (b) — Model Answer</div>
+        <p><strong>(b)</strong> Attus Navius. [1]</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Sub-Question (c) — Model Answer</div>
+        <p><strong>(c)</strong> Draining the Forum marsh via the early Cloaca Maxima sewer [1] and laying out the Circus Maximus for the Roman Games [1].</p>
+      </div>
           </div>
         </div>
 
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 3 &bull; Q2 [6 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 3 &bull; Q2 [6 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            
+            <div class="stem-line">Outline how Tarquinius Priscus gained the Roman throne in 616 BC and secured his political authority afterward. [6 marks]</div>
           </div>
-          
-          <div class="stem-line">Outline how Tarquinius Priscus gained the Roman throne in 616 BC and secured his political authority afterward. [6 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Sequence BOTH his accession (wealth, eagle omen, Ancus' trust, sending sons hunting, ambitus) AND his consolidation (100 patres minores, Etruscan regalia, games/buildings) in continuous prose.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Sequence BOTH his accession (wealth, eagle omen, Ancus&#39; trust, sending sons hunting, ambitus) AND his consolidation (100 patres minores, Etruscan regalia, games/buildings) in continuous prose.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (6 / 6 Marks):</div>
-            <p>Encouraged by his Etruscan wife Tanaquil—who read a Janiculum eagle lifting his cap as Jupiter's omen—wealthy Lucumo moved from Tarquinii to Rome, took the name Lucius Tarquinius Priscus, and won guardianship of King Ancus' sons. In 616 BC, Priscus sent the princes hunting and campaigned openly (<em>ambitus</em>) to win election. Once crowned, he secured power against old patricians by adding 100 loyal <em>patres minores</em> to double the Senate to 200, displaying Etruscan royal insignia behind twelve lictors, and rewarding plebeians with Apiolae plunder, Forum porticoes, and Circus Maximus games.</p>
+            <p class="wagoll-single-p">Encouraged by his Etruscan wife Tanaquil—who read a Janiculum eagle lifting his cap as Jupiter&#39;s omen—wealthy Lucumo moved from Tarquinii to Rome, took the name Lucius Tarquinius Priscus, and won guardianship of King Ancus&#39; sons. In 616 BC, Priscus sent the princes hunting and campaigned openly (<em>ambitus</em>) to win election. Once crowned, he secured power against old patricians by adding 100 loyal <em>patres minores</em> to double the Senate to 200, displaying Etruscan royal insignia behind twelve lictors, and rewarding plebeians with Apiolae plunder, Forum porticoes, and Circus Maximus games.</p>
           </div>
         </div>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 2.2 &bull; Textbook pp. 12–13</span>
@@ -112,23 +235,86 @@
         <strong>Enquiry Question:</strong> How did omens, the Census, and hoplite reform reshape Servius Tullius’ Rome?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 579–578 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did omens and Queen Tanaquil place Servius Tullius on the throne?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harmless flames ringed young Servius&#39; sleeping head → convinced Queen Tanaquil the gods marked him to protect the throne</li><li>Hiding Priscus&#39; murder behind bolted palace doors → Tanaquil told crowds from a window to obey Servius as deputy</li><li>Servius judged cases with royal lictors before death leaked out → became Rome&#39;s first king without a popular vote</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 570–550 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Servius Tullius&#39; Census reorganise the citizen hoplite army?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Servius created the <strong>Census</strong> to measure male citizens&#39; property → tied each man&#39;s armour and army role to wealth</li><li>Replacing loose clan warbands with a <strong>hoplite phalanx</strong> → richer citizens fought shoulder-to-shoulder behind interlocking shields</li><li>Class I bought full bronze armour while Class V carried slings → eighteen equites centuries formed elite cavalry</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. c. 570–550 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 193-century Comitia Centuriata concentrate power in rich hands?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Servius built the 193-century <strong>Comitia Centuriata</strong> → each century cast one block vote regardless of how many men it held</li><li>Eighteen cavalry and eighty Class I centuries held 98 votes → reached a 193-vote majority before poorer men spoke</li><li>Livy praised this wealth order as fair → Dionysius argued Servius cleverly tricked poor citizens out of real voting power</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 560–540 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Servius reform Rome&#39;s tribes, defences, and Latin standing?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Servius replaced old family tribes with four urban tribes by address → weakened clan bosses on tax rolls</li><li>Adding three eastern hills, he built the ditch and <strong>agger</strong> rampart → stone blocks seen later date from 300s BC</li><li>Latin towns co-built Diana&#39;s Aventine temple → Rome&#39;s priest tricked a Sabine owner to sacrifice the giant heifer first</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 550–535 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the significance of Servius&#39; victories—and the Mastarna fresco?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Beating Etruscan Veii after the truce ended → silenced critics of Servius&#39; unvoted accession and won popular ratification</li><li>Servius gave captured Veii land to poor citizens and cut debts → angered rich senators but thrilled plebeians</li><li>Emperor Claudius and Vulci&#39;s François Tomb call Servius <strong>Mastarna</strong> → reveal an Etruscan warlord story very different from Livy</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 5 &bull; Q3 [10 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 5 &bull; Q3 [10 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Dionysius of Halicarnassus, Roman Antiquities 4.20–21 (Hub Classroom Classics™ modern-English translation)</div>
+            <div class="stem-line">Using details from Passage A, evaluate how accurate Passage A’s account of Servius Tullius&#39; reforms is. [10 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Dionysius of Halicarnassus, Roman Antiquities 4.20–21 (Hub Classroom Classics™ modern-English translation)</div>
-          <div class="stem-line">Using details from Passage A, evaluate how convincing Passage A’s interpretation of Servius Tullius' reforms is. [10 marks]</div>
-          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Weigh Dionysius' sharp arithmetic insight (98/193 rich majority) against archaeological anachronisms (coined cash tiers) and Servius' real populist policies (Veientine land grants, debt relief). Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
+          <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Weigh Dionysius&#39; sharp arithmetic insight (98/193 rich majority) against archaeological anachronisms (coined cash tiers) and Servius&#39; real populist policies (Veientine land grants, debt relief). Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (10 / 10 Marks):</div>
-            <p><span class="ocr-ao2-span">From the start of Passage A, we learn that Servius' voting system tied political power directly to military cost.</span> Grouping <mark class="ocr-quote-green">"eighteen centuries of cavalry and eighty centuries of heavily armed First Class infantry"</mark> produced <mark class="ocr-quote-green">"ninety-eight centuries in all out of one hundred and ninety-three"</mark> because rich men faced <mark class="ocr-quote-green">"the most frequent front-rank dangers in war"</mark>. <span class="ocr-ao1-span">This matches sixth-century Mediterranean hoplite armies where wealthy landowners funded bronze helmets, shields, and breastplates.</span></p><p><span class="ocr-ao2-span">In the middle, however, Dionysius' verdict that Servius</span> <mark class="ocr-quote-green">"outwitted the poor without their noticing it"</mark> <span class="ocr-ao2-span">needs historical correction.</span> <span class="ocr-ao1-span">Sixth-century Rome lacked coined bronze <em>asses</em>, meaning the detailed 193-century system matured later, while Livy records Servius winning popular loyalty by relieving debts and granting confiscated Veientine farmland.</span></p><p><span class="ocr-ao2-span">Finally, the ending highlights a practical trade-off:</span> the poor held <mark class="ocr-quote-green">"only one final vote"</mark> yet were <mark class="ocr-quote-green">"relieved of war-taxes and military service"</mark>. <span class="ocr-ao1-span">Four urban tribes also registered migrants fairly, proving Servius was not simply deceiving commoners.</span></p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — First Factor / Point</div>
+        <p>From the start of Passage A, we learn that Servius&#39; voting system tied political power directly to military cost.</span> Grouping <mark class="ocr-quote-green">&quot;eighteen centuries of cavalry and eighty centuries of heavily armed First Class infantry&quot;</mark> produced <mark class="ocr-quote-green">&quot;ninety-eight centuries in all out of one hundred and ninety-three&quot;</mark> because rich men faced <mark class="ocr-quote-green">&quot;the most frequent front-rank dangers in war&quot;</mark>. This matches sixth-century Mediterranean hoplite armies where wealthy landowners funded bronze helmets, shields, and breastplates.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>In the middle, however, Dionysius&#39; verdict that Servius</span> <mark class="ocr-quote-green">&quot;outwitted the poor without their noticing it&quot;</mark> needs historical correction.</span> Sixth-century Rome lacked coined bronze <em>asses</em>, meaning the detailed 193-century system matured later, while Livy records Servius winning popular loyalty by relieving debts and granting confiscated Veientine farmland.</span></p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, the ending highlights a practical trade-off:</span> the poor held <mark class="ocr-quote-green">&quot;only one final vote&quot;</mark> yet were <mark class="ocr-quote-green">&quot;relieved of war-taxes and military service&quot;</mark>. Four urban tribes also registered migrants fairly, proving Servius was not simply deceiving commoners.</span></p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 6–7</span>
         <span class="spec-pill">Key Topic 2 Dual-Pathway Mind-Map Key (Nodes 1–6)</span>
@@ -147,41 +333,41 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 2</td>
         <td style="font-weight: 700;">616–579 BC<br><span style="color:#0369a1;">Cloaca Maxima &amp; Circus Maximus</span> (KT 2.1)</td>
-        <td>Victories over Apiolae, Collatia, Corniculum, Sabines, and Etruscans flooded Rome with plunder and adopted Etruscan royal insignia (12 fasces, curule chair, purple-bordered toga).</td>
-        <td>Sixth-century Forum paving layers confirm Rome’s leap into a monumental Mediterranean polis before Ancus’ sons assassinated Priscus.</td>
+        <td>Victories over Apiolae, Collatia, Corniculum, Sabines, and Etruscans brought plunder and Etruscan royal insignia (12 fasces, curule chair, purple-bordered toga).</td>
+        <td>Sixth-century Forum paving confirms Rome’s leap into a monumental polis before Ancus’ sons murdered Priscus.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 3</td>
         <td style="font-weight: 700;">578 BC<br><span style="color:#0369a1;">Cradle Flames vs Mastarna Fresco</span> (KT 2.2)</td>
-        <td>Born at palace-held Corniculum (or to captive Ocresia), sleeping boy Servius Tullius shone with harmless flames around his head—interpreted by Tanaquil as divine election.</td>
-        <td>Ruling without Senate/Curia election weakened royal legitimacy while proving real sixth-century Etruscan warbands contested Rome.</td>
+        <td>Born at Corniculum (or to captive Ocresia), sleeping boy Servius Tullius shone with flames around his head—read by Tanaquil as divine favour.</td>
+        <td>Ruling without Senate/Curia vote weakened royal legitimacy while proving Etruscan warbands contested Rome.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 4</td>
         <td style="font-weight: 700;">c. 550 BC<br><span style="color:#0369a1;">Census, 193 Centuries &amp; Hoplites</span> (KT 2.2)</td>
-        <td>Defeating Veii and Etruscan rivals enlarged Rome across the Quirinal, Viminal, and Esquiline hills alongside 4 urban and rural geographic tribes.</td>
-        <td>Rich citizens bore the heaviest military cost and controlled elections while the landless capite censi rarely voted—until Tullia and Tarquin struck.</td>
+        <td>Beating Veii enlarged Rome across the Quirinal, Viminal, and Esquiline hills with 4 urban and rural tribes.</td>
+        <td>Wealthy citizens funded armour and ruled elections while capite censi barely voted—until Tullia and Tarquin struck.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 5</td>
         <td style="font-weight: 700;">535–510 BC<br><span style="color:#0369a1;">Superbus, Poppies and Gabii</span> (KT 2.3)</td>
-        <td>Urged on by Tullia (who drove her chariot over her father’s corpse on the Vicus Sceleratus), Tarquinius Superbus seized power without Senate or popular vote.</td>
-        <td>Rome reached peak regional dominance in Latium, yet exhausted plebeians and humiliated senators hated unchecked autocracy.</td>
+        <td>Urged by Tullia (who drove over her father’s corpse on Vicus Sceleratus), Tarquinius Superbus seized rule without Senate or vote.</td>
+        <td>Rome dominated Latium, yet exhausted plebeians and humiliated senators loathed unchecked tyranny.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 800; white-space: nowrap;">Node 6</td>
         <td style="font-weight: 700;">6th C. Evidence<br><span style="color:#0369a1;">Lapis Niger and Pyrgi Tablets</span> (KT 2.3)</td>
-        <td>Written centuries later, Livy and Dionysius modelled Superbus on Greek tyrants (like Periander’s grain-stalks) and compressed gradual Servian reforms.</td>
-        <td>Material culture confirms powerful sixth-century monarchs—setting the stage for sudden aristocratic revolution at Ardea in 509 BC.</td>
+        <td>Writing centuries later, Livy and Dionysius modelled Superbus on Greek tyrants (Periander’s grain-stalks) and compressed Servian reforms.</td>
+        <td>Material culture proves mighty sixth-century monarchs—setting the stage for revolution at Ardea in 509 BC.</td>
       </tr></tbody>
       </table>
     </div>
     
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">KT 2.3 &bull; Textbook pp. 14–15</span>
@@ -191,23 +377,91 @@
         <strong>Enquiry Question:</strong> Was Tarquinius Superbus a bloody tyrant or builder, according to our evidence?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 534 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Tarquinius Superbus seize power and destroy senatorial checks?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>534 BC</strong> Tarquin hurled Servius down the Curia steps → <strong>Tullia</strong> drove her carriage over her father&#39;s body</li><li>Refusing Servius burial earned the name Superbus → he seized power without election, citizen vote, or Senate consent</li><li>Guarded by armed soldiers, Superbus judged death trials alone → executed rich senators for their land and cut Senate numbers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 530–515 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Superbus subjugate Latin allies and Roman plebeians?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Superbus hid swords in Latin critic <strong>Turnus Herdonius</strong>&#39; room → drowned him and merged Latin troops under Roman command</li><li>He brought in flat head-taxes and banned meetings → forced plebeians into dangerous quarry and sewer digging</li><li>After a prophetess burned six of nine scrolls → Superbus bought the last three <strong>Sibylline Books</strong> for Rome&#39;s Capitol</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 525–509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Superbus fund and build late sixth-century monumental Rome?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Forty talents of Volscian plunder paid sculptor Vulca of Veii → built the vast Capitoline Temple of Jupiter</li><li>Boundary-god Terminus stayed put and workers dug up a human head → read as omens of unbeatable Roman power</li><li>Forced plebeian gangs vaulted the underground Cloaca Maxima → Pliny claimed shirkers were crucified to drive workers on</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Trad. 525–509 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the impact of Tarquinius Superbus&#39; military record?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Superbus chopped off his garden&#39;s tallest poppy-heads → signalled son Sextus to kill <strong>Gabii</strong>&#39;s leaders and hand over the town</li><li>He planted frontier colonies at Signia and Circeii → gave landless plebeians garrison farms while making peace with neighbours</li><li>Empty temple treasuries drove Superbus to besiege wealthy Ardea in <strong>509 BC</strong> → sparked the revolt that ended kingship</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c. 570–500 BC</div></td>
+        <td style="width: 32%; font-weight: 700;">How do archaeological and epigraphic finds test literary accounts of KT2?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Livy and Dionysius borrowed Greek tyrant tales like Herodotus&#39; corn-ears → coloured Roman kings with familiar Greek villains</li><li>Dionysius read the <strong>Gabii</strong> treaty on an oxhide shield → Capitoline temple foundations and Sant&#39;Omobono prove sixth-century wealth</li><li>The Forum&#39;s <strong>Lapis Niger</strong> stone names a sacred king → <strong>Pyrgi Gold Tablets</strong> confirm real monarchs traded with Carthage</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       
         <div class="sub-q-block">
-          <div class="sub-q-header">
-            <span>Page 9 &bull; Q4 [15 Marks]</span>
-            <span class="tariff-chip">OCR Level-5 Benchmark</span>
+          <div class="sub-q-head-wrap">
+            <div class="sub-q-header">
+              <span>Page 9 &bull; Q4 [15 Marks]</span>
+              <span class="tariff-chip">OCR Level-5 Benchmark</span>
+            </div>
+            <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.53–55 (Same Passage A as Question 3)</div>
+            <div class="stem-line">Using details from Passage A and your own knowledge, how far was Tarquinius Superbus a successful ruler for Rome despite his tyrannical reputation? [15 marks]</div>
           </div>
-          <div class="passage-ref"><strong>Printed Extract:</strong> Passage A: Livy, The History of Rome 1.53–55 (Same Passage A as Question 3)</div>
-          <div class="stem-line">Using details from Passage A and your own knowledge, how far was Tarquinius Superbus a successful ruler for Rome despite his tyrannical reputation? [15 marks]</div>
           <div class="clue-box"><strong>Examiner Marking Guidance:</strong> Weigh geopolitical/military/architectural successes (Suessa Pometia, Gabii, Ferentina maniples, Signia/Circeii, Capitoline Temple, Cloaca Maxima, Sibylline Books) against fatal domestic alienation of BOTH senators and plebeians! Section A Q4 (15m): Integrate Passage A quotes directly with own knowledge—do NOT waste time evaluating Livy’s or Dionysius’s bias.</div>
           <div class="model-box">
             <div class="wagoll-label">Full-Mark Model Answer &amp; Green-Quoted Evidence (15 / 15 Marks):</div>
-            <p>Measured by territorial dominance and monumental city-building, Tarquinius Superbus was one of early Rome's most capable rulers—yet his ruthless domestic tyranny alienated both senators and plebeians so completely that it destroyed the monarchy itself.</p><p>Militarily and diplomatically, Passage A's opening rightly concedes Superbus was <mark class="ocr-quote-green">"no bad general in war"</mark>. Framing rival Turnus Herdonius at the Grove of Ferentina, he merged Latin troops into mixed Roman-Latin maniples, married his daughter into Tusculum, founded colonies at Signia and Circeii, and—as Passage A's end records—brought fortified Gabii <mark class="ocr-quote-green">"unresisting to Rome"</mark> (confirmed by Dionysius' oxhide shield treaty). Externally, therefore, he made Rome Latium's dominant power.</p><p>Architecturally and religiously, Passage A's middle highlights lasting triumphs: storming <mark class="ocr-quote-green">"Suessa Pometia"</mark> yielded spoils to conceive <mark class="ocr-quote-green">"the greatness of Jupiter's Capitoline temple"</mark>, whose huge 62-by-53-metre tufa podium and terracotta statue by Vulca of Veii—alongside vaulting the Cloaca Maxima, extending Circus Maximus seating, and acquiring three Sibylline Books—transformed Rome into a grand Mediterranean sanctuary.</p><p>Ultimately, however, Passage A warns his <mark class="ocr-quote-green">"degeneracy in other things"</mark> undid every external success. Seizing the crown over Servius' unburied corpse on <em>Vicus Sceleratus</em>, executing senators without <em>provocatio</em> behind armed bodyguards, abolishing Servius' census taxes, and driving free plebeians into deadly sewer ditches united nobles and exhausted soldiers in hatred when Ardea dragged on in 509 BC. Overall, Superbus succeeded brilliantly in power and stone, yet failed fatally at legitimate rule.</p>
+            
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Measured by territorial dominance and monumental city-building, Tarquinius Superbus was one of early Rome&#39;s most capable rulers—yet his ruthless domestic tyranny alienated both senators and plebeians so completely that it destroyed the monarchy itself.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Militarily and diplomatically, Passage A&#39;s opening rightly concedes Superbus was <mark class="ocr-quote-green">&quot;no bad general in war&quot;</mark>. Framing rival Turnus Herdonius at the Grove of Ferentina, he merged Latin troops into mixed Roman-Latin maniples, married his daughter into Tusculum, founded colonies at Signia and Circeii, and—as Passage A&#39;s end records—brought fortified Gabii <mark class="ocr-quote-green">&quot;unresisting to Rome&quot;</mark> (confirmed by Dionysius&#39; oxhide shield treaty). Externally, therefore, he made Rome Latium&#39;s dominant power.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Architecturally and religiously, Passage A&#39;s middle highlights lasting triumphs: storming <mark class="ocr-quote-green">&quot;Suessa Pometia&quot;</mark> yielded spoils to conceive <mark class="ocr-quote-green">&quot;the greatness of Jupiter&#39;s Capitoline temple&quot;</mark>, whose huge 62-by-53-metre tufa podium and terracotta statue by Vulca of Veii—alongside vaulting the Cloaca Maxima, extending Circus Maximus seating, and acquiring three Sibylline Books—transformed Rome into a grand Mediterranean sanctuary.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Ultimately, however, Passage A warns his <mark class="ocr-quote-green">&quot;degeneracy in other things&quot;</mark> undid every external success. Seizing the crown over Servius&#39; unburied corpse on <em>Vicus Sceleratus</em>, executing senators without <em>provocatio</em> behind armed bodyguards, abolishing Servius&#39; census taxes, and driving free plebeians into deadly sewer ditches united nobles and exhausted soldiers in hatred when Ardea dragged on in 509 BC. Overall, Superbus succeeded brilliantly in power and stone, yet failed fatally at legitimate rule.</p>
+      </div>
           </div>
         </div>
     </div>
     
-    <div class="q-card" style="border-color: #334155;">
+    <div class="q-card break-page" style="border-color: #334155;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Page 10 &bull; Consolidation Workout</span>
         <span class="spec-pill">12 Marks Total (Task A: 6m &bull; Task B: 6m)</span>
@@ -270,31 +524,80 @@
 
       <tr>
         <td style="font-weight: 700; width: 36%;">578 BC: Tanaquil’s Palace Coup, Flame Omens &amp; Etruscan Warlord Mastarna</td>
-        <td>Concealing Priscus’ axe-wound death from the window, Tanaquil installed Servius as regent without popular vote; remarkably, Emperor Claudius’ Lyon Tablet and Vulci’s François Tomb fresco identify Servius with Etruscan warlord Mastarna (Macstrna). → Ruling without Senate/Curia election weakened royal legitimacy while proving real sixth-century Etruscan warbands contested Rome.</td>
+        <td>Concealing Priscus’ death, Tanaquil installed Servius without election; Claudius’ Lyon Tablet and Vulci’s François Tomb fresco identify him with Etruscan warlord Mastarna (Macstrna). → Ruling without Senate/Curia vote weakened royal legitimacy while proving Etruscan warbands contested Rome.</td>
       </tr>
 
       <tr>
         <td style="font-weight: 700; width: 36%;">535–510 BC: Murdering Servius, Lopping Tallest Poppies &amp; Conquering Gabii</td>
-        <td>Ruling with armed bodyguards, solo capital trials, and forced plebeian labour on the Capitoline Jupiter Temple and Cloaca Maxima, Superbus dominated the Latin League (killing Turnus Herdonius), took Gabii via Sextus and the tallest poppies, beat the Volsci, and bought three Sibylline Books. → Rome reached peak regional dominance in Latium, yet exhausted plebeians and humiliated senators hated unchecked autocracy.</td>
+        <td>With bodyguards, solo trials, and forced labour on Capitoline Jupiter and Cloaca Maxima, he ruled the Latin League (drowning Turnus Herdonius), took Gabii via Sextus’ tallest poppies, beat Volsci, and bought Sibylline Books. → Rome dominated Latium, yet exhausted plebeians and humiliated senators loathed unchecked tyranny.</td>
       </tr></tbody>
       </table>
     </div>
 
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Page 11 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">20 Marks + 5 SPaG = 25 Marks</span>
       </div>
       <div class="q-title">End-of-Topic Evaluative Essay Mark Scheme &amp; Level-5 WAGOLL</div>
-      <div class="stem-line">Q5* &nbsp;'Archaeological evidence makes our knowledge of the Etruscan kings (616–509 BC) far more reliable than our knowledge of the legendary kings (753–616 BC).' How far do you agree with this view? [20 marks + 5 SPaG]</div>
+      <div class="stem-line">Q5* &nbsp;&#39;Archaeological evidence makes our knowledge of the Etruscan kings (616–509 BC) far more reliable than our knowledge of the legendary kings (753–616 BC).&#39; How far do you agree with this view? [20 marks + 5 SPaG]</div>
       <div class="clue-box"><strong>OCR Examiner Guidance:</strong> SIGNATURE TWO-ERA THEME 4 ESSAY (KT1 + KT2)! Contrast eighth/seventh-century huts &amp; oral myths in KT1 against sixth-century stone temples, drains, Lapis Niger, Vulci fresco, Gabii shield &amp; Pyrgi Gold Tablets in KT2—while showing literary tropes still distort BOTH eras! Q5* (20m + 5 SPaG): Avoid narrative storytelling—argue analytically across AT LEAST TWO ERAS between 753 and 440 BC.</div>
       <div class="model-box">
         <div class="wagoll-label">Level 5 Model Essay (20 Marks + 5 SPaG = 25 Marks):</div>
-        <p>Comparing archaeological and written evidence across 753–509 BC strongly supports the view that sixth-century excavations and inscriptions make our structural knowledge of the Etruscan era (616–509 BC) far more reliable than the legendary era (753–616 BC)—yet archaeology still cannot confirm individual court plots in either period.</p><p>For the legendary kings (753–616 BC), historians confront a seven-century gap before Livy and Dionysius wrote, with Livy's Preface warning that Mars, the she-wolf, and Romulus are 'poetic tales'. While archaeology provides crucial reality checks—Forum pottery (1200–1000 BC), Villanovan hut urns, and eighth-century Palatine post-holes proving gradual village synoecism beside the Tiber Island ford—it leaves zero written names. Worse, excavations disproved literary claims of a grand Bronze Age Alba Longa or seventh-century port buildings at Ostia.</p><p>By contrast, sixth-century material and written evidence directly corroborates the urban and political reality of Etruscan Rome (616–509 BC). Late seventh-century Forum pebble paving and early Cloaca Maxima drainage match Tarquinius Priscus' urban reforms, while twin archaic sanctuaries at Sant'Omobono and the immense 62-by-53-metre cappellaccio tufa podium on the Capitoline confirm monumental temple construction under the Tarquins. Crucially, contemporary sixth-century epigraphy survives: the Forum's <em>Lapis Niger</em> stele names a sacred king (<em>RECEI</em>), Caere's bilingual Pyrgi Gold Tablets (c. 500 BC) show Etruscan single rulers and Carthaginian links, Dionysius inspected Superbus' Gabii treaty on an oxhide-covered wooden shield, and Vulci's fourth-century François Tomb independently names <em>Macstrna</em> (Servius Tullius) and 'Gnaeus Tarquinius of Rome'.</p><p>Even so, archaeology has clear limits inside 616–509 BC. Stones cannot confirm Attus Navius slicing a whetstone, Servius' sleeping flames, or Superbus knocking off Gabii's tallest poppies—copied straight from Herodotus (5.92)—while sixth-century Rome lacked coined bronze <em>asses</em> for Servius' Census and surviving stone 'Servian Wall' blocks date to the fourth century BC.</p><p>Overall, therefore, literary folklore clouds personal details across both eras, yet abundant sixth-century monuments and contemporary inscriptions make our historical picture of the Etruscan monarchy vastly more secure than the hazy legendary origins of 753–616 BC.</p>
+        
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Introduction — Line of Argument</div>
+        <p>Comparing archaeological and written evidence across 753–509 BC strongly supports the view that sixth-century excavations and inscriptions make our structural knowledge of the Etruscan era (616–509 BC) far more reliable than the legendary era (753–616 BC)—yet archaeology still cannot confirm individual court plots in either period.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Stated Factor</div>
+        <p>For the legendary kings (753–616 BC), historians confront a seven-century gap before Livy and Dionysius wrote, with Livy&#39;s Preface warning that Mars, the she-wolf, and Romulus are &#39;poetic tales&#39;. While archaeology provides crucial reality checks—Forum pottery (1200–1000 BC), Villanovan hut urns, and eighth-century Palatine post-holes proving gradual village synoecism beside the Tiber Island ford—it leaves zero written names. Worse, excavations disproved literary claims of a grand Bronze Age Alba Longa or seventh-century port buildings at Ostia.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Competing Factor</div>
+        <p>By contrast, sixth-century material and written evidence directly corroborates the urban and political reality of Etruscan Rome (616–509 BC). Late seventh-century Forum pebble paving and early Cloaca Maxima drainage match Tarquinius Priscus&#39; urban reforms, while twin archaic sanctuaries at Sant&#39;Omobono and the immense 62-by-53-metre cappellaccio tufa podium on the Capitoline confirm monumental temple construction under the Tarquins. Crucially, contemporary sixth-century epigraphy survives: the Forum&#39;s <em>Lapis Niger</em> stele names a sacred king (<em>RECEI</em>), Caere&#39;s bilingual Pyrgi Gold Tablets (c. 500 BC) show Etruscan single rulers and Carthaginian links, Dionysius inspected Superbus&#39; Gabii treaty on an oxhide-covered wooden shield, and Vulci&#39;s fourth-century François Tomb independently names <em>Macstrna</em> (Servius Tullius) and &#39;Gnaeus Tarquinius of Rome&#39;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Further Criteria</div>
+        <p>Even so, archaeology has clear limits inside 616–509 BC. Stones cannot confirm Attus Navius slicing a whetstone, Servius&#39; sleeping flames, or Superbus knocking off Gabii&#39;s tallest poppies—copied straight from Herodotus (5.92)—while sixth-century Rome lacked coined bronze <em>asses</em> for Servius&#39; Census and surviving stone &#39;Servian Wall&#39; blocks date to the fourth century BC.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Conclusion — Sustained Verdict</div>
+        <p>Overall, therefore, literary folklore clouds personal details across both eras, yet abundant sixth-century monuments and contemporary inscriptions make our historical picture of the Etruscan monarchy vastly more secure than the hazy legendary origins of 753–616 BC.</p>
+      </div>
       </div>
     </div>
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

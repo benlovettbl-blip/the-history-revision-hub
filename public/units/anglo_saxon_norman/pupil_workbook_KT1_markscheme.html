@@ -31,6 +31,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { box-shadow: none; break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -39,148 +70,406 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
+          Key Topic 1: Anglo-Saxon England &amp; the Norman Conquest, 1060–66
+        </h1>
+        <div style="font-size: 0.9rem; color: #ecfdf5;">
+          Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B1 / 1HI0/B1)
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
-        Key Topic 1: Anglo-Saxon England & the Norman Conquest, 1060–66
-      </h1>
-      <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 2 (Option B1 / 1HI0/B1)
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #047857;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Cover Page 1</span>
-        <span class="spec-pill">English Shield Wall vs Norman Heavy Cavalry at Hastings (c. 1070s)</span>
+        <span class="page-pill" style="background: #047857;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">KT1 • Edexcel 1HI0/B1 &bull; 4 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why was Harold’s uphill shield wall able to repel frontal cavalry charges all morning yet collapse in the afternoon?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Cover Page 1 (English Shield Wall vs Norman Heavy Cavalry at Hastings (c. 1070s)) — Class Discussion:</strong> <em>Why was Harold’s uphill shield wall able to repel frontal cavalry charges all morning yet collapse in the afternoon?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each lesson starts cleanly on a new printable page matching its pupil workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Grade 9 WAGOLLs, plus the <strong>Centrefold Mind-Map Key (pp. 8–9)</strong>, <strong>Consolidation Workout Key (pp. 12–13)</strong>, and <strong>Closed-Book Mini-Mock (pp. 14–15)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Anglo-Saxon Society, Economy &amp; the Earldoms, c1060</td>
+          <td>A few mighty earls governed vast regions → four to five thousand local <strong>thegns</strong> held manors and fought</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The House of Godwin, Tostig’s Exile &amp; the 1066 Succession Crisis</td>
+          <td>Harold became Earl of Wessex in <strong>1053</strong> → brothers Tostig, Gyrth, and Leofwine ruled most of England by <strong>1060</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Rival Claimants, Gate Fulford &amp; Stamford Bridge, 1066</td>
+          <td>Harold held Edward’s deathbed gift and Wessex wealth → young Edgar Aethling had royal bloodline yet zero warriors</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Battle of Hastings — Troops, Tactics &amp; the March on London, 1066</td>
+          <td>William fortified Pevensey and burned Sussex villages inside Harold’s Wessex earldom → challenged Harold’s honour as lord</td>
+        </tr></tbody>
+      </table>
+    </div>
     </div>
   
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">KT 1.1 &bull; Textbook pp. 4–5</span>
       </div>
-      <div class="q-title">Anglo-Saxon Society, Economy & the Earldoms, c1060</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Anglo-Saxon Society, Economy &amp; the Earldoms, c1060</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How was Anglo-Saxon England governed, structured, and enriched around c1060?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Describe one feature of Anglo-Saxon burhs around c1060. [2 marks] 1(b) Describe one feature of Anglo-Saxon burhs around c1060. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1060</div></td>
+        <td style="width: 32%; font-weight: 700;">How was Anglo-Saxon society organised from earls down to enslaved people?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>A few mighty earls governed vast regions → four to five thousand local <strong>thegns</strong> held manors and fought</li><li>Free <strong>ceorls</strong> chose their own lord → tied peasants worked three days each week on their lord’s estate</li><li>About one person in ten lived as enslaved workers → rich <strong>ceorls</strong> with five hides could rise to thegn</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1042–1060</div></td>
+        <td style="width: 32%; font-weight: 700;">What gave the English monarchy such strong central power in 1060?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Only Edward issued national laws and sixty mints’ silver pennies → he alone raised geld taxes and the fyrd</li><li>Royal clerks sent wax-sealed parchment writs into shires within days → carried the king’s direct orders across England</li><li>King Edward consulted leading earls and bishops in the <strong>Witan</strong> → won noble consent for war and succession</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1060</div></td>
+        <td style="width: 32%; font-weight: 700;">How did earldoms and shire reeves run local government across England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Great earldoms like Wessex and Mercia kept order → earls led elite housecarls and kept the third penny</li><li>Forty shires answered to the king’s <strong>shire reeve</strong> or sheriff → collected geld taxes and mustered select fyrd fighters</li><li>Each shire split into hundreds or northern wapentakes → local courts met every month to settle disputes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1060</div></td>
+        <td style="width: 32%; font-weight: 700;">How did tithings, wergild, and ordeals enforce the legal system?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Every free male aged twelve joined a ten-man tithing → villages chased suspects at the shouted <strong>hue and cry</strong></li><li>Fixed <strong>wergild</strong> fines paid to victims’ kin → replaced endless family blood feuds with cash compensation</li><li>When oath-helpers could not settle guilt → priests oversaw trial by ordeal to ask God for judgement</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">c1060</div></td>
+        <td style="width: 32%; font-weight: 700;">How did trade in towns and villages and the Church shape England?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Six thousand villages grew wheat, barley, and rye → sheep pastures supplied prized English wool for export</li><li>One in ten people lived in fortified <strong>burhs</strong> like London and York → traded cloth, wine, salt, and iron</li><li>Bishops sat on the <strong>Witan</strong> with vast estates → married local priests and relic worship drew papal criticism</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Anglo-Saxon burhs around c1060. [2 marks] 1(b) Describe one feature of Anglo-Saxon burhs around c1060. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Anglo-Saxon burhs was their strong defensive fortification. Fortified towns such as London, York, and Winchester housed roughly ten per cent of England’s population so local people could shelter safely behind defensive walls during raids.</p>
-<p style="margin: 0 0 8px 0;">A second feature was their role as centres of trade and royal minting. Goods like cloth, wine, salt, and iron were traded in burh markets, while sixty royal mints struck silver pennies.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of Anglo-Saxon burhs was their strong defensive fortification. Fortified towns such as London, York, and Winchester housed roughly ten per cent of England’s population so local people could shelter safely behind defensive walls during raids.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was their role as centres of trade and royal minting. Goods like cloth, wine, salt, and iron were traded in burh markets, while sixty royal mints struck silver pennies.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why Anglo-Saxon communities were largely able to maintain law and order around c1060. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why Anglo-Saxon communities were largely able to maintain law and order around c1060. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Tithings and the hue and cry &bull; Wergild</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B1 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, collective neighbourhood duty enabled Anglo-Saxon communities to maintain law and order around c1060 without needing a paid police force. Every free male aged twelve or older joined a ten-man tithing who promised to bring any lawbreaker among them before the monthly hundred court, or wapentake in the former Danelaw. Whenever a crime occurred, witnesses shouted the hue and cry, legally requiring the whole village to drop their tools and chase the suspect immediately. Consequently, criminals could rarely hide among neighbours who shared direct communal responsibility, allowing communities to maintain law and order around c1060.</p>
-<p style="margin: 0 0 8px 0;">Second, royal wergild laws helped Anglo-Saxon communities maintain law and order around c1060 by ending destructive blood feuds. Under older kin custom, one murder triggered endless cycles of private family vengeance across generations. By requiring killers to pay fixed wergild compensation directly to the victim’s relatives—1,200 shillings for a thegn and 200 shillings for a free ceorl, though nothing for an enslaved person—royal law satisfied family honour peacefully and upheld the king’s peace. Therefore, wergild stopped violent revenge killings and helped maintain law and order around c1060.</p>
-<p style="margin: 0 0 8px 0;">Finally, religious belief and Church authority strengthened local justice and helped Anglo-Saxon communities maintain law and order around c1060. Defendants relied on local oath-helpers swearing solemnly on saintly relics who feared eternal damnation if they lied, and when oaths remained deadlocked, parish priests supervised trial by ordeal such as hot iron or boiling water. As a result, sincere faith that God exposed guilt deterred crime and perjury, helping communities maintain law and order around c1060.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, collective neighbourhood duty enabled Anglo-Saxon communities to maintain law and order around c1060 without needing a paid police force. Every free male aged twelve or older joined a ten-man tithing who promised to bring any lawbreaker among them before the monthly hundred court, or wapentake in the former Danelaw. Whenever a crime occurred, witnesses shouted the hue and cry, legally requiring the whole village to drop their tools and chase the suspect immediately. Consequently, criminals could rarely hide among neighbours who shared direct communal responsibility, allowing communities to maintain law and order around c1060.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, royal wergild laws helped Anglo-Saxon communities maintain law and order around c1060 by ending destructive blood feuds. Under older kin custom, one murder triggered endless cycles of private family vengeance across generations. By requiring killers to pay fixed wergild compensation directly to the victim’s relatives—1,200 shillings for a thegn and 200 shillings for a free ceorl, though nothing for an enslaved person—royal law satisfied family honour peacefully and upheld the king’s peace. Therefore, wergild stopped violent revenge killings and helped maintain law and order around c1060.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, religious belief and Church authority strengthened local justice and helped Anglo-Saxon communities maintain law and order around c1060. Defendants relied on local oath-helpers swearing solemnly on saintly relics who feared eternal damnation if they lied, and when oaths remained deadlocked, parish priests supervised trial by ordeal such as hot iron or boiling water. As a result, sincere faith that God exposed guilt deterred crime and perjury, helping communities maintain law and order around c1060.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">KT 1.2 &bull; Textbook pp. 6–7</span>
       </div>
-      <div class="q-title">The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The House of Godwin, Tostig’s Exile &amp; the 1066 Succession Crisis</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Describe one feature of the power of the House of Godwin by 1065. [2 marks] 1(b) Describe one feature of the power of the House of Godwin by 1065. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1053–1063</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the House of Godwin grow stronger than King Edward by 1063?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold became Earl of Wessex in <strong>1053</strong> → brothers Tostig, Gyrth, and Leofwine ruled most of England by <strong>1060</strong></li><li>Godwin estates yielded <strong>£7,500</strong> a year against <strong>£6,000</strong> for the Crown → gave Harold huge wealth and followers</li><li>Harold crushed Welsh prince Gruffudd ap Llywelyn in <strong>1063</strong> → chroniclers called him Edward’s deputy king, or <strong>sub-regulus</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1064</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Harold Godwinson fall into William of Normandy’s hands in 1064?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold sailed from Bosham in <strong>1064</strong> → English writers said to free hostages, Normans said to confirm William as heir</li><li>Fierce Channel winds blew Harold’s ship onto Ponthieu → local Count Guy seized England’s top earl for ransom</li><li>Duke William threatened Count Guy with force → welcomed Harold with lavish gifts inside his court at Rouen</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1064</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Harold’s 1064 oath in Normandy strengthen William’s claim?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold fought beside William against Conan II of Brittany → saved Normans from quicksand near Mont-Saint-Michel</li><li>William gave Harold weapons and armour after Dinan → Normans saw this as a vassal knight accepting his lord</li><li>Harold touched holy <strong>relics</strong> at Bayeux swearing to back William → breaking a relic oath meant damning <strong>perjury</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">OCT–NOV 1065</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1065 rising against Tostig end in his exile?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Tostig ruled harshly, raised heavy geld taxes, and murdered nobles → 200 armed rebels seized York and chose Morcar</li><li>Harold saw civil war against Northumbria and Mercia would wreck England → backed Morcar at Oxford over his brother</li><li>Edward exiled Tostig by <strong>1 November 1065</strong> → bitter Tostig sailed to Flanders blaming Harold and plotting revenge</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5 JAN 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the death of Edward on 5 January 1066 cause a crisis?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Edward the Confessor died on <strong>5 January 1066</strong> leaving no children → sparked an immediate succession crisis</li><li>Closest blood heir Edgar <strong>Aethling</strong> was fourteen without land or housecarls → Anglo-Saxon custom did not force child rule</li><li>Witnessed by Edith and Stigand, dying Edward stretched his hand to Harold → commended Queen and kingdom to him</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of the power of the House of Godwin by 1065. [2 marks] 1(b) Describe one feature of the power of the House of Godwin by 1065. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Godwin power was immense landed wealth across England’s earldoms. By 1060, Harold held Wessex while Tostig, Gyrth, and Leofwine governed Northumbria, East Anglia, and the south-east Midlands, yielding £7,500 yearly compared with King Edward’s £6,000.</p>
-<p style="margin: 0 0 8px 0;">A second feature was military prestige and royal marriage ties. Queen Edith married Edward the Confessor, and Harold’s 1063 victory over Welsh prince Gruffudd ap Llywelyn earned him the title sub-regulus.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of Godwin power was immense landed wealth across England’s earldoms. By 1060, Harold held Wessex while Tostig, Gyrth, and Leofwine governed Northumbria, East Anglia, and the south-east Midlands, yielding £7,500 yearly compared with King Edward’s £6,000.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was military prestige and royal marriage ties. Queen Edith married Edward the Confessor, and Harold’s 1063 victory over Welsh prince Gruffudd ap Llywelyn earned him the title sub-regulus.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 3 • How Far Do You Agree? (24 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘Tostig’s harsh rule was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]</div>
         </div>
-        <div class="stem-line">‘Tostig’s harsh rule was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Taxation in Northumbria &bull; Harold Godwinson’s ambitions</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B1 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (old stimulus cap abolished June 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects of content</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Tostig’s harsh rule as Earl of Northumbria was unmistakably the main trigger for the rising against him in October 1065, because his personal tyranny turned underlying regional resentment into armed revolt, whereas Harold Godwinson’s political calculation merely determined that the rising succeeded.</p>
-<p style="margin: 0 0 8px 0;">First, Tostig’s aggressive taxation and political murders directly united northern nobles against him. Unlike previous earls who respected northern autonomy, Tostig imposed steep geld taxes and ordered the treacherous killing of respected northern nobles Gospatric and Gamal. Breaking the sacred bond of trust between a lord and his leading men pushed two hundred armed rebels to seize York, slaughter Tostig’s guards, and invite Mercian noble Morcar to take his place. Therefore, Tostig’s harsh rule was the direct spark that caused the rising against him in 1065.</p>
-<p style="margin: 0 0 8px 0;">Second, however, Tostig’s harshness ignited such rapid fury because he governed Northumbria as an absentee southern outsider. As a Wessex Saxon ruling proud Anglo-Danish lords, Tostig spent months away at King Edward’s southern court and ignored Scottish raids across the border. Northern nobles already doubted his loyalty to Danelaw customs and saw him failing in his basic duty to defend their shires. Consequently, cultural alienation and neglect created the deep mistrust that made Tostig’s harsh rule intolerable by 1065.</p>
-<p style="margin: 0 0 8px 0;">Finally, Harold Godwinson’s refusal to crush the rebellion did not start the rising—despite Tostig’s bitter claim of betrayal—but decided its triumph. Meeting rebel leaders at Northampton, Harold recognised that waging civil war against united Northumbria and Mercia while Edward lay dying would shatter England’s defences. Persuading Edward to confirm Morcar at Oxford and exile Tostig to Flanders by 1 November 1065 ensured the rebels achieved their aims without a battle. As a result, Harold’s pragmatism sealed Tostig’s downfall rather than causing the initial revolt.</p>
-<p style="margin: 0 0 8px 0;">Overall, judging by what actually provoked armed rebellion rather than what settled its terms, Tostig’s harsh rule—especially heavy geld taxes and the murders of Gospatric and Gamal—was clearly the main reason for the 1065 rising, even though regional differences sharpened northern hatred and Harold’s caution prevented its suppression.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Tostig’s harsh rule as Earl of Northumbria was unmistakably the main trigger for the rising against him in October 1065, because his personal tyranny turned underlying regional resentment into armed revolt, whereas Harold Godwinson’s political calculation merely determined that the rising succeeded.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, Tostig’s aggressive taxation and political murders directly united northern nobles against him. Unlike previous earls who respected northern autonomy, Tostig imposed steep geld taxes and ordered the treacherous killing of respected northern nobles Gospatric and Gamal. Breaking the sacred bond of trust between a lord and his leading men pushed two hundred armed rebels to seize York, slaughter Tostig’s guards, and invite Mercian noble Morcar to take his place. Therefore, Tostig’s harsh rule was the direct spark that caused the rising against him in 1065.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, Tostig’s harshness ignited such rapid fury because he governed Northumbria as an absentee southern outsider. As a Wessex Saxon ruling proud Anglo-Danish lords, Tostig spent months away at King Edward’s southern court and ignored Scottish raids across the border. Northern nobles already doubted his loyalty to Danelaw customs and saw him failing in his basic duty to defend their shires. Consequently, cultural alienation and neglect created the deep mistrust that made Tostig’s harsh rule intolerable by 1065.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, Harold Godwinson’s refusal to crush the rebellion did not start the rising—despite Tostig’s bitter claim of betrayal—but decided its triumph. Meeting rebel leaders at Northampton, Harold recognised that waging civil war against united Northumbria and Mercia while Edward lay dying would shatter England’s defences. Persuading Edward to confirm Morcar at Oxford and exile Tostig to Flanders by 1 November 1065 ensured the rebels achieved their aims without a battle. As a result, Harold’s pragmatism sealed Tostig’s downfall rather than causing the initial revolt.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, judging by what actually provoked armed rebellion rather than what settled its terms, Tostig’s harsh rule—especially heavy geld taxes and the murders of Gospatric and Gamal—was clearly the main reason for the 1065 rising, even though regional differences sharpened northern hatred and Harold’s caution prevented its suppression.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">KT 1.3 &bull; Textbook pp. 8–9</span>
       </div>
-      <div class="q-title">Rival Claimants, Gate Fulford & Stamford Bridge, 1066</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">Rival Claimants, Gate Fulford &amp; Stamford Bridge, 1066</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [2 marks] 1(b) Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">JAN 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How strong were the four rival claimants for the throne in 1066?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold held Edward’s deathbed gift and Wessex wealth → young Edgar Aethling had royal bloodline yet zero warriors</li><li>William cited Edward’s <strong>1051</strong> promise and Harold’s <strong>1064</strong> oath → won Pope Alexander II’s consecrated banner</li><li>Norwegian King Harald Hardrada cited a <strong>1038</strong> succession treaty → exiled Tostig urged him to invade England</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">6 JAN–8 SEPT 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Harold secure his reign as king before September 1066?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold was crowned on <strong>6 January 1066</strong> right after Edward’s burial → moved fast before rivals could react</li><li>Harold rode to York with Bishop Wulfstan and married Ealdgyth → sealed alliance with Earls Edwin and Morcar</li><li>Harold guarded the south coast all summer → disbanded his fyrd and fleet on 8 September as food ran out</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">20 SEPT 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Edwin and Morcar lose the Battle of Gate Fulford?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harald Hardrada sailed <strong>300 warships</strong> and <strong>9,000</strong> warriors up the Humber → joined Tostig and marched toward York</li><li>Instead of waiting behind York’s Roman walls for Harold → Edwin and Morcar marched <strong>5,000</strong> men out to block the road</li><li>At <strong>Gate Fulford</strong> on <strong>20 September 1066</strong>, Hardrada wheeled his elite guard → hundreds drowned and York surrendered hostages</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">25 SEPT 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Harold crush Hardrada and Tostig at Stamford Bridge?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Harold marched 185 miles north from London in five days → caught Hardrada and Tostig unready by the Derwent</li><li>Expecting peaceful hostages on a warm morning → Vikings left chainmail shirts and a third of men back at Riccall</li><li>On <strong>25 September 1066</strong> English troops crossed the bridge and broke the <strong>shield wall</strong> → Hardrada and Tostig fell dead</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">27–28 SEPT 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were Gate Fulford and Stamford Bridge fatal for Harold later?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Shattered northern levies under Edwin and Morcar stayed behind → never marched south in time to help Harold in Sussex</li><li>Fierce fighting at <strong>Stamford Bridge</strong> killed or wounded key <strong>housecarls</strong> → left Harold’s surviving veterans physically drained</li><li>Channel winds turned south on 27 September → William’s <strong>700 ships</strong> landed unopposed at Pevensey Bay next morning</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [2 marks] 1(b) Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature was Hardrada’s claim rooted in a Scandinavian treaty. As King of Norway, he claimed England through a 1038 agreement between Magnus and Harthacnut that if either died childless, the other would inherit.</p>
-<p style="margin: 0 0 8px 0;">A second feature was his northern amphibious invasion alongside exiled Tostig. Sailing 300 warships with 9,000 warriors up the Humber and Ouse, Hardrada won Gate Fulford before dying at Stamford Bridge.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature was Hardrada’s claim rooted in a Scandinavian treaty. As King of Norway, he claimed England through a 1038 agreement between Magnus and Harthacnut that if either died childless, the other would inherit.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was his northern amphibious invasion alongside exiled Tostig. Sailing 300 warships with 9,000 warriors up the Humber and Ouse, Hardrada won Gate Fulford before dying at Stamford Bridge.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 2 • Explain Why (18 mins • 0 SPaG)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Explain why the Battles of Gate Fulford and Stamford Bridge were significant for the Norman Conquest in 1066. [12 marks]</div>
         </div>
-        <div class="stem-line">Explain why the Battles of Gate Fulford and Stamford Bridge were significant for the Norman Conquest in 1066. [12 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; Harold’s housecarls &bull; The south coast</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B1 Q2 Explain Why Tariff (12 Marks — AO1: 6, AO2: 6; 0 SPaG):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m; <strong>max 8/12 without 3+ aspects of content</strong>): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Gate Fulford and Stamford Bridge were significant for the Norman Conquest in 1066 because they inflicted heavy losses and exhaustion on England’s best troops weeks before Hastings. At Gate Fulford on 20 September, Hardrada’s 9,000 warriors shattered Earls Edwin and Morcar’s 5,000 northern troops in the Ouse marshes, leaving northern levies unable to march south in time. Five days later at Stamford Bridge, fierce fighting killed or wounded scores of Harold’s irreplaceable professional housecarls. Consequently, England’s armies were depleted and drained, making these battles significant for the Norman Conquest in 1066.</p>
-<p style="margin: 0 0 8px 0;">Second, the northern campaign was significant for the Norman Conquest in 1066 because it pulled King Harold 250 miles away from the vulnerable south coast. Having already disbanded his southern fyrd and fleet on 8 September after provisions ran out, Harold was still in Yorkshire when Channel winds shifted south on 27 September. Next morning, Duke William’s 700-ship fleet landed completely unopposed at Pevensey Bay without facing a single English warship. Therefore, Hardrada’s invasion handed William an uncontested landing site, proving decisive for the Norman Conquest in 1066.</p>
-<p style="margin: 0 0 8px 0;">Finally, the dramatic triumph at Stamford Bridge encouraged strategic overconfidence that harmed Harold’s decisions before the Norman Conquest in 1066. Having broken Hardrada after marching 185 miles from London in five days to catch the Vikings lightly armed without chainmail, Harold raced south again immediately instead of resting or gathering full reinforcements. As a result, Stamford Bridge tempted Harold into an over-hasty advance toward Sussex, making both northern battles deeply significant for the Norman Conquest in 1066.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Reason 1</div>
+        <p>First, Gate Fulford and Stamford Bridge were significant for the Norman Conquest in 1066 because they inflicted heavy losses and exhaustion on England’s best troops weeks before Hastings. At Gate Fulford on 20 September, Hardrada’s 9,000 warriors shattered Earls Edwin and Morcar’s 5,000 northern troops in the Ouse marshes, leaving northern levies unable to march south in time. Five days later at Stamford Bridge, fierce fighting killed or wounded scores of Harold’s irreplaceable professional housecarls. Consequently, England’s armies were depleted and drained, making these battles significant for the Norman Conquest in 1066.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Reason 2</div>
+        <p>Second, the northern campaign was significant for the Norman Conquest in 1066 because it pulled King Harold 250 miles away from the vulnerable south coast. Having already disbanded his southern fyrd and fleet on 8 September after provisions ran out, Harold was still in Yorkshire when Channel winds shifted south on 27 September. Next morning, Duke William’s 700-ship fleet landed completely unopposed at Pevensey Bay without facing a single English warship. Therefore, Hardrada’s invasion handed William an uncontested landing site, proving decisive for the Norman Conquest in 1066.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, the dramatic triumph at Stamford Bridge encouraged strategic overconfidence that harmed Harold’s decisions before the Norman Conquest in 1066. Having broken Hardrada after marching 185 miles from London in five days to catch the Vikings lightly armed without chainmail, Harold raced south again immediately instead of resting or gathering full reinforcements. As a result, Stamford Bridge tempted Harold into an over-hasty advance toward Sussex, making both northern battles deeply significant for the Norman Conquest in 1066.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
+    <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0284c7;">Printed Centrefold Pages 8–9</span>
         <span class="spec-pill">Key Topic 1 Open Center-Spine Mind-Map Canvas (Nodes 1–8)</span>
@@ -253,48 +542,129 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">KT 1.4 &bull; Textbook pp. 10–11</span>
       </div>
-      <div class="q-title">The Battle of Hastings — Troops, Tactics & the March on London, 1066</div>
-      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
+      <div class="q-title">The Battle of Hastings — Troops, Tactics &amp; the March on London, 1066</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?
       </div>
 
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
-          <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #047857;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
         </div>
-        <div class="stem-line">Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [2 marks] 1(b) Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [4 marks]</div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">28 SEPT–13 OCT 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did William burn Sussex and why did Harold rush from London?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William fortified Pevensey and burned Sussex villages inside Harold’s Wessex earldom → challenged Harold’s honour as lord</li><li>After marching 190 miles south, Harold paused barely five days in London → marched before all levies arrived</li><li>Brother Gyrth urged waiting in London to starve William → Harold marched on 12 October hoping for surprise</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 OCT 1066 • 9 AM</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Norman and English troops compare at the Battle of Hastings?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roughly <strong>7,000</strong> English formed a tight shield wall atop <strong>Senlac Hill</strong> → housecarls swung two-handed Danish axes</li><li>William grouped <strong>7,000</strong> troops in Breton, Norman, and Franco-Flemish divisions → archers front, infantry middle, knights behind</li><li>Norman knights used stirrups and couched lances on trained stallions → steep uphill slope blunted opening charges</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 OCT 1066 • NOON</div></td>
+        <td style="width: 32%; font-weight: 700;">How did William rescue his army when panic hit Senlac Hill?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>For hours Norman arrows flew high and axes cut horses down → Harold’s uphill shield wall held unbroken</li><li>Breton left wing retreated into marshy ground around midday → cries spread that Duke William had been slain</li><li>William pushed back his helmet shouting he lived → knights wheeled round and slaughtered chasing English fyrd men</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 OCT 1066 • DUSK</div></td>
+        <td style="width: 32%; font-weight: 700;">How did tactics and leadership skills give William victory by dusk?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>William ordered two deliberate feigned retreats → Normans pretended to flee and cut down English pursuers on flat ground</li><li>As Gyrth and Leofwine fell, archers fired high overhead → lifting shields exposed English flanks to knights’ lances</li><li>After eight hours of battle at twilight → King Harold died beneath his banner and fyrd survivors fled</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">OCT–DEC 1066</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the March on London force the Witan to submit?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Inside London the Witan proclaimed teenage Edgar Aethling king → Hastings victory alone did not give William the crown</li><li>William avoided storming London Bridge → took Winchester’s treasury, burned Southwark, and cut supplies via Wallingford and Berkhamsted</li><li>Doubting a boy king could save their lands → Edgar, Edwin, Morcar, and Ealdred submitted at Berkhamsted in December</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1(a) &amp; 1(b): Describe One Feature [4 Marks]</span>
+            <span class="tariff-chip">2 &times; 2m (1m feature + 1m supporting detail)</span>
+          </div>
+          <div class="stem-line">Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [2 marks] 1(b) Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [4 marks]</div>
+        </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks — 2 &times; 2m Supported Features):</div>
-          <p style="margin: 0 0 8px 0;">One feature of William’s campaign to force submission was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p>
-<p style="margin: 0 0 8px 0;">A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of William’s campaign to force submission was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>
+      </div>
         </div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)</span>
-          <span class="tariff-chip">16 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • How Far Do You Agree? (24 mins • 0 SPaG)</span>
+            <span class="tariff-chip">16 Marks</span>
+          </div>
+          <div class="stem-line">‘William’s superior leadership skills were the main reason for the Norman victory at the Battle of Hastings.’ How far do you agree? Explain your answer. [16 marks]</div>
         </div>
-        <div class="stem-line">‘William’s superior leadership skills were the main reason for the Norman victory at the Battle of Hastings.’ How far do you agree? Explain your answer. [16 marks]</div>
         <div style="font-size: 0.82rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets printed:</strong> &bull; The feigned retreat &bull; Harold’s march north to Stamford Bridge</div>
         <div class="clue-box"><strong>Edexcel Paper 2 Option B1 Q3/Q4 Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit evaluation (old stimulus cap abolished June 2024) &bull; Level 3 (9–12m; <strong>max 11/16 &amp; no Level 4 if &lt;3 aspects of content</strong>): Balanced explanation &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (16 / 16 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Duke William’s superior leadership skills were indeed the main reason for the Norman victory at the Battle of Hastings, because even with varied troops and a tired opponent, his cool improvisation and tactical command were required to crack England’s stubborn shield wall on Senlac Hill.</p>
-<p style="margin: 0 0 8px 0;">First, William outmanoeuvred Harold through careful preparation before the clash and decisive control during midday panic. Landing at Pevensey on 28 September, William avoided marching blindly inland, fortified Pevensey and Hastings, and torched Sussex villages in Harold’s own earldom to provoke a hasty advance while Norman scouts prevented surprise. Crucially, when his Breton left wing recoiled into marshy ground and rumours spread of his death, William spurred forward with Bishop Odo, pushed back his iron nasal helmet shouting that he lived, and turned accidental pursuit into two deliberate feigned retreats. Therefore, William’s superior leadership skills directly saved his army and broke the shield wall to secure Norman victory.</p>
-<p style="margin: 0 0 8px 0;">Second, however, William’s tactics only worked because Norman troop variety gave him flexible weapons that Harold’s all-infantry force lacked. On steep Senlac Hill, housecarls wielding two-handed Danish axes and fyrd spearmen held firm for hours, yet Harold fielded almost no archers and fought on foot, unable to gallop out and stop fyrdmen chasing downhill. By contrast, William commanded three rows of archers, armoured footmen, and 2,000 mounted knights using deep saddles, stirrups, and couched lances, pairing afternoon arrow volleys with cavalry sweeps. Consequently, Norman combined-arms troops gave William the tactical tools needed to exploit English weaknesses.</p>
-<p style="margin: 0 0 8px 0;">Finally, Harold’s own tactical haste and northern exhaustion tilted the odds before combat opened. After marching 190 miles back from Yorkshire, Harold waited barely five days in London, rejecting his brother Gyrth’s advice to starve William while gathering archers and fresh shire levies. Fighting for eight hours without reinforcements, the English line collapsed once Gyrth, Leofwine, and Harold fell at dusk. As a result, Harold’s rushed leadership severely undermined English resilience on Senlac Hill.</p>
-<p style="margin: 0 0 8px 0;">Overall, judging by what turned an evenly matched battle of roughly 7,000 men per side into conquest, William’s superior leadership skills in rallying his panicked army and orchestrating feigned retreats were the decisive factor that converted troop strengths and Harold’s haste into victory.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>Duke William’s superior leadership skills were indeed the main reason for the Norman victory at the Battle of Hastings, because even with varied troops and a tired opponent, his cool improvisation and tactical command were required to crack England’s stubborn shield wall on Senlac Hill.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>First, William outmanoeuvred Harold through careful preparation before the clash and decisive control during midday panic. Landing at Pevensey on 28 September, William avoided marching blindly inland, fortified Pevensey and Hastings, and torched Sussex villages in Harold’s own earldom to provoke a hasty advance while Norman scouts prevented surprise. Crucially, when his Breton left wing recoiled into marshy ground and rumours spread of his death, William spurred forward with Bishop Odo, pushed back his iron nasal helmet shouting that he lived, and turned accidental pursuit into two deliberate feigned retreats. Therefore, William’s superior leadership skills directly saved his army and broke the shield wall to secure Norman victory.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Second, however, William’s tactics only worked because Norman troop variety gave him flexible weapons that Harold’s all-infantry force lacked. On steep Senlac Hill, housecarls wielding two-handed Danish axes and fyrd spearmen held firm for hours, yet Harold fielded almost no archers and fought on foot, unable to gallop out and stop fyrdmen chasing downhill. By contrast, William commanded three rows of archers, armoured footmen, and 2,000 mounted knights using deep saddles, stirrups, and couched lances, pairing afternoon arrow volleys with cavalry sweeps. Consequently, Norman combined-arms troops gave William the tactical tools needed to exploit English weaknesses.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Finally, Harold’s own tactical haste and northern exhaustion tilted the odds before combat opened. After marching 190 miles back from Yorkshire, Harold waited barely five days in London, rejecting his brother Gyrth’s advice to starve William while gathering archers and fresh shire levies. Fighting for eight hours without reinforcements, the English line collapsed once Gyrth, Leofwine, and Harold fell at dusk. As a result, Harold’s rushed leadership severely undermined English resilience on Senlac Hill.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Conclusion — Sustained Verdict</div>
+        <p>Overall, judging by what turned an evenly matched battle of roughly 7,000 men per side into conquest, William’s superior leadership skills in rallying his panicked army and orchestrating feigned retreats were the decisive factor that converted troop strengths and Harold’s haste into victory.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
         <span class="spec-pill">20 Marks Total (Task A: 8m &bull; Task B: 4m &bull; 2&times;Q1 Drills: 8m)</span>
@@ -400,8 +770,16 @@
         <div class="stem-line">Describe two features of the power of the House of Godwin by 1065. [4 marks]</div>
         <div class="model-box" style="margin-bottom: 10px;">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Godwin power was immense landed wealth and control of key earldoms. By 1065 Harold held Wessex, Tostig Northumbria, Gyrth East Anglia, and Leofwine the south-east Midlands, generating roughly £7,500 a year—more than King Edward’s own £6,000 estates.</p>
-<p style="margin: 0 0 8px 0;">A second feature was military prestige and royal marriage ties. King Edward was married to Harold’s sister Edith of Wessex, while Harold’s victorious 1063 Welsh campaign against Gruffudd ap Llywelyn proved him England’s foremost military commander.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of Godwin power was immense landed wealth and control of key earldoms. By 1065 Harold held Wessex, Tostig Northumbria, Gyrth East Anglia, and Leofwine the south-east Midlands, generating roughly £7,500 a year—more than King Edward’s own £6,000 estates.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was military prestige and royal marriage ties. King Edward was married to Harold’s sister Edith of Wessex, while Harold’s victorious 1063 Welsh campaign against Gruffudd ap Llywelyn proved him England’s foremost military commander.</p>
+      </div>
         </div>
 
         <div class="sub-q-header">
@@ -411,12 +789,20 @@
         <div class="stem-line">Describe two features of the Battle of Stamford Bridge (1066). [4 marks]</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of Stamford Bridge was King Harold’s lightning surprise march. Covering 185 miles from London to Yorkshire in just five days, Harold caught Harald Hardrada and Tostig’s Norwegian army divided across the River Derwent without their mail shirts.</p>
-<p style="margin: 0 0 8px 0;">A second feature was the decisive destruction of the Viking invasion at heavy cost to English troops. Hardrada and Tostig were both killed and only 24 of 300 longships sailed home, yet elite English housecarls suffered severe losses days before William landed.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>One feature of Stamford Bridge was King Harold’s lightning surprise march. Covering 185 miles from London to Yorkshire in just five days, Harold caught Harald Hardrada and Tostig’s Norwegian army divided across the River Derwent without their mail shirts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>A second feature was the decisive destruction of the Viking invasion at heavy cost to English troops. Hardrada and Tostig were both killed and only 24 of 300 longships sailed home, yet elite English housecarls suffered severe losses days before William landed.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #0f766e;">
+    <div class="q-card break-page" style="border: 2px solid #0f766e;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 14–15 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">16 Marks Total (4m + 12m) &bull; 23 Minutes &bull; Record Score on Page 16 Back Cover</span>
@@ -434,9 +820,9 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Feature 1 — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One feature of the Witan was advising the king on major matters of state, war, and law-making. Composed of leading earls, archbishops, and bishops summoned whenever the king chose, the council discussed foreign threats, religious affairs, and rebellions such as the 1065 Northumbrian rising.</p>
+          <p class="wagoll-single-p">One feature of the Witan was advising the king on major matters of state, war, and law-making. Composed of leading earls, archbishops, and bishops summoned whenever the king chose, the council discussed foreign threats, religious affairs, and rebellions such as the 1065 Northumbrian rising.</p>
           <div class="wagoll-label" style="margin-top: 10px;">Feature 2 — Grade 9 Model Answer (2 / 2 Marks):</div>
-          <p style="margin: 0 0 8px 0;">A second feature of the Witan was its constitutional power to elect and legitimise a new monarch when a king died. Because succession was not strictly automatic by birth alone, the Witan chose proven warrior Earl Harold Godwinson on 5–6 January 1066 ahead of young Edgar Aethling.</p>
+          <p class="wagoll-single-p">A second feature of the Witan was its constitutional power to elect and legitimise a new monarch when a king died. Because succession was not strictly automatic by birth alone, the Witan chose proven warrior Earl Harold Godwinson on 5–6 January 1066 ahead of young Edgar Aethling.</p>
         </div>
       </div>
 
@@ -452,14 +838,50 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.</p>
-<p style="margin: 0 0 8px 0;">Second, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.</p>
-<p style="margin: 0 0 8px 0;">Finally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 1 — Reason 1</div>
+        <p>First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 2 — Reason 2</div>
+        <p>Second, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #0f766e;">
+        <div class="wagoll-para-tag" style="color: #0f766e;">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.</p>
+      </div>
         </div>
       </div>
     </div>
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
     Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= 995) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

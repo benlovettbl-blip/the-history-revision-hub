@@ -29,6 +29,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a5f; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a5f; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -37,25 +68,104 @@
     <button onclick="window.print()" style="background: #1e3a5f; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;">Print Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension Between East and West, 1945–1972 (AQA 8145/1B/C)</h1>
+        <div style="font-size: 0.9rem; color: #e2e8f0;">
+          Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension Between East and West, 1945–1972 (AQA 8145/1B/C)</h1>
-      <div style="font-size: 0.9rem; color: #e2e8f0;">
-        Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
-      </div>
-    </div>
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #1e3a5f;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #1e3a5f;">Printed Front Cover Page 1</span>
-        <span class="spec-pill">Clement Attlee, Harry S. Truman &amp; Joseph Stalin at Potsdam (August 1945)</span>
+        <span class="page-pill" style="background: #1e3a5f;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">32p Master Booklet • AQA 8145/1B/C &bull; 12 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did the wartime allies of 1945 spend twenty-seven years on the edge of nuclear war before signing SALT I in 1972?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Front Cover Page 1 (Clement Attlee, Harry S. Truman &amp; Joseph Stalin at Potsdam (August 1945)) — Class Discussion:</strong> <em>Why did the wartime allies of 1945 spend twenty-seven years on the edge of nuclear war before signing SALT I in 1972?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Ideological Rivalry, Yalta &amp; Potsdam (1945), Occupation Zones &amp; the Atom Bomb</td>
+          <td>Britain, America, and the Soviet Union joined the <strong>Grand Alliance</strong> in <strong>1941</strong> → shared defeat of Hitler held them together</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Iron Curtain, Soviet Expansion in Eastern Europe &amp; Tito’s Yugoslavia (1945–48)</td>
+          <td>On <strong>5 March 1946</strong>, Churchill spoke in Fulton, Missouri with Truman present → declared an <strong>iron curtain</strong> divided Europe</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">US Containment &amp; Soviet Retaliation: Truman Doctrine, Marshall Plan, Cominform &amp; Comecon (1947–49)</td>
+          <td>In <strong>February 1946</strong>, George Kennan’s <strong>Long Telegram</strong> from Moscow → urged patient, firm Western resistance to stop Soviet expansion</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The Berlin Blockade &amp; Airlift (1948–49): Division of Germany &amp; Formation of NATO</td>
+          <td>Allies formed Bizonia and Trizonia, then launched the <strong>Deutschmark</strong> on <strong>20 June 1948</strong> → angered Moscow without consultation</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations &amp; the Korean War (1950–53)</td>
+          <td>On <strong>1 October 1949</strong>, Mao Zedong proclaimed the <strong>People’s Republic of China</strong> → drove Chiang Kai-shek onto Taiwan</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</td>
+          <td>After Japan fell in <strong>1945</strong>, Ho Chi Minh declared Vietnam independent → France sent troops back against the <strong>Viet Minh</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Military &amp; Technological Rivalry: Arms Race, Warsaw Pact (1955) &amp; the Space Race (Sputnik to Apollo)</td>
+          <td>When the USSR tested its first atomic bomb in <strong>August 1949</strong> → ended America’s nuclear shield and sparked an <strong>Arms Race</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) &amp; the U-2 Crisis / Paris Summit Collapse (1960)</td>
+          <td>After Stalin died in <strong>1953</strong>, Khrushchev launched his Thaw → pulled troops from Austria in <strong>1955</strong> and preached peaceful coexistence</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 18–19</td>
+          <td style="width: 34%; font-weight: 700;">The Berlin Crisis &amp; Construction of the Berlin Wall (1961): Causes, Kennedy’s Response &amp; Impact</td>
+          <td>West Berlin glowed with Marshall-Aid shops and higher wages → East Berlin suffered shortages and Stasi police surveillance</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–21</td>
+          <td style="width: 34%; font-weight: 700;">Tensions Over Cuba: Castro’s Revolution, Bay of Pigs (1961) &amp; the Cuban Missile Crisis (October 1962)</td>
+          <td>In <strong>January 1959</strong>, Fidel Castro overthrew US-backed dictator Fulgencio Batista → promised land reform and Cuban independence</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 22–23</td>
+          <td style="width: 34%; font-weight: 700;">The Prague Spring (1968): Dubček’s Reforms, Warsaw Pact Invasion &amp; the Brezhnev Doctrine</td>
+          <td>Twenty years of Novotný’s central planning drained living standards → Prague students protesting darkness were beaten in <strong>October 1967</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–25</td>
+          <td style="width: 34%; font-weight: 700;">Sources of Tension, Soviet Human Rights &amp; the Road to Détente and SALT I (1968–1972)</td>
+          <td>Since <strong>1968</strong>, both superpowers held enough missiles to destroy each other → reached <strong>nuclear parity</strong> stalemate yet stayed hostile</td>
+        </tr></tbody>
+      </table>
     </div>
-    <div class="q-card">
+    </div>
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">Part 1.1 &bull; Enquiry 01 &bull; Textbook pp. 4–5</span>
@@ -64,38 +174,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> Why did the wartime Grand Alliance crack apart between February and August 1945?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Spring 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the wartime Grand Alliance built on fragile foundations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Britain, America, and the Soviet Union joined the <strong>Grand Alliance</strong> in <strong>1941</strong> → shared defeat of Hitler held them together</li><li>America and Britain backed <strong>capitalism</strong> and multi-party elections → Stalin ruled with <strong>communism</strong>, secret police, and state control</li><li>Stalin remembered Western armies backing his enemies in <strong>1918</strong> → deep ideological mistrust stayed ready to erupt</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the Big Three agree and dispute at Yalta in February 1945?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Roosevelt, Churchill, and Stalin met at the <strong>February 1945</strong> <strong>Yalta Conference</strong> → agreed to found the United Nations</li><li>Leaders agreed to split defeated Germany into four <strong>occupation zones</strong> → Stalin pledged to join the war against Japan</li><li>Allies promised free democratic elections across liberated Europe → Stalin demanded friendly communist neighbours in Poland</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Apr–Jul 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why had superpower relations soured before the Potsdam Conference opened?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Germany surrendered on <strong>8 May 1945</strong> → removed the shared Nazi enemy while the Red Army held Eastern Europe</li><li>Franklin Roosevelt died in <strong>April 1945</strong> → blunt anti-communist Harry S. Truman took charge before Potsdam</li><li>Clement Attlee replaced Churchill halfway through the <strong>July 1945</strong> <strong>Potsdam Conference</strong> → Truman and Stalin clashed over Poland</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jul 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Germany and Poland cause fierce arguments at Potsdam?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Potsdam finalised four German <strong>occupation zones</strong> → Berlin was also split into four sectors inside the Soviet zone</li><li>After losing twenty-seven million citizens, Stalin demanded huge German <strong>reparations</strong> → Truman feared repeating <strong>1919</strong> mistakes</li><li>Each power took <strong>reparations</strong> from its own zone → Stalin insisted on keeping Poland as a friendly buffer zone</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1945</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the atomic bombs of August 1945 damage superpower trust?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Truman casually mentioned a destructive new weapon at Potsdam → Soviet spies had already alerted Stalin</li><li>On 6 and <strong>9 August 1945</strong>, American atomic bombs hit Hiroshima and Nagasaki → killed over <strong>200,000</strong> civilians</li><li>Truman hoped nuclear power would scare Stalin → Stalin feared nuclear blackmail and ordered a Soviet bomb</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 3:</strong><br>
           &bull; <strong>Source A (Top Secret Yalta Far East Agreement (11 February 1945)):</strong> <em>Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source A shows cooperation between the Big Three in February 1945. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source A shows cooperation between the Big Three in February 1945. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A shows wartime cooperation because it is a top-secret Yalta treaty signed on 11 February 1945 by Stalin, Roosevelt, and Churchill, binding the USSR to fight Japan after Germany surrendered. From contextual knowledge, Roosevelt wanted Soviet help in the Pacific, helping the Big Three also agree on four German zones, the United Nations, and free elections despite Polish tensions.</p>
+          <p class="wagoll-single-p">Source A shows wartime cooperation because it is a top-secret Yalta treaty signed on 11 February 1945 by Stalin, Roosevelt, and Churchill, binding the USSR to fight Japan after Germany surrendered. From contextual knowledge, Roosevelt wanted Soviet help in the Pacific, helping the Big Three also agree on four German zones, the United Nations, and free elections despite Polish tensions.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Write an Account of How Crisis Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Write an Account of How Crisis Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Yalta Conference, the Potsdam Conference, and the atomic bomb led to a breakdown in superpower trust in 1945. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Yalta Conference, the Potsdam Conference, and the atomic bomb led to a breakdown in superpower trust in 1945. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Superpower trust collapsed in 1945 as wartime necessity gave way to ideological rivalry. At the February 1945 Yalta Conference, Roosevelt, Churchill, and Stalin agreed to found the United Nations and split Germany into four zones, yet disagreed sharply over Poland because Stalin demanded friendly communist neighbours. Germany’s surrender on 8 May removed the shared Nazi enemy holding the Grand Alliance together, while Roosevelt’s death brought blunt anti-communist Harry Truman to power.</p>
-<p style="margin: 0 0 8px 0;">Consequently, relations worsened rapidly at the July Potsdam Conference. With the Red Army occupying Eastern Europe, Stalin arrested Polish democrats and demanded crippling German reparations, which Truman blocked to avoid another 1919-style collapse, leaving each power to take reparations from its own zone. Finally, America’s secret atomic bombings of Hiroshima and Nagasaki in August 1945 convinced Stalin he faced nuclear blackmail, prompting a crash Soviet bomb project.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Superpower trust collapsed in 1945 as wartime necessity gave way to ideological rivalry. At the February 1945 Yalta Conference, Roosevelt, Churchill, and Stalin agreed to found the United Nations and split Germany into four zones, yet disagreed sharply over Poland because Stalin demanded friendly communist neighbours. Germany’s surrender on 8 May removed the shared Nazi enemy holding the Grand Alliance together, while Roosevelt’s death brought blunt anti-communist Harry Truman to power.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, relations worsened rapidly at the July Potsdam Conference. With the Red Army occupying Eastern Europe, Stalin arrested Polish democrats and demanded crippling German reparations, which Truman blocked to avoid another 1919-style collapse, leaving each power to take reparations from its own zone. Finally, America’s secret atomic bombings of Hiroshima and Nagasaki in August 1945 convinced Stalin he faced nuclear blackmail, prompting a crash Soviet bomb project.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">Part 1.2 &bull; Enquiry 02 &bull; Textbook pp. 6–7</span>
@@ -104,27 +274,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> How did Stalin seal Eastern Europe behind an Iron Curtain—and why did Tito break free?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5 Mar 1946</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Churchill’s March 1946 Iron Curtain speech mark a turning point?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>5 March 1946</strong>, Churchill spoke in Fulton, Missouri with Truman present → declared an <strong>iron curtain</strong> divided Europe</li><li>Churchill warned Moscow installed police governments from Stettin to Trieste → urged an Anglo-American alliance to stop Soviet power</li><li>Stalin compared Churchill to Hitler and accused him of plotting war → ended polite wartime language forever</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1947</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Stalin carry out Soviet expansion in Eastern Europe?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin used the occupying Red Army to build obedient <strong>satellite states</strong> → aimed to shield Soviet borders from invasion</li><li>Communists used <strong>salami tactics</strong> by joining coalitions first → grabbed police, army, and radio to slice away rivals</li><li>Monarchs fell in Romania and Bulgaria while Polish Peasant campaigners were jailed → Hungary fell to one-party rule by late <strong>1947</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1948</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the February 1948 Prague coup shock Western governments so deeply?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In early <strong>1948</strong>, Czechoslovakia stayed the only Eastern democracy → had held fair <strong>1946</strong> elections</li><li>When democrats protested communist police packing in <strong>February 1948</strong> → Gottwald sent armed militias into Prague</li><li>Twelve non-communist ministers resigned and Jan Masaryk died → London and Washington saw democracy in danger</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1948</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Seven states from East Germany to Albania formed a Soviet buffer → gave Moscow security yet looked like empire-building</li><li>Stalin saw the bloc as defensive insurance → Western leaders saw broken Yalta free-election promises</li><li>One Balkan communist leader freed his own country from Nazi rule → refused to take orders from Moscow</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun 1948</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Tito’s Yugoslavia split with Stalin in June 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Marshal Tito’s Partisan guerrillas freed Yugoslavia without the Red Army → gave Tito huge popular support at home</li><li>Tito refused to let Soviet advisers run Yugoslav trade, foreign policy, or spies → furious Stalin vowed to break him</li><li>Moscow expelled Yugoslavia in <strong>June 1948</strong> → Tito survived through Western trade while Stalin purged Eastern satellites</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 5:</strong><br>
-          &bull; <strong>Source B (Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946)):</strong> <em>Adapted from Joseph Stalin’s published reply to Churchill’s Fulton speech in the Soviet Communist Party newspaper Pravda, 13 March 1946.</em><br>&bull; <strong>Source C (Official Soviet Election Poster (February 1946)):</strong> <em>State propaganda poster issued in the USSR for Supreme Soviet elections, February 1946.</em>
+          &bull; <strong>Source B (Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946)):</strong> <em>Adapted from Joseph Stalin’s published reply to Churchill’s Fulton speech in the Soviet Communist Party newspaper Pravda, 13 March 1946.</em><br>&bull; <strong>Source C (Soviet State Poster Glorifying Joseph Stalin (1946)):</strong> <em>Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: &quot;Long live our teacher, our father, our leader Comrade Stalin!&quot;</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">How useful are Sources B and C to a historian studying Soviet expansion in Eastern Europe between 1945 and 1948? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">How useful are Sources B and C to a historian studying Soviet expansion in Eastern Europe between 1945 and 1948? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B is highly useful for capturing how Stalin publicly justified Soviet expansion right as Cold War lines hardened in March 1946. Speaking to <em>Pravda</em> eight days after Churchill’s Fulton speech, Stalin stresses the USSR’s catastrophic wartime death toll—27 million citizens—to argue Moscow naturally required "loyal" neighbours. Contextual knowledge confirms genuine Soviet fear of invasion through Poland. Yet because Stalin was answering Churchill publicly, he conceals the "salami tactics" dismantling free coalitions, executing rivals in Romania and Bulgaria, and jailing Polish Peasant Party campaigners.</p>
-<p style="margin: 0 0 8px 0;">Source C adds vital visual evidence from February 1946 of the propaganda driving Soviet rule. Depicting a calm, uniformed Stalin beneath bold slogans hailing him as "our teacher, our father, our leader", this official Supreme Soviet election poster proves Moscow promoted total loyalty to one leader as true democracy—a one-party model exported across Eastern Europe before the 1948 Prague coup, even though it hides police terror and Tito’s 1948 rebellion.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources B and C are especially valuable because they expose the twin forces behind Soviet expansion between 1945 and 1948: defensive security fear and ruthless one-party ideological control.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for capturing how Stalin publicly justified Soviet expansion right as Cold War lines hardened in March 1946. Speaking to <em>Pravda</em> eight days after Churchill’s Fulton speech, Stalin stresses the USSR’s catastrophic wartime death toll—27 million citizens—to argue Moscow naturally required &quot;loyal&quot; neighbours. Contextual knowledge confirms genuine Soviet fear of invasion through Poland. Yet because Stalin was answering Churchill publicly, he conceals the &quot;salami tactics&quot; dismantling free coalitions, executing rivals in Romania and Bulgaria, and jailing Polish Peasant Party campaigners.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C adds vital visual evidence from February 1946 of the propaganda driving Soviet rule. Depicting a calm, uniformed Stalin beneath bold slogans hailing him as &quot;our teacher, our father, our leader&quot;, this official Supreme Soviet election poster proves Moscow promoted total loyalty to one leader as true democracy—a one-party model exported across Eastern Europe before the 1948 Prague coup, even though it hides police terror and Tito’s 1948 rebellion.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Overall Judgement</div>
+        <p>Together, Sources B and C are especially valuable because they expose the twin forces behind Soviet expansion between 1945 and 1948: defensive security fear and ruthless one-party ideological control.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">Part 1.3 &bull; Enquiry 03 &bull; Textbook pp. 8–9</span>
@@ -133,38 +365,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did American dollars and Soviet counter-blocs lock Europe into two rival camps?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb 1946–Feb 1947</div></td>
+        <td style="width: 32%; font-weight: 700;">What triggered America’s dramatic shift toward US containment in early 1947?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>February 1946</strong>, George Kennan’s <strong>Long Telegram</strong> from Moscow → urged patient, firm Western resistance to stop Soviet expansion</li><li>In <strong>February 1947</strong>, war-bankrupt Britain told Washington → could no longer fund troops in Greece or shield Turkey</li><li>With Britain pulling out → two key Mediterranean nations risked falling under communist rule</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">12 Mar 1947</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the 1947 Truman Doctrine commit the United States to do?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>12 March 1947</strong>, Truman unveiled the <strong>Truman Doctrine</strong> → divided the world between free peoples and totalitarian regimes</li><li>Congress voted $<strong>400 million</strong> in aid to Greece and Turkey → helped Greek royalists defeat communist rebels by <strong>1949</strong></li><li>Truman ended America’s peacetime <strong>isolationism</strong> forever → committed Washington to global <strong>containment</strong> of communism</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun 1947–1951</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the United States launch the Marshall Plan in June 1947?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1947</strong>, rationing, coal shortages, and unemployment hit France and Italy → local communist parties led opinion polls</li><li>In <strong>June 1947</strong>, the <strong>Marshall Plan</strong> offered $13.3 billion in grants, tractors, and food → rebuilt sixteen Western European states</li><li>Britain, France, Italy, and West Germany boomed → cut communist votes while giving American factories wealthy buyers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1947–1949</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Stalin retaliate against the Truman Doctrine and Marshall Plan?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin condemned Marshall Aid as <strong>dollar imperialism</strong> → forced Czechoslovakia and Poland to cancel their aid requests</li><li>In <strong>September 1947</strong>, Moscow formed <strong>Cominform</strong> → controlled European communist parties and sparked strikes against US aid</li><li>In <strong>January 1949</strong>, Stalin created <strong>Comecon</strong> → forced satellite states to trade mainly with the Soviet Union</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1949</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Marshall Plan deepen the Cold War inside Germany by 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Britain, France, and America merged western zones economically → poured Marshall dollars into West German factories and West Berlin</li><li>By spring <strong>1948</strong>, West German shops refilled → Soviet-occupied eastern Germany still endured rationing and dismantled railways</li><li>Alarmed by a capitalist magnet inside his zone → Stalin looked to pressure vulnerable West Berlin</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 7:</strong><br>
           &bull; <strong>Source A (Clifford Berryman Cartoon on Aid to Greece &amp; Turkey (April 1947)):</strong> <em>Political cartoon by Clifford Berryman published in the Washington Evening Star, 24 April 1947, following Senate passage of Greek-Turkish aid.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source A opposes critics who wanted America to give money to the Soviet Union in 1947. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source A opposes critics who wanted America to give money to the Soviet Union in 1947. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A opposes critics by mocking former Vice-President Henry Wallace pleading absurdly for "$17,000,000,000 FOR MY RUSSIAN FRIENDS", contrasting him with Truman and Senator Vandenberg clutching "$400 MILLION FOR GREECE AND TURKEY / O.K. U.S. SENATE". Published in April 1947, the cartoon reflects Washington’s pivot—after Kennan’s Long Telegram and Britain’s exit from Greece—toward funding global containment rather than appeasing Moscow.</p>
+          <p class="wagoll-single-p">Source A opposes critics by mocking former Vice-President Henry Wallace pleading absurdly for &quot;$17,000,000,000 FOR MY RUSSIAN FRIENDS&quot;, contrasting him with Truman and Senator Vandenberg clutching &quot;$400 MILLION FOR GREECE AND TURKEY / O.K. U.S. SENATE&quot;. Published in April 1947, the cartoon reflects Washington’s pivot—after Kennan’s Long Telegram and Britain’s exit from Greece—toward funding global containment rather than appeasing Moscow.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3 &bull; Write an Account of How Crisis Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3 • Write an Account of How Crisis Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Truman Doctrine and Marshall Plan led to Soviet retaliation between 1947 and 1949. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Truman Doctrine and Marshall Plan led to Soviet retaliation between 1947 and 1949. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">American containment in 1947 triggered rapid Soviet retaliation that locked Europe into rival blocs by 1949. When bankrupt Britain withdrew from Greece and Turkey in February 1947, President Truman—guided by George Kennan’s Long Telegram—unveiled the March 1947 Truman Doctrine with $400 million in aid to contain communism. Washington swiftly reinforced this with the June 1947 Marshall Plan, offering $13.3 billion to rebuild Western economies like France and Italy while inviting Eastern states to apply if they opened their budgets.</p>
-<p style="margin: 0 0 8px 0;">Consequently, Stalin saw Marshall Aid as "dollar imperialism" aimed at prising away his buffer zone, sparking immediate retaliation. He forced Poland and Czechoslovakia to reject US funds, founded Cominform in September 1947 to crush dissent and stir Western strikes, and created Comecon in January 1949 to tie satellite trade to Moscow—turning West Germany’s revival into the flashpoint for the 1948 Berlin crisis.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>American containment in 1947 triggered rapid Soviet retaliation that locked Europe into rival blocs by 1949. When bankrupt Britain withdrew from Greece and Turkey in February 1947, President Truman—guided by George Kennan’s Long Telegram—unveiled the March 1947 Truman Doctrine with $400 million in aid to contain communism. Washington swiftly reinforced this with the June 1947 Marshall Plan, offering $13.3 billion to rebuild Western economies like France and Italy while inviting Eastern states to apply if they opened their budgets.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, Stalin saw Marshall Aid as &quot;dollar imperialism&quot; aimed at prising away his buffer zone, sparking immediate retaliation. He forced Poland and Czechoslovakia to reject US funds, founded Cominform in September 1947 to crush dissent and stir Western strikes, and created Comecon in January 1949 to tie satellite trade to Moscow—turning West Germany’s revival into the flashpoint for the 1948 Berlin crisis.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">Part 1.4 &bull; Enquiry 04 &bull; Textbook pp. 10–11</span>
@@ -173,27 +465,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 8):</strong> How did the Berlin Airlift defeat Stalin’s blockade—and turn Cold War tension into permanent division?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan–Jun 1948</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Stalin launch the Berlin Blockade in June 1948?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Allies formed Bizonia and Trizonia, then launched the <strong>Deutschmark</strong> on <strong>20 June 1948</strong> → angered Moscow without consultation</li><li>Four days later, Stalin launched the <strong>Berlin Blockade</strong> → cut all roads, railways, canals, and electricity into West Berlin</li><li>Trapping over two million West Berliners → Stalin hoped hunger would force the Western Allies out</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun 1948–May 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Allied Berlin Airlift defeat Stalin’s blockade without starting a war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Truman rejected tank convoys that risked world war → chose to supply West Berlin from the sky</li><li>US and British crews flew <strong>277,000</strong> flights over eleven months → delivered 2.<strong>3 million</strong> tons of coal, flour, and medicine</li><li>Planes landed every forty-five seconds at peak → humiliated Stalin lifted the blockade in <strong>May 1949</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1948–1949</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Berlin Airlift prove a propaganda disaster for Stalin?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Written <strong>1945</strong> deals protected three twenty-mile <strong>air corridors</strong> → shooting unarmed food planes meant starting nuclear war</li><li>Truman sent nuclear-capable B-29 bombers to Britain in <strong>July 1948</strong> → deterred Stalin from attacking airlift aircraft</li><li>West Berliners endured cold while Halvorsen dropped chocolate parachutes → turned the airlift into a Soviet propaganda disaster</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–Oct 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Berlin crisis cement the division of Germany in 1949?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>The blockade ended hopes of uniting Germany peacefully → Western Allies pushed ahead with a democratic German state</li><li>On <strong>23 May 1949</strong>, western zones became West Germany → led by Chancellor Konrad Adenauer from Bonn</li><li>On <strong>7 October 1949</strong>, Moscow formed East Germany → led by loyal Stalinists Walter Ulbricht and Otto Grotewohl</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4 Apr 1949</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the formation of NATO in April 1949 a major escalation?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>4 April 1949</strong>, twelve nations signed the North Atlantic Treaty → created NATO for collective military defence</li><li>NATO pledged an armed attack on any member hit all → broke America’s historic ban on European peacetime pacts</li><li>In <strong>August 1949</strong>, the USSR tested its first atomic bomb → ended America’s nuclear monopoly and globalised rivalry</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 9:</strong><br>
-          &bull; <strong>Source B (Lieutenant Gail Halvorsen, &quot;The Candy Bomber&quot; (1948)):</strong> <em>Official US Air Force publicity photograph taken during Operation Little Vittles, 1948.</em><br>&bull; <strong>Source D (Signing Ceremony of the North Atlantic Treaty (4 April 1949)):</strong> <em>Official US Department of State photograph taken in the Departmental Auditorium, Washington, D.C., 4 April 1949.</em>
+          &bull; <strong>Source B (Lieutenant Gail Halvorsen, &quot;The Candy Bomber&quot; (1948)):</strong> <em>Official US Air Force publicity photograph taken during Operation Little Vittles, 1948.</em><br>&bull; <strong>Source D (President Truman Signing US Ratification of the North Atlantic Treaty (25 July 1949)):</strong> <em>Official White House photograph of President Harry S. Truman signing the US instrument of ratification for NATO in the Oval Office, Washington, D.C., 25 July 1949.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">How useful are Sources B and D to a historian studying the impact of the Berlin Blockade on East-West relations in 1948–1949? Explain your answer using Sources B and D and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">How useful are Sources B and D to a historian studying the impact of the Berlin Blockade on East-West relations in 1948–1949? Explain your answer using Sources B and D and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p>
-<p style="margin: 0 0 8px 0;">Source D complements Source B by capturing the lasting diplomatic outcome in Washington on 4 April 1949, even before Stalin lifted the blockade in May. Recording President Truman seated signing the North Atlantic Treaty flanked by Western diplomats, this official State Department photograph proves how the Berlin crisis drove twelve nations into Article 5 collective defence, ending US peacetime isolationism—though it omits the subsequent founding of the FRG and GDR.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B—an official 1948 US Air Force publicity photograph of Lieutenant Gail Halvorsen tying sweets to handkerchief parachutes—is highly useful for showing how the Allied Berlin Airlift won West German loyalty. After Stalin cut road, rail, and power links in June 1948, US and British crews flew over 277,000 sorties to keep two million West Berliners fed. Halvorsen’s gesture won global sympathy for Western democracy. Yet because the photo served Air Force publicity, it conceals winter hardship under four-hour electricity rations and the military risk of Truman deploying nuclear-capable B-29 bombers to Britain.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source D complements Source B by capturing the lasting diplomatic outcome in Washington on 4 April 1949, even before Stalin lifted the blockade in May. Recording President Truman seated signing the North Atlantic Treaty flanked by Western diplomats, this official State Department photograph proves how the Berlin crisis drove twelve nations into Article 5 collective defence, ending US peacetime isolationism—though it omits the subsequent founding of the FRG and GDR.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Overall Judgement</div>
+        <p>Together, Sources B and D reveal the double impact of the 1948–49 crisis: securing ordinary German goodwill in Berlin while locking Europe into permanent armed alliances.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">Part 2.1 &bull; Enquiry 05 &bull; Textbook pp. 12–13</span>
@@ -203,24 +557,90 @@
         <strong>Enquiry Question (Page 10):</strong> How did Mao’s 1949 victory and the Korean War turn East Asia into a Cold War battlefield?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1949–Feb 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty alarm the West?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>1 October 1949</strong>, Mao Zedong proclaimed the <strong>People’s Republic of China</strong> → drove Chiang Kai-shek onto Taiwan</li><li>In <strong>February 1950</strong>, Mao and Stalin signed the <strong>Sino-Soviet Treaty</strong> → pledged mutual defence and Soviet industrial loans</li><li>Coming right after Moscow’s atomic bomb → critics accused Truman of losing China and pushed harder containment</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1950</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Korea’s split along the 38th Parallel spark tension by 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Japan’s <strong>1945</strong> defeat, Korea was split at the <strong>38th Parallel</strong> → Kim Il-sung ruled North, Syngman Rhee ruled South</li><li>Both Kim Il-sung and Syngman Rhee vowed to reunite Korea → Kim begged Stalin for permission to attack</li><li>Dean Acheson left Korea off America’s Pacific defence line → Stalin supplied North Korean tanks without Soviet troops</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jun–Sep 1950</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the United Nations intervene after North Korea invaded in 1950?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>25 June 1950</strong>, <strong>100,000</strong> Soviet-armed troops crossed the <strong>38th Parallel</strong> → trapped defenders in the Pusan pocket</li><li>Stalin was boycotting the UN over Taiwan holding China’s seat → missed the vote and could not veto action</li><li>UN forces under General MacArthur landed at Inchon on <strong>15 September 1950</strong> → freed Seoul and pushed north</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1950–1951</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did China enter the Korean War in October 1950—and with what impact?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>UN forces crossed the <strong>38th Parallel</strong> toward China’s <strong>Yalu River</strong> → shifted from containment to rolling back communism</li><li>Fearing US strikes on Manchuria, Mao sent <strong>300,000</strong> troops in autumn <strong>1950</strong> → drove stunned UN forces south</li><li>When MacArthur urged bombing China and atomic weapons → Truman sacked him in <strong>April 1951</strong> to avoid world war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jul 1953</div></td>
+        <td style="width: 32%; font-weight: 700;">What did the Korean War (1950–1953) achieve and cost by the July 1953 armistice?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Peace talks dragged at Panmunjom for two years → broke deadlock after Stalin died and Eisenhower hinted at nuclear use</li><li>On <strong>27 July 1953</strong>, an <strong>armistice</strong> ended fighting → over three million died while the border stayed near the <strong>38th Parallel</strong></li><li>America tripled military spending under <strong>NSC-68</strong> → built new Pacific alliances to contain communism across Asia</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;Mao Zedong’s 1949 Communist Revolution in China was the main reason Cold War tension spread into Asia between 1949 and 1953.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;Mao Zedong’s 1949 Communist Revolution in China was the main reason Cold War tension spread into Asia between 1949 and 1953.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist diplomatic vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Mao Zedong’s October 1949 Communist Revolution in China was undeniably a seismic driver spreading Cold War tension into Asia. By driving Chiang Kai-shek’s US-backed Nationalists onto Taiwan, Mao brought a quarter of humanity into the communist camp weeks after the USSR’s first atomic bomb test. When Mao and Stalin signed the February 1950 Sino-Soviet Treaty of mutual defence and Soviet loans, Washington feared a united communist bloc stretching to the Pacific. Fiercely criticised at home for "losing China", Truman grew determined to block any further Asian losses—and when UN troops approached China’s Yalu River frontier in October 1950, Mao ordered 300,000 Chinese soldiers into direct battle.</p>
-<p style="margin: 0 0 8px 0;">Nevertheless, Mao’s victory did not automatically cause war in 1950; Korean ambitions and Soviet backing pulled the trigger. Split along the 38th Parallel since 1945, both North Korea’s Kim Il-sung and South Korea’s Syngman Rhee vowed to reunite the peninsula by force. Encouraged after US Secretary of State Dean Acheson left Korea outside America’s Pacific defence perimeter, Kim pressed Stalin until Moscow supplied tanks for the massive 25 June 1950 invasion, while Moscow’s UN boycott over Taiwan holding China’s seat handed Truman a legal path to intervene.</p>
-<p style="margin: 0 0 8px 0;">Equally decisive was Washington’s shift toward armed global containment. Even before June 1950, Truman’s advisers drafted NSC-68 urging massive rearmament. By turning Korea into a test of UN credibility and approving General MacArthur’s advance north of the 38th Parallel after September’s Inchon landings, Washington transformed containment into rollback—locking armies into attrition until Stalin’s death and Eisenhower’s pressure produced the July 1953 Panmunjom armistice after three million deaths.</p>
-<p style="margin: 0 0 8px 0;">Crucially, these forces interacted: Mao’s 1949 triumph emboldened Kim Il-sung and Stalin to gamble in Korea while persuading Washington it could not afford another Asian defeat. Overall, while Korean ambitions and US containment ignited and widened the fighting between 1950 and 1953, Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty were the deeper turning points that globalised Cold War confrontation permanently into East Asia.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Mao Zedong’s October 1949 Communist Revolution in China was undeniably a seismic driver spreading Cold War tension into Asia. By driving Chiang Kai-shek’s US-backed Nationalists onto Taiwan, Mao brought a quarter of humanity into the communist camp weeks after the USSR’s first atomic bomb test. When Mao and Stalin signed the February 1950 Sino-Soviet Treaty of mutual defence and Soviet loans, Washington feared a united communist bloc stretching to the Pacific. Fiercely criticised at home for &quot;losing China&quot;, Truman grew determined to block any further Asian losses—and when UN troops approached China’s Yalu River frontier in October 1950, Mao ordered 300,000 Chinese soldiers into direct battle.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>Nevertheless, Mao’s victory did not automatically cause war in 1950; Korean ambitions and Soviet backing pulled the trigger. Split along the 38th Parallel since 1945, both North Korea’s Kim Il-sung and South Korea’s Syngman Rhee vowed to reunite the peninsula by force. Encouraged after US Secretary of State Dean Acheson left Korea outside America’s Pacific defence perimeter, Kim pressed Stalin until Moscow supplied tanks for the massive 25 June 1950 invasion, while Moscow’s UN boycott over Taiwan holding China’s seat handed Truman a legal path to intervene.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Equally decisive was Washington’s shift toward armed global containment. Even before June 1950, Truman’s advisers drafted NSC-68 urging massive rearmament. By turning Korea into a test of UN credibility and approving General MacArthur’s advance north of the 38th Parallel after September’s Inchon landings, Washington transformed containment into rollback—locking armies into attrition until Stalin’s death and Eisenhower’s pressure produced the July 1953 Panmunjom armistice after three million deaths.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>Crucially, these forces interacted: Mao’s 1949 triumph emboldened Kim Il-sung and Stalin to gamble in Korea while persuading Washington it could not afford another Asian defeat. Overall, while Korean ambitions and US containment ignited and widened the fighting between 1950 and 1953, Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty were the deeper turning points that globalised Cold War confrontation permanently into East Asia.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">Part 2.2 &bull; Enquiry 06 &bull; Textbook pp. 14–15</span>
@@ -230,24 +650,90 @@
         <strong>Enquiry Question (Page 12):</strong> Why did France’s 1954 defeat at Dien Bien Phu draw the United States deeper into Vietnam?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1945–1954</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the United States fund France’s war in Indochina by 1954?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Japan fell in <strong>1945</strong>, Ho Chi Minh declared Vietnam independent → France sent troops back against the <strong>Viet Minh</strong></li><li>With Mao arming the <strong>Viet Minh</strong> → Eisenhower warned of the <strong>Domino Theory</strong> if Vietnam fell to communism</li><li>By <strong>1954</strong>, America paid nearly eighty per cent of France’s war costs → feared neighbouring countries would topple next</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May–Jul 1954</div></td>
+        <td style="width: 32%; font-weight: 700;">How did France’s defeat at Dien Bien Phu lead to the 1954 Geneva Accords?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Viet Minh</strong> General Giáp hauled cannons onto jungle ridges → pounded French troops at <strong>Dien Bien Phu</strong> for fifty-six days</li><li>On <strong>7 May 1954</strong>, ten thousand French troops surrendered → humiliating defeat forced France out of Indochina</li><li>The <strong>July 1954</strong> <strong>Geneva Accords</strong> freed Laos and Cambodia → split Vietnam at the 17th Parallel pending <strong>1956</strong> votes</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1955–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Vietcong insurgency grow inside South Vietnam after 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing Ho Chi Minh would win easily → Eisenhower backed South Vietnamese ruler Ngo Dinh Diem in cancelling <strong>1956</strong> votes</li><li>Wealthy Catholic Diem jailed critics and reversed land reform → forced Buddhist peasants into guarded Strategic Hamlets</li><li>In <strong>December 1960</strong>, southern rebels formed the <strong>Vietcong</strong> → supplied down the Ho Chi Minh Trail to win rural backing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1955–1963</div></td>
+        <td style="width: 32%; font-weight: 700;">How did US involvement in Vietnam grow under Eisenhower and Kennedy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eisenhower poured billions into Saigon’s army → sent roughly nine hundred US <strong>military advisers</strong> by <strong>1960</strong></li><li>After Cuba and Berlin crises, Kennedy raised stakes → sent helicopters, Green Berets, and over <strong>16,300</strong> US advisers</li><li>After Buddhist monks protested Diem’s repression → Kennedy backed South Vietnamese generals overthrowing Diem in <strong>1963</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1963</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did growing US military power struggle to defeat the Vietcong?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Unlike Korea’s front lines, <strong>Vietcong</strong> fighters avoided big battles → struck ambushes and hid in underground tunnels</li><li>Heavy-handed raids and Saigon’s corruption angered villagers → made Americans look like France’s colonial replacements</li><li>Modern weapons failed to crush local guerrillas → trapped <strong>16,300</strong> US troops inside a growing war by <strong>November 1963</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;The spread of communism in Asia was the main reason for growing US involvement in Vietnam between 1954 and 1963.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;The spread of communism in Asia was the main reason for growing US involvement in Vietnam between 1954 and 1963.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist diplomatic vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Fear of communism spreading in Asia—expressed through the Domino Theory—was undoubtedly the intellectual foundation driving US involvement in Vietnam between 1954 and 1963. Absorbing the shocks of Mao’s 1949 revolution in China and stalemate in Korea, US leaders refused to treat Vietnam as a local struggle against colonialism. As President Eisenhower warned in April 1954, if Vietnam fell first, neighbouring Laos, Cambodia, and wider Asia would collapse like a row of dominoes. That belief explains why Washington paid nearly eighty per cent of France’s war bill and backed South Vietnam’s Ngo Dinh Diem in cancelling the 1956 Geneva elections to stop Ho Chi Minh winning.</p>
-<p style="margin: 0 0 8px 0;">However, Domino Theory alone does not explain why US involvement escalated from money into 16,300 military personnel by 1963. Equally decisive was the vacuum created by France’s crushing defeat at Dien Bien Phu in May 1954 and the Geneva Accords dividing Vietnam along the 17th Parallel. Once French troops withdrew from Indochina, no European power remained to contain Ho Chi Minh’s movement, compelling Washington to take direct responsibility for South Vietnam’s survival.</p>
-<p style="margin: 0 0 8px 0;">Moreover, events inside South Vietnam repeatedly dragged America deeper than Eisenhower or Kennedy planned. Diem’s corrupt rule, harsh treatment of Buddhist peasants, and unpopular Strategic Hamlets fuelled the Vietcong guerrilla insurgency from December 1960, supplied along the Ho Chi Minh Trail. Unable to crush Vietcong punji traps and underground tunnels—and determined to look tough after the Bay of Pigs and Berlin Wall—Kennedy dispatched helicopters, defoliants, Green Berets, and 16,300 advisers before backing Diem’s 1963 overthrow.</p>
-<p style="margin: 0 0 8px 0;">Crucially, these pressures locked together: Domino Theory justified intervention in principle, while French withdrawal and Diem’s failure dictated the scale of US military escalation. Overall, while Dien Bien Phu created the opening and Diem’s weakness forced repeated bailouts, fear of the Domino Theory was the primary underlying reason Washington refused to walk away—turning a post-colonial conflict into an escalating American commitment.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Fear of communism spreading in Asia—expressed through the Domino Theory—was undoubtedly the intellectual foundation driving US involvement in Vietnam between 1954 and 1963. Absorbing the shocks of Mao’s 1949 revolution in China and stalemate in Korea, US leaders refused to treat Vietnam as a local struggle against colonialism. As President Eisenhower warned in April 1954, if Vietnam fell first, neighbouring Laos, Cambodia, and wider Asia would collapse like a row of dominoes. That belief explains why Washington paid nearly eighty per cent of France’s war bill and backed South Vietnam’s Ngo Dinh Diem in cancelling the 1956 Geneva elections to stop Ho Chi Minh winning.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>However, Domino Theory alone does not explain why US involvement escalated from money into 16,300 military personnel by 1963. Equally decisive was the vacuum created by France’s crushing defeat at Dien Bien Phu in May 1954 and the Geneva Accords dividing Vietnam along the 17th Parallel. Once French troops withdrew from Indochina, no European power remained to contain Ho Chi Minh’s movement, compelling Washington to take direct responsibility for South Vietnam’s survival.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Moreover, events inside South Vietnam repeatedly dragged America deeper than Eisenhower or Kennedy planned. Diem’s corrupt rule, harsh treatment of Buddhist peasants, and unpopular Strategic Hamlets fuelled the Vietcong guerrilla insurgency from December 1960, supplied along the Ho Chi Minh Trail. Unable to crush Vietcong punji traps and underground tunnels—and determined to look tough after the Bay of Pigs and Berlin Wall—Kennedy dispatched helicopters, defoliants, Green Berets, and 16,300 advisers before backing Diem’s 1963 overthrow.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>Crucially, these pressures locked together: Domino Theory justified intervention in principle, while French withdrawal and Diem’s failure dictated the scale of US military escalation. Overall, while Dien Bien Phu created the opening and Diem’s weakness forced repeated bailouts, fear of the Domino Theory was the primary underlying reason Washington refused to walk away—turning a post-colonial conflict into an escalating American commitment.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 14–15</span>
         <span class="spec-pill">Part 2.3 &bull; Enquiry 07 &bull; Textbook pp. 16–17</span>
@@ -256,27 +742,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 14):</strong> How did rival military alliances, ICBMs, and the Space Race transform Cold War fear between 1949 and 1969?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 14 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1949–1954</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the nuclear Arms Race escalate dramatically between 1949 and 1954?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>When the USSR tested its first atomic bomb in <strong>August 1949</strong> → ended America’s nuclear shield and sparked an <strong>Arms Race</strong></li><li>America tested its first <strong>hydrogen bomb</strong> in <strong>1952</strong> and Moscow followed in <strong>1953</strong> → hundreds of times stronger than Hiroshima</li><li>America’s fifteen-megaton Castle Bravo test in <strong>March 1954</strong> → spread dangerous radioactive fallout across islands and civilians</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 May 1955</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Moscow announce the formation of the Warsaw Pact in May 1955?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing Soviet tanks, Western powers let West Germany rearm and join NATO on <strong>5 May 1955</strong> → alarmed Moscow deeply</li><li>Nine days later on <strong>14 May 1955</strong>, eight communist states signed the <strong>Warsaw Pact</strong> → placed Eastern armies under Soviet command</li><li>With Tito’s Yugoslavia staying out → the <strong>Warsaw Pact</strong> gave Red Army units legal rights to remain in satellite states</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1957–1960s</div></td>
+        <td style="width: 32%; font-weight: 700;">How did ICBMs and Polaris submarines change the nuclear Arms Race?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>August 1957</strong>, Soviet engineers tested the first ICBM → crossed the globe in thirty minutes instead of slow bombers</li><li>America answered with Minuteman land rockets and submarine-launched <strong>Polaris</strong> missiles in <strong>1960</strong> → guaranteed second-strike survival</li><li>Hidden nuclear submarines meant no side could strike first without total ruin → created Mutually Assured Destruction</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1957–1963</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>4 October 1957</strong>, Sergei Korolev launched <strong>Sputnik</strong> → showed Soviet rockets could also send nuclear ICBMs at US cities</li><li>On <strong>12 April 1961</strong>, Yuri Gagarin became the first human in space aboard Vostok 1 → stunned American pride</li><li>In <strong>1963</strong>, Valentina Tereshkova became the first woman in orbit → gave Khrushchev huge propaganda bragging rights</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1969</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Apollo programme reverse Soviet space prestige by July 1969?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Humiliated by Gagarin and Bay of Pigs → Kennedy vowed in <strong>May 1961</strong> to land on the Moon before <strong>1970</strong></li><li>Congress spent twenty-five billion dollars on NASA’s <strong>Apollo programme</strong> → backed by mathematicians such as Katherine Johnson</li><li>After Korolev died, Apollo 11 landed Armstrong and Aldrin on the Moon on <strong>20 July 1969</strong> → restored US prestige</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 15:</strong><br>
-          &bull; <strong>Source C (US Titan II ICBM Inside Underground Launch Silo (1960s)):</strong> <em>Official US Air Force photograph of a Titan II ICBM silo, 1960s.</em><br>&bull; <strong>Source D (Cosmonaut Yuri Gagarin in Spacesuit Before Vostok 1 (12 April 1961)):</strong> <em>Archival Soviet space programme photograph of Major Yuri Gagarin, April 1961.</em>
+          &bull; <strong>Source C (US Titan II ICBM Inside Underground Launch Silo (1960s)):</strong> <em>Official US Air Force photograph of a Titan II ICBM silo, 1960s.</em><br>&bull; <strong>Source D (Portrait of Cosmonaut Yuri Gagarin in Soviet Air Force Dress Uniform (1961)):</strong> <em>Official Soviet publicity portrait of Yuri Gagarin wearing his Air Force dress uniform and Hero of the Soviet Union Gold Star after Vostok 1, 1961.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">How useful are Sources C and D to a historian studying military and technological rivalry between East and West from 1955 to the 1960s? Explain your answer using Sources C and D and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">How useful are Sources C and D to a historian studying military and technological rivalry between East and West from 1955 to the 1960s? Explain your answer using Sources C and D and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source C—an official 1960s US Air Force photograph of a Titan II ICBM inside its concrete silo—is highly useful for showing how intercontinental rockets transformed nuclear strategy after 1957. Once Soviet ICBMs cut warning times to thirty minutes, America buried land missiles in hardened silos alongside submerged Polaris submarines from 1960. Source C visibly confirms Mutually Assured Destruction (MAD): protected silos guaranteed devastating second-strike retaliation. However, as an American military record, it reveals nothing about Soviet stockpiles or the 1955 Warsaw Pact.</p>
-<p style="margin: 0 0 8px 0;">Source D complements Source C by illustrating the Space Race’s propaganda power. Portraying Major Yuri Gagarin smiling proudly in his decorated Soviet Air Force uniform after orbiting Earth aboard Vostok 1 on 12 April 1961, this official Soviet photograph proves Moscow used space firsts after Sputnik (1957) to claim communist scientific superiority. Yet its celebratory purpose conceals Korolev’s internal struggles and the panic that drove President Kennedy’s $25 billion Apollo Moon programme in May 1961.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources C and D are especially valuable because they prove Space Race rockets and nuclear ICBMs shared the exact same technology, driving both nuclear terror and global prestige.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source C—an official 1960s US Air Force photograph of a Titan II ICBM inside its concrete silo—is highly useful for showing how intercontinental rockets transformed nuclear strategy after 1957. Once Soviet ICBMs cut warning times to thirty minutes, America buried land missiles in hardened silos alongside submerged Polaris submarines from 1960. Source C visibly confirms Mutually Assured Destruction (MAD): protected silos guaranteed devastating second-strike retaliation. However, as an American military record, it reveals nothing about Soviet stockpiles or the 1955 Warsaw Pact.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source D complements Source C by illustrating the Space Race’s propaganda power. Portraying Major Yuri Gagarin smiling proudly in his decorated Soviet Air Force uniform after orbiting Earth aboard Vostok 1 on 12 April 1961, this official Soviet photograph proves Moscow used space firsts after Sputnik (1957) to claim communist scientific superiority. Yet its celebratory purpose conceals Korolev’s internal struggles and the panic that drove President Kennedy’s $25 billion Apollo Moon programme in May 1961.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Overall Judgement</div>
+        <p>Together, Sources C and D are especially valuable because they prove Space Race rockets and nuclear ICBMs shared the exact same technology, driving both nuclear terror and global prestige.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 16–17</span>
         <span class="spec-pill">Part 2.4 &bull; Enquiry 08 &bull; Textbook pp. 18–19</span>
@@ -285,38 +833,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 16):</strong> Why did Khrushchev’s ‘Thaw’ end in Budapest bloodshed in 1956 and wreckage in Moscow in 1960?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1953–Feb 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Khrushchev mean by his ‘Thaw’ and peaceful coexistence in 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>After Stalin died in <strong>1953</strong>, Khrushchev launched his Thaw → pulled troops from Austria in <strong>1955</strong> and preached <strong>peaceful coexistence</strong></li><li>In <strong>February 1956</strong>, Khrushchev’s <strong>Secret Speech</strong> denounced Stalin’s purges and terror → leaked rapidly across Eastern Europe</li><li>Reformers in Poland and Hungary cheered the speech → wrongly believed Moscow would now permit real independence</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Hungarian Uprising erupt in Budapest in October 1956?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rákosi’s falling wages and brutal AVH secret police bred fury → Budapest crowds rose up on <strong>23 October 1956</strong></li><li>Students and workers sawed down Stalin’s bronze statue → fighting erupted as AVH police fired on protesters</li><li>Moscow named moderate <strong>Imre Nagy</strong> Prime Minister → Nagy then promised free elections and Warsaw Pact exit on 1 November</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4 Nov 1956</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Khrushchev crush Hungary in November 1956 while the West watched?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>To protect Moscow’s Warsaw Pact buffer → <strong>200,000</strong> Soviet troops and <strong>4,000</strong> tanks stormed Budapest on <strong>4 November 1956</strong></li><li>Over <strong>2,500</strong> Hungarians died and <strong>200,000</strong> fled abroad → Nagy was later executed under pro-Soviet ruler János Kádár</li><li>Distracted by the <strong>Suez Crisis</strong> and fearing nuclear war → Britain, France, and Eisenhower sent zero help to Hungary</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 May 1960</div></td>
+        <td style="width: 32%; font-weight: 700;">How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Since <strong>1956</strong>, US U-2 spy planes photographed Soviet missile bases from <strong>70,000</strong> feet → thought safe from Soviet fighters</li><li>On <strong>1 May 1960</strong>, a Soviet missile downed CIA pilot Gary Powers → two weeks before the Paris Summit</li><li>Washington claimed a weather plane strayed off course → Khrushchev produced live pilot Powers and spy photos to trap Eisenhower</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">May 1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Paris Peace Summit collapse in May 1960—and what followed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>At Paris on <strong>16 May 1960</strong>, Eisenhower halted U-2 flights → refused Khrushchev’s demand for a full public apology</li><li>Pressured by Kremlin hardliners and Mao’s China → Khrushchev walked out after one session, killing the 1950s Thaw</li><li>Eisenhower cancelled his Moscow visit while Powers was jailed until a <strong>1962</strong> spy swap → left Berlin unsolved for Kennedy</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 17:</strong><br>
           &bull; <strong>Source B (Hungarian Flag With Communist Emblem Cut Out, Budapest (October 1956)):</strong> <em>Fortepan archival street photograph taken in Budapest during the October 1956 Hungarian Uprising.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B shows that the 1956 Hungarian Uprising opposed Soviet control. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B shows that the 1956 Hungarian Uprising opposed Soviet control. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B shows opposition to Soviet rule because Hungarian tricolour flags flying in Budapest in October 1956 have circular holes sliced from their centres, removing the Moscow-backed communist emblem. From contextual knowledge, inspired by Khrushchev’s February 1956 Secret Speech, Budapest students and workers toppled Stalin’s bronze statue and rallied behind Imre Nagy’s call for free elections and leaving the Warsaw Pact.</p>
+          <p class="wagoll-single-p">Source B shows opposition to Soviet rule because Hungarian tricolour flags flying in Budapest in October 1956 have circular holes sliced from their centres, removing the Moscow-backed communist emblem. From contextual knowledge, inspired by Khrushchev’s February 1956 Secret Speech, Budapest students and workers toppled Stalin’s bronze statue and rallied behind Imre Nagy’s call for free elections and leaving the Warsaw Pact.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 3 &bull; Write an Account of How Crisis Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 3 • Write an Account of How Crisis Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the U-2 Crisis in May 1960 became an international crisis that wrecked the Paris Peace Summit. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the U-2 Crisis in May 1960 became an international crisis that wrecked the Paris Peace Summit. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">The May 1960 U-2 Crisis turned secret espionage into a public diplomatic explosion across two rapid stages, wrecking the Paris Peace Summit. Despite hopeful 1959 Camp David talks scheduling a four-power summit in Paris, America continued secret U-2 flights 70,000 feet above Soviet missile sites. When a Soviet missile hit CIA pilot Francis Gary Powers on 1 May 1960—just two weeks before Paris—Washington assumed he was dead and lied that a NASA weather aircraft had strayed off course.</p>
-<p style="margin: 0 0 8px 0;">Consequently, Khrushchev sprang a devastating trap, unveiling Powers alive in Moscow with intact spy cameras and captured survival equipment, exposing President Eisenhower as a liar. Under pressure from Soviet hardliners and China, Khrushchev demanded a full apology in Paris on 16 May 1960. When Eisenhower ended flights yet refused to apologise, Khrushchev stormed out, cancelling Eisenhower’s Moscow visit and killing Khrushchev’s ‘Thaw’.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>The May 1960 U-2 Crisis turned secret espionage into a public diplomatic explosion across two rapid stages, wrecking the Paris Peace Summit. Despite hopeful 1959 Camp David talks scheduling a four-power summit in Paris, America continued secret U-2 flights 70,000 feet above Soviet missile sites. When a Soviet missile hit CIA pilot Francis Gary Powers on 1 May 1960—just two weeks before Paris—Washington assumed he was dead and lied that a NASA weather aircraft had strayed off course.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, Khrushchev sprang a devastating trap, unveiling Powers alive in Moscow with intact spy cameras and captured survival equipment, exposing President Eisenhower as a liar. Under pressure from Soviet hardliners and China, Khrushchev demanded a full apology in Paris on 16 May 1960. When Eisenhower ended flights yet refused to apologise, Khrushchev stormed out, cancelling Eisenhower’s Moscow visit and killing Khrushchev’s ‘Thaw’.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 18–19</span>
         <span class="spec-pill">Part 3.1 &bull; Enquiry 09 &bull; Textbook pp. 20–21</span>
@@ -325,38 +933,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 18):</strong> Why did the Berlin Wall go up in August 1961, and how did it transform East–West relations?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 18 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1949–1961</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did East Germany’s refugee crisis threaten Moscow by 1961?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>West Berlin glowed with Marshall-Aid shops and higher wages → East Berlin suffered shortages and Stasi police surveillance</li><li>With country borders fenced in <strong>1952</strong> → 2.7 million East Germans escaped through Berlin between <strong>1949</strong> and <strong>1961</strong></li><li>Half the nation’s doctors and young engineers fled → Ulbricht warned Moscow in summer <strong>1961</strong> that East Germany faced collapse</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1958–Jun 1961</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Khrushchev’s Vienna ultimatum fail to force the West out?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>November 1958</strong>, Khrushchev demanded Western troops quit West Berlin → warned it should become a demilitarised free city</li><li>At Vienna in <strong>June 1961</strong>, Khrushchev bullied young President Kennedy → threatened to give East Germany Western access routes by December</li><li>Kennedy refused retreat and called up <strong>150,000</strong> reserve soldiers → panicked <strong>30,000</strong> East Germans into fleeing in <strong>July 1961</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">13 Aug 1961</div></td>
+        <td style="width: 32%; font-weight: 700;">How was the construction of the Berlin Wall carried out in August 1961?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Just after midnight on <strong>13 August 1961</strong> → East German troops tore up streets, cut tunnels, and laid barbed wire</li><li>Concrete slabs replaced wire around all ninety-six miles enclosing West Berlin → backed by watchtowers, dogs, and death strips</li><li>Families woke separated on opposite sides → desperate citizens leaped from upper windows before escape routes closed forever</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Oct 1961</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Kennedy accept the Wall yet stand firm at Checkpoint Charlie?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Privately relieved Khrushchev left Western air corridors open → Kennedy launched no military strike and sent <strong>1,500</strong> US soldiers</li><li>On <strong>27 October 1961</strong>, East German guards checked a US diplomat → American and Soviet tanks faced off for sixteen hours</li><li>Kennedy and Khrushchev sent secret back-channel messages → pulled both loaded tank columns back step by step</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1961–1963</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the Berlin Wall’s impact on East-West relations by 1963?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Sealing the border stopped East Germany’s <strong>brain drain</strong> overnight → Moscow dropped its threat to seize West Berlin by force</li><li>With Germany’s split settled in concrete → dangerous crises over Berlin access routes cooled after <strong>October 1961</strong></li><li>Needing guards to trap citizens embarrassed Moscow → Kennedy’s <strong>1963</strong> Berlin speech turned the Wall into a symbol of freedom</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 19:</strong><br>
           &bull; <strong>Source A (East German Border Militia Sealing the Brandenburg Gate (August 1961)):</strong> <em>Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate, August 1961.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source A supports the East German government’s closure of the Berlin border in August 1961. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source A supports the East German government’s closure of the Berlin border in August 1961. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A supports the East German government’s closure by portraying armed workers’ militia (Kampfgruppen) standing in orderly ranks with armoured vehicles across the Brandenburg Gate, framing the August 1961 lockdown as state defence rather than imprisonment. From contextual knowledge, roughly 2.7 million East Germans—including half their doctors and engineers—had fled west by 1961, prompting troops to erect the Berlin Wall on 13 August.</p>
+          <p class="wagoll-single-p">Source A supports the East German government’s closure by portraying armed workers’ militia (Kampfgruppen) standing in orderly ranks with armoured vehicles across the Brandenburg Gate, framing the August 1961 lockdown as state defence rather than imprisonment. From contextual knowledge, roughly 2.7 million East Germans—including half their doctors and engineers—had fled west by 1961, prompting troops to erect the Berlin Wall on 13 August.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 3 &bull; Write an Account of How Crisis Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 3 • Write an Account of How Crisis Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Berlin refugee crisis became an international crisis leading to the construction of the Berlin Wall in 1961. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Berlin refugee crisis became an international crisis leading to the construction of the Berlin Wall in 1961. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">East Germany’s refugee crisis escalated into a dangerous Cold War confrontation leading to the Berlin Wall across two clear stages. Because East Germany’s countryside border was fenced in 1952, Berlin remained an open escape hatch between Stasi surveillance and booming Marshall-Aided West Berlin. By summer 1961, roughly 2.7 million East Germans—including half their doctors and young engineers—had fled west, leaving Walter Ulbricht’s regime near collapse and driving Khrushchev to issue a six-month ultimatum against Western access at the June 1961 Vienna Summit.</p>
-<p style="margin: 0 0 8px 0;">Consequently, superpower defiance worsened panic inside Berlin. When President Kennedy rejected retreat and called up 150,000 reservists, over 30,000 East Germans escaped in July 1961 alone. Unwilling to risk nuclear war by blocking Western routes, Khrushchev let Ulbricht seal East Berlin after midnight on 13 August 1961 with barbed wire and a ninety-six-mile concrete Wall—provoking October’s tank standoff at Checkpoint Charlie.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>East Germany’s refugee crisis escalated into a dangerous Cold War confrontation leading to the Berlin Wall across two clear stages. Because East Germany’s countryside border was fenced in 1952, Berlin remained an open escape hatch between Stasi surveillance and booming Marshall-Aided West Berlin. By summer 1961, roughly 2.7 million East Germans—including half their doctors and young engineers—had fled west, leaving Walter Ulbricht’s regime near collapse and driving Khrushchev to issue a six-month ultimatum against Western access at the June 1961 Vienna Summit.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, superpower defiance worsened panic inside Berlin. When President Kennedy rejected retreat and called up 150,000 reservists, over 30,000 East Germans escaped in July 1961 alone. Unwilling to risk nuclear war by blocking Western routes, Khrushchev let Ulbricht seal East Berlin after midnight on 13 August 1961 with barbed wire and a ninety-six-mile concrete Wall—provoking October’s tank standoff at Checkpoint Charlie.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 20–21</span>
         <span class="spec-pill">Part 3.2 &bull; Enquiry 10 &bull; Textbook pp. 22–23</span>
@@ -365,27 +1033,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 20):</strong> How close did the October 1962 Cuban Missile Crisis push the world to nuclear war?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1959–1960</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Castro’s 1959 Cuban Revolution push Cuba toward Moscow?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>January 1959</strong>, Fidel Castro overthrew US-backed dictator Fulgencio Batista → promised land reform and Cuban independence</li><li>Castro seized US-owned ranches and oil refineries → Eisenhower banned Cuban sugar imports and cut diplomatic ties by <strong>January 1961</strong></li><li>Needing markets and protection → Castro traded sugar with Khrushchev for Soviet oil, tractors, and weapons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Apr 1961</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the failed 1961 Bay of Pigs invasion endanger Cuba?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>17 April 1961</strong>, <strong>1,400</strong> CIA-trained Cuban exiles landed at the <strong>Bay of Pigs</strong> → expected Cubans to rise up</li><li>Villagers stayed loyal and Kennedy cancelled US airstrikes → <strong>20,000</strong> Cuban troops killed over a hundred invaders and captured the rest</li><li>The defeat humiliated Kennedy before Khrushchev → Castro declared himself Marxist-Leninist and asked Moscow for weapons</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">14 Oct 1962</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Khrushchev place nuclear missiles in Cuba in 1962?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Khrushchev placed missiles in Cuba to guard Castro → matched US Turkey missiles and doubled Soviet reach cheaply</li><li>Over summer <strong>1962</strong>, Soviet freighters smuggled <strong>42,000</strong> troops and nuclear warheads → hid missile sites inside Cuban forests</li><li>On <strong>14 October 1962</strong>, a US U-2 plane photographed launch pads at San Cristóbal → triggered Kennedy’s secret <strong>ExComm</strong> crisis talks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">16–28 Oct 1962</div></td>
+        <td style="width: 32%; font-weight: 700;">How close did the thirteen days and naval blockade come to nuclear war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Rejecting <strong>ExComm</strong> calls to bomb Cuba → Kennedy ordered a <strong>naval blockade</strong> called a quarantine and put forces at DEFCON 2</li><li>Soviet ships halted at the blockade line → yet a U-2 plane was shot down over Cuba on Black Saturday</li><li>Under US depth charges aboard submarine B-59 → deputy captain <strong>Vasili Arkhipov</strong> refused to fire a nuclear torpedo</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct 1962–Aug 1963</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the consequences of the Cuban Missile Crisis by 1963?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Khrushchev removed Cuban missiles for a US pledge not to invade Cuba → America secretly agreed to remove Turkey missiles later</li><li>Shaken by slow telegrams during the crisis → capitals built the <strong>1963</strong> Moscow–Washington <strong>Hotline</strong> for instant leader contact</li><li>In <strong>August 1963</strong>, the USA, USSR, and Britain signed the Limited <strong>Test Ban Treaty</strong> → ended open-air and underwater blasts</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 21:</strong><br>
           &bull; <strong>Source A (US Navy Verification Photo: USS Barry &amp; Soviet Freighter Metallurg Anosov (10 November 1962)):</strong> <em>Official U.S. Navy aerial photograph (Patrol Squadron VP-44), showing a P-3A Orion patrol aircraft and destroyer USS Barry (DD-933) monitoring the Soviet cargo ship Metallurg Anosov carrying missiles out of Cuba, 10 November 1962.</em><br>&bull; <strong>Source E (Chairman Khrushchev’s First Personal Letter to President Kennedy (26 October 1962)):</strong> <em>Adapted from Soviet Premier Nikita Khrushchev’s personal cable to President Kennedy, evening of 26 October 1962.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying the ending of the Cuban Missile Crisis in October 1962? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying the ending of the Cuban Missile Crisis in October 1962? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A—an official US Navy photograph taken on 10 November 1962—provides vital evidence of how the crisis ended without war. Showing a P-3A Orion patrol plane and destroyer USS <em>Barry</em> monitoring the Soviet freighter <em>Metallurg Anosov</em> carrying canvas-covered missiles away from Cuba, it confirms Moscow kept Khrushchev’s 28 October pledge. Because Castro barred UN inspectors, sea verification proved crucial after "Black Saturday" (27 October), when a U-2 was downed and Vasili Arkhipov vetoed a nuclear torpedo aboard B-59. Yet because Source A served US military verification and public reassurance, it hides Robert Kennedy’s secret pledge to withdraw US Jupiter missiles from Turkey.</p>
-<p style="margin: 0 0 8px 0;">Source E fills that diplomatic gap as Chairman Khrushchev’s own personal letter sent on 26 October 1962. His plea against pulling "the rope in which you have tied the knot of war" proves genuine Soviet fear of nuclear disaster, proposing withdrawal if America pledged never to invade Cuba—though historians note a harder Kremlin letter on 27 October added Turkey, and Source E conceals Khrushchev’s fear of hardline critics.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources A and E are extraordinarily useful: Source E captures the compromise that unlocked peace, while Source A proves verified withdrawal, paving the way for the 1963 Hotline.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A—an official US Navy photograph taken on 10 November 1962—provides vital evidence of how the crisis ended without war. Showing a P-3A Orion patrol plane and destroyer USS <em>Barry</em> monitoring the Soviet freighter <em>Metallurg Anosov</em> carrying canvas-covered missiles away from Cuba, it confirms Moscow kept Khrushchev’s 28 October pledge. Because Castro barred UN inspectors, sea verification proved crucial after &quot;Black Saturday&quot; (27 October), when a U-2 was downed and Vasili Arkhipov vetoed a nuclear torpedo aboard B-59. Yet because Source A served US military verification and public reassurance, it hides Robert Kennedy’s secret pledge to withdraw US Jupiter missiles from Turkey.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source E fills that diplomatic gap as Chairman Khrushchev’s own personal letter sent on 26 October 1962. His plea against pulling &quot;the rope in which you have tied the knot of war&quot; proves genuine Soviet fear of nuclear disaster, proposing withdrawal if America pledged never to invade Cuba—though historians note a harder Kremlin letter on 27 October added Turkey, and Source E conceals Khrushchev’s fear of hardline critics.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Overall Judgement</div>
+        <p>Together, Sources A and E are extraordinarily useful: Source E captures the compromise that unlocked peace, while Source A proves verified withdrawal, paving the way for the 1963 Hotline.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 22–23</span>
         <span class="spec-pill">Part 3.3 &bull; Enquiry 11 &bull; Textbook pp. 24–25</span>
@@ -394,38 +1124,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 22):</strong> Why did Leonid Brezhnev crush Czechoslovakia’s Prague Spring in August 1968, and what was the Brezhnev Doctrine?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 22 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1967–Jan 1968</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Twenty years of Novotný’s central planning drained living standards → Prague students protesting darkness were beaten in <strong>October 1967</strong></li><li>Alarmed by strikes, the Czechoslovak Communist Party removed Novotný in <strong>January 1968</strong> → elected Slovak reformer <strong>Alexander Dubček</strong></li><li>Moscow accepted Dubček as a lifelong communist raised partly in Russia → did not foresee the <strong>Prague Spring</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Apr–Jul 1968</div></td>
+        <td style="width: 32%; font-weight: 700;">What were Dubček’s 1968 reforms (‘socialism with a human face’)?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Avoiding Hungary’s <strong>1956</strong> walkout → Dubček stressed Czechoslovakia would stay loyal to Moscow and the Warsaw Pact</li><li>Dubček’s <strong>Action Programme</strong> sought <strong>socialism with a human face</strong> → ended censorship, curbed secret police, and allowed Western travel</li><li>Vaculík’s <strong>Two Thousand Words</strong> urged faster democracy → Ulbricht and Gomułka begged Brezhnev to crush reforms before they spread</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">20–21 Aug 1968</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Warsaw Pact invasion (August 1968) crush Czechoslovakia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>20 August 1968</strong>, Brezhnev sent <strong>500,000</strong> Warsaw Pact troops into Czechoslovakia → seized Prague airport and arrested Dubček</li><li>Dubček ordered the Czech army not to fight → citizens painted over street signs and ran pirate radio broadcasts</li><li>Over one hundred civilians died in clashes → Dubček was forced in Moscow to sign a deal ending reforms</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1968–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">What was the Brezhnev Doctrine announced in November 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>November 1968</strong>, the <strong>Brezhnev Doctrine</strong> claimed Moscow’s right → could invade any socialist state drifting toward capitalism</li><li>Hardliner Gustáv Husák replaced Dubček in <strong>April 1969</strong> → restored censorship and sacked half a million party workers</li><li>Student Jan Palach set himself on fire in Wenceslas Square → protested <strong>normalisation</strong> while Soviet tanks guaranteed hardline rule</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the August 1968 invasion affect global Cold War relations?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bogged down in Vietnam, President Johnson condemned the invasion at the UN → took zero military action</li><li>Romania’s Ceaușescu and Yugoslavia’s Tito joined European communist parties → publicly condemned Moscow’s <strong>1968</strong> invasion</li><li>Fearing Brezhnev might use his invasion rule on Beijing → Mao’s China moved closer to Washington by <strong>1972</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #1e3a5f;">
           <strong>Printed Primary Source(s) on Workbook Page 23:</strong><br>
           &bull; <strong>Source C (Unarmed Czech Protesters With National Flag Beside Burning Soviet Vehicle (August 1968)):</strong> <em>Contemporary press photograph taken in central Prague during resistance against the Warsaw Pact invasion, August 1968.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source C opposes the Warsaw Pact invasion of Czechoslovakia in August 1968. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source C opposes the Warsaw Pact invasion of Czechoslovakia in August 1968. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source C demonstrates opposition to the August 1968 invasion by capturing unarmed Czech protesters marching defiantly past a burning Soviet military vehicle in central Prague with their national flag. From contextual knowledge, when Brezhnev sent 500,000 Warsaw Pact troops on 20 August 1968 to crush Dubček’s "socialism with a human face", civilians altered street signs and staged non-violent resistance.</p>
+          <p class="wagoll-single-p">Source C demonstrates opposition to the August 1968 invasion by capturing unarmed Czech protesters marching defiantly past a burning Soviet military vehicle in central Prague with their national flag. From contextual knowledge, when Brezhnev sent 500,000 Warsaw Pact troops on 20 August 1968 to crush Dubček’s &quot;socialism with a human face&quot;, civilians altered street signs and staged non-violent resistance.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 3 &bull; Write an Account of How Crisis Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 3 • Write an Account of How Crisis Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how Alexander Dubček’s Prague Spring became an international crisis in 1968. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how Alexander Dubček’s Prague Spring became an international crisis in 1968. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Czechoslovakia’s 1968 reform experiment escalated into an international crisis across two sharp stages. After economic stagnation and student protests toppled Stalinist Antonín Novotný, Slovak reformer Alexander Dubček took office in January 1968. Despite pledging loyalty to the Warsaw Pact, his April Action Programme ended press, radio, and television censorship and curbed secret-police arrests under "socialism with a human face". Uncensored debate exploded—peaking in Ludvík Vaculík’s <em>Two Thousand Words</em> manifesto—panicking East German leader Walter Ulbricht and Poland’s Gomułka, who begged Leonid Brezhnev to intervene.</p>
-<p style="margin: 0 0 8px 0;">Consequently, Moscow escalated from warnings to armed force. On 20 August 1968, 500,000 Warsaw Pact troops (excluding Romania) invaded, forcing Dubček to reverse reforms after over a hundred civilians died resisting peacefully. In November 1968, Brezhnev announced the Brezhnev Doctrine—claiming Moscow’s right to invade any socialist state—which split world communism as Romania’s Ceaușescu and Mao’s China denounced Soviet aggression.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Czechoslovakia’s 1968 reform experiment escalated into an international crisis across two sharp stages. After economic stagnation and student protests toppled Stalinist Antonín Novotný, Slovak reformer Alexander Dubček took office in January 1968. Despite pledging loyalty to the Warsaw Pact, his April Action Programme ended press, radio, and television censorship and curbed secret-police arrests under &quot;socialism with a human face&quot;. Uncensored debate exploded—peaking in Ludvík Vaculík’s <em>Two Thousand Words</em> manifesto—panicking East German leader Walter Ulbricht and Poland’s Gomułka, who begged Leonid Brezhnev to intervene.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, Moscow escalated from warnings to armed force. On 20 August 1968, 500,000 Warsaw Pact troops (excluding Romania) invaded, forcing Dubček to reverse reforms after over a hundred civilians died resisting peacefully. In November 1968, Brezhnev announced the Brezhnev Doctrine—claiming Moscow’s right to invade any socialist state—which split world communism as Romania’s Ceaușescu and Mao’s China denounced Soviet aggression.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 24–25</span>
         <span class="spec-pill">Part 3.4 &bull; Enquiry 12 &bull; Textbook pp. 26–27</span>
@@ -435,24 +1225,90 @@
         <strong>Enquiry Question (Page 24):</strong> Why did superpowers shift from human-rights tension toward Détente and SALT I by May 1972?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #1e3a5f;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1971</div></td>
+        <td style="width: 32%; font-weight: 700;">What continuing sources of Cold War tension persisted after 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Since <strong>1968</strong>, both superpowers held enough missiles to destroy each other → reached <strong>nuclear parity</strong> stalemate yet stayed hostile</li><li>Moscow armed Hanoi and Arab states after <strong>1967</strong> → Washington bombed Vietnam and armed Israel</li><li>Soviet and Chinese troops clashed along the Ussuri River in <strong>1969</strong> → CIA and KGB spies hunted secrets worldwide</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1968–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Soviet dissidents expose human rights abuses after 1968?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Brezhnev blocked Jewish emigration, jammed Western radio → locked critics in Arctic camps or psychiatric hospitals</li><li>On <strong>25 August 1968</strong>, Natalya Gorbanevskaya and six protesters opposed the Prague invasion in Red Square → arrested by the KGB</li><li><strong>Andrei Sakharov</strong> founded the <strong>1970</strong> Moscow Human Rights Committee → Solzhenitsyn and underground <strong>samizdat</strong> exposed camp abuses</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–Feb 1972</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the main reasons for Détente by 1972?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Bleeding money and unity in Vietnam → Nixon and Kissinger hoped Soviet pressure on Hanoi would aid US exit</li><li>Huge arms bills starved Soviet farms and shops → forced Moscow to buy American grain and Western technology</li><li>In <strong>February 1972</strong>, Nixon visited Mao in Beijing → fearing a China–US tie, Brezhnev eagerly invited Nixon to Moscow</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1969–1972</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Ostpolitik and nuclear parity unlock Détente by 1972?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1969</strong>, West German Chancellor Willy Brandt’s <strong>Ostpolitik</strong> signed treaties with Moscow and Poland → accepted post-<strong>1945</strong> borders</li><li>In <strong>September 1971</strong>, the Four-Power Berlin Agreement secured Western access → eased German tension before Moscow talks</li><li><strong>Nuclear parity</strong> meant costly anti-ballistic shields risked a ruinous new race → Apollo 8’s Earth photo stressed shared survival</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">26 May 1972</div></td>
+        <td style="width: 32%; font-weight: 700;">What did SALT I achieve in May 1972—and what were its limits?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>May 1972</strong>, Nixon became the first serving US president in Moscow → signed <strong>SALT I</strong> deals with Brezhnev</li><li><strong>SALT I</strong> froze land ICBMs and submarine launchers for five years → limited each side to two ABM defensive sites</li><li>Bombers, cruise missiles, and MIRV warheads stayed uncapped → Soviet human rights abuses also persisted beyond <strong>1972</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;Economic problems in the USA and the Soviet Union were the main reason for Détente and SALT I in May 1972.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;Economic problems in the USA and the Soviet Union were the main reason for Détente and SALT I in May 1972.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist diplomatic vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Economic strain inside both the United States and the Soviet Union was undoubtedly a fundamental long-term driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s massive Vietnam War spending had triggered inflation, budget deficits, and furious campus protests, persuading President Richard Nixon and adviser Henry Kissinger that capping nuclear arms would free domestic resources and help extricate America from Vietnam. On the Soviet side, Leonid Brezhnev’s economy was even tighter: heavy military budgets starved farms and consumer shops, leaving Moscow eager to buy American grain and import Western technology to raise living standards.</p>
-<p style="margin: 0 0 8px 0;">However, economic trouble alone does not explain why agreement happened specifically in May 1972 rather than earlier. Equally decisive were shifting nuclear realities. Once the USSR achieved rough nuclear parity by 1969–1970, Moscow could negotiate with Washington as a strategic equal rather than from humiliation, while both sides recognised that hugely expensive anti-ballistic missile (ABM) shields threatened a pointless new spending race. Even Apollo 8’s 1968 photograph of a fragile Earth underscored shared vulnerability in the nuclear age.</p>
-<p style="margin: 0 0 8px 0;">Moreover, skilful diplomacy broke twenty-year logjams across Europe and Asia. West German Chancellor Willy Brandt’s <em>Ostpolitik</em> accepted post-1945 borders with Moscow and Poland, enabling the September 1971 Four-Power Berlin Agreement that settled Western access. Above all, following bloody 1969 Sino-Soviet clashes along the Ussuri River, Nixon’s sensational February 1972 flight to Beijing to meet Mao Zedong terrified Brezhnev with the prospect of a US–Chinese alignment—handing Nixon decisive leverage to clinch SALT I’s five-year ICBM freeze and ABM Treaty in Moscow three months later.</p>
-<p style="margin: 0 0 8px 0;">Crucially, economics and geopolitics reinforced one another: budget fatigue supplied the urgent motive for compromise, while nuclear parity, <em>Ostpolitik</em>, and Nixon’s China card provided the timing and leverage to sign. Overall, while Nixon’s China visit and nuclear parity triggered the May 1972 breakthrough, underlying economic strain in both superpowers remained the strongest continuous force driving Détente.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Introduction — Line of Argument</div>
+        <p>Economic strain inside both the United States and the Soviet Union was undoubtedly a fundamental long-term driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s massive Vietnam War spending had triggered inflation, budget deficits, and furious campus protests, persuading President Richard Nixon and adviser Henry Kissinger that capping nuclear arms would free domestic resources and help extricate America from Vietnam. On the Soviet side, Leonid Brezhnev’s economy was even tighter: heavy military budgets starved farms and consumer shops, leaving Moscow eager to buy American grain and import Western technology to raise living standards.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — Stated Factor</div>
+        <p>However, economic trouble alone does not explain why agreement happened specifically in May 1972 rather than earlier. Equally decisive were shifting nuclear realities. Once the USSR achieved rough nuclear parity by 1969–1970, Moscow could negotiate with Washington as a strategic equal rather than from humiliation, while both sides recognised that hugely expensive anti-ballistic missile (ABM) shields threatened a pointless new spending race. Even Apollo 8’s 1968 photograph of a fragile Earth underscored shared vulnerability in the nuclear age.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Competing Factor</div>
+        <p>Moreover, skilful diplomacy broke twenty-year logjams across Europe and Asia. West German Chancellor Willy Brandt’s <em>Ostpolitik</em> accepted post-1945 borders with Moscow and Poland, enabling the September 1971 Four-Power Berlin Agreement that settled Western access. Above all, following bloody 1969 Sino-Soviet clashes along the Ussuri River, Nixon’s sensational February 1972 flight to Beijing to meet Mao Zedong terrified Brezhnev with the prospect of a US–Chinese alignment—handing Nixon decisive leverage to clinch SALT I’s five-year ICBM freeze and ABM Treaty in Moscow three months later.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Further Criteria</div>
+        <p>Crucially, economics and geopolitics reinforced one another: budget fatigue supplied the urgent motive for compromise, while nuclear parity, <em>Ostpolitik</em>, and Nixon’s China card provided the timing and leverage to sign. Overall, while Nixon’s China visit and nuclear parity triggered the May 1972 breakthrough, underlying economic strain in both superpowers remained the strongest continuous force driving Détente.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #1e3a5f;">
+    <div class="q-card break-page" style="border-color: #1e3a5f;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #1e3a5f;">Printed Pages 26–27 &bull; Open Center-Spine Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across 1945–1972</span>
@@ -537,7 +1393,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Pages 28–29 &bull; Master Consolidation Workout</span>
         <span class="spec-pill">30 Marks Total (p. 28: 14m &bull; p. 29: 16m)</span>
@@ -632,20 +1488,32 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 1 (Divided Village on the Inner-German Border, Mödlareuth (July 1949)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A backs Churchill’s warning by showing a stark wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” beside a narrow village stream in Mödlareuth, separating barefoot children and a uniformed border policeman from a lone neighbour metres away on the opposite bank. From contextual knowledge, Churchill delivered his Fulton Iron Curtain speech on 5 March 1946 alongside Truman after Soviet forces backed rigged coalitions and police control across Poland, Romania, and Bulgaria, splitting Europe into rival blocs.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A backs Churchill’s warning by showing a stark wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” beside a narrow village stream in Mödlareuth, separating barefoot children and a uniformed border policeman from a lone neighbour metres away on the opposite bank. From contextual knowledge, Churchill delivered his Fulton Iron Curtain speech on 5 March 1946 alongside Truman after Soviet forces backed rigged coalitions and police control across Poland, Romania, and Bulgaria, splitting Europe into rival blocs.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 2 (Clifford Berryman Cartoon on US Containment Aid (24 April 1947)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source B opposes critics who wanted America to keep funding the Soviet Union in 1947. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source B mocks critics by showing President Truman and Republican Senator Vandenberg firmly holding a bag marked “$400 MILLION FOR GREECE AND TURKEY / O.K. U.S. SENATE” while ridiculing former Vice-President Henry Wallace begging for “$17,000,000,000 FOR MY RUSSIAN FRIENDS”. From contextual knowledge, following Britain’s February 1947 withdrawal and George Kennan’s Long Telegram, Truman launched containment to block communist advance in the Mediterranean.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source B mocks critics by showing President Truman and Republican Senator Vandenberg firmly holding a bag marked “$400 MILLION FOR GREECE AND TURKEY / O.K. U.S. SENATE” while ridiculing former Vice-President Henry Wallace begging for “$17,000,000,000 FOR MY RUSSIAN FRIENDS”. From contextual knowledge, following Britain’s February 1947 withdrawal and George Kennan’s Long Telegram, Truman launched containment to block communist advance in the Mediterranean.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q3 Write an Account Drill [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how events in Korea between 1950 and 1953 became a major international Cold War crisis. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">The crisis began after Mao’s 1949 Communist Revolution in China and the February 1950 Sino-Soviet Treaty encouraged Stalin to arm Kim Il-sung’s North Korea, which invaded US-backed South Korea across the 38th Parallel on 25 June 1950. Because the USSR was boycotting the UN Security Council over China’s seat, President Truman won UN military intervention and General MacArthur shattered North Korean lines at Inchon in September 1950.</p>
-<p style="margin: 0 0 8px 0;">Tension escalated into direct great-power warfare when UN troops ignored Chinese warnings and marched north toward China’s Yalu River frontier in October 1950. Fearing an American-backed invasion of Manchuria, Mao ordered over 300,000 Chinese soldiers into Korea, driving UN armies south in brutal winter fighting while MacArthur publicly demanded bombing China before Truman sacked him in April 1951.</p>
-<p style="margin: 0 0 8px 0;">Only after Stalin died in 1953 and Eisenhower hinted at nuclear escalation did commanders sign the July 1953 Panmunjom armistice. Korea stayed divided at the 38th Parallel after over three million deaths, while Washington tripled global defence budgets under NSC-68.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 1 — First Factor / Point</div>
+        <p>The crisis began after Mao’s 1949 Communist Revolution in China and the February 1950 Sino-Soviet Treaty encouraged Stalin to arm Kim Il-sung’s North Korea, which invaded US-backed South Korea across the 38th Parallel on 25 June 1950. Because the USSR was boycotting the UN Security Council over China’s seat, President Truman won UN military intervention and General MacArthur shattered North Korean lines at Inchon in September 1950.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Tension escalated into direct great-power warfare when UN troops ignored Chinese warnings and marched north toward China’s Yalu River frontier in October 1950. Fearing an American-backed invasion of Manchuria, Mao ordered over 300,000 Chinese soldiers into Korea, driving UN armies south in brutal winter fighting while MacArthur publicly demanded bombing China before Truman sacked him in April 1951.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #1e3a5f;">
+        <div class="wagoll-para-tag" style="color: #1e3a5f;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Only after Stalin died in 1953 and Eisenhower hinted at nuclear escalation did commanders sign the July 1953 Panmunjom armistice. Korea stayed divided at the 38th Parallel after over three million deaths, while Washington tripled global defence budgets under NSC-68.</p>
+      </div></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">28 + 4 SPaG = 32 Marks Total (Q1: 4m + Q3: 8m + Q4: 16+4 SPaG) &bull; Record on Page 32</span>
@@ -656,30 +1524,83 @@
         <div class="sub-q-header"><span>Page 30 &bull; Q1: Visual Source Analysis (US Navy Verification Photo: USS Barry &amp; Soviet Freighter Metallurg Anosov (10 November 1962)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A suggests the Cuban Missile Crisis ended through closely monitored superpower restraint rather than war. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A clearly proves cautious restraint at sea: an American P-3A Orion patrol plane and destroyer USS <em>Barry</em> track directly alongside the departing Soviet freighter <em>Metallurg Anosov</em>—whose canvas-covered missiles are lashed across its open decks—without firing a single shot. From contextual knowledge, during the thirteen days of October 1962 US bombers reached DEFCON 2, a U-2 was downed on Black Saturday, and Vasili Arkhipov narrowly vetoed a nuclear torpedo—pushing Kennedy and Khrushchev to strike a peaceful deal (public Soviet withdrawal plus secret US Jupiter removal from Turkey).</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A clearly proves cautious restraint at sea: an American P-3A Orion patrol plane and destroyer USS <em>Barry</em> track directly alongside the departing Soviet freighter <em>Metallurg Anosov</em>—whose canvas-covered missiles are lashed across its open decks—without firing a single shot. From contextual knowledge, during the thirteen days of October 1962 US bombers reached DEFCON 2, a U-2 was downed on Black Saturday, and Vasili Arkhipov narrowly vetoed a nuclear torpedo—pushing Kennedy and Khrushchev to strike a peaceful deal (public Soviet withdrawal plus secret US Jupiter removal from Turkey).</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 30 &bull; Q3: Write an Account of an International Crisis [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how East German refugee losses led to an international crisis and the construction of the Berlin Wall in 1961. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis. Level 3 (5–6m): Developed causal explanation linking events to rising tension. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why the event escalated into a wider international crisis.</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">Between 1949 and 1961, East Germany suffered a catastrophic refugee brain drain as around 2.7 million citizens—especially skilled young engineers, doctors, and teachers—walked across Berlin’s open sector border into Marshall-Aided West Berlin. Unable to compete with Western wages and freedom, East German leader Walter Ulbricht warned Moscow his communist state faced economic collapse.</p>
-<p style="margin: 0 0 8px 0;">Tension escalated into a superpower crisis at the June 1961 Vienna Summit, where Khrushchev renewed a six-month ultimatum demanding Western armies quit West Berlin. President Kennedy refused to retreat, increasing US defence funds and calling up 150,000 reservists—spooking over 30,000 more East Germans into fleeing west in July 1961 before the loophole closed.</p>
-<p style="margin: 0 0 8px 0;">Rather than risk war by cutting Western air routes again, Khrushchev authorised East German troops to string barbed wire overnight on 13 August 1961 and build the ninety-six-mile concrete Berlin Wall. Although Checkpoint Charlie saw US and Soviet tanks face off in October 1961, secret diplomacy defused gunfire while handing Moscow a permanent global propaganda defeat.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — First Factor / Point</div>
+        <p>Between 1949 and 1961, East Germany suffered a catastrophic refugee brain drain as around 2.7 million citizens—especially skilled young engineers, doctors, and teachers—walked across Berlin’s open sector border into Marshall-Aided West Berlin. Unable to compete with Western wages and freedom, East German leader Walter Ulbricht warned Moscow his communist state faced economic collapse.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Tension escalated into a superpower crisis at the June 1961 Vienna Summit, where Khrushchev renewed a six-month ultimatum demanding Western armies quit West Berlin. President Kennedy refused to retreat, increasing US defence funds and calling up 150,000 reservists—spooking over 30,000 more East Germans into fleeing west in July 1961 before the loophole closed.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Rather than risk war by cutting Western air routes again, Khrushchev authorised East German troops to string barbed wire overnight on 13 August 1961 and build the ninety-six-mile concrete Berlin Wall. Although Checkpoint Charlie saw US and Soviet tanks face off in October 1961, secret diplomacy defused gunfire while handing Moscow a permanent global propaganda defeat.</p>
+      </div></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 31 &bull; Q4: Statement Evaluation Essay [16 Marks + 4 SPaG]</span><span class="tariff-chip">Level 4 + 4 SPaG</span></div>
         <div class="stem-line">“Economic problems in the USA and the Soviet Union were the main reason for Détente and SALT I in May 1972.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist diplomatic vocabulary).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div><p style="margin: 0 0 8px 0;">Economic strain inside both superpowers was a powerful underlying driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s costly Vietnam War had sparked inflation, budget deficits, and furious campus protests, persuading President Richard Nixon and Henry Kissinger that slowing missile spending was essential. Simultaneously, Soviet industry stagnated under heavy military budgets, leaving farms short of food and Brezhnev eager to buy American grain and import Western technology.</p>
-<p style="margin: 0 0 8px 0;">However, economic trouble alone could not produce agreement without crucial nuclear and geopolitical shifts. After accelerating ICBM construction post-Cuba, the USSR reached rough nuclear parity around 1969–70, allowing Moscow to bargain as an equal while both capitals feared ruinous new Anti-Ballistic Missile (ABM) races. Furthermore, traumatic near-misses during the 1962 Cuban Missile Crisis—producing the 1963 Hotline and Test Ban Treaty—had already proved uncontrolled brinkmanship threatened survival.</p>
-<p style="margin: 0 0 8px 0;">Decisive diplomacy unlocked the breakthrough in 1971–72. West German Chancellor Willy Brandt’s Ostpolitik settled eastern borders and produced the September 1971 Four-Power Berlin Agreement, cooling Europe’s oldest flashpoint. Above all, following violent 1969 Ussuri River border clashes between Soviet and Chinese troops, Nixon’s sensational February 1972 Beijing summit with Mao Zedong terrified Brezhnev with the nightmare of a US–China alignment—giving Nixon decisive leverage in Moscow three months later.</p>
-<p style="margin: 0 0 8px 0;">Overall, economic strain supplied the continuous shared incentive for Détente, while nuclear parity, Ostpolitik, and Nixon’s China card provided the critical timing that brought SALT I’s ICBM freeze and ABM Treaty into force in May 1972 despite continued Soviet human rights abuses against dissidents like Sakharov and Solzhenitsyn.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>Economic strain inside both superpowers was a powerful underlying driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s costly Vietnam War had sparked inflation, budget deficits, and furious campus protests, persuading President Richard Nixon and Henry Kissinger that slowing missile spending was essential. Simultaneously, Soviet industry stagnated under heavy military budgets, leaving farms short of food and Brezhnev eager to buy American grain and import Western technology.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>However, economic trouble alone could not produce agreement without crucial nuclear and geopolitical shifts. After accelerating ICBM construction post-Cuba, the USSR reached rough nuclear parity around 1969–70, allowing Moscow to bargain as an equal while both capitals feared ruinous new Anti-Ballistic Missile (ABM) races. Furthermore, traumatic near-misses during the 1962 Cuban Missile Crisis—producing the 1963 Hotline and Test Ban Treaty—had already proved uncontrolled brinkmanship threatened survival.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Decisive diplomacy unlocked the breakthrough in 1971–72. West German Chancellor Willy Brandt’s Ostpolitik settled eastern borders and produced the September 1971 Four-Power Berlin Agreement, cooling Europe’s oldest flashpoint. Above all, following violent 1969 Ussuri River border clashes between Soviet and Chinese troops, Nixon’s sensational February 1972 Beijing summit with Mao Zedong terrified Brezhnev with the nightmare of a US–China alignment—giving Nixon decisive leverage in Moscow three months later.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, economic strain supplied the continuous shared incentive for Détente, while nuclear parity, Ostpolitik, and Nixon’s China card provided the critical timing that brought SALT I’s ICBM freeze and ABM Treaty into force in May 1972 despite continued Soviet human rights abuses against dissidents like Sakharov and Solzhenitsyn.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by The History Revision Hub.
+    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>

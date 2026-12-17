@@ -29,6 +29,37 @@
       body { padding: 0; background: #ffffff; max-width: none; }
       .q-card { break-inside: avoid; page-break-inside: avoid; }
     }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7f1d1d; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7f1d1d; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
   </style>
 </head>
 <body>
@@ -37,25 +68,104 @@
     <button onclick="window.print()" style="background: #7f1d1d; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700;">Print Mark Scheme &amp; WAGOLLs</button>
   </div>
   
-    <div class="banner" data-department-name="The History Department">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+    <div class="gcse-p1-wrap">
+      <div class="banner" data-department-name="The History Department">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+        </div>
+        <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension: The First World War, 1894–1918 (AQA 8145/1B/A)</h1>
+        <div style="font-size: 0.9rem; color: #e2e8f0;">
+          Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension: The First World War, 1894–1918 (AQA 8145/1B/A)</h1>
-      <div style="font-size: 0.9rem; color: #e2e8f0;">
-        Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
-      </div>
-    </div>
-    <div class="q-card" style="padding: 14px 18px;">
+      
+    <div class="q-card gcse-overview-card" style="border-top: 3.5px solid #7f1d1d;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #7f1d1d;">Printed Front Cover Page 1</span>
-        <span class="spec-pill">Nelson Harding’s July 1914 Cartoon “The Chain of Friendship”</span>
+        <span class="page-pill" style="background: #7f1d1d;">Teacher Overview &amp; Booklet At-a-Glance Map</span>
+        <span class="spec-pill">32p Master Booklet • AQA 8145/1B/A &bull; 12 Enquiries</span>
       </div>
-      <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>Why did the Great War erupt in 1914, lock into four years of stalemate, and end in Allied victory in 1918?</em>
+      <div class="clue-box" style="margin-bottom: 7px;"><strong>Printed Front Cover Page 1 (Nelson Harding’s July 1914 Cartoon “The Chain of Friendship”) — Class Discussion:</strong> <em>Why did the Great War erupt in 1914, lock into four years of stalemate, and end in Allied victory in 1918?</em></div>
+      <div class="overview-intro" style="color: #334155; margin-bottom: 7px;">
+        <strong>How to Use This Teacher Copy:</strong> Each of the 12 enquiries begins on a fresh printable page matching its printed workbook spread, pairing <strong>5-Stage Verso factual cribs</strong> with Level 4 Grade 9 WAGOLLs, followed by the <strong>Master Mind-Map Key (pp. 26–27)</strong>, <strong>Workout Key (pp. 28–29)</strong>, and <strong>Mini-Mock (pp. 30–31)</strong>.
       </div>
+      <table class="level-table" style="margin-top: 0;">
+        <thead><tr><th>Pages</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Alliance System: Triple Alliance, Franco-Russian Alliance &amp; Triple Entente (1894–1914)</td>
+          <td><strong>Alliance System</strong> → <strong>Franco-Russian Alliance</strong>, binding France and Russia against Germany</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Anglo-German Rivalry: Weltpolitik, Colonial Tensions &amp; the Naval Race (1897–1912)</td>
+          <td>Kaiser Wilhelm II → <strong>Weltpolitik</strong>, demanding colonies and global prestige for Germany</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">International Crises: Morocco (1905 &amp; 1911) &amp; the Balkans (1908–1913)</td>
+          <td><strong>Moroccan Crises</strong> → Kaiser’s <strong>Tangier</strong> Landing, testing the new Entente Cordiale</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Outbreak of War: Sarajevo, the July Crisis, Schlieffen Plan &amp; Belgium (1914)</td>
+          <td>Slav nationalism → Assassination on <strong>28 June 1914</strong>, killing the Austrian heir in Bosnia’s capital</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Schlieffen Plan: Reasons for Failure, Marne &amp; Race to the Sea (1914)</td>
+          <td>Russia → Two-Front War Dilemma, prompting a six-week knock-out gamble against France</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">The Western Front: Trench Warfare, War of Attrition &amp; New Technology (1914–1917)</td>
+          <td>Trench warfare → Three-Line Defence-in-Depth, making any single breakthrough nearly impossible</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Key Battles on the Western Front: Verdun, the Somme &amp; Passchendaele (1916–1917)</td>
+          <td><strong>1916</strong> → German Assault on Verdun, testing <strong>Falkenhayn</strong>’s attrition gamble</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">The Wider War: Gallipoli (1915), Other Fronts &amp; the War at Sea (1914–1917)</td>
+          <td><strong>Gallipoli Campaign</strong> → Gallipoli Landings, attempting to knock out Ottoman Turkey</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 18–19</td>
+          <td style="width: 34%; font-weight: 700;">Changes in the Allied Forces: Bolshevik Revolution, Brest-Litovsk &amp; US Entry (1917–1918)</td>
+          <td><strong>Bolshevik Revolution</strong> → Bolshevik Revolution, seizing power on a promise of peace</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 20–21</td>
+          <td style="width: 34%; font-weight: 700;">Military Developments in 1918: Ludendorff’s Spring Offensive (March–July 1918)</td>
+          <td><strong>Ludendorff</strong> → Transfer of 50+ Eastern Front Divisions, creating Germany’s final offensive</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 22–23</td>
+          <td style="width: 34%; font-weight: 700;">Military Developments in 1918: Battle of Amiens, Combined Arms &amp; Hundred Days</td>
+          <td><strong>Marshal Ferdinand Foch</strong> → <strong>Battle of Amiens</strong>, shattering German morale in hours</td>
+        </tr>
+
+        <tr>
+          <td style="width: 72px; font-weight: 800; white-space: nowrap;">pp. 24–25</td>
+          <td style="width: 34%; font-weight: 700;">Germany Surrenders: Naval Blockade, Kiel Mutiny, Abdication &amp; Armistice (1918)</td>
+          <td>British naval blockade → Four-Year North Sea Blockade, culminating in home-front starvation by <strong>1918</strong></td>
+        </tr></tbody>
+      </table>
     </div>
-    <div class="q-card">
+    </div>
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 2–3</span>
         <span class="spec-pill">Part 1.1 &bull; Enquiry 01 &bull; Textbook pp. 4–5</span>
@@ -64,38 +174,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 2):</strong> How did the Alliance System divide Europe into two armed camps between 1894 and 1914?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 2 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1882–1894</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Alliance System</strong> → <strong>Franco-Russian Alliance</strong>, binding France and Russia against Germany</li><li><strong>Triple Alliance</strong> → By the 1890s, Europe’s great powers were bound together by the <strong>Alliance System</strong></li><li><strong>1894</strong> → In <strong>1882</strong>, Germany, Austria-Hungary, and Italy had signed the defensive <strong>Triple Alliance</strong></li><li><strong>Franco-Russian Alliance</strong> → Replaced flexible nineteenth-century diplomacy with two suspicious military blocs</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1894–1904</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Britain abandon Splendid Isolation and sign the Entente Cordiale in 1904?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Splendid Isolation</strong> → <strong>Entente Cordiale</strong>, ending centuries of Anglo-French colonial hostility</li><li><strong>1904</strong> → Throughout the late nineteenth century, Britain had avoided European alliances under a policy called <strong>Splendid Isolation</strong></li><li><strong>Entente Cordiale</strong> → Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels</li><li>Boer War → Drew Britain away from global neutrality toward close diplomatic partnership with France</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1907</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1907 Anglo-Russian Agreement complete the Triple Entente?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1907</strong> → Anglo-Russian Agreement, completing the <strong>Triple Entente</strong></li><li>Anglo-Russian Agreement → For decades, Britain and Russia had clashed over Central Asia, especially threats to British India</li><li><strong>Triple Entente</strong> → Yet Russia’s humiliating defeat by Japan in <strong>1905</strong> weakened Russian power and alarmed London about Germany’s rising influence</li><li>Entente → Locked Britain, France, and Russia into a counter-bloc facing Germany and Austria-Hungary</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1907–1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did German leaders fear encirclement by Britain, France, and Russia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>fear of <strong>encirclement</strong> → German Encirclement Panic, viewing the <strong>Triple Entente</strong> as an offensive ring</li><li>mutual suspicion → While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap</li><li><strong>two-front war</strong> → From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called</li><li>secret war plans → Encouraged generals to prepare rapid mobilisation plans rather than flexible diplomacy</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did rival alliances make a major war across Europe harder to contain?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>blank-cheque loyalty → Chain-Reaction Commitments, turning regional quarrels into continental standoffs</li><li>prestige → Before <strong>1914</strong>, many politicians claimed that two equal alliances deterred war through a balance of power</li><li>alliance domino effect → Yet in reality, alliances bred recklessness</li><li>continental war → Meant no great power dared back down in a crisis without losing its allies</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 3:</strong><br>
           &bull; <strong>Source B (Sir Eyre Crowe’s Foreign Office Memorandum on Britain and Germany (1 January 1907)):</strong> <em>Adapted from a confidential Foreign Office memorandum by senior British official Sir Eyre Crowe, January 1907.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B supports British cooperation with France and Russia. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B supports British cooperation with France and Russia. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B supports British cooperation with France and Russia because Foreign Office official Sir Eyre Crowe warns in January 1907 that allowing Germany to dominate France would leave British independence and its maritime empire "at Berlin’s mercy". After diplomatic isolation during the 1899–1902 Boer War and rising German naval power, Britain had already signed the 1904 Entente Cordiale and completed the Triple Entente in August 1907.</p>
+          <p class="wagoll-single-p">Source B supports British cooperation with France and Russia because Foreign Office official Sir Eyre Crowe warns in January 1907 that allowing Germany to dominate France would leave British independence and its maritime empire &quot;at Berlin’s mercy&quot;. After diplomatic isolation during the 1899–1902 Boer War and rising German naval power, Britain had already signed the 1904 Entente Cordiale and completed the Triple Entente in August 1907.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Alliance System divided Europe into rival camps between 1894 and 1914. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Alliance System divided Europe into rival camps between 1894 and 1914. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between 1894 and 1907, defensive treaties hardened Europe into two suspicious blocs. First, France ended the isolation imposed by the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy by signing the 1894 Franco-Russian Alliance. Backed by French loans for Russian railways, both powers pledged mutual aid if Germany attacked, forcing Berlin to plan for a two-front war. Britain then abandoned Splendid Isolation after Boer War loneliness and German naval building, settling colonial disputes through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement to form the Triple Entente.</p>
-<p style="margin: 0 0 8px 0;">Consequently, mutual suspicion poisoned diplomacy between 1907 and 1914. Convinced the Triple Entente formed an iron ring of encirclement while Italy's loyalty wavered, Germany backed Austria-Hungary recklessly. Meanwhile, the 1912 Anglo-French naval agreement and strict railway mobilisation timetables ensured local disputes could drag every great power into war.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between 1894 and 1907, defensive treaties hardened Europe into two suspicious blocs. First, France ended the isolation imposed by the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy by signing the 1894 Franco-Russian Alliance. Backed by French loans for Russian railways, both powers pledged mutual aid if Germany attacked, forcing Berlin to plan for a two-front war. Britain then abandoned Splendid Isolation after Boer War loneliness and German naval building, settling colonial disputes through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement to form the Triple Entente.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, mutual suspicion poisoned diplomacy between 1907 and 1914. Convinced the Triple Entente formed an iron ring of encirclement while Italy&#39;s loyalty wavered, Germany backed Austria-Hungary recklessly. Meanwhile, the 1912 Anglo-French naval agreement and strict railway mobilisation timetables ensured local disputes could drag every great power into war.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 4–5</span>
         <span class="spec-pill">Part 1.2 &bull; Enquiry 02 &bull; Textbook pp. 6–7</span>
@@ -104,27 +274,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 4):</strong> Why did Kaiser Wilhelm II’s Weltpolitik and the naval race turn Britain into Germany’s rival?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 4 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1897–1904</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Kaiser Wilhelm II aim to achieve through Weltpolitik?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kaiser Wilhelm II → <strong>Weltpolitik</strong>, demanding colonies and global prestige for Germany</li><li><strong>Weltpolitik</strong> → Until <strong>1890</strong>, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion</li><li>Kaiser Wilhelm IIs foreign → That caution ended when young Kaiser Wilhelm II dismissed Bismarck and took personal charge</li><li>Splendid Isolation → Replaced Bismarck’s cautious continental diplomacy with unpredictable global ambition</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1884–1911</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did colonial tensions grow between Germany, Britain, and France?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>colonial tensions → Scramble for Remaining Colonies, sparking suspicion across Africa and the Pacific</li><li>German latecomer empire → Because Germany unified only in <strong>1871</strong>, it arrived late to Europe’s scramble for empires</li><li>Tanganyika &amp; Namibia → Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable</li><li>Berlin-Baghdad Railway → Turned distant overseas frontiers into constant friction between European cabinets</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1898–1905</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Admiral Tirpitz</strong> → <strong>German Naval Laws</strong>, ordering a massive North Sea battle fleet</li><li><strong>German Naval Laws</strong> → Nothing alarmed Britain more than Germany’s decision to challenge the seas</li><li>Risk Theory → In <strong>1898</strong> and <strong>1900</strong>, Admiral Tirpitz persuaded the German Reichstag to pass the <strong>German Naval Laws</strong>, ordering dozens</li><li>High Seas Fleet → Directly challenged Britain’s island survival and two-power naval standard</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1906–1912</div></td>
+        <td style="width: 32%; font-weight: 700;">How did HMS Dreadnought intensify the Anglo-German naval race after 1906?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1906</strong> → Launch of <strong>HMS Dreadnought</strong>, wiping out every older battleship overnight</li><li><strong>HMS Dreadnought</strong> → In <strong>February 1906</strong>, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat</li><li><strong>Anglo-German naval race</strong> → Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight</li><li>We Want Eight → Turned battleship construction into a bitter public contest that soured British opinion</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1907–1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did European rearmament by 1914 increase the likelihood of war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>European <strong>rearmament</strong> → Continental Conscription &amp; Defence Spending Surge</li><li><strong>Krupp</strong> artillery → Alongside warships, European <strong>rearmament</strong> exploded across the continent on land</li><li>Russian railways → Between <strong>1910</strong> and <strong>1914</strong>, military spending jumped by <strong>73%</strong> in Germany and roughly 40% in Russia</li><li>Three-Year Service Law → Left every major army expanded, armed, and eager to strike before rivals grew stronger</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 5:</strong><br>
           &bull; <strong>Source C (Louis M. Glackens, &quot;No Limit&quot; (Puck Magazine, 22 September 1909)):</strong> <em>Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.</em><br>&bull; <strong>Source E (Admiral Tirpitz Defends the German Naval Laws (Memoirs, 1919)):</strong> <em>Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources C and E. How useful are Sources C and E to a historian studying the causes and nature of the Anglo-German naval race? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources C and E. How useful are Sources C and E to a historian studying the causes and nature of the Anglo-German naval race? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source C is highly useful for revealing international alarm at the nature of the naval race by September 1909. Showing Kaiser Wilhelm II, John Bull, Japan, and Uncle Sam raising stakes with dreadnoughts under "No Limit" accurately reflects how Britain's 1906 launch of HMS Dreadnought wiped out older fleets and triggered Britain's 1909 "We want eight!" panic. As an American <em>Puck</em> magazine cover, it avoids European wartime bias, though its satire treats Britain's vital protection of island food imports as mere gambling.</p>
-<p style="margin: 0 0 8px 0;">Source E is equally valuable because Grand Admiral Tirpitz authored the 1898 and 1900 German Naval Laws. His explanation of a "Risk Fleet" accurately captures Germany's strategy of deterring a Royal Navy blockade to force equal respect. Published in 1919 after German defeat, his memoirs clearly seek to deflect war blame and disguise <em>Weltpolitik</em> ambitions, yet they remain indispensable for understanding Berlin's own strategic mindset—which ultimately drove Britain out of Splendid Isolation.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources C and E are strongly complementary: Source C captures the spiralling global arms race of 1909, while Source E exposes the self-justifying naval doctrine that provoked British fear.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source C is highly useful for revealing international alarm at the nature of the naval race by September 1909. Showing Kaiser Wilhelm II, John Bull, Japan, and Uncle Sam raising stakes with dreadnoughts under &quot;No Limit&quot; accurately reflects how Britain&#39;s 1906 launch of HMS Dreadnought wiped out older fleets and triggered Britain&#39;s 1909 &quot;We want eight!&quot; panic. As an American <em>Puck</em> magazine cover, it avoids European wartime bias, though its satire treats Britain&#39;s vital protection of island food imports as mere gambling.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source E is equally valuable because Grand Admiral Tirpitz authored the 1898 and 1900 German Naval Laws. His explanation of a &quot;Risk Fleet&quot; accurately captures Germany&#39;s strategy of deterring a Royal Navy blockade to force equal respect. Published in 1919 after German defeat, his memoirs clearly seek to deflect war blame and disguise <em>Weltpolitik</em> ambitions, yet they remain indispensable for understanding Berlin&#39;s own strategic mindset—which ultimately drove Britain out of Splendid Isolation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Overall Judgement</div>
+        <p>Together, Sources C and E are strongly complementary: Source C captures the spiralling global arms race of 1909, while Source E exposes the self-justifying naval doctrine that provoked British fear.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 6–7</span>
         <span class="spec-pill">Part 1.3 &bull; Enquiry 03 &bull; Textbook pp. 8–9</span>
@@ -133,38 +365,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 6):</strong> How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 6 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1905–1906</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the First Moroccan Crisis (1905–06) backfire on Germany?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Moroccan Crises</strong> → Kaiser’s <strong>Tangier</strong> Landing, testing the new Entente Cordiale</li><li><strong>Tangier</strong> → In <strong>1905</strong>, Germany launched the first of two <strong>Moroccan Crises</strong> to test whether Britain would truly stand by</li><li><strong>Algeciras</strong> → Riding a white horse into the port of <strong>Tangier</strong>, Kaiser Wilhelm II declared Morocco an independent nation and</li><li><strong>Tangier</strong> <strong>1905</strong> → Left Germany diplomatically isolated and pushed Britain and France into secret military talks</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1911</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the 1911 Agadir crisis unite Britain and France against Germany?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Agadir</strong> → Dispatch of SMS Panther to Agadir, triggering war scares in London</li><li><strong>Agadir</strong> <strong>1911</strong> → Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez</li><li>SMS Panther → Germany immediately sent the gunboat SMS Panther to the Moroccan Atlantic port of <strong>Agadir</strong>, demanding huge chunks of</li><li><strong>Mansion House speech</strong> → Convinced Britain that Germany sought Atlantic naval bases and hardened Anglo-French planning</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1908–1909</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Balkan Crises → Austrian Annexation of Bosnia-Herzegovina, humiliating Serbia and Russia</li><li>Serbia → While Morocco poisoned western Europe, explosive Balkan Crises tore at the south-east</li><li><strong>Slav nationalism</strong> → As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads</li><li><strong>Bosnian Crisis</strong> → Left Russia determined never to back down again and pushed Serbian nationalists into terror plots</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1912–1913</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Balkan Wars of 1912–13 alarm Austria-Hungary?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>First and Second Balkan → Two <strong>Balkan Wars</strong>, doubling Serbia’s size and alarm in Vienna</li><li>Balkan League → Chaos deepened during the First and Second <strong>Balkan Wars</strong></li><li>Serbia doubled → First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of</li><li>Austrian dread → Turned Serbia into an emboldened regional rival determined to challenge Austria-Hungary next</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1913–1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Moroccan and Balkan crises change relations from 1905 to 1913?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>impact on international relations → Moroccan gambles and <strong>Balkan wars</strong> cemented British-French planning while binding Berlin to Austria-Hungary</li><li>Russian rearmament → Looking back across <strong>1905</strong> to <strong>1913</strong>, the impact on international relations was unmistakable</li><li>Entente solidarity → Germany’s Moroccan gambles failed to split Britain and France; instead, they accelerated joint British-French army and navy planning</li><li>Austrian urgency → International relations hardened from <strong>1905</strong> to <strong>1913</strong>, leaving Europe braced for the next spark</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 7:</strong><br>
           &bull; <strong>Source B (Leonard Raven-Hill, &quot;The Boiling Point&quot; (Punch, 2 October 1912)):</strong> <em>Political cartoon by Leonard Raven-Hill in Punch, 2 October 1912, on the eve of the First Balkan War.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B suggests that European leaders saw the Balkans as a dangerous threat to peace in 1912. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B suggests that European leaders saw the Balkans as a dangerous threat to peace in 1912. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B shows leaders feared the Balkans could explode into European war by depicting five great powers—including Britain, Germany, and Austria—pressing nervously on the lid of a steaming cauldron labelled "Balkan Troubles". Published in <em>Punch</em> on 2 October 1912 as the First Balkan War began, it reflects genuine dread that Slav nationalism and Austro-Russian rivalry since the 1908 Bosnian Crisis could pull rival alliances into conflict.</p>
+          <p class="wagoll-single-p">Source B shows leaders feared the Balkans could explode into European war by depicting five great powers—including Britain, Germany, and Austria—pressing nervously on the lid of a steaming cauldron labelled &quot;Balkan Troubles&quot;. Published in <em>Punch</em> on 2 October 1912 as the First Balkan War began, it reflects genuine dread that Slav nationalism and Austro-Russian rivalry since the 1908 Bosnian Crisis could pull rival alliances into conflict.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Moroccan Crises of 1905 and 1911 increased international tension in Europe. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Moroccan Crises of 1905 and 1911 increased international tension in Europe. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between 1905 and 1911, two German challenges in Morocco backfired, hardening Europe's rival camps. First, in March 1905 Kaiser Wilhelm II visited Tangier to champion Moroccan independence and test the 1904 Entente Cordiale. Rather than breaking Anglo-French friendship, German pressure united Britain, Russia, Spain, and Italy behind France at the 1906 Algeciras Conference. Left with only Austria-Hungary's support, Berlin felt encircled while London and Paris began secret army staff talks.</p>
-<p style="margin: 0 0 8px 0;">Suspicion escalated sharply in July 1911 when French troops entered Fez and Germany sent the gunboat <em>SMS Panther</em> to Agadir, demanding French Congo land. Fearing Germany sought an Atlantic naval base threatening shipping lanes, David Lloyd George warned in his Mansion House speech that Britain would fight. Settling for small Congo swamps, Germany grew more resentful while Britain and France sealed the 1912 naval agreement.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between 1905 and 1911, two German challenges in Morocco backfired, hardening Europe&#39;s rival camps. First, in March 1905 Kaiser Wilhelm II visited Tangier to champion Moroccan independence and test the 1904 Entente Cordiale. Rather than breaking Anglo-French friendship, German pressure united Britain, Russia, Spain, and Italy behind France at the 1906 Algeciras Conference. Left with only Austria-Hungary&#39;s support, Berlin felt encircled while London and Paris began secret army staff talks.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Suspicion escalated sharply in July 1911 when French troops entered Fez and Germany sent the gunboat <em>SMS Panther</em> to Agadir, demanding French Congo land. Fearing Germany sought an Atlantic naval base threatening shipping lanes, David Lloyd George warned in his Mansion House speech that Britain would fight. Settling for small Congo swamps, Germany grew more resentful while Britain and France sealed the 1912 naval agreement.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 8–9</span>
         <span class="spec-pill">Part 1.4 &bull; Enquiry 04 &bull; Textbook pp. 10–11</span>
@@ -174,24 +466,90 @@
         <strong>Enquiry Question (Page 8):</strong> How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 8 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">28 Jun 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Slav nationalism → Assassination on <strong>28 June 1914</strong>, killing the Austrian heir in Bosnia’s capital</li><li><strong>Black Hand</strong> → By <strong>1914</strong>, Slav nationalism had poisoned relations between Serbia and Austria-Hungary</li><li>Archduke Franz Ferdinand → In Belgrade, Serbian officers secretly funded the <strong>Black Hand</strong>, sworn to tear Bosnia from Vienna</li><li><strong>Gavrilo Princip</strong> → Gave Vienna the long-sought pretext to settle scores with Serbia by force</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5–23 Jul 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the German Blank Cheque push Austria-Hungary into war with Serbia?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Blank Cheque</strong> → German Blank Cheque and Vienna’s impossible July <strong>Ultimatum</strong></li><li><strong>July Crisis</strong> → Shocked monarchs across Europe expected Austria-Hungary to punish the <strong>Black Hand</strong></li><li>48-hour <strong>ultimatum</strong> → Yet Vienna delayed for nearly a month to secure German backing first</li><li>Austria declares war → Encouraged Vienna to reject diplomacy and launch a punitive war against Serbia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">29 Jul–1 Aug 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Russian mobilisation in July trigger German declarations of war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>mobilisation</strong> → Russian General Mobilisation, activating Germany’s Schlieffen timetable</li><li>declarations of war → Remembering its <strong>1908</strong> Bosnian humiliation, Russia refused to abandon Serbia</li><li><strong>Schlieffen Plan</strong> → On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong> —calling millions of reservists to railway stations</li><li>Russian <strong>mobilisation</strong> → Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">4 Aug 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Germany’s invasion of neutral Belgium bring Britain into the war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Schlieffen Plan</strong> → German Invasion of Neutral Belgium, violating the <strong>1839</strong> Treaty of London</li><li>neutral Belgium → Under the <strong>Schlieffen Plan</strong>, Germany aimed to defeat France in six weeks by bypassing heavy French border forts</li><li>invasion → On 2 August, Berlin demanded free passage for German troops</li><li><strong>1839</strong> Treaty of London → United a divided British Cabinet behind entering a continental war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do historians still disagree over who was most to blame for war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Fischer thesis vs Sleepwalkers → August Guns &amp; Cheering Crowds, plunging Europe into four years of world war</li><li><strong>Blank Cheque</strong> → Within weeks of Sarajevo, five great powers and their global empires were locked in war</li><li>Russian <strong>mobilisation</strong> → Historians still argue fiercely over blame</li><li>shared blame → Set the Central Powers against the Triple Entente across every continent by late August</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 9 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 9 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;The German Blank Cheque was the main reason the assassination of Archduke Franz Ferdinand escalated into a European war in August 1914.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;The German Blank Cheque was the main reason the assassination of Archduke Franz Ferdinand escalated into a European war in August 1914.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Germany's 5 July 1914 Blank Cheque was arguably the decisive escalator that turned a Balkan assassination into a European war. Without Kaiser Wilhelm II's unconditional pledge of military backing even if Russia intervened, a cautious Austria-Hungary could scarcely have risked war against Russia's vast army. Emboldened by Berlin, Vienna waited nearly a month before delivering an intentionally humiliating 48-hour ultimatum on 23 July—demanding Austrian police inside Serbia—and declared war on 28 July even after Belgrade accepted nine of ten demands. Yet the Blank Cheque did not create the Austro-Serbian conflict itself, nor alone force Britain and France to fight.</p>
-<p style="margin: 0 0 8px 0;">Deep-rooted Slav nationalism and Austrian imperial fear provided both the spark and Vienna's determination to strike. After the 1908 Bosnian Crisis and 1912–13 Balkan Wars nearly doubled Serbia's territory and population, Serbian intelligence officers secretly funded the Black Hand, enabling nineteen-year-old Gavrilo Princip to shoot Archduke Franz Ferdinand and his wife Sophie in Sarajevo on 28 June 1914. Austrian leaders chose war on 28 July and shelled Belgrade on 29 July because they believed sparing Serbia would tear apart their multi-ethnic empire.</p>
-<p style="margin: 0 0 8px 0;">Once fighting began, Russian mobilisation and Germany's inflexible Schlieffen Plan chained Europe's alliances into general war. Remembering its 1908 Bosnian humiliation, Russia ordered full mobilisation on 30 July to protect Serbia. Because Berlin's generals insisted mobilisation meant war—needing to knock out France in six weeks before slow Russian railways gathered troops—Germany declared war on Russia (1 August) and France (3 August). Invading neutral Belgium on 4 August after King Albert I refused passage violated the 1839 Treaty of London, dismissed as a "scrap of paper", uniting Britain behind war alongside Channel coast security and 1912 Entente obligations.</p>
-<p style="margin: 0 0 8px 0;">Overall, Europe "sleepwalked" through multiple miscalculations by Belgrade, Vienna, St Petersburg, and London, yet Germany's Blank Cheque was the single most critical turning point. It unlocked Austria's war against Serbia, triggering Russian mobilisation and the Schlieffen Plan timetable that dragged all five great powers into August 1914.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Introduction — Line of Argument</div>
+        <p>Germany&#39;s 5 July 1914 Blank Cheque was arguably the decisive escalator that turned a Balkan assassination into a European war. Without Kaiser Wilhelm II&#39;s unconditional pledge of military backing even if Russia intervened, a cautious Austria-Hungary could scarcely have risked war against Russia&#39;s vast army. Emboldened by Berlin, Vienna waited nearly a month before delivering an intentionally humiliating 48-hour ultimatum on 23 July—demanding Austrian police inside Serbia—and declared war on 28 July even after Belgrade accepted nine of ten demands. Yet the Blank Cheque did not create the Austro-Serbian conflict itself, nor alone force Britain and France to fight.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Stated Factor</div>
+        <p>Deep-rooted Slav nationalism and Austrian imperial fear provided both the spark and Vienna&#39;s determination to strike. After the 1908 Bosnian Crisis and 1912–13 Balkan Wars nearly doubled Serbia&#39;s territory and population, Serbian intelligence officers secretly funded the Black Hand, enabling nineteen-year-old Gavrilo Princip to shoot Archduke Franz Ferdinand and his wife Sophie in Sarajevo on 28 June 1914. Austrian leaders chose war on 28 July and shelled Belgrade on 29 July because they believed sparing Serbia would tear apart their multi-ethnic empire.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Competing Factor</div>
+        <p>Once fighting began, Russian mobilisation and Germany&#39;s inflexible Schlieffen Plan chained Europe&#39;s alliances into general war. Remembering its 1908 Bosnian humiliation, Russia ordered full mobilisation on 30 July to protect Serbia. Because Berlin&#39;s generals insisted mobilisation meant war—needing to knock out France in six weeks before slow Russian railways gathered troops—Germany declared war on Russia (1 August) and France (3 August). Invading neutral Belgium on 4 August after King Albert I refused passage violated the 1839 Treaty of London, dismissed as a &quot;scrap of paper&quot;, uniting Britain behind war alongside Channel coast security and 1912 Entente obligations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, Europe &quot;sleepwalked&quot; through multiple miscalculations by Belgrade, Vienna, St Petersburg, and London, yet Germany&#39;s Blank Cheque was the single most critical turning point. It unlocked Austria&#39;s war against Serbia, triggering Russian mobilisation and the Schlieffen Plan timetable that dragged all five great powers into August 1914.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 10–11</span>
         <span class="spec-pill">Part 2.1 &bull; Enquiry 05 &bull; Textbook pp. 12–13</span>
@@ -200,38 +558,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 10):</strong> Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 10 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1905–1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Count Schlieffen design Germany’s risky two-front war plan?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Russia → Two-Front War Dilemma, prompting a six-week knock-out gamble against France</li><li><strong>Schlieffen Plan</strong> → Following the <strong>1894</strong> Franco-Russian Alliance, German Chief of Staff Count Alfred von Schlieffen spent years solving Germany’s two-front</li><li>France → France’s eastern frontier was guarded by mighty concrete forts, so attacking directly would take months</li><li>reasons for the plan → Gambled everything on unrealistic railway speed and weak resistance</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Moltke’s changes and Belgian resistance weaken the German advance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Moltke</strong> → Fierce Belgian Resistance at <strong>Liège</strong>, wrecking German timetables from week one</li><li>Belgian resistance → Before <strong>1914</strong>, Schlieffen’s cautious successor, Helmuth von <strong>Moltke</strong>, made fatal alterations</li><li><strong>Liège</strong> → Fearing a French attack into Alsace-Lorraine and a Russian raid into East Prussia, he weakened the critical Belgian</li><li>Moltkes alterations → Slowed Germany’s right wing and exhausted infantry before they even reached France</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the BEF at Mons and Russian mobilisation derail Germany’s plan?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>BEF → BEF Delay at Mons &amp; 10-Day Russian Advance into East Prussia</li><li>Mons → Invading Belgium had brought Britain into the war, and its small professional army—the BEF—landed in France within days</li><li>rapid Russian mobilisation → At Mons on 23 August, outnumbered British riflemen fired fifteen aimed rounds per minute</li><li>BEF at Mons → Forced <strong>Moltke</strong> to pull vital divisions west-to-east right before the decisive Paris battle</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">5–12 Sep 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was the Battle of the Marne (September 1914) a decisive turning point?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Battle of the Marne</strong> → Battle of the Marne, pushing German armies back to the Aisne</li><li>Paris taxis → By early <strong>September 1914</strong>, German advance columns were starving, footsore, and hundreds of miles ahead of destroyed Belgian</li><li>supply exhaustion → Lacking men to loop west around Paris, General Kluck turned east of the capital, opening a dangerous 30-mile</li><li>30-mile gap → Ended all German hopes of a quick six-week victory in France</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sep–Nov 1914</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Race to the Sea create permanent trench stalemate in autumn 1914?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Race to the Sea</strong> → Race to the Sea &amp; First Battle of Ypres, locking a continuous trench line</li><li><strong>trench stalemate</strong> → Neither side planned to live underground for years</li><li><strong>Western Front</strong> → When Allied attacks stalled on high chalk ridges along the Aisne, both armies launched the Race to the</li><li>Ypres &amp; Channel ports → Ended mobile warfare and condemned Europe to nearly four years of trench deadlock</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 11:</strong><br>
           &bull; <strong>Source B (Gutted Ruins of the University Library of Louvain, Belgium (August 1914)):</strong> <em>Contemporary 1914 archival photograph showing the destruction of Louvain Library, Belgium.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B shows that Germany’s invasion caused severe destruction in Belgium in August 1914. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B shows that Germany’s invasion caused severe destruction in Belgium in August 1914. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B demonstrates the severe destruction caused by Germany’s August 1914 invasion of Belgium. The photograph reveals the roofless stone arches, bent beams, and deep mounds of masonry rubble inside Louvain University Library after German troops burned its medieval manuscripts. Contextually, Germany’s Schlieffen Plan gambled on crossing neutral Belgium rapidly, so eleven days of resistance at Liège and wrecked railways provoked fierce German reprisals.</p>
+          <p class="wagoll-single-p">Source B demonstrates the severe destruction caused by Germany’s August 1914 invasion of Belgium. The photograph reveals the roofless stone arches, bent beams, and deep mounds of masonry rubble inside Louvain University Library after German troops burned its medieval manuscripts. Contextually, Germany’s Schlieffen Plan gambled on crossing neutral Belgium rapidly, so eleven days of resistance at Liège and wrecked railways provoked fierce German reprisals.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the failure of the Schlieffen Plan led to trench stalemate on the Western Front in 1914. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the failure of the Schlieffen Plan led to trench stalemate on the Western Front in 1914. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between August and November 1914, the Schlieffen Plan’s collapse transformed a hoped-for six-week victory into permanent stalemate. First, Helmuth von Moltke had weakened the vital Belgian right wing and avoided Dutch territory, funnelling armies through a narrow bottleneck. Belgian resistance at Liège delayed Germany for eleven days behind blown bridges, while rapid BEF rifle fire at Mons (23 August) slowed their advance. Simultaneously, Russia mobilised in just ten days, panicking Moltke into pulling two corps eastwards.</p>
-<p style="margin: 0 0 8px 0;">Consequently, starving German armies failed to encircle Paris and opened a 30-mile gap at the Battle of the Marne (5–12 September). French forces and the BEF counter-attacked, driving Germany back 40 miles to dig trenches along the River Aisne. During the autumn Race to the Sea, Allied defenders held Ypres, locking 475 miles of trenches from Belgium to Switzerland.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between August and November 1914, the Schlieffen Plan’s collapse transformed a hoped-for six-week victory into permanent stalemate. First, Helmuth von Moltke had weakened the vital Belgian right wing and avoided Dutch territory, funnelling armies through a narrow bottleneck. Belgian resistance at Liège delayed Germany for eleven days behind blown bridges, while rapid BEF rifle fire at Mons (23 August) slowed their advance. Simultaneously, Russia mobilised in just ten days, panicking Moltke into pulling two corps eastwards.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Consequently, starving German armies failed to encircle Paris and opened a 30-mile gap at the Battle of the Marne (5–12 September). French forces and the BEF counter-attacked, driving Germany back 40 miles to dig trenches along the River Aisne. During the autumn Race to the Sea, Allied defenders held Ypres, locking 475 miles of trenches from Belgium to Switzerland.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 12–13</span>
         <span class="spec-pill">Part 2.2 &bull; Enquiry 06 &bull; Textbook pp. 14–15</span>
@@ -240,27 +658,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 12):</strong> Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 12 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">How were trenches on the Western Front designed to stop enemy breakthroughs?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Trench warfare → Three-Line Defence-in-Depth, making any single breakthrough nearly impossible</li><li>no mans land → Trench warfare across the Western Front was never a single ditch; it was a deep fortress network</li><li>front-line → Facing the enemy across cratered <strong>no man’s land</strong> stood the front-line firing trench, dug in zig-zags so shell</li><li>support → Created deep layered fortresses separated by deadly strips of cratered ground</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were living conditions on the Western Front so gruelling for soldiers?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>living conditions → Rainwater, <strong>trench foot</strong>, lice, rats, and shell shock turned Flanders trenches into an ordeal</li><li><strong>trench foot</strong> → Although soldiers rotated roughly four days in the front line before moving back to support and reserve camps</li><li>lice → In low-lying Flanders, rainwater filled trenches waist-deep, rotting wet boots and causing painful, swollen <strong>trench foot</strong> that could</li><li>rats → Constant artillery shells, mud, and mental trauma wore down front-line soldiers</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did barbed wire and machine guns create a brutal war of attrition?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>barbed wire → Defensive Firepower Dominance, turning offensives into costly attrition</li><li>machine guns → Technology gave huge defensive advantages between <strong>1914</strong> and <strong>1917</strong></li><li><strong>war of attrition</strong> → Deep belts of thick barbed wire stretched across <strong>no man’s land</strong>, slowing advancing soldiers into easy targets</li><li>600 rounds per minute → Convinced generals that victory meant grinding down enemy manpower rather than quick encirclement</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1915–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">How did heavy artillery and poison gas change trench fighting?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Heavy artillery → Industrial Bombardment &amp; Chemical Warfare, starting at Second Ypres</li><li><strong>creeping barrage</strong> → Heavy artillery —not rifles—was the biggest killer of the First World War, causing over <strong>60%</strong> of casualties</li><li><strong>poison gas</strong> → Early week-long bombardments failed because they churned ground into mud and warned defenders where attacks were coming</li><li>gas masks → Inflicted most battlefield casualties while forcing armies to invent smarter artillery timing</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">How useful were tanks and aircraft in trench warfare between 1916 and 1917?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>tanks → First Tank Deployment &amp; Massed Cambrai/Air Recon</li><li><strong>Aircraft reconnaissance</strong> → To crush barbed wire and cross trenches, Britain secretly developed armoured tanks</li><li>Flers &amp; Cambrai → First used at the Somme in <strong>September 1916</strong>, early Mark I tanks moved at walking pace, overheated crews</li><li>dogfights → Laid the mechanical groundwork for combined-arms breakthroughs in <strong>1918</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 13:</strong><br>
           &bull; <strong>Source A (Private Ernest Shephard Describes Trench Conditions (1915–1916)):</strong> <em>Adapted from British Western Front infantry diaries (Dorsetshire Regiment) serving on the Western Front, 1915–1916.</em><br>&bull; <strong>Source E (Tank Commander Recalls First Tank Action at Flers (15 September 1916)):</strong> <em>Adapted from accounts of early Tank Corps crews fighting at Flers-Courcelette during the Battle of the Somme, September 1916.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying trench conditions and new weapons on the Western Front? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying trench conditions and new weapons on the Western Front? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A is highly useful for uncovering everyday trench conditions in 1915–1916. Private Shephard’s diary describes ankle-deep water on duckboards, mud-soaked coats, and bold rats—confirming wider evidence of trench foot, body lice, and exhausting four-day front-line rotations. As an infantryman’s private diary rather than wartime propaganda, it candidly reveals daily misery, though focusing on routine mud omits heavy artillery—which caused over 60% of casualties—and shell shock.</p>
-<p style="margin: 0 0 8px 0;">Source E is equally valuable for evaluating early tank technology during its Flers debut on 15 September 1916. The commander balances severe mechanical flaws—110-degree heat, choking fumes, and half the Mark I tanks ditching—against real tactical shock when tanks crushed barbed wire and forced German surrenders. Written by a Tank Corps participant, it explains why generals refined armour until 476 tanks advanced four miles at Cambrai in 1917, though it omits poison gas, creeping barrages, and aircraft spotting.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources A and E work powerfully as a pair: Source A reveals the gruelling trench environment soldiers endured, while Source E demonstrates how experimental weapons gradually challenged defensive deadlock.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A is highly useful for uncovering everyday trench conditions in 1915–1916. Private Shephard’s diary describes ankle-deep water on duckboards, mud-soaked coats, and bold rats—confirming wider evidence of trench foot, body lice, and exhausting four-day front-line rotations. As an infantryman’s private diary rather than wartime propaganda, it candidly reveals daily misery, though focusing on routine mud omits heavy artillery—which caused over 60% of casualties—and shell shock.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source E is equally valuable for evaluating early tank technology during its Flers debut on 15 September 1916. The commander balances severe mechanical flaws—110-degree heat, choking fumes, and half the Mark I tanks ditching—against real tactical shock when tanks crushed barbed wire and forced German surrenders. Written by a Tank Corps participant, it explains why generals refined armour until 476 tanks advanced four miles at Cambrai in 1917, though it omits poison gas, creeping barrages, and aircraft spotting.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Overall Judgement</div>
+        <p>Together, Sources A and E work powerfully as a pair: Source A reveals the gruelling trench environment soldiers endured, while Source E demonstrates how experimental weapons gradually challenged defensive deadlock.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 14–15</span>
         <span class="spec-pill">Part 2.3 &bull; Enquiry 07 &bull; Textbook pp. 16–17</span>
@@ -270,24 +750,90 @@
         <strong>Enquiry Question (Page 14):</strong> Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 14 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Feb–Dec 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Germany attack Verdun in February 1916, and how did France hold out?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1916</strong> → German Assault on Verdun, testing <strong>Falkenhayn</strong>’s attrition gamble</li><li><strong>Falkenhayn</strong> → In <strong>February 1916</strong>, German commander Erich von Falkenhayn launched the <strong>Battle of Verdun</strong> with a chilling attrition strategy</li><li><strong>Battle of Verdun</strong> → Verdun was an ancient French fortress ring surrounded by German guns on three sides</li><li><strong>Pétain</strong> → Drained both French and German armies equally and forced Britain to strike early at the Somme</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1 Jul 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the British army suffer 57,470 casualties on 1 July 1916 at the Somme?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>General Haig</strong> → <strong>1 July 1916</strong> Assault, suffering <strong>57,470</strong> British casualties in a single day</li><li><strong>Battle of the Somme</strong> → To relieve desperate French defenders at Verdun and try to break German lines, British commander <strong>General Haig</strong> launched</li><li>1 July → For seven days, 1.<strong>5 million</strong> British shells pounded German trenches</li><li>1 July casualties → Exposed deadly flaws in British artillery planning and inexperienced volunteer tactics</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jul–Nov 1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why do historians disagree over General Haig’s leadership at the Somme?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>tactical debates → Somme Attrition Debate, weighing <strong>420,000</strong> British losses against German exhaustion</li><li>creeping barrage → Fighting at the Somme dragged into November snow, sparking fierce tactical debates ever since</li><li>German army bled → Critics condemn Haig as inflexible, noting Britain lost <strong>420,000</strong> casualties—and France <strong>200,000</strong>—for seven miles of churned mud, while</li><li>Lions led by Donkeys → Left historians bitterly divided over whether Haig was a callous butcher or a learning commander</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jul–Nov 1917</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Passchendaele (1917) become notorious for its mud and human cost?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Battle of <strong>Passchendaele</strong> → Third Ypres Offensive, drowning battlefields in summer storms</li><li>Third Ypres, <strong>1917</strong> → In <strong>July 1917</strong>, Haig launched the Battle of <strong>Passchendaele</strong> with urgent strategic aims</li><li>mud → German U-boats were starving Britain from Belgian ports at Ostend and Zeebrugge, while French soldiers had mutinied after</li><li>human cost → Became the lasting symbol of trench misery while straining German reserves</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">What role did colonial and dominion troops play on the Western Front?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>British West Indies Regiment</strong> → Commonwealth &amp; Colonial Mobilisation, sustaining British lines through attrition</li><li>Canadians at Vimy &amp; → Neither Britain nor France fought Western Front attrition alone</li><li>ANZACs → Canadian divisions stunned defenders by storming Vimy Ridge in <strong>April 1917</strong> and finally capturing <strong>Passchendaele</strong>’s ruins in November</li><li>global sacrifice → Proved Britain fought not alone, but through millions across its worldwide empire</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 15 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;General Haig was a poor commander whose tactics caused needless slaughter at the Somme and Passchendaele.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;General Haig was a poor commander whose tactics caused needless slaughter at the Somme and Passchendaele.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Critics have compelling evidence that General Sir Douglas Haig’s tactical decisions produced needless slaughter at the Somme (1916) and Passchendaele (1917). Before 1 July 1916, Haig trusted a seven-day bombardment of 1.5 million shells to clear no man’s land; in reality, a third were duds, leaving barbed wire intact and German gunners safe in forty-foot chalk dugouts. Sending citizen Pals Battalions walking slowly under 66-pound packs led to 57,470 British casualties on Day 1 alone. Worse, Haig refused to halt failing attacks, bleeding 420,000 British casualties for seven miles at the Somme and pushing through flooded Flanders mud at Passchendaele—after four million shells destroyed drainage pipes—for 245,000 Allied losses.</p>
-<p style="margin: 0 0 8px 0;">Yet condemning Haig solely as an incompetent butcher ignores the severe strategic pressures dictating Allied timing. Britain could not wait passively while Germany crushed its allies: in 1916, France faced collapse at Verdun under Falkenhayn’s attrition offensive, compelling Haig to attack on the Somme to relieve French armies. By summer 1917, French troops had mutinied after bloody spring setbacks, leaving Britain to shoulder Western Front attacks, while German U-boats based at Belgian ports Ostend and Zeebrugge were bringing Britain close to starvation.</p>
-<p style="margin: 0 0 8px 0;">Equally important, military historians note a real tactical learning curve beneath Haig’s command between 1916 and 1917. After 1 July, British forces pioneered precision creeping barrages, air-spotted counter-battery fire, and Mark I tanks at Flers in September 1916—methods refined by Canadian divisions capturing Vimy Ridge in April 1917 and by 476 tanks at Cambrai. Simultaneously, Somme and Passchendaele attrition inflicted roughly 465,000 and 220,000 German casualties respectively, steadily hollowing out Germany’s veteran army.</p>
-<p style="margin: 0 0 8px 0;">Ultimately, Haig’s record combines real strategic necessity with stubborn tactical error. Allied survival forced Britain onto the offensive in both 1916 and 1917, and his forces eventually mastered combined-arms fighting while exhausting Germany’s reserves; nevertheless, over-optimistic Day-1 orders at the Somme and persisting through liquid Flanders mud at Passchendaele caused heavy, avoidable human loss.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Introduction — Line of Argument</div>
+        <p>Critics have compelling evidence that General Sir Douglas Haig’s tactical decisions produced needless slaughter at the Somme (1916) and Passchendaele (1917). Before 1 July 1916, Haig trusted a seven-day bombardment of 1.5 million shells to clear no man’s land; in reality, a third were duds, leaving barbed wire intact and German gunners safe in forty-foot chalk dugouts. Sending citizen Pals Battalions walking slowly under 66-pound packs led to 57,470 British casualties on Day 1 alone. Worse, Haig refused to halt failing attacks, bleeding 420,000 British casualties for seven miles at the Somme and pushing through flooded Flanders mud at Passchendaele—after four million shells destroyed drainage pipes—for 245,000 Allied losses.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Stated Factor</div>
+        <p>Yet condemning Haig solely as an incompetent butcher ignores the severe strategic pressures dictating Allied timing. Britain could not wait passively while Germany crushed its allies: in 1916, France faced collapse at Verdun under Falkenhayn’s attrition offensive, compelling Haig to attack on the Somme to relieve French armies. By summer 1917, French troops had mutinied after bloody spring setbacks, leaving Britain to shoulder Western Front attacks, while German U-boats based at Belgian ports Ostend and Zeebrugge were bringing Britain close to starvation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Competing Factor</div>
+        <p>Equally important, military historians note a real tactical learning curve beneath Haig’s command between 1916 and 1917. After 1 July, British forces pioneered precision creeping barrages, air-spotted counter-battery fire, and Mark I tanks at Flers in September 1916—methods refined by Canadian divisions capturing Vimy Ridge in April 1917 and by 476 tanks at Cambrai. Simultaneously, Somme and Passchendaele attrition inflicted roughly 465,000 and 220,000 German casualties respectively, steadily hollowing out Germany’s veteran army.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 3 — Further Criteria</div>
+        <p>Ultimately, Haig’s record combines real strategic necessity with stubborn tactical error. Allied survival forced Britain onto the offensive in both 1916 and 1917, and his forces eventually mastered combined-arms fighting while exhausting Germany’s reserves; nevertheless, over-optimistic Day-1 orders at the Somme and persisting through liquid Flanders mud at Passchendaele caused heavy, avoidable human loss.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 16–17</span>
         <span class="spec-pill">Part 2.4 &bull; Enquiry 08 &bull; Textbook pp. 18–19</span>
@@ -296,27 +842,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 16):</strong> Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 16 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1915</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the 1915 Gallipoli Campaign fail to knock Turkey out of the war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Gallipoli Campaign</strong> → Gallipoli Landings, attempting to knock out Ottoman Turkey</li><li><strong>ANZAC</strong> → To break Western Front deadlock, Winston Churchill backed the <strong>Gallipoli Campaign</strong></li><li>Turkish resistance → Warships would force the Dardanelles, take Constantinople, knock out Turkey, and open a sea supply lane to Russia</li><li><strong>Mustafa Kemal</strong> → Ended in Allied withdrawal after <strong>250,000</strong> Allied casualties without aiding Russia</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Eastern Front, Middle East, and Africa shape the wider war?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Eastern Front → Global Multi-Front Struggle, draining Central Power troops far beyond France</li><li>Middle East → Beyond France, the Eastern Front stayed vast and mobile</li><li>Africa → Germany crushed Russian armies at Tannenberg in <strong>August 1914</strong></li><li>global struggle for supplies → Tied down millions of German and Austrian troops until Russia collapsed in <strong>1917</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1914–1916</div></td>
+        <td style="width: 32%; font-weight: 700;">Why were Britain’s blockade and the Battle of Jutland (1916) so decisive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>War at Sea → North Sea Blockade &amp; <strong>Battle of Jutland</strong></li><li><strong>British naval blockade</strong> → In the War at Sea, dreadnoughts barely fought—yet sea power decided survival</li><li><strong>Battle of Jutland</strong> → From <strong>August 1914</strong>, Britain imposed a suffocating <strong>British naval blockade</strong> across the North Sea, blocking imports of food</li><li>German fleet bottled up → Left Britain in unbroken control of world oceans while slow starvation hit Germany</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1915–1917</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Germany’s U-boat campaign both threaten Britain and risk American entry?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>German U-boat campaign → Sinking of <strong>Lusitania</strong> &amp; <strong>Unrestricted Submarine Warfare</strong></li><li><strong>Lusitania</strong> → Bottled up on the surface, Germany turned to the German U-boat campaign —using submarines to sink merchant ships</li><li><strong>unrestricted submarine warfare</strong> → In <strong>May 1915</strong>, a U-boat torpedoed the British passenger liner Lusitania off Ireland, drowning <strong>1,198</strong> civilians including 128</li><li><strong>1917</strong> food panic → Nearly starved Britain in spring <strong>1917</strong> while driving the USA toward war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1917</div></td>
+        <td style="width: 32%; font-weight: 700;">How did Allied convoys defeat Germany’s 1917 U-boat blockade?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>convoys</strong> → Allied Convoy System, slashing Atlantic shipping losses</li><li>depth charges → Saving Britain required bold action</li><li>sonar/hydrophones → Prime Minister David Lloyd George overruled cautious admirals and introduced protected <strong>convoys</strong> in <strong>May 1917</strong></li><li>German gamble fails → Saved Britain from starvation and carried American armies safely to France</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 17:</strong><br>
           &bull; <strong>Source A (ANZAC Corporal Recalls the Gallipoli Landing (25 April 1915)):</strong> <em>Adapted from Australian Imperial Force (ANZAC) diary accounts of the 25 April 1915 landing at Gallipoli.</em><br>&bull; <strong>Source C (Mustafa Kemal’s Order to His Turkish Regiment at Gallipoli (25 April 1915)):</strong> <em>Order issued by Lieutenant-Colonel Mustafa Kemal to the 57th Ottoman Infantry Regiment at Chunuk Bair, Gallipoli, 25 April 1915.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 17 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and C. How useful are Sources A and C to a historian studying why the Gallipoli Campaign failed in 1915? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and C. How useful are Sources A and C to a historian studying why the Gallipoli Campaign failed in 1915? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A is highly useful for exposing the terrain and planning blunders crippling Allied landings on 25 April 1915. The ANZAC corporal’s diary describes troops climbing sheer cliffs without maps or water beneath entrenched Turkish machine guns. Contextually, failed March naval attacks in the Dardanelles had forfeited surprise, letting Ottoman troops fortify beaches. Written by a frontline participant, Source A avoids official optimism, though focusing on one landing omits summer heat and dysentery.</p>
-<p style="margin: 0 0 8px 0;">Source C is equally valuable for showing why Ottoman resistance halted the invasion on Day 1. Mustafa Kemal’s command to his 57th Regiment—"I order you to die!"—explains how fierce Turkish resolve held the ridges until reinforcements arrived. As a real-time 25 April battle order rather than a later memoir, it reveals Ottoman determination to defend Constantinople, though it omits Churchill’s flawed naval strategy and the January 1916 withdrawal after 250,000 casualties.</p>
-<p style="margin: 0 0 8px 0;">Taken together, Sources A and C form an insightful opposing pair: Source A exposes Allied logistical chaos below the cliffs, while Source C explains the Turkish leadership that sealed failure above them.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A is highly useful for exposing the terrain and planning blunders crippling Allied landings on 25 April 1915. The ANZAC corporal’s diary describes troops climbing sheer cliffs without maps or water beneath entrenched Turkish machine guns. Contextually, failed March naval attacks in the Dardanelles had forfeited surprise, letting Ottoman troops fortify beaches. Written by a frontline participant, Source A avoids official optimism, though focusing on one landing omits summer heat and dysentery.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally valuable for showing why Ottoman resistance halted the invasion on Day 1. Mustafa Kemal’s command to his 57th Regiment—&quot;I order you to die!&quot;—explains how fierce Turkish resolve held the ridges until reinforcements arrived. As a real-time 25 April battle order rather than a later memoir, it reveals Ottoman determination to defend Constantinople, though it omits Churchill’s flawed naval strategy and the January 1916 withdrawal after 250,000 casualties.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Overall Judgement</div>
+        <p>Taken together, Sources A and C form an insightful opposing pair: Source A exposes Allied logistical chaos below the cliffs, while Source C explains the Turkish leadership that sealed failure above them.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 18–19</span>
         <span class="spec-pill">Part 3.1 &bull; Enquiry 09 &bull; Textbook pp. 20–21</span>
@@ -325,38 +933,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 18):</strong> How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 18 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Nov 1917</div></td>
+        <td style="width: 32%; font-weight: 700;">What were the military consequences of the November 1917 Bolshevik Revolution?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Bolshevik Revolution</strong> → Bolshevik Revolution, seizing power on a promise of peace</li><li>Lenin → Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia</li><li>Peace, Land, Bread → After Tsar Nicholas II abdicated in <strong>March 1917</strong>, a temporary government tried to keep fighting—triggering mass army desertions</li><li>Eastern Front ends → Ended Russian resistance in the east and handed Germany a brief window to attack France</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">3 Mar 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the March 1918 Treaty of Brest-Litovsk alarm Britain and France?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Treaty of Brest-Litovsk</strong> → Treaty of Brest-Litovsk, stripping Russia of vast western lands</li><li>Ukraine &amp; Baltic lost → When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty</li><li>Allied warning → Under its terms, Russia lost Ukraine, Poland, Finland, and the Baltic states—around a third of Russia’s population, half</li><li>Key point 4 → Showed Britain and France how mercilessly Germany treated defeated nations</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Jan–Apr 1917</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did the United States enter the war in April 1917?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Woodrow Wilson → <strong>Zimmermann Telegram</strong> &amp; <strong>Unrestricted Submarine Warfare</strong></li><li><strong>unrestricted submarine warfare</strong> → For nearly three years, President <strong>Woodrow Wilson</strong> kept the United States neutral—winning re-election in <strong>1916</strong> as the man</li><li><strong>Zimmermann Telegram</strong> → Yet two German actions in early <strong>1917</strong> destroyed American neutrality</li><li>entry of the USA → Shattered American neutrality and pushed Congress to declare war on <strong>6 April 1917</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1917–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did American finance, supplies, and manpower boost the Allied war effort?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>finance → US Industrial &amp; <strong>Manpower</strong> Surge, rescuing cash-strapped Allied nations</li><li>industrial supplies → America’s impact was felt in money and factories months before its troops reached France</li><li><strong>manpower</strong> → By <strong>April 1917</strong>, Britain was running out of dollars to pay for American steel and shells</li><li>Woodrow Wilsons → Gave Britain and France endless credit, steel, destroyers, and fresh young divisions</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Early 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Russia’s exit and US entry leave Germany facing a narrow 1918 deadline?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>temporary German advantage → Temporary German Numerical Edge, creating a brief spring <strong>1918</strong> window</li><li>race against US arrival → By <strong>January 1918</strong>, the war hung on a dramatic race against time</li><li>morale collapse in Germany → Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied</li><li>Key point 4 → Forced General Ludendorff into one desperate all-or-nothing gamble in <strong>March 1918</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 19:</strong><br>
           &bull; <strong>Source C (President Woodrow Wilson Asking Congress to Declare War (2 April 1917)):</strong> <em>Contemporary archival print depicting President Woodrow Wilson addressing a Joint Session of Congress, 2 April 1917.</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source C shows that entering the war in April 1917 was a major national moment for the USA. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source C shows that entering the war in April 1917 was a major national moment for the USA. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source C shows this major national moment because President Woodrow Wilson stands beneath a large American flag addressing a packed Joint Session of Congress, with both floor and upper galleries full. Although Wilson had won re-election in 1916 promising neutrality, Germany’s February 1917 unrestricted submarine warfare and the decoded Zimmermann Telegram offering Mexico US territory united Congress to declare war on 6 April 1917.</p>
+          <p class="wagoll-single-p">Source C shows this major national moment because President Woodrow Wilson stands beneath a large American flag addressing a packed Joint Session of Congress, with both floor and upper galleries full. Although Wilson had won re-election in 1916 promising neutrality, Germany’s February 1917 unrestricted submarine warfare and the decoded Zimmermann Telegram offering Mexico US territory united Congress to declare war on 6 April 1917.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 19 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 19 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the events of 1917 changed the balance of forces in the First World War. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the events of 1917 changed the balance of forces in the First World War. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">During 1917, internal collapse in the east and German miscalculation in the west transformed the strategic balance. Three years of casualties and hunger triggered the November 1917 Bolshevik Revolution under Vladimir Lenin, whose ceasefire and punishing March 1918 Treaty of Brest-Litovsk stripped Russia of Ukraine, Poland, and the Baltic states. Escaping a two-front war for the first time since 1914, Germany transferred over fifty divisions westwards, creating a temporary 192-to-178 division edge by early 1918.</p>
-<p style="margin: 0 0 8px 0;">Yet Germany’s February 1917 resumption of unrestricted submarine warfare and the British-decoded Zimmermann Telegram had already provoked Congress into declaring war on 6 April 1917. Billions in American loans, grain, oil, and convoy destroyers rescued cash-strapped Britain immediately, while two million fresh doughboys arriving throughout 1918 electrified Allied morale and trapped Germany in a desperate race to win before American strength became unbeatable.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>During 1917, internal collapse in the east and German miscalculation in the west transformed the strategic balance. Three years of casualties and hunger triggered the November 1917 Bolshevik Revolution under Vladimir Lenin, whose ceasefire and punishing March 1918 Treaty of Brest-Litovsk stripped Russia of Ukraine, Poland, and the Baltic states. Escaping a two-front war for the first time since 1914, Germany transferred over fifty divisions westwards, creating a temporary 192-to-178 division edge by early 1918.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Yet Germany’s February 1917 resumption of unrestricted submarine warfare and the British-decoded Zimmermann Telegram had already provoked Congress into declaring war on 6 April 1917. Billions in American loans, grain, oil, and convoy destroyers rescued cash-strapped Britain immediately, while two million fresh doughboys arriving throughout 1918 electrified Allied morale and trapped Germany in a desperate race to win before American strength became unbeatable.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 20–21</span>
         <span class="spec-pill">Part 3.2 &bull; Enquiry 10 &bull; Textbook pp. 22–23</span>
@@ -366,24 +1034,90 @@
         <strong>Enquiry Question (Page 20):</strong> Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?
       </div>
       
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 20 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Mar 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did General Ludendorff launch the German Spring Offensive in March 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Ludendorff</strong> → Transfer of 50+ Eastern Front Divisions, creating Germany’s final offensive</li><li>Eastern Front → By <strong>March 1918</strong>, Germany’s top commander General Erich <strong>Ludendorff</strong> faced a stark truth: Germany was starving under Britain’s</li><li><strong>Spring Offensive</strong> → Yet Russia’s collapse at Brest-Litovsk had given Berlin one final gift—over fifty battle-ready divisions freed from the Eastern</li><li>troops freed from the → Launched Germany’s all-or-nothing blow before summer American reinforcements arrived</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">21 Mar–Apr 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did stormtrooper tactics achieve breakthroughs in Operation Michael?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Operation Michael</strong> → Operation Michael, shattering three years of trench deadlock</li><li><strong>stormtrooper tactics</strong> → At dawn on <strong>21 March 1918</strong>, Ludendorff opened <strong>Operation Michael</strong> with brilliant new stormtrooper tactics</li><li>stormtrooper → Instead of week-long bombardments that warned defenders, German guns unleashed a sudden five-hour hurricane storm of high explosive</li><li>initial breakthroughs → Restored open warfare across northern France for the first time since <strong>1914</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Apr–Jun 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did overstretched supply lines stall Ludendorff’s rapid German advance?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>overstretched supply lines</strong> → Supply Chain Breakdown, trapping stormtroopers ahead of food and guns</li><li>horse &amp; shell shortages → Yet <strong>Ludendorff</strong>’s dazzling map arrows hid a fatal flaw: <strong>overstretched supply lines</strong></li><li>looting British depots → Germany had almost no petrol lorries or healthy horses left under Britain’s blockade</li><li><strong>salient</strong> trap → Turned dazzling territorial gains into vulnerable, starving salients</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Mar–Jul 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did 1918 casualties weaken Germany while uniting Allied command under Foch?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>heavy German casualties → Appointment of <strong>Marshal Ferdinand Foch</strong>, uniting Allied command</li><li><strong>800,000</strong> lost → Fighting outside deep trenches proved terribly expensive for Germany</li><li>Haig Backs to the → Because elite stormtroopers led every assault in the open, they absorbed the worst machine-gun and air-bombing losses</li><li>Marshal Foch → Turned Germany’s finest surviving assault troops into irreplaceable losses while Allies united</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">15 Jul–6 Aug 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Germany’s defeat at the Second Battle of the Marne (July 1918) decisive?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Second Battle of the → <strong>Second Battle of the Marne</strong>, breaking Germany’s last offensive</li><li><strong>July 1918</strong> → By mid-<strong>July 1918</strong>, <strong>Ludendorff</strong> staked everything on one final blow across the River Marne, just thirty-five miles from</li><li>Franco-American counterattack → Yet French intelligence spotted the build-up, and influenza alongside hunger had hollowed out German regiments</li><li>initiative shifts → Handed permanent military initiative to Marshal Foch and the Allies for the rest of <strong>1918</strong></li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
+      
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 21 &bull; Question 4 &bull; Extended Statement Evaluation Essay (Dedicated Full-Page &bull; 25 mins &bull; +4 SPaG)</span>
-          <span class="tariff-chip">16 + 4 SPaG Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 21 &bull; Question 4 • Extended Statement Evaluation Essay (Dedicated Full-Page • 25 mins • +4 SPaG)</span>
+            <span class="tariff-chip">16 + 4 SPaG Marks</span>
+          </div>
+          <div class="stem-line">&quot;Overstretched supply lines were the main reason Ludendorff’s 1918 Spring Offensive failed.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         </div>
-        <div class="stem-line">&quot;Overstretched supply lines were the main reason Ludendorff’s 1918 Spring Offensive failed.&quot; How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (16 + 4 SPaG Marks):</div>
-          <p style="margin: 0 0 8px 0;">Overstretched supply lines were certainly a critical flaw that prevented Ludendorff from converting early tactical breakthroughs into strategic victory. Using over fifty divisions freed by Brest-Litovsk, Operation Michael launched on 21 March 1918 behind five-hour hurricane bombardments of high explosive, smoke, and gas in thick spring fog. Elite stormtroopers carrying flamethrowers and light machine guns cut phone lines and swept forty miles across the Somme, bringing Paris under shellfire. Yet Britain’s naval blockade had left Germany desperately short of petrol lorries and healthy horses. Advancing across the cratered 1916 Somme wasteland outran artillery, shells, and kitchens, while starving soldiers broke discipline to raid British dumps stacked with white bread, jam, and boots. Nevertheless, logistics alone cannot explain complete defeat, as supply difficulties stalled forward momentum rather than destroying the German army by themselves.</p>
-<p style="margin: 0 0 8px 0;">Equally damaging were Germany’s crippling human losses and Ludendorff’s erratic strategy. Fighting in open ground exposed Germany’s finest stormtroopers to machine guns and aircraft, inflicting roughly 800,000 casualties between March and July 1918. With veteran assault squads wiped out, stretched salients were left to exhausted teenagers and elderly reservists weakened by influenza. Furthermore, Ludendorff switched attacks piecemeal without seizing vital rail junctions like Amiens.</p>
-<p style="margin: 0 0 8px 0;">Above all, Allied resilience, unified leadership, and fresh American troops exploited Germany’s burnout. Shocked into fixing divided command at Doullens on 26 March, the Allies appointed Marshal Ferdinand Foch as Supreme Commander while Sir Douglas Haig rallied British defenders. Crucially, supply failures and 800,000 losses left German lines vulnerable by mid-July, when French intelligence spotted Ludendorff’s final drive across the Marne thirty-five miles from Paris, allowing Foch to counter-attack with French and British divisions, 350 Renault tanks, and over 250,000 fresh American doughboys—inflicting 168,000 further losses.</p>
-<p style="margin: 0 0 8px 0;">Ultimately, Germany’s offensive failed through interacting pressures rather than logistics alone. Overstretched supply lines checked stormtrooper speed and morale, yet it was the combination of 800,000 irreplaceable casualties, Ludendorff’s lack of strategic focus, and Foch’s unified, American-backed counter-stroke at the Marne that permanently broke Germany’s power to attack.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Introduction — Line of Argument</div>
+        <p>Overstretched supply lines were certainly a critical flaw that prevented Ludendorff from converting early tactical breakthroughs into strategic victory. Using over fifty divisions freed by Brest-Litovsk, Operation Michael launched on 21 March 1918 behind five-hour hurricane bombardments of high explosive, smoke, and gas in thick spring fog. Elite stormtroopers carrying flamethrowers and light machine guns cut phone lines and swept forty miles across the Somme, bringing Paris under shellfire. Yet Britain’s naval blockade had left Germany desperately short of petrol lorries and healthy horses. Advancing across the cratered 1916 Somme wasteland outran artillery, shells, and kitchens, while starving soldiers broke discipline to raid British dumps stacked with white bread, jam, and boots. Nevertheless, logistics alone cannot explain complete defeat, as supply difficulties stalled forward momentum rather than destroying the German army by themselves.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Stated Factor</div>
+        <p>Equally damaging were Germany’s crippling human losses and Ludendorff’s erratic strategy. Fighting in open ground exposed Germany’s finest stormtroopers to machine guns and aircraft, inflicting roughly 800,000 casualties between March and July 1918. With veteran assault squads wiped out, stretched salients were left to exhausted teenagers and elderly reservists weakened by influenza. Furthermore, Ludendorff switched attacks piecemeal without seizing vital rail junctions like Amiens.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Competing Factor</div>
+        <p>Above all, Allied resilience, unified leadership, and fresh American troops exploited Germany’s burnout. Shocked into fixing divided command at Doullens on 26 March, the Allies appointed Marshal Ferdinand Foch as Supreme Commander while Sir Douglas Haig rallied British defenders. Crucially, supply failures and 800,000 losses left German lines vulnerable by mid-July, when French intelligence spotted Ludendorff’s final drive across the Marne thirty-five miles from Paris, allowing Foch to counter-attack with French and British divisions, 350 Renault tanks, and over 250,000 fresh American doughboys—inflicting 168,000 further losses.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 3 — Further Criteria</div>
+        <p>Ultimately, Germany’s offensive failed through interacting pressures rather than logistics alone. Overstretched supply lines checked stormtrooper speed and morale, yet it was the combination of 800,000 irreplaceable casualties, Ludendorff’s lack of strategic focus, and Foch’s unified, American-backed counter-stroke at the Marne that permanently broke Germany’s power to attack.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 22–23</span>
         <span class="spec-pill">Part 3.3 &bull; Enquiry 11 &bull; Textbook pp. 24–25</span>
@@ -392,38 +1126,98 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 22):</strong> How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 22 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why did Ludendorff call Amiens (1918) “the black day of the German army”?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Marshal Ferdinand Foch</strong> → <strong>Battle of Amiens</strong>, shattering German morale in hours</li><li><strong>Sir Douglas Haig</strong> → Following the Second Marne, Supreme Allied Commander <strong>Marshal Ferdinand Foch</strong> established a unified Allied command with British leadership</li><li><strong>Battle of Amiens</strong> → On <strong>8 August 1918</strong>, Haig launched the surprise Battle of Amiens, spearheaded by crack Australian and Canadian corps</li><li>Black Day → Saw thousands of hungry German troops surrender instead of fighting to the death</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did combined-arms tactics and technology make Allied attacks succeed?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>combined-arms</strong> → Mature Combined-Arms Doctrine, integrating tanks, planes, guns, and infantry</li><li>creeping barrage → Victory at Amiens was no lucky accident—it proved <strong>combined-arms</strong> warfare had finally matured</li><li>infantry → Instead of sending men walking blindly as on <strong>1 July 1916</strong>, Allied planners synchronised four arms in tight</li><li>tanks → Solved the trench deadlock that had baffled commanders from <strong>1914</strong> to <strong>1917</strong></li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Aug–Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Hundred Days Offensive break the mighty Hindenburg Line?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Hundred Days Offensive</strong> → St Quentin Canal Crossing, breaching the <strong>Hindenburg Line</strong></li><li>breaking the <strong>Hindenburg Line</strong> → Rather than hammering one muddy field for months like <strong>1917</strong>, Foch ordered rolling attacks across the whole front</li><li>Fochs staggered blows → Whenever German resistance stiffened in one sector, Haig or Pershing paused there while another Allied army struck elsewhere—preventing</li><li>St Quentin Canal → Shattered Germany’s strongest concrete defensive belt and triggered open retreat</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1917–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why could Allied logistics and labour outlast Germany’s war economy?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>lorries → Superior Allied Logistics, sustaining nonstop hundred-day movement</li><li>railways → Tactics alone could not win a hundred-day advance without vast industrial logistics</li><li>Chinese Labour Corps → Behind advancing troops, Royal Engineers laid fresh narrow-gauge railways and bridged blown canals within hours</li><li>industrial superiority → Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Sep–Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the collapse of Germany’s allies seal Berlin’s final defeat?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>collapse of Germanys allies → Surrender of Bulgaria, Ottomans &amp; Austria-Hungary</li><li>Bulgaria → Even as the <strong>Hindenburg Line</strong> cracked, the collapse of Germany’s allies struck Berlin in rapid succession</li><li>Ottoman Empire → On 29 September, British, French, Serbian, and Greek armies broke out of Salonika and forced Bulgaria to sign</li><li>Austria-Hungary → Exposed Germany’s southern borders to invasion and forced Ludendorff to demand an armistice</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 23:</strong><br>
           &bull; <strong>Source B (Sopwith Camel Fighting Aircraft Over Mountain Ridges (1918)):</strong> <em>Official British War Art drawing by Lieutenant Sydney Carline (RAF), 1918 (IWM Art.IWM ART 4495).</em>
         </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 1 &bull; Source Analysis &amp; Contextual Knowledge (5 mins)</span>
-          <span class="tariff-chip">4 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 1 • Source Analysis &amp; Contextual Knowledge (5 mins)</span>
+            <span class="tariff-chip">4 Marks</span>
+          </div>
+          <div class="stem-line">Source B shows that Allied military methods had expanded by 1918. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         </div>
-        <div class="stem-line">Source B shows that Allied military methods had expanded by 1918. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 2 / Full-Mark Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source B demonstrates expanded Allied methods because Lt Sydney Carline’s 1918 official RAF drawing depicts a Sopwith Camel biplane banking high above the steep ridges of the Italian Alps. By 1918, the newly merged Royal Air Force operated across both Western and Italian fronts—spotting anti-tank guns, dropping ammunition by parachute, and bombing retreating Germans within mature combined-arms offensives at Amiens and Vittorio Veneto.</p>
+          <p class="wagoll-single-p">Source B demonstrates expanded Allied methods because Lt Sydney Carline’s 1918 official RAF drawing depicts a Sopwith Camel biplane banking high above the steep ridges of the Italian Alps. By 1918, the newly merged Royal Air Force operated across both Western and Italian fronts—spotting anti-tank guns, dropping ammunition by parachute, and bombing retreating Germans within mature combined-arms offensives at Amiens and Vittorio Veneto.</p>
         </div>
       </div>
       <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 23 &bull; Question 3 &bull; Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
-          <span class="tariff-chip">8 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 23 &bull; Question 3 • Write an Account of How Crisis or Warfare Escalated (10 mins)</span>
+            <span class="tariff-chip">8 Marks</span>
+          </div>
+          <div class="stem-line">Write an account of how the Allied Advance during the Hundred Days Offensive broke German resistance between August and November 1918. [8 marks]</div>
         </div>
-        <div class="stem-line">Write an account of how the Allied Advance during the Hundred Days Offensive broke German resistance between August and November 1918. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Between August and November 1918, unified Allied command and combined-arms tactics turned German retreat into total collapse. On 8 August, Sir Douglas Haig opened the surprise Battle of Amiens without a warning bombardment, using sound-ranging to silence enemy guns before 2,000 Allied pieces fired a creeping barrage. Australian, Canadian, British, and French troops advanced alongside 500 Mark V and Whippet tanks and RAF aircraft, advancing seven miles and capturing 16,000 prisoners in Ludendorff’s "black day of the German army".</p>
-<p style="margin: 0 0 8px 0;">Rather than stalling, Marshal Ferdinand Foch unleashed staggered rolling attacks across the Hundred Days, pausing where resistance stiffened while striking elsewhere so exhausted German reserves could never recover. Backed by Royal Engineers, American-fuelled petrol lorries, and imperial labour, Allied forces breached the Hindenburg Line at the St Quentin Canal on 29 September while Bulgaria, Turkey, and Austria-Hungary surrendered, leaving Germany completely exposed.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — Key Point &amp; Evidence</div>
+        <p>Between August and November 1918, unified Allied command and combined-arms tactics turned German retreat into total collapse. On 8 August, Sir Douglas Haig opened the surprise Battle of Amiens without a warning bombardment, using sound-ranging to silence enemy guns before 2,000 Allied pieces fired a creeping barrage. Australian, Canadian, British, and French troops advanced alongside 500 Mark V and Whippet tanks and RAF aircraft, advancing seven miles and capturing 16,000 prisoners in Ludendorff’s &quot;black day of the German army&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Deeper Analysis / Judgement</div>
+        <p>Rather than stalling, Marshal Ferdinand Foch unleashed staggered rolling attacks across the Hundred Days, pausing where resistance stiffened while striking elsewhere so exhausted German reserves could never recover. Backed by Royal Engineers, American-fuelled petrol lorries, and imperial labour, Allied forces breached the Hindenburg Line at the St Quentin Canal on 29 September while Bulgaria, Turkey, and Austria-Hungary surrendered, leaving Germany completely exposed.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook Pages 24–25</span>
         <span class="spec-pill">Part 3.4 &bull; Enquiry 12 &bull; Textbook pp. 26–27</span>
@@ -432,27 +1226,89 @@
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
         <strong>Enquiry Question (Page 24):</strong> Why did Germany surrender in November 1918, and which factor proved decisive?
       </div>
+      
+    <div class="sub-q-block gcse-crib-block" style="margin-top: 4px; margin-bottom: 10px;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header" style="color: #7f1d1d;">
+          <span>Page 24 &bull; 5-Stage Narrative Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Verso Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1916–1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the British naval blockade weaken Germany’s home front by 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>British naval blockade → Four-Year North Sea Blockade, culminating in home-front starvation by <strong>1918</strong></li><li><strong>Turnip Winter</strong> → While German armies crumbled in France, Germany’s home front collapsed from hunger</li><li>food shortages → From <strong>August 1914</strong>, the British naval blockade choked off imported grain, meat, animal feed, nitrates for shells, oil</li><li><strong>home-front collapse</strong> → Left working families starving, sick, and ready to revolt against the Kaiser’s war</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">Oct–Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">How did the Kiel Mutiny trigger the German Revolution in November 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>Kiel → <strong>Kiel Mutiny</strong>, sparking nationwide revolution</li><li><strong>Kiel Mutiny</strong> → By <strong>October 1918</strong>, Ludendorff realised defeat was certain and urged politicians to ask President Woodrow Wilson for an</li><li><strong>German Revolution</strong> → When Wilson refused to negotiate with military dictators or the Kaiser, die-hard German admirals plotted one desperate final</li><li>workers &amp; soldiers councils → Spread red flags and revolution across German ports and industrial cities within days</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">9 Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>9 November 1918</strong> → <strong>Abdication</strong> of Kaiser Wilhelm II, ending imperial monarchy</li><li>Kaiser Wilhelm II → By <strong>9 November 1918</strong>, armed workers and mutinous soldiers filled central Berlin demanding an end to war and</li><li><strong>abdication</strong> → Generals at headquarters told Kaiser Wilhelm II bluntly that front-line regiments would no longer shoot German citizens to</li><li><strong>abdication</strong> of Kaiser Wilhelm → Handed power to socialist civilian politicians forced to sign Germany’s surrender</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">11 Nov 1918</div></td>
+        <td style="width: 32%; font-weight: 700;">What did Germany agree to when signing the Armistice on 11 November 1918?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Armistice</strong> → Signing of the Armistice, silencing guns at 11 a.m</li><li>signing of the <strong>Armistice</strong> → Crucially, Ludendorff and the Kaiser’s generals stepped aside so civilian politician <strong>Matthias Erzberger</strong>—not an army marshal—carried out the</li><li>Fochs carriage → Inside Marshal Foch’s railway carriage in Compiègne Forest, shocked German delegates had 72 hours to accept uncompromising terms</li><li>harsh truce terms → Ended four years of world war while leaving fatal bitterness inside Germany</li></ul></td>
+      </tr>
+
+      <tr>
+        <td style="width: 82px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600; white-space: normal;">1918 Verdict</div></td>
+        <td style="width: 32%; font-weight: 700;">Which factor was most important in causing Germany to lose the First World War?</td>
+        <td><ul style="margin: 0; padding-left: 15px;"><li>evaluating reasons → Combined Military, Naval &amp; Economic Verdict, explaining Central Powers defeat</li><li>British blockade → Later nationalists claimed German soldiers were &quot;stabbed in the back&quot; by <strong>1918</strong> revolutionaries</li><li>US entry → Evaluating the evidence demolishes that myth</li><li><strong>1918</strong> Allied combined arms → Shows how battlefield skill, sea blockade, and US entry reinforced one another to end the war</li></ul></td>
+      </tr></tbody>
+      </table>
+    </div>
       <div class="clue-box" style="background: #f8fafc; border-left-color: #7f1d1d;">
           <strong>Printed Primary Source(s) on Workbook Page 25:</strong><br>
           &bull; <strong>Source A (Berlin Mother Describes the &quot;Turnip Winter&quot; and Blockade Hunger (1917–1918)):</strong> <em>Adapted from civilian letters and Berlin municipal relief records during the Allied blockade, 1917–1918.</em><br>&bull; <strong>Source E (General Hindenburg Urges Civilian Politicians to Seek an Armistice (October 1918)):</strong> <em>Adapted from Field Marshal Paul von Hindenburg’s letter to the new German civilian government urging an immediate armistice, 3 October 1918.</em>
         </div>
       
       <div class="sub-q-block" style="margin-top: 4px;">
-        <div class="sub-q-header">
-          <span>Page 25 &bull; Question 2 &bull; How Useful Are Both Sources? (Dedicated Full-Page &bull; 15 mins)</span>
-          <span class="tariff-chip">12 Marks</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 25 &bull; Question 2 • How Useful Are Both Sources? (Dedicated Full-Page • 15 mins)</span>
+            <span class="tariff-chip">12 Marks</span>
+          </div>
+          <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying why Germany surrendered in November 1918? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         </div>
-        <div class="stem-line">Study Sources A and E. How useful are Sources A and E to a historian studying why Germany surrendered in November 1918? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q2 Utility Tariff (12 Marks — AO3):</strong> Level 2 (4–6m): Simple analysis of content/provenance on one or both sources. Level 3 (7–9m): Developed evaluation of content, provenance, and own knowledge on BOTH sources. <strong>Level 4 (10–12m): Complex evaluation of BOTH sources (Content + Provenance + Contextual Knowledge) reaching a sustained comparative utility judgement—never criticising sources anachronistically for events after their date.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Level 4 / Grade 9 Model Answer (12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">Source A vividly illuminates home-front collapse caused by Britain’s naval blockade. Describing freezing four-in-the-morning queues for sawdust-stretched turnip bread, starving children’s visible ribs, and missing coal or soap, it reflects the 1916–17 Turnip Winter and the malnutrition and Spanish flu that killed over 750,000 German civilians by 1918. Drawn from contemporary Berlin municipal relief records, it reveals the everyday desperation behind January 1918 strikes and the Kiel Mutiny, though domestic evidence omits frontline defeats.</p>
-<p style="margin: 0 0 8px 0;">Source E offers decisive insider proof from Field Marshal Paul von Hindenburg on 3 October 1918. Admitting Macedonia’s collapse (Bulgaria’s 29 September armistice) and irreplaceable Western Front losses after Amiens and the Hindenburg Line breach left no prospect of forcing peace, Hindenburg privately urged civilians to seek an armistice immediately. Written confidentially before any German revolution, its unwilling candour demolishes later "stab in the back" myths, though Hindenburg shifted blame onto civilians and hid Spring Offensive miscalculations.</p>
-<p style="margin: 0 0 8px 0;">Together, Sources A and E are extraordinarily useful: Source A explains why blockaded civilians rose in revolt, while Source E proves military chiefs knew defeat was inescapable first.</p>
+          
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source A vividly illuminates home-front collapse caused by Britain’s naval blockade. Describing freezing four-in-the-morning queues for sawdust-stretched turnip bread, starving children’s visible ribs, and missing coal or soap, it reflects the 1916–17 Turnip Winter and the malnutrition and Spanish flu that killed over 750,000 German civilians by 1918. Drawn from contemporary Berlin municipal relief records, it reveals the everyday desperation behind January 1918 strikes and the Kiel Mutiny, though domestic evidence omits frontline defeats.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source E offers decisive insider proof from Field Marshal Paul von Hindenburg on 3 October 1918. Admitting Macedonia’s collapse (Bulgaria’s 29 September armistice) and irreplaceable Western Front losses after Amiens and the Hindenburg Line breach left no prospect of forcing peace, Hindenburg privately urged civilians to seek an armistice immediately. Written confidentially before any German revolution, its unwilling candour demolishes later &quot;stab in the back&quot; myths, though Hindenburg shifted blame onto civilians and hid Spring Offensive miscalculations.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Overall Judgement</div>
+        <p>Together, Sources A and E are extraordinarily useful: Source A explains why blockaded civilians rose in revolt, while Source E proves military chiefs knew defeat was inescapable first.</p>
+      </div>
         </div>
       </div>
     </div>
-    <div class="q-card" style="border-color: #7f1d1d;">
+    <div class="q-card break-page" style="border-color: #7f1d1d;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #7f1d1d;">Printed Pages 26–27 &bull; Open Center-Spine Mind-Map Canvas</span>
         <span class="spec-pill">12 Turning Points Across 1894–1918</span>
@@ -537,7 +1393,7 @@
       </tr></tbody>
       </table>
     </div>
-    <div class="q-card" style="border-color: #475569;">
+    <div class="q-card break-page" style="border-color: #475569;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Pages 28–29 &bull; Master Consolidation Workout</span>
         <span class="spec-pill">30 Marks Total (p. 28: 14m &bull; p. 29: 16m)</span>
@@ -632,20 +1488,32 @@
       <div class="sub-q-block">
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 1 (“Bravo, Belgium!” — Punch Cartoon (12 August 1914)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A supports Belgium and condemns Germany’s invasion in August 1914. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A strongly supports Belgium and condemns Germany because it depicts a giant armed German bully blocked at a padlocked field gate marked “No Thoroughfare” by a small yet defiant Belgian boy clutching a heavy club. From contextual knowledge, Germany invaded neutral Belgium on 4 August 1914 to execute its Schlieffen Plan against France; King Albert’s army tore up railways and held Liège for eleven days while Britain declared war to honour the 1839 Treaty of London.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A strongly supports Belgium and condemns Germany because it depicts a giant armed German bully blocked at a padlocked field gate marked “No Thoroughfare” by a small yet defiant Belgian boy clutching a heavy club. From contextual knowledge, Germany invaded neutral Belgium on 4 August 1914 to execute its Schlieffen Plan against France; King Albert’s army tore up railways and held Liège for eleven days while Britain declared war to honour the 1839 Treaty of London.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q1 Visual Drill 2 (18-Pounder Field Gun Mired in Mud at Langemarck, Third Ypres (16 October 1917)) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source B shows that extreme mud made moving heavy weapons almost impossible at Passchendaele in 1917. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]</div>
-        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source B clearly illustrates severe terrain difficulties because the heavy 18-pounder field gun sits sunken up to its axles inside waterlogged craters surrounded by blasted tree stumps, forcing exhausted gunners to heave in mud. From contextual knowledge, millions of British shells during the July–November 1917 Third Ypres offensive destroyed ancient Flemish drainage channels just as heavy summer and autumn rains struck, drowning horses, tanks, and men across Passchendaele.</p></div>
+        <div class="model-box" style="margin-bottom: 10px;"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source B clearly illustrates severe terrain difficulties because the heavy 18-pounder field gun sits sunken up to its axles inside waterlogged craters surrounded by blasted tree stumps, forcing exhausted gunners to heave in mud. From contextual knowledge, millions of British shells during the July–November 1917 Third Ypres offensive destroyed ancient Flemish drainage channels just as heavy summer and autumn rains struck, drowning horses, tanks, and men across Passchendaele.</p></div>
 
         <div class="sub-q-header"><span>Page 29 &bull; Q3 Write an Account Drill [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how Allied combined-arms tactics and logistics broke German stalemate in 1918. [8 marks]</div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">After defeating Ludendorff’s supply-starved Spring Offensive at the July 1918 Second Battle of the Marne, Supreme Allied Commander Marshal Ferdinand Foch united British, French, Dominion, and American armies to seize the permanent initiative. First, at the surprise Battle of Amiens on 8 August 1918, Haig abandoned week-long warning bombardments in favour of silent sound-ranged artillery firing a sudden creeping barrage alongside 500 Mark V and Whippet tanks and low-flying RAF planes—gaining seven miles and capturing 16,000 surrendering Germans.</p>
-<p style="margin: 0 0 8px 0;">Second, Foch escalated pressure through staggered rolling blows across the entire Hundred Days Offensive (August–November 1918). Whenever German resistance stiffened in one sector, another Allied army attacked elsewhere so depleted enemy reserves could never rest or rebuild trenches.</p>
-<p style="margin: 0 0 8px 0;">Finally, superior logistics powered by American petrol lorries, rail engineers, and 140,000 Chinese Labour Corps workers kept food and shells moving behind advancing troops. On 29 September 1918, British and Australian units swam the St Quentin Canal to smash Germany’s concrete Hindenburg Line—triggering Hindenburg’s 3 October armistice demand.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 1 — First Factor / Point</div>
+        <p>After defeating Ludendorff’s supply-starved Spring Offensive at the July 1918 Second Battle of the Marne, Supreme Allied Commander Marshal Ferdinand Foch united British, French, Dominion, and American armies to seize the permanent initiative. First, at the surprise Battle of Amiens on 8 August 1918, Haig abandoned week-long warning bombardments in favour of silent sound-ranged artillery firing a sudden creeping barrage alongside 500 Mark V and Whippet tanks and low-flying RAF planes—gaining seven miles and capturing 16,000 surrendering Germans.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Second, Foch escalated pressure through staggered rolling blows across the entire Hundred Days Offensive (August–November 1918). Whenever German resistance stiffened in one sector, another Allied army attacked elsewhere so depleted enemy reserves could never rest or rebuild trenches.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #7f1d1d;">
+        <div class="wagoll-para-tag" style="color: #7f1d1d;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, superior logistics powered by American petrol lorries, rail engineers, and 140,000 Chinese Labour Corps workers kept food and shells moving behind advancing troops. On 29 September 1918, British and Australian units swam the St Quentin Canal to smash Germany’s concrete Hindenburg Line—triggering Hindenburg’s 3 October armistice demand.</p>
+      </div></div>
       </div>
     </div>
-    <div class="q-card" style="border: 2px solid #991b1b;">
+    <div class="q-card break-page" style="border: 2px solid #991b1b;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #991b1b;">Printed Pages 30–31 &bull; Closed-Book Mini-Mock</span>
         <span class="spec-pill">28 + 4 SPaG = 32 Marks Total (Q1: 4m + Q3: 8m + Q4: 16+4 SPaG) &bull; Record on Page 32</span>
@@ -656,31 +1524,88 @@
         <div class="sub-q-header"><span>Page 30 &bull; Q1: Visual Source Analysis (Recruits of the Lincolnshire Regiment Parading in August 1914) [4 Marks]</span><span class="tariff-chip">AO3</span></div>
         <div class="stem-line">Source A shows that many British men responded enthusiastically when war began in August 1914. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q1 Tariff (4 Marks — AO3):</strong> Level 1 (1–2m): Simple analysis identifying a basic source detail or surface inference. <strong>Level 2 (3–4m): Developed analysis linking specific visual/textual details from the source directly to accurate contextual knowledge or provenance (e.g., cartoon symbols, date, and contemporary event).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p style="margin: 0 0 8px 0;">Source A visually shows strong wartime enthusiasm because a smiling column of young British volunteers marches smartly in plain civilian clothes and flat caps, grinning at the camera before even receiving khaki uniforms. From contextual knowledge, when Britain declared war on 4 August 1914 over Germany’s invasion of neutral Belgium, Lord Kitchener’s famous recruitment appeals inspired over 750,000 volunteers in weeks—many joining local Pals Battalions expecting a rapid war “over by Christmas”.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 2 Model Answer (4 / 4 Marks):</div><p class="wagoll-single-p">Source A visually shows strong wartime enthusiasm because a smiling column of young British volunteers marches smartly in plain civilian clothes and flat caps, grinning at the camera before even receiving khaki uniforms. From contextual knowledge, when Britain declared war on 4 August 1914 over Germany’s invasion of neutral Belgium, Lord Kitchener’s famous recruitment appeals inspired over 750,000 volunteers in weeks—many joining local Pals Battalions expecting a rapid war “over by Christmas”.</p></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 30 &bull; Q3: Write an Account of an International Crisis [8 Marks]</span><span class="tariff-chip">Level 4</span></div>
         <div class="stem-line">Write an account of how the assassination of Archduke Franz Ferdinand led to the outbreak of the First World War in August 1914. [8 marks]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q3 Write an Account Tariff (8 Marks — AO1/AO2):</strong> Level 2 (3–4m): Simple sequenced narrative of the crisis or development. Level 3 (5–6m): Developed causal explanation linking events to escalation or stalemate. <strong>Level 4 (7–8m): Complex, logically sequenced causal analysis across 2–3 phases showing explicitly how and why events escalated or reshaped the war.</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div><p style="margin: 0 0 8px 0;">The July Crisis began on 28 June 1914 when nineteen-year-old Bosnian Serb Black Hand nationalist Gavrilo Princip shot dead Austro-Hungarian heir Archduke Franz Ferdinand and Duchess Sophie in Sarajevo. Seeing an opportunity to crush rival Slav nationalism once and for all, Vienna secured Germany’s unconditional 5 July “Blank Cheque” and issued Serbia an intentionally harsh 48-hour ultimatum, shelling Belgrade on 28 July even though Serbia accepted nine of ten points.</p>
-<p style="margin: 0 0 8px 0;">Tension immediately widened into continental escalation because rival alliances and rigid mobilisation plans left zero time for compromise. Moving to defend fellow Slav Serbia, Tsar Nicholas II ordered general Russian mobilisation on 30 July. Fearing Germany’s Schlieffen Plan six-week timetable would collapse if Russia massed first, Berlin declared war on Russia (1 August) and France (3 August).</p>
-<p style="margin: 0 0 8px 0;">Finally, Germany’s Schlieffen Plan required marching through neutral Belgium to bypass French fortresses. When German armies crossed Belgium’s frontier on 4 August in breach of the 1839 Treaty of London, Britain honoured its treaty guarantee and declared war on Germany that night.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Model Answer (8 / 8 Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — First Factor / Point</div>
+        <p>The July Crisis began on 28 June 1914 when nineteen-year-old Bosnian Serb Black Hand nationalist Gavrilo Princip shot dead Austro-Hungarian heir Archduke Franz Ferdinand and Duchess Sophie in Sarajevo. Seeing an opportunity to crush rival Slav nationalism once and for all, Vienna secured Germany’s unconditional 5 July “Blank Cheque” and issued Serbia an intentionally harsh 48-hour ultimatum, shelling Belgrade on 28 July even though Serbia accepted nine of ten points.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Tension immediately widened into continental escalation because rival alliances and rigid mobilisation plans left zero time for compromise. Moving to defend fellow Slav Serbia, Tsar Nicholas II ordered general Russian mobilisation on 30 July. Fearing Germany’s Schlieffen Plan six-week timetable would collapse if Russia massed first, Berlin declared war on Russia (1 August) and France (3 August).</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Substantiated Verdict</div>
+        <p>Finally, Germany’s Schlieffen Plan required marching through neutral Belgium to bypass French fortresses. When German armies crossed Belgium’s frontier on 4 August in breach of the 1839 Treaty of London, Britain honoured its treaty guarantee and declared war on Germany that night.</p>
+      </div></div>
       </div>
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header"><span>Page 31 &bull; Q4: Statement Evaluation Essay [16 Marks + 4 SPaG]</span><span class="tariff-chip">Level 4 + 4 SPaG</span></div>
         <div class="stem-line">“The British naval blockade was the main reason Germany lost the First World War in November 1918.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]</div>
         <div class="clue-box"><strong>AQA Paper 1B Q4 Statement Evaluation Tariff (16 Marks + 4 SPaG = 20 Marks — AO1/AO2):</strong> Level 2 (5–8m): Explains one factor clearly. Level 3 (9–12m): Developed explanation of the named factor plus at least one other factor. <strong>Level 4 (13–16m): Complex multi-factor analysis (named factor + 2+ other factors), explicit links showing how factors interacted, and a sustained overall judgement (+4 SPaG for accurate spelling, punctuation, grammar, and specialist historical vocabulary).</strong></div>
-        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div><p style="margin: 0 0 8px 0;">There is a strong historical case that Britain’s naval blockade was the underlying structural reason Germany lost the First World War. Imposed from August 1914 and protected after Jutland (1916), the Royal Navy slowly starved Germany of imported grain, nitrates for explosives, rubber, and oil. By the 1916–17 Turnip Winter, civilians survived on sawdust-cut bread; by 1918, malnutrition and Spanish flu had claimed over 750,000 lives, sparking million-strong strikes and shattering military discipline when starving stormtroopers looted well-stocked British depots. Without petrol lorries or horses—both casualties of the blockade—Germany’s 1918 Spring Offensive stalled, while idle, half-starved sailors ignited the Kiel Mutiny and German Revolution that forced Kaiser Wilhelm II to abdicate on 9 November.</p>
-<p style="margin: 0 0 8px 0;">However, a blockade alone does not force an army out of France while it still holds concrete fortresses; Allied battlefield breakthroughs in 1918 were equally decisive. After Ludendorff wasted 800,000 elite soldiers in his Spring Offensive and failed at the Second Marne, Supreme Commander Marshal Ferdinand Foch and British Field Marshal Sir Douglas Haig unleashed mature combined-arms tactics. At Amiens (8 August 1918)—“the black day of the German army”—surprise creeping barrages, 500 Mark V and Whippet tanks, and RAF aircraft shattered German morale, before rolling Hundred Days blows breached the Hindenburg Line across the St Quentin Canal on 29 September.</p>
-<p style="margin: 0 0 8px 0;">Crucially, US entry in April 1917 underpinned both economic and military collapse. Provoked by unrestricted U-boats and the Zimmermann Telegram, Washington rescued Britain financially with billions in loans, bolstered May 1917 Atlantic convoys with destroyers, and delivered two million fresh doughboys by November 1918—making German defeat unavoidable. Meanwhile, the autumn 1918 surrenders of Bulgaria, the Ottoman Empire, and Austria-Hungary left Germany exposed from the south and convinced Hindenburg on 3 October to demand an armistice.</p>
-<p style="margin: 0 0 8px 0;">In truth, Germany’s defeat was caused by total industrial and military overstretch: the British blockade bled Germany’s home front and transport, US entry made time Germany’s enemy, and Foch’s 1918 combined-arms Hundred Days turned internal weakness into outright battlefield collapse.</p>
-<p style="margin: 0 0 8px 0;">Overall, while the British naval blockade hollowed out Germany’s economy and sparked the November revolution, it was only decisive alongside American entry and the 1918 Allied Hundred Days offensives, which proved on the battlefield that Germany could no longer fight.</p></div>
+        <div class="model-box"><div class="wagoll-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div>
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Introduction — Line of Argument</div>
+        <p>There is a strong historical case that Britain’s naval blockade was the underlying structural reason Germany lost the First World War. Imposed from August 1914 and protected after Jutland (1916), the Royal Navy slowly starved Germany of imported grain, nitrates for explosives, rubber, and oil. By the 1916–17 Turnip Winter, civilians survived on sawdust-cut bread; by 1918, malnutrition and Spanish flu had claimed over 750,000 lives, sparking million-strong strikes and shattering military discipline when starving stormtroopers looted well-stocked British depots. Without petrol lorries or horses—both casualties of the blockade—Germany’s 1918 Spring Offensive stalled, while idle, half-starved sailors ignited the Kiel Mutiny and German Revolution that forced Kaiser Wilhelm II to abdicate on 9 November.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 1 — Stated Factor</div>
+        <p>However, a blockade alone does not force an army out of France while it still holds concrete fortresses; Allied battlefield breakthroughs in 1918 were equally decisive. After Ludendorff wasted 800,000 elite soldiers in his Spring Offensive and failed at the Second Marne, Supreme Commander Marshal Ferdinand Foch and British Field Marshal Sir Douglas Haig unleashed mature combined-arms tactics. At Amiens (8 August 1918)—“the black day of the German army”—surprise creeping barrages, 500 Mark V and Whippet tanks, and RAF aircraft shattered German morale, before rolling Hundred Days blows breached the Hindenburg Line across the St Quentin Canal on 29 September.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 2 — Competing Factor</div>
+        <p>Crucially, US entry in April 1917 underpinned both economic and military collapse. Provoked by unrestricted U-boats and the Zimmermann Telegram, Washington rescued Britain financially with billions in loans, bolstered May 1917 Atlantic convoys with destroyers, and delivered two million fresh doughboys by November 1918—making German defeat unavoidable. Meanwhile, the autumn 1918 surrenders of Bulgaria, the Ottoman Empire, and Austria-Hungary left Germany exposed from the south and convinced Hindenburg on 3 October to demand an armistice.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Paragraph 3 — Further Criteria</div>
+        <p>In truth, Germany’s defeat was caused by total industrial and military overstretch: the British blockade bled Germany’s home front and transport, US entry made time Germany’s enemy, and Foch’s 1918 combined-arms Hundred Days turned internal weakness into outright battlefield collapse.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #991b1b;">
+        <div class="wagoll-para-tag" style="color: #991b1b;">Conclusion — Sustained Verdict</div>
+        <p>Overall, while the British naval blockade hollowed out Germany’s economy and sparked the November revolution, it was only decisive alongside American entry and the 1918 Allied Hundred Days offensives, which proved on the battlefield that Germany could no longer fight.</p>
+      </div></div>
       </div>
     </div>
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by The History Revision Hub.
+    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by HistoryStep.
   </footer>
+  
+  <script>
+    window.__autoFitGcsePage1 = function () {
+      var wraps = document.querySelectorAll('.gcse-p1-wrap');
+      if (!wraps || !wraps.length) return null;
+      var results = [];
+      for (var i = 0; i < wraps.length; i++) {
+        var wrap = wraps[i];
+        var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
+        for (var s = 1.12; s >= 0.72; s -= 0.015) {
+          wrap.style.setProperty('--p1-s', s.toFixed(3));
+          if (wrap.getBoundingClientRect().height <= maxH) {
+            chosen = s;
+            break;
+          }
+        }
+        wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+        results.push({ index: i, p1Scale: Number(chosen.toFixed(3)), p1Height: Math.round(wrap.getBoundingClientRect().height) });
+      }
+      return results.length === 1 ? results[0] : results;
+    };
+    window.addEventListener('beforeprint', window.__autoFitGcsePage1);
+  </script>
+
 </body>
 </html>
