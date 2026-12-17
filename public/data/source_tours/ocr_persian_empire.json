@@ -1158,16 +1158,16 @@
       "mode": "banner_intro",
       "voice": "British Male Historian",
       "watchQuestion": "Cyrus’s stepped tomb blends Lydian masonry with Mesopotamian tiers inside irrigated highland gardens. What does a capital built from conquered traditions suggest about his style of kingship?",
-      "ctaLabel": "Enter the Scene (0:38)",
+      "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_1_3_banner"
       ],
-      "title": "The Stepped Limestone Tomb of Cyrus II on the Plain of Pasargadae",
+      "title": "The Stone Citadel Terrace of Tall-e Takht Above Pasargadae",
       "eyebrow": "LESSON SCENE SETTER • PASARGADAE, c. 530 BC",
       "image": "/images/ocr_ancient/q09_persia_pasargadae_citadel_plain.jpg",
       "audio": "/audio/source_tours/ocr_persia_l1_3_banner.mp3",
-      "credit": "Tomb of Cyrus the Great across the Plain of Pasargadae, Fars • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 38.2,
+      "credit": "Tall-e Takht Stone Citadel Terrace at Pasargadae (Alireza Javaheri) • Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 30.1,
       "beats": [
         {
           "id": "b1",
@@ -1180,24 +1180,24 @@
         },
         {
           "id": "b2",
-          "label": "2. Six Stone Tiers",
-          "startSec": 12,
-          "scale": 2.15,
-          "originX": 51,
-          "originY": 46,
-          "subtitle": "At the heart of the plain rises a stark white limestone chamber atop six stepped tiers, blending Lydian masonry with Mesopotamian ziggurat geometry."
+          "label": "2. Ashlar Terrace Walls",
+          "startSec": 9.1,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "At the edge of the site rises the massive Tall-e Takht citadel platform, its dressed stone blocks fitted cleanly without mortar to anchor Cyrus’s highland capital."
         },
         {
           "id": "b3",
           "label": "3. One Final Frontier",
-          "startSec": 23.9,
+          "startSec": 19.2,
           "scale": 1.7,
           "originX": 78,
           "originY": 56,
           "subtitle": "Though master of Sardis and Babylon, Cyrus refused to rest here in peace. What drove the aging conqueror north across the Jaxartes into nomadic steppe territory?"
         }
       ],
-      "audioHash": "e4b5ac1269fd"
+      "audioHash": "f01c831fc268"
     },
     "ocr_persia_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -1292,39 +1292,39 @@
     "ocr_persia_l2_1_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Coin Clue (0:36)",
+      "ctaLabel": "Coin Clue (0:31)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_1_cameo"
       ],
-      "title": "Archaic Silver Coin of Samos — Lion Scalp and Bull Forepart",
+      "title": "Archaic Silver Coin of Samos — Obverse Lion Scalp",
       "eyebrow": "AEGEAN NAVAL CLUE • POLYCRATES OF SAMOS",
       "image": "/images/ocr_ancient/q09_persia_samos_silver_coin.jpg",
       "audio": "/audio/source_tours/ocr_persia_l2_1_cameo.mp3",
-      "credit": "Silver Drachm of Samos, Classical Numismatic Group • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 36.3,
+      "credit": "Silver Tetradrachm of Samos, Münzkabinett Berlin / ArchaiOptix • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 31.0,
       "beats": [
         {
           "id": "b1",
           "label": "1. Lion Scalp of Samos",
           "startSec": 0,
-          "scale": 2,
-          "originX": 26,
-          "originY": 48,
-          "subtitle": "On the left obverse of this archaic silver coin stares a flattened lion’s scalp, civic badge of the wealthy Aegean island state of Samos."
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Centered on the obverse of this silver coin stares a fierce flattened lion’s scalp, proud civic emblem of the wealthy Aegean island state of Samos."
         },
         {
           "id": "b2",
-          "label": "2. Sacred Bull Reverse",
-          "startSec": 11.5,
-          "scale": 2,
-          "originX": 74,
-          "originY": 48,
-          "subtitle": "Inside the square punch on the right emerges the muscular forepart of a bull, struck when the tyrant Polycrates commanded Greece’s most feared war fleet."
+          "label": "2. Currency of Sea Power",
+          "startSec": 9.0,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Coins of this distinctive Samian weight circulated under tyrants like Polycrates, who commanded Greece’s most feared naval war fleet across the eastern Aegean."
         },
         {
           "id": "b3",
           "label": "3. Switching Alliances",
-          "startSec": 23.6,
+          "startSec": 18.8,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -1332,22 +1332,22 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "967c7c30f889"
+      "audioHash": "15bac841441f"
     },
     "ocr_persia_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
       "watchQuestion": "Persian art shows kings guarding cosmic order, yet Herodotus paints Cambyses in Egypt as a sacrilegious madman. Why might Greek stories and Egyptian temple records clash so sharply?",
-      "ctaLabel": "Enter the Scene (0:40)",
+      "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_2_banner"
       ],
-      "title": "Polychrome Glazed-Brick Royal Lion Frieze from Susa",
+      "title": "Moulded Siliceous Brick Royal Lion Frieze from Susa",
       "eyebrow": "LESSON SCENE SETTER • MEMPHIS & SUSA, 525–522 BC",
       "image": "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
       "audio": "/audio/source_tours/ocr_persia_l2_2_banner.mp3",
-      "credit": "Achaemenid Glazed-Brick Lion Frieze from Susa, Musée du Louvre • Wikimedia Commons (Public Domain)",
-      "durationSec": 39.6,
+      "credit": "Achaemenid Moulded Brick Lion Frieze from Susa, Musée du Louvre • Wikimedia Commons (Public Domain)",
+      "durationSec": 32.6,
       "beats": [
         {
           "id": "b1",
@@ -1356,73 +1356,73 @@
           "scale": 1.4,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Moulded in turquoise, gold, and white siliceous brick, this striding royal lion proclaimed calm, divinely ordered Achaemenid kingship across the empire."
+          "subtitle": "Moulded in raised cream-and-grey siliceous brick reliefs, this striding roaring lion proclaimed calm, divinely ordered Achaemenid kingship across the empire."
         },
         {
           "id": "b2",
-          "label": "2. Stylized Muscle and Mane",
-          "startSec": 12,
+          "label": "2. Sculpted Mane and Shoulder",
+          "startSec": 9.6,
           "scale": 2.05,
-          "originX": 32,
-          "originY": 46,
-          "subtitle": "Examine the braided gold mane and taut shoulder rosettes: in Persian court art, the Great King guarded cosmic order against chaos and falsehood."
+          "originX": 80,
+          "originY": 32,
+          "subtitle": "Examine the snarling jaws, sculpted mane curls, and taut shoulder muscle on the right: in Persian court art, the Great King guarded cosmic order against chaos and falsehood."
         },
         {
           "id": "b3",
           "label": "3. Two Rival Portraits",
-          "startSec": 25.2,
-          "scale": 1.85,
-          "originX": 74,
-          "originY": 52,
+          "startSec": 20.6,
+          "scale": 1.8,
+          "originX": 24,
+          "originY": 54,
           "subtitle": "Yet Greek stories portray Cambyses in Egypt as a sacrilegious madman stabbing sacred bulls. Does Egyptian temple evidence confirm Herodotus, or expose hostile slander?"
         }
       ],
-      "audioHash": "f2ac5853c4de"
+      "audioHash": "caeb82cba416"
     },
     "ocr_persia_l2_2_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Artefact Clue (0:40)",
+      "ctaLabel": "Artefact Clue (0:35)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_2_cameo"
       ],
-      "title": "Egyptian Bronze Statuette of the Sacred Apis Bull of Memphis",
+      "title": "Egyptian Pale-Glazed Statuette of the Sacred Apis Bull of Memphis",
       "eyebrow": "SACRED CULT CLUE • MEMPHIS, EGYPT",
       "image": "/images/ocr_ancient/q09_persia_apis_bull_bronze_met.jpg",
       "audio": "/audio/source_tours/ocr_persia_l2_2_cameo.mp3",
-      "credit": "Bronze Statuette of the Apis Bull (Late Period, 664–332 BC) • Metropolitan Museum of Art, Open Access (CC0)",
-      "durationSec": 39.7,
+      "credit": "Glazed Statuette of the Apis Bull (Late Period), Metropolitan Museum of Art • Open Access (CC0)",
+      "durationSec": 35.0,
       "beats": [
         {
           "id": "b1",
           "label": "1. Solar Disc and Uraeus",
           "startSec": 0,
           "scale": 2.15,
-          "originX": 34,
-          "originY": 24,
-          "subtitle": "Crowned between curved horns with a bronze solar disc and rearing cobra, this statuette honours the Apis bull worshipped at Memphis as living herald of Ptah."
+          "originX": 49,
+          "originY": 26,
+          "subtitle": "Crowned between curved horns with a solar disc and rearing cobra, this pale-glazed statuette honours the Apis bull worshipped at Memphis as living herald of Ptah."
         },
         {
           "id": "b2",
-          "label": "2. Ceremonial Saddlecloth",
-          "startSec": 14.5,
+          "label": "2. Standing Stride on Plinth",
+          "startSec": 11.2,
           "scale": 1.95,
-          "originX": 54,
-          "originY": 44,
-          "subtitle": "Look across the bull’s back: incised geometric bands represent a sacred linen saddlecloth flanked by protective winged scarab markings."
+          "originX": 49,
+          "originY": 62,
+          "subtitle": "Viewed head-on atop its rectangular base, the sacred bull steps solemnly forward—embodiment of divine fertility and pharaonic legitimacy throughout Egypt."
         },
         {
           "id": "b3",
           "label": "3. Murder or Royal Burial?",
-          "startSec": 25.1,
+          "startSec": 22.2,
           "scale": 1.45,
-          "originX": 48,
-          "originY": 56,
+          "originX": 49,
+          "originY": 52,
           "subtitle": "Herodotus claims Cambyses stabbed the living Apis bull in fury and mocked its priests. What did archaeologists actually find carved inside the underground Serapeum vaults?"
         }
       ],
       "targetStage": 3,
-      "audioHash": "61465772a3ec"
+      "audioHash": "1a93172ad5fc"
     },
     "ocr_persia_l2_3_banner": {
       "mode": "banner_intro",
@@ -1518,46 +1518,46 @@
       "mode": "banner_intro",
       "voice": "British Male Historian",
       "watchQuestion": "Persepolis’s carved staircases show twenty-three subject peoples calmly bringing tribute. How could Darius turn a year of widespread revolts into a tax-paying superpower?",
-      "ctaLabel": "Enter the Scene (0:40)",
+      "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_3_1_banner"
       ],
-      "title": "The Monumental Terrace and Apadana Columns of Persepolis",
+      "title": "The Eastern Apadana Tribute Staircase at Persepolis",
       "eyebrow": "LESSON SCENE SETTER • PERSEPOLIS, c. 515 BC",
       "image": "/images/ocr_ancient/q09_persia_persepolis_grand_terrace_panorama.jpg",
       "audio": "/audio/source_tours/ocr_persia_l3_1_banner.mp3",
-      "credit": "Panoramic View of the Terrace of Persepolis (Takht-e Jamshid), Iran • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 40.2,
+      "credit": "East Apadana Staircase Reliefs at Persepolis (Ivan Mlinaric) • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 36.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Terrace Against Kuh-e Rahmat",
+          "label": "1. Procession Under Stone Battlements",
           "startSec": 0,
           "scale": 1.4,
           "originX": 52,
           "originY": 48,
-          "subtitle": "Persepolis, heartland of Fars, around 515 BC. Against the bare flank of the Mountain of Mercy, Darius’s engineers levelled a vast limestone platform overlooking the plain."
+          "subtitle": "Persepolis, heartland of Fars, around 515 BC. Beneath sawtooth stepped battlements, Darius’s royal masons carved long registers of guards and courtiers into fitted limestone blocks."
         },
         {
           "id": "b2",
-          "label": "2. Towering Apadana Pillars",
+          "label": "2. Twenty-Three Subject Nations",
           "startSec": 13.7,
           "scale": 2.05,
-          "originX": 26,
-          "originY": 48,
-          "subtitle": "On the left rise slender fluted stone columns of the Apadana audience hall, where envoys from twenty-three subject lands climbed carved staircases bearing tribute."
+          "originX": 42,
+          "originY": 58,
+          "subtitle": "Along these Apadana staircase walls, twenty-three subject peoples walk in calm procession leading horses, camels, and metal vessels as tribute to the Great King."
         },
         {
           "id": "b3",
           "label": "3. Governing Millions",
-          "startSec": 26.3,
+          "startSec": 24.1,
           "scale": 1.85,
           "originX": 72,
           "originY": 54,
           "subtitle": "Stretching from the Indus to the Aegean, Darius’s realm dwarfed every earlier empire. What administrative machinery kept satraps, taxes, and royal couriers under tight control?"
         }
       ],
-      "audioHash": "4ccc4e6ba88d"
+      "audioHash": "74762eecb8f4"
     },
     "ocr_persia_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -1633,8 +1633,8 @@
           "label": "2. Carved Doorway Reliefs",
           "startSec": 10.4,
           "scale": 2.05,
-          "originX": 72,
-          "originY": 46,
+          "originX": 50,
+          "originY": 48,
           "subtitle": "Inside those tall limestone jambs, sculptors carved rows of subject soldiers hoisting up the Great King’s throne platform with effortless harmony."
         },
         {

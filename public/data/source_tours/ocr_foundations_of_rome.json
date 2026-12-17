@@ -362,16 +362,16 @@
       "mode": "banner_intro",
       "voice": "British Male Historian",
       "watchQuestion": "Why might later Romans trace their origins to both Trojan princes and humble Palatine shepherds when archaeology shows Iron Age huts above a marshy river crossing?",
-      "ctaLabel": "Enter the Scene (0:42)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_1_banner"
       ],
-      "title": "The Palatine Hill Overlooking the Archaic Forum Valley",
+      "title": "View from the Capitoline Hill Across the Forum Valley and Palatine Ridge",
       "eyebrow": "LESSON SCENE SETTER • PALATINE HILL, c. 753 BC",
       "image": "/images/ocr_ancient/q09_rome_palatine_forum_panorama.jpg",
       "audio": "/audio/source_tours/ocr_rome_l1_1_banner.mp3",
-      "credit": "View of the Roman Forum Valley from the Palatine Hill • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 42.5,
+      "credit": "Fratelli d’Alessandri, Panorama of the Roman Forum from the Campidoglio • Wikimedia Commons (Public Domain)",
+      "durationSec": 37.5,
       "beats": [
         {
           "id": "b1",
@@ -384,24 +384,24 @@
         },
         {
           "id": "b2",
-          "label": "2. Huts on the Palatine Brow",
-          "startSec": 13.4,
+          "label": "2. Huts on the Palatine Crest",
+          "startSec": 11.2,
           "scale": 1.95,
-          "originX": 26,
-          "originY": 56,
-          "subtitle": "Atop the steep Palatine ridge behind us, archaeologists cut down to post-holes from Iron Age wattle-and-daub huts dating right around Rome’s traditional foundation year of 753 BC."
+          "originX": 86,
+          "originY": 28,
+          "subtitle": "Rising atop the tree-crowned Palatine slope on the upper right, archaeologists cut down to post-holes from Iron Age wattle-and-daub huts dating right around Rome’s traditional foundation year of 753 BC."
         },
         {
           "id": "b3",
           "label": "3. Myth Meets Spade",
-          "startSec": 26.8,
+          "startSec": 24.3,
           "scale": 1.85,
           "originX": 72,
           "originY": 42,
           "subtitle": "Livy and Dionysius traced Rome to Trojan Aeneas and twin brothers Romulus and Remus. Why did Romans weld Greek Trojan legend onto local Italian shepherd myths—and what does archaeology confirm?"
         }
       ],
-      "audioHash": "71db3252a4e1"
+      "audioHash": "678184fafa60"
     },
     "ocr_rome_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -496,47 +496,47 @@
     "ocr_rome_l1_2_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Painting Clue (0:38)",
+      "ctaLabel": "Painting Clue (0:32)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_2_cameo"
       ],
-      "title": "Hersilia Halting Battle — The Intervention of the Sabine Women (David, 1799)",
+      "title": "Romulus’ She-Wolf Shield — Detail from David’s Intervention of the Sabine Women (1799)",
       "eyebrow": "LITERARY TRADITION CLUE • HERSILIA & CONCORDIA",
       "image": "/images/ocr_ancient/q09_rome_hersilia_sabine_women_david.jpg",
       "audio": "/audio/source_tours/ocr_rome_l1_2_cameo.mp3",
       "credit": "Jacques-Louis David, The Intervention of the Sabine Women (1799), Musée du Louvre • Wikimedia Commons (Public Domain)",
-      "durationSec": 38.1,
+      "durationSec": 32.0,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Arms Flung Wide",
+          "label": "1. Terror Among Sabine Women",
           "startSec": 0,
           "scale": 2.05,
-          "originX": 50,
-          "originY": 56,
-          "subtitle": "Clad in white at the centre of the clash, Hersilia flings both arms wide between two poised spears, begging Sabine fathers and Roman husbands not to shed kindred blood."
+          "originX": 16,
+          "originY": 52,
+          "subtitle": "On the left of this close-up from David’s canvas, an elderly Sabine woman clutches her chest beside weeping women reaching outward in fear as Roman and Sabine warriors collide."
         },
         {
           "id": "b2",
           "label": "2. She-Wolf Shield of Romulus",
-          "startSec": 14.1,
-          "scale": 2,
-          "originX": 72,
-          "originY": 46,
+          "startSec": 10.5,
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 40,
           "subtitle": "On the right, plumed Romulus checks his javelin mid-throw behind a round shield emblazoned with the nursing she-wolf and inscription ROMA."
         },
         {
           "id": "b3",
-          "label": "3. Babies on the Ground",
-          "startSec": 24.3,
-          "scale": 2.05,
-          "originX": 46,
-          "originY": 76,
-          "subtitle": "At Hersilia’s feet mothers hold up newborn grandchildren beneath the battlements of the Capitol. Why did Roman historians place female peacemaking at the heart of citizenship myths?"
+          "label": "3. Peacemaking Beyond This Frame",
+          "startSec": 18.9,
+          "scale": 1.75,
+          "originX": 49,
+          "originY": 50,
+          "subtitle": "Elsewhere across David’s full painting, Hersilia and mothers holding infants throw themselves between warring kin. Why did Roman historians place female peacemaking at the heart of citizenship myths?"
         }
       ],
       "targetStage": 2,
-      "audioHash": "f58b6f20ae40"
+      "audioHash": "189b333646b0"
     },
     "ocr_rome_l1_3_banner": {
       "mode": "banner_intro",
@@ -766,47 +766,47 @@
     "ocr_rome_l2_2_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Relief Clue (0:38)",
+      "ctaLabel": "Relief Clue (0:40)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_2_cameo"
       ],
       "title": "Roman Citizens Registering Property and Armour at the Census (Louvre)",
       "eyebrow": "SERVIAN REFORM CLUE • CENSUS & CENTURIES",
-      "image": "/images/ocr_ancient/q09_rome_census_altar_louvre.jpg",
+      "image": "/images/ocr_foundations_of_rome/cinema/c05_census_altar_louvre.jpg",
       "audio": "/audio/source_tours/ocr_rome_l2_2_cameo.mp3",
-      "credit": "Census Relief, Altar of Domitius Ahenobarbus (late 2nd Century BC), Musée du Louvre • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 38,
+      "credit": "Census Relief, Altar of Domitius Ahenobarbus (late 2nd Century BC), Musée du Louvre (Jastrow) • Wikimedia Commons (CC0 1.0)",
+      "durationSec": 39.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Wax Tablets of the Censor",
+          "label": "1. Recording Citizen Declarations",
           "startSec": 0,
           "scale": 2.05,
-          "originX": 22,
+          "originX": 28,
           "originY": 48,
-          "subtitle": "Seated on the far left of this marble frieze, a Roman magistrate records citizen names and land assessments onto wooden tablets while an assessed landowner stands before him."
+          "subtitle": "On the left of this marble frieze, a clerk holds hinged registration tablets beside the census desk where officials assess property as a toga-clad citizen makes his declaration."
         },
         {
           "id": "b2",
-          "label": "2. Ranked by Heavy Armour",
-          "startSec": 13.4,
+          "label": "2. Legionaries and Purification",
+          "startSec": 11.8,
           "scale": 2,
           "originX": 74,
           "originY": 48,
-          "subtitle": "On the right stand helmeted legionaries gripping tall oval shields: under the Servian system, a citizen’s wealth fixed both the armour he bought and his voting century."
+          "subtitle": "Beside the census declaration and purification sacrifice stand helmeted legionaries gripping tall oval shields: under the Servian system, a citizen’s wealth fixed both the armour he bought and his voting century."
         },
         {
           "id": "b3",
           "label": "3. Power to the Rich",
-          "startSec": 26.3,
-          "scale": 1.5,
+          "startSec": 26.2,
+          "scale": 1.45,
           "originX": 50,
           "originY": 48,
           "subtitle": "Wealthier citizens shouldered front-line battle duty, yet their voting centuries outnumbered everyone else combined. Was Servius Tullius a popular reformer—or architect of timocracy?"
         }
       ],
       "targetStage": 2,
-      "audioHash": "ae67bcf5aa6f"
+      "audioHash": "35b3a2a71910"
     },
     "ocr_rome_l2_3_banner": {
       "mode": "banner_intro",
@@ -856,16 +856,16 @@
     "ocr_rome_l2_3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Vessel Clue (0:42)",
+      "ctaLabel": "Vessel Clue (0:36)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_3_cameo"
       ],
-      "title": "Archaic Etruscan Black-Fired Bucchero Cockerel Vessel",
+      "title": "Archaic Etruscan Black-Fired Bucchero Kantharos Drinking Cup",
       "eyebrow": "ETRUSCAN TRADE CLUE • REGAL MATERIAL CULTURE",
       "image": "/images/ocr_ancient/q09_rome_etruscan_bucchero_vessel_met.jpg",
       "audio": "/audio/source_tours/ocr_rome_l2_3_cameo.mp3",
-      "credit": "Etruscan Bucchero Cockerel Askos (c. 6th Century BC), Metropolitan Museum of Art • Open Access (CC0)",
-      "durationSec": 42.4,
+      "credit": "Etruscan Bucchero Kantharos (late 6th–early 5th Century BC), Metropolitan Museum of Art • Open Access (CC0)",
+      "durationSec": 35.8,
       "beats": [
         {
           "id": "b1",
@@ -873,30 +873,30 @@
           "startSec": 0,
           "scale": 1.6,
           "originX": 50,
-          "originY": 48,
+          "originY": 50,
           "subtitle": "Fired in a smoky oxygen-starved kiln until its clay turned jet black from core to surface, glossy Etruscan bucchero pottery imitated precious tarnished silver."
         },
         {
           "id": "b2",
-          "label": "2. Comb and Incised Plumes",
-          "startSec": 12.8,
-          "scale": 2.15,
-          "originX": 32,
-          "originY": 34,
-          "subtitle": "Zoom into the notched cockerel comb, circular eye, and finely incised wing lines: vessels like this filled aristocratic tombs and sanctuaries across sixth-century Latium and Rome."
+          "label": "2. Ribbon Handles and Rim Knobs",
+          "startSec": 10.0,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 38,
+          "subtitle": "Zoom into the high sweeping strap handles, crisp carinated waist, and decorative rivet-like knobs on the rim: fine drinking cups like this filled aristocratic tombs and sanctuaries across Latium and Rome."
         },
         {
           "id": "b3",
           "label": "3. Prosperity Under Kings",
-          "startSec": 26.7,
-          "scale": 1.9,
-          "originX": 68,
-          "originY": 58,
+          "startSec": 22.8,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 62,
           "subtitle": "Archaeology reveals sixth-century Rome as a thriving, monumental city connected across central Italy. Why, then, did later Republican writers paint its final king in pure Greek tyrant colours?"
         }
       ],
       "targetStage": 5,
-      "audioHash": "7856eff0e122"
+      "audioHash": "a02eff3853e3"
     },
     "ocr_rome_l3_1_banner": {
       "mode": "banner_intro",
@@ -952,9 +952,9 @@
       ],
       "title": "Denarius of M. Junius Brutus (54 BC) — Consul Brutus Between Lictors",
       "eyebrow": "CONSULAR IMPERIUM CLUE • BRUTUS & THE FASCES",
-      "image": "/images/ocr_ancient/q09_rome_brutus_lictors_fasces_denarius.jpg",
+      "image": "/images/ocr_foundations_of_rome/cinema/c07_brutus_lictors_denarius.jpg",
       "audio": "/audio/source_tours/ocr_rome_l3_1_cameo.mp3",
-      "credit": "Silver Denarius of M. Junius Brutus (54 BC), Portable Antiquities Scheme • Wikimedia Commons (CC BY 2.0)",
+      "credit": "Silver Denarius of M. Junius Brutus (54 BC, Crawford 433/1, Johny Sysel) • Wikimedia Commons (CC BY 4.0)",
       "durationSec": 42.4,
       "beats": [
         {
@@ -962,7 +962,7 @@
           "label": "1. Goddess Libertas",
           "startSec": 0,
           "scale": 2,
-          "originX": 26,
+          "originX": 25,
           "originY": 48,
           "subtitle": "On the left obverse appears the diademed profile of Libertas—Goddess of Freedom—celebrating the overthrow of Tarquin’s monarchy in 509 BC."
         },
@@ -971,7 +971,7 @@
           "label": "2. Lictors With Fasces",
           "startSec": 11.4,
           "scale": 2.05,
-          "originX": 74,
+          "originX": 75,
           "originY": 48,
           "subtitle": "On the right reverse, Rome’s first consul Brutus marches above his name BRVTVS flanked by attendants carrying bundled rods and axes of life-and-death imperium."
         },
@@ -1036,7 +1036,7 @@
     "ocr_rome_l3_2_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Coin Clue (0:39)",
+      "ctaLabel": "Coin Clue (0:36)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_2_cameo"
       ],
@@ -1045,30 +1045,30 @@
       "image": "/images/ocr_ancient/q09_rome_lake_regillus_dioscuri_denarius.jpg",
       "audio": "/audio/source_tours/ocr_rome_l3_2_cameo.mp3",
       "credit": "Roman Republican Silver Denarius (Dioscuri Reverse) • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 39.1,
+      "durationSec": 36.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Helmeted Roma",
+          "label": "1. Laureate Head of Apollo",
           "startSec": 0,
           "scale": 2,
-          "originX": 26,
+          "originX": 25,
           "originY": 48,
-          "subtitle": "On the left obverse wears winged-helmeted Roma behind the X mark of ten bronze asses, emblem of the young Republic fighting for survival in Latium."
+          "subtitle": "On the left obverse appears the laureate head of Apollo beside a star and the X mark of denomination, struck on this Republican silver denarius of the first century BC."
         },
         {
           "id": "b2",
-          "label": "2. Twin Horsemen Charging",
-          "startSec": 12,
+          "label": "2. Watering at the Fountain",
+          "startSec": 10.5,
           "scale": 2.05,
-          "originX": 74,
+          "originX": 75,
           "originY": 48,
-          "subtitle": "Across the reverse gallop Castor and Pollux with levelled lances and stars above their caps, credited with turning the battle at Lake Regillus around 496 BC."
+          "subtitle": "On the right reverse stand Castor and Pollux beside their drinking horses beneath two stars and a crescent moon, recalling their miraculous appearance at Lake Regillus around 496 BC."
         },
         {
           "id": "b3",
           "label": "3. From War to Foedus Cassianum",
-          "startSec": 24.5,
+          "startSec": 22.0,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -1076,7 +1076,7 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "6469f4fed06a"
+      "audioHash": "2b90bc639d03"
     },
     "ocr_rome_l3_3_banner": {
       "mode": "banner_intro",
@@ -1126,7 +1126,7 @@
     "ocr_rome_l3_3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Coin Clue (0:41)",
+      "ctaLabel": "Coin Clue (0:33)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_3_cameo"
       ],
@@ -1135,7 +1135,7 @@
       "image": "/images/ocr_ancient/q09_rome_aes_grave_bronze_coin.jpg",
       "audio": "/audio/source_tours/ocr_rome_l3_3_cameo.mp3",
       "credit": "Roman Republican Cast Bronze Aes Grave (Janus / Prow) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 41.3,
+      "durationSec": 32.6,
       "beats": [
         {
           "id": "b1",
@@ -1149,16 +1149,16 @@
         {
           "id": "b2",
           "label": "2. Warship Prow Reverse",
-          "startSec": 13.7,
+          "startSec": 10.4,
           "scale": 2,
           "originX": 74,
           "originY": 48,
-          "subtitle": "On the right reverse juts the heavy ramming prow of a warship above the vertical bar I marking one full Roman pound of bronze."
+          "subtitle": "On the right reverse juts the heavy ramming prow of a warship below the vertical bar I marking one full Roman pound of bronze."
         },
         {
           "id": "b3",
           "label": "3. Chained For Unpaid Loans",
-          "startSec": 25.9,
+          "startSec": 18.8,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -1166,7 +1166,7 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "648e173334bc"
+      "audioHash": "1cc2e010f19c"
     },
     "ocr_rome_l4_1_banner": {
       "mode": "banner_intro",
@@ -1216,39 +1216,39 @@
     "ocr_rome_l4_1_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Helmet Clue (0:38)",
+      "ctaLabel": "Helmet Clue (0:31)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_1_cameo"
       ],
-      "title": "Fifth-Century BC Italic-Etruscan Bronze Helmet of the Negau Type",
+      "title": "Italic Bronze Domed Helmet With Hinged Triple-Circle Cheekpiece",
       "eyebrow": "FRONTIER WARFARE CLUE • AEQUIANS, VOLSCIANS & VEII",
       "image": "/images/ocr_ancient/q09_rome_italic_negau_bronze_helmet.jpg",
       "audio": "/audio/source_tours/ocr_rome_l4_1_cameo.mp3",
-      "credit": "Italic-Etruscan Bronze Negau-Type Helmet (5th Century BC) • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 37.5,
+      "credit": "Italic-Etruscan Bronze Helmet with Hinged Cheekpiece • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 31.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Carinated Bronze Bowl",
+          "label": "1. Finial Knob and Rim",
           "startSec": 0,
           "scale": 2,
           "originX": 50,
-          "originY": 36,
-          "subtitle": "Hammered with a sharp central ridge and outward-flaring brim to deflect downward sword blows, green-patinated bronze helmets of this Italic type equipped warriors across fifth-century Italy."
+          "originY": 34,
+          "subtitle": "Hammered into a smooth rounded bronze dome topped with a ribbed knob and ridged brim, green-patinated helmets of this Italic style equipped warriors across central Italy."
         },
         {
           "id": "b2",
-          "label": "2. Constricted Neck Guard",
-          "startSec": 12.8,
+          "label": "2. Embossed Cheek-Piece",
+          "startSec": 10.1,
           "scale": 2.05,
-          "originX": 52,
-          "originY": 68,
-          "subtitle": "Trace the deep concave groove above the rim that protected neck and cheekbones without blinding the fighter’s hearing like closed Greek helmets."
+          "originX": 46,
+          "originY": 72,
+          "subtitle": "Trace the hinged cheek-guard stamped with three raised concentric rings that sheltered the jaw and face without blocking the fighter’s hearing like closed Greek helmets."
         },
         {
           "id": "b3",
           "label": "3. Leverage at Every Levy",
-          "startSec": 23.6,
+          "startSec": 19.7,
           "scale": 1.5,
           "originX": 50,
           "originY": 50,
@@ -1256,7 +1256,7 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "a4228a704b63"
+      "audioHash": "d096ce1019b7"
     },
     "ocr_rome_l4_2_banner": {
       "mode": "banner_intro",
@@ -1306,39 +1306,39 @@
     "ocr_rome_l4_2_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Tablet Clue (0:46)",
+      "ctaLabel": "Tablet Clue (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_2_cameo"
       ],
-      "title": "Inscribed Roman Bronze Legal Tablet in Monumental Capitals",
+      "title": "Line Facsimile of the Tabula Bantina — Inscribed Bronze Law Tablet",
       "eyebrow": "CODIFIED LAW CLUE • LEGACY OF THE TWELVE TABLES",
       "image": "/images/ocr_ancient/q09_rome_bronze_law_tablet_naples.jpg",
       "audio": "/audio/source_tours/ocr_rome_l4_2_cameo.mp3",
-      "credit": "Roman Inscribed Bronze Law Tablet, Museo Archeologico Nazionale di Napoli • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 46.3,
+      "credit": "Johannes Zvetaieff, Facsimile of the Tabula Bantina (1904) • Wikimedia Commons (Public Domain)",
+      "durationSec": 42.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Engraved in Public Bronze",
+          "label": "1. Incised Across Sheet Bronze",
           "startSec": 0,
           "scale": 1.55,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Incised across flat sheet bronze designed to be nailed onto a public wall, tightly spaced Latin statutes turned secret priestly memory into fixed, inspectable rules."
+          "subtitle": "This modern line drawing reproduces the Tabula Bantina, a bronze legal tablet from southern Italy written in the Oscan language using Latin letters to fix civic statutes in durable metal."
         },
         {
           "id": "b2",
-          "label": "2. Harsh Archaic Clauses",
-          "startSec": 14.6,
+          "label": "2. Lines of Public Law",
+          "startSec": 12.7,
           "scale": 2.15,
           "originX": 46,
-          "originY": 36,
-          "subtitle": "Zoom into the dense columns of Latin text: the Twelve Tables regulated court summonses, property boundaries, inheritance, and debt—while notoriously banning patrician-plebeian intermarriage on Table XI."
+          "originY": 38,
+          "subtitle": "Across Rome’s earlier Republic, laws carved on the Twelve Tables similarly regulated court summonses, property boundaries, inheritance, and debt—while notoriously banning patrician-plebeian intermarriage on Table XI."
         },
         {
           "id": "b3",
           "label": "3. Liberation or Class Fence?",
-          "startSec": 29.8,
+          "startSec": 28.0,
           "scale": 1.9,
           "originX": 56,
           "originY": 66,
@@ -1346,7 +1346,7 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "9470a0a63229"
+      "audioHash": "b2d412cbf278"
     },
     "ocr_rome_l4_3_banner": {
       "mode": "banner_intro",
@@ -1645,7 +1645,7 @@
     "ocr_rome_l2_2_francois_tomb": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour: The François Tomb Fresco (0:42)",
+      "ctaLabel": "Guided Source Tour: The François Tomb Fresco (0:33)",
       "matchSourceIds": [
         "src_rome_2_2_d"
       ],
@@ -1657,7 +1657,7 @@
       "image": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
       "audio": "/audio/source_tours/ocr_rome_l2_2_francois_tomb.mp3",
       "credit": "Villa Albani / Museo Gregoriano Etrusco • 19th-Century Carlo Ruspi Facsimile of the 4th-Century BC François Tomb Fresco at Vulci (Public Domain)",
-      "durationSec": 41.9,
+      "durationSec": 33.2,
       "beats": [
         {
           "id": "b1",
@@ -1666,12 +1666,12 @@
           "scale": 1.95,
           "originX": 23,
           "originY": 46,
-          "subtitle": "On the left of this painted Etruscan tomb frieze from Vulci, a tunic-clad fighter drives his blade into a startled sleeping rival while comrades carry spare swords."
+          "subtitle": "On the left of this painted Etruscan tomb frieze from Vulci, a tunic-clad fighter drives his blade into a startled unarmed rival while comrades carry spare swords."
         },
         {
           "id": "b2",
           "label": "2. Named Etruscan Heroes",
-          "startSec": 14.4,
+          "startSec": 10.4,
           "scale": 2,
           "originX": 60,
           "originY": 42,
@@ -1680,7 +1680,7 @@
         {
           "id": "b3",
           "label": "3. Rival Roman Defeat",
-          "startSec": 27.3,
+          "startSec": 22.0,
           "scale": 1.95,
           "originX": 86,
           "originY": 48,
@@ -1691,7 +1691,7 @@
         "watchCue": "Look above the fighting warriors for the faint painted labels preserved along the upper border.",
         "question": "Why did Roman tradition remember Servius Tullius as a miracle-born reformer when Etruscan art portrayed armed warlord coups?"
       },
-      "audioHash": "d8c0e054a332"
+      "audioHash": "392bdf65b06c"
     },
     "ocr_rome_l2_3_pyrgi_kingship": {
       "mode": "source_tour",

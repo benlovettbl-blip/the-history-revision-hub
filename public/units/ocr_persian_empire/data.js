@@ -805,20 +805,20 @@ export default {
           ],
           "hotspots": [
             {
-              "x": 52,
-              "y": 38,
+              "x": 40,
+              "y": 28,
               "label": "Enthroned King Croesus (ΚΡΟΙΣΟΣ)",
               "detail": "Dressed in royal robes and laurel wreath, calmly pouring a wine libation to the gods—portrayed with pious Greek dignity rather than humiliation."
             },
             {
-              "x": 52,
-              "y": 74,
+              "x": 34,
+              "y": 80,
               "label": "Stacked Timber Funeral Pyre",
               "detail": "Cross-stacked logs ready for burning; in Greek poet Bacchylides’ version Croesus mounts the pyre voluntarily, whereas Herodotus claims Cyrus ordered it."
             },
             {
-              "x": 24,
-              "y": 62,
+              "x": 76,
+              "y": 64,
               "label": "Attendant Euthymos with Torches",
               "detail": "Servant applying lit torches to the base of the pyre just before Apollo’s miraculous rainstorm rescues the king in Greek tradition."
             }
@@ -3607,7 +3607,7 @@ export default {
             },
             {
               "x": 50,
-              "y": 66,
+              "y": 88,
               "label": "Six-Tiered Stepped Plinth",
               "detail": "Echoes Mesopotamian and Elamite stepped monuments while lifting Cyrus’ body clear of the sacred soil."
             },
@@ -8893,8 +8893,8 @@ export default {
           "text": "<span class=\"para-ref\">[2.1]</span> Once rebel blood dried, Darius built on a scale the Near East had never seen. Through the grand construction of **Susa**, **Persepolis**, and the **Egyptian canal**, he bound distant provinces together through work, trade, and royal awe. At lowland Susa, Darius raised a vast palace lined with glazed-brick roaring lions and spearmen.\n\n<span class=\"para-ref\">[2.2]</span> Darius’ **Susa Foundation Charter** (DSf) proudly listed every satrapy’s contribution: cedar from Lebanon, gold from Sardis and Bactria, ivory from Kush and India, and Babylonian bricks. Far west in Egypt, Darius also completed Pharaoh Necho’s **Red Sea canal** from the Nile. Granite stelae recorded that twenty-four cargo ships sailed straight from Egypt to Persia.",
           "content": "<span class=\"para-ref\">[2.1]</span> Once rebel blood dried, Darius built on a scale the Near East had never seen. Through the grand construction of **Susa**, **Persepolis**, and the **Egyptian canal**, he bound distant provinces together through work, trade, and royal awe. At lowland Susa, Darius raised a vast palace lined with glazed-brick roaring lions and spearmen.\n\n<span class=\"para-ref\">[2.2]</span> Darius’ **Susa Foundation Charter** (DSf) proudly listed every satrapy’s contribution: cedar from Lebanon, gold from Sardis and Bactria, ivory from Kush and India, and Babylonian bricks. Far west in Egypt, Darius also completed Pharaoh Necho’s **Red Sea canal** from the Nile. Granite stelae recorded that twenty-four cargo ships sailed straight from Egypt to Persia.",
           "image": "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
-          "image_alt": "Polychrome glazed-brick relief of a striding roaring lion from Darius I’s palace at Susa in the Louvre Museum",
-          "caption": "Glazed siliceous brick frieze of a striding royal lion from Darius I’s palace at Susa (c. 510 BC, Louvre Sb 3298), crafted using Babylonian glazing skills described in the Susa Foundation Charter."
+          "image_alt": "Moulded cream-and-grey siliceous brick relief of a striding roaring lion from Darius I’s palace at Susa in the Louvre Museum",
+          "caption": "Moulded siliceous brick frieze of a striding royal lion from Darius I’s palace at Susa (c. 510 BC, Louvre Sb 3298), reflecting the Susa brickwork described in the Susa Foundation Charter."
         },
         {
           "act": 3,
@@ -9168,13 +9168,13 @@ export default {
           ],
           "hotspots": [
             {
-              "x": 22,
-              "y": 48,
+              "x": 86,
+              "y": 32,
               "label": "Dignified Subject Envoy",
               "detail": "Carved upright in native dress without chains or whips—Persepolis portrayed conquered nations as respected gift-bearers rather than humiliated slaves."
             },
             {
-              "x": 62,
+              "x": 46,
               "y": 46,
               "label": "Arabian Dromedary Camel Gift",
               "detail": "Each delegation carried signature regional wealth—Arabians led dromedary camels and incense, Bactrians brought two-humped camels, and Indians carried gold dust."
@@ -9221,14 +9221,14 @@ export default {
               "detail": "Marks the figure unmistakably as the Great King himself—making every gold coin in a merchant’s purse a miniature royal portrait."
             },
             {
-              "x": 34,
-              "y": 44,
+              "x": 72,
+              "y": 40,
               "label": "Strung Persian Composite Bow",
               "detail": "Echoes Darius’ Naqsh-e Rustam boast that he was a master bowman on foot and horseback, ready to strike rebels afar."
             },
             {
-              "x": 63,
-              "y": 53,
+              "x": 34,
+              "y": 44,
               "label": "Diagonal Royal Thrusting Spear",
               "detail": "Broadcasts military protection and conquest—Greeks wryly nicknamed gold Darics \"Darius’ archers\" because they could also bribe Greek politicians!"
             },
@@ -10614,26 +10614,26 @@ export default {
           ],
           "hotspots": [
             {
-              "x": 31,
-              "y": 28,
+              "x": 57,
+              "y": 23,
               "label": "Crested Corinthian Bronze Helmet",
               "detail": "Heavy bronze head protection gave Greek hoplites decisive shock power in close hand-to-hand spear and sword combat."
             },
             {
-              "x": 42,
-              "y": 52,
+              "x": 49,
+              "y": 49,
               "label": "Large Round Hoplite Shield (Aspis)",
               "detail": "Emblazoned with winged Pegasus—interlocking wood-and-bronze shields formed a wall that light Persian arrows struggled to pierce at close quarters."
             },
             {
-              "x": 71,
-              "y": 44,
+              "x": 24,
+              "y": 46,
               "label": "Patterned Persian Tunic, Trousers & Soft Cap",
               "detail": "Persians fought in light, flexible Median-Persian riding dress suited to fast archery and open plains rather than heavy armour."
             },
             {
-              "x": 68,
-              "y": 72,
+              "x": 27,
+              "y": 20,
               "label": "Curved Sabre (Kopis) & Quiver",
               "detail": "Notice how the Athenian artist celebrates Greek close-combat superiority—a visual contrast tested in real life from Ephesus (498 BC) to Marathon (490 BC)."
             }
@@ -12025,20 +12025,20 @@ export default {
               "detail": "Forged from one sheet of tough bronze—providing vastly heavier protection than Persian felt tiaras or quilted caps."
             },
             {
-              "x": 52,
-              "y": 52,
+              "x": 74,
+              "y": 54,
               "label": "Thickened Nasal Guard",
               "detail": "Shielded the face from spear thrusts and arrows at the cost of narrowed peripheral vision and muffled hearing—requiring tight phalanx discipline."
             },
             {
-              "x": 38,
-              "y": 66,
+              "x": 54,
+              "y": 75,
               "label": "Sweeping Cheek-Pieces",
               "detail": "Protected the jaw and neck when hoplites locked shields shoulder-to-shoulder and charged across Marathon’s eight-stade plain."
             },
             {
-              "x": 68,
-              "y": 78,
+              "x": 14,
+              "y": 74,
               "label": "Flared Neck Guard",
               "detail": "Deflected downward sword cuts—reminding us that citizen hoplites bought their own panoply to defend their farms and young democracy."
             }
