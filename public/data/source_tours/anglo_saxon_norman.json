@@ -394,7 +394,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "asn_l1_source_a"
+        "asn_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_src_a_edward_silver_penny.jpg"
@@ -489,7 +489,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l2_source_a"
+        "asn_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_src_a_bayeux_harold_oath.jpg"
@@ -679,7 +679,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l4_source_a"
+        "asn_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_a_bayeux_harold_death.jpg"
@@ -869,7 +869,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l6_source_c"
+        "asn_l6_source_d"
       ],
       "matchImageSubstrings": [
         "l06_src_c_ely_park_norman_towers.jpg"
@@ -1002,7 +1002,7 @@
         }
       ],
       "watchQuestion": {
-        "watchCue": "Look down at Robert’s hands resting by his scabbard beside the seated ruler.",
+        "watchCue": "Look down at Robert’s hands holding his sword scabbard under the stitched name Rotbert.",
         "question": "Why did William scatter his own half-brother’s huge landed reward across twenty separate shires instead of granting him one solid earldom?"
       },
       "audioHash": "d6630ad3d281"
@@ -1148,7 +1148,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "asn_l9_source_c"
+        "asn_l9_source_e"
       ],
       "matchImageSubstrings": [
         "l09_src_c_paxs_lincoln_penny.jpg"
@@ -1243,7 +1243,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l10_source_d"
+        "asn_l10_source_e"
       ],
       "matchImageSubstrings": [
         "l10_src_d_bayeux_feast_pevensey.jpg"
@@ -1338,7 +1338,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "asn_l11_source_c"
+        "asn_l11_source_d"
       ],
       "matchImageSubstrings": [
         "l11_src_c_domesday_volumes_binding.jpg"
@@ -1433,7 +1433,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l12_source_b"
+        "asn_l12_source_d"
       ],
       "matchImageSubstrings": [
         "l12_src_b_william_rufus_silver_penny.jpg"
@@ -1572,7 +1572,7 @@
     "asn_l3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:38)",
+      "ctaLabel": "Portrait Clue (0:33)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_3_cameo"
       ],
@@ -1581,21 +1581,21 @@
       "image": "/images/anglo_saxon_norman/ki_harald_hardrada_arbo.jpg",
       "audio": "/audio/source_tours/asn_l3_cameo.mp3",
       "credit": "Peter Nicolai Arbo, King Harald Hardrada at Stamford Bridge (1870) • Wikimedia Commons (Public Domain)",
-      "durationSec": 37.6,
+      "durationSec": 32.9,
       "beats": [
         {
           "id": "b1",
           "label": "1. Arrow in the Throat",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 2.05,
           "originX": 52,
-          "originY": 34,
-          "subtitle": "Towering above the Viking shield-wall in gilded helmet, Norwegian warrior-king Harald Hardrada clutches his throat as an English arrow strikes him down beside his Raven banner."
+          "originY": 36,
+          "subtitle": "Staggering back in his blue tunic and golden crown, Norwegian warrior-king Harald Hardrada clutches his throat as an arrow strikes him down beside a white war banner."
         },
         {
           "id": "b2",
           "label": "2. Caught Without Mailcoats",
-          "startSec": 11.8,
+          "startSec": 10.0,
           "scale": 1.95,
           "originX": 28,
           "originY": 56,
@@ -1604,7 +1604,7 @@
         {
           "id": "b3",
           "label": "3. Wind Shifting South",
-          "startSec": 24.6,
+          "startSec": 20.7,
           "scale": 1.9,
           "originX": 74,
           "originY": 58,
@@ -1612,7 +1612,7 @@
         }
       ],
       "targetStage": 4,
-      "audioHash": "37831b43c5e3"
+      "audioHash": "1e6661b644eb"
     },
     "asn_l4_cameo": {
       "mode": "cameo_intro",
@@ -1662,84 +1662,84 @@
     "asn_l5_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Tapestry Clue (0:38)",
+      "ctaLabel": "Tapestry Clue (0:36)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_5_cameo"
       ],
-      "title": "Count Robert of Mortain Seated Beside Duke William and Bishop Odo",
+      "title": "Count Robert of Mortain on the Bayeux Tapestry (Scene 44)",
       "eyebrow": "NORMAN INNER CIRCLE CLUE • MARCH TO SUBMISSION, 1066",
       "image": "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
       "audio": "/audio/source_tours/asn_l5_cameo.mp3",
-      "credit": "Bayeux Tapestry Detail (Scene 44: William, Odo, and Robert of Mortain) • Wikimedia Commons (Public Domain)",
-      "durationSec": 38.3,
+      "credit": "Bayeux Tapestry Detail (Scene 44: ROTBERT — Count Robert of Mortain) • Wikimedia Commons (Public Domain)",
+      "durationSec": 35.6,
       "beats": [
         {
           "id": "b1",
           "label": "1. Sword Across His Knees",
-          "startSec": 0,
-          "scale": 2.05,
-          "originX": 76,
+          "startSec": 0.0,
+          "scale": 1.95,
+          "originX": 44,
           "originY": 52,
-          "subtitle": "Embroidered on the right beneath the Latin label ROTBERT, William’s loyal half-brother Robert of Mortain grips an unsheathed sword in its scabbard, ready to enforce conquest."
+          "subtitle": "Embroidered beneath the Latin letters ROTBERT, William’s loyal half-brother Robert of Mortain slides his broadsword from its scabbard beside a carved palace pillar."
         },
         {
           "id": "b2",
-          "label": "2. Norman Family Circle",
-          "startSec": 12.4,
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 46,
-          "subtitle": "At the centre sits Duke William gesturing toward his half-brother Bishop Odo of Bayeux. Soon this tiny circle of trusted Norman kinsmen would hold vast English earldoms."
+          "label": "2. William’s Trusted Kinsmen",
+          "startSec": 10.5,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 38,
+          "subtitle": "In the full tapestry panel beside him sit Duke William and half-brother Bishop Odo of Bayeux. Together this tight Norman family circle soon seized England’s richest earldoms."
         },
         {
           "id": "b3",
           "label": "3. Winning London Without Siege",
-          "startSec": 25.2,
-          "scale": 1.95,
-          "originX": 24,
-          "originY": 54,
+          "startSec": 23.2,
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 70,
           "subtitle": "Even after Hastings, the Witan proclaimed young Edgar Aetheling king in London. Why did English earls and bishops submit at Berkhamsted instead of defending the Thames?"
         }
       ],
       "targetStage": 2,
-      "audioHash": "92e8bb02407f"
+      "audioHash": "c5b368bbd73a"
     },
     "asn_l6_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Ivory Clue (0:35)",
+      "ctaLabel": "Ivory Clue (0:33)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_6_cameo"
       ],
-      "title": "Carved Walrus-Ivory Mounted Knight from the Lewis Chessmen",
+      "title": "Carved Walrus-Ivory Warriors & Knight from the Lewis Chessmen",
       "eyebrow": "GARRISON POWER CLUE • CASTLES & REVOLTS, 1067–71",
       "image": "/images/anglo_saxon_norman/q09_lewis_chessmen_knight_bm.jpg",
       "audio": "/audio/source_tours/asn_l6_cameo.mp3",
-      "credit": "Walrus-Ivory Knight, Lewis Chessmen (BM 1831,1101.90) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 34.6,
+      "credit": "Lewis Chessmen Warders and Mounted Knight (Walrus Ivory, British Museum) • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 33.3,
       "beats": [
         {
           "id": "b1",
           "label": "1. Conical Helm and Kite Shield",
-          "startSec": 0,
-          "scale": 2.05,
-          "originX": 46,
-          "originY": 36,
-          "subtitle": "Carved from pale Arctic walrus ivory, this grim-faced horseman wears a conical helmet and long tear-drop kite shield guarding him from shoulder to stirrup."
+          "startSec": 0.0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Carved from pale Arctic walrus ivory, these fierce standing warders wear conical helmets and grip long tear-drop kite shields beside an upright sword."
         },
         {
           "id": "b2",
-          "label": "2. Lance Ready From the Saddle",
-          "startSec": 10.7,
-          "scale": 2.05,
-          "originX": 68,
+          "label": "2. Mounted Knight Behind",
+          "startSec": 9.4,
+          "scale": 2,
+          "originX": 69,
           "originY": 44,
-          "subtitle": "In his right fist he grips a heavy spear above high-pommelled saddle flaps built to keep an armoured rider locked in place on impact."
+          "subtitle": "Behind their shoulders waits a mounted chessman knight on horseback: Norman armies relied on armoured cavalry, heavy lances, and fortified garrisons to break resistance."
         },
         {
           "id": "b3",
           "label": "3. Outnumbered Ten to One",
-          "startSec": 21.4,
+          "startSec": 20.0,
           "scale": 1.65,
           "originX": 48,
           "originY": 66,
@@ -1747,7 +1747,7 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "2a50f7efb875"
+      "audioHash": "23058f804204"
     },
     "asn_l7_cameo": {
       "mode": "cameo_intro",
@@ -1797,7 +1797,7 @@
     "asn_l8_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Tapestry Clue (0:47)",
+      "ctaLabel": "Tapestry Clue (0:40)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_8_cameo"
       ],
@@ -1806,12 +1806,12 @@
       "image": "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
       "audio": "/audio/source_tours/asn_l8_cameo.mp3",
       "credit": "Bayeux Tapestry Detail (Scene 30: STIGANT ARCHIEPS) • Wikimedia Commons (Public Domain)",
-      "durationSec": 47,
+      "durationSec": 39.9,
       "beats": [
         {
           "id": "b1",
           "label": "1. Labelled “Archbishop Stigand”",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 2.15,
           "originX": 50,
           "originY": 22,
@@ -1820,16 +1820,16 @@
         {
           "id": "b2",
           "label": "2. Papal Pallium Disputed",
-          "startSec": 12.3,
+          "startSec": 13.0,
           "scale": 2,
           "originX": 50,
           "originY": 52,
-          "subtitle": "Notice the narrow white Y-shaped band hanging down his vestments: Stigand held Winchester and Canterbury simultaneously and wore a pallium sent by an unrecognised antipope, earning papal condemnation."
+          "subtitle": "Look at the embroidered band and fringed cloth draped from his left wrist: Stigand held Winchester and Canterbury simultaneously and took his pallium from an unrecognised antipope."
         },
         {
           "id": "b3",
           "label": "3. Sweeping Dispossession",
-          "startSec": 27.9,
+          "startSec": 24.7,
           "scale": 1.75,
           "originX": 50,
           "originY": 74,
@@ -1837,44 +1837,44 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "b400ac035d3e"
+      "audioHash": "11b080797aef"
     },
     "asn_l9_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Manuscript Clue (0:48)",
+      "ctaLabel": "Manuscript Clue (0:44)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_9_cameo"
       ],
-      "title": "Twelfth-Century Illumination of Archbishop Lanfranc Enthroned (Bodleian)",
+      "title": "The 1072 Accord of Winchester Signed by King William and Archbishop Lanfranc",
       "eyebrow": "FEUDAL & ROYAL POWER CLUE • 1075 REVOLT OF THE EARLS",
       "image": "/images/anglo_saxon_norman/q09_archbishop_lanfranc_ms.jpg",
       "audio": "/audio/source_tours/asn_l9_cameo.mp3",
-      "credit": "Archbishop Lanfranc Enthroned (Bodleian Library MS Bodl. 569) • Wikimedia Commons (Public Domain)",
-      "durationSec": 47.9,
+      "credit": "The Accord of Winchester (1072): Parchment Charter Signed by William I, Matilda & Lanfranc (BL Cotton Appendix LVI) • British Library / Wikimedia Commons (Public Domain)",
+      "durationSec": 44.0,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Mitre and Crozier",
-          "startSec": 0,
-          "scale": 2.05,
-          "originX": 36,
-          "originY": 36,
-          "subtitle": "Painted inside a richly gilded initial, Italian-born Archbishop Lanfranc of Canterbury sits enthroned holding his pastoral staff while raising two fingers in authoritative command."
+          "label": "1. Signed With Ink Crosses",
+          "startSec": 0.0,
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 42,
+          "subtitle": "Signed on faded parchment with bold ink crosses by King William, Queen Matilda, and Archbishop Lanfranc, the 1072 Accord of Winchester stamped Canterbury’s primacy across the English Church."
         },
         {
           "id": "b2",
           "label": "2. Regent While William Was Away",
-          "startSec": 14.2,
+          "startSec": 13.6,
           "scale": 2,
-          "originX": 68,
-          "originY": 56,
+          "originX": 64,
+          "originY": 48,
           "subtitle": "When William crossed back to Normandy in 1075, three young earls—Roger de Breteuil, Ralph de Gael, and English Earl Waltheof—hatched an armed plot at a Norfolk wedding feast."
         },
         {
           "id": "b3",
           "label": "3. Excommunication and Loyalty",
-          "startSec": 30.7,
+          "startSec": 26.6,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -1882,7 +1882,7 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "ef1a5a303ab2"
+      "audioHash": "e7ec586c18e5"
     },
     "asn_l10_cameo": {
       "mode": "cameo_intro",
@@ -1977,47 +1977,47 @@
     "asn_l12_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Manuscript Clue (0:41)",
+      "ctaLabel": "Manuscript Clue (0:33)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_12_cameo"
       ],
-      "title": "Matthew Paris’s Illumination of Crowned King William II Rufus",
+      "title": "Matthew Paris’s Illumination of the Norman Kings (William I to Stephen)",
       "eyebrow": "SUCCESSION CRISIS CLUE • 1087–88 REBELLION",
       "image": "/images/anglo_saxon_norman/q09_william_rufus_matthew_paris.jpg",
       "audio": "/audio/source_tours/asn_l12_cameo.mp3",
-      "credit": "Matthew Paris, Historia Anglorum (c. 1250, BL Royal MS 14 C VII, William II Rufus) • Wikimedia Commons (Public Domain)",
-      "durationSec": 41.4,
+      "credit": "Matthew Paris, Historia Anglorum (c. 1250, BL Royal MS 14 C VII f.8v): William I, William II Rufus, Henry I & Stephen • British Library / Wikimedia Commons (Public Domain)",
+      "durationSec": 33.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crowned Second Son",
-          "startSec": 0,
-          "scale": 2.1,
-          "originX": 50,
-          "originY": 26,
-          "subtitle": "Seated beneath a trefoil arch in royal mantle and golden crown, William’s favourite younger son—nicknamed Rufus for his ruddy face—grasps the English throne in September 1087."
+          "label": "1. Crowned Under Scarlet Arches",
+          "startSec": 0.0,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 28,
+          "subtitle": "Seated in the top-right crimson arch in royal mantle and golden crown, William’s favourite younger son—nicknamed Rufus—grasps the English throne in September 1087."
         },
         {
           "id": "b2",
-          "label": "2. Arrow of the New Forest",
-          "startSec": 12.7,
-          "scale": 2.15,
-          "originX": 34,
-          "originY": 48,
-          "subtitle": "Look in his right hand: monk-chronicler Matthew Paris painted the fatal hunting arrow that would later pierce Rufus’s chest in the New Forest as symbol of his turbulent reign."
+          "label": "2. Sceptre and Royal Hall",
+          "startSec": 11.1,
+          "scale": 2.1,
+          "originX": 76,
+          "originY": 42,
+          "subtitle": "Cradling the great hall of Westminster in his right hand and a slender royal sceptre in his left, Rufus used Winchester’s treasure to outspend rebels."
         },
         {
           "id": "b3",
           "label": "3. Split Cross-Channel Barons",
-          "startSec": 27,
-          "scale": 2,
-          "originX": 64,
-          "originY": 52,
+          "startSec": 20.3,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "Dying in Rouen, William I left Normandy to eldest son Robert Curthose and England to Rufus. How would barons holding cross-Channel lands react in Bishop Odo’s 1088 revolt?"
         }
       ],
       "targetStage": 4,
-      "audioHash": "cc62eaeec56b"
+      "audioHash": "3c24fd580240"
     }
   }
 }

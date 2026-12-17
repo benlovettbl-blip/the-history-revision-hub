@@ -403,7 +403,7 @@
         "question": "What does a Viking king stamping Christian symbols and Latin letters onto Yorkshire silver suggest about how newcomers secured political authority?"
       },
       "matchSourceIds": [
-        "mb_l1_source_a"
+        "mb_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_src_a_york_cnut_penny_rev"
@@ -500,7 +500,7 @@
         "question": "How does seeing a later limestone castle built over the burned 1190 timber tower reveal the tension between royal protection and indebted nobles’ violence?"
       },
       "matchSourceIds": [
-        "mb_l2_source_b"
+        "mb_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_src_b_cliffords_tower_york"
@@ -690,7 +690,7 @@
         "question": "How do humble everyday goods dug from York’s soil challenge monastic stories that reduced Scandinavian migrants solely to violent raiders?"
       },
       "matchSourceIds": [
-        "mb_l4_source_a"
+        "mb_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_a_yorkshire_museum_viking_72"
@@ -785,7 +785,7 @@
         "question": "What does John Blanke’s place on a royal celebration roll reveal about African status at Henry VIII’s court, and what everyday lives does it omit?"
       },
       "matchSourceIds": [
-        "mb_l5_source_a"
+        "mb_l5_source_b"
       ],
       "matchImageSubstrings": [
         "ki_john_blanke_tournament_roll"
@@ -975,7 +975,7 @@
         "question": "Why were English towns willing to reshape local streets and laws to attract skilled textile migrants during the late sixteenth century?"
       },
       "matchSourceIds": [
-        "mb_l7_source_e"
+        "mb_l7_source_a"
       ],
       "matchImageSubstrings": [
         "l07_src_e_canterbury_stour_weavers"
@@ -1072,7 +1072,7 @@
         "question": "Why did Protestant prints depicting French persecution move English congregations to donate generously in 1686, and whose perspective do these engravings leave unrepresented?"
       },
       "matchSourceIds": [
-        "mb_l8_source_a"
+        "mb_l8_source_b"
       ],
       "matchImageSubstrings": [
         "l08_src_a_huguenot_persecution_print_1686"
@@ -1163,7 +1163,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "watchQuestion": {
-        "watchCue": "Notice the composed women seated at the centre beneath the missionary’s printed group caption.",
+        "watchCue": "Notice the composed women standing in front of the missionaries above the printed group caption.",
         "question": "How does comparing the dignified posture of these women with the patronising printed caption expose the tension inside Victorian imperial charity?"
       },
       "matchSourceIds": [
@@ -1452,7 +1452,7 @@
         "question": "How does the thriving culture of Whitechapel’s Yiddish theatre contradict anti-alien campaigns that portrayed East European migrants solely as helpless paupers?"
       },
       "matchSourceIds": [
-        "mb_l12_source_b"
+        "mb_l12_source_a"
       ],
       "matchImageSubstrings": [
         "l12_src_b_pavilion_theatre_whitechapel"
@@ -1549,7 +1549,7 @@
         "question": "How does this photograph capture both Britain’s urgent humanitarian rescue of children and the painful border limits that barred their parents?"
       },
       "matchSourceIds": [
-        "mb_l13_source_a"
+        "mb_l13_source_b"
       ],
       "matchImageSubstrings": [
         "l13_src_a_kindertransport_harwich_dec_1938"
@@ -1739,7 +1739,7 @@
         "question": "Why did transforming Bristol’s streets through carnival in 1968 matter politically to communities who had already fought the 1963 bus boycott?"
       },
       "matchSourceIds": [
-        "mb_l15_source_d"
+        "mb_l15_source_e"
       ],
       "matchImageSubstrings": [
         "l15_src_d_st_pauls_carnival_parade"
@@ -1834,7 +1834,7 @@
         "question": "Why does commemorating Jayaben Desai on a street mural challenge older assumptions about both South Asian women and British trade unionism?"
       },
       "matchSourceIds": [
-        "mb_l16_source_d"
+        "mb_l16_source_a"
       ],
       "matchImageSubstrings": [
         "l16_src_d_jayaben_desai_handsworth_mural"
@@ -1925,7 +1925,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "watchQuestion": {
-        "watchCue": "Look at the Edwardian station archway framing the pavement along Ladbroke Grove.",
+        "watchCue": "Look at the modernised red-brown brick station entrance beneath its blue fascia and triangular glazed pediment.",
         "question": "Why did transport links like Ladbroke Grove anchor Caribbean settlement in North Kensington despite fierce overcrowding and landlords’ racism?"
       },
       "matchSourceIds": [
@@ -2020,11 +2020,11 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "watchQuestion": {
-        "watchCue": "Notice how the tall stone church spire rises directly behind the lively modern shopfronts.",
+        "watchCue": "Notice how the tall stone church tower rises directly behind the lively modern shopfronts.",
         "question": "How did religious halls and underground basement music venues together help Caribbean residents turn a hostile neighbourhood into a shared cultural home?"
       },
       "matchSourceIds": [
-        "mb_l18_source_b"
+        "mb_l18_source_e"
       ],
       "matchImageSubstrings": [
         "l18_src_b_all_saints_church_portobello"
@@ -2120,7 +2120,7 @@
         "question": "How does the contrast between Trellick Tower’s concrete ambition and older slum terraces explain both hopes and tensions in post-war Notting Hill?"
       },
       "matchSourceIds": [
-        "mb_l19_source_b"
+        "mb_l19_source_e"
       ],
       "matchImageSubstrings": [
         "l19_src_b_kensal_town_trellick_context"
@@ -2215,7 +2215,7 @@
         "question": "Why did a photograph taken by detectives to build a prosecution case end up strengthening the Mangrove Nine’s argument about heavy over-policing?"
       },
       "matchSourceIds": [
-        "mb_l20_source_a"
+        "mb_l20_source_c"
       ],
       "matchImageSubstrings": [
         "l20_src_a_mangrove_nine_tna_evidence_photo"
@@ -2349,30 +2349,30 @@
       "mode": "cameo_intro",
       "voice": "British Female Historian",
       "tone": "solemn",
-      "ctaLabel": "Archival Context (0:43)",
+      "ctaLabel": "Archival Context (0:38)",
       "matchSourceIds": [
         "migrants_britain_lesson_3_cameo"
       ],
-      "title": "The Great Seal of King Edward I — Author of the 1290 Edict of Expulsion",
+      "title": "The Double-Sided Royal Seal of King Edward I — Author of the 1290 Edict of Expulsion",
       "eyebrow": "ARCHIVAL CONTEXT • ANTISEMITISM & EXPULSION, 1290",
       "image": "/images/migrants_britain/q09_edward_i_great_seal.jpg",
       "audio": "/audio/source_tours/mb_l3_cameo.mp3",
-      "credit": "Wax Impression of the Great Seal of King Edward I • Wikimedia Commons (Public Domain)",
-      "durationSec": 43.3,
+      "credit": "Bronze Seal-Die and Wax Impressions of Edward I • British Museum Loan / Wikimedia Commons (Public Domain)",
+      "durationSec": 37.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Enthroned Royal Authority",
-          "startSec": 0,
-          "scale": 2,
+          "label": "1. Twin Dies and Red Wax",
+          "startSec": 0.0,
+          "scale": 1.9,
           "originX": 50,
-          "originY": 44,
-          "subtitle": "Pressed into heavy seal wax, King Edward I sits crowned between carved lions holding the orb and dove-sceptre of absolute royal jurisdiction."
+          "originY": 38,
+          "subtitle": "Mounted above two red wax impressions, Edward I’s double-sided seal-die stamps England’s three royal lions onto official writs and parliamentary decrees."
         },
         {
           "id": "b2",
           "label": "2. Taxed Until Impoverished",
-          "startSec": 12.3,
+          "startSec": 10.7,
           "scale": 1.95,
           "originX": 50,
           "originY": 62,
@@ -2381,19 +2381,19 @@
         {
           "id": "b3",
           "label": "3. Banished on All Saints’ Day",
-          "startSec": 26.9,
+          "startSec": 23.4,
           "scale": 1.45,
           "originX": 50,
           "originY": 48,
           "subtitle": "Having turned to Italian Ricciardi bankers and banned Jewish lending in 1275, Edward signed Europe’s first state-wide Edict of Expulsion in July 1290 in return for parliamentary taxes."
         }
       ],
-      "audioHash": "ee2cdd857400"
+      "audioHash": "743b2048e596"
     },
     "mb_l4_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Coin Clue (0:37)",
+      "ctaLabel": "Coin Clue (0:34)",
       "matchSourceIds": [
         "migrants_britain_lesson_4_cameo"
       ],
@@ -2402,37 +2402,37 @@
       "image": "/images/migrants_britain/q09_eric_bloodaxe_jorvik_penny.jpg",
       "audio": "/audio/source_tours/mb_l4_cameo.mp3",
       "credit": "Silver Sword-Penny of Eric Bloodaxe (Jorvik, c. 952–54, BM) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 37,
+      "durationSec": 33.7,
       "beats": [
         {
           "id": "b1",
           "label": "1. Viking Sword Across the Coin",
-          "startSec": 0,
-          "scale": 2.05,
-          "originX": 26,
-          "originY": 48,
+          "startSec": 0.0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 46,
           "subtitle": "Stamped across the obverse lies an unmistakable double-edged Viking sword flanked by the Latin royal title ERIC REX—struck right inside tenth-century York."
         },
         {
           "id": "b2",
-          "label": "2. Christian Cross Reverse",
-          "startSec": 10.8,
+          "label": "2. Cross Beneath the Sword",
+          "startSec": 10.1,
           "scale": 2.05,
-          "originX": 74,
-          "originY": 48,
-          "subtitle": "Yet flip to the right reverse and a small Christian cross sits neatly inside the moneyer’s ring, showing Norse rulers rapidly blending into Anglo-Saxon coinage and faith."
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Look beneath the sword tip right beside REX: a small Christian cross sits stamped beside his royal title, showing Norse rulers blending into Anglo-Saxon coinage and faith."
         },
         {
           "id": "b3",
           "label": "3. Coppergate’s Global Streets",
-          "startSec": 24.1,
+          "startSec": 21.4,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
           "subtitle": "From Jorvik’s packed workshops came Baltic amber, Red Sea cowrie shells, and Old Norse street-names ending in “-gate.” How thoroughly had raiders become Yorkshire townsfolk?"
         }
       ],
-      "audioHash": "7ba527db0d99"
+      "audioHash": "1c764fbed370"
     },
     "mb_l5_cameo": {
       "mode": "cameo_intro",
@@ -2569,21 +2569,21 @@
     "mb_l8_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Silver Clue (0:44)",
+      "ctaLabel": "Silver Clue (0:39)",
       "matchSourceIds": [
         "migrants_britain_lesson_8_cameo"
       ],
-      "title": "Rococo Chased Silver Kettle by Huguenot Master Paul de Lamerie (1736–37)",
+      "title": "Rococo Chased Silver Salver by Huguenot Master Paul de Lamerie (1736–37)",
       "eyebrow": "CASE STUDY CLUE • HUGUENOTS IN SPITALFIELDS & SOHO",
       "image": "/images/migrants_britain/q09_huguenot_silver_paul_de_lamerie.jpg",
       "audio": "/audio/source_tours/mb_l8_cameo.mp3",
-      "credit": "Paul de Lamerie Silver Kettle and Stand (1736–37) • Wikimedia Commons (CC0 / Public Domain)",
-      "durationSec": 43.8,
+      "credit": "Paul de Lamerie Chased Silver Salver (Tray), c. 1736–37 • Wikimedia Commons (CC0 / Public Domain)",
+      "durationSec": 38.6,
       "beats": [
         {
           "id": "b1",
           "label": "1. Inventing the Word “Refugee”",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 2,
           "originX": 50,
           "originY": 38,
@@ -2591,24 +2591,24 @@
         },
         {
           "id": "b2",
-          "label": "2. Swirling Rococo Shells",
-          "startSec": 14.7,
-          "scale": 2.1,
+          "label": "2. Swirling Rococo Rim",
+          "startSec": 12.0,
+          "scale": 1.95,
           "originX": 50,
-          "originY": 62,
-          "subtitle": "Inspect the exuberantly chased silver shells, masks, and scroll legs: forty to fifty thousand French Huguenots transformed English watchmaking, papermaking, Spitalfields silk, and the Bank of England."
+          "originY": 52,
+          "subtitle": "Inspect the engraved central arms and silver rim chased with scallop shells and masks: forty to fifty thousand French Huguenots transformed English watchmaking, papermaking, Spitalfields silk, and banking."
         },
         {
           "id": "b3",
           "label": "3. Public Sympathy Subscription",
-          "startSec": 28.9,
+          "startSec": 24.8,
           "scale": 1.45,
           "originX": 50,
           "originY": 48,
           "subtitle": "King James II reluctantly authorised a national church-brief charity collection raising huge sums for Protestant refugees. Why did Huguenots integrate faster than almost any earlier migrant group?"
         }
       ],
-      "audioHash": "ade40ec2a35f"
+      "audioHash": "9304cff4bb3c"
     },
     "mb_l9_cameo": {
       "mode": "cameo_intro",

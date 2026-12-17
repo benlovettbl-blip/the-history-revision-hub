@@ -46,7 +46,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l1_source_a"
+        "mb_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_src_a_york_cnut_penny_rev"
@@ -130,7 +130,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "mb_l2_source_b"
+        "mb_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_src_b_cliffords_tower_york"
@@ -294,7 +294,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l4_source_a"
+        "mb_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_a_yorkshire_museum_viking_72"
@@ -376,7 +376,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l5_source_a"
+        "mb_l5_source_b"
       ],
       "matchImageSubstrings": [
         "ki_john_blanke_tournament_roll"
@@ -540,7 +540,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l7_source_e"
+        "mb_l7_source_a"
       ],
       "matchImageSubstrings": [
         "l07_src_e_canterbury_stour_weavers"
@@ -624,7 +624,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "mb_l8_source_a"
+        "mb_l8_source_b"
       ],
       "matchImageSubstrings": [
         "l08_src_a_huguenot_persecution_print_1686"
@@ -952,7 +952,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l12_source_b"
+        "mb_l12_source_a"
       ],
       "matchImageSubstrings": [
         "l12_src_b_pavilion_theatre_whitechapel"
@@ -1036,7 +1036,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "mb_l13_source_a"
+        "mb_l13_source_b"
       ],
       "matchImageSubstrings": [
         "l13_src_a_kindertransport_harwich_dec_1938"
@@ -1200,7 +1200,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l15_source_d"
+        "mb_l15_source_e"
       ],
       "matchImageSubstrings": [
         "l15_src_d_st_pauls_carnival_parade"
@@ -1282,7 +1282,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l16_source_d"
+        "mb_l16_source_a"
       ],
       "matchImageSubstrings": [
         "l16_src_d_jayaben_desai_handsworth_mural"
@@ -1446,7 +1446,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l18_source_b"
+        "mb_l18_source_e"
       ],
       "matchImageSubstrings": [
         "l18_src_b_all_saints_church_portobello"
@@ -1529,7 +1529,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "mb_l19_source_b"
+        "mb_l19_source_e"
       ],
       "matchImageSubstrings": [
         "l19_src_b_kensal_town_trellick_context"
@@ -1611,7 +1611,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "mb_l20_source_a"
+        "mb_l20_source_c"
       ],
       "matchImageSubstrings": [
         "l20_src_a_mangrove_nine_tna_evidence_photo"
@@ -1736,19 +1736,19 @@
       "matchSourceIds": [
         "migrants_britain_lesson_3_cameo"
       ],
-      "title": "The Great Seal of King Edward I — Author of the 1290 Edict of Expulsion",
+      "title": "The Double-Sided Royal Seal of King Edward I — Author of the 1290 Edict of Expulsion",
       "eyebrow": "ARCHIVAL CONTEXT • ANTISEMITISM & EXPULSION, 1290",
       "image": "/images/migrants_britain/q09_edward_i_great_seal.jpg",
-      "credit": "Wax Impression of the Great Seal of King Edward I • Wikimedia Commons (Public Domain)",
+      "credit": "Bronze Seal-Die and Wax Impressions of Edward I • British Museum Loan / Wikimedia Commons (Public Domain)",
       "styleSuffix": "speaking with solemn historical dignity and clear legal precision",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Enthroned Royal Authority",
+          "label": "1. Twin Dies and Red Wax",
           "originX": 50,
-          "originY": 44,
-          "scale": 2,
-          "text": "Pressed into heavy seal wax, King Edward I sits crowned between carved lions holding the orb and dove-sceptre of absolute royal jurisdiction."
+          "originY": 38,
+          "scale": 1.9,
+          "text": "Mounted above two red wax impressions, Edward I’s double-sided seal-die stamps England’s three royal lions onto official writs and parliamentary decrees."
         },
         {
           "id": "b2",
@@ -1786,18 +1786,18 @@
         {
           "id": "b1",
           "label": "1. Viking Sword Across the Coin",
-          "originX": 26,
-          "originY": 48,
-          "scale": 2.05,
+          "originX": 50,
+          "originY": 46,
+          "scale": 1.95,
           "text": "Stamped across the obverse lies an unmistakable double-edged Viking sword flanked by the Latin royal title ERIC REX—struck right inside tenth-century York."
         },
         {
           "id": "b2",
-          "label": "2. Christian Cross Reverse",
-          "originX": 74,
-          "originY": 48,
+          "label": "2. Cross Beneath the Sword",
+          "originX": 68,
+          "originY": 68,
           "scale": 2.05,
-          "text": "Yet flip to the right reverse and a small Christian cross sits neatly inside the moneyer’s ring, showing Norse rulers rapidly blending into Anglo-Saxon coinage and faith."
+          "text": "Look beneath the sword tip right beside REX: a small Christian cross sits stamped beside his royal title, showing Norse rulers blending into Anglo-Saxon coinage and faith."
         },
         {
           "id": "b3",
@@ -1937,10 +1937,10 @@
       "matchSourceIds": [
         "migrants_britain_lesson_8_cameo"
       ],
-      "title": "Rococo Chased Silver Kettle by Huguenot Master Paul de Lamerie (1736–37)",
+      "title": "Rococo Chased Silver Salver by Huguenot Master Paul de Lamerie (1736–37)",
       "eyebrow": "CASE STUDY CLUE • HUGUENOTS IN SPITALFIELDS & SOHO",
       "image": "/images/migrants_britain/q09_huguenot_silver_paul_de_lamerie.jpg",
-      "credit": "Paul de Lamerie Silver Kettle and Stand (1736–37) • Wikimedia Commons (CC0 / Public Domain)",
+      "credit": "Paul de Lamerie Chased Silver Salver (Tray), c. 1736–37 • Wikimedia Commons (CC0 / Public Domain)",
       "styleSuffix": "speaking with tactile craftsmanship wonder and economic clarity",
       "beats": [
         {
@@ -1953,11 +1953,11 @@
         },
         {
           "id": "b2",
-          "label": "2. Swirling Rococo Shells",
+          "label": "2. Swirling Rococo Rim",
           "originX": 50,
-          "originY": 62,
-          "scale": 2.1,
-          "text": "Inspect the exuberantly chased silver shells, masks, and scroll legs: forty to fifty thousand French Huguenots transformed English watchmaking, papermaking, Spitalfields silk, and the Bank of England."
+          "originY": 52,
+          "scale": 1.95,
+          "text": "Inspect the engraved central arms and silver rim chased with scallop shells and masks: forty to fifty thousand French Huguenots transformed English watchmaking, papermaking, Spitalfields silk, and banking."
         },
         {
           "id": "b3",
