@@ -782,7 +782,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l4_birmingham_march_washington_source_d"
+        "l4_birmingham_march_washington_source_c"
       ],
       "matchImageSubstrings": [
         "march-on-washington-crowd"
@@ -1036,7 +1036,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l6_malcolm_x_black_power_source_d"
+        "l6_malcolm_x_black_power_source_c"
       ],
       "matchImageSubstrings": [
         "usa_l2_4_b2_detroit_free_press_paratroopers_1967"

@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "water_l1_src_b"
+        "water_l1_src_c"
       ],
       "matchImageSubstrings": [
         "was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg"
@@ -148,7 +148,7 @@
         {
           "id": "b2",
           "label": "2. White-Robed Monks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 52,
           "text": "In the centre, white-robed monks step out of their clean stone monastery, clutching a small wooden cross as they tend dying townsfolk."
@@ -188,7 +188,7 @@
         {
           "id": "b2",
           "label": "2. A King Disgusted",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 45,
           "text": "Yet in 1349, as plague swept London, Edward sent a furious order to the Mayor complaining of streets choked with human waste."
@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "water_l2_src_b"
+        "water_l2_src_c"
       ],
       "matchImageSubstrings": [
         "canterbury_waterworks_plan_1165.jpg"
@@ -432,7 +432,7 @@
         {
           "id": "b2",
           "label": "2. Tearing Up Calling Cards",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 28,
           "text": "Yet in July 1855, this sharp-eyed scientist rode a Thames steamer and dropped torn pieces of white card into the brown river water."
@@ -514,7 +514,7 @@
         {
           "id": "b2",
           "label": "2. Monsters in a Drop",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 50,
           "text": "Inside the magnified drop of Thames drinking water swim fanged monsters and armoured beasts — mocking private water companies that pumped raw river filth."
@@ -668,7 +668,7 @@
         {
           "id": "b1",
           "label": "1. The Aged Statesman",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 22,
           "text": "Painted in 1881 just weeks before his death, Prime Minister Benjamin Disraeli stands in sharp profile with his trademark goatee and dyed curl."
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "water_l6_src_d"
+        "water_l6_src_c"
       ],
       "matchImageSubstrings": [
         "pasteur_actual_flask.jpg"
@@ -710,7 +710,7 @@
         {
           "id": "b1",
           "label": "1. Clear Broth After a Century",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 68,
           "text": "Look inside the round glass bulb on the right: Louis Pasteur boiled that pale nutrient broth in 1861, yet it never turned cloudy or rotten."
@@ -754,7 +754,7 @@
         {
           "id": "b1",
           "label": "1. Arrows in the Sky",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 16,
           "text": "Look up into the blue sky at the top left: Saint Sebastian kneels in prayer while sharp plague arrows rain down over the walled town."

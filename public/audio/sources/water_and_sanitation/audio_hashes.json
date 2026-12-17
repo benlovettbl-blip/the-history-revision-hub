@@ -43,33 +43,12 @@
       "badge": "The Public Health Act 1875",
       "updatedAt": "2026-11-23T23:07:38.018Z"
     },
-    "lesson_6_sE": {
-      "hash": "172da7b83bb56ac4",
-      "bytes": 154892,
-      "voiceKey": "male_historian",
-      "badge": "The Public Health Act 1875",
-      "updatedAt": "2026-11-23T23:07:39.194Z"
-    },
     "lesson_5_sSOURCEB": {
       "hash": "19e0cb893e848c44",
       "bytes": 154796,
       "voiceKey": "male_historian",
       "badge": "John Snow on Susannah Eley of Ha…",
       "updatedAt": "2026-12-12T22:12:58.309Z"
-    },
-    "lesson_6_sA": {
-      "hash": "58b60778ef09c245",
-      "bytes": 136076,
-      "voiceKey": "male_historian",
-      "badge": "Octavia Hill (1875)",
-      "updatedAt": "2026-12-12T22:13:25.728Z"
-    },
-    "lesson_6_sC": {
-      "hash": "e672bfd7022ef8cc",
-      "bytes": 118316,
-      "voiceKey": "female_historian",
-      "badge": "Mary Seacole on Cholera Contagio…",
-      "updatedAt": "2026-12-12T22:19:23.755Z"
     },
     "lesson_2_sC": {
       "hash": "96167245a222469c",
@@ -100,25 +79,25 @@
       "updatedAt": "2026-11-23T23:12:19.946Z"
     },
     "lesson_3_sA": {
-      "hash": "a95d721c9a35ee46",
-      "bytes": 145580,
-      "voiceKey": "male_historian",
-      "badge": "London Bill of Mortality for the…",
-      "updatedAt": "2026-11-23T23:07:34.062Z"
-    },
-    "lesson_3_sC": {
       "hash": "c93eb9dd13fdfcc0",
       "bytes": 138572,
       "voiceKey": "male_historian",
       "badge": "Thomas Dekker (1603)",
       "updatedAt": "2026-12-12T22:12:56.612Z"
     },
-    "lesson_3_sD": {
+    "lesson_3_sC": {
       "hash": "763a03ec8384eedd",
       "bytes": 97388,
       "voiceKey": "male_historian",
       "badge": "Diary Entry of Samuel Pepys",
       "updatedAt": "2026-11-23T23:07:33.646Z"
+    },
+    "lesson_3_sD": {
+      "hash": "a95d721c9a35ee46",
+      "bytes": 145580,
+      "voiceKey": "male_historian",
+      "badge": "London Bill of Mortality for the…",
+      "updatedAt": "2026-11-23T23:07:34.062Z"
     },
     "lesson_3_sE": {
       "hash": "0313b2b914c0c847",
@@ -126,6 +105,27 @@
       "voiceKey": "male_historian",
       "badge": "Lord Mayor’s Orders on Female \"W…",
       "updatedAt": "2026-12-12T22:12:56.074Z"
+    },
+    "lesson_6_sB": {
+      "hash": "e672bfd7022ef8cc",
+      "bytes": 118316,
+      "voiceKey": "female_historian",
+      "badge": "Mary Seacole on Cholera Contagio…",
+      "updatedAt": "2026-12-12T22:19:23.755Z"
+    },
+    "lesson_6_sD": {
+      "hash": "58b60778ef09c245",
+      "bytes": 136076,
+      "voiceKey": "male_historian",
+      "badge": "Octavia Hill (1875)",
+      "updatedAt": "2026-12-12T22:13:25.728Z"
+    },
+    "lesson_6_sE": {
+      "hash": "172da7b83bb56ac4",
+      "bytes": 154892,
+      "voiceKey": "male_historian",
+      "badge": "The Public Health Act 1875",
+      "updatedAt": "2026-11-23T23:07:39.194Z"
     }
   }
 }

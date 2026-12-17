@@ -432,7 +432,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "water_l1_src_b"
+        "water_l1_src_c"
       ],
       "matchImageSubstrings": [
         "was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg"
@@ -572,7 +572,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "water_l2_src_b"
+        "water_l2_src_c"
       ],
       "matchImageSubstrings": [
         "canterbury_waterworks_plan_1165.jpg"
@@ -1132,7 +1132,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "water_l6_src_d"
+        "water_l6_src_c"
       ],
       "matchImageSubstrings": [
         "pasteur_actual_flask.jpg"
