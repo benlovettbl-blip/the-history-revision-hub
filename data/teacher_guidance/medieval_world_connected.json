@@ -35,12 +35,12 @@
         },
         {
           "objective": "Explain how cheap rag paper and Arabic connected science from Al-Biruni in Central Asia to Spain.",
-          "primer": "Pair Source A (Al-Biruni) and Source D (Lubna of Córdoba) to model careful source discipline.",
+          "primer": "Pair Source A (Al-Biruni) and Source C (Lubna of Córdoba) to model careful source discipline.",
           "question": "Why must historians stick closely to what Ibn Bashkuwal actually wrote about Lubna rather than inventing extra tales?"
         },
         {
           "objective": "Use Cairo Genizah evidence to evaluate everyday trust across Jewish, Muslim, and Christian communities.",
-          "primer": "Examine Source C alongside Block [1.5].",
+          "primer": "Examine Source E alongside Block [1.5].",
           "question": "What does Nahray ibn Nissim’s correspondence prove about how merchants lowered risk across borders?"
         }
       ],
@@ -80,7 +80,7 @@
       "objectives": [
         {
           "objective": "Compare Byzantine strategic requests with Pope Urban II’s 1095 Clermont message and knightly motives.",
-          "primer": "Pair Block [3.1]–[3.2] with Source A (hindsight check) and Source B (Anna Komnene).",
+          "primer": "Pair Block [3.1]–[3.2] with Source A (Anna Komnene) and Source B (Pope Urban II hindsight check).",
           "question": "Why was Anna Komnene alarmed by the arrival of Western crusaders in 1097?"
         },
         {
@@ -130,7 +130,7 @@
       "objectives": [
         {
           "objective": "Explain how Mali’s wealth rested on Sundiata’s federation, caravan taxation, salt, copper, and legal safety.",
-          "primer": "Pair Block [5.1]–[5.2] with Source C (Sunjata epic).",
+          "primer": "Pair Block [5.1] with Source A (Sunjata epic).",
           "question": "Why is griot oral memory treated seriously alongside written Arabic chronicles?"
         },
         {
@@ -155,17 +155,17 @@
       "objectives": [
         {
           "objective": "Use Great Zimbabwe and Kilwa archaeology to trace inland southern African wealth into Indian Ocean networks.",
-          "primer": "Pair Block [6.1] with Sources A and B.",
+          "primer": "Pair Block [6.1]–[6.2] with Sources A and B.",
           "question": "How do Kilwa coins and Longquan celadon defeat colonial claims that Great Zimbabwe was “isolated”?"
         },
         {
           "objective": "Distinguish early thin-walled Benin brass artistry and Oba Ozolua’s 1485 Lisbon embassy from post-1500 European dominance.",
-          "primer": "Use Met 1979.206.86 alongside Source C and Toby Green’s “trade of equals”.",
+          "primer": "Pair Block [6.3]–[6.4] with Sources C and D alongside Met 1979.206.86 and Toby Green’s “trade of equals”.",
           "question": "Why is sending an ambassador to Lisbon in 1485 strong proof of Benin’s power and agency?"
         },
         {
           "objective": "Synthesise Enquiries 1–6 on Page 13 using the d3-geo Afro-Eurasian map and Significance Grid, defining Eurocentrism and Orientalism in plain English.",
-          "primer": "Compare Fra Mauro (1450s, Source E) against the London Psalter Map (1265).",
+          "primer": "Pair Block [6.5] with Source E (Fra Mauro 1450s) against the London Psalter Map (1265).",
           "question": "Why did Western Europeans still feel they were on the edge of richer African and Asian markets in 1485?"
         }
       ],

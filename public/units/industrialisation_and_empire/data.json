@@ -3450,8 +3450,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source C (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source D (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862)).",
-                "activity": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source C (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source D (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862))."
+                "instruction": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source D (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source C (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862)).",
+                "activity": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source D (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source C (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862))."
               },
               {
                 "phase": "Phase 3: Living Crisis Graph & Court Design: Industrial Slums to Reform (p. 12) (10 mins)",
@@ -3483,7 +3483,7 @@
           },
           {
             "objective": "Evaluate Edwin Chadwick’s 1842 Sanitary Report and the 1875 Public Health Act using forensic archival evidence.",
-            "primer": "Guide pupils to interrogate Source C and paragraph [3.2], explaining how Chadwick translated a medical catastrophe into an economic imperative.",
+            "primer": "Guide pupils to interrogate Source D and paragraph [3.2], explaining how Chadwick translated a medical catastrophe into an economic imperative.",
             "question": "How did Chadwick translate a moral and medical crisis into an undeniable economic argument for municipal reform?"
           }
         ],
@@ -3496,7 +3496,7 @@
         },
         "curriculum_link": "KS3 Urbanisation & Public Health (1800–1865): Tracing the causal link between unregulated slum housing, cholera epidemics, Edwin Chadwick, and Bazalgette's sewers.",
         "hinge_question": "Why did wealthy Victorian ratepayers and MPs abandon 'laissez-faire' ('leave housing and drains alone') between the 1831 cholera epidemic and the 1858 Great Stink?",
-        "hinge_guidance": "Strong answers combine fear and financial logic: Asiatic cholera ('King Cholera', Source B) crossed from flooded back-to-back cellars into rich districts, Edwin Chadwick's 1842 Sanitary Report (Source C) proved 19-year Manchester worker lifespans cost ratepayers dear in widow/orphan poor relief, and the July 1858 Great Stink overwhelmed Westminster itself—unlocking funding for Joseph Bazalgette's 82 miles of brick interceptor sewers (Source E).",
+        "hinge_guidance": "Strong answers combine fear and financial logic: Asiatic cholera ('King Cholera', Source B) crossed from flooded back-to-back cellars into rich districts, Edwin Chadwick's 1842 Sanitary Report (Source D) proved 19-year Manchester worker lifespans cost ratepayers dear in widow/orphan poor relief, and the July 1858 Great Stink overwhelmed Westminster itself—unlocking funding for Joseph Bazalgette's 82 miles of brick interceptor sewers (Source E).",
         "misconceptions": [
           {
             "misconception": "Back-to-back slum houses were built badly because Victorian builders lacked brickmaking or architectural skill.",
@@ -3504,7 +3504,7 @@
           },
           {
             "misconception": "Edwin Chadwick campaigned for clean water in 1842 purely out of gentle humanitarian sympathy for the poor.",
-            "correction": "As Poor Law Secretary, Chadwick (Source C) deliberately appealed to hard-headed ratepayers' wallets—proving statistically that preventable slum deaths pushed thousands of widowed families onto parish workhouse taxes."
+            "correction": "As Poor Law Secretary, Chadwick (Source D) deliberately appealed to hard-headed ratepayers' wallets—proving statistically that preventable slum deaths pushed thousands of widowed families onto parish workhouse taxes."
           },
           {
             "misconception": "Working-class families caught cholera because of personal laziness or poor morals, as many rich Victorians claimed.",
@@ -3952,8 +3952,8 @@
             "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
             "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
             "teacher_notes": {
-              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
-              "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
+              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source D)?",
+              "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
             },
             "id": "iae_l3_src_b",
             "type": "written",
@@ -3976,8 +3976,8 @@
               "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
               "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
               "teacher_notes": {
-                "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
-                "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
+                "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source D)?",
+                "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
               },
               "id": "iae_l3_src_b",
               "type": "written",
@@ -4033,24 +4033,24 @@
           "text": "<p><span class=\"para-ref\">[3.3]</span> A ship docking at <strong>Sunderland</strong> harbour in October 1831 carried a lethal waterborne germ to Britain: <strong>Asiatic cholera</strong>. Doctors blamed foul smells called <strong>miasma</strong> while germs spread unseen through tainted pumps. Fierce vomiting drained victims so fast that healthy adults turned blue-skinned and died within twelve hours.</p><p>Until then, rich ratepayers trusted <strong>laissez-faire</strong>—the hands-off belief that councils should not tax wealth to clean poor slums. Yet cholera ignored class walls and struck rich streets too, scaring wealthy elites into demanding action.</p>",
           "source": {
             "letter": "C",
-            "title": "Source C (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
-            "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-            "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
-            "caption": "Source C: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
-            "question_badge": "Author's Purpose",
-            "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
-            "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
-            "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-            "teacher_notes": {
-              "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
-              "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
-            },
+            "title": "Source C (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
+            "context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+            "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
+            "caption": "Source C: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
             "id": "iae_l3_src_c",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sC.mp3",
-            "studio_voice_label": "Edwin Chadwick (1842)"
+            "question": "What point was the cartoonist making about London's living conditions by calling diseases like cholera the 'offspring' of Father Thames?",
+            "question_badge": "Symbolism & Social Satire",
+            "question_type": "Symbolism & Social Satire",
+            "model_answer": "The cartoon was warning that the filthy, sewage-polluted Thames was the direct parent and cause of deadly diseases like cholera, which were poisoning London's population.",
+            "citation": "Punch, or the London Charivari, Vol. XXXV, 3 July 1858, p. 5 / British Library.",
+            "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+            "teacher_notes": {
+              "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
+              "hinge_question": "How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?"
+            },
+            "type": "visual",
+            "src": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
+            "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from dead animals and sewage to present Diphtheria, Scrofula, and Cholera to a recoiling crowned Britannia"
           },
           "image": "/images/snow_cholera_map.jpg",
           "image_alt": "Dr John Snow’s 1854 epidemiological street map of Soho, London marking stacked black mortality bars clustered tightly around the Broad Street water pump",
@@ -4058,24 +4058,24 @@
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
-              "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-              "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
-              "caption": "Source C: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
-              "question_badge": "Author's Purpose",
-              "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
-              "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
-              "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-              "teacher_notes": {
-                "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
-                "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
-              },
+              "title": "Source C (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
+              "context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+              "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
+              "caption": "Source C: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
               "id": "iae_l3_src_c",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sC.mp3",
-              "studio_voice_label": "Edwin Chadwick (1842)"
+              "question": "What point was the cartoonist making about London's living conditions by calling diseases like cholera the 'offspring' of Father Thames?",
+              "question_badge": "Symbolism & Social Satire",
+              "question_type": "Symbolism & Social Satire",
+              "model_answer": "The cartoon was warning that the filthy, sewage-polluted Thames was the direct parent and cause of deadly diseases like cholera, which were poisoning London's population.",
+              "citation": "Punch, or the London Charivari, Vol. XXXV, 3 July 1858, p. 5 / British Library.",
+              "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+              "teacher_notes": {
+                "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
+                "hinge_question": "How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?"
+              },
+              "type": "visual",
+              "src": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
+              "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from dead animals and sewage to present Diphtheria, Scrofula, and Cholera to a recoiling crowned Britannia"
             }
           ],
           "heading": "The Blue Terror: Cholera & The Collapse of Laissez-Faire (1831–1848)",
@@ -4092,46 +4092,46 @@
           "caption": "Sir Edwin Chadwick (1800–1890, Wellcome Collection M0010963): Secretary to the Poor Law Commission whose 1842 Sanitary Report proved that Manchester labourers died at an average age of nineteen compared with thirty-eight in rural Rutland, paving the way for the 1848 Public Health Act.",
           "source": {
             "letter": "D",
-            "title": "Source D (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
-            "context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
-            "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-            "caption": "Source D: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
-            "id": "iae_l3_src_d",
-            "question": "What point was the cartoonist making about London's living conditions by calling diseases like cholera the 'offspring' of Father Thames?",
-            "question_badge": "Symbolism & Social Satire",
-            "question_type": "Symbolism & Social Satire",
-            "model_answer": "The cartoon was warning that the filthy, sewage-polluted Thames was the direct parent and cause of deadly diseases like cholera, which were poisoning London's population.",
-            "citation": "Punch, or the London Charivari, Vol. XXXV, 3 July 1858, p. 5 / British Library.",
-            "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+            "title": "Source D (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
+            "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
+            "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
+            "caption": "Source D: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
+            "question_badge": "Author's Purpose",
+            "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
+            "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
+            "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
             "teacher_notes": {
-              "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
-              "hinge_question": "How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?"
+              "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
+              "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
             },
-            "type": "visual",
-            "src": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-            "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from dead animals and sewage to present Diphtheria, Scrofula, and Cholera to a recoiling crowned Britannia"
+            "id": "iae_l3_src_d",
+            "type": "written",
+            "src": "",
+            "image": "",
+            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sD.mp3",
+            "studio_voice_label": "Edwin Chadwick (1842)"
           },
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
-              "context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
-              "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-              "caption": "Source D: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
-              "id": "iae_l3_src_d",
-              "question": "What point was the cartoonist making about London's living conditions by calling diseases like cholera the 'offspring' of Father Thames?",
-              "question_badge": "Symbolism & Social Satire",
-              "question_type": "Symbolism & Social Satire",
-              "model_answer": "The cartoon was warning that the filthy, sewage-polluted Thames was the direct parent and cause of deadly diseases like cholera, which were poisoning London's population.",
-              "citation": "Punch, or the London Charivari, Vol. XXXV, 3 July 1858, p. 5 / British Library.",
-              "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
+              "title": "Source D (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
+              "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
+              "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
+              "caption": "Source D: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
+              "question_badge": "Author's Purpose",
+              "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
+              "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
+              "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
               "teacher_notes": {
-                "source_context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
-                "hinge_question": "How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?"
+                "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
+                "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
               },
-              "type": "visual",
-              "src": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-              "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from dead animals and sewage to present Diphtheria, Scrofula, and Cholera to a recoiling crowned Britannia"
+              "id": "iae_l3_src_d",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sD.mp3",
+              "studio_voice_label": "Edwin Chadwick (1842)"
             }
           ],
           "heading": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
@@ -4663,7 +4663,7 @@
           "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
           "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
           "teacher_notes": {
-            "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+            "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source D)?",
             "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
           },
           "id": "iae_l3_src_b",
@@ -4677,32 +4677,11 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
-          "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-          "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
-          "caption": "Source C: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
-          "question_badge": "Author's Purpose",
-          "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
-          "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
-          "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
-          "teacher_notes": {
-            "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
-            "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
-          },
-          "id": "iae_l3_src_c",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sC.mp3",
-          "studio_voice_label": "Edwin Chadwick (1842)"
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
+          "title": "Source C (Political Cartoon): Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)",
           "context": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London.",
           "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-          "caption": "Source D: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
-          "id": "iae_l3_src_d",
+          "caption": "Source C: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and Cholera to London.",
+          "id": "iae_l3_src_c",
           "question": "What point was the cartoonist making about London's living conditions by calling diseases like cholera the 'offspring' of Father Thames?",
           "question_badge": "Symbolism & Social Satire",
           "question_type": "Symbolism & Social Satire",
@@ -4716,6 +4695,27 @@
           "type": "visual",
           "src": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
           "image_alt": "John Leech’s 3 July 1858 Punch cartoon titled FATHER THAMES INTRODUCING HIS OFFSPRING TO THE FAIR CITY OF LONDON showing filthy river-god Father Thames rising from dead animals and sewage to present Diphtheria, Scrofula, and Cholera to a recoiling crowned Britannia"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
+          "context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
+          "text": "“The charcoal-burners, the brick-makers, and the miners are all exposed to severe atmospheric changes and filth. In the town districts, the crowded back-to-back dwellings are built with no ventilation, and the refuse of the houses is thrown into open streets. The annual loss of life from filth and bad ventilation is greater than the loss from death or wounds in any wars in which the country has been engaged in modern times.”",
+          "caption": "Source D: Edwin Chadwick, official parliamentary report on urban sanitation, published by the Poor Law Commission in July 1842.",
+          "question_badge": "Author's Purpose",
+          "question": "Why did Edwin Chadwick compare slum deaths to battlefield casualties in his official report?",
+          "model_answer": "Chadwick compared slum deaths to war casualties to shock politicians into realising that filthy living conditions killed far more Britons than foreign armies.",
+          "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing.",
+          "teacher_notes": {
+            "source_context": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
+            "hinge_question": "Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?"
+          },
+          "id": "iae_l3_src_d",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sD.mp3",
+          "studio_voice_label": "Edwin Chadwick (1842)"
         },
         {
           "letter": "E",
@@ -6628,8 +6628,8 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source B (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source B (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source C (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source D (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source C (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source D (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -6655,8 +6655,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source C (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source D (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872)).",
-                "activity": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source C (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source D (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872))."
+                "instruction": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source B (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source A (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872)).",
+                "activity": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source B (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source A (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872))."
               },
               {
                 "phase": "Phase 3: Historiography Spectrum: Bottom-Up Protest vs Top-Down Fear (p. 22) (10 mins)",
@@ -6678,17 +6678,17 @@
         "objectives": [
           {
             "objective": "Explain the corrupt mechanics of the unreformed electoral system, including Rotten Boroughs and Pocket Boroughs.",
-            "primer": "Focus on paragraph [1.2] and Source A, highlighting why an uninhabited green mound like Old Sarum returned two MPs while industrial Manchester returned zero.",
+            "primer": "Focus on paragraph [1.2] and Source C, highlighting why an uninhabited green mound like Old Sarum returned two MPs while industrial Manchester returned zero.",
             "question": "Why did the unreformed parliamentary system favour rural southern aristocracy over northern industrial cities?"
           },
           {
             "objective": "Analyse how the fear of violent revolution and middle-class economic pressure forced Parliament to pass the 1832 Great Reform Act.",
-            "primer": "Reference paragraph [2.2] and Source B, examining the \"Days of May\" bank run and the strategic calculation of Earl Grey to preserve aristocratic rule.",
+            "primer": "Reference paragraph [2.2] and Source D, examining the \"Days of May\" bank run and the strategic calculation of Earl Grey to preserve aristocratic rule.",
             "question": "Did Earl Grey pass the 1832 Reform Act to advance democracy or to preserve aristocratic power?"
           },
           {
             "objective": "Evaluate the transformative impact of the 1872 Secret Ballot Act and franchise expansions (1867 & 1884) on working-class political power.",
-            "primer": "Guide pupils to interrogate Source C and Source D in paragraphs [3.2] and [3.3], analysing the shift from open hustings to private voting booths.",
+            "primer": "Guide pupils to interrogate Source B and Source A in paragraphs [3.2] and [3.3], analysing the shift from open hustings to private voting booths.",
             "question": "Why was the secret ballot essential for freeing working-class voters from economic intimidation by landlords and employers?"
           }
         ],
@@ -6701,15 +6701,15 @@
         },
         "curriculum_link": "KS3 Political Reform & Democracy (1800–1872): Evaluating why Parliament passed the 1832 Great Reform Act, the significance of Chartism, and the 1872 Secret Ballot Act.",
         "hinge_question": "Why did working-class Chartists call the 1832 Great Reform Act a 'Great Betrayal'—and how much of the Chartists' 'failed' 1838 People's Charter actually became British law within a lifetime?",
-        "hinge_guidance": "Strong answers explain Earl Grey's calculated Whig strategy: after the 1831 Bristol riots and May 1832 gold run forced the Lords to yield, the 1832 Act (Source C) scrapped 56 rotten boroughs like Old Sarum and gave MPs to Manchester, Birmingham, and Leeds, yet set a £10 property threshold that split middle-class factory owners away from unfranchised workers. Although Parliament rejected three giant Chartist petitions (1839–48), five of the Six Points—starting with Gladstone's 1872 Secret Ballot Act (Source E), excluding only annual parliaments—eventually became law.",
+        "hinge_guidance": "Strong answers explain Earl Grey's calculated Whig strategy: after the 1831 Bristol riots and May 1832 gold run forced the Lords to yield, the 1832 Act (Source B) scrapped 56 rotten boroughs like Old Sarum and gave MPs to Manchester, Birmingham, and Leeds, yet set a £10 property threshold that split middle-class factory owners away from unfranchised workers. Although Parliament rejected three giant Chartist petitions (1839–48), five of the Six Points—starting with Gladstone's 1872 Secret Ballot Act (Source E), excluding only annual parliaments—eventually became law.",
         "misconceptions": [
           {
             "misconception": "The 1832 Great Reform Act gave every adult man in Britain the right to vote.",
-            "correction": "The 1832 Act (Source C) kept a strict £10 borough property qualification that left around four out of five adult men—and 100% of women—without a vote, detaching middle-class employers from working-class radicals."
+            "correction": "The 1832 Act (Source B) kept a strict £10 borough property qualification that left around four out of five adult men—and 100% of women—without a vote, detaching middle-class employers from working-class radicals."
           },
           {
             "misconception": "Chartism (1838–1848) was a total failure because Parliament rejected all three mass petitions.",
-            "correction": "Despite short-term rejection after the 1848 Kennington Common rally (Source D), five of William Lovett's Six Points—secret ballot (1872), no property rule for MPs, paid MPs, equal constituencies, and universal suffrage—were later enacted."
+            "correction": "Despite short-term rejection after the 1848 Kennington Common rally (Source A), five of William Lovett's Six Points—secret ballot (1872), no property rule for MPs, paid MPs, equal constituencies, and universal suffrage—were later enacted."
           },
           {
             "misconception": "Once working men won the right to vote in 1867, elections immediately became fair without further reform.",
@@ -7095,42 +7095,42 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Quiet sheep pastures held more power at Westminster in 1830 than Britain’s greatest factory cities. Elections still followed a medieval map that left under <strong>five percent</strong> of adults able to vote.</p><p>Wealthy lords controlled Parliament through empty <strong>rotten boroughs</strong> that still returned two MPs each. Deserted <strong>Old Sarum</strong> in Wiltshire and <strong>Newtown</strong> on the Isle of Wight sent two MPs apiece with almost no voters. Meanwhile, booming mill cities like <strong>Manchester, Birmingham, and Leeds</strong> had zero MPs, shutting out both mill owners and workers alike.</p>",
           "source": {
             "letter": "A",
-            "title": "Source A (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
-            "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
-            "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-            "caption": "Source A: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
-            "question_badge": "Source Inference",
-            "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
-            "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
-            "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+            "title": "Source A (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
+            "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+            "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+            "caption": "Source A: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
+            "question_badge": "Historical Significance",
+            "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
+            "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
+            "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
             "teacher_notes": {
-              "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
-              "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
+              "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
+              "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
             },
             "id": "iae_l5_src_a",
             "type": "visual",
-            "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-            "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
+            "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+            "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
           },
           "sources": [
             {
               "letter": "A",
-              "title": "Source A (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
-              "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
-              "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-              "caption": "Source A: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
-              "question_badge": "Source Inference",
-              "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
-              "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
-              "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+              "title": "Source A (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
+              "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+              "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+              "caption": "Source A: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
+              "question_badge": "Historical Significance",
+              "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
+              "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
+              "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
               "teacher_notes": {
-                "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
-                "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
+                "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
+                "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
               },
               "id": "iae_l5_src_a",
               "type": "visual",
-              "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-              "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
+              "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+              "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
             }
           ],
           "heading": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities (1800–1830)",
@@ -7297,48 +7297,48 @@
           "text": "<p><span class=\"para-ref\">[5.2]</span> Whig Prime Minister <strong>Earl Grey</strong> brought a Reform Bill to Parliament in October 1831. The unelected Tory House of Lords threw it out. Fury tore through <strong>Bristol</strong>, where crowds burned the Bishop’s Palace and Queen Square while freeing jailed reformers.</p><p>In May 1832, the Duke of Wellington stalled reform again during the <strong>Days of May</strong> crisis. Tailor <strong>Francis Place</strong> struck straight at the banks. Posters urging “Stop the Duke, go for gold” sparked a rush on Bank of England vaults. Facing ruin and King William IV’s threat to create pro-reform peers, the Lords gave way.</p>",
           "source": {
             "letter": "B",
-            "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
-            "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-            "image": "",
-            "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
-            "question_badge": "Chartist Perspective",
-            "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
-            "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
-            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-            "teacher_notes": {
-              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
-              "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
-            },
             "id": "iae_l5_src_b",
             "type": "written",
+            "title": "Source B (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+            "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+            "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
+            "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
+            "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
+            "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+            "teacher_notes": {
+              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
+              "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
+            },
             "src": "",
-            "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
-            "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+            "image": "",
+            "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
-            "studio_voice_label": "Address of the Female Political…"
+            "studio_voice_label": "William Cuffay’s Speech from the…"
           },
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
-              "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-              "image": "",
-              "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
-              "question_badge": "Chartist Perspective",
-              "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
-              "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
-              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-              "teacher_notes": {
-                "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
-                "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
-              },
               "id": "iae_l5_src_b",
               "type": "written",
+              "title": "Source B (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+              "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+              "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
+              "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
+              "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
+              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+              "teacher_notes": {
+                "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
+                "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
+              },
               "src": "",
-              "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
-              "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+              "image": "",
+              "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
-              "studio_voice_label": "Address of the Female Political…"
+              "studio_voice_label": "William Cuffay’s Speech from the…"
             }
           ],
           "heading": "Bristol in Flames & The Days of May (1831–1832)",
@@ -7355,25 +7355,22 @@
           "text": "<p><span class=\"para-ref\">[5.3]</span> Church bells rang out for the <strong>1832 Great Reform Act</strong> until working men read its fine print. Parliament scrapped <strong>fifty-six rotten boroughs</strong> and finally gave MPs to big industrial towns including Manchester, Birmingham, and Leeds.</p><p>Yet town voting stayed locked behind a strict <strong>£10 property rule</strong> that shut out low-paid workers. Middle-class factory masters won the vote while manual labourers remained barred from Parliament. Angry radicals named this broken alliance the <strong>“Great Betrayal”</strong>, since the men who built the mills still had no say.</p>",
           "source": {
             "letter": "C",
-            "id": "iae_l5_src_c",
-            "type": "written",
-            "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
-            "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
-            "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
-            "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
-            "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
-            "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+            "title": "Source C (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
+            "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+            "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+            "caption": "Source C: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
+            "question_badge": "Source Inference",
+            "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
+            "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
+            "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
             "teacher_notes": {
-              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
-              "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
+              "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
+              "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
             },
-            "src": "",
-            "image": "",
-            "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
-            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
-            "studio_voice_label": "William Cuffay’s Speech from the…"
+            "id": "iae_l5_src_c",
+            "type": "visual",
+            "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+            "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
           },
           "image": "/images/ks3_ind/ind_l5_b2_earl_grey_lawrence_npg.jpg",
           "image_alt": "Portrait of Whig Prime Minister Charles Grey, 2nd Earl Grey in dark double-breasted coat and high white cravat against a crimson background, after Sir Thomas Lawrence",
@@ -7381,25 +7378,22 @@
           "sources": [
             {
               "letter": "C",
-              "id": "iae_l5_src_c",
-              "type": "written",
-              "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
-              "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
-              "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
-              "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why did William Cuffay insist he had not been \"tried by my equals\", and what does his speech reveal about how Victorian courts treated Chartists?",
-              "model_answer": "Cuffay argued that a wealthy jury and a hostile press prejudiced against working-class radicals made a fair verdict impossible, showing how the British state used courts and ridicule to crush Chartist leaders after 1848.",
-              "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
+              "title": "Source C (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
+              "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+              "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+              "caption": "Source C: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
+              "question_badge": "Source Inference",
+              "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
+              "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
+              "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
               "teacher_notes": {
-                "source_context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, led London Chartism in 1848 before being convicted of treason-felony at the Old Bailey and transported to Tasmania (The Observer, 2 October 1848). **Class Discussion:** What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?",
-                "hinge_question": "What does William Cuffay’s leadership of London Chartism teach us about the links between the British Empire and Britain’s own struggle for democracy?"
+                "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
+                "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
               },
-              "src": "",
-              "image": "",
-              "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
-              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
-              "studio_voice_label": "William Cuffay’s Speech from the…"
+              "id": "iae_l5_src_c",
+              "type": "visual",
+              "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+              "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
             }
           ],
           "heading": "The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? (1832)",
@@ -7413,22 +7407,25 @@
           "text": "<p><span class=\"para-ref\">[5.4]</span> Angered by that lockout, London cabinetmaker <strong>William Lovett</strong> drafted the <strong>People’s Charter</strong> in May 1838. Millions backed its <strong>Six Points</strong>: votes for all adult men, secret ballots, yearly parliaments, and equal voting districts. It also demanded pay for MPs and an end to property rules so working men could stand.</p><p>Known as <strong>Chartists</strong>, supporters packed torchlit moorland rallies across northern mill towns. In 1839, 1842, and 1848, they carried three giant petitions with millions of names to Westminster. MPs threw out every roll, yet Britain’s first mass working-class movement proved ordinary people could unite nationwide.</p>",
           "source": {
             "letter": "D",
-            "title": "Source D (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
-            "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
-            "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-            "caption": "Source D: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
-            "question_badge": "Historical Significance",
-            "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
-            "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
-            "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+            "title": "Source D (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+            "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+            "image": "",
+            "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+            "question_badge": "Chartist Perspective",
+            "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+            "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
             "teacher_notes": {
-              "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
-              "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
+              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+              "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
             },
             "id": "iae_l5_src_d",
-            "type": "visual",
-            "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-            "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
+            "type": "written",
+            "src": "",
+            "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+            "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+            "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sD.mp3",
+            "studio_voice_label": "Address of the Female Political…"
           },
           "image": "/images/ks3_ind/ind_l5_b3_william_lovett_chartist.jpg",
           "image_alt": "Engraved portrait of Chartist leader and cabinetmaker William Lovett wearing a dark frock coat, buttoned waistcoat, and black silk cravat",
@@ -7436,22 +7433,25 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
-              "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
-              "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-              "caption": "Source D: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
-              "question_badge": "Historical Significance",
-              "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
-              "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
-              "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+              "title": "Source D (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+              "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+              "image": "",
+              "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+              "question_badge": "Chartist Perspective",
+              "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+              "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+              "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
               "teacher_notes": {
-                "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
-                "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
+                "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+                "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
               },
               "id": "iae_l5_src_d",
-              "type": "visual",
-              "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-              "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
+              "type": "written",
+              "src": "",
+              "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+              "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+              "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sD.mp3",
+              "studio_voice_label": "Address of the Female Political…"
             }
           ],
           "heading": "The People’s Charter: Six Points for Working-Class Power (1838–1848)",
@@ -7992,50 +7992,28 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
-          "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
-          "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-          "caption": "Source A: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
-          "question_badge": "Source Inference",
-          "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
-          "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
-          "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+          "title": "Source A (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
+          "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+          "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+          "caption": "Source A: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
+          "question_badge": "Historical Significance",
+          "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
+          "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
+          "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
           "teacher_notes": {
-            "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
-            "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
+            "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
+            "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
           },
           "id": "iae_l5_src_a",
           "type": "visual",
-          "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-          "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
+          "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+          "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
         },
         {
           "letter": "B",
-          "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
-          "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-          "image": "",
-          "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
-          "question_badge": "Chartist Perspective",
-          "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
-          "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
-          "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
-          "teacher_notes": {
-            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
-            "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
-          },
           "id": "iae_l5_src_b",
           "type": "written",
-          "src": "",
-          "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
-          "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
-          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
-          "studio_voice_label": "Address of the Female Political…"
-        },
-        {
-          "letter": "C",
-          "id": "iae_l5_src_c",
-          "type": "written",
-          "title": "Source C (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
+          "title": "Source B (Chartist Trial Speech): William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)",
           "context": "Tailor William Cuffay, son of a formerly enslaved sailor from St Kitts, rose to lead London Chartism in 1848. Convicted of treason-felony after police-spy evidence at the Old Bailey and transported to Tasmania, he defied the court and press in this final speech.",
           "text": "I say you have no right to sentence me. Although the trial has lasted a long time, it has not been a fair trial, and my request to have a fair trial - to be tried by my equals - has not been complied with. Everything has been done to raise a prejudice against me, and the press of this country - and I believe of other countries too - has done all in its power to smother me with ridicule. I ask no pity. I ask no mercy. I expected to be convicted, and I did not think anything else.",
           "caption": "Defiant courtroom address by Black London Chartist leader William Cuffay (son of an emancipated St Kitts sailor) prior to his transportation to Van Diemen’s Land.",
@@ -8050,27 +8028,49 @@
           "src": "",
           "image": "",
           "citation": "The Observer, 2 October 1848 (Old Bailey Trial Proceedings, September 1848).",
-          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sC.mp3",
+          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sB.mp3",
           "studio_voice_label": "William Cuffay’s Speech from the…"
         },
         {
-          "letter": "D",
-          "title": "Source D (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
-          "context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
-          "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-          "caption": "Source D: William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484). Tens of thousands of working-class Chartists assembled under Feargus O’Connor to accompany the third People’s Charter petition to Westminster.",
-          "question_badge": "Historical Significance",
-          "question": "Why was this photograph of the Chartist rally at Kennington Common so historic?",
-          "model_answer": "It was one of the earliest photographs ever taken of a working-class political rally, capturing thousands of ordinary people uniting peacefully to demand the vote.",
-          "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament.",
+          "letter": "C",
+          "title": "Source C (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
+          "context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
+          "image": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+          "caption": "Source C: W. & A. K. Johnston, England and Wales Shewing the Parliamentary Representation Down to the Reform Bill of 1832 (Historical Atlas of Modern Europe, Oxford: Clarendon Press, 1902, Plate 23), highlighting the heavy cluster of decayed southern rotten boroughs denied the vote in 1832.",
+          "question_badge": "Source Inference",
+          "question": "What does this map suggest about how unfair the British voting system was before the 1832 Reform Act?",
+          "model_answer": "The map shows that tiny southern villages with few residents had dozens of MPs, while huge new industrial cities like Manchester and Birmingham had none at all.",
+          "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero.",
           "teacher_notes": {
-            "source_context": "Contemporary daguerreotype photograph by William Edward Kilburn showing the massive Chartist assembly at Kennington Common, London, gathered to present the third Monster Petition to Parliament. **Hinge Question:** Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?",
-            "hinge_question": "Why did the British state assemble 85,000 special constables and deploy the Duke of Wellington to confront a crowd presenting a petition?"
+            "source_context": "Before 1832, parliamentary representation was anchored in medieval geography. Cornwall returned 44 MPs (almost as many as all of Scotland), while booming industrial giants like Manchester and Birmingham returned zero. **Hinge Question:** Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?",
+            "hinge_question": "Why did the geography of parliamentary representation fail to reflect the economic reality of the Industrial Revolution?"
+          },
+          "id": "iae_l5_src_c",
+          "type": "visual",
+          "src": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
+          "image_alt": "Historical atlas map titled ENGLAND AND WALES shewing the PARLIAMENTARY REPRESENTATION down to the REFORM BILL OF 1832 (Clarendon Press / W. & A. K. Johnston) densely crowded with medieval southern and Cornish rotten boroughs"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
+          "context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+          "image": "",
+          "caption": "Public address published in the Chartist newspaper Northern Star on 9 February 1839 rejecting Victorian rules excluding women from politics.",
+          "question_badge": "Chartist Perspective",
+          "question": "How do the women of Newcastle dismantle the argument that politics should be \"left to men\"?",
+          "model_answer": "They directly reject the idea that women belong only at home, explaining that because poverty, low wages, and lack of education crush women and children just as harshly, women share the exact same stake in winning democratic rights.",
+          "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations—raising funds, organising boycotts, and challenging the idea that politics belonged solely to men.",
+          "teacher_notes": {
+            "source_context": "Although the 1838 People’s Charter focused on manhood suffrage, women across industrial towns formed Female Chartist Associations (Northern Star, 9 February 1839), challenging the rule that politics belonged solely to men. **Class Discussion:** Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?",
+            "hinge_question": "Why did female Chartists campaign so fiercely even though the 1838 Charter did not yet include women’s suffrage?"
           },
           "id": "iae_l5_src_d",
-          "type": "visual",
-          "src": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-          "image_alt": "William Edward Kilburn’s 10 April 1848 daguerreotype photograph of tens of thousands of Chartist demonstrators in top hats and caps packed across Kennington Common in South London around hustings wagons and banners in front of a tall factory chimney"
+          "type": "written",
+          "src": "",
+          "text": "We have been told that the province of woman is her home, and that the field of politics should be left to men; this we deny. Is it not true that the interests of our fathers, husbands, and brothers, ought to be ours? If they are oppressed and impoverished, do we not share those evils with them? ... For years we have struggled to maintain our homes... Year after year have passed away, and even now our wishes have no prospect of being realised, our husbands are over wrought, our houses half furnished, our families ill-fed, and our children uneducated...",
+          "citation": "Northern Star, 9 February 1839 (Address of the Female Political Union of Newcastle-upon-Tyne).",
+          "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_5_sD.mp3",
+          "studio_voice_label": "Address of the Female Political…"
         },
         {
           "letter": "E",

@@ -2,18 +2,18 @@
   "version": 1,
   "clips": {
     "l1_baghdad_cairo_cordoba_sB": {
+      "hash": "cb529256b75abc82",
+      "bytes": 56396,
+      "voiceKey": "female_historian",
+      "badge": "Fatimid Lustreware Bowl with Eag…",
+      "updatedAt": "2026-12-12T22:01:29.709Z"
+    },
+    "l1_baghdad_cairo_cordoba_sD": {
       "hash": "ffe74cdf6262a2fb",
       "bytes": 68876,
       "voiceKey": "male_historian",
       "badge": "Islamic Cylindrical Ivory Box (P…",
       "updatedAt": "2026-12-12T22:01:17.059Z"
-    },
-    "l1_baghdad_cairo_cordoba_sD": {
-      "hash": "4c3b85c1ba711435",
-      "bytes": 61580,
-      "voiceKey": "male_historian",
-      "badge": "Ibn Bashkuwal on Lubna of Córdob…",
-      "updatedAt": "2026-12-12T22:01:17.404Z"
     },
     "l2_silk_roads_indian_ocean_sB": {
       "hash": "9c175287b7ffceba",
@@ -30,18 +30,18 @@
       "updatedAt": "2026-12-12T22:01:17.983Z"
     },
     "l3_first_crusade_1095_1099_sA": {
-      "hash": "1e27850b75dd62c1",
-      "bytes": 92780,
-      "voiceKey": "male_historian",
-      "badge": "Pope Urban II at Clermont (1095)",
-      "updatedAt": "2026-12-12T22:01:18.347Z"
-    },
-    "l3_first_crusade_1095_1099_sB": {
       "hash": "c76f8c01b189ba31",
       "bytes": 105836,
       "voiceKey": "male_historian",
       "badge": "Alexios I & Anna Komnene’s Alexi…",
       "updatedAt": "2026-12-12T22:01:18.771Z"
+    },
+    "l3_first_crusade_1095_1099_sB": {
+      "hash": "1e27850b75dd62c1",
+      "bytes": 92780,
+      "voiceKey": "male_historian",
+      "badge": "Pope Urban II at Clermont (1095)",
+      "updatedAt": "2026-12-12T22:01:18.347Z"
     },
     "l3_first_crusade_1095_1099_sD": {
       "hash": "33ed6961ba596100",
@@ -58,18 +58,18 @@
       "updatedAt": "2026-12-12T22:01:19.600Z"
     },
     "l5_mansa_musa_mali_timbuktu_sA": {
-      "hash": "c5b2739d5506402f",
-      "bytes": 116492,
-      "voiceKey": "female_historian",
-      "badge": "Al-Umari on Mansa Musa in Cairo…",
-      "updatedAt": "2026-12-12T22:01:23.249Z"
-    },
-    "l5_mansa_musa_mali_timbuktu_sC": {
       "hash": "53b910e8cb6034af",
       "bytes": 92684,
       "voiceKey": "female_historian",
       "badge": "The Sunjata Oral Tradition of Ma…",
       "updatedAt": "2026-12-12T22:01:23.602Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_sC": {
+      "hash": "c5b2739d5506402f",
+      "bytes": 116492,
+      "voiceKey": "female_historian",
+      "badge": "Al-Umari on Mansa Musa in Cairo…",
+      "updatedAt": "2026-12-12T22:01:23.249Z"
     },
     "l5_mansa_musa_mali_timbuktu_sE": {
       "hash": "266cb7f9331ae89d",
@@ -121,18 +121,18 @@
       "updatedAt": "2026-12-12T22:01:26.982Z"
     },
     "l6_connected_worlds_before_1500_sC": {
-      "hash": "8e679b6dff883a10",
-      "bytes": 61772,
-      "voiceKey": "male_historian",
-      "badge": "Oba Ozolua’s Benin Embassy to Li…",
-      "updatedAt": "2026-12-12T22:01:27.459Z"
-    },
-    "l6_connected_worlds_before_1500_sD": {
       "hash": "b91213d557d2dffe",
       "bytes": 94796,
       "voiceKey": "male_historian",
       "badge": "Askia Muhammad’s Hajj & Songhai…",
       "updatedAt": "2026-12-12T22:01:27.935Z"
+    },
+    "l6_connected_worlds_before_1500_sD": {
+      "hash": "8e679b6dff883a10",
+      "bytes": 61772,
+      "voiceKey": "male_historian",
+      "badge": "Oba Ozolua’s Benin Embassy to Li…",
+      "updatedAt": "2026-12-12T22:01:27.459Z"
     },
     "l1_baghdad_cairo_cordoba_sA": {
       "hash": "e43552166c02da43",
@@ -142,18 +142,18 @@
       "updatedAt": "2026-12-12T22:01:28.949Z"
     },
     "l1_baghdad_cairo_cordoba_sC": {
+      "hash": "4c3b85c1ba711435",
+      "bytes": 61580,
+      "voiceKey": "male_historian",
+      "badge": "Ibn Bashkuwal on Lubna of Córdob…",
+      "updatedAt": "2026-12-12T22:01:17.404Z"
+    },
+    "l1_baghdad_cairo_cordoba_sE": {
       "hash": "84cc23b16b5fd5f4",
       "bytes": 59564,
       "voiceKey": "female_historian",
       "badge": "Cairo Genizah Paper Document fro…",
       "updatedAt": "2026-12-12T22:01:29.364Z"
-    },
-    "l1_baghdad_cairo_cordoba_sE": {
-      "hash": "cb529256b75abc82",
-      "bytes": 56396,
-      "voiceKey": "female_historian",
-      "badge": "Fatimid Lustreware Bowl with Eag…",
-      "updatedAt": "2026-12-12T22:01:29.709Z"
     },
     "l2_silk_roads_indian_ocean_sA": {
       "hash": "5824f492ebe628d1",

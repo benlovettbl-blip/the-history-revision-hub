@@ -57,12 +57,12 @@
         "objectives": [
           {
             "objective": "Analyse why the Montgomery Bus Boycott succeeded after 381 days.",
-            "primer": "Connect Block [2.1]–[2.2] to Source B and the Page 5 NARA bus diagram.",
+            "primer": "Connect Block [2.1]–[2.2] to Source A and the Page 5 NARA bus diagram.",
             "question": "Why was the 300-car church carpool network just as vital as Martin Luther King Jr.’s speeches?"
           },
           {
             "objective": "Explain why Eisenhower deployed federal troops to Little Rock in 1957.",
-            "primer": "Compare Source D (Eckford) with Source E (Eisenhower).",
+            "primer": "Compare Source C (Eckford) with Source D (Eisenhower).",
             "question": "What finally pushed a reluctant president to send the 101st Airborne into Arkansas?"
           }
         ],
@@ -95,12 +95,12 @@
         "objectives": [
           {
             "objective": "Explain why student sit-ins spread so rapidly across 55 cities in spring 1960.",
-            "primer": "Compare Block [3.1] with Source A and Source B.",
+            "primer": "Compare Block [3.1] with Source A and Source D.",
             "question": "Why did smart dress and strict non-violence turn white counter violence into a defeat for segregationists?"
           },
           {
             "objective": "Trace how the 1961 Freedom Rides forced the September 1961 ICC ban.",
-            "primer": "Use the Page 7 d3-geo South map alongside Source D and Source E.",
+            "primer": "Use the Page 7 d3-geo South map alongside Source C and Source E.",
             "question": "Why was Diane Nash’s decision to continue the rides after Anniston the decisive turning point?"
           }
         ],
@@ -138,7 +138,7 @@
           },
           {
             "objective": "Evaluate the strengths and limits of the 2 July 1964 Civil Rights Act.",
-            "primer": "Compare Source D (March on Washington) and Source E (1964 Statute).",
+            "primer": "Compare Source C (March on Washington) and Source E (1964 Statute).",
             "question": "If cafes and hotels were desegregated in 1964, why was the civil rights struggle only half won?"
           }
         ],
@@ -214,7 +214,7 @@
           },
           {
             "objective": "Evaluate the appeal and community work of Malcolm X and the Black Panther Party.",
-            "primer": "Compare Source A (Malcolm X) and Source C (Panther Ten-Point Programme).",
+            "primer": "Compare Source A (Malcolm X) and Source D (Panther Ten-Point Programme).",
             "question": "Why is reducing the Black Panthers to armed patrols historically misleading?"
           }
         ],
@@ -247,12 +247,12 @@
         "objectives": [
           {
             "objective": "Compare written Southern Jim Crow laws with Britain’s unwritten post-war colour bar.",
-            "primer": "Use Block [7.1]–[7.3] alongside Source B (Jones) and Source D (1965 UK Act).",
+            "primer": "Use Block [7.1]–[7.3] alongside Source A (Jones) and Source E (1965 UK Act).",
             "question": "Why was an unwritten British colour bar harder to prove—and how did Guy Bailey’s test expose it?"
           },
           {
             "objective": "Evaluate how far British and global protest copied the US versus grew from local roots.",
-            "primer": "Use the Page 17 Historians’ Debate Audit + Bristol March photo alongside Source A, C, and E.",
+            "primer": "Use the Page 17 Historians’ Debate Audit + Bristol March photo alongside Source B, C, and E.",
             "question": "Why is the 28 August 1963 coincidence between Bristol and Washington symbolic of a two-way exchange?"
           }
         ],

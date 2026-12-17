@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_sA": {
-      "hash": "65b68e42e7c4456c",
-      "bytes": 130988,
-      "voiceKey": "male_historian",
-      "badge": "Secret Instructions from the Bri…",
-      "updatedAt": "2026-11-23T23:07:12.381Z"
-    },
-    "lesson_1_sE": {
-      "hash": "7db511246e40436b",
-      "bytes": 109964,
-      "voiceKey": "female_historian",
-      "badge": "Dharawal Oral History of the 177…",
-      "updatedAt": "2026-12-06T07:23:21.736Z"
-    },
     "lesson_2_sD": {
       "hash": "4ec6f36f66b55091",
       "bytes": 148556,
@@ -91,6 +77,20 @@
       "voiceKey": "female_historian",
       "badge": "Patyegarang’s Words in William D…",
       "updatedAt": "2026-12-06T07:23:23.185Z"
+    },
+    "lesson_1_sA": {
+      "hash": "65b68e42e7c4456c",
+      "bytes": 130988,
+      "voiceKey": "male_historian",
+      "badge": "Secret Instructions from the Bri…",
+      "updatedAt": "2026-11-23T23:07:12.381Z"
+    },
+    "lesson_1_sC": {
+      "hash": "7db511246e40436b",
+      "bytes": 109964,
+      "voiceKey": "female_historian",
+      "badge": "Dharawal Oral History of the 177…",
+      "updatedAt": "2026-12-06T07:23:21.736Z"
     }
   }
 }

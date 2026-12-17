@@ -36,7 +36,7 @@
         {
           "id": "b3",
           "label": "3. The Industrial Shore",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 80,
           "originY": 80,
           "text": "Behind the red-hulled ship on the right sit Portsmouth’s stone storehouses and roperies — the industrial machine that kept Britain’s global trade lanes open."
@@ -161,7 +161,7 @@
         {
           "id": "b3",
           "label": "3. Carriers Along the Bank",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 84,
           "text": "In the foreground, barefoot Bengali bearers carry shaded palanquins past tall palms, as Company rule reshapes India’s rich textile economy to serve Britain."
@@ -237,7 +237,7 @@
         {
           "id": "b2",
           "label": "2. Invented in London",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 42,
           "text": "Look left at the soaring palace domes and British flags: painter Benjamin West never visited India and invented this grand hall decades later."
@@ -278,7 +278,7 @@
         {
           "id": "b2",
           "label": "2. Framed for Victorian Galleries",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 76,
           "text": "Painted two years later from sketches, this canvas spotlights British endurance on the left while hiding the brutal reprisals that followed across northern India."
@@ -411,7 +411,7 @@
         {
           "id": "b3",
           "label": "3. Before the Maxim Gun",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 86,
           "originY": 55,
           "text": "Just hours earlier at Isandlwana, Zulu regiments had wiped out a British column — fierce African resistance soon met with industrial machine guns."
@@ -444,7 +444,7 @@
         {
           "id": "b2",
           "label": "2. Diamonds & Royal Charter",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 56,
           "text": "Backed by De Beers diamond profits, Rhodes used a private royal charter and Maxim guns to seize huge African territories for mineral wealth."
@@ -520,7 +520,7 @@
         {
           "id": "b1",
           "label": "1. Steamships in the Desert",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 70,
           "originY": 45,
           "text": "Cannon smoke drifts past Port Said’s tall lighthouse in November 1869 as steamships line up to enter the newly dug Suez Canal."
@@ -649,7 +649,7 @@
         {
           "id": "b1",
           "label": "1. Britannia Enthroned",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 35,
           "originY": 32,
           "text": "Look high on the left rock. Pale Britannia sits above everyone beside a British lion and cherubs, lifting long white pearl strings while gazing calmly downward."
@@ -744,7 +744,7 @@
         {
           "id": "b2",
           "label": "2. Balconies & Bilingual Streets",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 16,
           "text": "Glance up past his raised arm. Spectators hang off concrete balconies right beside English and Arabic signs from an older colonial Cairo."

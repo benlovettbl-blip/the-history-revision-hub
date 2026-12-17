@@ -1,5 +1,5 @@
 {
-  "lesson_1_sD": {
+  "lesson_1_sA": {
     "dur": 18.09,
     "sentences": [
       [
@@ -21,7 +21,7 @@
       ]
     ]
   },
-  "lesson_2_sD": {
+  "lesson_2_sB": {
     "dur": 23.51,
     "sentences": [
       [
@@ -34,7 +34,7 @@
       ]
     ]
   },
-  "lesson_2_sE": {
+  "lesson_2_sD": {
     "dur": 17.67,
     "sentences": [
       [
@@ -48,6 +48,15 @@
     ]
   },
   "lesson_3_sD": {
+    "dur": 19.6,
+    "sentences": [
+      [
+        0.08,
+        18.95
+      ]
+    ]
+  },
+  "lesson_3_sE": {
     "dur": 27.42,
     "sentences": [
       [
@@ -64,25 +73,7 @@
       ]
     ]
   },
-  "lesson_3_sE": {
-    "dur": 19.6,
-    "sentences": [
-      [
-        0.08,
-        18.95
-      ]
-    ]
-  },
-  "lesson_4_sD": {
-    "dur": 19.82,
-    "sentences": [
-      [
-        0.25,
-        19.25
-      ]
-    ]
-  },
-  "lesson_4_sE": {
+  "lesson_4_sA": {
     "dur": 23.95,
     "sentences": [
       [
@@ -95,7 +86,16 @@
       ]
     ]
   },
-  "lesson_5_sC": {
+  "lesson_4_sD": {
+    "dur": 19.82,
+    "sentences": [
+      [
+        0.25,
+        19.25
+      ]
+    ]
+  },
+  "lesson_5_sB": {
     "dur": 18.52,
     "sentences": [
       [
@@ -109,19 +109,6 @@
     ]
   },
   "lesson_5_sD": {
-    "dur": 19.3,
-    "sentences": [
-      [
-        0.08,
-        7.15
-      ],
-      [
-        8.05,
-        17.91
-      ]
-    ]
-  },
-  "lesson_5_sE": {
     "dur": 19.88,
     "sentences": [
       [
@@ -134,7 +121,20 @@
       ]
     ]
   },
-  "lesson_6_sD": {
+  "lesson_5_sE": {
+    "dur": 19.3,
+    "sentences": [
+      [
+        0.08,
+        7.15
+      ],
+      [
+        8.05,
+        17.91
+      ]
+    ]
+  },
+  "lesson_6_sA": {
     "dur": 30.33,
     "sentences": [
       [
@@ -147,7 +147,7 @@
       ]
     ]
   },
-  "lesson_6_sE": {
+  "lesson_6_sB": {
     "dur": 24.96,
     "sentences": [
       [
@@ -164,7 +164,20 @@
       ]
     ]
   },
-  "lesson_7_sC": {
+  "lesson_7_sA": {
+    "dur": 21.67,
+    "sentences": [
+      [
+        0.27,
+        6.13
+      ],
+      [
+        6.87,
+        21.01
+      ]
+    ]
+  },
+  "lesson_7_sB": {
     "dur": 23.89,
     "sentences": [
       [
@@ -185,19 +198,6 @@
       ]
     ]
   },
-  "lesson_7_sD": {
-    "dur": 21.67,
-    "sentences": [
-      [
-        0.27,
-        6.13
-      ],
-      [
-        6.87,
-        21.01
-      ]
-    ]
-  },
   "lesson_7_sE": {
     "dur": 21.03,
     "sentences": [
@@ -211,16 +211,7 @@
       ]
     ]
   },
-  "lesson_8_sC": {
-    "dur": 17.24,
-    "sentences": [
-      [
-        0.08,
-        16.63
-      ]
-    ]
-  },
-  "lesson_8_sD": {
+  "lesson_8_sA": {
     "dur": 19.55,
     "sentences": [
       [
@@ -233,12 +224,34 @@
       ]
     ]
   },
+  "lesson_8_sC": {
+    "dur": 17.24,
+    "sentences": [
+      [
+        0.08,
+        16.63
+      ]
+    ]
+  },
   "lesson_8_sE": {
     "dur": 18.83,
     "sentences": [
       [
         0.21,
         18.22
+      ]
+    ]
+  },
+  "lesson_9_sA": {
+    "dur": 21.67,
+    "sentences": [
+      [
+        0.21,
+        14.2
+      ],
+      [
+        15.28,
+        21.05
       ]
     ]
   },
@@ -255,7 +268,7 @@
       ]
     ]
   },
-  "lesson_9_sD": {
+  "lesson_9_sE": {
     "dur": 17.91,
     "sentences": [
       [
@@ -264,34 +277,21 @@
       ]
     ]
   },
-  "lesson_9_sE": {
-    "dur": 21.67,
-    "sentences": [
-      [
-        0.21,
-        14.2
-      ],
-      [
-        15.28,
-        21.05
-      ]
-    ]
-  },
-  "lesson_10_sC": {
-    "dur": 19.87,
-    "sentences": [
-      [
-        0.08,
-        19.27
-      ]
-    ]
-  },
-  "lesson_10_sD": {
+  "lesson_10_sA": {
     "dur": 19.82,
     "sentences": [
       [
         0.08,
         19.19
+      ]
+    ]
+  },
+  "lesson_10_sD": {
+    "dur": 19.87,
+    "sentences": [
+      [
+        0.08,
+        19.27
       ]
     ]
   },
@@ -304,7 +304,7 @@
       ]
     ]
   },
-  "lesson_11_sC": {
+  "lesson_11_sA": {
     "dur": 25.94,
     "sentences": [
       [
@@ -347,7 +347,7 @@
       ]
     ]
   },
-  "lesson_12_sC": {
+  "lesson_12_sA": {
     "dur": 26.97,
     "sentences": [
       [
@@ -360,7 +360,16 @@
       ]
     ]
   },
-  "lesson_12_sD": {
+  "lesson_12_sB": {
+    "dur": 22.92,
+    "sentences": [
+      [
+        0.08,
+        22.12
+      ]
+    ]
+  },
+  "lesson_12_sC": {
     "dur": 23.51,
     "sentences": [
       [
@@ -377,16 +386,7 @@
       ]
     ]
   },
-  "lesson_12_sE": {
-    "dur": 22.92,
-    "sentences": [
-      [
-        0.08,
-        22.12
-      ]
-    ]
-  },
-  "lesson_13_sD": {
+  "lesson_13_sA": {
     "dur": 24.1,
     "sentences": [
       [

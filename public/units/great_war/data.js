@@ -1928,8 +1928,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source C (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source D (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911)).",
-                "activity": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source C (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source D (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911))."
+                "instruction": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source D (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source C (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911)).",
+                "activity": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source D (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source C (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911))."
               },
               {
                 "phase": "Phase 3: Imperial Crisis Living Graph: Africa & Morocco (p. 8) (10 mins)",
@@ -1950,7 +1950,7 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Imperialism, the 1884–85 Berlin Conference, Kaiser Wilhelm II's Weltpolitik, and the 1905 and 1911 Moroccan Crises — Consequence & Diplomatic Motive.",
         "hinge_question": "Why did Kaiser Wilhelm II's theatrical interventions in Morocco at Tangier (1905) and Agadir (1911) achieve the exact opposite of what Berlin intended?",
-        "hinge_guidance": "Look for pupils identifying Berlin's goal—humiliating France and shattering the young 1904 Anglo-French Entente Cordiale—and contrasting it with the real outcome: twelve-to-two isolation at the 1906 Algeciras Conference, secret Anglo-French joint military staff talks, and Lloyd George's stern July 1911 Mansion House warning (Source E). Probe pupils who take Wilhelm's 1905 Tangier speech at face value as genuine support for Moroccan freedom; Source D proves he used Moroccan sovereignty as a lever to test Anglo-French unity.",
+        "hinge_guidance": "Look for pupils identifying Berlin's goal—humiliating France and shattering the young 1904 Anglo-French Entente Cordiale—and contrasting it with the real outcome: twelve-to-two isolation at the 1906 Algeciras Conference, secret Anglo-French joint military staff talks, and Lloyd George's stern July 1911 Mansion House warning (Source E). Probe pupils who take Wilhelm's 1905 Tangier speech at face value as genuine support for Moroccan freedom; Source C proves he used Moroccan sovereignty as a lever to test Anglo-French unity.",
         "misconceptions": [
           {
             "misconception": "Pupils assume European powers fought battles against one another inside Africa during the 1884–85 Berlin Conference.",
@@ -2096,7 +2096,7 @@ export default {
             "model_answer": "Tenniel’s portrayal of Bismarck greedily carving both 'Angra Pequena' and 'New Guinea' while leaving the British boy’s plate empty implies that Britain assumed the colonial pudding belonged naturally to itself. German competition therefore provoked shock and resentment in Britain, turning overseas expansion into a source of Anglo-German rivalry.",
             "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
             "teacher_notes": {
-              "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
+              "source_context": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
               "hinge_question": "How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?"
             },
             "id": "gw_l2_src_a",
@@ -2118,7 +2118,7 @@ export default {
               "model_answer": "Tenniel’s portrayal of Bismarck greedily carving both 'Angra Pequena' and 'New Guinea' while leaving the British boy’s plate empty implies that Britain assumed the colonial pudding belonged naturally to itself. German competition therefore provoked shock and resentment in Britain, turning overseas expansion into a source of Anglo-German rivalry.",
               "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
               "teacher_notes": {
-                "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
+                "source_context": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
                 "hinge_question": "How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?"
               },
               "id": "gw_l2_src_a",
@@ -2343,43 +2343,47 @@ export default {
           "source": {
             "letter": "C",
             "type": "written",
-            "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
-            "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
-            "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
-            "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
-            "question_badge": "Author’s Purpose",
-            "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
-            "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
-            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
+            "title": "Source C (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
+            "text": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for all nations, and will never suffer any other power [France] to establish an exclusive protectorate here without international consent.",
+            "caption": "Kaiser Wilhelm II's official dispatch describing his provocative visit to Tangier, Morocco, designed to test and break the newly signed 1904 Anglo-French Entente Cordiale.",
+            "citation": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
+            "context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
+            "question_badge": "Source Inference",
+            "question": "What does this dispatch reveal about Kaiser Wilhelm II's underlying strategy during the First Moroccan Crisis?",
+            "model_answer": "The dispatch reveals that the Kaiser used the pretence of Moroccan independence to directly challenge French colonial expansion, aiming to humiliate France and test whether Britain would honour its diplomatic support.",
+            "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
             "teacher_notes": {
-              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
-              "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
+              "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
+              "hinge_question": "Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?"
             },
             "id": "gw_l2_src_c",
-            "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
-            "studio_voice_label": "Samuel Maharero (1904)"
+            "studio_voice_label": "Kaiser Wilhelm II (1905)"
           },
           "sources": [
             {
               "letter": "C",
               "type": "written",
-              "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
-              "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
-              "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
-              "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
-              "question_badge": "Author’s Purpose",
-              "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
-              "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
-              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
+              "title": "Source C (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
+              "text": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for all nations, and will never suffer any other power [France] to establish an exclusive protectorate here without international consent.",
+              "caption": "Kaiser Wilhelm II's official dispatch describing his provocative visit to Tangier, Morocco, designed to test and break the newly signed 1904 Anglo-French Entente Cordiale.",
+              "citation": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
+              "context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
+              "question_badge": "Source Inference",
+              "question": "What does this dispatch reveal about Kaiser Wilhelm II's underlying strategy during the First Moroccan Crisis?",
+              "model_answer": "The dispatch reveals that the Kaiser used the pretence of Moroccan independence to directly challenge French colonial expansion, aiming to humiliate France and test whether Britain would honour its diplomatic support.",
+              "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
               "teacher_notes": {
-                "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
-                "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
+                "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
+                "hinge_question": "Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?"
               },
               "id": "gw_l2_src_c",
-              "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
-              "studio_voice_label": "Samuel Maharero (1904)"
+              "studio_voice_label": "Kaiser Wilhelm II (1905)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Stepping ashore uninvited at Tangier in March 1905, Kaiser Wilhelm II rode through the port on a white horse. Greeting the Sultan’s envoys, Wilhelm backed Moroccan freedom to block rising French rule. His stunt set off the tense <strong>First Moroccan Crisis</strong>.</p><p class=\"prose-p\">Truthfully, Berlin cared little for Moroccan liberty. Wilhelm aimed to break the <strong>1904 <em>Entente Cordiale</em></strong>, a friendly colonial deal struck between Britain and France. With France’s Russian ally busy in Asia, Berlin gambled London would leave Paris alone.</p>",
@@ -2397,47 +2401,43 @@ export default {
           "source": {
             "letter": "D",
             "type": "written",
-            "title": "Source D (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
-            "text": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for all nations, and will never suffer any other power [France] to establish an exclusive protectorate here without international consent.",
-            "caption": "Kaiser Wilhelm II's official dispatch describing his provocative visit to Tangier, Morocco, designed to test and break the newly signed 1904 Anglo-French Entente Cordiale.",
-            "citation": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
-            "context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
-            "question_badge": "Source Inference",
-            "question": "What does this dispatch reveal about Kaiser Wilhelm II's underlying strategy during the First Moroccan Crisis?",
-            "model_answer": "The dispatch reveals that the Kaiser used the pretence of Moroccan independence to directly challenge French colonial expansion, aiming to humiliate France and test whether Britain would honour its diplomatic support.",
-            "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
+            "title": "Source D (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+            "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+            "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+            "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+            "question_badge": "Author’s Purpose",
+            "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+            "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
             "teacher_notes": {
-              "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
-              "hinge_question": "Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?"
+              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+              "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
             },
             "id": "gw_l2_src_d",
-            "src": "",
-            "image": "",
+            "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
             "studio_audio": "/audio/sources/great_war/lesson_2_sD.mp3",
-            "studio_voice_label": "Kaiser Wilhelm II (1905)"
+            "studio_voice_label": "Samuel Maharero (1904)"
           },
           "sources": [
             {
               "letter": "D",
               "type": "written",
-              "title": "Source D (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
-              "text": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for all nations, and will never suffer any other power [France] to establish an exclusive protectorate here without international consent.",
-              "caption": "Kaiser Wilhelm II's official dispatch describing his provocative visit to Tangier, Morocco, designed to test and break the newly signed 1904 Anglo-French Entente Cordiale.",
-              "citation": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
-              "context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
-              "question_badge": "Source Inference",
-              "question": "What does this dispatch reveal about Kaiser Wilhelm II's underlying strategy during the First Moroccan Crisis?",
-              "model_answer": "The dispatch reveals that the Kaiser used the pretence of Moroccan independence to directly challenge French colonial expansion, aiming to humiliate France and test whether Britain would honour its diplomatic support.",
-              "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together.",
+              "title": "Source D (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+              "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+              "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+              "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+              "question_badge": "Author’s Purpose",
+              "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+              "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+              "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
               "teacher_notes": {
-                "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
-                "hinge_question": "Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?"
+                "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+                "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
               },
               "id": "gw_l2_src_d",
-              "src": "",
-              "image": "",
+              "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
               "studio_audio": "/audio/sources/great_war/lesson_2_sD.mp3",
-              "studio_voice_label": "Kaiser Wilhelm II (1905)"
+              "studio_voice_label": "Samuel Maharero (1904)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Talks at the <strong>1906 Algeciras Conference</strong> in Spain turned Wilhelm’s Moroccan gamble into bitter defeat. Britain ruled Africa’s largest empire and stood firmly behind France. Britain, Russia, Spain, and Italy outvoted Germany twelve nations to two, leaving only Austria-Hungary by Berlin’s side.</p><p class=\"prose-p\">Worse still for Wilhelm, his pressure glued together the very team he hoped to split. Fearing German threats, British and French generals opened secret joint war talks in London. Colonial bullying had forged a far tighter Anglo-French bond.</p>"
@@ -2954,27 +2954,7 @@ export default {
         {
           "letter": "C",
           "type": "written",
-          "title": "Source C (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
-          "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
-          "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
-          "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
-          "question_badge": "Author’s Purpose",
-          "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
-          "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
-          "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
-          "teacher_notes": {
-            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
-            "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
-          },
-          "id": "gw_l2_src_c",
-          "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
-          "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
-          "studio_voice_label": "Samuel Maharero (1904)"
-        },
-        {
-          "letter": "D",
-          "type": "written",
-          "title": "Source D (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
+          "title": "Source C (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
           "text": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for all nations, and will never suffer any other power [France] to establish an exclusive protectorate here without international consent.",
           "caption": "Kaiser Wilhelm II's official dispatch describing his provocative visit to Tangier, Morocco, designed to test and break the newly signed 1904 Anglo-French Entente Cordiale.",
           "citation": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
@@ -2987,11 +2967,31 @@ export default {
             "source_context": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
             "hinge_question": "Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?"
           },
-          "id": "gw_l2_src_d",
+          "id": "gw_l2_src_c",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/great_war/lesson_2_sD.mp3",
+          "studio_audio": "/audio/sources/great_war/lesson_2_sC.mp3",
           "studio_voice_label": "Kaiser Wilhelm II (1905)"
+        },
+        {
+          "letter": "D",
+          "type": "written",
+          "title": "Source D (Anti-Colonial Dispatch): Letter from Samuel Maharero to Hendrik Witbooi (1904)",
+          "caption": "Urgent diplomatic letter from Herero Paramount Chief Samuel Maharero to Nama leader Hendrik Witbooi during the 1904 uprising in German South-West Africa (modern Namibia).",
+          "citation": "National Archives of Namibia; translated in Allies in Apartheid: Western Capitalism in Occupied Namibia (1988), p. 52 (Public Domain, pre-1928 correspondence; author died 1923).",
+          "context": "During the Scramble for Africa, Germany seized South-West Africa (modern Namibia), seizing cattle and land while subjecting Herero and Nama communities to violent colonial rule. In 1904, Samuel Maharero wrote to rival leader Hendrik Witbooi urging a united African uprising.",
+          "question_badge": "Author’s Purpose",
+          "question": "How does Maharero’s letter challenge the idea that African nations accepted European imperial rule without organised resistance?",
+          "model_answer": "Maharero actively worked to overcome past divisions and build a united military alliance across different African polities to resist German violence. His letter shows deliberate diplomatic strategy and determination to fight back rather than submit passively to colonial abuse.",
+          "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide.",
+          "teacher_notes": {
+            "source_context": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
+            "hinge_question": "Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?"
+          },
+          "id": "gw_l2_src_d",
+          "text": "“All our obedience and patience with the Germans is of little avail, for each day they shoot someone dead for no reason at all. Hence I appeal to you, my Brother, not to hold aloof from the uprising, but to make your voice heard so that all Africa may take up arms against the Germans. Let us die fighting rather than die as a result of maltreatment, imprisonment or some other calamity.”",
+          "studio_audio": "/audio/sources/great_war/lesson_2_sD.mp3",
+          "studio_voice_label": "Samuel Maharero (1904)"
         },
         {
           "letter": "E",
@@ -5229,8 +5229,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source D (\"The Boiling Point\" (Punch, October 1912)), Source E (The German Schlieffen Plan (1905–1914)).",
-                "activity": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source D (\"The Boiling Point\" (Punch, October 1912)), Source E (The German Schlieffen Plan (1905–1914))."
+                "instruction": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source E (\"The Boiling Point\" (Punch, October 1912)), Source D (The German Schlieffen Plan (1905–1914)).",
+                "activity": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source E (\"The Boiling Point\" (Punch, October 1912)), Source D (The German Schlieffen Plan (1905–1914))."
               },
               {
                 "phase": "Phase 3: GIS Atlas & Primary Evidence Lab: Rival Alliance Blocs & Balkan Powder Keg (p. 18) (10 mins)",
@@ -5267,7 +5267,7 @@ export default {
           }
         ],
         "send_adaptation": "Trace the two colour-coded alliance blocs and Bosnia/Serbia on the Block 1 Reference Map, then use the Verso 5-Stage Chronology Spine (1879 -> 1894/1907 -> Ottoman decline -> 1908 Bosnia -> 1912–13 Balkan Wars) as a ready-made three-paragraph plan for the Recto narrative account.",
-        "stretch_challenge": "Connect Source B (1894 Franco-Russian Military Convention) with Source E (the Schlieffen Plan map): how did French loans funding Russian frontier railways create the exact strategic time-pressure behind Germany's 42-day plan to sweep through neutral Belgium?"
+        "stretch_challenge": "Connect Source B (1894 Franco-Russian Military Convention) with Source D (the Schlieffen Plan map): how did French loans funding Russian frontier railways create the exact strategic time-pressure behind Germany's 42-day plan to sweep through neutral Belgium?"
       },
       "do_now": {
         "type": "questions",
@@ -5727,57 +5727,7 @@ export default {
           "source": {
             "letter": "D",
             "type": "visual",
-            "title": "Source D (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
-            "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-            "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-            "is_artwork": true,
-            "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
-            "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
-            "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-            "question_badge": "Reliability & Provenance",
-            "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
-            "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
-            "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-            "teacher_notes": {
-              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
-            },
-            "id": "gw_l4_src_d",
-            "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
-          },
-          "sources": [
-            {
-              "letter": "D",
-              "type": "visual",
-              "title": "Source D (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
-              "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-              "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-              "is_artwork": true,
-              "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
-              "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
-              "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
-              "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
-              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "teacher_notes": {
-                "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-                "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
-              },
-              "id": "gw_l4_src_d",
-              "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Furious crowds torched Austrian flags in Belgrade streets during October 1908. Without asking Europe’s powers, Austria-Hungary suddenly seized and <strong>annexed Bosnia and Herzegovina</strong> into its empire. Serbia roared in outrage because Serbs hoped to unite Bosnia’s Slavs into one nation reaching the Adriatic Sea.</p><p class=\"prose-p\">Tsar Nicholas II protested loudly for Serbia, yet Berlin stepped squarely behind Vienna with blunt threats of war. Still bruised from defeat by Japan, unready Russia backed down in bitter shame. Humiliated leaders in Moscow swore never to cave to German threats again.</p>"
-        },
-        {
-          "act": 5,
-          "title": "The 1912–1913 Balkan Wars & The Pre-emptive War Urge (1912–1913)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Mud-caked Serbian soldiers marched home as heroes after the <strong>1912–1913 Balkan Wars</strong> swept Ottoman armies nearly out of Europe. Two swift campaigns doubled Serbia’s territory and battlefield strength in less than eighteen months.</p><p class=\"prose-p\">Watching from Vienna, Austrian ministers saw triumphant Serbian pride inspire restless Slavs inside their own borders. Fearing ethnic break-up, war-minded Austrian generals urged crushing Serbia in a swift strike before Russia grew stronger. By late 1913, Vienna’s commanders waited only for an excuse to march.</p>",
-          "source": {
-            "letter": "E",
-            "type": "visual",
-            "title": "Source E (Operational Military Map): The German Schlieffen Plan (1905–1914)",
+            "title": "Source D (Operational Military Map): The German Schlieffen Plan (1905–1914)",
             "image": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
             "src": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
             "caption": "Strategic military map of the Schlieffen Plan (1905) and French Plan XVII (1914) from the United States Military Academy West Point WWI Atlas, showing the massive wheeling sweep of the German Right Wing (1st–5th Armies) through neutral Belgium to encircle Paris.",
@@ -5791,14 +5741,14 @@ export default {
               "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?",
               "hinge_question": "Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
             },
-            "id": "gw_l4_src_e",
+            "id": "gw_l4_src_d",
             "image_alt": "Historical military campaign map SCHLIEFFEN PLAN, 1905 AND FRENCH PLAN XVII, 1914 (United States Military Academy West Point WWI Atlas) showing five red arrows of the German Right Wing sweeping westward through neutral Belgium and Luxembourg toward Paris while French armies attack Alsace-Lorraine"
           },
           "sources": [
             {
-              "letter": "E",
+              "letter": "D",
               "type": "visual",
-              "title": "Source E (Operational Military Map): The German Schlieffen Plan (1905–1914)",
+              "title": "Source D (Operational Military Map): The German Schlieffen Plan (1905–1914)",
               "image": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
               "src": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
               "caption": "Strategic military map of the Schlieffen Plan (1905) and French Plan XVII (1914) from the United States Military Academy West Point WWI Atlas, showing the massive wheeling sweep of the German Right Wing (1st–5th Armies) through neutral Belgium to encircle Paris.",
@@ -5812,8 +5762,58 @@ export default {
                 "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?",
                 "hinge_question": "Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
               },
-              "id": "gw_l4_src_e",
+              "id": "gw_l4_src_d",
               "image_alt": "Historical military campaign map SCHLIEFFEN PLAN, 1905 AND FRENCH PLAN XVII, 1914 (United States Military Academy West Point WWI Atlas) showing five red arrows of the German Right Wing sweeping westward through neutral Belgium and Luxembourg toward Paris while French armies attack Alsace-Lorraine"
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Furious crowds torched Austrian flags in Belgrade streets during October 1908. Without asking Europe’s powers, Austria-Hungary suddenly seized and <strong>annexed Bosnia and Herzegovina</strong> into its empire. Serbia roared in outrage because Serbs hoped to unite Bosnia’s Slavs into one nation reaching the Adriatic Sea.</p><p class=\"prose-p\">Tsar Nicholas II protested loudly for Serbia, yet Berlin stepped squarely behind Vienna with blunt threats of war. Still bruised from defeat by Japan, unready Russia backed down in bitter shame. Humiliated leaders in Moscow swore never to cave to German threats again.</p>"
+        },
+        {
+          "act": 5,
+          "title": "The 1912–1913 Balkan Wars & The Pre-emptive War Urge (1912–1913)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Mud-caked Serbian soldiers marched home as heroes after the <strong>1912–1913 Balkan Wars</strong> swept Ottoman armies nearly out of Europe. Two swift campaigns doubled Serbia’s territory and battlefield strength in less than eighteen months.</p><p class=\"prose-p\">Watching from Vienna, Austrian ministers saw triumphant Serbian pride inspire restless Slavs inside their own borders. Fearing ethnic break-up, war-minded Austrian generals urged crushing Serbia in a swift strike before Russia grew stronger. By late 1913, Vienna’s commanders waited only for an excuse to march.</p>",
+          "source": {
+            "letter": "E",
+            "type": "visual",
+            "title": "Source E (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
+            "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+            "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+            "is_artwork": true,
+            "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
+            "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
+            "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+            "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
+            "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+            "teacher_notes": {
+              "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+              "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
+            },
+            "id": "gw_l4_src_e",
+            "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
+          },
+          "sources": [
+            {
+              "letter": "E",
+              "type": "visual",
+              "title": "Source E (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
+              "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+              "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+              "is_artwork": true,
+              "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
+              "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
+              "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+              "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
+              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+              "teacher_notes": {
+                "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+                "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
+              },
+              "id": "gw_l4_src_e",
+              "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Mud-caked Serbian soldiers marched home as heroes after the <strong>1912–1913 Balkan Wars</strong> swept Ottoman armies nearly out of Europe. Two swift campaigns doubled Serbia’s territory and battlefield strength in less than eighteen months.</p><p class=\"prose-p\">Watching from Vienna, Austrian ministers saw triumphant Serbian pride inspire restless Slavs inside their own borders. Fearing ethnic break-up, war-minded Austrian generals urged crushing Serbia in a swift strike before Russia grew stronger. By late 1913, Vienna’s commanders waited only for an excuse to march.</p>",
@@ -6269,7 +6269,27 @@ export default {
         {
           "letter": "D",
           "type": "visual",
-          "title": "Source D (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
+          "title": "Source D (Operational Military Map): The German Schlieffen Plan (1905–1914)",
+          "image": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
+          "src": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
+          "caption": "Strategic military map of the Schlieffen Plan (1905) and French Plan XVII (1914) from the United States Military Academy West Point WWI Atlas, showing the massive wheeling sweep of the German Right Wing (1st–5th Armies) through neutral Belgium to encircle Paris.",
+          "citation": "German Imperial General Staff (Großer Generalstab), Berlin / Militärgeschichtliches Forschungsamt (MGFA).",
+          "context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia.",
+          "question_badge": "Cartographic Evidence",
+          "question": "How does this operational map demonstrate why the Schlieffen Plan made British neutrality impossible once war began?",
+          "model_answer": "The map shows that the entire German strategy required marching massive armies through neutral Belgium, directly violating the 1839 Treaty of London which Britain was legally and strategically committed to defend.",
+          "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia.",
+          "teacher_notes": {
+            "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?",
+            "hinge_question": "Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
+          },
+          "id": "gw_l4_src_d",
+          "image_alt": "Historical military campaign map SCHLIEFFEN PLAN, 1905 AND FRENCH PLAN XVII, 1914 (United States Military Academy West Point WWI Atlas) showing five red arrows of the German Right Wing sweeping westward through neutral Belgium and Luxembourg toward Paris while French armies attack Alsace-Lorraine"
+        },
+        {
+          "letter": "E",
+          "type": "visual",
+          "title": "Source E (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
           "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
           "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
           "is_artwork": true,
@@ -6284,28 +6304,8 @@ export default {
             "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
             "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
           },
-          "id": "gw_l4_src_d",
-          "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
-        },
-        {
-          "letter": "E",
-          "type": "visual",
-          "title": "Source E (Operational Military Map): The German Schlieffen Plan (1905–1914)",
-          "image": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-          "src": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-          "caption": "Strategic military map of the Schlieffen Plan (1905) and French Plan XVII (1914) from the United States Military Academy West Point WWI Atlas, showing the massive wheeling sweep of the German Right Wing (1st–5th Armies) through neutral Belgium to encircle Paris.",
-          "citation": "German Imperial General Staff (Großer Generalstab), Berlin / Militärgeschichtliches Forschungsamt (MGFA).",
-          "context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia.",
-          "question_badge": "Cartographic Evidence",
-          "question": "How does this operational map demonstrate why the Schlieffen Plan made British neutrality impossible once war began?",
-          "model_answer": "The map shows that the entire German strategy required marching massive armies through neutral Belgium, directly violating the 1839 Treaty of London which Britain was legally and strategically committed to defend.",
-          "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia.",
-          "teacher_notes": {
-            "source_context": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?",
-            "hinge_question": "Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
-          },
           "id": "gw_l4_src_e",
-          "image_alt": "Historical military campaign map SCHLIEFFEN PLAN, 1905 AND FRENCH PLAN XVII, 1914 (United States Military Academy West Point WWI Atlas) showing five red arrows of the German Right Wing sweeping westward through neutral Belgium and Luxembourg toward Paris while French armies attack Alsace-Lorraine"
+          "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES"
         }
       ],
       "workbook_stages": [
@@ -8391,8 +8391,8 @@ export default {
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source D (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source D (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -8418,8 +8418,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source C (Fritz Fischer, Germany's Aims in the First World War (1961)), Source D (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914)).",
-                "activity": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source C (Fritz Fischer, Germany's Aims in the First World War (1961)), Source D (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914))."
+                "instruction": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source A (Fritz Fischer, Germany's Aims in the First World War (1961)), Source C (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914)).",
+                "activity": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source A (Fritz Fischer, Germany's Aims in the First World War (1961)), Source C (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914))."
               },
               {
                 "phase": "Phase 3: Enquiry 6 Assessment Prep: Three-PEEL Essay Plan (p. 26) (10 mins)",
@@ -8444,7 +8444,7 @@ export default {
         "misconceptions": [
           {
             "misconception": "Pupils assume historians all agree on one single culprit for the outbreak of the First World War.",
-            "correction": "Historians remain sharply divided: Fritz Fischer (Source C, 1961) argued German leaders deliberately engineered war to break encirclement, whereas Christopher Clark (Source B, 2012) argues all Great Powers 'sleepwalked' into catastrophe through shared miscalculations."
+            "correction": "Historians remain sharply divided: Fritz Fischer (Source A, 1961) argued German leaders deliberately engineered war to break encirclement, whereas Christopher Clark (Source B, 2012) argues all Great Powers 'sleepwalked' into catastrophe through shared miscalculations."
           },
           {
             "misconception": "Pupils waste ten minutes of their 30-minute assessment repeating their points in an uncredited summary conclusion.",
@@ -8456,7 +8456,7 @@ export default {
           }
         ],
         "send_adaptation": "Use the Block 1 profile deck and Source E causal flowchart to help SEND learners pick their three strongest factors from the four stimulus strands, building a clean 3-box A4 keyword card (Point, 2 Facts/Dates, 'This pushed Europe toward war because...').",
-        "stretch_challenge": "Weigh Admiral von Muller's diary of the 8 December 1912 Imperial War Council ('War is inevitable, and the sooner the better', Source A) against Prime Minister Asquith's 2 August 1914 Cabinet letter (Source D): which historian—Fischer (Source C) or Clark (Source B)—does this pair of primary sources better support?"
+        "stretch_challenge": "Weigh Admiral von Muller's diary of the 8 December 1912 Imperial War Council ('War is inevitable, and the sooner the better', Source D) against Prime Minister Asquith's 2 August 1914 Cabinet letter (Source C): which historian—Fischer (Source A) or Clark (Source B)—does this pair of primary sources better support?"
       },
       "do_now": {
         "type": "questions",
@@ -8608,47 +8608,47 @@ export default {
           "source": {
             "letter": "A",
             "type": "written",
-            "title": "Source A (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
-            "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
-            "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
-            "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
-            "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
-            "question_badge": "Author’s Purpose",
-            "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
-            "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
-            "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+            "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+            "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
+            "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
+            "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+            "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
+            "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
+            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
             "teacher_notes": {
-              "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
-              "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
+              "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+              "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
             },
             "id": "gw_l6_src_a",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-            "studio_voice_label": "Admiral von Müller Diary (1912)"
+            "studio_voice_label": "Fischer Thesis · Fritz Fischer"
           },
           "sources": [
             {
               "letter": "A",
               "type": "written",
-              "title": "Source A (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
-              "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
-              "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
-              "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
-              "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
-              "question_badge": "Author’s Purpose",
-              "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
-              "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
-              "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+              "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+              "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
+              "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
+              "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+              "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
+              "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
+              "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
               "teacher_notes": {
-                "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
-                "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
+                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+                "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
               },
               "id": "gw_l6_src_a",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-              "studio_voice_label": "Admiral von Müller Diary (1912)"
+              "studio_voice_label": "Fischer Thesis · Fritz Fischer"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Across thirty timed minutes, you will explain why general war broke out in August 1914. Top answers build <strong>three developed PEEL paragraphs</strong> weighing three clear causes.</p><p class=\"prose-p\">Back every opening point with sharp facts, exact dates, and clear causal links showing how each clash raised danger. Watch the clock steadily from line one. Write <strong>no separate conclusion</strong>, because this task rewards three crisp PEEL paragraphs only without repeating points at the finish.</p>",
@@ -8747,47 +8747,43 @@ export default {
           "source": {
             "letter": "C",
             "type": "written",
-            "title": "Source C (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
-            "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-            "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-            "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
-            "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Fritz Fischer's interpretation in Source C directly contradict Christopher Clark's argument in Source B?",
-            "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
-            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
+            "title": "Source C (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+            "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
+            "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
+            "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
+            "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
+            "question_badge": "Historical Interpretation",
+            "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
+            "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
+            "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
             "teacher_notes": {
-              "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
-              "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
+              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
+              "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
             },
             "id": "gw_l6_src_c",
-            "src": "",
-            "image": "",
             "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
-            "studio_voice_label": "Fischer Thesis · Fritz Fischer"
+            "studio_voice_label": "Bertha von Suttner (1906)"
           },
           "sources": [
             {
               "letter": "C",
               "type": "written",
-              "title": "Source C (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
-              "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-              "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-              "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
-              "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
-              "question_badge": "Cross-Referencing",
-              "question": "How does Fritz Fischer's interpretation in Source C directly contradict Christopher Clark's argument in Source B?",
-              "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
-              "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
+              "title": "Source C (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+              "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
+              "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
+              "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
+              "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
+              "question_badge": "Historical Interpretation",
+              "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
+              "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
+              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
               "teacher_notes": {
-                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
-                "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
+                "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
+                "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
               },
               "id": "gw_l6_src_c",
-              "src": "",
-              "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
-              "studio_voice_label": "Fischer Thesis · Fritz Fischer"
+              "studio_voice_label": "Bertha von Suttner (1906)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Between 1884 and 1911, fierce overseas races steadily poisoned trust between Europe’s empires. Following the <strong>1884 Berlin Conference</strong>, European powers carved up Africa during the Scramble for Africa. Industrial empires wanted African rubber, copper, and cotton for expanding factories.</p><p class=\"prose-p\">Sacking Bismarck in 1890, Kaiser Wilhelm II pushed <strong><em>Weltpolitik</em></strong>, demanding Germany’s own \"place in the sun\". Yet noisy German meddling in Morocco during 1905 and 1911 badly backfired. Rather than splitting Britain and France, German pressure drove London and Paris into joint war planning.</p>",
@@ -8803,43 +8799,47 @@ export default {
           "source": {
             "letter": "D",
             "type": "written",
-            "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
-            "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
-            "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
-            "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
-            "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
-            "question_badge": "Historical Interpretation",
-            "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
-            "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
-            "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
+            "title": "Source D (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
+            "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
+            "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
+            "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
+            "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+            "question_badge": "Author’s Purpose",
+            "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
+            "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
+            "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
             "teacher_notes": {
-              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
-              "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
+              "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
+              "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
             },
             "id": "gw_l6_src_d",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-            "studio_voice_label": "Bertha von Suttner (1906)"
+            "studio_voice_label": "Admiral von Müller Diary (1912)"
           },
           "sources": [
             {
               "letter": "D",
               "type": "written",
-              "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
-              "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
-              "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
-              "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
-              "context": "Austrian writer Bertha von Suttner’s anti-war novel Lay Down Your Arms! (1889) inspired Alfred Nobel to establish the Nobel Peace Prize. Speaking eight years before the July Crisis—and dying just one week before Archduke Franz Ferdinand’s assassination in June 1914—she warned that Europe’s arms race had normalised mass killing.",
-              "question_badge": "Historical Interpretation",
-              "question": "How does Bertha von Suttner’s 1906 lecture prove that Europeans were warned about the danger of the pre-1914 arms race well before Sarajevo?",
-              "model_answer": "Suttner warned eight years before 1914 that modern European civilisation was openly ignoring the basic right to live through relentless militarisation. Her speech supports historians who argue that leaders ignored clear warnings and chose escalation rather than stumbling blindly into war.",
-              "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war.",
+              "title": "Source D (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
+              "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
+              "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
+              "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
+              "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+              "question_badge": "Author’s Purpose",
+              "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
+              "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
+              "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
               "teacher_notes": {
-                "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
-                "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
+                "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
+                "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
               },
               "id": "gw_l6_src_d",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-              "studio_voice_label": "Bertha von Suttner (1906)"
+              "studio_voice_label": "Admiral von Müller Diary (1912)"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Island Britain relied on sea lanes for food and kept the <strong>Two-Power Standard</strong> so its navy matched its two nearest rivals combined. Launching <strong><em>HMS Dreadnought</em></strong> at Portsmouth in 1906 introduced fast steam turbines and all-big-gun power, making older warships weak overnight.</p><p class=\"prose-p\">Because older fleets lost their edge, Germany widened the Kiel Canal and raced Britain on level terms. Admiral Tirpitz built a North Sea battlefleet hoping to frighten London into staying neutral. Instead, German dreadnoughts stoked public panic and war readiness across Britain.</p>",
@@ -9464,24 +9464,24 @@ export default {
         {
           "letter": "A",
           "type": "written",
-          "title": "Source A (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
-          "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
-          "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
-          "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
-          "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
-          "question_badge": "Author’s Purpose",
-          "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
-          "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
-          "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+          "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+          "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
+          "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
+          "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+          "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
+          "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
+          "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
           "teacher_notes": {
-            "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
-            "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
+            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+            "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
           },
           "id": "gw_l6_src_a",
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-          "studio_voice_label": "Admiral von Müller Diary (1912)"
+          "studio_voice_label": "Fischer Thesis · Fritz Fischer"
         },
         {
           "letter": "B",
@@ -9508,29 +9508,7 @@ export default {
         {
           "letter": "C",
           "type": "written",
-          "title": "Source C (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
-          "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-          "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-          "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
-          "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
-          "question_badge": "Cross-Referencing",
-          "question": "How does Fritz Fischer's interpretation in Source C directly contradict Christopher Clark's argument in Source B?",
-          "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
-          "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
-          "teacher_notes": {
-            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
-            "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
-          },
-          "id": "gw_l6_src_c",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
-          "studio_voice_label": "Fischer Thesis · Fritz Fischer"
-        },
-        {
-          "letter": "D",
-          "type": "written",
-          "title": "Source D (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
+          "title": "Source C (Pacifist Warning): Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)",
           "text": "“One of the eternal truths is that happiness is created and developed in peace, and one of the eternal rights is the individual’s right to live. The strongest of all instincts, that of self-preservation, is an assertion of this right, affirmed and sanctified by the ancient commandment ‘Thou shalt not kill.’ It is unnecessary for me to point out how little this right and this commandment are respected in the present state of civilization.”",
           "caption": "Address by Austrian pacifist and author Bertha von Suttner, the first woman awarded the Nobel Peace Prize (1905), warning against Europe’s pre-1914 militarism.",
           "citation": "Bertha von Suttner, Nobel Lecture (18 April 1906), NobelPrize.org Official Archives (Public Domain, author died June 1914).",
@@ -9543,9 +9521,31 @@ export default {
             "source_context": "Pairing Suttner’s 1906 Nobel Lecture with the Clark vs Fischer debate reminds pupils that contemporary peace campaigners foresaw catastrophe long before July 1914, challenging the idea that nobody could imagine modern war. **Class Discussion:** Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?",
             "hinge_question": "Does Suttner’s 1906 warning strengthen Fritz Fischer’s view of deliberate German militarism or Christopher Clark’s \"sleepwalkers\" theory?"
           },
-          "id": "gw_l6_src_d",
-          "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
+          "id": "gw_l6_src_c",
+          "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
           "studio_voice_label": "Bertha von Suttner (1906)"
+        },
+        {
+          "letter": "D",
+          "type": "written",
+          "title": "Source D (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
+          "text": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against Russia.' The Kaiser agreed... The Chief of the Naval Staff said the Navy would like to see the conflict postponed for one-and-a-half years, until the Kiel Canal was widened to take dreadnoughts and the submarine base at Heligoland completed. Moltke replied that the Navy would never be fully ready and the Army's position would get worse as Russia built up its railways. Result: almost nothing decided, but the mindset of the military leadership was clear.",
+          "caption": "Confidential diary entry recording the secret German Imperial War Council held in Berlin on 8 December 1912, cited by historians as evidence of premeditated German planning for European war.",
+          "citation": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
+          "context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did General von Moltke argue in 1912 that 'war is inevitable, and the sooner the better'?",
+          "model_answer": "Moltke argued for immediate war because he believed Germany's military superiority was at its peak in 1912–1914, whereas waiting would allow Russia to finish expanding its strategic railways and outmatch Germany by 1917.",
+          "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways.",
+          "teacher_notes": {
+            "source_context": "Discovered by historians in the 1960s, Admiral von Müller's diary showed that senior German military commanders openly advocated pre-emptive war as early as December 1912, arguing that Germany's chances of winning would decline as Russia modernised its railways. **Hinge Question:** How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?",
+            "hinge_question": "How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?"
+          },
+          "id": "gw_l6_src_d",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
+          "studio_voice_label": "Admiral von Müller Diary (1912)"
         },
         {
           "letter": "E",

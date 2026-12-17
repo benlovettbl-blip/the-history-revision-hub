@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_7_sA": {
-      "hash": "659c07fa40b5abc6",
-      "bytes": 357548,
-      "voiceKey": "male_historian",
-      "badge": "The Castle Bravo 15-Megaton Ther…",
-      "updatedAt": "2026-11-23T23:04:46.511Z"
-    },
-    "lesson_7_sE": {
-      "hash": "5d449eb88ceff1f6",
-      "bytes": 95372,
-      "voiceKey": "male_historian",
-      "badge": "Patrice Lumumba at Congo’s Indep…",
-      "updatedAt": "2026-12-06T11:34:19.509Z"
-    },
     "lesson_2_sD": {
       "hash": "9f5ed8ee854b7920",
       "bytes": 209132,
@@ -50,20 +36,6 @@
       "badge": "Mayor Ernst Reuter to the People…",
       "updatedAt": "2026-12-06T11:34:17.483Z"
     },
-    "lesson_4_sC": {
-      "hash": "82742d53bc3c5408",
-      "bytes": 179372,
-      "voiceKey": "male_historian",
-      "badge": "President John F. Kennedy’s Addr…",
-      "updatedAt": "2026-11-23T23:05:13.421Z"
-    },
-    "lesson_4_sD": {
-      "hash": "a3149a7f2f97cdfa",
-      "bytes": 160268,
-      "voiceKey": "male_historian",
-      "badge": "Draft of President Kennedy’s Con…",
-      "updatedAt": "2026-12-15T16:30:22.026Z"
-    },
     "lesson_5_sA": {
       "hash": "b04bbab4e14fa3a2",
       "bytes": 109676,
@@ -85,54 +57,12 @@
       "badge": "Frontline Medical Evacuation and…",
       "updatedAt": "2026-11-23T23:05:16.876Z"
     },
-    "lesson_6_sE": {
-      "hash": "d638659577e4b566",
-      "bytes": 262220,
-      "voiceKey": "male_historian",
-      "badge": "Mikhail Gorbachev Delivering Far…",
-      "updatedAt": "2026-11-23T23:05:18.010Z"
-    },
-    "lesson_1_sA": {
-      "hash": "d68c1160d0fca5b1",
-      "bytes": 189260,
-      "voiceKey": "male_historian",
-      "badge": "Joseph Stalin’s Bolshoi Theatre…",
-      "updatedAt": "2026-11-23T23:05:24.062Z"
-    },
-    "lesson_1_sC": {
-      "hash": "a8ce50091c9fc2ca",
-      "bytes": 92108,
-      "voiceKey": "male_historian",
-      "badge": "President Truman and Winston Chu…",
-      "updatedAt": "2026-12-05T21:26:32.568Z"
-    },
-    "lesson_1_sD": {
-      "hash": "26ccc8e99c3f80d9",
-      "bytes": 172940,
-      "voiceKey": "male_historian",
-      "badge": "George Kennan and the Moscow Emb…",
-      "updatedAt": "2026-11-23T23:05:24.985Z"
-    },
-    "lesson_1_sE": {
-      "hash": "d7ff0821ce588bd1",
-      "bytes": 176012,
-      "voiceKey": "male_historian",
-      "badge": "Supreme Soviet Election Appeal t…",
-      "updatedAt": "2026-11-23T23:05:25.530Z"
-    },
     "lesson_2_sC": {
       "hash": "c5bd0dd01c73b09a",
       "bytes": 53324,
       "voiceKey": "male_historian",
       "badge": "Polish Government-in-Exile State…",
       "updatedAt": "2026-12-06T11:34:16.713Z"
-    },
-    "lesson_1_sB": {
-      "hash": "a5b7b891a0aff664",
-      "bytes": 193868,
-      "voiceKey": "female_historian",
-      "badge": "Vladimir Lenin on Democratic Cen…",
-      "updatedAt": "2026-11-23T23:10:02.196Z"
     },
     "lesson_2_sB": {
       "hash": "86fd133da9e510d6",
@@ -141,26 +71,89 @@
       "badge": "Protocol of Proceedings of the C…",
       "updatedAt": "2026-11-23T23:10:02.780Z"
     },
-    "lesson_4_sB": {
+    "lesson_1_sA": {
+      "hash": "a5b7b891a0aff664",
+      "bytes": 193868,
+      "voiceKey": "female_historian",
+      "badge": "Vladimir Lenin on Democratic Cen…",
+      "updatedAt": "2026-11-23T23:10:02.196Z"
+    },
+    "lesson_1_sB": {
+      "hash": "d7ff0821ce588bd1",
+      "bytes": 176012,
+      "voiceKey": "male_historian",
+      "badge": "Supreme Soviet Election Appeal t…",
+      "updatedAt": "2026-11-23T23:05:25.530Z"
+    },
+    "lesson_1_sC": {
+      "hash": "d68c1160d0fca5b1",
+      "bytes": 189260,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Bolshoi Theatre…",
+      "updatedAt": "2026-11-23T23:05:24.062Z"
+    },
+    "lesson_1_sD": {
+      "hash": "a8ce50091c9fc2ca",
+      "bytes": 92108,
+      "voiceKey": "male_historian",
+      "badge": "President Truman and Winston Chu…",
+      "updatedAt": "2026-12-05T21:26:32.568Z"
+    },
+    "lesson_1_sE": {
+      "hash": "26ccc8e99c3f80d9",
+      "bytes": 172940,
+      "voiceKey": "male_historian",
+      "badge": "George Kennan and the Moscow Emb…",
+      "updatedAt": "2026-11-23T23:05:24.985Z"
+    },
+    "lesson_4_sA": {
+      "hash": "a3149a7f2f97cdfa",
+      "bytes": 160268,
+      "voiceKey": "male_historian",
+      "badge": "Draft of President Kennedy’s Con…",
+      "updatedAt": "2026-12-15T16:30:22.026Z"
+    },
+    "lesson_4_sC": {
+      "hash": "82742d53bc3c5408",
+      "bytes": 179372,
+      "voiceKey": "male_historian",
+      "badge": "President John F. Kennedy’s Addr…",
+      "updatedAt": "2026-11-23T23:05:13.421Z"
+    },
+    "lesson_4_sE": {
       "hash": "a8fc5bd86c6058cf",
       "bytes": 93644,
       "voiceKey": "male_historian",
       "badge": "Fidel Castro to Nikita Khrushche…",
       "updatedAt": "2026-12-06T11:34:17.916Z"
     },
-    "lesson_6_sB": {
+    "lesson_6_sA": {
       "hash": "2eacf71f9a94f76b",
       "bytes": 218252,
       "voiceKey": "female_historian",
       "badge": "East German Troops Stringing Bar…",
       "updatedAt": "2026-11-23T23:10:46.979Z"
     },
-    "lesson_6_sC": {
+    "lesson_6_sB": {
       "hash": "3b779b185ce93044",
       "bytes": 60236,
       "voiceKey": "male_historian",
       "badge": "Leipzig Monday Demonstration Sec…",
       "updatedAt": "2026-12-06T11:34:18.647Z"
+    },
+    "lesson_6_sE": {
+      "hash": "d638659577e4b566",
+      "bytes": 262220,
+      "voiceKey": "male_historian",
+      "badge": "Mikhail Gorbachev Delivering Far…",
+      "updatedAt": "2026-11-23T23:05:18.010Z"
+    },
+    "lesson_7_sB": {
+      "hash": "5d449eb88ceff1f6",
+      "bytes": 95372,
+      "voiceKey": "male_historian",
+      "badge": "Patrice Lumumba at Congo’s Indep…",
+      "updatedAt": "2026-12-06T11:34:19.509Z"
     },
     "lesson_7_sC": {
       "hash": "90a044a1d206f6a5",
@@ -168,6 +161,13 @@
       "voiceKey": "male_historian",
       "badge": "Marshallese People’s Petition to…",
       "updatedAt": "2026-12-06T11:34:19.059Z"
+    },
+    "lesson_7_sE": {
+      "hash": "659c07fa40b5abc6",
+      "bytes": 357548,
+      "voiceKey": "male_historian",
+      "badge": "The Castle Bravo 15-Megaton Ther…",
+      "updatedAt": "2026-11-23T23:04:46.511Z"
     }
   }
 }

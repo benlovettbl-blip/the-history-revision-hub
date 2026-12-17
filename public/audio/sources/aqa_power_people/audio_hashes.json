@@ -1,28 +1,21 @@
 {
   "version": 1,
   "clips": {
-    "lesson_16_sE": {
-      "hash": "9c0aab7c36435089",
-      "bytes": 138956,
-      "voiceKey": "male_historian",
-      "badge": "Lord Scarman’s Judicial Inquiry…",
-      "updatedAt": "2026-12-12T21:44:58.335Z"
-    },
-    "lesson_1_sB": {
-      "hash": "6f7e7475a04cc638",
-      "bytes": 97580,
-      "voiceKey": "male_historian",
-      "badge": "Roger of Wendover’s Chronicle on…",
-      "updatedAt": "2026-12-12T21:45:00.935Z"
-    },
-    "lesson_1_sE": {
+    "lesson_1_sA": {
       "hash": "40423b82413720a2",
       "bytes": 84908,
       "voiceKey": "male_historian",
       "badge": "Manorial Customary Roll Entry fo…",
       "updatedAt": "2026-12-12T21:45:01.566Z"
     },
-    "lesson_2_sB": {
+    "lesson_1_sC": {
+      "hash": "6f7e7475a04cc638",
+      "bytes": 97580,
+      "voiceKey": "male_historian",
+      "badge": "Roger of Wendover’s Chronicle on…",
+      "updatedAt": "2026-12-12T21:45:00.935Z"
+    },
+    "lesson_2_sA": {
       "hash": "8d8283deb120354e",
       "bytes": 131180,
       "voiceKey": "male_historian",
@@ -36,26 +29,26 @@
       "badge": "1217 Charter of the Forest",
       "updatedAt": "2026-12-12T21:45:04.191Z"
     },
-    "lesson_3_sE": {
+    "lesson_3_sA": {
+      "hash": "b39bcf8e08bbcc72",
+      "bytes": 104876,
+      "voiceKey": "female_historian",
+      "badge": "The Song of Lewes",
+      "updatedAt": "2026-12-12T21:45:43.896Z"
+    },
+    "lesson_3_sB": {
+      "hash": "160443c8a6784ec0",
+      "bytes": 106124,
+      "voiceKey": "female_historian",
+      "badge": "Provisions of Oxford",
+      "updatedAt": "2026-12-12T21:45:42.637Z"
+    },
+    "lesson_3_sD": {
       "hash": "d16761a80188e661",
       "bytes": 98540,
       "voiceKey": "male_historian",
       "badge": "Montfort’s Royal Writ Summoning…",
       "updatedAt": "2026-12-12T21:45:05.971Z"
-    },
-    "lesson_15_sB": {
-      "hash": "39b6521cdc9ddcec",
-      "bytes": 141932,
-      "voiceKey": "female_historian",
-      "badge": "TUC \"The British Worker\" Appeal…",
-      "updatedAt": "2026-12-12T21:45:09.032Z"
-    },
-    "lesson_16_sB": {
-      "hash": "96ac154b327fc4cc",
-      "bytes": 130796,
-      "voiceKey": "female_historian",
-      "badge": "Claudia Jones Founding Editorial…",
-      "updatedAt": "2026-12-12T21:45:09.891Z"
     },
     "lesson_4_sB": {
       "hash": "48c988b727e9966b",
@@ -78,14 +71,14 @@
       "badge": "The Pilgrims’ Oath Drafted by Ro…",
       "updatedAt": "2026-12-12T21:45:15.184Z"
     },
-    "lesson_5_sE": {
+    "lesson_5_sD": {
       "hash": "17fbb9dd4d285348",
       "bytes": 115436,
       "voiceKey": "male_historian",
       "badge": "Robert Aske’s Tower Interrogatio…",
       "updatedAt": "2026-12-12T21:45:15.937Z"
     },
-    "lesson_6_sD": {
+    "lesson_6_sC": {
       "hash": "5535a94c68694ecc",
       "bytes": 113132,
       "voiceKey": "male_historian",
@@ -99,12 +92,26 @@
       "badge": "Parliamentary Petition of Glouce…",
       "updatedAt": "2026-12-12T21:45:21.261Z"
     },
-    "lesson_7_sC": {
+    "lesson_7_sA": {
       "hash": "f0efd2c187796fe5",
       "bytes": 121388,
       "voiceKey": "male_historian",
       "badge": "The Putney Debates Transcript: R…",
       "updatedAt": "2026-12-12T21:45:23.182Z"
+    },
+    "lesson_7_sC": {
+      "hash": "2b4bc2dd9da72c74",
+      "bytes": 89996,
+      "voiceKey": "female_historian",
+      "badge": "The Women’s Petition to the Rump…",
+      "updatedAt": "2026-12-12T21:45:45.199Z"
+    },
+    "lesson_8_sC": {
+      "hash": "fdd818cc00069c9b",
+      "bytes": 104876,
+      "voiceKey": "female_historian",
+      "badge": "Phillis Wheatley’s Letter to Sam…",
+      "updatedAt": "2026-12-12T21:45:46.422Z"
     },
     "lesson_9_sE": {
       "hash": "53c19298013de473",
@@ -113,70 +120,28 @@
       "badge": "Mary Fildes’s Eyewitness Account…",
       "updatedAt": "2026-12-12T21:45:25.694Z"
     },
-    "lesson_10_sE": {
+    "lesson_10_sC": {
       "hash": "04c624f8f432e660",
       "bytes": 78764,
       "voiceKey": "male_historian",
       "badge": "Female Chartists of Sheffield &…",
       "updatedAt": "2026-12-12T21:45:27.361Z"
     },
-    "lesson_11_sD": {
-      "hash": "0d3099a295b9d038",
-      "bytes": 84140,
-      "voiceKey": "male_historian",
-      "badge": "Elizabeth Cooper’s Testimony to…",
-      "updatedAt": "2026-12-12T21:45:30.399Z"
-    },
-    "lesson_14_sA": {
-      "hash": "6bf6693f379c84c5",
-      "bytes": 128972,
-      "voiceKey": "male_historian",
-      "badge": "1968 Ford Dagenham Sewing Machin…",
-      "updatedAt": "2026-12-12T21:45:35.595Z"
-    },
-    "lesson_14_sC": {
-      "hash": "dedba175bfef6fdd",
-      "bytes": 98060,
-      "voiceKey": "male_historian",
-      "badge": "Key Clauses of the Sex Discrimin…",
-      "updatedAt": "2026-12-12T21:45:37.956Z"
-    },
-    "lesson_3_sB": {
-      "hash": "160443c8a6784ec0",
-      "bytes": 106124,
-      "voiceKey": "female_historian",
-      "badge": "Provisions of Oxford",
-      "updatedAt": "2026-12-12T21:45:42.637Z"
-    },
-    "lesson_3_sD": {
-      "hash": "b39bcf8e08bbcc72",
-      "bytes": 104876,
-      "voiceKey": "female_historian",
-      "badge": "The Song of Lewes",
-      "updatedAt": "2026-12-12T21:45:43.896Z"
-    },
-    "lesson_7_sE": {
-      "hash": "2b4bc2dd9da72c74",
-      "bytes": 89996,
-      "voiceKey": "female_historian",
-      "badge": "The Women’s Petition to the Rump…",
-      "updatedAt": "2026-12-12T21:45:45.199Z"
-    },
-    "lesson_8_sD": {
-      "hash": "fdd818cc00069c9b",
-      "bytes": 104876,
-      "voiceKey": "female_historian",
-      "badge": "Phillis Wheatley’s Letter to Sam…",
-      "updatedAt": "2026-12-12T21:45:46.422Z"
-    },
-    "lesson_10_sD": {
+    "lesson_10_sE": {
       "hash": "aa20b3b5ead4c495",
       "bytes": 107948,
       "voiceKey": "female_historian",
       "badge": "William Cuffay’s Courtroom Defen…",
       "updatedAt": "2026-12-12T21:45:47.581Z"
     },
-    "lesson_12_sB": {
+    "lesson_11_sC": {
+      "hash": "0d3099a295b9d038",
+      "bytes": 84140,
+      "voiceKey": "male_historian",
+      "badge": "Elizabeth Cooper’s Testimony to…",
+      "updatedAt": "2026-12-12T21:45:30.399Z"
+    },
+    "lesson_12_sA": {
       "hash": "ac5ede853a3b184d",
       "bytes": 148268,
       "voiceKey": "female_historian",
@@ -190,12 +155,47 @@
       "badge": "Lancashire Seamstress & Suffrage…",
       "updatedAt": "2026-12-12T21:45:49.432Z"
     },
+    "lesson_14_sB": {
+      "hash": "6bf6693f379c84c5",
+      "bytes": 128972,
+      "voiceKey": "male_historian",
+      "badge": "1968 Ford Dagenham Sewing Machin…",
+      "updatedAt": "2026-12-12T21:45:35.595Z"
+    },
+    "lesson_14_sC": {
+      "hash": "dedba175bfef6fdd",
+      "bytes": 98060,
+      "voiceKey": "male_historian",
+      "badge": "Key Clauses of the Sex Discrimin…",
+      "updatedAt": "2026-12-12T21:45:37.956Z"
+    },
     "lesson_14_sE": {
       "hash": "6732e80de762a388",
       "bytes": 116396,
       "voiceKey": "female_historian",
       "badge": "Founding Manifesto",
       "updatedAt": "2026-12-12T21:45:50.692Z"
+    },
+    "lesson_15_sA": {
+      "hash": "39b6521cdc9ddcec",
+      "bytes": 141932,
+      "voiceKey": "female_historian",
+      "badge": "TUC \"The British Worker\" Appeal…",
+      "updatedAt": "2026-12-12T21:45:09.032Z"
+    },
+    "lesson_16_sA": {
+      "hash": "96ac154b327fc4cc",
+      "bytes": 130796,
+      "voiceKey": "female_historian",
+      "badge": "Claudia Jones Founding Editorial…",
+      "updatedAt": "2026-12-12T21:45:09.891Z"
+    },
+    "lesson_16_sE": {
+      "hash": "9c0aab7c36435089",
+      "bytes": 138956,
+      "voiceKey": "male_historian",
+      "badge": "Lord Scarman’s Judicial Inquiry…",
+      "updatedAt": "2026-12-12T21:44:58.335Z"
     }
   }
 }

@@ -1,138 +1,12 @@
 {
   "version": 1,
   "clips": {
-    "l5_petitions_to_deeds_not_words_sD": {
-      "hash": "9bddb602fd203ae7",
-      "bytes": 77996,
-      "voiceKey": "male_historian",
-      "badge": "Mill Worker Annie Kenney Describ…",
-      "updatedAt": "2026-12-12T21:51:01.295Z"
-    },
-    "l6_militancy_martyrdom_backlash_sB": {
-      "hash": "5a1e63a318a6b9b3",
-      "bytes": 61004,
-      "voiceKey": "male_historian",
-      "badge": "Emily Wilding Davison on the Eps…",
-      "updatedAt": "2026-12-12T21:51:02.222Z"
-    },
-    "l5_petitions_to_deeds_not_words_sA": {
-      "hash": "a23980dc3d88f3a4",
-      "bytes": 66572,
-      "voiceKey": "female_historian",
-      "badge": "Lydia Becker Defends Votes for W…",
-      "updatedAt": "2026-12-12T21:51:06.806Z"
-    },
-    "l5_petitions_to_deeds_not_words_sB": {
-      "hash": "74ab229a0cadb2f7",
-      "bytes": 59468,
-      "voiceKey": "female_historian",
-      "badge": "Official Programme of Women’s Su…",
-      "updatedAt": "2026-12-12T21:51:07.800Z"
-    },
-    "l5_petitions_to_deeds_not_words_sC": {
-      "hash": "49c09b4223ed6801",
-      "bytes": 68588,
-      "voiceKey": "female_historian",
-      "badge": "Millicent Fawcett Explains Why N…",
-      "updatedAt": "2026-12-12T21:51:08.837Z"
-    },
-    "l5_petitions_to_deeds_not_words_sE": {
-      "hash": "dc0bd6de1603a987",
-      "bytes": 89516,
-      "voiceKey": "female_historian",
-      "badge": "Princess Sophia Duleep Singh Con…",
-      "updatedAt": "2026-12-12T21:51:10.111Z"
-    },
-    "l6_militancy_martyrdom_backlash_sA": {
-      "hash": "0fdc1e5a0c7b5dc3",
-      "bytes": 82124,
-      "voiceKey": "female_historian",
-      "badge": "Lady Constance Lytton on Disguis…",
-      "updatedAt": "2026-12-12T21:51:12.067Z"
-    },
-    "l6_militancy_martyrdom_backlash_sC": {
-      "hash": "4c3324f72eab11be",
-      "bytes": 55244,
-      "voiceKey": "female_historian",
-      "badge": "Punch Jokes About Edith Garrud’s…",
-      "updatedAt": "2026-12-12T21:51:12.928Z"
-    },
-    "l1_fall_of_old_regime_sB": {
-      "hash": "7162ea02f666366d",
-      "bytes": 65228,
-      "voiceKey": "male_historian",
-      "badge": "Abbé Sieyès Challenges the Nobil…",
-      "updatedAt": "2026-12-12T21:51:15.180Z"
-    },
-    "l1_fall_of_old_regime_sD": {
-      "hash": "126be356c636e96c",
-      "bytes": 72524,
-      "voiceKey": "male_historian",
-      "badge": "English Writer Arthur Young Visi…",
-      "updatedAt": "2026-12-12T21:51:16.073Z"
-    },
-    "l2_liberty_equality_or_terror_sB": {
-      "hash": "fcdadcf77a538214",
-      "bytes": 71468,
-      "voiceKey": "male_historian",
-      "badge": "The Law of Suspects Passed by th…",
-      "updatedAt": "2026-12-12T21:51:16.727Z"
-    },
-    "l2_liberty_equality_or_terror_sD": {
-      "hash": "2d6f22b04c00bb86",
-      "bytes": 73196,
-      "voiceKey": "male_historian",
-      "badge": "Toussaint Louverture & Saint-Dom…",
-      "updatedAt": "2026-12-12T21:51:17.592Z"
-    },
-    "l2_liberty_equality_or_terror_sE": {
-      "hash": "71e79bd71b537234",
-      "bytes": 65996,
-      "voiceKey": "male_historian",
-      "badge": "Charlotte Corday Explains Killin…",
-      "updatedAt": "2026-12-12T21:51:18.657Z"
-    },
-    "l3_napoleon_bonaparte_sB": {
-      "hash": "a5386193a419bada",
-      "bytes": 97388,
-      "voiceKey": "male_historian",
-      "badge": "Restoring Slavery vs Saint-Domin…",
-      "updatedAt": "2026-12-12T21:51:19.655Z"
-    },
-    "l3_napoleon_bonaparte_sD": {
-      "hash": "dcb1f826799e84d8",
-      "bytes": 65516,
-      "voiceKey": "male_historian",
-      "badge": "A British Officer Writes Home Af…",
-      "updatedAt": "2026-12-12T21:51:20.586Z"
-    },
     "l4_revolution_abroad_reform_home_sD": {
       "hash": "0d1f49ae0fb97e6a",
       "bytes": 63884,
       "voiceKey": "male_historian",
       "badge": "The Great Chartist Meeting on Ke…",
       "updatedAt": "2026-12-12T21:51:21.686Z"
-    },
-    "l3_napoleon_bonaparte_sA": {
-      "hash": "f903bb6a8c2557d4",
-      "bytes": 100076,
-      "voiceKey": "female_historian",
-      "badge": "Selections from Napoleon’s Code…",
-      "updatedAt": "2026-12-12T21:51:22.778Z"
-    },
-    "l3_napoleon_bonaparte_sC": {
-      "hash": "63c4a5ea441d2dc9",
-      "bytes": 73580,
-      "voiceKey": "female_historian",
-      "badge": "Sergeant Adrien Bourgogne on the…",
-      "updatedAt": "2026-12-12T21:51:23.524Z"
-    },
-    "l3_napoleon_bonaparte_sE": {
-      "hash": "28785c26d5bae687",
-      "bytes": 54764,
-      "voiceKey": "female_historian",
-      "badge": "J. M. W. Turner",
-      "updatedAt": "2026-12-12T21:51:24.303Z"
     },
     "l4_revolution_abroad_reform_home_sA": {
       "hash": "f90c12a0af520052",
@@ -162,55 +36,6 @@
       "badge": "Citizens Demand Constitutional F…",
       "updatedAt": "2026-12-12T21:51:28.865Z"
     },
-    "l6_militancy_martyrdom_backlash_sD": {
-      "hash": "134ea04f53d0073e",
-      "bytes": 111596,
-      "voiceKey": "female_historian",
-      "badge": "National League for Opposing Wom…",
-      "updatedAt": "2026-12-15T16:32:11.657Z"
-    },
-    "l6_militancy_martyrdom_backlash_sE": {
-      "hash": "7c03aa51dfaa28e8",
-      "bytes": 69548,
-      "voiceKey": "female_historian",
-      "badge": "MPs Debate the Cat and Mouse Bil…",
-      "updatedAt": "2026-12-12T21:51:30.101Z"
-    },
-    "l7_war_1918_and_equal_vote_sA": {
-      "hash": "d1267b4f33225dda",
-      "bytes": 85196,
-      "voiceKey": "female_historian",
-      "badge": "Munitions Worker Caroline Webb o…",
-      "updatedAt": "2026-12-12T21:51:31.162Z"
-    },
-    "l7_war_1918_and_equal_vote_sB": {
-      "hash": "dc039fead0608d38",
-      "bytes": 73100,
-      "voiceKey": "female_historian",
-      "badge": "Millicent Fawcett Welcomes the 1…",
-      "updatedAt": "2026-12-12T21:51:31.680Z"
-    },
-    "l7_war_1918_and_equal_vote_sC": {
-      "hash": "82c4c7bae85bad5a",
-      "bytes": 82316,
-      "voiceKey": "female_historian",
-      "badge": "Sylvia Pankhurst Organising Work…",
-      "updatedAt": "2026-12-12T21:51:32.228Z"
-    },
-    "l7_war_1918_and_equal_vote_sD": {
-      "hash": "4f075358ae97e087",
-      "bytes": 69548,
-      "voiceKey": "female_historian",
-      "badge": "Why Parliament Set Women’s Age a…",
-      "updatedAt": "2026-12-12T21:51:32.676Z"
-    },
-    "l7_war_1918_and_equal_vote_sE": {
-      "hash": "71337c2035bdb52b",
-      "bytes": 86828,
-      "voiceKey": "female_historian",
-      "badge": "Reacting to the Equal Franchise…",
-      "updatedAt": "2026-12-12T21:51:33.105Z"
-    },
     "l1_fall_of_old_regime_sA": {
       "hash": "d85b9219234667ef",
       "bytes": 75596,
@@ -218,7 +43,21 @@
       "badge": "Peasant Demands from Northern Fr…",
       "updatedAt": "2026-12-12T21:51:35.121Z"
     },
+    "l1_fall_of_old_regime_sB": {
+      "hash": "126be356c636e96c",
+      "bytes": 72524,
+      "voiceKey": "male_historian",
+      "badge": "English Writer Arthur Young Visi…",
+      "updatedAt": "2026-12-12T21:51:16.073Z"
+    },
     "l1_fall_of_old_regime_sC": {
+      "hash": "7162ea02f666366d",
+      "bytes": 65228,
+      "voiceKey": "male_historian",
+      "badge": "Abbé Sieyès Challenges the Nobil…",
+      "updatedAt": "2026-12-12T21:51:15.180Z"
+    },
+    "l1_fall_of_old_regime_sD": {
       "hash": "91ba71c39be5c4a3",
       "bytes": 83564,
       "voiceKey": "female_historian",
@@ -239,12 +78,173 @@
       "badge": "Olympe de Gouges",
       "updatedAt": "2026-12-12T21:51:37.829Z"
     },
+    "l2_liberty_equality_or_terror_sB": {
+      "hash": "fcdadcf77a538214",
+      "bytes": 71468,
+      "voiceKey": "male_historian",
+      "badge": "The Law of Suspects Passed by th…",
+      "updatedAt": "2026-12-12T21:51:16.727Z"
+    },
     "l2_liberty_equality_or_terror_sC": {
       "hash": "4f4b185a260d2155",
       "bytes": 76076,
       "voiceKey": "female_historian",
       "badge": "Maximilien Robespierre Defends V…",
       "updatedAt": "2026-12-12T21:51:38.577Z"
+    },
+    "l2_liberty_equality_or_terror_sD": {
+      "hash": "71e79bd71b537234",
+      "bytes": 65996,
+      "voiceKey": "male_historian",
+      "badge": "Charlotte Corday Explains Killin…",
+      "updatedAt": "2026-12-12T21:51:18.657Z"
+    },
+    "l2_liberty_equality_or_terror_sE": {
+      "hash": "2d6f22b04c00bb86",
+      "bytes": 73196,
+      "voiceKey": "male_historian",
+      "badge": "Toussaint Louverture & Saint-Dom…",
+      "updatedAt": "2026-12-12T21:51:17.592Z"
+    },
+    "l3_napoleon_bonaparte_sA": {
+      "hash": "a5386193a419bada",
+      "bytes": 97388,
+      "voiceKey": "male_historian",
+      "badge": "Restoring Slavery vs Saint-Domin…",
+      "updatedAt": "2026-12-12T21:51:19.655Z"
+    },
+    "l3_napoleon_bonaparte_sB": {
+      "hash": "f903bb6a8c2557d4",
+      "bytes": 100076,
+      "voiceKey": "female_historian",
+      "badge": "Selections from Napoleon’s Code…",
+      "updatedAt": "2026-12-12T21:51:22.778Z"
+    },
+    "l3_napoleon_bonaparte_sC": {
+      "hash": "28785c26d5bae687",
+      "bytes": 54764,
+      "voiceKey": "female_historian",
+      "badge": "J. M. W. Turner",
+      "updatedAt": "2026-12-12T21:51:24.303Z"
+    },
+    "l3_napoleon_bonaparte_sD": {
+      "hash": "63c4a5ea441d2dc9",
+      "bytes": 73580,
+      "voiceKey": "female_historian",
+      "badge": "Sergeant Adrien Bourgogne on the…",
+      "updatedAt": "2026-12-12T21:51:23.524Z"
+    },
+    "l3_napoleon_bonaparte_sE": {
+      "hash": "dcb1f826799e84d8",
+      "bytes": 65516,
+      "voiceKey": "male_historian",
+      "badge": "A British Officer Writes Home Af…",
+      "updatedAt": "2026-12-12T21:51:20.586Z"
+    },
+    "l5_petitions_to_deeds_not_words_sA": {
+      "hash": "a23980dc3d88f3a4",
+      "bytes": 66572,
+      "voiceKey": "female_historian",
+      "badge": "Lydia Becker Defends Votes for W…",
+      "updatedAt": "2026-12-12T21:51:06.806Z"
+    },
+    "l5_petitions_to_deeds_not_words_sB": {
+      "hash": "49c09b4223ed6801",
+      "bytes": 68588,
+      "voiceKey": "female_historian",
+      "badge": "Millicent Fawcett Explains Why N…",
+      "updatedAt": "2026-12-12T21:51:08.837Z"
+    },
+    "l5_petitions_to_deeds_not_words_sC": {
+      "hash": "9bddb602fd203ae7",
+      "bytes": 77996,
+      "voiceKey": "male_historian",
+      "badge": "Mill Worker Annie Kenney Describ…",
+      "updatedAt": "2026-12-12T21:51:01.295Z"
+    },
+    "l5_petitions_to_deeds_not_words_sD": {
+      "hash": "dc0bd6de1603a987",
+      "bytes": 89516,
+      "voiceKey": "female_historian",
+      "badge": "Princess Sophia Duleep Singh Con…",
+      "updatedAt": "2026-12-12T21:51:10.111Z"
+    },
+    "l5_petitions_to_deeds_not_words_sE": {
+      "hash": "74ab229a0cadb2f7",
+      "bytes": 59468,
+      "voiceKey": "female_historian",
+      "badge": "Official Programme of Women’s Su…",
+      "updatedAt": "2026-12-12T21:51:07.800Z"
+    },
+    "l6_militancy_martyrdom_backlash_sA": {
+      "hash": "4c3324f72eab11be",
+      "bytes": 55244,
+      "voiceKey": "female_historian",
+      "badge": "Punch Jokes About Edith Garrud’s…",
+      "updatedAt": "2026-12-12T21:51:12.928Z"
+    },
+    "l6_militancy_martyrdom_backlash_sB": {
+      "hash": "0fdc1e5a0c7b5dc3",
+      "bytes": 82124,
+      "voiceKey": "female_historian",
+      "badge": "Lady Constance Lytton on Disguis…",
+      "updatedAt": "2026-12-12T21:51:12.067Z"
+    },
+    "l6_militancy_martyrdom_backlash_sC": {
+      "hash": "134ea04f53d0073e",
+      "bytes": 111596,
+      "voiceKey": "female_historian",
+      "badge": "National League for Opposing Wom…",
+      "updatedAt": "2026-12-15T16:32:11.657Z"
+    },
+    "l6_militancy_martyrdom_backlash_sD": {
+      "hash": "5a1e63a318a6b9b3",
+      "bytes": 61004,
+      "voiceKey": "male_historian",
+      "badge": "Emily Wilding Davison on the Eps…",
+      "updatedAt": "2026-12-12T21:51:02.222Z"
+    },
+    "l6_militancy_martyrdom_backlash_sE": {
+      "hash": "7c03aa51dfaa28e8",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "MPs Debate the Cat and Mouse Bil…",
+      "updatedAt": "2026-12-12T21:51:30.101Z"
+    },
+    "l7_war_1918_and_equal_vote_sA": {
+      "hash": "d1267b4f33225dda",
+      "bytes": 85196,
+      "voiceKey": "female_historian",
+      "badge": "Munitions Worker Caroline Webb o…",
+      "updatedAt": "2026-12-12T21:51:31.162Z"
+    },
+    "l7_war_1918_and_equal_vote_sB": {
+      "hash": "82c4c7bae85bad5a",
+      "bytes": 82316,
+      "voiceKey": "female_historian",
+      "badge": "Sylvia Pankhurst Organising Work…",
+      "updatedAt": "2026-12-12T21:51:32.228Z"
+    },
+    "l7_war_1918_and_equal_vote_sC": {
+      "hash": "4f075358ae97e087",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "Why Parliament Set Women’s Age a…",
+      "updatedAt": "2026-12-12T21:51:32.676Z"
+    },
+    "l7_war_1918_and_equal_vote_sD": {
+      "hash": "dc039fead0608d38",
+      "bytes": 73100,
+      "voiceKey": "female_historian",
+      "badge": "Millicent Fawcett Welcomes the 1…",
+      "updatedAt": "2026-12-12T21:51:31.680Z"
+    },
+    "l7_war_1918_and_equal_vote_sE": {
+      "hash": "71337c2035bdb52b",
+      "bytes": 86828,
+      "voiceKey": "female_historian",
+      "badge": "Reacting to the Equal Franchise…",
+      "updatedAt": "2026-12-12T21:51:33.105Z"
     }
   }
 }

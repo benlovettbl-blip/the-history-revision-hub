@@ -174,7 +174,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
               "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-            }
+            },
+            "studio_voice_label": "Al-Biruni Explains How Scientist…"
           },
           "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
           "image_alt": "Thirteenth-century manuscript illustration of scholars seated below shelves of stacked books in a Baghdad or Basra library",
@@ -276,44 +277,45 @@ const UNIT_DATA = {
             {
               "id": "l1_baghdad_cairo_cordoba_src_b",
               "letter": "B",
-              "title": "Source B (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
-              "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
-              "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
-              "question_badge": "Material Culture",
-              "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
-              "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
-              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-              "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+              "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
+              "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
+              "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
+              "question_badge": "City Comparison",
+              "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
+              "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
+              "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+              "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
               "type": "visual",
-              "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-              "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+              "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+              "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
               "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
               "teacher_notes": {
-                "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
-                "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
+                "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
+                "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
               },
-              "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
+              "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
             }
           ],
           "source": {
             "id": "l1_baghdad_cairo_cordoba_src_b",
             "letter": "B",
-            "title": "Source B (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
-            "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
-            "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
-            "question_badge": "Material Culture",
-            "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
-            "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
-            "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-            "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+            "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
+            "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
+            "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
+            "question_badge": "City Comparison",
+            "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
+            "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
+            "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+            "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
             "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-            "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+            "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+            "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
             "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
             "teacher_notes": {
-              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
-              "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
-            }
+              "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
+              "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
+            },
+            "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
           },
           "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
           "image_alt": "Courtyard and arches of Al-Azhar Mosque in Cairo, originally founded by the Fatimid dynasty in 970",
@@ -330,44 +332,45 @@ const UNIT_DATA = {
             {
               "id": "l1_baghdad_cairo_cordoba_src_c",
               "letter": "C",
-              "title": "Source C (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
-              "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
-              "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
-              "question_badge": "Everyday Evidence",
-              "question": "What does Source C show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
-              "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
-              "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-              "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-              "type": "visual",
-              "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
-              "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+              "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
+              "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
+              "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
+              "question_badge": "Using Sources Carefully",
+              "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
+              "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
+              "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+              "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
               "teacher_notes": {
-                "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
-                "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
+                "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
+                "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
               },
-              "studio_voice_label": "Cairo Genizah Paper Document fro…"
+              "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
             }
           ],
           "source": {
             "id": "l1_baghdad_cairo_cordoba_src_c",
             "letter": "C",
-            "title": "Source C (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
-            "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
-            "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
-            "question_badge": "Everyday Evidence",
-            "question": "What does Source C show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
-            "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
-            "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-            "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
-            "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+            "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
+            "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
+            "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
+            "question_badge": "Using Sources Carefully",
+            "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
+            "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
+            "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+            "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+            "type": "written",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
             "teacher_notes": {
-              "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
-              "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
-            }
+              "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
+              "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
+            },
+            "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Warm evening oil lamps lit paved stone streets and warm baths in <strong>Córdoba</strong> while most towns in northern <strong>Europe</strong> held timber huts. In <strong>929</strong>, rulers in Spanish <strong>Al-Andalus</strong> turned this city into a proud western rival to Baghdad.</p><p class=\"prose-p\">Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library. On his staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around <strong>984</strong>. Arabic records praised her writing, poetry, and maths.</p>"
         },
@@ -381,44 +384,45 @@ const UNIT_DATA = {
             {
               "id": "l1_baghdad_cairo_cordoba_src_d",
               "letter": "D",
-              "title": "Source D (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
-              "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
-              "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
-              "question_badge": "Using Sources Carefully",
-              "question": "Why must historians praise Lubna’s achievements in Source D without inventing extra claims about her life?",
-              "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
-              "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-              "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-              "type": "written",
-              "src": "",
-              "image": "",
+              "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
+              "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
+              "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
+              "question_badge": "Material Culture",
+              "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
+              "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
+              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+              "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+              "type": "visual",
+              "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+              "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
               "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
               "teacher_notes": {
-                "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
-                "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
+                "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
+                "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
               },
-              "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
+              "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
             }
           ],
           "source": {
             "id": "l1_baghdad_cairo_cordoba_src_d",
             "letter": "D",
-            "title": "Source D (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
-            "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
-            "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
-            "question_badge": "Using Sources Carefully",
-            "question": "Why must historians praise Lubna’s achievements in Source D without inventing extra claims about her life?",
-            "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
-            "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-            "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-            "type": "written",
-            "src": "",
-            "image": "",
+            "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
+            "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
+            "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
+            "question_badge": "Material Culture",
+            "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
+            "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
+            "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+            "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+            "type": "visual",
+            "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+            "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
             "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
             "teacher_notes": {
-              "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
-              "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
-            }
+              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
+              "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
+            },
+            "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
           },
           "image": "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
           "image_alt": "Brass Islamic planispheric astrolabe engraved with Arabic star pointers and degree scales (Metropolitan Museum of Art, CC0)",
@@ -435,44 +439,45 @@ const UNIT_DATA = {
             {
               "id": "l1_baghdad_cairo_cordoba_src_e",
               "letter": "E",
-              "title": "Source E (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
-              "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
-              "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
-              "question_badge": "City Comparison",
-              "question": "How does Source E show Cairo overtaking Baghdad in luxury crafts soon after 969?",
-              "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
-              "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-              "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+              "title": "Source E (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
+              "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
+              "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
+              "question_badge": "Everyday Evidence",
+              "question": "What does Source E show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
+              "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
+              "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
+              "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
               "type": "visual",
-              "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-              "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+              "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+              "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
               "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3",
               "teacher_notes": {
-                "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
-                "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
+                "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
+                "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
               },
-              "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
+              "studio_voice_label": "Cairo Genizah Paper Document fro…"
             }
           ],
           "source": {
             "id": "l1_baghdad_cairo_cordoba_src_e",
             "letter": "E",
-            "title": "Source E (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
-            "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
-            "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
-            "question_badge": "City Comparison",
-            "question": "How does Source E show Cairo overtaking Baghdad in luxury crafts soon after 969?",
-            "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
-            "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-            "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+            "title": "Source E (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
+            "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
+            "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
+            "question_badge": "Everyday Evidence",
+            "question": "What does Source E show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
+            "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
+            "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
+            "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
             "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-            "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+            "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+            "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
             "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3",
             "teacher_notes": {
-              "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
-              "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
-            }
+              "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
+              "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
+            },
+            "studio_voice_label": "Cairo Genizah Paper Document fro…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Sending silk or pepper across winter storms meant trusting distant partners across rival seas. Inside a Cairo synagogue, Jewish families tucked worn letters bearing God’s name into a sealed wall room called the <strong>Cairo Genizah</strong>.</p><p class=\"prose-p\">Around <strong>1060</strong>, trader <strong>Nahray ibn Nissim</strong> saved ink letters sent from Sicily and Jerusalem. They show Jewish, Muslim, and Christian partners lending money and sharing Muslim ships across <strong>Dar al-Islam</strong>. Rival thrones split the map, yet shared faith, trade, and books kept all three cities joined.</p>"
         }
@@ -502,7 +507,49 @@ const UNIT_DATA = {
         {
           "id": "l1_baghdad_cairo_cordoba_src_b",
           "letter": "B",
-          "title": "Source B (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
+          "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
+          "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
+          "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
+          "question_badge": "City Comparison",
+          "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
+          "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
+          "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+          "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
+          "type": "visual",
+          "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+          "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
+          "teacher_notes": {
+            "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
+            "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
+          },
+          "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
+        },
+        {
+          "id": "l1_baghdad_cairo_cordoba_src_c",
+          "letter": "C",
+          "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
+          "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
+          "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
+          "question_badge": "Using Sources Carefully",
+          "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
+          "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
+          "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+          "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
+          "teacher_notes": {
+            "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
+            "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
+          },
+          "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
+        },
+        {
+          "id": "l1_baghdad_cairo_cordoba_src_d",
+          "letter": "D",
+          "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
           "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
           "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
           "question_badge": "Material Culture",
@@ -513,7 +560,7 @@ const UNIT_DATA = {
           "type": "visual",
           "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
           "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
           "teacher_notes": {
             "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
             "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
@@ -521,67 +568,25 @@ const UNIT_DATA = {
           "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
         },
         {
-          "id": "l1_baghdad_cairo_cordoba_src_c",
-          "letter": "C",
-          "title": "Source C (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
+          "id": "l1_baghdad_cairo_cordoba_src_e",
+          "letter": "E",
+          "title": "Source E (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
           "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
           "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
           "question_badge": "Everyday Evidence",
-          "question": "What does Source C show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
+          "question": "What does Source E show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
           "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
           "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
           "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
           "type": "visual",
           "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
           "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3",
           "teacher_notes": {
             "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
             "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
           },
           "studio_voice_label": "Cairo Genizah Paper Document fro…"
-        },
-        {
-          "id": "l1_baghdad_cairo_cordoba_src_d",
-          "letter": "D",
-          "title": "Source D (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
-          "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
-          "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
-          "question_badge": "Using Sources Carefully",
-          "question": "Why must historians praise Lubna’s achievements in Source D without inventing extra claims about her life?",
-          "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
-          "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-          "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
-          "teacher_notes": {
-            "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
-            "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
-          },
-          "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
-        },
-        {
-          "id": "l1_baghdad_cairo_cordoba_src_e",
-          "letter": "E",
-          "title": "Source E (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
-          "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
-          "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
-          "question_badge": "City Comparison",
-          "question": "How does Source E show Cairo overtaking Baghdad in luxury crafts soon after 969?",
-          "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
-          "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-          "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-          "type": "visual",
-          "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-          "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3",
-          "teacher_notes": {
-            "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
-            "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
-          },
-          "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
         }
       ],
       "comprehension": [
@@ -621,12 +626,12 @@ const UNIT_DATA = {
           },
           {
             "objective": "Explain how cheap rag paper and Arabic connected science from Al-Biruni in Central Asia to Spain.",
-            "primer": "Pair Source A (Al-Biruni) and Source D (Lubna of Córdoba) to model careful source discipline.",
+            "primer": "Pair Source A (Al-Biruni) and Source C (Lubna of Córdoba) to model careful source discipline.",
             "question": "Why must historians stick closely to what Ibn Bashkuwal actually wrote about Lubna rather than inventing extra tales?"
           },
           {
             "objective": "Use Cairo Genizah evidence to evaluate everyday trust across Jewish, Muslim, and Christian communities.",
-            "primer": "Examine Source C alongside Block [1.5].",
+            "primer": "Examine Source E alongside Block [1.5].",
             "question": "What does Nahray ibn Nissim’s correspondence prove about how merchants lowered risk across borders?"
           }
         ],
@@ -3103,44 +3108,45 @@ const UNIT_DATA = {
             {
               "id": "l3_first_crusade_1095_1099_src_a",
               "letter": "A",
-              "title": "Source A (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
-              "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
-              "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
-              "question_badge": "Hindsight Check",
-              "question": "Why did Robert the Monk (writing after Jerusalem fell in 1099) mention Jerusalem much more sharply than Fulcher?",
-              "model_answer": "Writers composing chronicles after 1099 read the capture of Jerusalem backwards into Urban II’s 1095 speech, whereas earlier records stress aiding eastern Christians first.",
-              "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-              "context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-              "type": "written",
-              "src": "",
-              "image": "",
+              "title": "Source A (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
+              "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
+              "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
+              "question_badge": "Byzantine Lens",
+              "question": "What emotions does Byzantine princess Anna Komnene express in Source A about the Western crusaders?",
+              "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
+              "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+              "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+              "type": "visual",
+              "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+              "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
               "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3",
               "teacher_notes": {
-                "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
-                "discussion_question": "Why must historians always check the exact date a speech was written down?"
+                "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
+                "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
               },
-              "studio_voice_label": "Pope Urban II at Clermont (1095)"
+              "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
             }
           ],
           "source": {
             "id": "l3_first_crusade_1095_1099_src_a",
             "letter": "A",
-            "title": "Source A (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
-            "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
-            "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
-            "question_badge": "Hindsight Check",
-            "question": "Why did Robert the Monk (writing after Jerusalem fell in 1099) mention Jerusalem much more sharply than Fulcher?",
-            "model_answer": "Writers composing chronicles after 1099 read the capture of Jerusalem backwards into Urban II’s 1095 speech, whereas earlier records stress aiding eastern Christians first.",
-            "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-            "context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-            "type": "written",
-            "src": "",
-            "image": "",
+            "title": "Source A (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
+            "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
+            "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
+            "question_badge": "Byzantine Lens",
+            "question": "What emotions does Byzantine princess Anna Komnene express in Source A about the Western crusaders?",
+            "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
+            "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+            "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+            "type": "visual",
+            "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+            "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
             "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3",
             "teacher_notes": {
-              "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
-              "discussion_question": "Why must historians always check the exact date a speech was written down?"
-            }
+              "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
+              "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
+            },
+            "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
           },
           "image": "/images/medieval_world_connected/l03_b1_constantinople_hagia_sophia.jpg",
           "image_alt": "Byzantine mosaic in Hagia Sophia showing Emperors Constantine and Justinian flanking the Virgin and Child in Constantinople",
@@ -3242,44 +3248,45 @@ const UNIT_DATA = {
             {
               "id": "l3_first_crusade_1095_1099_src_b",
               "letter": "B",
-              "title": "Source B (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
-              "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
-              "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
-              "question_badge": "Byzantine Lens",
-              "question": "What emotions does Byzantine princess Anna Komnene express in Source B about the Western crusaders?",
-              "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
-              "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-              "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-              "type": "visual",
-              "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-              "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+              "title": "Source B (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
+              "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
+              "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
+              "question_badge": "Hindsight Check",
+              "question": "Why did Robert the Monk (writing after Jerusalem fell in 1099) mention Jerusalem much more sharply than Fulcher?",
+              "model_answer": "Writers composing chronicles after 1099 read the capture of Jerusalem backwards into Urban II’s 1095 speech, whereas earlier records stress aiding eastern Christians first.",
+              "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
+              "context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3",
               "teacher_notes": {
-                "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
-                "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
+                "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
+                "discussion_question": "Why must historians always check the exact date a speech was written down?"
               },
-              "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
+              "studio_voice_label": "Pope Urban II at Clermont (1095)"
             }
           ],
           "source": {
             "id": "l3_first_crusade_1095_1099_src_b",
             "letter": "B",
-            "title": "Source B (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
-            "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
-            "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
-            "question_badge": "Byzantine Lens",
-            "question": "What emotions does Byzantine princess Anna Komnene express in Source B about the Western crusaders?",
-            "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
-            "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-            "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-            "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+            "title": "Source B (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
+            "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
+            "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
+            "question_badge": "Hindsight Check",
+            "question": "Why did Robert the Monk (writing after Jerusalem fell in 1099) mention Jerusalem much more sharply than Fulcher?",
+            "model_answer": "Writers composing chronicles after 1099 read the capture of Jerusalem backwards into Urban II’s 1095 speech, whereas earlier records stress aiding eastern Christians first.",
+            "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
+            "context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
+            "type": "written",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3",
             "teacher_notes": {
-              "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
-              "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
-            }
+              "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
+              "discussion_question": "Why must historians always check the exact date a speech was written down?"
+            },
+            "studio_voice_label": "Pope Urban II at Clermont (1095)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Standing in crisp autumn air at <strong>Clermont</strong> in <strong>November 1095</strong>, <strong>Pope Urban II</strong> spoke to bishops and nobles. He told warring lords to stop robbing churches at home and take the cross to march east.</p><p class=\"prose-p\">Urban promised warriors total <strong>forgiveness of sins</strong> if they died on the march, easing their fear of Hell. Families mortgaged whole farms just to buy horses and armour. Younger noble sons joined too, chasing fame, land, and loot.</p>"
         },
@@ -3330,7 +3337,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
               "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
-            }
+            },
+            "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
           },
           "image": "/images/medieval_world_connected/l03_b3_worms_medieval_synagogue.jpg",
           "image_alt": "Restored stone walls of the medieval synagogue in Worms on the Rhine, first built in 1034 and rebuilt after 1096",
@@ -3384,7 +3392,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
               "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
-            }
+            },
+            "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
           },
           "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
           "image_alt": "Medieval illuminated manuscript painting showing armoured Crusaders boarding ships bound for the eastern Mediterranean",
@@ -3438,7 +3447,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
               "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
-            }
+            },
+            "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside. Later writers clashed wildly. Latin tales claimed blood reached horses’ knees, while Arab scholar Ibn al-Athir repeated a toll of over 70,000 dead in al-Aqsa Mosque.</p><p class=\"prose-p\">Yet a real <strong>1100 Cairo Genizah letter</strong> proves Jewish captives were ransomed at Ascalon. Back in Damascus, preacher <strong>al-Sulami</strong> urged split Muslim princes to unite in <strong>jihad</strong>. Taking Jerusalem ended one campaign. Holding that narrow coast had only just begun.</p>"
         }
@@ -3447,7 +3457,28 @@ const UNIT_DATA = {
         {
           "id": "l3_first_crusade_1095_1099_src_a",
           "letter": "A",
-          "title": "Source A (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
+          "title": "Source A (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
+          "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
+          "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
+          "question_badge": "Byzantine Lens",
+          "question": "What emotions does Byzantine princess Anna Komnene express in Source A about the Western crusaders?",
+          "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
+          "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+          "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
+          "type": "visual",
+          "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+          "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+          "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3",
+          "teacher_notes": {
+            "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
+            "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
+          },
+          "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
+        },
+        {
+          "id": "l3_first_crusade_1095_1099_src_b",
+          "letter": "B",
+          "title": "Source B (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
           "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
           "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
           "question_badge": "Hindsight Check",
@@ -3458,33 +3489,12 @@ const UNIT_DATA = {
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3",
           "teacher_notes": {
             "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
             "discussion_question": "Why must historians always check the exact date a speech was written down?"
           },
           "studio_voice_label": "Pope Urban II at Clermont (1095)"
-        },
-        {
-          "id": "l3_first_crusade_1095_1099_src_b",
-          "letter": "B",
-          "title": "Source B (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
-          "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
-          "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
-          "question_badge": "Byzantine Lens",
-          "question": "What emotions does Byzantine princess Anna Komnene express in Source B about the Western crusaders?",
-          "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
-          "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-          "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-          "type": "visual",
-          "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-          "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3",
-          "teacher_notes": {
-            "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
-            "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
-          },
-          "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
         },
         {
           "id": "l3_first_crusade_1095_1099_src_c",
@@ -3582,7 +3592,7 @@ const UNIT_DATA = {
         "objectives": [
           {
             "objective": "Compare Byzantine strategic requests with Pope Urban II’s 1095 Clermont message and knightly motives.",
-            "primer": "Pair Block [3.1]–[3.2] with Source A (hindsight check) and Source B (Anna Komnene).",
+            "primer": "Pair Block [3.1]–[3.2] with Source A (Anna Komnene) and Source B (Pope Urban II hindsight check).",
             "question": "Why was Anna Komnene alarmed by the arrival of Western crusaders in 1097?"
           },
           {
@@ -4403,7 +4413,7 @@ const UNIT_DATA = {
           "heading": "Primary Voices • Clermont (1095) vs Mainz (1096)",
           "accessNote": "Read in class or scan Source C QR",
           "extract": "Fulcher of Chartres (Clermont, 1095): “Aid your brothers living in the east... Christ commands it!”  |  Solomon bar Simson (Mainz, May 1096): “Emico, enemy of the Jews, came against the city gate... Look at what we suffer!”",
-          "attribution": "Latin Crusade Chronicle (Source A) paired with Mainz Hebrew Chronicle (Source C)",
+          "attribution": "Latin Crusade Chronicle (Source B) paired with Mainz Hebrew Chronicle (Source C)",
           "sourceLetter": "C",
           "qrLabel": "Source C QR",
           "prompt": "Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:",
@@ -6071,44 +6081,45 @@ const UNIT_DATA = {
             {
               "id": "l5_mansa_musa_mali_timbuktu_src_a",
               "letter": "A",
-              "title": "Source A (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
-              "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
-              "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
-              "question_badge": "Source Check",
-              "question": "How does Source A both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
-              "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
-              "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
-              "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+              "title": "Source A (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
+              "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
+              "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
+              "question_badge": "Oral Historiography",
+              "question": "Why do historians treat griot oral epics like Source A as serious historical evidence alongside Arabic books?",
+              "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
+              "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+              "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sA.mp3",
               "teacher_notes": {
-                "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
-                "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
+                "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
+                "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
               },
-              "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
+              "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
             }
           ],
           "source": {
             "id": "l5_mansa_musa_mali_timbuktu_src_a",
             "letter": "A",
-            "title": "Source A (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
-            "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
-            "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
-            "question_badge": "Source Check",
-            "question": "How does Source A both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
-            "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
-            "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
-            "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+            "title": "Source A (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
+            "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
+            "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
+            "question_badge": "Oral Historiography",
+            "question": "Why do historians treat griot oral epics like Source A as serious historical evidence alongside Arabic books?",
+            "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
+            "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+            "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sA.mp3",
             "teacher_notes": {
-              "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
-              "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
-            }
+              "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
+              "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
+            },
+            "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mali’s story began nearly a century before Mansa Musa rode north. Around <strong>1235</strong>, prince <strong>Sundiata Keita</strong> united farming clans in the <strong>Manden</strong> homeland beside the upper Niger River to overthrow rival Susu lords.</p><p class=\"prose-p\">Sundiata built a lasting partnership. Local village chiefs kept daily power while sending grain, horses, and tribute up to the supreme emperor, the <strong>Mansa</strong>. For eight centuries, trained storytellers called <strong>griots</strong> or <em>jeli</em> have sung Sundiata’s deeds aloud.</p>",
           "image": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
@@ -6247,7 +6258,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
               "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
-            }
+            },
+            "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
           },
           "image": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
           "image_alt": "Copper-alloy miniature sculpture of a West African horseman from the Inland Niger Delta, Mali, 12th–16th century (Metropolitan Museum of Art, CC0)",
@@ -6264,44 +6276,45 @@ const UNIT_DATA = {
             {
               "id": "l5_mansa_musa_mali_timbuktu_src_c",
               "letter": "C",
-              "title": "Source C (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
-              "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
-              "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
-              "question_badge": "Oral Historiography",
-              "question": "Why do historians treat griot oral epics like Source C as serious historical evidence alongside Arabic books?",
-              "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
-              "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
-              "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+              "title": "Source C (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
+              "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
+              "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
+              "question_badge": "Source Check",
+              "question": "How does Source C both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
+              "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
+              "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+              "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sC.mp3",
               "teacher_notes": {
-                "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
-                "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
+                "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
+                "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
               },
-              "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
+              "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
             }
           ],
           "source": {
             "id": "l5_mansa_musa_mali_timbuktu_src_c",
             "letter": "C",
-            "title": "Source C (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
-            "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
-            "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
-            "question_badge": "Oral Historiography",
-            "question": "Why do historians treat griot oral epics like Source C as serious historical evidence alongside Arabic books?",
-            "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
-            "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
-            "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+            "title": "Source C (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
+            "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
+            "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
+            "question_badge": "Source Check",
+            "question": "How does Source C both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
+            "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
+            "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+            "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sC.mp3",
             "teacher_notes": {
-              "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
-              "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
-            }
+              "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
+              "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
+            },
+            "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Gold dust shimmered across Cairo when <strong>Mansa Musa</strong>, Mali’s king from roughly <strong>1312 to 1337</strong>, arrived on his <strong>1324–1325 Hajj</strong>. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
         },
@@ -6352,7 +6365,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
               "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
-            }
+            },
+            "studio_voice_label": "Maghrebi-Script Qur’an Folio"
           },
           "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
           "image_alt": "Sun-dried earthen mudbrick walls and timber poles of Djinguereber Mosque in Timbuktu, Mali",
@@ -6406,7 +6420,8 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
               "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
-            }
+            },
+            "studio_voice_label": "The Great Mosque of Djenné"
           },
           "image": "/images/medieval_world_connected/l05_b5_djenne_terracotta_met.jpg",
           "image_alt": "Thirteenth-century terracotta seated figure with scarification from the Inland Niger Delta, Djenné region, Mali (Metropolitan Museum of Art, CC0)",
@@ -6418,23 +6433,23 @@ const UNIT_DATA = {
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_a",
           "letter": "A",
-          "title": "Source A (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
-          "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
-          "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
-          "question_badge": "Source Check",
-          "question": "How does Source A both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
-          "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
-          "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
-          "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+          "title": "Source A (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
+          "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
+          "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
+          "question_badge": "Oral Historiography",
+          "question": "Why do historians treat griot oral epics like Source A as serious historical evidence alongside Arabic books?",
+          "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
+          "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+          "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
           "type": "written",
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sA.mp3",
           "teacher_notes": {
-            "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
-            "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
+            "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
+            "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
           },
-          "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
+          "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_b",
@@ -6460,23 +6475,23 @@ const UNIT_DATA = {
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_c",
           "letter": "C",
-          "title": "Source C (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
-          "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
-          "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
-          "question_badge": "Oral Historiography",
-          "question": "Why do historians treat griot oral epics like Source C as serious historical evidence alongside Arabic books?",
-          "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
-          "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
-          "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
+          "title": "Source C (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
+          "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
+          "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
+          "question_badge": "Source Check",
+          "question": "How does Source C both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
+          "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
+          "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
+          "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
           "type": "written",
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sC.mp3",
           "teacher_notes": {
-            "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
-            "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
+            "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
+            "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
           },
-          "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
+          "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_d",
@@ -6553,7 +6568,7 @@ const UNIT_DATA = {
         "objectives": [
           {
             "objective": "Explain how Mali’s wealth rested on Sundiata’s federation, caravan taxation, salt, copper, and legal safety.",
-            "primer": "Pair Block [5.1]–[5.2] with Source C (Sunjata epic).",
+            "primer": "Pair Block [5.1] with Source A (Sunjata epic).",
             "question": "Why is griot oral memory treated seriously alongside written Arabic chronicles?"
           },
           {
@@ -7387,7 +7402,7 @@ const UNIT_DATA = {
           {
             "label": "Al-Umari on Cairo (1337–38)",
             "quote": "“Mansa Musa refused to kiss the ground: I came for the Pilgrimage... Gold’s value fell against silver for twelve years, yet he had to borrow silver on his return.”",
-            "attribution": "Mamluk Encyclopaedia (Source A)",
+            "attribution": "Mamluk Encyclopaedia (Source C)",
             "prompt": "How does borrowing silver on the trip home bust the modern “$400B man” myth?",
             "lines": 2
           },
@@ -7551,9 +7566,10 @@ const UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Great Zimbabwe & Kilwa: Stone Cities on the Indian Ocean (c. 1250–1450)",
-          "theme_heading": "Great Zimbabwe & Kilwa: Stone Cities on the Indian Ocean (c. 1250–1450)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Nearly a million granite blocks curved without mortar into eleven-metre walls at <strong>Great Zimbabwe</strong>. In Shona, that name meant “houses of stone”. Between <strong>10,000 and 18,000 people</strong> lived there at its height.</p><p class=\"prose-p\">Rich cattle herds and highland gold fed <strong>Swahili Coast</strong> ports like <strong>Kilwa</strong> on the Indian Ocean. Around 1310 to 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> struck gold coins at Kilwa. Merchants traded ivory and gold for Indian glass beads and green Chinese <strong>celadon</strong> bowls.</p>",
+          "title": "Great Zimbabwe: Stone Towers of the Southern Highlands (c. 1250–1450)",
+          "theme_heading": "GREAT ZIMBABWE: STONE TOWERS OF THE SOUTHERN HIGHLANDS (C. 1250–1450)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> High on a green plateau in southern Africa, Shona masons shaped nearly a million granite blocks without mortar. Their curving eleven-metre walls formed <strong>Great Zimbabwe</strong>, meaning “houses of stone” in Shona. Between <strong>10,000 and 18,000 people</strong> lived inside this royal city at its peak.</p><p class=\"prose-p\">Rich cattle herds and highland gold mines powered busy trade routes toward the eastern coast. Archaeologist <strong>Shadreck Chirikure</strong> proves Great Zimbabwe did not vanish mysteriously after 1450. Instead, power and trade shifted as new Shona kingdoms rose nearby.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> High on a green plateau in southern Africa, Shona masons shaped nearly a million granite blocks without mortar. Their curving eleven-metre walls formed <strong>Great Zimbabwe</strong>, meaning “houses of stone” in Shona. Between <strong>10,000 and 18,000 people</strong> lived inside this royal city at its peak.</p><p class=\"prose-p\">Rich cattle herds and highland gold mines powered busy trade routes toward the eastern coast. Archaeologist <strong>Shadreck Chirikure</strong> proves Great Zimbabwe did not vanish mysteriously after 1450. Instead, power and trade shifted as new Shona kingdoms rose nearby.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -7596,12 +7612,9 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
               "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
-            }
+            },
+            "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
           },
-          "image": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
-          "image_alt": "Coral-stone medieval Swahili palace and mosque ruins on Kilwa Kisiwani island, Tanzania",
-          "caption": "Medieval coral-stone ruins at Kilwa Kisiwani on Tanzania’s Swahili Coast: hub linking Great Zimbabwe gold to Red Sea, Indian, and Chinese ships (CC BY-SA 3.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Nearly a million granite blocks curved without mortar into eleven-metre walls at <strong>Great Zimbabwe</strong>. In Shona, that name meant “houses of stone”. Between <strong>10,000 and 18,000 people</strong> lived there at its height.</p><p class=\"prose-p\">Rich cattle herds and highland gold fed <strong>Swahili Coast</strong> ports like <strong>Kilwa</strong> on the Indian Ocean. Around 1310 to 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> struck gold coins at Kilwa. Merchants traded ivory and gold for Indian glass beads and green Chinese <strong>celadon</strong> bowls.</p>",
           "stage_hook_map": {
             "id": "mwc-l6-songhai-benin-great-zimbabwe-map",
             "image": "/images/medieval_world_connected/maps/mwc_map_l6_songhai_benin_great_zimbabwe.svg",
@@ -7690,9 +7703,10 @@ const UNIT_DATA = {
         },
         {
           "act": 2,
-          "title": "Songhai’s Expansion: Sonni Ali & Askia Muhammad (1464–1500)",
-          "theme_heading": "Songhai’s Expansion: Sonni Ali & Askia Muhammad (1464–1500)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Swift dugout canoe fleets turned the Niger River into a highway of power as Mali shrank. From <strong>1464</strong>, war leader <strong>Sonni Ali</strong> forged the mighty <strong>Songhai Empire</strong>. His troops took <strong>Timbuktu</strong> in 1468 and rich Djenné in 1475.</p><p class=\"prose-p\">Taking power in <strong>1493</strong>, wise ruler <strong>Askia Muhammad I</strong> set honest market weights and backed scholars. Later chronicles in the <em>Tarikh al-Sudan</em> tell how he rode to Mecca with 500 horsemen and <strong>300,000</strong> gold coins.</p>",
+          "title": "Kilwa Kisiwani: Gold Coins on the Monsoon Ocean (c. 1310–1450)",
+          "theme_heading": "KILWA KISIWANI: GOLD COINS ON THE MONSOON OCEAN (C. 1310–1450)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow that highland gold east and you reach coral-stone towers beside the <strong>Indian Ocean</strong>. Catching seasonal monsoon winds, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow that highland gold east and you reach coral-stone towers beside the <strong>Indian Ocean</strong>. Catching seasonal monsoon winds, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -7735,78 +7749,25 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
               "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
-            }
+            },
+            "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
           },
-          "image": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
-          "image_alt": "Arabic manuscript page from the Tarikh al-Fattash preserved at Timbuktu’s Mamma Haidara Library",
-          "caption": "Page from Timbuktu’s Tarikh al-Fattash chronicle preserving medieval Songhai and Mali traditions (Mamma Haidara Library, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Swift dugout canoe fleets turned the Niger River into a highway of power as Mali shrank. From <strong>1464</strong>, war leader <strong>Sonni Ali</strong> forged the mighty <strong>Songhai Empire</strong>. His troops took <strong>Timbuktu</strong> in 1468 and rich Djenné in 1475.</p><p class=\"prose-p\">Taking power in <strong>1493</strong>, wise ruler <strong>Askia Muhammad I</strong> set honest market weights and backed scholars. Later chronicles in the <em>Tarikh al-Sudan</em> tell how he rode to Mecca with 500 horsemen and <strong>300,000</strong> gold coins.</p>"
+          "image": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
+          "image_alt": "Coral-rock cove and wooden dugout canoe beside medieval Kilwa Kisiwani on Tanzania’s Swahili Coast",
+          "caption": "Coral-rock cove and dugout canoe at Kilwa Kisiwani on Tanzania’s Swahili Coast: monsoon port linking southern African gold to Arabian, Indian, and Chinese ships (CC BY-SA 3.0)."
         },
         {
           "act": 3,
-          "title": "Kingdom of Benin: Thin-Walled Brasses & The Lisbon Embassy (c. 1440–1486)",
-          "theme_heading": "Kingdom of Benin: Thin-Walled Brasses & The Lisbon Embassy (c. 1440–1486)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Deep in West Africa’s rainforest belt, builders under king <strong>Oba Ewuare</strong> widened tall earth walls around <strong>Benin</strong> City between 1440 and 1473. Skilled casters forged <strong>thin-walled brass heads</strong> with tight collars long before European copper arrived.</p><p class=\"prose-p\">When Portuguese ships anchored off the coast around <strong>1485</strong>, Europeans came as traders, not rulers. Mighty <strong>Oba Ozolua</strong> sent an envoy from Gwato harbour to <strong>Lisbon</strong> around <strong>1485–1486</strong> to learn more about Europe.</p>",
+          "title": "Songhai’s Expansion: War Canoes & Askia Muhammad (1464–1500)",
+          "theme_heading": "SONGHAI’S EXPANSION: WAR CANOES & ASKIA MUHAMMAD (1464–1500)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank. From <strong>1464</strong>, war leader <strong>Sonni Ali</strong> turned swift dugout canoes into a river navy. His troops seized <strong>Timbuktu</strong> in 1468 and wealthy Djenné in 1475 to forge the <strong>Songhai Empire</strong>.</p><p class=\"prose-p\">Taking power in <strong>1493</strong>, <strong>Askia Muhammad I</strong> set honest market weights and funded Muslim scholars. Later chronicles in the <em>Tarikh al-Sudan</em> tell how he rode to Mecca with 500 horsemen and 300,000 gold coins.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank. From <strong>1464</strong>, war leader <strong>Sonni Ali</strong> turned swift dugout canoes into a river navy. His troops seized <strong>Timbuktu</strong> in 1468 and wealthy Djenné in 1475 to forge the <strong>Songhai Empire</strong>.</p><p class=\"prose-p\">Taking power in <strong>1493</strong>, <strong>Askia Muhammad I</strong> set honest market weights and funded Muslim scholars. Later chronicles in the <em>Tarikh al-Sudan</em> tell how he rode to Mecca with 500 horsemen and 300,000 gold coins.</p>",
           "isReversed": false,
           "sources": [
             {
               "id": "l6_connected_worlds_before_1500_src_c",
               "letter": "C",
-              "title": "Source C (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
-              "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
-              "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
-              "question_badge": "Trade of Equals",
-              "question": "How does Source C reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
-              "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
-              "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-              "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
-              "teacher_notes": {
-                "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
-                "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-              },
-              "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
-            }
-          ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_c",
-            "letter": "C",
-            "title": "Source C (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
-            "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
-            "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
-            "question_badge": "Trade of Equals",
-            "question": "How does Source C reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
-            "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
-            "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-            "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
-              "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-            }
-          },
-          "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
-          "image_alt": "Early-period thin-walled lost-wax cast brass commemorative head of a Benin Oba with beaded cap and collar (Metropolitan Museum of Art, CC0)",
-          "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Deep in West Africa’s rainforest belt, builders under king <strong>Oba Ewuare</strong> widened tall earth walls around <strong>Benin</strong> City between 1440 and 1473. Skilled casters forged <strong>thin-walled brass heads</strong> with tight collars long before European copper arrived.</p><p class=\"prose-p\">When Portuguese ships anchored off the coast around <strong>1485</strong>, Europeans came as traders, not rulers. Mighty <strong>Oba Ozolua</strong> sent an envoy from Gwato harbour to <strong>Lisbon</strong> around <strong>1485–1486</strong> to learn more about Europe.</p>"
-        },
-        {
-          "act": 4,
-          "title": "A Trade of Equals: Why Europe Did Not Rule Before 1500",
-          "theme_heading": "A Trade of Equals: Why Europe Did Not Rule Before 1500",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Historian <strong>Toby Green</strong> calls early <strong>Atlantic</strong> trade between Africa and Europe a <strong>“trade of equals”</strong>. West African kings set port fees. Their bustling markets used cowrie shells, gold dust, cloth, and copper side by side.</p><p class=\"prose-p\">Even European scholars knew they stood outside richer hubs. Between <strong>1450 and 1459</strong>, monk <strong>Fra Mauro</strong> drew a vast map in Venice with <strong>South at the top</strong>. Decades before Vasco da Gama sailed, he showed ships could round Africa toward Asian spices.</p>",
-          "isReversed": true,
-          "sources": [
-            {
-              "id": "l6_connected_worlds_before_1500_src_d",
-              "letter": "D",
-              "title": "Source D (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
+              "title": "Source C (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
               "text": "Cairo eyewitnesses recorded Askia Muhammad arriving with “an escort of 500 cavalry and 1,000 infantry, carrying 300,000 pieces of gold”; later Timbuktu chronicle Tarikh al-Sudan describes him fixing honest market weights and market inspectors from 1493.",
               "citation": "Mamluk Cairo reports and Tarikh al-Sudan (compiled c. 1655 from earlier Songhai records, trans. J. O. Hunwick).",
               "question_badge": "Source Criticism",
@@ -7817,7 +7778,7 @@ const UNIT_DATA = {
               "type": "written",
               "src": "",
               "image": "",
-              "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+              "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
               "teacher_notes": {
                 "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
                 "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
@@ -7826,9 +7787,9 @@ const UNIT_DATA = {
             }
           ],
           "source": {
-            "id": "l6_connected_worlds_before_1500_src_d",
-            "letter": "D",
-            "title": "Source D (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
+            "id": "l6_connected_worlds_before_1500_src_c",
+            "letter": "C",
+            "title": "Source C (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
             "text": "Cairo eyewitnesses recorded Askia Muhammad arriving with “an escort of 500 cavalry and 1,000 infantry, carrying 300,000 pieces of gold”; later Timbuktu chronicle Tarikh al-Sudan describes him fixing honest market weights and market inspectors from 1493.",
             "citation": "Mamluk Cairo reports and Tarikh al-Sudan (compiled c. 1655 from earlier Songhai records, trans. J. O. Hunwick).",
             "question_badge": "Source Criticism",
@@ -7839,19 +7800,78 @@ const UNIT_DATA = {
             "type": "written",
             "src": "",
             "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
             "teacher_notes": {
               "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
               "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
-            }
+            },
+            "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Historian <strong>Toby Green</strong> calls early <strong>Atlantic</strong> trade between Africa and Europe a <strong>“trade of equals”</strong>. West African kings set port fees. Their bustling markets used cowrie shells, gold dust, cloth, and copper side by side.</p><p class=\"prose-p\">Even European scholars knew they stood outside richer hubs. Between <strong>1450 and 1459</strong>, monk <strong>Fra Mauro</strong> drew a vast map in Venice with <strong>South at the top</strong>. Decades before Vasco da Gama sailed, he showed ships could round Africa toward Asian spices.</p>"
+          "image": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
+          "image_alt": "Arabic manuscript folio from Timbuktu’s Tarikh al-Fattash chronicle",
+          "caption": "Page from Timbuktu’s Tarikh al-Fattash chronicle preserving medieval Songhai and Mali traditions (Mamma Haidara Library, Public Domain)."
+        },
+        {
+          "act": 4,
+          "title": "Kingdom of Benin & A “Trade of Equals” (c. 1485–1486)",
+          "theme_heading": "KINGDOM OF BENIN & A “TRADE OF EQUALS” (C. 1485–1486)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> South in West Africa’s rainforest belt, builders under king <strong>Oba Ewuare</strong> widened tall earth walls around Benin City between 1440 and 1473. Royal casters forged <strong>thin-walled brass heads</strong> with tight collars long before European copper arrived in bulk.</p><p class=\"prose-p\">When Portuguese ships anchored around <strong>1485</strong>, Europeans came as traders, not rulers. African kings set port fees and traded cowrie shells, cloth, copper, and gold dust. Historian <strong>Toby Green</strong> calls this a <strong>“trade of equals”</strong>. Confident Oba Ozolua sent an envoy from Gwato to Lisbon in 1485.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> South in West Africa’s rainforest belt, builders under king <strong>Oba Ewuare</strong> widened tall earth walls around Benin City between 1440 and 1473. Royal casters forged <strong>thin-walled brass heads</strong> with tight collars long before European copper arrived in bulk.</p><p class=\"prose-p\">When Portuguese ships anchored around <strong>1485</strong>, Europeans came as traders, not rulers. African kings set port fees and traded cowrie shells, cloth, copper, and gold dust. Historian <strong>Toby Green</strong> calls this a <strong>“trade of equals”</strong>. Confident Oba Ozolua sent an envoy from Gwato to Lisbon in 1485.</p>",
+          "isReversed": true,
+          "sources": [
+            {
+              "id": "l6_connected_worlds_before_1500_src_d",
+              "letter": "D",
+              "title": "Source D (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
+              "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
+              "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
+              "question_badge": "Trade of Equals",
+              "question": "How does Source D reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
+              "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
+              "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+              "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+              "teacher_notes": {
+                "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
+                "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
+              },
+              "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
+            }
+          ],
+          "source": {
+            "id": "l6_connected_worlds_before_1500_src_d",
+            "letter": "D",
+            "title": "Source D (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
+            "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
+            "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
+            "question_badge": "Trade of Equals",
+            "question": "How does Source D reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
+            "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
+            "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+            "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+            "type": "written",
+            "src": "",
+            "image": "",
+            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+            "teacher_notes": {
+              "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
+              "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
+            },
+            "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
+          },
+          "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+          "image_alt": "Early-period lost-wax brass commemorative head of an Oba from Benin, Metropolitan Museum of Art",
+          "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0)."
         },
         {
           "act": 5,
-          "title": "On the Edge of 1500: Multiple Centres Before Oceanic Empire",
-          "theme_heading": "On the Edge of 1500: Multiple Centres Before Oceanic Empire",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Studying 900 to 1500 warns against <strong>Eurocentrism</strong>, which puts Europe at the centre of every story. It also challenges <strong>Orientalism</strong>, which turns Eastern or African cultures into exotic stereotypes. Real wealth thrived across Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe.</p><p class=\"prose-p\">In <strong>1485</strong>, Western Europe sat on the outer edge, eager for pepper and gold. Then 1492 voyages reached the Americas. After Vasco da Gama rounded Africa in <strong>1498</strong>, oceanic silver and later slavery slowly tilted world power.</p>",
+          "title": "The Edge of 1500: Fra Mauro to Da Gama (1485–1500)",
+          "theme_heading": "THE EDGE OF 1500: FRA MAURO TO DA GAMA (1485–1500)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Inside a Venetian monastery workshop in the 1450s, monk <strong>Fra Mauro</strong> drew a vast map with <strong>South at the top</strong>. Decades before Vasco da Gama sailed, he showed open sea curving round Africa toward Asian spices. Europeans knew richer hubs thrived in Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe.</p><p class=\"prose-p\">In <strong>1485</strong>, Western Europe sat on the outer edge. Only after 1492 voyages to the Americas and da Gama’s <strong>1498</strong> voyage did silver and slavery tilt power. That warns us against <strong>Eurocentrism</strong> and <strong>Orientalism</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Inside a Venetian monastery workshop in the 1450s, monk <strong>Fra Mauro</strong> drew a vast map with <strong>South at the top</strong>. Decades before Vasco da Gama sailed, he showed open sea curving round Africa toward Asian spices. Europeans knew richer hubs thrived in Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe.</p><p class=\"prose-p\">In <strong>1485</strong>, Western Europe sat on the outer edge. Only after 1492 voyages to the Americas and da Gama’s <strong>1498</strong> voyage did silver and slavery tilt power. That warns us against <strong>Eurocentrism</strong> and <strong>Orientalism</strong>.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -7894,9 +7914,9 @@ const UNIT_DATA = {
             "teacher_notes": {
               "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
               "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
-            }
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Studying 900 to 1500 warns against <strong>Eurocentrism</strong>, which puts Europe at the centre of every story. It also challenges <strong>Orientalism</strong>, which turns Eastern or African cultures into exotic stereotypes. Real wealth thrived across Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe.</p><p class=\"prose-p\">In <strong>1485</strong>, Western Europe sat on the outer edge, eager for pepper and gold. Then 1492 voyages reached the Americas. After Vasco da Gama rounded Africa in <strong>1498</strong>, oceanic silver and later slavery slowly tilted world power.</p>"
+            },
+            "studio_voice_label": "Fra Mauro’s Mappa Mundi"
+          }
         }
       ],
       "sources": [
@@ -7945,28 +7965,7 @@ const UNIT_DATA = {
         {
           "id": "l6_connected_worlds_before_1500_src_c",
           "letter": "C",
-          "title": "Source C (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
-          "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
-          "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
-          "question_badge": "Trade of Equals",
-          "question": "How does Source C reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
-          "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
-          "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-          "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
-          "teacher_notes": {
-            "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
-            "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-          },
-          "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
-        },
-        {
-          "id": "l6_connected_worlds_before_1500_src_d",
-          "letter": "D",
-          "title": "Source D (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
+          "title": "Source C (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
           "text": "Cairo eyewitnesses recorded Askia Muhammad arriving with “an escort of 500 cavalry and 1,000 infantry, carrying 300,000 pieces of gold”; later Timbuktu chronicle Tarikh al-Sudan describes him fixing honest market weights and market inspectors from 1493.",
           "citation": "Mamluk Cairo reports and Tarikh al-Sudan (compiled c. 1655 from earlier Songhai records, trans. J. O. Hunwick).",
           "question_badge": "Source Criticism",
@@ -7977,12 +7976,33 @@ const UNIT_DATA = {
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
           "teacher_notes": {
             "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
             "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
           },
           "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
+        },
+        {
+          "id": "l6_connected_worlds_before_1500_src_d",
+          "letter": "D",
+          "title": "Source D (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
+          "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
+          "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
+          "question_badge": "Trade of Equals",
+          "question": "How does Source D reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
+          "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
+          "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+          "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
+            "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
+          },
+          "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
         },
         {
           "id": "l6_connected_worlds_before_1500_src_e",
@@ -8009,28 +8029,28 @@ const UNIT_DATA = {
       "comprehension": [
         {
           "stage": 1,
-          "question": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
-          "answer": "Close to a million mortar-free granite blocks housed 10,000–18,000 people at Great Zimbabwe, whose cattle and gold traded via Kilwa’s coin-minting Sultans for Persian bowls and Chinese Longquan celadon."
+          "question": "What does Great Zimbabwe prove about southern Africa’s wealth?",
+          "answer": "Shona builders laid nearly a million mortarless granite blocks into eleven-metre walls at Great Zimbabwe, housing 10,000–18,000 people funded by cattle herds and highland gold before trade shifted regionally after 1450."
         },
         {
           "stage": 2,
-          "question": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
-          "answer": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (r. 1493–1528) standardised weights, backed scholars, and led a grand Hajj."
+          "question": "How did Kilwa link inland gold to the Indian Ocean?",
+          "answer": "Kilwa’s Sultan al-Hasan ibn Sulaiman (c. 1310–1333) struck gold and copper coins as monsoon dhows exchanged inland Zimbabwe gold and ivory for Indian glass beads and Chinese celadon."
         },
         {
           "stage": 3,
-          "question": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
-          "answer": "Thin-walled 15th-century Benin brass altar heads reveal royal mastery before mass European copper imports, while around 1485–86 Oba Ozolua sent an ambassador from Gwato to Lisbon to learn about Europe."
+          "question": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
+          "answer": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (from 1493) standardised market weights, backed scholars, and led a 300,000-coin Hajj."
         },
         {
           "stage": 4,
-          "question": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
-          "answer": "Before 1500, African monarchs set strict customs prices and currencies (cowries, brass, cloth, gold), while Fra Mauro’s c. 1450 Venetian map still looked south and east toward Asian and African wealth."
+          "question": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
+          "answer": "Benin casters crafted thin-walled brass heads before European copper arrived, while African kings charged port fees in a “trade of equals” and Oba Ozolua sent his own ambassador from Gwato to Lisbon in 1485."
         },
         {
           "stage": 5,
-          "question": "Why did Western Europe sit on the outer edge in 1485–1498?",
-          "answer": "Medieval history had multiple centres—Baghdad, Cairo, Beijing, Timbuktu, Benin, and Great Zimbabwe—with Europe standing on the western fringe until post-1492 American silver and 1498 sea routes reshaped global power."
+          "question": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
+          "answer": "Fra Mauro’s 1450s South-up Venetian map showed Europe looking toward richer centres across Africa and Asia; Western Europe sat on the outer edge in 1485 until post-1492 American silver and Vasco da Gama’s 1498 voyage slowly shifted global power."
         }
       ],
       "teacher_notes": {
@@ -8038,17 +8058,17 @@ const UNIT_DATA = {
         "objectives": [
           {
             "objective": "Use Great Zimbabwe and Kilwa archaeology to trace inland southern African wealth into Indian Ocean networks.",
-            "primer": "Pair Block [6.1] with Sources A and B.",
+            "primer": "Pair Block [6.1]–[6.2] with Sources A and B.",
             "question": "How do Kilwa coins and Longquan celadon defeat colonial claims that Great Zimbabwe was “isolated”?"
           },
           {
             "objective": "Distinguish early thin-walled Benin brass artistry and Oba Ozolua’s 1485 Lisbon embassy from post-1500 European dominance.",
-            "primer": "Use Met 1979.206.86 alongside Source C and Toby Green’s “trade of equals”.",
+            "primer": "Pair Block [6.3]–[6.4] with Sources C and D alongside Met 1979.206.86 and Toby Green’s “trade of equals”.",
             "question": "Why is sending an ambassador to Lisbon in 1485 strong proof of Benin’s power and agency?"
           },
           {
             "objective": "Synthesise Enquiries 1–6 on Page 13 using the d3-geo Afro-Eurasian map and Significance Grid, defining Eurocentrism and Orientalism in plain English.",
-            "primer": "Compare Fra Mauro (1450s, Source E) against the London Psalter Map (1265).",
+            "primer": "Pair Block [6.5] with Source E (Fra Mauro 1450s) against the London Psalter Map (1265).",
             "question": "Why did Western Europeans still feel they were on the edge of richer African and Asian markets in 1485?"
           }
         ],
@@ -8175,6 +8195,20 @@ const UNIT_DATA = {
         },
         {
           "stage": 1,
+          "question": "Which archaeologist proves Great Zimbabwe did not vanish mysteriously after 1450?",
+          "q": "Which archaeologist proves Great Zimbabwe did not vanish mysteriously after 1450?",
+          "options": [
+            "Shadreck Chirikure",
+            "Howard Carter",
+            "Arthur Evans",
+            "Mary Leakey"
+          ],
+          "answer": "Shadreck Chirikure",
+          "a": "Shadreck Chirikure",
+          "explanation": "Shadreck Chirikure showed that trade and power shifted regionally to nearby Shona kingdoms rather than vanishing."
+        },
+        {
+          "stage": 2,
           "question": "Which Swahili Coast sultan minted Arabic gold coins at Kilwa around 1310–1333?",
           "q": "Which Swahili Coast sultan minted Arabic gold coins at Kilwa around 1310–1333?",
           "options": [
@@ -8188,9 +8222,9 @@ const UNIT_DATA = {
           "explanation": "Al-Hasan ibn Sulaiman built Husuni Kubwa and minted Kilwa’s gold coins."
         },
         {
-          "stage": 1,
-          "question": "Which Chinese ceramics excavated at Great Zimbabwe prove Indian Ocean trade links?",
-          "q": "Which Chinese ceramics excavated at Great Zimbabwe prove Indian Ocean trade links?",
+          "stage": 2,
+          "question": "Which Chinese ceramics did Kilwa merchants swap Zimbabwe gold for across Asian seas?",
+          "q": "Which Chinese ceramics did Kilwa merchants swap Zimbabwe gold for across Asian seas?",
           "options": [
             "Green Chinese celadon bowls",
             "Blue Cairo lustreware",
@@ -8203,6 +8237,20 @@ const UNIT_DATA = {
         },
         {
           "stage": 2,
+          "question": "Which seasonal winds carried wooden dhows into Kilwa Kisiwani’s island port?",
+          "q": "Which seasonal winds carried wooden dhows into Kilwa Kisiwani’s island port?",
+          "options": [
+            "Monsoon winds",
+            "Polar gales",
+            "Trade doldrums",
+            "Saharan harmattan"
+          ],
+          "answer": "Monsoon winds",
+          "a": "Monsoon winds",
+          "explanation": "Seasonal monsoon winds carried dhows reliably between East Africa, Arabia, India, and China."
+        },
+        {
+          "stage": 3,
           "question": "Which Songhai war leader used a Niger canoe navy to take Timbuktu (1468) and Djenné (1475)?",
           "q": "Which Songhai war leader used a Niger canoe navy to take Timbuktu (1468) and Djenné (1475)?",
           "options": [
@@ -8216,7 +8264,7 @@ const UNIT_DATA = {
           "explanation": "Sonni Ali (r. 1464–92) built Songhai’s imperial power along the Niger River."
         },
         {
-          "stage": 2,
+          "stage": 3,
           "question": "Which Songhai ruler took power in 1493, appointed weight inspectors, and made a grand Hajj?",
           "q": "Which Songhai ruler took power in 1493, appointed weight inspectors, and made a grand Hajj?",
           "options": [
@@ -8230,7 +8278,7 @@ const UNIT_DATA = {
           "explanation": "Askia Muhammad (r. 1493–1528) strengthened markets, law, and Timbuktu scholarship."
         },
         {
-          "stage": 2,
+          "stage": 3,
           "question": "How many gold coins did Cairo observers report Askia Muhammad carrying on his Hajj?",
           "q": "How many gold coins did Cairo observers report Askia Muhammad carrying on his Hajj?",
           "options": [
@@ -8244,7 +8292,7 @@ const UNIT_DATA = {
           "explanation": "Mamluk Cairo accounts recorded 500 cavalry, 1,000 infantry, and 300,000 gold coins."
         },
         {
-          "stage": 2,
+          "stage": 3,
           "question": "Which later Timbuktu chronicles preserved memories of Askia Muhammad’s reign?",
           "q": "Which later Timbuktu chronicles preserved memories of Askia Muhammad’s reign?",
           "options": [
@@ -8258,7 +8306,7 @@ const UNIT_DATA = {
           "explanation": "Compiled in the 1600s, Tarikh al-Sudan preserved oral and written memories of Songhai."
         },
         {
-          "stage": 3,
+          "stage": 4,
           "question": "Which Benin ruler expanded Benin City’s earthworks between c. 1440 and 1473?",
           "q": "Which Benin ruler expanded Benin City’s earthworks between c. 1440 and 1473?",
           "options": [
@@ -8272,7 +8320,7 @@ const UNIT_DATA = {
           "explanation": "Oba Ewuare enlarged Benin City’s walls and court institutions."
         },
         {
-          "stage": 3,
+          "stage": 4,
           "question": "How can art historians tell early 15th-century Benin brass altar heads apart from later ones?",
           "q": "How can art historians tell early 15th-century Benin brass altar heads apart from later ones?",
           "options": [
@@ -8286,7 +8334,7 @@ const UNIT_DATA = {
           "explanation": "Stylistic chronology distinguishes delicate thin-walled early castings from thicker later brass heads."
         },
         {
-          "stage": 3,
+          "stage": 4,
           "question": "Which Benin king sent an ambassador from Gwato to Lisbon around 1485–1486?",
           "q": "Which Benin king sent an ambassador from Gwato to Lisbon around 1485–1486?",
           "options": [
@@ -8300,18 +8348,18 @@ const UNIT_DATA = {
           "explanation": "Oba Ozolua sent a captain from Gwato (Ughoton) to King João II to learn about Europe."
         },
         {
-          "stage": 3,
-          "question": "Why did Oba Ozolua send an envoy to Portugal around 1485–1486?",
-          "q": "Why did Oba Ozolua send an envoy to Portugal around 1485–1486?",
+          "stage": 4,
+          "question": "Where did confident Oba Ozolua send an envoy from Gwato in 1485?",
+          "q": "Where did confident Oba Ozolua send an envoy from Gwato in 1485?",
           "options": [
-            "To learn more about Europe",
-            "To surrender his kingdom",
-            "To borrow Mongol horses",
-            "To fight the First Crusade"
+            "Lisbon",
+            "Cairo",
+            "Constantinople",
+            "Beijing"
           ],
-          "answer": "To learn more about Europe",
-          "a": "To learn more about Europe",
-          "explanation": "Benin sent diplomats on equal terms to learn more about European partners."
+          "answer": "Lisbon",
+          "a": "Lisbon",
+          "explanation": "Oba Ozolua sent his own ambassador from Gwato to Lisbon in 1485 on equal diplomatic terms."
         },
         {
           "stage": 4,
@@ -8328,21 +8376,7 @@ const UNIT_DATA = {
           "explanation": "Toby Green shows African monarchs controlled customs prices and diplomatic rules."
         },
         {
-          "stage": 4,
-          "question": "Which four African currencies worked alongside each other in West African trade?",
-          "q": "Which four African currencies worked alongside each other in West African trade?",
-          "options": [
-            "Cowrie shells, gold dust, cloth, and copper",
-            "Paper euros and silver",
-            "Silk bolts and tea bricks",
-            "Iron nails and wool"
-          ],
-          "answer": "Cowrie shells, gold dust, cloth, and copper",
-          "a": "Cowrie shells, gold dust, cloth, and copper",
-          "explanation": "West African kingdoms used sophisticated multi-currency systems long before 1500."
-        },
-        {
-          "stage": 4,
+          "stage": 5,
           "question": "How did Venetian monk Fra Mauro orient his c. 1450–1459 world map?",
           "q": "How did Venetian monk Fra Mauro orient his c. 1450–1459 world map?",
           "options": [
@@ -8356,46 +8390,32 @@ const UNIT_DATA = {
           "explanation": "Fra Mauro placed South at the top, drawing Africa as circumnavigable toward Asian wealth."
         },
         {
-          "stage": 4,
-          "question": "What ocean passage did Fra Mauro draw decades before Vasco da Gama’s 1498 voyage?",
-          "q": "What ocean passage did Fra Mauro draw decades before Vasco da Gama’s 1498 voyage?",
+          "stage": 5,
+          "question": "Which two later myths are exposed by studying a multi-centred world before 1500?",
+          "q": "Which two later myths are exposed by studying a multi-centred world before 1500?",
           "options": [
-            "Ships could round Africa toward Asia",
-            "The Suez Canal",
-            "A railway across Egypt",
-            "The Panama passage"
+            "Eurocentrism and Orientalism",
+            "Feudalism and Chivalry",
+            "Mercantilism and Industrialism",
+            "Crusading and Pilgrimage"
           ],
-          "answer": "Ships could round Africa toward Asia",
-          "a": "Ships could round Africa toward Asia",
-          "explanation": "Fra Mauro mapped water linking the Atlantic around Africa toward Asia’s spice markets."
+          "answer": "Eurocentrism and Orientalism",
+          "a": "Eurocentrism and Orientalism",
+          "explanation": "Studying thriving hubs across Africa and Asia warns us against Eurocentrism and Orientalism."
         },
         {
           "stage": 5,
-          "question": "What does Eurocentrism mean in world history?",
-          "q": "What does Eurocentrism mean in world history?",
+          "question": "Which six thriving hubs proved Europe was not the medieval world’s centre?",
+          "q": "Which six thriving hubs proved Europe was not the medieval world’s centre?",
           "options": [
-            "Putting Europe at the centre of every story",
-            "Studying European cathedrals",
-            "Using maps with South at the top",
-            "Measuring stars with brass"
+            "Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe",
+            "London, Paris, Lisbon, Rome, Madrid, and Vienna",
+            "Dublin, York, Bristol, Rouen, Ghent, and Bruges",
+            "Athens, Sparta, Troy, Carthage, Syracuse, and Tyre"
           ],
-          "answer": "Putting Europe at the centre of every story",
-          "a": "Putting Europe at the centre of every story",
-          "explanation": "Eurocentrism falsely places Europe at the centre of periods when Asia, Africa, and the Islamic world led."
-        },
-        {
-          "stage": 5,
-          "question": "What does Orientalism mean in plain English?",
-          "q": "What does Orientalism mean in plain English?",
-          "options": [
-            "Treating Eastern or African cultures as exotic stereotypes",
-            "Sailing east on monsoon winds",
-            "Translating Greek into Arabic",
-            "Building granite walls"
-          ],
-          "answer": "Treating Eastern or African cultures as exotic stereotypes",
-          "a": "Treating Eastern or African cultures as exotic stereotypes",
-          "explanation": "Edward Said’s concept exposes lazy clichés that replace real complex societies with exotic caricatures."
+          "answer": "Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe",
+          "a": "Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe",
+          "explanation": "Even European mapmakers like Fra Mauro knew far richer hubs thrived across Afro-Eurasia."
         },
         {
           "stage": 5,
@@ -8413,17 +8433,17 @@ const UNIT_DATA = {
         },
         {
           "stage": 5,
-          "question": "Where did Western Europe really stand compared with Baghdad, China, Mali, and Great Zimbabwe in 1485?",
-          "q": "Where did Western Europe really stand compared with Baghdad, China, Mali, and Great Zimbabwe in 1485?",
+          "question": "Where did Western Europe stand compared with Baghdad, China, Mali, and Great Zimbabwe in 1485?",
+          "q": "Where did Western Europe stand compared with Baghdad, China, Mali, and Great Zimbabwe in 1485?",
           "options": [
-            "On the outer edge, eager for pepper and gold",
-            "Ruling every continent on Earth",
-            "Completely cut off with zero ships",
+            "On the outer edge",
+            "At the centre of world trade",
+            "In control of Asian spice routes",
             "Larger than Songhai and China"
           ],
-          "answer": "On the outer edge, eager for pepper and gold",
-          "a": "On the outer edge, eager for pepper and gold",
-          "explanation": "Before 1500, Europe looked outward toward African gold and Asian spices."
+          "answer": "On the outer edge",
+          "a": "On the outer edge",
+          "explanation": "In 1485, Western Europe sat on the outer edge until post-1492 and 1498 oceanic voyages slowly shifted power."
         }
       ],
       "quick_quiz": [
@@ -8473,68 +8493,68 @@ const UNIT_DATA = {
       "workbook_stages": [
         {
           "step": 1,
-          "title": "Great Zimbabwe & Kilwa Coins",
+          "title": "Great Zimbabwe: Southern Stone City",
           "dates": "c. 1250–1450",
-          "question": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
-          "questionHeading": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
-          "focusClue": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
+          "question": "What does Great Zimbabwe prove about southern Africa’s wealth?",
+          "questionHeading": "What does Great Zimbabwe prove about southern Africa’s wealth?",
+          "focusClue": "What does Great Zimbabwe prove about southern Africa’s wealth?",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "c3ebbfcc5b",
-          "heading": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
+          "prose_hash": "57a5d53149",
+          "heading": "What does Great Zimbabwe prove about southern Africa’s wealth?",
           "date": "c. 1250–1450"
         },
         {
           "step": 2,
-          "title": "Songhai Navy & Askia (1464–1500)",
-          "dates": "1464–1500",
-          "question": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
-          "questionHeading": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
-          "focusClue": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
+          "title": "Kilwa Coins & Monsoon Ocean",
+          "dates": "c. 1310–1450",
+          "question": "How did Kilwa link inland gold to the Indian Ocean?",
+          "questionHeading": "How did Kilwa link inland gold to the Indian Ocean?",
+          "focusClue": "How did Kilwa link inland gold to the Indian Ocean?",
           "para_ref": "[6.2]",
           "paraRef": "[6.2]",
-          "prose_hash": "06b5e2bc60",
-          "heading": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
-          "date": "1464–1500"
+          "prose_hash": "c4c8604593",
+          "heading": "How did Kilwa link inland gold to the Indian Ocean?",
+          "date": "c. 1310–1450"
         },
         {
           "step": 3,
-          "title": "Benin Brasses & 1485 Embassy",
-          "dates": "c. 1440–1486",
-          "question": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
-          "questionHeading": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
-          "focusClue": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
+          "title": "Songhai Navy & Askia (1464–1500)",
+          "dates": "1464–1500",
+          "question": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
+          "questionHeading": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
+          "focusClue": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "c38fd60518",
-          "heading": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
-          "date": "c. 1440–1486"
+          "prose_hash": "f2560ca0b1",
+          "heading": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
+          "date": "1464–1500"
         },
         {
           "step": 4,
-          "title": "Trade of Equals Before 1500",
-          "dates": "1450–1498",
-          "question": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
-          "questionHeading": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
-          "focusClue": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
+          "title": "Benin Brasses & Trade of Equals",
+          "dates": "c. 1485–1486",
+          "question": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
+          "questionHeading": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
+          "focusClue": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
           "para_ref": "[6.4]",
           "paraRef": "[6.4]",
-          "prose_hash": "5a602fd491",
-          "heading": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
-          "date": "1450–1498"
+          "prose_hash": "11a31f9a23",
+          "heading": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
+          "date": "c. 1485–1486"
         },
         {
           "step": 5,
-          "title": "Multiple Centres Before 1500",
-          "dates": "c. 900–1500",
-          "question": "Why did Western Europe sit on the outer edge in 1485–1498?",
-          "questionHeading": "Why did Western Europe sit on the outer edge in 1485–1498?",
-          "focusClue": "Why did Western Europe sit on the outer edge in 1485–1498?",
+          "title": "Fra Mauro & The Edge of 1500",
+          "dates": "1485–1500",
+          "question": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
+          "questionHeading": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
+          "focusClue": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "83cc6c693b",
-          "heading": "Why did Western Europe sit on the outer edge in 1485–1498?",
-          "date": "c. 900–1500"
+          "prose_hash": "9ce0068b6e",
+          "heading": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
+          "date": "1485–1500"
         }
       ],
       "causal_domino_spine": {
@@ -8544,65 +8564,65 @@ const UNIT_DATA = {
             "date": "c. 1250–1450",
             "para_ref": "[6.1]",
             "paraRef": "[6.1]",
-            "title": "Great Zimbabwe & Kilwa Coins",
-            "actor": "Shona Builders & Kilwa Sultans",
-            "trigger": "Close to a million mortar-free granite blocks housed 10,000–18,000 people at Great Zimbabwe, whose cattle and gold traded via Kilwa’s coin-minting Sultans for Persian bowls and Chinese Longquan celadon.",
-            "desc": "Close to a million mortar-free granite blocks housed 10,000–18,000 people at Great Zimbabwe, whose cattle and gold traded via Kilwa’s coin-minting Sultans for Persian bowls and Chinese Longquan celadon.",
-            "connective": "Across West Africa, two new African powers expanded Mali’s legacy right up to 1500.",
-            "question": "What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?",
-            "prose_hash": "c3ebbfcc5b"
+            "title": "Great Zimbabwe: Southern Stone City",
+            "actor": "Shona Masons & Kings",
+            "trigger": "Shona builders laid nearly a million mortarless granite blocks into eleven-metre walls at Great Zimbabwe, housing 10,000–18,000 people funded by cattle herds and highland gold before trade shifted regionally after 1450.",
+            "desc": "Shona builders laid nearly a million mortarless granite blocks into eleven-metre walls at Great Zimbabwe, housing 10,000–18,000 people funded by cattle herds and highland gold before trade shifted regionally after 1450.",
+            "connective": "Follow that highland gold east down to the Swahili Coast port of Kilwa.",
+            "question": "What does Great Zimbabwe prove about southern Africa’s wealth?",
+            "prose_hash": "57a5d53149"
           },
           {
             "step": 2,
-            "date": "1464–1500",
+            "date": "c. 1310–1450",
             "para_ref": "[6.2]",
             "paraRef": "[6.2]",
-            "title": "Songhai Navy & Askia (1464–1500)",
-            "actor": "Sonni Ali & Askia Muhammad I",
-            "trigger": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (r. 1493–1528) standardised weights, backed scholars, and led a grand Hajj.",
-            "desc": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (r. 1493–1528) standardised weights, backed scholars, and led a grand Hajj.",
-            "connective": "South in the rainforest belt, the Kingdom of Benin dealt directly with Europe on its own terms.",
-            "question": "How did Songhai grow under Sonni Ali and Askia Muhammad I?",
-            "prose_hash": "06b5e2bc60"
+            "title": "Kilwa Coins & Monsoon Ocean",
+            "actor": "Sultan al-Hasan & Swahili Mariners",
+            "trigger": "Kilwa’s Sultan al-Hasan ibn Sulaiman (c. 1310–1333) struck gold and copper coins as monsoon dhows exchanged inland Zimbabwe gold and ivory for Indian glass beads and Chinese celadon.",
+            "desc": "Kilwa’s Sultan al-Hasan ibn Sulaiman (c. 1310–1333) struck gold and copper coins as monsoon dhows exchanged inland Zimbabwe gold and ivory for Indian glass beads and Chinese celadon.",
+            "connective": "Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank.",
+            "question": "How did Kilwa link inland gold to the Indian Ocean?",
+            "prose_hash": "c4c8604593"
           },
           {
             "step": 3,
-            "date": "c. 1440–1486",
+            "date": "1464–1500",
             "para_ref": "[6.3]",
             "paraRef": "[6.3]",
-            "title": "Benin Brasses & 1485 Embassy",
-            "actor": "Oba Ewuare & Oba Ozolua",
-            "trigger": "Thin-walled 15th-century Benin brass altar heads reveal royal mastery before mass European copper imports, while around 1485–86 Oba Ozolua sent an ambassador from Gwato to Lisbon to learn about Europe.",
-            "desc": "Thin-walled 15th-century Benin brass altar heads reveal royal mastery before mass European copper imports, while around 1485–86 Oba Ozolua sent an ambassador from Gwato to Lisbon to learn about Europe.",
-            "connective": "Across Africa and Asia before 1500, European newcomers had to accept local royal rules.",
-            "question": "What do Benin brass heads and Oba Ozolua’s 1485 envoy show?",
-            "prose_hash": "c38fd60518"
+            "title": "Songhai Navy & Askia (1464–1500)",
+            "actor": "Sonni Ali & Askia Muhammad I",
+            "trigger": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (from 1493) standardised market weights, backed scholars, and led a 300,000-coin Hajj.",
+            "desc": "From 1464, Sonni Ali used a Niger war-canoe fleet to capture Timbuktu (1468) and Djenné (1475), before Askia Muhammad I (from 1493) standardised market weights, backed scholars, and led a 300,000-coin Hajj.",
+            "connective": "South of Songhai in the rainforest belt, the Kingdom of Benin met European sailors on equal terms.",
+            "question": "How did Sonni Ali and Askia Muhammad I build Songhai’s power?",
+            "prose_hash": "f2560ca0b1"
           },
           {
             "step": 4,
-            "date": "1450–1498",
+            "date": "c. 1485–1486",
             "para_ref": "[6.4]",
             "paraRef": "[6.4]",
-            "title": "Trade of Equals Before 1500",
-            "actor": "African Kings & Asian Ports",
-            "trigger": "Before 1500, African monarchs set strict customs prices and currencies (cowries, brass, cloth, gold), while Fra Mauro’s c. 1450 Venetian map still looked south and east toward Asian and African wealth.",
-            "desc": "Before 1500, African monarchs set strict customs prices and currencies (cowries, brass, cloth, gold), while Fra Mauro’s c. 1450 Venetian map still looked south and east toward Asian and African wealth.",
-            "connective": "Understanding this balanced medieval world explains why oceanic shifts after 1492–1498 changed everything.",
-            "question": "Why does Toby Green call early Atlantic contact a “trade of equals”?",
-            "prose_hash": "5a602fd491"
+            "title": "Benin Brasses & Trade of Equals",
+            "actor": "Oba Ewuare & Oba Ozolua",
+            "trigger": "Benin casters crafted thin-walled brass heads before European copper arrived, while African kings charged port fees in a “trade of equals” and Oba Ozolua sent his own ambassador from Gwato to Lisbon in 1485.",
+            "desc": "Benin casters crafted thin-walled brass heads before European copper arrived, while African kings charged port fees in a “trade of equals” and Oba Ozolua sent his own ambassador from Gwato to Lisbon in 1485.",
+            "connective": "Even European mapmakers knew Western Europe sat on the outer edge of this rich world.",
+            "question": "Why does Benin’s 1485 embassy show early contact was a “trade of equals”?",
+            "prose_hash": "11a31f9a23"
           },
           {
             "step": 5,
-            "date": "c. 900–1500",
+            "date": "1485–1500",
             "para_ref": "[6.5]",
             "paraRef": "[6.5]",
-            "title": "Multiple Centres Before 1500",
-            "actor": "Global Centres vs 1492/1498",
-            "trigger": "Medieval history had multiple centres—Baghdad, Cairo, Beijing, Timbuktu, Benin, and Great Zimbabwe—with Europe standing on the western fringe until post-1492 American silver and 1498 sea routes reshaped global power.",
-            "desc": "Medieval history had multiple centres—Baghdad, Cairo, Beijing, Timbuktu, Benin, and Great Zimbabwe—with Europe standing on the western fringe until post-1492 American silver and 1498 sea routes reshaped global power.",
+            "title": "Fra Mauro & The Edge of 1500",
+            "actor": "Fra Mauro & Global Centres",
+            "trigger": "Fra Mauro’s 1450s South-up Venetian map showed Europe looking toward richer centres across Africa and Asia; Western Europe sat on the outer edge in 1485 until post-1492 American silver and Vasco da Gama’s 1498 voyage slowly shifted global power.",
+            "desc": "Fra Mauro’s 1450s South-up Venetian map showed Europe looking toward richer centres across Africa and Asia; Western Europe sat on the outer edge in 1485 until post-1492 American silver and Vasco da Gama’s 1498 voyage slowly shifted global power.",
             "connective": "In Year 8, you will trace how those post-1500 sea empires later tipped global power toward Europe.",
-            "question": "Why did Western Europe sit on the outer edge in 1485–1498?",
-            "prose_hash": "83cc6c693b"
+            "question": "How do Fra Mauro’s map and 1485–1498 prove Europe sat on the edge?",
+            "prose_hash": "9ce0068b6e"
           }
         ]
       },
@@ -8617,56 +8637,87 @@ const UNIT_DATA = {
         "thumbUrl": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
         "provenanceNote": "Metropolitan Museum of Art (CC0), BnF Gallica, British Library, Cambridge Genizah & Wikimedia Commons (Zero AI Imagery)",
         "bridges": [
-          "Great Zimbabwe & Kilwa",
+          "Great Zimbabwe",
+          "Kilwa Monsoon Port",
           "Songhai 1464–1500",
-          "Benin 1485 Embassy",
-          "Trade of Equals",
+          "Benin Trade of Equals",
           "Threshold of 1500"
         ],
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Great Zimbabwe & Kilwa Coins",
+            "heading": "Great Zimbabwe Stone Walls",
             "date": "c. 1250–1450",
-            "img": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
+            "img": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
             "mode": "caviglioli_svg",
-            "stat": "10,000–18,000 Residents + Chinese Celadon",
-            "html": "<strong>Great Zimbabwe</strong> (stone walls, cattle, gold) traded via <strong>Kilwa’s</strong> coin-minting sultans for Indian beads and Chinese <strong>Longquan celadon</strong>.",
-            "spoken": "Great Zimbabwe & Kilwa Coins. Great Zimbabwe (stone walls, cattle, gold) traded via Kilwa’s coin-minting sultans for Indian beads and Chinese Longquan celadon .",
-            "paired_prose_hash": "3fcf7cedf3",
-            "prose_hash": "3fcf7cedf3",
-            "connective": "Across West Africa, two new African powers expanded Mali’s legacy right up to 1500.",
+            "stat": "10,000–18,000 Residents • 11m Walls",
+            "html": "<strong>Great Zimbabwe</strong> rose from nearly a million mortarless granite blocks, housing <strong>10,000–18,000 people</strong> powered by cattle and highland gold.",
+            "spoken": "Great Zimbabwe Stone Walls. Great Zimbabwe rose from nearly a million mortarless granite blocks, housing 10,000–18,000 people powered by cattle and highland gold.",
+            "paired_prose_hash": "b1835a1dd2",
+            "prose_hash": "b1835a1dd2",
+            "connective": "Follow that highland gold east down to the Swahili Coast port of Kilwa.",
             "svgConfig": {
-              "type": "steps",
-              "ariaLabel": "Southern Africa to China trade chain",
-              "steps": [
+              "type": "pillars",
+              "ariaLabel": "Foundations of Great Zimbabwe wealth",
+              "pillars": [
                 {
-                  "title": "Great Zimbabwe",
-                  "sub": "Cattle, gold & granite"
+                  "title": "Granite Walls",
+                  "sub": "11m tall, zero mortar"
                 },
                 {
-                  "title": "Kilwa Coins",
-                  "sub": "Swahili coast hub"
+                  "title": "Cattle & Gold",
+                  "sub": "Highland trade engine"
                 },
                 {
-                  "title": "Indian Ocean",
-                  "sub": "Chinese celadon bowls"
+                  "title": "Regional Shift",
+                  "sub": "Did not vanish in 1450"
                 }
               ]
             }
           },
           {
             "badge": "Stage 2",
+            "heading": "Kilwa Coins & Indian Ocean",
+            "date": "c. 1310–1450",
+            "img": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "1310–33: Sultan Coins & Chinese Celadon",
+            "html": "At <strong>Kilwa Kisiwani</strong>, Sultan <strong>al-Hasan</strong> minted coins while monsoon ships traded inland gold for Indian beads and Chinese <strong>celadon</strong>.",
+            "spoken": "Kilwa Coins & Indian Ocean. At Kilwa Kisiwani , Sultan al-Hasan minted coins while monsoon ships traded inland gold for Indian beads and Chinese celadon .",
+            "paired_prose_hash": "8cad9e7ab1",
+            "prose_hash": "8cad9e7ab1",
+            "connective": "Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank.",
+            "svgConfig": {
+              "type": "steps",
+              "ariaLabel": "Southern Africa to China trade chain",
+              "steps": [
+                {
+                  "title": "Inland Gold",
+                  "sub": "Zimbabwe to the coast"
+                },
+                {
+                  "title": "Kilwa Coins",
+                  "sub": "Sultan al-Hasan hub"
+                },
+                {
+                  "title": "Monsoon Seas",
+                  "sub": "Indian & Chinese goods"
+                }
+              ]
+            }
+          },
+          {
+            "badge": "Stage 3",
             "heading": "Songhai Navy & Askia (1464–1500)",
             "date": "1464–1500",
             "img": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
             "mode": "caviglioli_svg",
-            "stat": "1468–1493: Songhai River Fleet & Askia Hajj",
-            "html": "<strong>Sonni Ali’s</strong> Niger canoe fleet (1468–75) and <strong>Askia Muhammad’s</strong> market inspectors (1493+) kept West Africa rich and literate up to 1500.",
-            "spoken": "Songhai Navy & Askia (1464–1500). Sonni Ali’s Niger canoe fleet (1468–75) and Askia Muhammad’s market inspectors (1493+) kept West Africa rich and literate up to 1500.",
-            "paired_prose_hash": "43e26559b5",
-            "prose_hash": "43e26559b5",
-            "connective": "South in the rainforest belt, the Kingdom of Benin dealt directly with Europe on its own terms.",
+            "stat": "1468–93: River Fleet & 300,000 Coins",
+            "html": "<strong>Sonni Ali’s</strong> canoe fleet took Timbuktu (1468), and <strong>Askia Muhammad</strong> (1493) set market weights and revived scholarship.",
+            "spoken": "Songhai Navy & Askia (1464–1500). Sonni Ali’s canoe fleet took Timbuktu (1468), and Askia Muhammad (1493) set market weights and revived scholarship.",
+            "paired_prose_hash": "d40530473e",
+            "prose_hash": "d40530473e",
+            "connective": "South of Songhai in the rainforest belt, the Kingdom of Benin met European sailors on equal terms.",
             "svgConfig": {
               "type": "pillars",
               "ariaLabel": "Foundations of Songhai power",
@@ -8677,30 +8728,30 @@ const UNIT_DATA = {
                 },
                 {
                   "title": "1493 Askia",
-                  "sub": "Standardised weights"
+                  "sub": "Fair market weights"
                 },
                 {
-                  "title": "Timbuktu Revival",
-                  "sub": "Scholars & law courts"
+                  "title": "Timbuktu Law",
+                  "sub": "Muslim judges & books"
                 }
               ]
             }
           },
           {
-            "badge": "Stage 3",
-            "heading": "Benin Brasses & 1485 Embassy",
-            "date": "c. 1440–1486",
+            "badge": "Stage 4",
+            "heading": "Benin & A “Trade of Equals”",
+            "date": "c. 1485–1486",
             "img": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
             "mode": "caviglioli_svg",
             "stat": "c. 1485–86: Benin Sends Envoy to Lisbon",
-            "html": "Early thin-walled <strong>Benin brass heads</strong> showcase indigenous mastery, while <strong>Oba Ozolua</strong> sent an ambassador to Lisbon around <strong>1485</strong> to study Europe.",
-            "spoken": "Benin Brasses & 1485 Embassy. Early thin-walled Benin brass heads showcase indigenous mastery, while Oba Ozolua sent an ambassador to Lisbon around 1485 to study Europe.",
-            "paired_prose_hash": "b6fa98ac41",
-            "prose_hash": "b6fa98ac41",
-            "connective": "Across Africa and Asia before 1500, European newcomers had to accept local royal rules.",
+            "html": "Thin-walled <strong>Benin brasses</strong> predated European copper, while African kings set port fees and <strong>Oba Ozolua</strong> sent an envoy to Lisbon in <strong>1485</strong>.",
+            "spoken": "Benin & A “Trade of Equals”. Thin-walled Benin brasses predated European copper, while African kings set port fees and Oba Ozolua sent an envoy to Lisbon in 1485 .",
+            "paired_prose_hash": "0b15051d03",
+            "prose_hash": "0b15051d03",
+            "connective": "Even European mapmakers knew Western Europe sat on the outer edge of this rich world.",
             "svgConfig": {
               "type": "balance",
-              "ariaLabel": "KS3 Benin step-up: equal diplomacy vs later myth",
+              "ariaLabel": "Pre-1500 equal diplomacy vs later myth",
               "leftHeader": "FALSE ASSUMPTION",
               "leftItems": [
                 {
@@ -8708,66 +8759,34 @@ const UNIT_DATA = {
                   "sub": "Europe ruled by 1485"
                 },
                 {
-                  "title": "European Brass Skill",
-                  "sub": "Taught Benin casters"
+                  "title": "Imported Craft",
+                  "sub": "European brass skill"
                 }
               ],
               "rightHeader": "PRE-1500 REALITY",
               "rightItems": [
                 {
                   "title": "Thin-Walled Heads",
-                  "sub": "Early local mastery"
+                  "sub": "African mastery first"
                 },
                 {
                   "title": "1485 Lisbon Envoy",
-                  "sub": "Oba Ozolua sought intel"
-                }
-              ]
-            }
-          },
-          {
-            "badge": "Stage 4",
-            "heading": "Trade of Equals Before 1500",
-            "date": "1450–1498",
-            "img": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
-            "mode": "caviglioli_svg",
-            "stat": "c. 1450–59: Fra Mauro Looks East & South",
-            "html": "Historian <strong>Toby Green</strong> proves African kings dictated pre-1500 trade terms, while <strong>Fra Mauro’s c. 1450 map</strong> showed Europe chasing Indian Ocean wealth.",
-            "spoken": "Trade of Equals Before 1500. Historian Toby Green proves African kings dictated pre-1500 trade terms, while Fra Mauro’s c. 1450 map showed Europe chasing Indian Ocean wealth.",
-            "paired_prose_hash": "457ee0f18b",
-            "prose_hash": "457ee0f18b",
-            "connective": "Understanding this balanced medieval world explains why oceanic shifts after 1492–1498 changed everything.",
-            "svgConfig": {
-              "type": "network",
-              "ariaLabel": "Toby Green’s trade of equals before 1500",
-              "center": "BEFORE 1500",
-              "nodes": [
-                {
-                  "title": "African Currencies",
-                  "sub": "Gold, cowries & cloth"
-                },
-                {
-                  "title": "Oba Harbours",
-                  "sub": "Set customs & prices"
-                },
-                {
-                  "title": "Fra Mauro 1450s",
-                  "sub": "Mapped route to Asia"
+                  "sub": "Trade of equals"
                 }
               ]
             }
           },
           {
             "badge": "Stage 5",
-            "heading": "Multiple Centres Before 1500",
-            "date": "c. 900–1500",
-            "img": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
+            "heading": "Fra Mauro & The Edge of 1500",
+            "date": "1485–1500",
+            "img": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
             "mode": "caviglioli_svg",
-            "stat": "1492 & 1498: Threshold of Year 8 History",
-            "html": "Until <strong>1492 and 1498</strong>, Western Europe sat on the outer fringe of a rich, multi-centred world stretching from <strong>Timbuktu and Benin</strong> to <strong>China</strong>.",
-            "spoken": "Multiple Centres Before 1500. Until 1492 and 1498 , Western Europe sat on the outer fringe of a rich, multi-centred world stretching from Timbuktu and Benin to China .",
-            "paired_prose_hash": "ddf81c815f",
-            "prose_hash": "ddf81c815f",
+            "stat": "1450s Map • 1492 & 1498 Turning Points",
+            "html": "<strong>Fra Mauro’s 1450s map</strong> put South at the top; Europe sat on the outer edge until post-<strong>1492</strong> and <strong>1498</strong> oceanic shifts.",
+            "spoken": "Fra Mauro & The Edge of 1500. Fra Mauro’s 1450s map put South at the top; Europe sat on the outer edge until post- 1492 and 1498 oceanic shifts.",
+            "paired_prose_hash": "9fa393565f",
+            "prose_hash": "9fa393565f",
             "connective": "In Year 8, you will trace how those post-1500 sea empires later tipped global power toward Europe.",
             "svgConfig": {
               "type": "gauge",
@@ -8884,7 +8903,7 @@ const UNIT_DATA = {
           "tourId": "mwc_cf_psalter_map_1265",
           "qrLabel": "Map Tour",
           "extract": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
-          "attribution": "Portuguese Royal Chronicle on Oba Ozolua’s Benin Embassy (c. 1485) • Source C • Pair with Map Tour (QR)",
+          "attribution": "Portuguese Royal Chronicle on Oba Ozolua’s Benin Embassy (c. 1485) • Source D • Pair with Map Tour (QR)",
           "prompt": "How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?",
           "lines": 3
         }

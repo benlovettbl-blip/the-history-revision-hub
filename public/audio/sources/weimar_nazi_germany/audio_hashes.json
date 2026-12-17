@@ -155,13 +155,6 @@
       "badge": "Historian 1 · Academic View",
       "updatedAt": "2026-11-23T15:17:47.479Z"
     },
-    "lesson_1_1_sB": {
-      "hash": "bc71b7694b5897f0",
-      "bytes": 129740,
-      "voiceKey": "male_historian",
-      "badge": "Chancellor Prince Max von Baden'…",
-      "updatedAt": "2026-11-23T23:02:36.980Z"
-    },
     "lesson_3_4_ep3_sB": {
       "hash": "7510a8d00f051873",
       "bytes": 159308,
@@ -189,20 +182,6 @@
       "voiceKey": "male_historian",
       "badge": "Secret Sopade Intelligence Repor…",
       "updatedAt": "2026-11-23T23:02:45.569Z"
-    },
-    "lesson_4_2_sA": {
-      "hash": "5f376510e5fb7a69",
-      "bytes": 203468,
-      "voiceKey": "male_historian",
-      "badge": "The First Decree for the Impleme…",
-      "updatedAt": "2026-11-23T23:02:46.837Z"
-    },
-    "lesson_4_2_sB": {
-      "hash": "7b43a7a56a08ffab",
-      "bytes": 178892,
-      "voiceKey": "male_historian",
-      "badge": "Adolf Hitler Addressing 54",
-      "updatedAt": "2026-11-23T23:02:47.387Z"
     },
     "lesson_1_4_sC": {
       "hash": "eb434e957f36a774",
@@ -246,20 +225,6 @@
       "badge": "Hitler's Closing Speech at the M…",
       "updatedAt": "2026-11-23T23:02:53.179Z"
     },
-    "lesson_1_1_sC": {
-      "hash": "eff810a2c9567e38",
-      "bytes": 146540,
-      "voiceKey": "male_historian",
-      "badge": "Proclamation of the Republic by…",
-      "updatedAt": "2026-11-23T23:02:53.906Z"
-    },
-    "lesson_1_1_sD": {
-      "hash": "3cbb6078d8c5c38b",
-      "bytes": 164300,
-      "voiceKey": "male_historian",
-      "badge": "Reich President Friedrich Ebert'…",
-      "updatedAt": "2026-11-23T23:02:54.328Z"
-    },
     "lesson_1_3_sA": {
       "hash": "220281ca75b76f4d",
       "bytes": 129452,
@@ -280,34 +245,6 @@
       "voiceKey": "male_historian",
       "badge": "Gustav Stresemann’s Keynote Addr…",
       "updatedAt": "2026-11-23T23:02:56.976Z"
-    },
-    "lesson_3_1_sA": {
-      "hash": "05384c1c47e94e16",
-      "bytes": 258668,
-      "voiceKey": "male_historian",
-      "badge": "The Reichstag Fire Emergency Dec…",
-      "updatedAt": "2026-11-23T23:02:59.817Z"
-    },
-    "lesson_3_1_sC": {
-      "hash": "2228cf175eedbfa4",
-      "bytes": 116108,
-      "voiceKey": "male_historian",
-      "badge": "The Law Against the Establishmen…",
-      "updatedAt": "2026-11-23T23:03:00.271Z"
-    },
-    "lesson_3_1_sD": {
-      "hash": "10cfdabb23dfcb6a",
-      "bytes": 183980,
-      "voiceKey": "male_historian",
-      "badge": "Adolf Hitler",
-      "updatedAt": "2026-11-23T23:03:00.781Z"
-    },
-    "lesson_3_1_sE": {
-      "hash": "324c858a037c4489",
-      "bytes": 150188,
-      "voiceKey": "male_historian",
-      "badge": "The Law on the Swearing of Soldi…",
-      "updatedAt": "2026-11-23T23:03:01.324Z"
     },
     "lesson_3_2_sA": {
       "hash": "c9833f1b44144c34",
@@ -337,68 +274,12 @@
       "badge": "Official Reichstag Election Stat…",
       "updatedAt": "2026-11-23T23:03:04.865Z"
     },
-    "lesson_2_3_sA": {
-      "hash": "122e394667024d25",
-      "bytes": 153452,
-      "voiceKey": "male_historian",
-      "badge": "Report of the Berlin Police Pres…",
-      "updatedAt": "2026-11-23T23:03:06.065Z"
-    },
-    "lesson_2_4_sA": {
-      "hash": "3af2759e1ca7a67f",
-      "bytes": 216428,
-      "voiceKey": "male_historian",
-      "badge": "Reichstag Election Statistical R…",
-      "updatedAt": "2026-11-23T23:03:07.295Z"
-    },
-    "lesson_2_4_sC": {
-      "hash": "4ce30e2f1df6f8e1",
-      "bytes": 191948,
-      "voiceKey": "male_historian",
-      "badge": "Franz von Papen's Boast to Conse…",
-      "updatedAt": "2026-11-23T23:03:07.862Z"
-    },
     "lesson_2_4_ep3_sB": {
       "hash": "f9e26cb281d7f081",
       "bytes": 278348,
       "voiceKey": "male_historian",
       "badge": "Official Reichstag Election Stat…",
       "updatedAt": "2026-11-23T23:03:08.507Z"
-    },
-    "lesson_4_4_sC": {
-      "hash": "1143b9f48b275fb4",
-      "bytes": 265868,
-      "voiceKey": "male_historian",
-      "badge": "The Reich Citizenship Law & Law…",
-      "updatedAt": "2026-11-23T23:03:10.206Z"
-    },
-    "lesson_4_4_sE": {
-      "hash": "025a63a9260178ff",
-      "bytes": 252908,
-      "voiceKey": "male_historian",
-      "badge": "British Consul-General Report fr…",
-      "updatedAt": "2026-11-23T23:03:10.816Z"
-    },
-    "lesson_4_2_sE": {
-      "hash": "cc8bff8b5dcb66d9",
-      "bytes": 228908,
-      "voiceKey": "male_historian",
-      "badge": "Secret Sopade Report on Youth Di…",
-      "updatedAt": "2026-11-23T23:03:14.664Z"
-    },
-    "lesson_4_3_sA": {
-      "hash": "cf881d7e241196bf",
-      "bytes": 199628,
-      "voiceKey": "male_historian",
-      "badge": "The Reich Labour Service Law",
-      "updatedAt": "2026-11-23T23:03:15.907Z"
-    },
-    "lesson_4_3_sC": {
-      "hash": "f773985cbe76862b",
-      "bytes": 289388,
-      "voiceKey": "male_historian",
-      "badge": "Official Nazi Unemployment Figur…",
-      "updatedAt": "2026-11-23T23:03:16.645Z"
     },
     "lesson_4_3_ep3_sB": {
       "hash": "2e107a3a0664092e",
@@ -413,13 +294,6 @@
       "voiceKey": "male_historian",
       "badge": "Underground Sopade Report on Ger…",
       "updatedAt": "2026-11-23T23:03:17.800Z"
-    },
-    "lesson_4_4_sA": {
-      "hash": "90c11a6df63f0069",
-      "bytes": 146828,
-      "voiceKey": "male_historian",
-      "badge": "Excerpt from an Official Seconda…",
-      "updatedAt": "2026-11-23T23:03:18.893Z"
     },
     "lesson_3_2_sD": {
       "hash": "7ba1c1851779e0ea",
@@ -449,20 +323,6 @@
       "badge": "William L. Shirer",
       "updatedAt": "2026-11-23T23:03:22.200Z"
     },
-    "lesson_3_4_sA": {
-      "hash": "6a6fb4f40edff7ae",
-      "bytes": 289868,
-      "voiceKey": "male_historian",
-      "badge": "Sopade (SPD in Exile) Undergroun…",
-      "updatedAt": "2026-11-23T23:03:23.575Z"
-    },
-    "lesson_3_4_sC": {
-      "hash": "aeb73800f25f4c6c",
-      "bytes": 259052,
-      "voiceKey": "male_historian",
-      "badge": "Gestapo Situation Report on the…",
-      "updatedAt": "2026-11-23T23:03:24.207Z"
-    },
     "lesson_3_4_ep3_sC": {
       "hash": "7e8d9dfc1e9a4951",
       "bytes": 208748,
@@ -484,61 +344,12 @@
       "badge": "Gertrud Scholtz-Klink Addressing…",
       "updatedAt": "2026-11-23T23:09:20.833Z"
     },
-    "lesson_4_2_sD": {
-      "hash": "0c392867be8d9f11",
-      "bytes": 237260,
-      "voiceKey": "female_historian",
-      "badge": "Nazi Mathematics Exercise Book f…",
-      "updatedAt": "2026-11-23T23:09:21.452Z"
-    },
-    "lesson_4_3_sB": {
-      "hash": "122e9e75b46d8933",
-      "bytes": 162188,
-      "voiceKey": "female_historian",
-      "badge": "Dr. Fritz Todt (1936)",
-      "updatedAt": "2026-11-23T23:09:21.963Z"
-    },
-    "lesson_4_3_sD": {
-      "hash": "8aecf90c9ba7b9e6",
-      "bytes": 169772,
-      "voiceKey": "female_historian",
-      "badge": "Robert Ley Proclamation on the D…",
-      "updatedAt": "2026-11-23T23:09:22.452Z"
-    },
-    "lesson_4_4_sD": {
-      "hash": "526872c418e7b74e",
-      "bytes": 256940,
-      "voiceKey": "female_historian",
-      "badge": "Reinhard Heydrich's Secret Instr…",
-      "updatedAt": "2026-11-23T23:09:23.039Z"
-    },
     "lesson_1_4_ep3_sC": {
       "hash": "06fb63ef36c38a94",
       "bytes": 174572,
       "voiceKey": "female_historian",
       "badge": "Election Appeal of the DNVP Nati…",
       "updatedAt": "2026-11-23T23:09:30.168Z"
-    },
-    "lesson_2_3_sB": {
-      "hash": "53566f52795f34e4",
-      "bytes": 259532,
-      "voiceKey": "female_historian",
-      "badge": "Chancellor Heinrich Brüning's Em…",
-      "updatedAt": "2026-11-23T23:09:30.839Z"
-    },
-    "lesson_2_3_sE": {
-      "hash": "e5b35881a9c7e7ed",
-      "bytes": 272972,
-      "voiceKey": "female_historian",
-      "badge": "Melita Maschmann",
-      "updatedAt": "2026-11-23T23:09:31.533Z"
-    },
-    "lesson_3_1_sB": {
-      "hash": "731e8a4963cdad23",
-      "bytes": 191180,
-      "voiceKey": "female_historian",
-      "badge": "Otto Wels",
-      "updatedAt": "2026-11-23T23:09:32.080Z"
     },
     "lesson_3_2_sB": {
       "hash": "2cc3e1ec36e5372d",
@@ -561,13 +372,6 @@
       "badge": "Gestapo Investigation Dossier on…",
       "updatedAt": "2026-11-23T23:09:34.066Z"
     },
-    "lesson_3_4_sD": {
-      "hash": "6029bd11aceefeaf",
-      "bytes": 302252,
-      "voiceKey": "female_historian",
-      "badge": "Secret SD Intelligence Report on…",
-      "updatedAt": "2026-11-23T23:09:34.776Z"
-    },
     "lesson_1_2_sD": {
       "hash": "0f0eee852d746ecf",
       "bytes": 153740,
@@ -581,6 +385,202 @@
       "voiceKey": "female_historian",
       "badge": "Alice Rühle-Gerstel",
       "updatedAt": "2026-11-23T23:09:44.653Z"
+    },
+    "lesson_1_1_sB": {
+      "hash": "eff810a2c9567e38",
+      "bytes": 146540,
+      "voiceKey": "male_historian",
+      "badge": "Proclamation of the Republic by…",
+      "updatedAt": "2026-11-23T23:02:53.906Z"
+    },
+    "lesson_1_1_sC": {
+      "hash": "bc71b7694b5897f0",
+      "bytes": 129740,
+      "voiceKey": "male_historian",
+      "badge": "Chancellor Prince Max von Baden'…",
+      "updatedAt": "2026-11-23T23:02:36.980Z"
+    },
+    "lesson_1_1_sD": {
+      "hash": "3cbb6078d8c5c38b",
+      "bytes": 164300,
+      "voiceKey": "male_historian",
+      "badge": "Reich President Friedrich Ebert'…",
+      "updatedAt": "2026-11-23T23:02:54.328Z"
+    },
+    "lesson_2_3_sA": {
+      "hash": "122e394667024d25",
+      "bytes": 153452,
+      "voiceKey": "male_historian",
+      "badge": "Report of the Berlin Police Pres…",
+      "updatedAt": "2026-11-23T23:03:06.065Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "53566f52795f34e4",
+      "bytes": 259532,
+      "voiceKey": "female_historian",
+      "badge": "Chancellor Heinrich Brüning's Em…",
+      "updatedAt": "2026-11-23T23:09:30.839Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "e5b35881a9c7e7ed",
+      "bytes": 272972,
+      "voiceKey": "female_historian",
+      "badge": "Melita Maschmann",
+      "updatedAt": "2026-11-23T23:09:31.533Z"
+    },
+    "lesson_2_4_sA": {
+      "hash": "3af2759e1ca7a67f",
+      "bytes": 216428,
+      "voiceKey": "male_historian",
+      "badge": "Reichstag Election Statistical R…",
+      "updatedAt": "2026-11-23T23:03:07.295Z"
+    },
+    "lesson_2_4_sB": {
+      "hash": "4ce30e2f1df6f8e1",
+      "bytes": 191948,
+      "voiceKey": "male_historian",
+      "badge": "Franz von Papen's Boast to Conse…",
+      "updatedAt": "2026-11-23T23:03:07.862Z"
+    },
+    "lesson_3_1_sA": {
+      "hash": "2228cf175eedbfa4",
+      "bytes": 116108,
+      "voiceKey": "male_historian",
+      "badge": "The Law Against the Establishmen…",
+      "updatedAt": "2026-11-23T23:03:00.271Z"
+    },
+    "lesson_3_1_sB": {
+      "hash": "05384c1c47e94e16",
+      "bytes": 258668,
+      "voiceKey": "male_historian",
+      "badge": "The Reichstag Fire Emergency Dec…",
+      "updatedAt": "2026-11-23T23:02:59.817Z"
+    },
+    "lesson_3_1_sC": {
+      "hash": "731e8a4963cdad23",
+      "bytes": 191180,
+      "voiceKey": "female_historian",
+      "badge": "Otto Wels",
+      "updatedAt": "2026-11-23T23:09:32.080Z"
+    },
+    "lesson_3_1_sD": {
+      "hash": "10cfdabb23dfcb6a",
+      "bytes": 183980,
+      "voiceKey": "male_historian",
+      "badge": "Adolf Hitler",
+      "updatedAt": "2026-11-23T23:03:00.781Z"
+    },
+    "lesson_3_1_sE": {
+      "hash": "324c858a037c4489",
+      "bytes": 150188,
+      "voiceKey": "male_historian",
+      "badge": "The Law on the Swearing of Soldi…",
+      "updatedAt": "2026-11-23T23:03:01.324Z"
+    },
+    "lesson_3_4_sB": {
+      "hash": "6a6fb4f40edff7ae",
+      "bytes": 289868,
+      "voiceKey": "male_historian",
+      "badge": "Sopade (SPD in Exile) Undergroun…",
+      "updatedAt": "2026-11-23T23:03:23.575Z"
+    },
+    "lesson_3_4_sC": {
+      "hash": "aeb73800f25f4c6c",
+      "bytes": 259052,
+      "voiceKey": "male_historian",
+      "badge": "Gestapo Situation Report on the…",
+      "updatedAt": "2026-11-23T23:03:24.207Z"
+    },
+    "lesson_3_4_sD": {
+      "hash": "6029bd11aceefeaf",
+      "bytes": 302252,
+      "voiceKey": "female_historian",
+      "badge": "Secret SD Intelligence Report on…",
+      "updatedAt": "2026-11-23T23:09:34.776Z"
+    },
+    "lesson_4_2_sA": {
+      "hash": "7b43a7a56a08ffab",
+      "bytes": 178892,
+      "voiceKey": "male_historian",
+      "badge": "Adolf Hitler Addressing 54",
+      "updatedAt": "2026-11-23T23:02:47.387Z"
+    },
+    "lesson_4_2_sC": {
+      "hash": "5f376510e5fb7a69",
+      "bytes": 203468,
+      "voiceKey": "male_historian",
+      "badge": "The First Decree for the Impleme…",
+      "updatedAt": "2026-11-23T23:02:46.837Z"
+    },
+    "lesson_4_2_sD": {
+      "hash": "cc8bff8b5dcb66d9",
+      "bytes": 228908,
+      "voiceKey": "male_historian",
+      "badge": "Secret Sopade Report on Youth Di…",
+      "updatedAt": "2026-11-23T23:03:14.664Z"
+    },
+    "lesson_4_2_sE": {
+      "hash": "0c392867be8d9f11",
+      "bytes": 237260,
+      "voiceKey": "female_historian",
+      "badge": "Nazi Mathematics Exercise Book f…",
+      "updatedAt": "2026-11-23T23:09:21.452Z"
+    },
+    "lesson_4_3_sA": {
+      "hash": "8aecf90c9ba7b9e6",
+      "bytes": 169772,
+      "voiceKey": "female_historian",
+      "badge": "Robert Ley Proclamation on the D…",
+      "updatedAt": "2026-11-23T23:09:22.452Z"
+    },
+    "lesson_4_3_sB": {
+      "hash": "cf881d7e241196bf",
+      "bytes": 199628,
+      "voiceKey": "male_historian",
+      "badge": "The Reich Labour Service Law",
+      "updatedAt": "2026-11-23T23:03:15.907Z"
+    },
+    "lesson_4_3_sC": {
+      "hash": "f773985cbe76862b",
+      "bytes": 289388,
+      "voiceKey": "male_historian",
+      "badge": "Official Nazi Unemployment Figur…",
+      "updatedAt": "2026-11-23T23:03:16.645Z"
+    },
+    "lesson_4_3_sE": {
+      "hash": "122e9e75b46d8933",
+      "bytes": 162188,
+      "voiceKey": "female_historian",
+      "badge": "Dr. Fritz Todt (1936)",
+      "updatedAt": "2026-11-23T23:09:21.963Z"
+    },
+    "lesson_4_4_sB": {
+      "hash": "90c11a6df63f0069",
+      "bytes": 146828,
+      "voiceKey": "male_historian",
+      "badge": "Excerpt from an Official Seconda…",
+      "updatedAt": "2026-11-23T23:03:18.893Z"
+    },
+    "lesson_4_4_sC": {
+      "hash": "1143b9f48b275fb4",
+      "bytes": 265868,
+      "voiceKey": "male_historian",
+      "badge": "The Reich Citizenship Law & Law…",
+      "updatedAt": "2026-11-23T23:03:10.206Z"
+    },
+    "lesson_4_4_sD": {
+      "hash": "526872c418e7b74e",
+      "bytes": 256940,
+      "voiceKey": "female_historian",
+      "badge": "Reinhard Heydrich's Secret Instr…",
+      "updatedAt": "2026-11-23T23:09:23.039Z"
+    },
+    "lesson_4_4_sE": {
+      "hash": "025a63a9260178ff",
+      "bytes": 252908,
+      "voiceKey": "male_historian",
+      "badge": "British Consul-General Report fr…",
+      "updatedAt": "2026-11-23T23:03:10.816Z"
     }
   }
 }

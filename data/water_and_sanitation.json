@@ -638,52 +638,54 @@
               "id": "water_l1_src_a",
               "letter": "A",
               "type": "visual",
-              "src": "/images/roman_lead_water_pipe_bath.jpg",
-              "image": "/images/roman_lead_water_pipe_bath.jpg",
-              "title": "Source A: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
-              "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
-              "author": "Imperial Roman Military Plumbing Corps",
-              "date": "c. 75 AD",
-              "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
-              "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
-              "model_answer": "Source A shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
-              "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
+              "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+              "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+              "title": "Source A: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
+              "caption": "Source A: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
+              "author": "Sussex Archaeological Society Excavation Team",
+              "date": "c. 75 AD (Excavated 1961)",
+              "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
+              "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
+              "model_answer": "Source A shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
+              "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
               "teacher_notes": {
-                "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+                "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+                "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
                 "provenance_breakdown": {
-                  "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
-                  "audience": "Municipal engineers and imperial administrative overseers.",
-                  "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
+                  "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
+                  "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
+                  "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
                 }
               },
-              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy."
+              "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
+              "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
             }
           ],
           "source": {
             "id": "water_l1_src_a",
             "letter": "A",
             "type": "visual",
-            "src": "/images/roman_lead_water_pipe_bath.jpg",
-            "image": "/images/roman_lead_water_pipe_bath.jpg",
-            "title": "Source A: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
-            "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
-            "author": "Imperial Roman Military Plumbing Corps",
-            "date": "c. 75 AD",
-            "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
-            "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
-            "model_answer": "Source A shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
-            "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
+            "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+            "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+            "title": "Source A: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
+            "caption": "Source A: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
+            "author": "Sussex Archaeological Society Excavation Team",
+            "date": "c. 75 AD (Excavated 1961)",
+            "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
+            "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
+            "model_answer": "Source A shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
+            "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
             "teacher_notes": {
-              "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+              "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+              "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
               "provenance_breakdown": {
-                "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
-                "audience": "Municipal engineers and imperial administrative overseers.",
-                "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
+                "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
+                "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
+                "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
               }
             },
-            "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy."
+            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
+            "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Woodsmoke drifted over small <strong>Celtic roundhouses</strong> set far apart across green pastures. Few people shared one village, so families dug shallow field <strong>cesspits</strong>. Human waste soaked safely into soil far from clear streams.</p><p class=\"prose-p\">Then AD 43 arrived. <strong>Emperor Claudius</strong> invaded Britain with <strong>four Roman legions</strong> and built packed walled cities like <strong>Londinium</strong> and <strong>Eboracum</strong>. Cramming thousands behind stone walls without drains risked swift, deadly outbreaks.</p>",
           "image": "/images/water_and_sanitation/maps/was7_map_l1_roman_britain_aqueducts_baths_ad43_410.svg",
@@ -821,54 +823,52 @@
             "id": "water_l1_src_b",
             "letter": "B",
             "type": "visual",
-            "src": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
-            "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
-            "title": "Source B: Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)",
-            "caption": "Source B: Hand-coloured architectural cutaway engraving of a Roman public bathhouse (c. 1804–1811, Wellcome Collection L0047693), illustrating the underground furnace (praefurnium), copper water boilers, hypocaust heating chambers, and sequential hot-to-cool vaulted bathing rooms.",
-            "author": "Archaeological Reconstruction Artist",
-            "date": "Roman Imperial Period (1st–2nd Century AD)",
-            "question_badge": "HYPOCAUST HEATING & THERMAL ZONING",
-            "question": "How does Source B show that Roman bathhouses were engineered with precise temperature zones?",
-            "model_answer": "Source B shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
-            "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
+            "src": "/images/roman_lead_water_pipe_bath.jpg",
+            "image": "/images/roman_lead_water_pipe_bath.jpg",
+            "title": "Source B: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
+            "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
+            "author": "Imperial Roman Military Plumbing Corps",
+            "date": "c. 75 AD",
+            "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
+            "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
+            "model_answer": "Source B shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
+            "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
             "teacher_notes": {
-              "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
-              "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+              "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
               "provenance_breakdown": {
-                "author": "Archaeological architectural illustrator reconstructing Roman technology.",
-                "audience": "Historians, students, and museum visitors.",
-                "motive": "Visualising the complex underground furnace and air circulation systems of a Roman bathhouse."
+                "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
+                "audience": "Municipal engineers and imperial administrative overseers.",
+                "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
               }
             },
-            "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing.",
-            "image_alt": "Early nineteenth-century hand-coloured architectural cutaway engraving of a Roman bathhouse (thermae) showing the blazing underground furnace, raised hypocaust fire chambers, three tiered copper water boilers, and vaulted sweating and bathing rooms"
+            "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy."
           },
           "sources": [
             {
               "id": "water_l1_src_b",
               "letter": "B",
               "type": "visual",
-              "src": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
-              "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
-              "title": "Source B: Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)",
-              "caption": "Source B: Hand-coloured architectural cutaway engraving of a Roman public bathhouse (c. 1804–1811, Wellcome Collection L0047693), illustrating the underground furnace (praefurnium), copper water boilers, hypocaust heating chambers, and sequential hot-to-cool vaulted bathing rooms.",
-              "author": "Archaeological Reconstruction Artist",
-              "date": "Roman Imperial Period (1st–2nd Century AD)",
-              "question_badge": "HYPOCAUST HEATING & THERMAL ZONING",
-              "question": "How does Source B show that Roman bathhouses were engineered with precise temperature zones?",
-              "model_answer": "Source B shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
-              "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
+              "src": "/images/roman_lead_water_pipe_bath.jpg",
+              "image": "/images/roman_lead_water_pipe_bath.jpg",
+              "title": "Source B: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
+              "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
+              "author": "Imperial Roman Military Plumbing Corps",
+              "date": "c. 75 AD",
+              "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
+              "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
+              "model_answer": "Source B shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
+              "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
               "teacher_notes": {
-                "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
-                "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+                "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
                 "provenance_breakdown": {
-                  "author": "Archaeological architectural illustrator reconstructing Roman technology.",
-                  "audience": "Historians, students, and museum visitors.",
-                  "motive": "Visualising the complex underground furnace and air circulation systems of a Roman bathhouse."
+                  "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
+                  "audience": "Municipal engineers and imperial administrative overseers.",
+                  "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
                 }
               },
-              "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing.",
-              "image_alt": "Early nineteenth-century hand-coloured architectural cutaway engraving of a Roman bathhouse (thermae) showing the blazing underground furnace, raised hypocaust fire chambers, three tiered copper water boilers, and vaulted sweating and bathing rooms"
+              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy."
             }
           ],
           "image": "/images/ks3_was/was_l1_b1_pont_du_gard_aqueduct.jpg",
@@ -885,47 +885,55 @@
           "source": {
             "id": "water_l1_src_c",
             "letter": "C",
-            "type": "written",
-            "title": "Source C (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
-            "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
-            "author": "Docilianus, son of Brucerus (Romano-British Bather)",
-            "date": "c. 2nd–4th Century AD",
-            "question_badge": "Perspective & Voice",
-            "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
-            "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
-            "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
+            "type": "visual",
+            "src": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
+            "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
+            "title": "Source C: Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)",
+            "caption": "Source C: Hand-coloured architectural cutaway engraving of a Roman public bathhouse (c. 1804–1811, Wellcome Collection L0047693), illustrating the underground furnace (praefurnium), copper water boilers, hypocaust heating chambers, and sequential hot-to-cool vaulted bathing rooms.",
+            "author": "Archaeological Reconstruction Artist",
+            "date": "Roman Imperial Period (1st–2nd Century AD)",
+            "question_badge": "HYPOCAUST HEATING & THERMAL ZONING",
+            "question": "How does Source C show that Roman bathhouses were engineered with precise temperature zones?",
+            "model_answer": "Source C shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
+            "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
             "teacher_notes": {
-              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
-              "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
+              "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+              "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+              "provenance_breakdown": {
+                "author": "Archaeological architectural illustrator reconstructing Roman technology.",
+                "audience": "Historians, students, and museum visitors.",
+                "motive": "Visualising the complex underground furnace and air circulation systems of a Roman bathhouse."
+              }
             },
-            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
-            "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-            "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-            "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words)."
+            "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing.",
+            "image_alt": "Early nineteenth-century hand-coloured architectural cutaway engraving of a Roman bathhouse (thermae) showing the blazing underground furnace, raised hypocaust fire chambers, three tiered copper water boilers, and vaulted sweating and bathing rooms"
           },
           "sources": [
             {
               "id": "water_l1_src_c",
               "letter": "C",
-              "type": "written",
-              "title": "Source C (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
-              "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
-              "author": "Docilianus, son of Brucerus (Romano-British Bather)",
-              "date": "c. 2nd–4th Century AD",
-              "question_badge": "Perspective & Voice",
-              "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
-              "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
-              "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
+              "type": "visual",
+              "src": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
+              "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
+              "title": "Source C: Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)",
+              "caption": "Source C: Hand-coloured architectural cutaway engraving of a Roman public bathhouse (c. 1804–1811, Wellcome Collection L0047693), illustrating the underground furnace (praefurnium), copper water boilers, hypocaust heating chambers, and sequential hot-to-cool vaulted bathing rooms.",
+              "author": "Archaeological Reconstruction Artist",
+              "date": "Roman Imperial Period (1st–2nd Century AD)",
+              "question_badge": "HYPOCAUST HEATING & THERMAL ZONING",
+              "question": "How does Source C show that Roman bathhouses were engineered with precise temperature zones?",
+              "model_answer": "Source C shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
+              "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
               "teacher_notes": {
-                "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
-                "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
+                "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+                "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+                "provenance_breakdown": {
+                  "author": "Archaeological architectural illustrator reconstructing Roman technology.",
+                  "audience": "Historians, students, and museum visitors.",
+                  "motive": "Visualising the complex underground furnace and air circulation systems of a Roman bathhouse."
+                }
               },
-              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
-              "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-              "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-              "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words).",
-              "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sC.mp3",
-              "studio_voice_label": "Bath Curse Tablet of Docilianus…"
+              "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing.",
+              "image_alt": "Early nineteenth-century hand-coloured architectural cutaway engraving of a Roman bathhouse (thermae) showing the blazing underground furnace, raised hypocaust fire chambers, three tiered copper water boilers, and vaulted sweating and bathing rooms"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> At <strong>Roman Aquae Sulis</strong> in Bath, citizens tossed a tiny copper coin to step inside steaming <strong>thermae</strong> baths. Below the mosaic tiles, a wood-fired <strong>hypocaust</strong> furnace roared day and night. Hot air rushed through hollow brick pillars to warm the floors and pools.</p><p class=\"prose-p\">Bathers never used soap. Instead, they rubbed in olive oil and scraped off sweat and grime with a curved bronze <strong>strigil</strong>. A final leap into the icy <strong>frigidarium</strong> plunge pool made daily washing a lively town habit.</p>",
@@ -942,40 +950,70 @@
             "id": "water_l1_src_d",
             "letter": "D",
             "type": "written",
-            "src": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
-            "image": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
-            "title": "Source D: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
-            "caption": "Source D: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
-            "author": "Lucius Annaeus Seneca, Roman Statesman & Philosopher",
-            "date": "c. 64 AD",
-            "content": "I live directly above a bathhouse. Picture to yourself every variety of shouting that can make the ears hate sound! When the athletic men exercise, swinging lead weights, I hear their grunts and wheezes... Add to this the noisy brawler, the thief caught in the act, and the man who loves the sound of his own voice in the bath. Then imagine the hair-plucker with his thin, strident shriek, never silent except when he makes someone else scream, and the mingled cries of the sausage-seller, the pastry-cook, and all the hawkers of tavern-food crying their wares, each with his own distinctive tune.",
-            "question_badge": "CONTEMPORARY OBSERVER & SOCIAL HISTORY",
-            "question": "What does Seneca's description reveal about the vibrant sensory atmosphere inside a Roman bathhouse?",
-            "model_answer": "Seneca describes deafening noise from shouting athletes, thieves, crying customers having hair plucked, and street vendors selling food. This reveals that Roman bathhouses were bustling, noisy social centres rather than quiet, clinical medical facilities.",
-            "context": "Seneca lived in rented lodgings directly above public baths in Rome. His vivid letter captures how public baths served as communal meeting places filled with fast-food sellers, thieves, masseurs, and noise.",
+            "title": "Source D (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+            "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+            "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+            "date": "c. 2nd–4th Century AD",
+            "question_badge": "Perspective & Voice",
+            "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+            "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+            "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
             "teacher_notes": {
-              "hinge_question": "Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
-              "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
-              "provenance_breakdown": {
-                "author": "Seneca, wealthy Stoic philosopher and imperial advisor.",
-                "audience": "His friend Lucilius and educated Roman elite readers.",
-                "motive": "Complaining humorously about sensory distraction while studying philosophy above noisy public baths."
-              }
+              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+              "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
             },
-            "source_context": "Seneca lived in rented lodgings directly above public baths in Rome.",
-            "image_alt": "Ancient Roman bronze portrait bust traditionally identified as the Stoic philosopher Lucius Annaeus Seneca with furrowed brow, curly beard, and inlaid eyes, excavated at Herculaneum and displayed at Naples",
+            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+            "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+            "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+            "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words).",
             "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sD.mp3",
-            "studio_voice_label": "Seneca the Younger"
+            "studio_voice_label": "Bath Curse Tablet of Docilianus…"
           },
           "sources": [
             {
               "id": "water_l1_src_d",
               "letter": "D",
               "type": "written",
+              "title": "Source D (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+              "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+              "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+              "date": "c. 2nd–4th Century AD",
+              "question_badge": "Perspective & Voice",
+              "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+              "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+              "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
+              "teacher_notes": {
+                "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+                "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
+              },
+              "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+              "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+              "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+              "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words).",
+              "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sD.mp3",
+              "studio_voice_label": "Bath Curse Tablet of Docilianus…"
+            }
+          ],
+          "image": "/images/ks3_was/was_l1_b3_housesteads_roman_latrine.jpg",
+          "image_alt": "Excavated stone multi-seater communal latrine benches, central water basins, and deep perimeter sewer drainage channels at Housesteads Roman Fort on Hadrian’s Wall",
+          "caption": "Excavated Roman Communal Latrine at Housesteads Fort (Vercovicium, Hadrian’s Wall): Soldiers sat side by side above running bathhouse wastewater while rinsing a shared sea sponge on a stick (tersorium) in the shallow stone floor channel.",
+          "isReversed": true,
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Gleaming stone hid nasty germs. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>"
+        },
+        {
+          "act": 5,
+          "title": "Romanitas and the AD 410 Collapse",
+          "theme_heading": "Romanitas and the AD 410 Collapse",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Roman governors did not build marble baths to fight unseen germs. They built them to display imperial power and civilised pride, an ideal called <strong>Romanitas</strong>. Every stone channel across Britain relied on Roman army skills and steady central taxes.</p><p class=\"prose-p\">When the legions pulled out in AD 410, trained builders and tax money vanished overnight. Scavengers pried up lead pipes, while weeds split the dry aqueduct arches. Britain’s ruined towns went without piped water for a thousand years, leaving future cities to rebuild from scratch.</p>",
+          "sources": [
+            {
+              "id": "water_l1_src_e",
+              "letter": "E",
+              "type": "written",
               "src": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
               "image": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
-              "title": "Source D: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
-              "caption": "Source D: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
+              "title": "Source E: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
+              "caption": "Source E: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
               "author": "Lucius Annaeus Seneca, Roman Statesman & Philosopher",
               "date": "c. 64 AD",
               "content": "I live directly above a bathhouse. Picture to yourself every variety of shouting that can make the ears hate sound! When the athletic men exercise, swinging lead weights, I hear their grunts and wheezes... Add to this the noisy brawler, the thief caught in the act, and the man who loves the sound of his own voice in the bath. Then imagine the hair-plucker with his thin, strident shriek, never silent except when he makes someone else scream, and the mingled cries of the sausage-seller, the pastry-cook, and all the hawkers of tavern-food crying their wares, each with his own distinctive tune.",
@@ -994,74 +1032,38 @@
               },
               "source_context": "Seneca lived in rented lodgings directly above public baths in Rome.",
               "image_alt": "Ancient Roman bronze portrait bust traditionally identified as the Stoic philosopher Lucius Annaeus Seneca with furrowed brow, curly beard, and inlaid eyes, excavated at Herculaneum and displayed at Naples",
-              "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sD.mp3",
+              "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sE.mp3",
               "studio_voice_label": "Seneca the Younger"
-            }
-          ],
-          "image": "/images/ks3_was/was_l1_b3_housesteads_roman_latrine.jpg",
-          "image_alt": "Excavated stone multi-seater communal latrine benches, central water basins, and deep perimeter sewer drainage channels at Housesteads Roman Fort on Hadrian’s Wall",
-          "caption": "Excavated Roman Communal Latrine at Housesteads Fort (Vercovicium, Hadrian’s Wall): Soldiers sat side by side above running bathhouse wastewater while rinsing a shared sea sponge on a stick (tersorium) in the shallow stone floor channel.",
-          "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Gleaming stone hid nasty germs. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>"
-        },
-        {
-          "act": 5,
-          "title": "Romanitas and the AD 410 Collapse",
-          "theme_heading": "Romanitas and the AD 410 Collapse",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Roman governors did not build marble baths to fight unseen germs. They built them to display imperial power and civilised pride, an ideal called <strong>Romanitas</strong>. Every stone channel across Britain relied on Roman army skills and steady central taxes.</p><p class=\"prose-p\">When the legions pulled out in AD 410, trained builders and tax money vanished overnight. Scavengers pried up lead pipes, while weeds split the dry aqueduct arches. Britain’s ruined towns went without piped water for a thousand years, leaving future cities to rebuild from scratch.</p>",
-          "sources": [
-            {
-              "id": "water_l1_src_e",
-              "letter": "E",
-              "type": "visual",
-              "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-              "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-              "title": "Source E: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
-              "caption": "Source E: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
-              "author": "Sussex Archaeological Society Excavation Team",
-              "date": "c. 75 AD (Excavated 1961)",
-              "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
-              "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
-              "model_answer": "Source E shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
-              "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
-              "teacher_notes": {
-                "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-                "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-                "provenance_breakdown": {
-                  "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
-                  "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
-                  "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
-                }
-              },
-              "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
-              "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
             }
           ],
           "source": {
             "id": "water_l1_src_e",
             "letter": "E",
-            "type": "visual",
-            "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-            "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-            "title": "Source E: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
-            "caption": "Source E: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
-            "author": "Sussex Archaeological Society Excavation Team",
-            "date": "c. 75 AD (Excavated 1961)",
-            "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
-            "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
-            "model_answer": "Source E shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
-            "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
+            "type": "written",
+            "src": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
+            "image": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
+            "title": "Source E: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
+            "caption": "Source E: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
+            "author": "Lucius Annaeus Seneca, Roman Statesman & Philosopher",
+            "date": "c. 64 AD",
+            "content": "I live directly above a bathhouse. Picture to yourself every variety of shouting that can make the ears hate sound! When the athletic men exercise, swinging lead weights, I hear their grunts and wheezes... Add to this the noisy brawler, the thief caught in the act, and the man who loves the sound of his own voice in the bath. Then imagine the hair-plucker with his thin, strident shriek, never silent except when he makes someone else scream, and the mingled cries of the sausage-seller, the pastry-cook, and all the hawkers of tavern-food crying their wares, each with his own distinctive tune.",
+            "question_badge": "CONTEMPORARY OBSERVER & SOCIAL HISTORY",
+            "question": "What does Seneca's description reveal about the vibrant sensory atmosphere inside a Roman bathhouse?",
+            "model_answer": "Seneca describes deafening noise from shouting athletes, thieves, crying customers having hair plucked, and street vendors selling food. This reveals that Roman bathhouses were bustling, noisy social centres rather than quiet, clinical medical facilities.",
+            "context": "Seneca lived in rented lodgings directly above public baths in Rome. His vivid letter captures how public baths served as communal meeting places filled with fast-food sellers, thieves, masseurs, and noise.",
             "teacher_notes": {
-              "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-              "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+              "hinge_question": "Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
+              "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
               "provenance_breakdown": {
-                "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
-                "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
-                "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
+                "author": "Seneca, wealthy Stoic philosopher and imperial advisor.",
+                "audience": "His friend Lucilius and educated Roman elite readers.",
+                "motive": "Complaining humorously about sensory distraction while studying philosophy above noisy public baths."
               }
             },
-            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
-            "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
+            "source_context": "Seneca lived in rented lodgings directly above public baths in Rome.",
+            "image_alt": "Ancient Roman bronze portrait bust traditionally identified as the Stoic philosopher Lucius Annaeus Seneca with furrowed brow, curly beard, and inlaid eyes, excavated at Herculaneum and displayed at Naples",
+            "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sE.mp3",
+            "studio_voice_label": "Seneca the Younger"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Roman governors did not build marble baths to fight unseen germs. They built them to display imperial power and civilised pride, an ideal called <strong>Romanitas</strong>. Every stone channel across Britain relied on Roman army skills and steady central taxes.</p><p class=\"prose-p\">When the legions pulled out in AD 410, trained builders and tax money vanished overnight. Scavengers pried up lead pipes, while weeds split the dry aqueduct arches. Britain’s ruined towns went without piped water for a thousand years, leaving future cities to rebuild from scratch.</p>",
           "concept_widget": {
@@ -1217,8 +1219,8 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source B (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source B (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source B (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source C (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source B (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source C (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -1244,8 +1246,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook p. 2 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source C (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source D (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source E (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)).",
-                "activity": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook p. 2 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source C (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source D (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source E (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD))."
+                "instruction": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook p. 2 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source D (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source E (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source A (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)).",
+                "activity": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook p. 2 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source D (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source E (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source A (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD))."
               },
               {
                 "phase": "Phase 3: Causal Contribution Pie: Why Did Rome Build Aqueducts, Baths & Latrines? (p. 4) (10 mins)",
@@ -1270,7 +1272,7 @@
         "misconceptions": [
           {
             "misconception": "The Romans built aqueducts and bathhouses out of scientific knowledge of germs and bacteria.",
-            "correction": "Romans had zero knowledge of microscopic germs; governors built grand stone aqueducts and marble thermae like Aquae Sulis and Fishbourne Palace (Source E) primarily to project imperial prestige and Romanitas."
+            "correction": "Romans had zero knowledge of microscopic germs; governors built grand stone aqueducts and marble thermae like Aquae Sulis and Fishbourne Palace (Source A) primarily to project imperial prestige and Romanitas."
           },
           {
             "misconception": "Iron Age Britons before AD 43 lived in filthy, disease-ridden settlements until Rome civilised them.",
@@ -1278,10 +1280,10 @@
           },
           {
             "misconception": "Roman bathhouses and communal latrines kept citizens free from infectious stomach diseases.",
-            "correction": "Unchanged warm bathwater harboured whipworm and dysentery parasite eggs, shared tersorium toilet sponges spread infection, and lead fistula pipes (Source A) caused chronic plumbism."
+            "correction": "Unchanged warm bathwater harboured whipworm and dysentery parasite eggs, shared tersorium toilet sponges spread infection, and lead fistula pipes (Source B) caused chronic plumbism."
           }
         ],
-        "send_adaptation": "Pre-teach two anchor terms—aqueduct (gravity water bridge) and Romanitas (Roman imperial pride)—before reading. Play the Studio Audio alongside the cutaway bathhouse diagram (Source B) and chunk the Verso 5-Stage Chronology Spine into pairs so lower-attaining readers match each engineering feature (hypocaust, strigil, latrine) to one benefit and one hidden health danger.",
+        "send_adaptation": "Pre-teach two anchor terms—aqueduct (gravity water bridge) and Romanitas (Roman imperial pride)—before reading. Play the Studio Audio alongside the cutaway bathhouse diagram (Source C) and chunk the Verso 5-Stage Chronology Spine into pairs so lower-attaining readers match each engineering feature (hypocaust, strigil, latrine) to one benefit and one hidden health danger.",
         "stretch_challenge": "Challenge higher-attaining pupils to interrogate why Roman water systems collapsed so completely after AD 410: what does this reveal about infrastructure that depends entirely on centralised imperial taxation and military garrisons rather than local town upkeep?"
       },
       "video": [
@@ -1881,15 +1883,41 @@
           "id": "water_l1_src_a",
           "letter": "A",
           "type": "visual",
+          "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+          "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
+          "title": "Source A: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
+          "caption": "Source A: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
+          "author": "Sussex Archaeological Society Excavation Team",
+          "date": "c. 75 AD (Excavated 1961)",
+          "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
+          "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
+          "model_answer": "Source A shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
+          "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
+          "teacher_notes": {
+            "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+            "provenance_breakdown": {
+              "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
+              "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
+              "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
+            }
+          },
+          "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
+          "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
+        },
+        {
+          "id": "water_l1_src_b",
+          "letter": "B",
+          "type": "visual",
           "src": "/images/roman_lead_water_pipe_bath.jpg",
           "image": "/images/roman_lead_water_pipe_bath.jpg",
-          "title": "Source A: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
+          "title": "Source B: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
           "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
           "author": "Imperial Roman Military Plumbing Corps",
           "date": "c. 75 AD",
           "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
           "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
-          "model_answer": "Source A shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
+          "model_answer": "Source B shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
           "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
           "teacher_notes": {
             "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
@@ -1905,29 +1933,6 @@
         {
           "id": "water_l1_src_c",
           "letter": "C",
-          "type": "written",
-          "title": "Source B (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
-          "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
-          "author": "Docilianus, son of Brucerus (Romano-British Bather)",
-          "date": "c. 2nd–4th Century AD",
-          "question_badge": "Perspective & Voice",
-          "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
-          "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
-          "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
-          "teacher_notes": {
-            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
-            "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
-          },
-          "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
-          "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-          "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
-          "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words).",
-          "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sC.mp3",
-          "studio_voice_label": "Bath Curse Tablet of Docilianus…"
-        },
-        {
-          "id": "water_l1_src_b",
-          "letter": "B",
           "type": "visual",
           "src": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
           "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
@@ -1936,8 +1941,8 @@
           "author": "Archaeological Reconstruction Artist",
           "date": "Roman Imperial Period (1st–2nd Century AD)",
           "question_badge": "HYPOCAUST HEATING & THERMAL ZONING",
-          "question": "How does Source B show that Roman bathhouses were engineered with precise temperature zones?",
-          "model_answer": "Source B shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
+          "question": "How does Source C show that Roman bathhouses were engineered with precise temperature zones?",
+          "model_answer": "Source C shows an underfloor furnace pumping hot air beneath raised brick pillars directly under the Caldarium, with cooler rooms situated further away. This proves Roman engineers understood thermodynamics, designing a sequential path from sweating rooms to cold plunge pools.",
           "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
           "teacher_notes": {
             "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
@@ -1955,10 +1960,33 @@
           "id": "water_l1_src_d",
           "letter": "D",
           "type": "written",
+          "title": "Source D (Romano-British Curse Tablet): Bath Curse Tablet of Docilianus (Tab. Sulis 10)",
+          "caption": "Lead curse tablet dropped into the sacred hot spring at Aquae Sulis (Bath) by an ordinary Romano-British bather whose hooded cloak was stolen at the public baths.",
+          "author": "Docilianus, son of Brucerus (Romano-British Bather)",
+          "date": "c. 2nd–4th Century AD",
+          "question_badge": "Perspective & Voice",
+          "question": "What does Docilianus’s curse tablet reveal about who used Roman public baths and what everyday worries they faced?",
+          "model_answer": "The phrase \"whether man or woman, whether slave or free\" shows that people from across Roman British society visited the public baths at Bath. Losing a warm hooded cloak was a serious financial blow for an ordinary person, who turned to the goddess because there was no reliable police force.",
+          "context": "Over 130 tiny rolled lead curse tablets have been recovered from the Roman sacred spring at Bath. Written by ordinary local visitors—not wealthy senators—they beg the goddess Sulis Minerva to punish petty thieves who stole clothes, rings, or gloves from the changing rooms.",
+          "teacher_notes": {
+            "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
+            "hinge_question": "Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?"
+          },
+          "source_context": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering.",
+          "content": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+          "text": "“Docilianus [son] of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that … the goddess Sulis inflict death upon … and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.”",
+          "citation": "Roman Inscriptions of Britain (RIB), Tab. Sulis 10, trans. R. S. O. Tomlin (1988); romaninscriptionsofbritain.org (UK CDPA 1988 s.30(1ZA), 61 words).",
+          "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sD.mp3",
+          "studio_voice_label": "Bath Curse Tablet of Docilianus…"
+        },
+        {
+          "id": "water_l1_src_e",
+          "letter": "E",
+          "type": "written",
           "src": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
           "image": "/images/ks3_was/was_l1_s3_seneca_bust_naples.jpg",
-          "title": "Source D: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
-          "caption": "Source D: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
+          "title": "Source E: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
+          "caption": "Source E: Ancient Roman bronze bust from Herculaneum traditionally identified as statesman and Stoic philosopher Lucius Annaeus Seneca (Museo Archeologico Nazionale di Napoli, Inv. 5616), paired with his AD 64 letter describing the noisy chaos of living above a Roman bathhouse.",
           "author": "Lucius Annaeus Seneca, Roman Statesman & Philosopher",
           "date": "c. 64 AD",
           "content": "I live directly above a bathhouse. Picture to yourself every variety of shouting that can make the ears hate sound! When the athletic men exercise, swinging lead weights, I hear their grunts and wheezes... Add to this the noisy brawler, the thief caught in the act, and the man who loves the sound of his own voice in the bath. Then imagine the hair-plucker with his thin, strident shriek, never silent except when he makes someone else scream, and the mingled cries of the sausage-seller, the pastry-cook, and all the hawkers of tavern-food crying their wares, each with his own distinctive tune.",
@@ -1977,34 +2005,8 @@
           },
           "source_context": "Seneca lived in rented lodgings directly above public baths in Rome.",
           "image_alt": "Ancient Roman bronze portrait bust traditionally identified as the Stoic philosopher Lucius Annaeus Seneca with furrowed brow, curly beard, and inlaid eyes, excavated at Herculaneum and displayed at Naples",
-          "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sD.mp3",
+          "studio_audio": "/audio/sources/water_and_sanitation/lesson_1_sE.mp3",
           "studio_voice_label": "Seneca the Younger"
-        },
-        {
-          "id": "water_l1_src_e",
-          "letter": "E",
-          "type": "visual",
-          "src": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-          "image": "/images/ks3_was/was_l1_s4_fishbourne_cupid_dolphin_mosaic.jpg",
-          "title": "Source E: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
-          "caption": "Source E: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain.",
-          "author": "Sussex Archaeological Society Excavation Team",
-          "date": "c. 75 AD (Excavated 1961)",
-          "question_badge": "LOCAL ARCHAEOLOGICAL EVIDENCE",
-          "question": "What does the presence of elaborate mosaic floors in the Fishbourne bath complex reveal about the spread of Roman luxury and bathing culture in Britain?",
-          "model_answer": "Source E shows an intricate mosaic of Cupid on a dolphin, crafted for client king Cogidubnus. This demonstrates that following the AD 43 invasion, Romanised British elites adopted Mediterranean bathing culture and lavish architectural decoration to display their status and imperial allegiance.",
-          "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
-          "teacher_notes": {
-            "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-            "provenance_breakdown": {
-              "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
-              "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
-              "motive": "Documenting high-status Mediterranean decorative art and bathing culture in Britannia."
-            }
-          },
-          "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
-          "image_alt": "Polychrome Roman floor mosaic at Fishbourne Roman Palace near Chichester showing winged Cupid riding a dolphin surrounded by sea-horses, wine amphorae, and braided guilloche borders"
         }
       ],
       "visual_story_sheet": {
@@ -2217,7 +2219,7 @@
         "live_lab": false,
         "kicker": "Causation Web & Bathhouse Evidence",
         "title": "Did Roman Water Engineering Protect Britons or Show Off Imperial Power?",
-        "cornellBridge": "Connect four Roman turning points from your notes on Page 2, then investigate Source C below.",
+        "cornellBridge": "Connect four Roman turning points from your notes on Page 2, then investigate Source D below.",
         "step1Heading": "Step 1 • Open Causation Web (Annotate Around Each Anchor & Link With Arrows)",
         "canvasPrompt": "Add crisp evidence around all four Roman points from your Lesson Notes, then draw arrows showing how one led to—or limited—the next:",
         "milestones": [
@@ -2229,12 +2231,12 @@
         "counterfactual": "Survival vs Luxury Check: If Roman builders mainly wanted to showcase Romanitas rather than stop germs, how do shared sponges and warm bathwater support that?",
         "verdictPrompt": "My Verdict: Overall, did Roman plumbing protect ordinary Britons or showcase imperial power most?",
         "bottomSource": {
-          "heading": "Source C • Roman Bathhouse Cutaway",
+          "heading": "Source D • Roman Bathhouse Cutaway",
           "accessNote": "Inspect cutaway on Whiteboard or scan QR at home",
           "tourId": "was_l1_src",
           "qrLabel": "Bathhouse Tour",
           "caption": "Architectural cutaway of a Roman public bathhouse (thermae) showing the underground furnace, copper boilers, and hot-to-cold pools.",
-          "prompt": "Explain how the underground furnace and tiered pools shown in Source C made bathing enjoyable yet hid invisible health dangers:"
+          "prompt": "Explain how the underground furnace and tiered pools shown in Source D made bathing enjoyable yet hid invisible health dangers:"
         }
       }
     },
@@ -4573,46 +4575,58 @@
               "id": "water_l3_src_a",
               "letter": "A",
               "type": "written",
-              "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
-              "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
-              "author": "Lord Mayor and Aldermen of the City of London",
-              "date": "1665",
-              "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
-              "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
-              "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
+              "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+              "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+              "title": "Source A: London Bill of Mortality for the Week Ending 19 September 1665",
+              "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
+              "author": "Worshipful Company of Parish Clerks, London",
+              "date": "19 September 1665",
+              "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
+              "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
+              "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
+              "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
+              "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
               "teacher_notes": {
-                "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
-                "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
+                "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+                "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+                "provenance_breakdown": {
+                  "author": "Parish searchers and clerks surveying London churches.",
+                  "audience": "Citizens of London, city magistrates, and the Crown.",
+                  "motive": "Publishing official weekly totals of births and infectious deaths across London."
+                }
               },
-              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
-              "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-              "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain).",
+              "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
               "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
-              "studio_voice_label": "Lord Mayor’s Orders on Female \"W…"
+              "studio_voice_label": "London Bill of Mortality for the…"
             }
           ],
           "source": {
             "id": "water_l3_src_a",
             "letter": "A",
             "type": "written",
-            "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
-            "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
-            "author": "Lord Mayor and Aldermen of the City of London",
-            "date": "1665",
-            "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
-            "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
-            "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
+            "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+            "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+            "title": "Source A: London Bill of Mortality for the Week Ending 19 September 1665",
+            "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
+            "author": "Worshipful Company of Parish Clerks, London",
+            "date": "19 September 1665",
+            "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
+            "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
+            "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
+            "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
+            "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
             "teacher_notes": {
-              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
-              "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
+              "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+              "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+              "provenance_breakdown": {
+                "author": "Parish searchers and clerks surveying London churches.",
+                "audience": "Citizens of London, city magistrates, and the Crown.",
+                "motive": "Publishing official weekly totals of births and infectious deaths across London."
+              }
             },
-            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
-            "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-            "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain)."
+            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
+            "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
+            "studio_voice_label": "London Bill of Mortality for the…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Upper storeys jutted out over Tudor alleys until neighbours could shake hands across the street. England’s population doubled between 1500 and 1700 from 2.5 million to over 5 million. Crowds of country migrants swelled <strong>London</strong> past 500,000 people.</p><p class=\"prose-p\">Poorer families slept in damp cellars soaked with rotting animal waste and <strong>nightsoil</strong>. Growing crowds overwhelmed old backyard cesspits and leaky water pipes bored from hollowed elm tree trunks. Not until the 1666 Great Fire were many of those wooden slums cleared.</p>",
           "image": "/images/ks3_was/was_l3_b0_old_london_bridge_houses_1630.jpg",
@@ -4644,7 +4658,7 @@
             "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
             "teacher_notes": {
               "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-              "source_context": "Harington described his water closet in a satirical pamphlet.",
+              "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
               "provenance_breakdown": {
                 "author": "Sir John Harington, Elizabethan courtier and inventor.",
                 "audience": "Educated Elizabethan nobility and court society.",
@@ -4671,7 +4685,7 @@
               "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
               "teacher_notes": {
                 "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-                "source_context": "Harington described his water closet in a satirical pamphlet.",
+                "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
                 "provenance_breakdown": {
                   "author": "Sir John Harington, Elizabethan courtier and inventor.",
                   "audience": "Educated Elizabethan nobility and court society.",
@@ -4733,7 +4747,9 @@
             "source_context": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables.",
             "content": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
             "text": "“Men, women, & children dropt downe before him: houses were rifled, streetes ransact, beautifull maidens throwne on their beds, and ravisht by sicknes: rich mens Cofers broken open, and shared amongst prodigall heires and vnthriftie seruants: poore men vsde poorely, but not pittifully... I am amazed to remember what dead Marches were made of three thousand trooping together; husbands, wiues & children, being led as ordinarily to one graue, as if they had gone to one bed.”",
-            "citation": "Thomas Dekker, The Wonderfull Yeare (London: Thomas Creede, 1603); Luminarium / EEBO-TCP (Public Domain)."
+            "citation": "Thomas Dekker, The Wonderfull Yeare (London: Thomas Creede, 1603); Luminarium / EEBO-TCP (Public Domain).",
+            "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sC.mp3",
+            "studio_voice_label": "Thomas Dekker (1603)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p><p class=\"prose-p\">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>",
           "image": "/images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg",
@@ -4824,58 +4840,48 @@
             "id": "water_l3_src_e",
             "letter": "E",
             "type": "written",
-            "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-            "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-            "title": "Source E: London Bill of Mortality for the Week Ending 19 September 1665",
-            "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
-            "author": "Worshipful Company of Parish Clerks, London",
-            "date": "19 September 1665",
-            "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
-            "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
-            "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
-            "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
-            "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
+            "title": "Source E (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+            "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+            "author": "Lord Mayor and Aldermen of the City of London",
+            "date": "1665",
+            "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source A)?",
+            "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+            "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
             "teacher_notes": {
-              "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-              "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-              "provenance_breakdown": {
-                "author": "Parish searchers and clerks surveying London churches.",
-                "audience": "Citizens of London, city magistrates, and the Crown.",
-                "motive": "Publishing official weekly totals of births and infectious deaths across London."
-              }
+              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+              "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
             },
-            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
+            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+            "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+            "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain).",
             "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sE.mp3",
-            "studio_voice_label": "London Bill of Mortality for the…"
+            "studio_voice_label": "Lord Mayor’s Orders on Female \"W…"
           },
           "sources": [
             {
               "id": "water_l3_src_e",
               "letter": "E",
               "type": "written",
-              "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-              "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-              "title": "Source E: London Bill of Mortality for the Week Ending 19 September 1665",
-              "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
-              "author": "Worshipful Company of Parish Clerks, London",
-              "date": "19 September 1665",
-              "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
-              "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
-              "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
-              "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
-              "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
+              "title": "Source E (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+              "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+              "author": "Lord Mayor and Aldermen of the City of London",
+              "date": "1665",
+              "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source A)?",
+              "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+              "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
               "teacher_notes": {
-                "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-                "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-                "provenance_breakdown": {
-                  "author": "Parish searchers and clerks surveying London churches.",
-                  "audience": "Citizens of London, city magistrates, and the Crown.",
-                  "motive": "Publishing official weekly totals of births and infectious deaths across London."
-                }
+                "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+                "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
               },
-              "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
+              "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+              "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+              "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain).",
               "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sE.mp3",
-              "studio_voice_label": "London Bill of Mortality for the…"
+              "studio_voice_label": "Lord Mayor’s Orders on Female \"W…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> English scientists such as William Harvey and Robert Hooke studied blood flow and lenses in the 1660s. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p><p class=\"prose-p\">Watchmen locked sick families indoors behind painted red crosses reading <em>\"Lord Have Mercy Upon Us\"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>",
@@ -5035,8 +5041,8 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source E (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source E (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -5062,8 +5068,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook p. 6 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source E (London Bill of Mortality for the Week Ending 19 September 1665).",
-                "activity": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook p. 6 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source E (London Bill of Mortality for the Week Ending 19 September 1665)."
+                "instruction": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook p. 6 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source A (London Bill of Mortality for the Week Ending 19 September 1665).",
+                "activity": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook p. 6 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source A (London Bill of Mortality for the Week Ending 19 September 1665)."
               },
               {
                 "phase": "Phase 3: Invention vs Everyday Squalor Lab (p. 12) (10 mins)",
@@ -5096,7 +5102,7 @@
           },
           {
             "misconception": "Killing 40,000 dogs and 200,000 cats during the 1665 Great Plague helped slow down the epidemic.",
-            "correction": "Slaughtering cats and dogs made the 1665 epidemic worse by wiping out the predators that hunted black rats carrying plague-infected fleas, contributing to over 100,000 London deaths recorded in the Bills of Mortality (Source E)."
+            "correction": "Slaughtering cats and dogs made the 1665 epidemic worse by wiping out the predators that hunted black rats carrying plague-infected fleas, contributing to over 100,000 London deaths recorded in the Bills of Mortality (Source A)."
           }
         ],
         "send_adaptation": "Pre-teach metropolis (giant capital city) and cesspit (underground waste vault). Pair Studio Audio read-aloud of Samuel Pepys's 20 October 1660 cellar diary (Source D) with the hollowed elm pipe visual so pupils can orally sort evidence into 'Progress for the Rich' versus 'Filth for the Majority' before writing their balanced evaluation.",
@@ -5676,24 +5682,29 @@
           "id": "water_l3_src_a",
           "letter": "A",
           "type": "written",
-          "title": "Source A (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
-          "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
-          "author": "Lord Mayor and Aldermen of the City of London",
-          "date": "1665",
-          "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-          "question_badge": "Reliability & Provenance",
-          "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source E)?",
-          "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
-          "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
+          "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+          "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+          "title": "Source A: London Bill of Mortality for the Week Ending 19 September 1665",
+          "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
+          "author": "Worshipful Company of Parish Clerks, London",
+          "date": "19 September 1665",
+          "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
+          "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
+          "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
+          "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
+          "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
           "teacher_notes": {
-            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
-            "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
+            "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+            "provenance_breakdown": {
+              "author": "Parish searchers and clerks surveying London churches.",
+              "audience": "Citizens of London, city magistrates, and the Crown.",
+              "motive": "Publishing official weekly totals of births and infectious deaths across London."
+            }
           },
-          "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
-          "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
-          "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain).",
+          "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sA.mp3",
-          "studio_voice_label": "Lord Mayor’s Orders on Female \"W…"
+          "studio_voice_label": "London Bill of Mortality for the…"
         },
         {
           "id": "water_l3_src_b",
@@ -5777,29 +5788,24 @@
           "id": "water_l3_src_e",
           "letter": "E",
           "type": "written",
-          "src": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-          "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
-          "title": "Source E: London Bill of Mortality for the Week Ending 19 September 1665",
-          "caption": "Official London Bill of Mortality ('The Diseases and Casualties this Week', London No. 39, 12–19 September 1665, Wellcome Collection L0030701), recording London's catastrophic weekly peak of 8,297 burials—including 7,165 from plague—against just 176 christenings.",
-          "author": "Worshipful Company of Parish Clerks, London",
-          "date": "19 September 1665",
-          "content": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176.",
-          "question_badge": "EPIDEMIOLOGICAL DEMOGRAPHY & STATS",
-          "question": "What do the statistics in this Bill of Mortality reveal about the devastating peak of the Great Plague?",
-          "model_answer": "The bill records that over 7,100 people died of plague in a single week in London, while only 176 babies were born. This proves the catastrophic scale of the epidemic, showing that entire parishes were being decimated faster than burials could be counted.",
-          "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
+          "title": "Source E (Civic Plague Orders): Lord Mayor’s Orders on Female \"Women Searchers\" (1665)",
+          "caption": "Official 1665 City of London Plague Orders instructing every parish to swear in older working-class women (\"Searchers of the Dead\") to inspect corpses and report plague deaths.",
+          "author": "Lord Mayor and Aldermen of the City of London",
+          "date": "1665",
+          "content": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did London’s parishes rely on sworn \"women searchers\" in 1665, and how might their role affect the accuracy of the Bills of Mortality (Source A)?",
+          "model_answer": "Parishes relied on poor local women to inspect corpses and track where the plague was spreading because wealthy doctors often fled London. However, because searchers had no medical training and desperate families sometimes bribed them to hide plague deaths, the official death totals were only rough estimates.",
+          "context": "During the Great Plague of 1665, London’s famous Bills of Mortality depended on elderly working-class women hired by each parish to enter infected houses, examine dead bodies for plague spots, and report the cause of death—putting their own lives at constant risk.",
           "teacher_notes": {
-            "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-            "provenance_breakdown": {
-              "author": "Parish searchers and clerks surveying London churches.",
-              "audience": "Citizens of London, city magistrates, and the Crown.",
-              "motive": "Publishing official weekly totals of births and infectious deaths across London."
-            }
+            "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
+            "hinge_question": "Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?"
           },
-          "source_context": "London Bills of Mortality were compiled weekly from parish church wardens.",
+          "source_context": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics.",
+          "text": "“That there be a special care to appoint women searchers in every parish, such as are of honest reputation, and of the best sort as can be got in this kind; and these to be sworn to make due search and true report to the utmost of their knowledge whether the persons whose bodies they are appointed to search do die of the infection, or of what other diseases, as near as they can.”",
+          "citation": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665), reprinted in Daniel Defoe, A Journal of the Plague Year (1722); Project Gutenberg (Public Domain).",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_3_sE.mp3",
-          "studio_voice_label": "London Bill of Mortality for the…"
+          "studio_voice_label": "Lord Mayor’s Orders on Female \"W…"
         }
       ],
       "visual_story_sheet": {

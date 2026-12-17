@@ -36,104 +36,6 @@
       "badge": "Mamie Till-Mobley Explains Why S…",
       "updatedAt": "2026-12-12T21:48:25.879Z"
     },
-    "l2_montgomery_little_rock_sA": {
-      "hash": "e798d924800d3a55",
-      "bytes": 49292,
-      "voiceKey": "female_historian",
-      "badge": "Rosa Parks Being Fingerprinted a…",
-      "updatedAt": "2026-12-12T21:48:45.109Z"
-    },
-    "l2_montgomery_little_rock_sC": {
-      "hash": "f4f9c275372fde49",
-      "bytes": 45644,
-      "voiceKey": "male_historian",
-      "badge": "MIA Instructions for Riding Inte…",
-      "updatedAt": "2026-12-12T21:48:27.483Z"
-    },
-    "l2_montgomery_little_rock_sB": {
-      "hash": "a6b21fd26aa49ee5",
-      "bytes": 73196,
-      "voiceKey": "female_historian",
-      "badge": "Women’s Political Council Boycot…",
-      "updatedAt": "2026-12-12T21:48:46.343Z"
-    },
-    "l2_montgomery_little_rock_sD": {
-      "hash": "e9a298bd1a6d72d7",
-      "bytes": 60428,
-      "voiceKey": "female_historian",
-      "badge": "Elizabeth Eckford Faces the Mob…",
-      "updatedAt": "2026-12-12T21:48:47.242Z"
-    },
-    "l2_montgomery_little_rock_sE": {
-      "hash": "a62c02a75c652d85",
-      "bytes": 67916,
-      "voiceKey": "male_historian",
-      "badge": "President Dwight Eisenhower Expl…",
-      "updatedAt": "2026-12-12T21:48:28.323Z"
-    },
-    "l3_sit_ins_freedom_rides_sB": {
-      "hash": "1ed7c66cc69098ed",
-      "bytes": 47372,
-      "voiceKey": "female_historian",
-      "badge": "SNCC Statement of Purpose & Non-…",
-      "updatedAt": "2026-12-12T21:48:48.107Z"
-    },
-    "l3_sit_ins_freedom_rides_sD": {
-      "hash": "8f4c225fda8b03bf",
-      "bytes": 63788,
-      "voiceKey": "female_historian",
-      "badge": "Freedom Rider Jim Peck on the Bi…",
-      "updatedAt": "2026-12-12T21:48:49.533Z"
-    },
-    "l3_sit_ins_freedom_rides_sC": {
-      "hash": "2a149299bff73f62",
-      "bytes": 64940,
-      "voiceKey": "female_historian",
-      "badge": "Ella Baker Urges \"More Than a Ha…",
-      "updatedAt": "2026-12-12T21:48:48.854Z"
-    },
-    "l4_birmingham_march_washington_sA": {
-      "hash": "e46215cfc5e239d1",
-      "bytes": 60716,
-      "voiceKey": "male_historian",
-      "badge": "Martin Luther King Jr.",
-      "updatedAt": "2026-12-12T21:48:38.583Z"
-    },
-    "l3_sit_ins_freedom_rides_sE": {
-      "hash": "2eea37d1b7f3fa1c",
-      "bytes": 59180,
-      "voiceKey": "male_historian",
-      "badge": "Interstate Commerce Commission O…",
-      "updatedAt": "2026-12-12T21:48:37.018Z"
-    },
-    "l3_sit_ins_freedom_rides_sA": {
-      "hash": "948ca21d559cd72a",
-      "bytes": 51500,
-      "voiceKey": "male_historian",
-      "badge": "Student Sit-In at a Woolworth Co…",
-      "updatedAt": "2026-12-12T21:48:35.991Z"
-    },
-    "l4_birmingham_march_washington_sC": {
-      "hash": "0056caf237f8a167",
-      "bytes": 50444,
-      "voiceKey": "male_historian",
-      "badge": "John Lewis’s SNCC Warning at the…",
-      "updatedAt": "2026-12-12T21:48:39.305Z"
-    },
-    "l4_birmingham_march_washington_sE": {
-      "hash": "751a735fe65fd250",
-      "bytes": 88172,
-      "voiceKey": "male_historian",
-      "badge": "Title II of the Civil Rights Act…",
-      "updatedAt": "2026-12-12T21:48:40.321Z"
-    },
-    "l4_birmingham_march_washington_sD": {
-      "hash": "fa1b3ecf1afb848d",
-      "bytes": 60524,
-      "voiceKey": "female_historian",
-      "badge": "The March on Washington Crowd Al…",
-      "updatedAt": "2026-12-12T21:48:51.291Z"
-    },
     "l5_selma_voting_rights_sB": {
       "hash": "6cd7ea71bed475bc",
       "bytes": 60524,
@@ -148,6 +50,104 @@
       "badge": "President Lyndon B. Johnson Addr…",
       "updatedAt": "2026-12-12T21:48:57.273Z"
     },
+    "l5_selma_voting_rights_sC": {
+      "hash": "847f27217a51308a",
+      "bytes": 54380,
+      "voiceKey": "male_historian",
+      "badge": "John Lewis on Bloody Sunday",
+      "updatedAt": "2026-12-12T21:48:42.105Z"
+    },
+    "l5_selma_voting_rights_sE": {
+      "hash": "7e6fb8eb23150c52",
+      "bytes": 84044,
+      "voiceKey": "male_historian",
+      "badge": "Alice Irby’s Selma Poll Tax Paym…",
+      "updatedAt": "2026-12-12T21:48:58.053Z"
+    },
+    "l5_selma_voting_rights_sA": {
+      "hash": "49121a61b9ff0191",
+      "bytes": 73676,
+      "voiceKey": "female_historian",
+      "badge": "Fannie Lou Hamer Addresses the D…",
+      "updatedAt": "2026-12-12T21:48:52.032Z"
+    },
+    "l2_montgomery_little_rock_sA": {
+      "hash": "a6b21fd26aa49ee5",
+      "bytes": 73196,
+      "voiceKey": "female_historian",
+      "badge": "Women’s Political Council Boycot…",
+      "updatedAt": "2026-12-12T21:48:46.343Z"
+    },
+    "l2_montgomery_little_rock_sB": {
+      "hash": "f4f9c275372fde49",
+      "bytes": 45644,
+      "voiceKey": "male_historian",
+      "badge": "MIA Instructions for Riding Inte…",
+      "updatedAt": "2026-12-12T21:48:27.483Z"
+    },
+    "l2_montgomery_little_rock_sC": {
+      "hash": "e9a298bd1a6d72d7",
+      "bytes": 60428,
+      "voiceKey": "female_historian",
+      "badge": "Elizabeth Eckford Faces the Mob…",
+      "updatedAt": "2026-12-12T21:48:47.242Z"
+    },
+    "l2_montgomery_little_rock_sD": {
+      "hash": "a62c02a75c652d85",
+      "bytes": 67916,
+      "voiceKey": "male_historian",
+      "badge": "President Dwight Eisenhower Expl…",
+      "updatedAt": "2026-12-12T21:48:28.323Z"
+    },
+    "l2_montgomery_little_rock_sE": {
+      "hash": "e798d924800d3a55",
+      "bytes": 49292,
+      "voiceKey": "female_historian",
+      "badge": "Rosa Parks Being Fingerprinted a…",
+      "updatedAt": "2026-12-12T21:48:45.109Z"
+    },
+    "l3_sit_ins_freedom_rides_sA": {
+      "hash": "948ca21d559cd72a",
+      "bytes": 51500,
+      "voiceKey": "male_historian",
+      "badge": "Student Sit-In at a Woolworth Co…",
+      "updatedAt": "2026-12-12T21:48:35.991Z"
+    },
+    "l3_sit_ins_freedom_rides_sB": {
+      "hash": "2a149299bff73f62",
+      "bytes": 64940,
+      "voiceKey": "female_historian",
+      "badge": "Ella Baker Urges \"More Than a Ha…",
+      "updatedAt": "2026-12-12T21:48:48.854Z"
+    },
+    "l3_sit_ins_freedom_rides_sC": {
+      "hash": "8f4c225fda8b03bf",
+      "bytes": 63788,
+      "voiceKey": "female_historian",
+      "badge": "Freedom Rider Jim Peck on the Bi…",
+      "updatedAt": "2026-12-12T21:48:49.533Z"
+    },
+    "l3_sit_ins_freedom_rides_sD": {
+      "hash": "1ed7c66cc69098ed",
+      "bytes": 47372,
+      "voiceKey": "female_historian",
+      "badge": "SNCC Statement of Purpose & Non-…",
+      "updatedAt": "2026-12-12T21:48:48.107Z"
+    },
+    "l3_sit_ins_freedom_rides_sE": {
+      "hash": "2eea37d1b7f3fa1c",
+      "bytes": 59180,
+      "voiceKey": "male_historian",
+      "badge": "Interstate Commerce Commission O…",
+      "updatedAt": "2026-12-12T21:48:37.018Z"
+    },
+    "l4_birmingham_march_washington_sA": {
+      "hash": "e46215cfc5e239d1",
+      "bytes": 60716,
+      "voiceKey": "male_historian",
+      "badge": "Martin Luther King Jr.",
+      "updatedAt": "2026-12-12T21:48:38.583Z"
+    },
     "l4_birmingham_march_washington_sB": {
       "hash": "af2fb07400f8f991",
       "bytes": 66860,
@@ -155,12 +155,26 @@
       "badge": "Teenager Audrey Faye Hendricks o…",
       "updatedAt": "2026-12-12T21:48:50.652Z"
     },
-    "l5_selma_voting_rights_sC": {
-      "hash": "847f27217a51308a",
-      "bytes": 54380,
+    "l4_birmingham_march_washington_sC": {
+      "hash": "fa1b3ecf1afb848d",
+      "bytes": 60524,
+      "voiceKey": "female_historian",
+      "badge": "The March on Washington Crowd Al…",
+      "updatedAt": "2026-12-12T21:48:51.291Z"
+    },
+    "l4_birmingham_march_washington_sD": {
+      "hash": "0056caf237f8a167",
+      "bytes": 50444,
       "voiceKey": "male_historian",
-      "badge": "John Lewis on Bloody Sunday",
-      "updatedAt": "2026-12-12T21:48:42.105Z"
+      "badge": "John Lewis’s SNCC Warning at the…",
+      "updatedAt": "2026-12-12T21:48:39.305Z"
+    },
+    "l4_birmingham_march_washington_sE": {
+      "hash": "751a735fe65fd250",
+      "bytes": 88172,
+      "voiceKey": "male_historian",
+      "badge": "Title II of the Civil Rights Act…",
+      "updatedAt": "2026-12-12T21:48:40.321Z"
     },
     "l6_malcolm_x_black_power_sA": {
       "hash": "5206ef0c6e29b52d",
@@ -177,6 +191,13 @@
       "updatedAt": "2026-12-12T21:48:53.327Z"
     },
     "l6_malcolm_x_black_power_sC": {
+      "hash": "a1b090f4860ec05f",
+      "bytes": 75116,
+      "voiceKey": "female_historian",
+      "badge": "Detroit Free Press Reports Feder…",
+      "updatedAt": "2026-12-12T21:48:54.322Z"
+    },
+    "l6_malcolm_x_black_power_sD": {
       "hash": "54123fce809177a0",
       "bytes": 94028,
       "voiceKey": "male_historian",
@@ -190,40 +211,19 @@
       "badge": "Summary of the Kerner Commission…",
       "updatedAt": "2026-12-12T21:49:01.032Z"
     },
-    "l6_malcolm_x_black_power_sD": {
-      "hash": "a1b090f4860ec05f",
-      "bytes": 75116,
-      "voiceKey": "female_historian",
-      "badge": "Detroit Free Press Reports Feder…",
-      "updatedAt": "2026-12-12T21:48:54.322Z"
-    },
-    "l5_selma_voting_rights_sE": {
-      "hash": "7e6fb8eb23150c52",
-      "bytes": 84044,
-      "voiceKey": "male_historian",
-      "badge": "Alice Irby’s Selma Poll Tax Paym…",
-      "updatedAt": "2026-12-12T21:48:58.053Z"
-    },
-    "l5_selma_voting_rights_sA": {
-      "hash": "49121a61b9ff0191",
-      "bytes": 73676,
-      "voiceKey": "female_historian",
-      "badge": "Fannie Lou Hamer Addresses the D…",
-      "updatedAt": "2026-12-12T21:48:52.032Z"
-    },
-    "l7_global_protest_bristol_mexico_sB": {
+    "l7_global_protest_bristol_mexico_sA": {
       "hash": "37d7802fe4a198f8",
       "bytes": 67532,
       "voiceKey": "female_historian",
       "badge": "Claudia Jones’s West Indian Gaze…",
       "updatedAt": "2026-12-12T21:48:55.210Z"
     },
-    "l7_global_protest_bristol_mexico_sD": {
-      "hash": "d9e466569c6a3190",
-      "bytes": 80684,
-      "voiceKey": "female_historian",
-      "badge": "UK Race Relations Act 1965",
-      "updatedAt": "2026-12-12T21:48:55.968Z"
+    "l7_global_protest_bristol_mexico_sB": {
+      "hash": "4dd9985532c728d0",
+      "bytes": 76748,
+      "voiceKey": "male_historian",
+      "badge": "Paul Stephenson Explains Testing…",
+      "updatedAt": "2026-12-12T21:49:02.323Z"
     },
     "l7_global_protest_bristol_mexico_sC": {
       "hash": "503e756b95bc8bd7",
@@ -232,19 +232,19 @@
       "badge": "Tony Benn MP Backs the Bristol B…",
       "updatedAt": "2026-12-12T21:48:29.667Z"
     },
-    "l7_global_protest_bristol_mexico_sA": {
-      "hash": "4dd9985532c728d0",
-      "bytes": 76748,
-      "voiceKey": "male_historian",
-      "badge": "Paul Stephenson Explains Testing…",
-      "updatedAt": "2026-12-12T21:49:02.323Z"
-    },
-    "l7_global_protest_bristol_mexico_sE": {
+    "l7_global_protest_bristol_mexico_sD": {
       "hash": "a3d615300385360a",
       "bytes": 77132,
       "voiceKey": "male_historian",
       "badge": "Tommie Smith Explains the 1968 M…",
       "updatedAt": "2026-12-12T21:48:30.422Z"
+    },
+    "l7_global_protest_bristol_mexico_sE": {
+      "hash": "d9e466569c6a3190",
+      "bytes": 80684,
+      "voiceKey": "female_historian",
+      "badge": "UK Race Relations Act 1965",
+      "updatedAt": "2026-12-12T21:48:55.968Z"
     }
   }
 }

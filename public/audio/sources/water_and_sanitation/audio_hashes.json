@@ -15,27 +15,6 @@
       "badge": "The 1388 Statute of Cambridge (P…",
       "updatedAt": "2026-11-23T23:07:32.096Z"
     },
-    "lesson_3_sA": {
-      "hash": "0313b2b914c0c847",
-      "bytes": 103724,
-      "voiceKey": "male_historian",
-      "badge": "Lord Mayor’s Orders on Female \"W…",
-      "updatedAt": "2026-12-12T22:12:56.074Z"
-    },
-    "lesson_3_sD": {
-      "hash": "763a03ec8384eedd",
-      "bytes": 97388,
-      "voiceKey": "male_historian",
-      "badge": "Diary Entry of Samuel Pepys",
-      "updatedAt": "2026-11-23T23:07:33.646Z"
-    },
-    "lesson_3_sE": {
-      "hash": "a95d721c9a35ee46",
-      "bytes": 145580,
-      "voiceKey": "male_historian",
-      "badge": "London Bill of Mortality for the…",
-      "updatedAt": "2026-11-23T23:07:34.062Z"
-    },
     "lesson_4_sSOURCEA": {
       "hash": "b99254ca27bfcbe3",
       "bytes": 156620,
@@ -71,20 +50,6 @@
       "badge": "The Public Health Act 1875",
       "updatedAt": "2026-11-23T23:07:39.194Z"
     },
-    "lesson_1_sD": {
-      "hash": "4c0f56d089a924a3",
-      "bytes": 159308,
-      "voiceKey": "female_historian",
-      "badge": "Seneca the Younger",
-      "updatedAt": "2026-11-23T23:12:19.946Z"
-    },
-    "lesson_3_sC": {
-      "hash": "c93eb9dd13fdfcc0",
-      "bytes": 138572,
-      "voiceKey": "male_historian",
-      "badge": "Thomas Dekker (1603)",
-      "updatedAt": "2026-12-12T22:12:56.612Z"
-    },
     "lesson_5_sSOURCEB": {
       "hash": "19e0cb893e848c44",
       "bytes": 154796,
@@ -106,13 +71,6 @@
       "badge": "Mary Seacole on Cholera Contagio…",
       "updatedAt": "2026-12-12T22:19:23.755Z"
     },
-    "lesson_1_sC": {
-      "hash": "49950ae5fb392669",
-      "bytes": 114668,
-      "voiceKey": "female_historian",
-      "badge": "Bath Curse Tablet of Docilianus…",
-      "updatedAt": "2026-12-12T22:19:29.444Z"
-    },
     "lesson_2_sC": {
       "hash": "96167245a222469c",
       "bytes": 107948,
@@ -126,6 +84,48 @@
       "voiceKey": "female_historian",
       "badge": "Henry Mayhew on Jacob’s Island…",
       "updatedAt": "2026-12-12T22:19:30.443Z"
+    },
+    "lesson_1_sD": {
+      "hash": "49950ae5fb392669",
+      "bytes": 114668,
+      "voiceKey": "female_historian",
+      "badge": "Bath Curse Tablet of Docilianus…",
+      "updatedAt": "2026-12-12T22:19:29.444Z"
+    },
+    "lesson_1_sE": {
+      "hash": "4c0f56d089a924a3",
+      "bytes": 159308,
+      "voiceKey": "female_historian",
+      "badge": "Seneca the Younger",
+      "updatedAt": "2026-11-23T23:12:19.946Z"
+    },
+    "lesson_3_sA": {
+      "hash": "a95d721c9a35ee46",
+      "bytes": 145580,
+      "voiceKey": "male_historian",
+      "badge": "London Bill of Mortality for the…",
+      "updatedAt": "2026-11-23T23:07:34.062Z"
+    },
+    "lesson_3_sC": {
+      "hash": "c93eb9dd13fdfcc0",
+      "bytes": 138572,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Dekker (1603)",
+      "updatedAt": "2026-12-12T22:12:56.612Z"
+    },
+    "lesson_3_sD": {
+      "hash": "763a03ec8384eedd",
+      "bytes": 97388,
+      "voiceKey": "male_historian",
+      "badge": "Diary Entry of Samuel Pepys",
+      "updatedAt": "2026-11-23T23:07:33.646Z"
+    },
+    "lesson_3_sE": {
+      "hash": "0313b2b914c0c847",
+      "bytes": 103724,
+      "voiceKey": "male_historian",
+      "badge": "Lord Mayor’s Orders on Female \"W…",
+      "updatedAt": "2026-12-12T22:12:56.074Z"
     }
   }
 }

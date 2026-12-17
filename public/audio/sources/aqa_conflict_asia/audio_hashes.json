@@ -1,40 +1,12 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_sC": {
-      "hash": "e6864681c4418c3c",
-      "bytes": 56684,
-      "voiceKey": "female_historian",
-      "badge": "Soviet Ambassador Shtykov’s Code…",
-      "updatedAt": "2026-12-12T21:31:18.202Z"
-    },
-    "lesson_1_sE": {
-      "hash": "8bc7d7a7515efcd5",
-      "bytes": 63500,
-      "voiceKey": "female_historian",
-      "badge": "Testimony of Lee Yong-su",
-      "updatedAt": "2026-12-12T21:31:18.594Z"
-    },
     "lesson_2_sE": {
       "hash": "961672d38c0189c8",
       "bytes": 66860,
       "voiceKey": "female_historian",
       "badge": "Recollection of Kim Sung-ok",
       "updatedAt": "2026-12-12T21:31:19.601Z"
-    },
-    "lesson_3_sA": {
-      "hash": "e981b74d91e68a54",
-      "bytes": 69740,
-      "voiceKey": "female_historian",
-      "badge": "Mao Zedong’s Telegram Explaining…",
-      "updatedAt": "2026-12-12T21:31:20.359Z"
-    },
-    "lesson_3_sC": {
-      "hash": "09fd566ab1015f74",
-      "bytes": 71564,
-      "voiceKey": "female_historian",
-      "badge": "Account of a Chinese People’s Vo…",
-      "updatedAt": "2026-12-12T21:31:20.829Z"
     },
     "lesson_12_sB": {
       "hash": "71543f8d1d746200",
@@ -56,27 +28,6 @@
       "voiceKey": "female_historian",
       "badge": "Final Declaration of the Geneva…",
       "updatedAt": "2026-12-12T21:31:25.153Z"
-    },
-    "lesson_6_sA": {
-      "hash": "801c4db5a2569129",
-      "bytes": 77804,
-      "voiceKey": "female_historian",
-      "badge": "US State Department Telegram No.…",
-      "updatedAt": "2026-12-12T21:31:25.961Z"
-    },
-    "lesson_6_sC": {
-      "hash": "f0418292abfee16b",
-      "bytes": 83852,
-      "voiceKey": "female_historian",
-      "badge": "The Gulf of Tonkin Resolution —…",
-      "updatedAt": "2026-12-12T21:31:26.342Z"
-    },
-    "lesson_6_sE": {
-      "hash": "67de42c428f2a91f",
-      "bytes": 72140,
-      "voiceKey": "female_historian",
-      "badge": "Diary Entry of a US Marine Landi…",
-      "updatedAt": "2026-12-12T21:31:26.760Z"
     },
     "lesson_7_sC": {
       "hash": "d8cf2cccc62af231",
@@ -127,13 +78,6 @@
       "badge": "President Gerald Ford’s Remarks…",
       "updatedAt": "2026-12-12T21:31:39.895Z"
     },
-    "lesson_1_sB": {
-      "hash": "eda9ea8a0afd76eb",
-      "bytes": 50060,
-      "voiceKey": "male_historian",
-      "badge": "President Harry S. Truman’s “Tru…",
-      "updatedAt": "2026-12-12T21:31:40.919Z"
-    },
     "lesson_2_sB": {
       "hash": "91632f652fa7a0c1",
       "bytes": 73292,
@@ -147,13 +91,6 @@
       "voiceKey": "male_historian",
       "badge": "Chinese Premier Zhou Enlai’s Mid…",
       "updatedAt": "2026-12-12T21:31:42.012Z"
-    },
-    "lesson_3_sE": {
-      "hash": "fa3bbc61932bfcc7",
-      "bytes": 64172,
-      "voiceKey": "male_historian",
-      "badge": "President Harry S. Truman’s Radi…",
-      "updatedAt": "2026-12-12T21:31:43.263Z"
     },
     "lesson_4_sB": {
       "hash": "707af29b2125cbac",
@@ -189,13 +126,6 @@
       "voiceKey": "male_historian",
       "badge": "Memoir of Nguyen Thi Dinh Descri…",
       "updatedAt": "2026-12-12T21:31:48.772Z"
-    },
-    "lesson_6_sD": {
-      "hash": "d4b6134a16ae0546",
-      "bytes": 71372,
-      "voiceKey": "male_historian",
-      "badge": "Statement From the Buddhist Comm…",
-      "updatedAt": "2026-12-12T21:31:49.557Z"
     },
     "lesson_7_sB": {
       "hash": "a8064199c36df86e",
@@ -238,6 +168,76 @@
       "voiceKey": "male_historian",
       "badge": "South Vietnamese Officer’s Refle…",
       "updatedAt": "2026-12-12T21:31:54.516Z"
+    },
+    "lesson_1_sC": {
+      "hash": "eda9ea8a0afd76eb",
+      "bytes": 50060,
+      "voiceKey": "male_historian",
+      "badge": "President Harry S. Truman’s “Tru…",
+      "updatedAt": "2026-12-12T21:31:40.919Z"
+    },
+    "lesson_1_sD": {
+      "hash": "e6864681c4418c3c",
+      "bytes": 56684,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Ambassador Shtykov’s Code…",
+      "updatedAt": "2026-12-12T21:31:18.202Z"
+    },
+    "lesson_1_sE": {
+      "hash": "8bc7d7a7515efcd5",
+      "bytes": 63500,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of Lee Yong-su",
+      "updatedAt": "2026-12-12T21:31:18.594Z"
+    },
+    "lesson_3_sA": {
+      "hash": "e981b74d91e68a54",
+      "bytes": 69740,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s Telegram Explaining…",
+      "updatedAt": "2026-12-12T21:31:20.359Z"
+    },
+    "lesson_3_sD": {
+      "hash": "09fd566ab1015f74",
+      "bytes": 71564,
+      "voiceKey": "female_historian",
+      "badge": "Account of a Chinese People’s Vo…",
+      "updatedAt": "2026-12-12T21:31:20.829Z"
+    },
+    "lesson_3_sE": {
+      "hash": "fa3bbc61932bfcc7",
+      "bytes": 64172,
+      "voiceKey": "male_historian",
+      "badge": "President Harry S. Truman’s Radi…",
+      "updatedAt": "2026-12-12T21:31:43.263Z"
+    },
+    "lesson_6_sA": {
+      "hash": "d4b6134a16ae0546",
+      "bytes": 71372,
+      "voiceKey": "male_historian",
+      "badge": "Statement From the Buddhist Comm…",
+      "updatedAt": "2026-12-12T21:31:49.557Z"
+    },
+    "lesson_6_sB": {
+      "hash": "801c4db5a2569129",
+      "bytes": 77804,
+      "voiceKey": "female_historian",
+      "badge": "US State Department Telegram No.…",
+      "updatedAt": "2026-12-12T21:31:25.961Z"
+    },
+    "lesson_6_sD": {
+      "hash": "f0418292abfee16b",
+      "bytes": 83852,
+      "voiceKey": "female_historian",
+      "badge": "The Gulf of Tonkin Resolution —…",
+      "updatedAt": "2026-12-12T21:31:26.342Z"
+    },
+    "lesson_6_sE": {
+      "hash": "67de42c428f2a91f",
+      "bytes": 72140,
+      "voiceKey": "female_historian",
+      "badge": "Diary Entry of a US Marine Landi…",
+      "updatedAt": "2026-12-12T21:31:26.760Z"
     }
   }
 }

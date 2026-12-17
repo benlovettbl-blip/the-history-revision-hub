@@ -758,8 +758,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source E (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)).",
-                "activity": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source E (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020))."
+                "instruction": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source E (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source C (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)).",
+                "activity": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source E (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source C (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020))."
               },
               {
                 "phase": "Phase 3: Causal Weighing Lab: Why Did Britain Claim Eastern Australia? (p. 4) (10 mins)",
@@ -780,7 +780,7 @@
         },
         "curriculum_link": "KS3 National Curriculum (Britain 1745–1901): Maritime exploration, imperial rivalry, Indigenous Pacific navigation, and the legal doctrine of terra nullius — Causal Explanation & Primary Source Contradiction.",
         "hinge_question": "How do Cook's locked 1768 Admiralty orders and Sydney Parkinson's 1770 sketches together expose the contradiction behind Britain's claim of terra nullius?",
-        "hinge_guidance": "Strong responses connect two pieces of lesson evidence: Source A explicitly instructed Cook to take possession only 'with the Consent of the Natives', while Source C (Parkinson's sketches of Gweagal bark canoes, gunyahs, and shields) proved Botany Bay was actively inhabited and defended. Probe any pupil who assumes Cook genuinely saw no people; guide them to Block 5 and Source E (Blackstone) showing how British lawyers redefined ownership around ploughs, fences, and permanent towns to bypass Indigenous sovereignty.",
+        "hinge_guidance": "Strong responses connect two pieces of lesson evidence: Source A explicitly instructed Cook to take possession only 'with the Consent of the Natives', while Source E (Parkinson's sketches of Gweagal bark canoes, gunyahs, and shields) proved Botany Bay was actively inhabited and defended. Probe any pupil who assumes Cook genuinely saw no people; guide them to Block 5 and Source C (Blackstone) showing how British lawyers redefined ownership around ploughs, fences, and permanent towns to bypass Indigenous sovereignty.",
         "misconceptions": [
           {
             "misconception": "Pupils often believe Captain James Cook was the first person to 'discover' an empty Australian continent in 1770.",
@@ -795,8 +795,8 @@
             "correction": "Cook relied heavily on Ra'iatean high priest and master navigator Tupaia, who read stars, ocean swells, and bird paths, drew a chart of over 70 Pacific islands across 3,000 miles (Source B), and mediated encounters with Maori communities."
           }
         ],
-        "send_adaptation": "Pair read-aloud audio on Blocks [1.1]–[1.5] with the Block 5 spectrum slider widget and pre-highlight the two key phrases in Source A ('Consent of the Natives') and Source C ('canoes, homes, and defensive shields') before pupils attempt the three-point causal writing frame.",
-        "stretch_challenge": "Compare Britain's decision to sign treaties in North America and New Zealand (such as Waitangi later in 1840) with its refusal to negotiate any treaty in eastern Australia: why did Blackstone's definition of cultivation in Source E prove so decisive here?",
+        "send_adaptation": "Pair read-aloud audio on Blocks [1.1]–[1.5] with the Block 5 spectrum slider widget and pre-highlight the two key phrases in Source A ('Consent of the Natives') and Source E ('canoes, homes, and defensive shields') before pupils attempt the three-point causal writing frame.",
+        "stretch_challenge": "Compare Britain's decision to sign treaties in North America and New Zealand (such as Waitangi later in 1840) with its refusal to negotiate any treaty in eastern Australia: why did Blackstone's definition of cultivation in Source C prove so decisive here?",
         "safeguarding_impartiality": "First Nations Terminology & Respectful Framing: Capitalise 'First Nations', 'Indigenous', and 'Country' (when referring to ancestral land and waterways), and name specific communities where known, such as the Gweagal clan of the Dharawal Nation at Kamay (Botany Bay). Ensure pupils understand that colonial descriptions of First Nations peoples as 'primitive nomads' in historical texts reflect 18th-century European bias rather than historical reality."
       },
       "vocab": [
@@ -871,7 +871,7 @@
             "model_answer": "While the Admiralty ordered Cook to seek 'Consent of the Natives', it built in a loophole allowing him to seize 'Convenient Situations' if he judged the land 'uninhabited'. This shows that securing strategic territory as 'first discoverers' outweighed respecting Indigenous sovereignty.",
             "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory.",
             "teacher_notes": {
-              "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory.",
+              "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory. **Hinge Question:** Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?",
               "hinge_question": "Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?"
             },
             "id": "aus_l1_src_a",
@@ -896,7 +896,7 @@
               "model_answer": "While the Admiralty ordered Cook to seek 'Consent of the Natives', it built in a loophole allowing him to seize 'Convenient Situations' if he judged the land 'uninhabited'. This shows that securing strategic territory as 'first discoverers' outweighed respecting Indigenous sovereignty.",
               "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory.",
               "teacher_notes": {
-                "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory.",
+                "source_context": "The Admiralty issued secret sealed instructions to Cook directing him to search for the Terra Australis and explicitly ordering him to obtain the \"consent of the natives\" before claiming territory. **Hinge Question:** Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?",
                 "hinge_question": "Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?"
               },
               "id": "aus_l1_src_a",
@@ -928,7 +928,7 @@
             "model_answer": "Tupaia mapped over 70 islands across thousands of miles from memory, placing Polynesian centres like Otaheite and Ulietaa at the heart of a dense, connected sea-world. The tiny British ships appear as minor newcomers inside an ocean already known and navigated by Pacific Islanders.",
             "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters.",
             "teacher_notes": {
-              "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters.",
+              "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters. **Hinge Question:** Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?",
               "hinge_question": "Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?"
             },
             "id": "aus_l1_src_b",
@@ -951,7 +951,7 @@
               "model_answer": "Tupaia mapped over 70 islands across thousands of miles from memory, placing Polynesian centres like Otaheite and Ulietaa at the heart of a dense, connected sea-world. The tiny British ships appear as minor newcomers inside an ocean already known and navigated by Pacific Islanders.",
               "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters.",
               "teacher_notes": {
-                "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters.",
+                "source_context": "Tupaia joined the Endeavour at Tahiti, using centuries-old Polynesian non-instrument navigation (star paths, ocean swells, and bird flight) to guide Cook through uncharted waters. **Hinge Question:** Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?",
                 "hinge_question": "Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?"
               },
               "id": "aus_l1_src_b",
@@ -971,48 +971,52 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden hulls splashed into calm water inside <strong>Kamay</strong>, called Botany Bay by Cook, in April 1770. Two <strong>Gweagal</strong> men of the <strong>Dharawal nation</strong> strode down the rocky shore lifting bark shields and spears. By ancient law, strangers had to shout greetings and wait for leave before stepping ashore.</p>\n<p class=\"prose-p\">Cook misread that lawful warning as an ambush and fired a musket, wounding one warrior in the leg. After both men drew back behind the dunes, armed sailors waded in and seized forty <strong>Gweagal spears</strong> from bark huts without consent.</p>",
           "source": {
             "letter": "C",
-            "title": "Source C (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
-            "type": "visual",
-            "src": "/images/gweagal_encounter.jpg",
-            "image": "/images/gweagal_encounter.jpg",
-            "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
-            "date": "April 1770",
-            "format": "visual",
-            "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
-            "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-            "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
-            "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+            "title": "Source C (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
+            "type": "written",
+            "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+            "date": "2020 (recounting 1770 oral tradition)",
+            "format": "written",
+            "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+            "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+            "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+            "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
             "teacher_notes": {
-              "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-              "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
+              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+              "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
             },
             "id": "aus_l1_src_c",
-            "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
-            "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
-            "question_badge": "Reliability & Provenance"
+            "src": "",
+            "image": "",
+            "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
+            "studio_audio": "/audio/sources/australia/lesson_1_sC.mp3",
+            "studio_voice_label": "Dharawal Oral History of the 177…",
+            "question_badge": "Cross-Referencing"
           },
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
-              "type": "visual",
-              "src": "/images/gweagal_encounter.jpg",
-              "image": "/images/gweagal_encounter.jpg",
-              "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
-              "date": "April 1770",
-              "format": "visual",
-              "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
-              "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-              "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
-              "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+              "title": "Source C (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
+              "type": "written",
+              "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+              "date": "2020 (recounting 1770 oral tradition)",
+              "format": "written",
+              "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+              "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+              "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+              "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
               "teacher_notes": {
-                "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-                "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
+                "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+                "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
               },
               "id": "aus_l1_src_c",
-              "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
-              "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
-              "question_badge": "Reliability & Provenance"
+              "src": "",
+              "image": "",
+              "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
+              "studio_audio": "/audio/sources/australia/lesson_1_sC.mp3",
+              "studio_voice_label": "Dharawal Oral History of the 177…",
+              "question_badge": "Cross-Referencing"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden hulls splashed into calm water inside <strong>Kamay</strong>, called Botany Bay by Cook, in April 1770. Two <strong>Gweagal</strong> men of the <strong>Dharawal nation</strong> strode down the rocky shore lifting bark shields and spears. By ancient law, strangers had to shout greetings and wait for leave before stepping ashore.</p>\n<p class=\"prose-p\">Cook misread that lawful warning as an ambush and fired a musket, wounding one warrior in the leg. After both men drew back behind the dunes, armed sailors waded in and seized forty <strong>Gweagal spears</strong> from bark huts without consent.</p>",
@@ -1081,52 +1085,48 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Across the globe in London, English judges measured land rights strictly by iron ploughs, stone walls, fences, and towns. Relying on Cook’s claims of wandering nomads, British lawyers ruled eastern Australia <strong><em>terra nullius</em></strong>, meaning nobody’s land in Latin.</p>\n<p class=\"prose-p\">That dry legal label rubbed out 65,000 years of <strong>First Nations care</strong> with a stroke of ink. Unlike in North America, the British Crown signed <strong>no treaties</strong> with any Aboriginal elders. One paper claim left First Nations peoples stripped of legal <strong>land rights</strong> for over two hundred years.</p>",
           "source": {
             "letter": "E",
-            "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
-            "type": "written",
-            "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
-            "date": "2020 (recounting 1770 oral tradition)",
-            "format": "written",
-            "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
-            "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
-            "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
-            "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
-            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+            "title": "Source E (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
+            "type": "visual",
+            "src": "/images/gweagal_encounter.jpg",
+            "image": "/images/gweagal_encounter.jpg",
+            "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
+            "date": "April 1770",
+            "format": "visual",
+            "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
+            "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+            "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
+            "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
             "teacher_notes": {
-              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
-              "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
+              "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
+              "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
             },
             "id": "aus_l1_src_e",
-            "src": "",
-            "image": "",
-            "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
-            "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-            "studio_voice_label": "Dharawal Oral History of the 177…",
-            "question_badge": "Cross-Referencing"
+            "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
+            "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
+            "question_badge": "Reliability & Provenance"
           },
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
-              "type": "written",
-              "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
-              "date": "2020 (recounting 1770 oral tradition)",
-              "format": "written",
-              "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
-              "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
-              "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
-              "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
-              "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+              "title": "Source E (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
+              "type": "visual",
+              "src": "/images/gweagal_encounter.jpg",
+              "image": "/images/gweagal_encounter.jpg",
+              "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
+              "date": "April 1770",
+              "format": "visual",
+              "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
+              "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+              "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
+              "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
               "teacher_notes": {
-                "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
-                "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
+                "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
+                "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
               },
               "id": "aus_l1_src_e",
-              "src": "",
-              "image": "",
-              "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
-              "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-              "studio_voice_label": "Dharawal Oral History of the 177…",
-              "question_badge": "Cross-Referencing"
+              "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
+              "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
+              "question_badge": "Reliability & Provenance"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Across the globe in London, English judges measured land rights strictly by iron ploughs, stone walls, fences, and towns. Relying on Cook’s claims of wandering nomads, British lawyers ruled eastern Australia <strong><em>terra nullius</em></strong>, meaning nobody’s land in Latin.</p>\n<p class=\"prose-p\">That dry legal label rubbed out 65,000 years of <strong>First Nations care</strong> with a stroke of ink. Unlike in North America, the British Crown signed <strong>no treaties</strong> with any Aboriginal elders. One paper claim left First Nations peoples stripped of legal <strong>land rights</strong> for over two hundred years.</p>",
@@ -1536,25 +1536,27 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
-          "type": "visual",
-          "src": "/images/gweagal_encounter.jpg",
-          "image": "/images/gweagal_encounter.jpg",
-          "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
-          "date": "April 1770",
-          "format": "visual",
-          "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
-          "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-          "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
-          "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+          "title": "Source C (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
+          "type": "written",
+          "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
+          "date": "2020 (recounting 1770 oral tradition)",
+          "format": "written",
+          "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
+          "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
+          "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+          "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
+          "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
           "teacher_notes": {
-            "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
-            "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
+            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
+            "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
           },
           "id": "aus_l1_src_c",
-          "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
-          "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
-          "question_badge": "Reliability & Provenance"
+          "src": "",
+          "image": "",
+          "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
+          "studio_audio": "/audio/sources/australia/lesson_1_sC.mp3",
+          "studio_voice_label": "Dharawal Oral History of the 177…",
+          "question_badge": "Cross-Referencing"
         },
         {
           "letter": "D",
@@ -1580,27 +1582,25 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
-          "type": "written",
-          "author": "Dr Shayne Williams (Dharawal Elder / Educator)",
-          "date": "2020 (recounting 1770 oral tradition)",
-          "format": "written",
-          "caption": "Verbatim extract from Dharawal oral history recorded by Dr Shayne Williams on how Gweagal people tracked and resisted HMS Endeavour at Kamay (Botany Bay) in April 1770 (NSW Department of Education; quoted under UK CDPA 1988 s.30(1ZA)).",
-          "content": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to them, 'warra warra wai'... In fact, 'warra warra wai' means 'you are all dead'. So our people thought they were spirits...",
-          "context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
-          "model_answer": "It shows an organised coastal society using message sticks to track the Endeavour and actively defending Kamay with stones, spears, and warnings—directly disproving the legal myth that Australia was empty land (terra nullius).",
-          "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away.",
+          "title": "Source E (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
+          "type": "visual",
+          "src": "/images/gweagal_encounter.jpg",
+          "image": "/images/gweagal_encounter.jpg",
+          "author": "Sydney Parkinson (Botanical Draughtsman aboard HMS Endeavour)",
+          "date": "April 1770",
+          "format": "visual",
+          "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
+          "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
+          "model_answer": "Because Parkinson sketched on the spot, his drawing accurately records Gweagal bark canoes, gunyah shelters, spears, and shields before colonisation altered them. However, as a brief European observation during a tense landing, it cannot tell us the men’s names, beliefs, or how their community viewed the strangers.",
+          "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
           "teacher_notes": {
-            "source_context": "Passed down through Dharawal and Gweagal community memory at Kamay (Botany Bay), this oral history explains how coastal message sticks warned people of the Endeavour’s approach and why warriors shouted \"warra warra wai\" to turn the strangers away (NSW Dept of Education, 2020; CDPA 1988 s.30(1ZA)). **Class Discussion:** Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?",
-            "hinge_question": "Why do historians compare oral histories passed down by First Nations elders alongside Lieutenant Cook’s 1770 shipboard journal?"
+            "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
+            "hinge_question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
           },
           "id": "aus_l1_src_e",
-          "src": "",
-          "image": "",
-          "question": "How does this Dharawal oral history challenge the British claim that Captain Cook \"discovered\" an empty, uninhabited land?",
-          "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
-          "studio_voice_label": "Dharawal Oral History of the 177…",
-          "question_badge": "Cross-Referencing"
+          "image_alt": "April 1770 eyewitness pencil sketches at Kamay (Botany Bay) by Endeavour draughtsman Sydney Parkinson depicting two Gweagal warriors with spear and shield beside bark gunyahs and tied bark canoes (British Library Add MS 9345).",
+          "question": "As an eyewitness pencil sketch made by Endeavour artist Sydney Parkinson, what makes this drawing valuable evidence of Gweagal life in April 1770, and what perspective is missing from it?",
+          "question_badge": "Reliability & Provenance"
         }
       ],
       "tasks": [

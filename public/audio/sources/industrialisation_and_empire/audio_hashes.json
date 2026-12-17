@@ -22,13 +22,6 @@
       "badge": "Evidence of Elizabeth Bentley to…",
       "updatedAt": "2026-12-06T07:25:16.963Z"
     },
-    "lesson_3_sC": {
-      "hash": "9d1488027c51743a",
-      "bytes": 120908,
-      "voiceKey": "male_historian",
-      "badge": "Edwin Chadwick (1842)",
-      "updatedAt": "2026-11-23T23:07:27.169Z"
-    },
     "lesson_4_sB": {
       "hash": "3d1a36bd85df3b12",
       "bytes": 84428,
@@ -78,13 +71,6 @@
       "badge": "George Loveless (1834)",
       "updatedAt": "2026-11-23T23:11:18.287Z"
     },
-    "lesson_5_sC": {
-      "hash": "6828541da4103c74",
-      "bytes": 141740,
-      "voiceKey": "female_historian",
-      "badge": "William Cuffay’s Speech from the…",
-      "updatedAt": "2026-12-06T07:25:33.279Z"
-    },
     "lesson_3_sB": {
       "hash": "2bd16d9ffd3830f8",
       "bytes": 149036,
@@ -92,7 +78,21 @@
       "badge": "\"A Sanitary Remonstrance\" by 54…",
       "updatedAt": "2026-12-06T07:25:17.535Z"
     },
+    "lesson_3_sD": {
+      "hash": "9d1488027c51743a",
+      "bytes": 120908,
+      "voiceKey": "male_historian",
+      "badge": "Edwin Chadwick (1842)",
+      "updatedAt": "2026-11-23T23:07:27.169Z"
+    },
     "lesson_5_sB": {
+      "hash": "6828541da4103c74",
+      "bytes": 141740,
+      "voiceKey": "female_historian",
+      "badge": "William Cuffay’s Speech from the…",
+      "updatedAt": "2026-12-06T07:25:33.279Z"
+    },
+    "lesson_5_sD": {
       "hash": "d22192020a39859a",
       "bytes": 165836,
       "voiceKey": "female_historian",

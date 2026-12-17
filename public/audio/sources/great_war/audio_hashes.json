@@ -1,13 +1,6 @@
 {
   "unitId": "great_war",
   "clips": {
-    "lesson_2_sE": {
-      "hash": "6c1b84d4d05df28e99b95db76f525d663bc5595a55ad010a7fcc914ab40ac9be",
-      "bytes": 178892,
-      "voiceKey": "ww1_british_officer",
-      "badge": "David Lloyd George (1911)",
-      "updatedAt": "2026-11-19T22:34:57.666Z"
-    },
     "lesson_3_sC": {
       "hash": "6d14c3e399c7aedb3740fbe148f022eb9697e428e98c5aa4a19ea87050e57ca2",
       "bytes": 130988,
@@ -21,13 +14,6 @@
       "voiceKey": "male_historian",
       "badge": "Jean Jaurès (25 July 1914)",
       "updatedAt": "2026-12-06T11:17:24.504Z"
-    },
-    "lesson_6_sD": {
-      "hash": "feb6d5296f924d1f23a7b23d284af7aa3f6121a332f59bea1ecf58a07fc5bdae",
-      "bytes": 132140,
-      "voiceKey": "female_historian",
-      "badge": "Bertha von Suttner (1906)",
-      "updatedAt": "2026-12-06T11:17:19.081Z"
     },
     "lesson_1_sC": {
       "hash": "75de310e1ce552889647cf38c388114f5b895a4d6cc9b9715899806e0aa86c1d",
@@ -50,27 +36,6 @@
       "badge": "Admiralty Return (1914)",
       "updatedAt": "2026-11-19T22:35:11.280Z"
     },
-    "lesson_4_sB": {
-      "hash": "8bc28b38c09b19433a273434309c2667dff9e81ccfb247fc70125b2a7c634066",
-      "bytes": 167180,
-      "voiceKey": "male_historian",
-      "badge": "Franco-Russian Pact (1894)",
-      "updatedAt": "2026-11-19T22:35:11.754Z"
-    },
-    "lesson_6_sC": {
-      "hash": "15a8b1b6a5caa824394dc4a849d5978bc280a7dd07cf222e30311d559348bdcb",
-      "bytes": 150860,
-      "voiceKey": "male_historian",
-      "badge": "Fischer Thesis · Fritz Fischer",
-      "updatedAt": "2026-11-19T22:35:12.207Z"
-    },
-    "lesson_6_sB": {
-      "hash": "941f378822288a3979ff9dc317909a5818935f3b22e62d9eed8b95dd6ab171b1",
-      "bytes": 143660,
-      "voiceKey": "female_historian",
-      "badge": "Modern View · Christopher Clark",
-      "updatedAt": "2026-11-19T22:36:17.565Z"
-    },
     "lesson_1_sE": {
       "hash": "f1e1d4f6446824c3c6edb4d4ecb4ebedd1d377d2e5862cb75f678bd22bbd8679",
       "bytes": 206060,
@@ -78,40 +43,12 @@
       "badge": "Secret Reinsurance Treaty (1887)",
       "updatedAt": "2026-11-19T22:37:06.697Z"
     },
-    "lesson_2_sB": {
-      "hash": "6b6e67432a43921a25c7ec77e80139cc5b6f296b63650fb8026db479d88e8973",
-      "bytes": 123692,
-      "voiceKey": "ww1_german_voice",
-      "badge": "Bernhard von Bülow (1897)",
-      "updatedAt": "2026-11-19T22:37:07.136Z"
-    },
-    "lesson_2_sD": {
-      "hash": "c7c2419ca255007f65490e8c8d34bfaaa8d51511abbbd8af29b7275b04aa5358",
-      "bytes": 122348,
-      "voiceKey": "ww1_german_voice",
-      "badge": "Kaiser Wilhelm II (1905)",
-      "updatedAt": "2026-11-19T22:37:07.526Z"
-    },
     "lesson_3_sB": {
       "hash": "7fe0b724db5a15f5a35844c564d5214bdd3abbe079a1cdd05e1f106166e1dc4d",
       "bytes": 165740,
       "voiceKey": "ww1_german_voice",
       "badge": "Admiral Tirpitz · Naval Law (1900)",
       "updatedAt": "2026-11-19T22:37:07.975Z"
-    },
-    "lesson_4_sA": {
-      "hash": "b9d6a4fb47a521b17b2effa6d295da97cab8ef2ba8b9664368ab3620fd2400ca",
-      "bytes": 193580,
-      "voiceKey": "ww1_german_voice",
-      "badge": "Dual Alliance Treaty (1879)",
-      "updatedAt": "2026-11-19T22:37:08.479Z"
-    },
-    "lesson_4_sC": {
-      "hash": "75cd8e96409ca36cc1d9bfa11b83580a5a67c48cdb4ea1b7e43ea4ab816ca7d8",
-      "bytes": 76844,
-      "voiceKey": "female_historian",
-      "badge": "M. Edith Durham (1914)",
-      "updatedAt": "2026-12-06T11:17:17.927Z"
     },
     "lesson_5_sB": {
       "hash": "3c0574d84ce9430abbc542fb41ac476b45e939355f318cf4f1e4b0e8fb8f56dd",
@@ -126,13 +63,6 @@
       "voiceKey": "ww1_german_voice",
       "badge": "Vienna Ultimatum (23 July 1914)",
       "updatedAt": "2026-11-19T22:37:09.917Z"
-    },
-    "lesson_6_sA": {
-      "hash": "52a3c9a0aebc7f4a5c0f431531414b6fed8108ee6a691384075c48c046aa6844",
-      "bytes": 204812,
-      "voiceKey": "ww1_german_voice",
-      "badge": "Admiral von Müller Diary (1912)",
-      "updatedAt": "2026-11-19T22:37:10.444Z"
     },
     "root_assessments_3_s2": {
       "hash": "9c49786e86bdb948",
@@ -155,12 +85,82 @@
       "badge": "Alsace-Lorraine Protest (1871)",
       "updatedAt": "2026-12-06T11:17:21.281Z"
     },
+    "lesson_2_sB": {
+      "hash": "6b6e67432a43921a25c7ec77e80139cc5b6f296b63650fb8026db479d88e8973",
+      "bytes": 123692,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Bernhard von Bülow (1897)",
+      "updatedAt": "2026-11-19T22:37:07.136Z"
+    },
     "lesson_2_sC": {
+      "hash": "c7c2419ca255007f65490e8c8d34bfaaa8d51511abbbd8af29b7275b04aa5358",
+      "bytes": 122348,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Kaiser Wilhelm II (1905)",
+      "updatedAt": "2026-11-19T22:37:07.526Z"
+    },
+    "lesson_2_sD": {
       "hash": "b035a5689f34afa304a476ef24ef2920cb5ade59b66f2818e8fd679d5d355f5c",
       "bytes": 114476,
       "voiceKey": "male_historian",
       "badge": "Samuel Maharero (1904)",
       "updatedAt": "2026-12-06T11:17:23.266Z"
+    },
+    "lesson_2_sE": {
+      "hash": "6c1b84d4d05df28e99b95db76f525d663bc5595a55ad010a7fcc914ab40ac9be",
+      "bytes": 178892,
+      "voiceKey": "ww1_british_officer",
+      "badge": "David Lloyd George (1911)",
+      "updatedAt": "2026-11-19T22:34:57.666Z"
+    },
+    "lesson_4_sA": {
+      "hash": "b9d6a4fb47a521b17b2effa6d295da97cab8ef2ba8b9664368ab3620fd2400ca",
+      "bytes": 193580,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Dual Alliance Treaty (1879)",
+      "updatedAt": "2026-11-19T22:37:08.479Z"
+    },
+    "lesson_4_sB": {
+      "hash": "8bc28b38c09b19433a273434309c2667dff9e81ccfb247fc70125b2a7c634066",
+      "bytes": 167180,
+      "voiceKey": "male_historian",
+      "badge": "Franco-Russian Pact (1894)",
+      "updatedAt": "2026-11-19T22:35:11.754Z"
+    },
+    "lesson_4_sC": {
+      "hash": "75cd8e96409ca36cc1d9bfa11b83580a5a67c48cdb4ea1b7e43ea4ab816ca7d8",
+      "bytes": 76844,
+      "voiceKey": "female_historian",
+      "badge": "M. Edith Durham (1914)",
+      "updatedAt": "2026-12-06T11:17:17.927Z"
+    },
+    "lesson_6_sA": {
+      "hash": "15a8b1b6a5caa824394dc4a849d5978bc280a7dd07cf222e30311d559348bdcb",
+      "bytes": 150860,
+      "voiceKey": "male_historian",
+      "badge": "Fischer Thesis · Fritz Fischer",
+      "updatedAt": "2026-11-19T22:35:12.207Z"
+    },
+    "lesson_6_sB": {
+      "hash": "941f378822288a3979ff9dc317909a5818935f3b22e62d9eed8b95dd6ab171b1",
+      "bytes": 143660,
+      "voiceKey": "female_historian",
+      "badge": "Modern View · Christopher Clark",
+      "updatedAt": "2026-11-19T22:36:17.565Z"
+    },
+    "lesson_6_sC": {
+      "hash": "feb6d5296f924d1f23a7b23d284af7aa3f6121a332f59bea1ecf58a07fc5bdae",
+      "bytes": 132140,
+      "voiceKey": "female_historian",
+      "badge": "Bertha von Suttner (1906)",
+      "updatedAt": "2026-12-06T11:17:19.081Z"
+    },
+    "lesson_6_sD": {
+      "hash": "52a3c9a0aebc7f4a5c0f431531414b6fed8108ee6a691384075c48c046aa6844",
+      "bytes": 204812,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Admiral von Müller Diary (1912)",
+      "updatedAt": "2026-11-19T22:37:10.444Z"
     }
   }
 }

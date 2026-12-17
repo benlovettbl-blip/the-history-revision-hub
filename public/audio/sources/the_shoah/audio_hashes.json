@@ -22,20 +22,6 @@
       "badge": "Survivor Testimony · Roza Robota",
       "updatedAt": "2026-11-20T17:02:08.665Z"
     },
-    "lesson_6_sC": {
-      "hash": "fc38bd26f23e35a8",
-      "bytes": 128972,
-      "voiceKey": "male_historian",
-      "badge": "Otto Rosenberg · Sinti Testimony",
-      "updatedAt": "2026-12-06T11:28:30.534Z"
-    },
-    "lesson_6_sE": {
-      "hash": "4764b5655cafd1fc",
-      "bytes": 218732,
-      "voiceKey": "female_historian",
-      "badge": "Danish Bishops Protest (Oct 1943)",
-      "updatedAt": "2026-11-20T17:02:09.765Z"
-    },
     "lesson_7_sD": {
       "hash": "98c1ca64c66d89c8",
       "bytes": 177548,
@@ -155,6 +141,20 @@
       "badge": "Höfle Telegram (Jan 1943)",
       "updatedAt": "2026-11-20T17:02:33.814Z"
     },
+    "lesson_7_sA": {
+      "hash": "039fb2be87406782",
+      "bytes": 202892,
+      "voiceKey": "male_historian",
+      "badge": "Elie Wiesel · Eyewitness Testimony",
+      "updatedAt": "2026-11-20T17:02:36.017Z"
+    },
+    "lesson_1_sA": {
+      "hash": "1b77b4d3ca39a2c9",
+      "bytes": 163052,
+      "voiceKey": "female_historian",
+      "badge": "Pauline Wengeroff Memoir (1910)",
+      "updatedAt": "2026-12-06T11:28:39.902Z"
+    },
     "lesson_6_sA": {
       "hash": "51b523ec64fc3c24",
       "bytes": 175820,
@@ -169,26 +169,26 @@
       "badge": "Paris Police Record (July 1942)",
       "updatedAt": "2026-11-20T17:02:34.873Z"
     },
+    "lesson_6_sC": {
+      "hash": "fc38bd26f23e35a8",
+      "bytes": 128972,
+      "voiceKey": "male_historian",
+      "badge": "Otto Rosenberg · Sinti Testimony",
+      "updatedAt": "2026-12-06T11:28:30.534Z"
+    },
     "lesson_6_sD": {
+      "hash": "4764b5655cafd1fc",
+      "bytes": 218732,
+      "voiceKey": "female_historian",
+      "badge": "Danish Bishops Protest (Oct 1943)",
+      "updatedAt": "2026-11-20T17:02:09.765Z"
+    },
+    "lesson_6_sE": {
       "hash": "537f5372d9fc5db1",
       "bytes": 205772,
       "voiceKey": "male_historian",
       "badge": "Chiune Sugihara Memoir (1940)",
       "updatedAt": "2026-11-20T17:02:35.431Z"
-    },
-    "lesson_7_sA": {
-      "hash": "039fb2be87406782",
-      "bytes": 202892,
-      "voiceKey": "male_historian",
-      "badge": "Elie Wiesel · Eyewitness Testimony",
-      "updatedAt": "2026-11-20T17:02:36.017Z"
-    },
-    "lesson_1_sA": {
-      "hash": "1b77b4d3ca39a2c9",
-      "bytes": 163052,
-      "voiceKey": "female_historian",
-      "badge": "Pauline Wengeroff Memoir (1910)",
-      "updatedAt": "2026-12-06T11:28:39.902Z"
     }
   }
 }

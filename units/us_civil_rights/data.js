@@ -2265,7 +2265,8 @@ window.UNIT_DATA = {
           "Separate Schools Outlawed",
           "White Resistance Rises",
           "Open-Casket Shock",
-          "From Courts to Protest"
+          "From Courts to Protest",
+          "Mass Action Needed"
         ],
         "cards": [
           {
@@ -2632,7 +2633,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[2.1]</span> On 1 December 1955 in Montgomery, Alabama, seamstress <strong>Rosa Parks</strong> refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained <strong>NAACP</strong> branch worker who had studied non-violent protest.</p>\n<p>Behind the scenes, Black women had planned a boycott for months. That very night, teacher <strong>Jo Ann Robinson</strong> and the Women’s Political Council copied 52,000 leaflets at college. Their flyers urged every Black rider off city buses on Monday 5 December.</p>",
           "content": "<p><span class=\"para-ref\">[2.1]</span> On 1 December 1955 in Montgomery, Alabama, seamstress <strong>Rosa Parks</strong> refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained <strong>NAACP</strong> branch worker who had studied non-violent protest.</p>\n<p>Behind the scenes, Black women had planned a boycott for months. That very night, teacher <strong>Jo Ann Robinson</strong> and the Women’s Political Council copied 52,000 leaflets at college. Their flyers urged every Black rider off city buses on Monday 5 December.</p>",
           "body": "<p><span class=\"para-ref\">[2.1]</span> On 1 December 1955 in Montgomery, Alabama, seamstress <strong>Rosa Parks</strong> refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained <strong>NAACP</strong> branch worker who had studied non-violent protest.</p>\n<p>Behind the scenes, Black women had planned a boycott for months. That very night, teacher <strong>Jo Ann Robinson</strong> and the Women’s Political Council copied 52,000 leaflets at college. Their flyers urged every Black rider off city buses on Monday 5 December.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_montgomery_little_rock_source_a",
+              "letter": "A",
+              "type": "Leaflet",
+              "text_type": "leaflet",
+              "title": "Source A (Leaflet): Women’s Political Council Boycott Flyer (2 December 1955)",
+              "text": "\"Don’t ride the bus to work, to town, to school, or any place Monday, December 5. Another Negro woman has been arrested and put in jail because she refused to give up her bus seat.\"",
+              "citation": "Mimeographed leaflet drafted by Jo Ann Robinson and the Women’s Political Council, Montgomery, 2 December 1955.",
+              "provenance": "Mimeographed leaflet drafted by Jo Ann Robinson and the Women’s Political Council, Montgomery, 2 December 1955.",
+              "context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines.",
+              "question": "Why did Jo Ann Robinson’s flyer matter as much to the boycott’s success as Rosa Parks’s original arrest?",
+              "disciplinary_focus": "Organisational Evidence",
+              "question_badge": "Organisational Evidence",
+              "model_answer": "Without the Women’s Political Council printing and handing out 52,000 leaflets overnight, Parks’s arrest could have remained an isolated court case instead of an instant citywide boycott.",
+              "source_context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines. **Class Discussion:** Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?",
+              "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines. **Class Discussion:** Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?",
+                "discussion_question": "Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?"
+              },
+              "studio_voice_label": "Women’s Political Council Boycot…"
+            }
+          ],
           "image": "/images/usa/kt1/usa_l03_b0_rosa_parks_ed_nixon_trial_1955.jpg",
           "image_alt": "Rosa Parks escorted to court by E. D. Nixon in Montgomery, 5 December 1955",
           "caption": "Rosa Parks arriving at Montgomery Municipal Court alongside local NAACP leader E. D. Nixon (5 December 1955, Public Domain).",
@@ -2731,7 +2755,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[2.2]</span> Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the <strong>Montgomery Improvement Association (MIA)</strong> under pastor <strong>Martin Luther King Jr.</strong> Volunteers ran a 300-car share network from Black churches.</p>\n<p>White mobs bombed King’s porch and police jailed eighty-nine leaders. Even so, walkers held out for 381 days while NAACP lawyers fought in court. In November 1956, the Supreme Court backed <strong>Browder v. Gayle</strong>, and mixed buses ran on 21 December.</p>",
           "content": "<p><span class=\"para-ref\">[2.2]</span> Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the <strong>Montgomery Improvement Association (MIA)</strong> under pastor <strong>Martin Luther King Jr.</strong> Volunteers ran a 300-car share network from Black churches.</p>\n<p>White mobs bombed King’s porch and police jailed eighty-nine leaders. Even so, walkers held out for 381 days while NAACP lawyers fought in court. In November 1956, the Supreme Court backed <strong>Browder v. Gayle</strong>, and mixed buses ran on 21 December.</p>",
           "body": "<p><span class=\"para-ref\">[2.2]</span> Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the <strong>Montgomery Improvement Association (MIA)</strong> under pastor <strong>Martin Luther King Jr.</strong> Volunteers ran a 300-car share network from Black churches.</p>\n<p>White mobs bombed King’s porch and police jailed eighty-nine leaders. Even so, walkers held out for 381 days while NAACP lawyers fought in court. In November 1956, the Supreme Court backed <strong>Browder v. Gayle</strong>, and mixed buses ran on 21 December.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_montgomery_little_rock_source_b",
+              "letter": "B",
+              "type": "Flyer",
+              "text_type": "flyer",
+              "title": "Source B (Flyer): MIA Instructions for Riding Integrated Buses (December 1956)",
+              "text": "\"Negroes Can Now Sit Anywhere on Buses! Be good Americans—be calm, be quiet, be friendly, be prayerful, — but be FREE!\"",
+              "citation": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
+              "provenance": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
+              "context": "When buses integrated on 21 December 1956, segregationists fired shots into buses and bombed four Black churches.",
+              "question": "Why did MIA leaders print strict behaviour rules for Black passengers boarding integrated buses in December 1956?",
+              "disciplinary_focus": "Author’s Purpose",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "Boycott leaders urged riders to stay calm and friendly so white segregationists could not blame Black passengers if violence broke out on desegregated buses.",
+              "source_context": "When buses integrated on 21 December 1956, segregationists fired shots into buses and bombed four Black churches. **Class Discussion:** Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?",
+              "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sB.mp3",
+              "teacher_notes": {
+                "source_context": "When buses integrated on 21 December 1956, segregationists fired shots into buses and bombed four Black churches. **Class Discussion:** Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?",
+                "discussion_question": "Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?"
+              },
+              "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+              "caption": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
+              "studio_voice_label": "MIA Instructions for Riding Inte…",
+              "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg"
+            }
+          ],
           "image": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
           "image_alt": "Coretta Scott King greeting Martin Luther King Jr. outside Montgomery court, March 1956",
           "caption": "Coretta Scott King greets Dr Martin Luther King Jr. after his March 1956 boycott trial in Montgomery (Public Domain)."
@@ -2745,7 +2795,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[2.3]</span> In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor <strong>Orval Faubus</strong> sent the Arkansas <strong>National Guard</strong> to block the <strong>Little Rock Nine</strong>.</p>\n<p>On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together. Alone at the school gates, she walked calmly past armed guards and a screaming white crowd. TV crews beamed those scenes worldwide, handing Soviet media an easy taunt.</p>",
           "content": "<p><span class=\"para-ref\">[2.3]</span> In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor <strong>Orval Faubus</strong> sent the Arkansas <strong>National Guard</strong> to block the <strong>Little Rock Nine</strong>.</p>\n<p>On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together. Alone at the school gates, she walked calmly past armed guards and a screaming white crowd. TV crews beamed those scenes worldwide, handing Soviet media an easy taunt.</p>",
           "body": "<p><span class=\"para-ref\">[2.3]</span> In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor <strong>Orval Faubus</strong> sent the Arkansas <strong>National Guard</strong> to block the <strong>Little Rock Nine</strong>.</p>\n<p>On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together. Alone at the school gates, she walked calmly past armed guards and a screaming white crowd. TV crews beamed those scenes worldwide, handing Soviet media an easy taunt.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_montgomery_little_rock_source_c",
+              "letter": "C",
+              "type": "Oral Memory",
+              "text_type": "oral memory",
+              "title": "Source C (Oral Memory): Elizabeth Eckford Faces the Mob Outside Central High (4 September 1957)",
+              "text": "\"I walked up to the guard who had let the white students in. He didn’t move. When I tried to squeeze past him, he raised his bayonet, and then the other guards closed their ranks.\"",
+              "citation": "Elizabeth Eckford’s later recollection of 4 September 1957 in Little Rock, Arkansas (from Daisy Bates, The Long Shadow of Little Rock, 1962).",
+              "provenance": "Elizabeth Eckford’s later recollection of 4 September 1957 in Little Rock, Arkansas (from Daisy Bates, The Long Shadow of Little Rock, 1962).",
+              "context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers.",
+              "question": "How does Eckford’s eyewitness account challenge Governor Faubus’s claim that he called out the National Guard purely to \"keep peace\"?",
+              "disciplinary_focus": "Cross-Referencing",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "Eckford describes National Guardsmen letting white students straight through while raising bayonets only against her, showing the troops enforced segregation rather than neutral safety.",
+              "source_context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers. **Class Discussion:** How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?",
+              "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sC.mp3",
+              "teacher_notes": {
+                "source_context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers. **Class Discussion:** How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?",
+                "discussion_question": "How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?"
+              },
+              "studio_voice_label": "Elizabeth Eckford Faces the Mob…"
+            }
+          ],
           "image": "/images/usa/kt1/usa_l02_b2_eisenhower_faubus_newport_1957.jpg",
           "image_alt": "President Dwight Eisenhower meeting Arkansas Governor Orval Faubus at Newport, September 1957",
           "caption": "President Dwight D. Eisenhower (left) meeting Arkansas Governor Orval Faubus in Newport, Rhode Island (14 September 1957, NARA, Public Domain)."
@@ -2759,7 +2832,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[2.4]</span> President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door.</p>\n<p>That night, Eisenhower warned on TV that \"mob rule cannot be allowed to override the decisions of our courts.\" He took federal command of the Arkansas Guard and sent 1,000 soldiers of the <strong>101st Airborne</strong> to walk the nine pupils inside.</p>",
           "content": "<p><span class=\"para-ref\">[2.4]</span> President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door.</p>\n<p>That night, Eisenhower warned on TV that \"mob rule cannot be allowed to override the decisions of our courts.\" He took federal command of the Arkansas Guard and sent 1,000 soldiers of the <strong>101st Airborne</strong> to walk the nine pupils inside.</p>",
           "body": "<p><span class=\"para-ref\">[2.4]</span> President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door.</p>\n<p>That night, Eisenhower warned on TV that \"mob rule cannot be allowed to override the decisions of our courts.\" He took federal command of the Arkansas Guard and sent 1,000 soldiers of the <strong>101st Airborne</strong> to walk the nine pupils inside.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_montgomery_little_rock_source_d",
+              "letter": "D",
+              "type": "TV Broadcast",
+              "text_type": "tv broadcast",
+              "title": "Source D (TV Broadcast): President Dwight Eisenhower Explains Sending Troops (24 September 1957)",
+              "text": "\"Mob rule cannot be allowed to override the decisions of our courts. I have today issued an executive order directing the use of troops under federal authority to aid in the execution of federal law at Little Rock.\"",
+              "citation": "President Dwight D. Eisenhower, Radio and Television Address to the American People, 24 September 1957.",
+              "provenance": "President Dwight D. Eisenhower, Radio and Television Address to the American People, 24 September 1957.",
+              "context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly.",
+              "question": "According to Eisenhower’s speech, was his main motive racial equality or protecting federal court authority?",
+              "disciplinary_focus": "Motive & Limits",
+              "question_badge": "Motive & Limits",
+              "model_answer": "Eisenhower focuses on defeating \"mob rule\" and enforcing \"federal law\" rather than praising racial integration, showing he intervened primarily to defend presidential and court authority.",
+              "source_context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly. **Class Discussion:** Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?",
+              "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sD.mp3",
+              "teacher_notes": {
+                "source_context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly. **Class Discussion:** Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?",
+                "discussion_question": "Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?"
+              },
+              "studio_voice_label": "President Dwight Eisenhower Expl…"
+            }
+          ],
           "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
           "image_alt": "101st Airborne Division paratroopers escorting Little Rock Nine students outside Central High School, 1957",
           "caption": "US Army 101st Airborne Division paratroopers escorting Little Rock Nine students at Central High School (September 1957, US Army / Public Domain)."
@@ -2773,7 +2869,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[2.5]</span> Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor Faubus shut all Little Rock high schools for one year.</p>\n<p>Still, Montgomery and Little Rock reshaped tactics for good. A long <strong>bus boycott</strong> hit white business profits hard. Meanwhile, TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law.</p>",
           "content": "<p><span class=\"para-ref\">[2.5]</span> Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor Faubus shut all Little Rock high schools for one year.</p>\n<p>Still, Montgomery and Little Rock reshaped tactics for good. A long <strong>bus boycott</strong> hit white business profits hard. Meanwhile, TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law.</p>",
           "body": "<p><span class=\"para-ref\">[2.5]</span> Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor Faubus shut all Little Rock high schools for one year.</p>\n<p>Still, Montgomery and Little Rock reshaped tactics for good. A long <strong>bus boycott</strong> hit white business profits hard. Meanwhile, TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_montgomery_little_rock_source_e",
+              "letter": "E",
+              "type": "Photograph",
+              "text_type": "photograph",
+              "title": "Source E (Photograph): Rosa Parks Being Fingerprinted at Montgomery Police Station (22 February 1956)",
+              "text": "Archival police photograph showing seamstress Rosa Parks having her fingerprints recorded by Montgomery deputy sheriff D. H. Lackey during the mass boycott arrests.",
+              "citation": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+              "provenance": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+              "context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders.",
+              "question": "What does Parks’s calm manner in this police photograph reveal about how boycott leaders met arrest?",
+              "disciplinary_focus": "Reliability & Provenance",
+              "question_badge": "Reliability & Provenance",
+              "model_answer": "Rosa Parks stands composed in a smart suit while being fingerprinted in February 1956, showing how disciplined NAACP activists used arrest and court challenges rather than shrinking from police pressure.",
+              "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
+              "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sE.mp3",
+              "teacher_notes": {
+                "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
+                "discussion_question": "Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?"
+              },
+              "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
+              "caption": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+              "studio_voice_label": "Rosa Parks Being Fingerprinted a…",
+              "src": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg"
+            }
+          ],
           "concept_widget": {
             "layout": "domino",
             "placement": "post_stage_5",
@@ -2813,33 +2935,9 @@ window.UNIT_DATA = {
         {
           "id": "l2_montgomery_little_rock_source_a",
           "letter": "A",
-          "type": "Photograph",
-          "text_type": "photograph",
-          "title": "Source A (Photograph): Rosa Parks Being Fingerprinted at Montgomery Police Station (22 February 1956)",
-          "text": "Archival police photograph showing seamstress Rosa Parks having her fingerprints recorded by Montgomery deputy sheriff D. H. Lackey during the mass boycott arrests.",
-          "citation": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
-          "provenance": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
-          "context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders.",
-          "question": "What does Parks’s calm manner in this police photograph reveal about how boycott leaders met arrest?",
-          "disciplinary_focus": "Reliability & Provenance",
-          "question_badge": "Reliability & Provenance",
-          "model_answer": "Rosa Parks stands composed in a smart suit while being fingerprinted in February 1956, showing how disciplined NAACP activists used arrest and court challenges rather than shrinking from police pressure.",
-          "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
-          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sA.mp3",
-          "teacher_notes": {
-            "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
-            "discussion_question": "Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?"
-          },
-          "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-          "caption": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
-          "studio_voice_label": "Rosa Parks Being Fingerprinted a…"
-        },
-        {
-          "id": "l2_montgomery_little_rock_source_b",
-          "letter": "B",
           "type": "Leaflet",
           "text_type": "leaflet",
-          "title": "Source B (Leaflet): Women’s Political Council Boycott Flyer (2 December 1955)",
+          "title": "Source A (Leaflet): Women’s Political Council Boycott Flyer (2 December 1955)",
           "text": "\"Don’t ride the bus to work, to town, to school, or any place Monday, December 5. Another Negro woman has been arrested and put in jail because she refused to give up her bus seat.\"",
           "citation": "Mimeographed leaflet drafted by Jo Ann Robinson and the Women’s Political Council, Montgomery, 2 December 1955.",
           "provenance": "Mimeographed leaflet drafted by Jo Ann Robinson and the Women’s Political Council, Montgomery, 2 December 1955.",
@@ -2849,7 +2947,7 @@ window.UNIT_DATA = {
           "question_badge": "Organisational Evidence",
           "model_answer": "Without the Women’s Political Council printing and handing out 52,000 leaflets overnight, Parks’s arrest could have remained an isolated court case instead of an instant citywide boycott.",
           "source_context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines. **Class Discussion:** Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?",
-          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sB.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sA.mp3",
           "teacher_notes": {
             "source_context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines. **Class Discussion:** Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?",
             "discussion_question": "Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?"
@@ -2857,11 +2955,11 @@ window.UNIT_DATA = {
           "studio_voice_label": "Women’s Political Council Boycot…"
         },
         {
-          "id": "l2_montgomery_little_rock_source_c",
-          "letter": "C",
+          "id": "l2_montgomery_little_rock_source_b",
+          "letter": "B",
           "type": "Flyer",
           "text_type": "flyer",
-          "title": "Source C (Flyer): MIA Instructions for Riding Integrated Buses (December 1956)",
+          "title": "Source B (Flyer): MIA Instructions for Riding Integrated Buses (December 1956)",
           "text": "\"Negroes Can Now Sit Anywhere on Buses! Be good Americans—be calm, be quiet, be friendly, be prayerful, — but be FREE!\"",
           "citation": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
           "provenance": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
@@ -2871,21 +2969,22 @@ window.UNIT_DATA = {
           "question_badge": "Author’s Purpose",
           "model_answer": "Boycott leaders urged riders to stay calm and friendly so white segregationists could not blame Black passengers if violence broke out on desegregated buses.",
           "source_context": "When buses integrated on 21 December 1956, segregationists fired shots into buses and bombed four Black churches. **Class Discussion:** Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?",
-          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sC.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sB.mp3",
           "teacher_notes": {
             "source_context": "When buses integrated on 21 December 1956, segregationists fired shots into buses and bombed four Black churches. **Class Discussion:** Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?",
             "discussion_question": "Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?"
           },
           "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
           "caption": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
-          "studio_voice_label": "MIA Instructions for Riding Inte…"
+          "studio_voice_label": "MIA Instructions for Riding Inte…",
+          "src": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg"
         },
         {
-          "id": "l2_montgomery_little_rock_source_d",
-          "letter": "D",
+          "id": "l2_montgomery_little_rock_source_c",
+          "letter": "C",
           "type": "Oral Memory",
           "text_type": "oral memory",
-          "title": "Source D (Oral Memory): Elizabeth Eckford Faces the Mob Outside Central High (4 September 1957)",
+          "title": "Source C (Oral Memory): Elizabeth Eckford Faces the Mob Outside Central High (4 September 1957)",
           "text": "\"I walked up to the guard who had let the white students in. He didn’t move. When I tried to squeeze past him, he raised his bayonet, and then the other guards closed their ranks.\"",
           "citation": "Elizabeth Eckford’s later recollection of 4 September 1957 in Little Rock, Arkansas (from Daisy Bates, The Long Shadow of Little Rock, 1962).",
           "provenance": "Elizabeth Eckford’s later recollection of 4 September 1957 in Little Rock, Arkansas (from Daisy Bates, The Long Shadow of Little Rock, 1962).",
@@ -2895,7 +2994,7 @@ window.UNIT_DATA = {
           "question_badge": "Cross-Referencing",
           "model_answer": "Eckford describes National Guardsmen letting white students straight through while raising bayonets only against her, showing the troops enforced segregation rather than neutral safety.",
           "source_context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers. **Class Discussion:** How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?",
-          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sD.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sC.mp3",
           "teacher_notes": {
             "source_context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers. **Class Discussion:** How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?",
             "discussion_question": "How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?"
@@ -2903,11 +3002,11 @@ window.UNIT_DATA = {
           "studio_voice_label": "Elizabeth Eckford Faces the Mob…"
         },
         {
-          "id": "l2_montgomery_little_rock_source_e",
-          "letter": "E",
+          "id": "l2_montgomery_little_rock_source_d",
+          "letter": "D",
           "type": "TV Broadcast",
           "text_type": "tv broadcast",
-          "title": "Source E (TV Broadcast): President Dwight Eisenhower Explains Sending Troops (24 September 1957)",
+          "title": "Source D (TV Broadcast): President Dwight Eisenhower Explains Sending Troops (24 September 1957)",
           "text": "\"Mob rule cannot be allowed to override the decisions of our courts. I have today issued an executive order directing the use of troops under federal authority to aid in the execution of federal law at Little Rock.\"",
           "citation": "President Dwight D. Eisenhower, Radio and Television Address to the American People, 24 September 1957.",
           "provenance": "President Dwight D. Eisenhower, Radio and Television Address to the American People, 24 September 1957.",
@@ -2917,12 +3016,37 @@ window.UNIT_DATA = {
           "question_badge": "Motive & Limits",
           "model_answer": "Eisenhower focuses on defeating \"mob rule\" and enforcing \"federal law\" rather than praising racial integration, showing he intervened primarily to defend presidential and court authority.",
           "source_context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly. **Class Discussion:** Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?",
-          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sE.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sD.mp3",
           "teacher_notes": {
             "source_context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly. **Class Discussion:** Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?",
             "discussion_question": "Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?"
           },
           "studio_voice_label": "President Dwight Eisenhower Expl…"
+        },
+        {
+          "id": "l2_montgomery_little_rock_source_e",
+          "letter": "E",
+          "type": "Photograph",
+          "text_type": "photograph",
+          "title": "Source E (Photograph): Rosa Parks Being Fingerprinted at Montgomery Police Station (22 February 1956)",
+          "text": "Archival police photograph showing seamstress Rosa Parks having her fingerprints recorded by Montgomery deputy sheriff D. H. Lackey during the mass boycott arrests.",
+          "citation": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+          "provenance": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+          "context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders.",
+          "question": "What does Parks’s calm manner in this police photograph reveal about how boycott leaders met arrest?",
+          "disciplinary_focus": "Reliability & Provenance",
+          "question_badge": "Reliability & Provenance",
+          "model_answer": "Rosa Parks stands composed in a smart suit while being fingerprinted in February 1956, showing how disciplined NAACP activists used arrest and court challenges rather than shrinking from police pressure.",
+          "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
+          "studio_audio": "/audio/sources/us_civil_rights/l2_montgomery_little_rock_sE.mp3",
+          "teacher_notes": {
+            "source_context": "Parks was arrested twice during the boycott: first on 1 December 1955, and again in February 1956 alongside 88 boycott leaders. **Class Discussion:** Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?",
+            "discussion_question": "Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?"
+          },
+          "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
+          "caption": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+          "studio_voice_label": "Rosa Parks Being Fingerprinted a…",
+          "src": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg"
         }
       ],
       "tasks": [
@@ -3149,7 +3273,7 @@ window.UNIT_DATA = {
           "tourId": "uscr_r2_parks_bus_diagram_1955",
           "qrLabel": "Bus 2857 Tour",
           "extract": "“Don’t ride the bus to work, to town, to school, or any place Monday, December 5. Another Negro woman has been arrested and put in jail because she refused to give up her bus seat.”",
-          "attribution": "Women’s Political Council Boycott Flyer (2 December 1955) • Source B • Pair with Bus 2857 Audio Tour",
+          "attribution": "Women’s Political Council Boycott Flyer (2 December 1955) • Source A • Pair with Bus 2857 Audio Tour",
           "prompt": "How do this flyer and the Bus 2857 seating plan disprove the myth that Rosa Parks sat in a whites-only front seat or sparked an unplanned boycott?",
           "lines": 4
         }
@@ -3532,12 +3656,12 @@ window.UNIT_DATA = {
         "objectives": [
           {
             "objective": "Analyse why the Montgomery Bus Boycott succeeded after 381 days.",
-            "primer": "Connect Block [2.1]–[2.2] to Source B and the Page 5 NARA bus diagram.",
+            "primer": "Connect Block [2.1]–[2.2] to Source A and the Page 5 NARA bus diagram.",
             "question": "Why was the 300-car church carpool network just as vital as Martin Luther King Jr.’s speeches?"
           },
           {
             "objective": "Explain why Eisenhower deployed federal troops to Little Rock in 1957.",
-            "primer": "Compare Source D (Eckford) with Source E (Eisenhower).",
+            "primer": "Compare Source C (Eckford) with Source D (Eisenhower).",
             "question": "What finally pushed a reluctant president to send the 101st Airborne into Arkansas?"
           }
         ],
@@ -3572,7 +3696,8 @@ window.UNIT_DATA = {
           "52,000 Flyers Overnight",
           "381-Day Carpools",
           "Bayonets at Central High",
-          "101st Airborne Escort"
+          "101st Airborne Escort",
+          "Civic Pressure Worked"
         ],
         "cards": [
           {
@@ -3939,7 +4064,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[3.1]</span> On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond stayed calmly until closing time.</p>\n<p>Within two months, <strong>sit-in</strong> protests swept fifty-five cities across thirteen states. Roughly fifty thousand young people took part. In Nashville, student leader <strong>Diane Nash</strong> trained protesters never to hit back, so city shops served Black diners by May.</p>",
           "content": "<p><span class=\"para-ref\">[3.1]</span> On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond stayed calmly until closing time.</p>\n<p>Within two months, <strong>sit-in</strong> protests swept fifty-five cities across thirteen states. Roughly fifty thousand young people took part. In Nashville, student leader <strong>Diane Nash</strong> trained protesters never to hit back, so city shops served Black diners by May.</p>",
           "body": "<p><span class=\"para-ref\">[3.1]</span> On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond stayed calmly until closing time.</p>\n<p>Within two months, <strong>sit-in</strong> protests swept fifty-five cities across thirteen states. Roughly fifty thousand young people took part. In Nashville, student leader <strong>Diane Nash</strong> trained protesters never to hit back, so city shops served Black diners by May.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l3_sit_ins_freedom_rides_source_a",
+              "letter": "A",
+              "type": "Photograph",
+              "text_type": "photograph",
+              "title": "Source A (Photograph): Student Sit-In at a Woolworth Counter in Durham, North Carolina (10 February 1960)",
+              "text": "Archival news photograph showing three young Black students seated neatly in coats at a lunch counter—one reading a book while another checks a camera beside a glass cake stand.",
+              "citation": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
+              "provenance": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
+              "context": "Nine days after Greensboro, sit-ins had already spread across Durham, Raleigh, and dozens of Southern towns.",
+              "question": "What details in this photograph show how student sit-in protesters tried to win public sympathy?",
+              "disciplinary_focus": "Source Inference",
+              "question_badge": "Source Inference",
+              "model_answer": "The students sit calmly in smart jackets with books instead of shouting or fighting back, visually proving that young Black citizens were orderly and dignified while segregationists denied them a simple lunch.",
+              "source_context": "Nine days after Greensboro, sit-ins had already spread across Durham, Raleigh, and dozens of Southern towns. **Class Discussion:** Why did student organisers tell sit-in volunteers to wear smart coats and carry school books?",
+              "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Nine days after Greensboro, sit-ins had already spread across Durham, Raleigh, and dozens of Southern towns. **Class Discussion:** Why did student organisers tell sit-in volunteers to wear smart coats and carry school books?",
+                "discussion_question": "Why did student organisers tell sit-in volunteers to wear smart coats and carry school books?"
+              },
+              "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+              "caption": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
+              "studio_voice_label": "Student Sit-In at a Woolworth Co…",
+              "src": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg"
+            }
+          ],
           "image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
           "image_alt": "The four North Carolina A&T students leaving Woolworth in Greensboro, 1960",
           "caption": "The Greensboro Four — David Richmond, Franklin McCain, Ezell Blair Jr., and Joseph McNeil (February 1960, Public Domain).",
@@ -4038,7 +4189,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[3.2]</span> Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader <strong>Ella Baker</strong> saw the risk of depending too much on one famous male voice.</p>\n<p>At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina. She backed them in founding the <strong>Student Nonviolent Coordinating Committee (SNCC)</strong>. Students chose shared rule and fearless local action.</p>",
           "content": "<p><span class=\"para-ref\">[3.2]</span> Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader <strong>Ella Baker</strong> saw the risk of depending too much on one famous male voice.</p>\n<p>At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina. She backed them in founding the <strong>Student Nonviolent Coordinating Committee (SNCC)</strong>. Students chose shared rule and fearless local action.</p>",
           "body": "<p><span class=\"para-ref\">[3.2]</span> Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader <strong>Ella Baker</strong> saw the risk of depending too much on one famous male voice.</p>\n<p>At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina. She backed them in founding the <strong>Student Nonviolent Coordinating Committee (SNCC)</strong>. Students chose shared rule and fearless local action.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l3_sit_ins_freedom_rides_source_b",
+              "letter": "B",
+              "type": "Speech",
+              "text_type": "speech",
+              "title": "Source B (Speech): Ella Baker Urges \"More Than a Hamburger\" (April 1960)",
+              "text": "\"The student sit-ins are about something much bigger than a hamburger or even a giant-sized Coke. You are challenging the whole pattern of second-class citizenship—and you must keep your own voices independent.\"",
+              "citation": "Adapted from Ella Baker’s speech \"Bigger Than a Hamburger\" at the founding of SNCC, Raleigh, April 1960.",
+              "provenance": "Adapted from Ella Baker’s speech \"Bigger Than a Hamburger\" at the founding of SNCC, Raleigh, April 1960.",
+              "context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960.",
+              "question": "What did Ella Baker mean when she told students their protest was \"bigger than a hamburger\"?",
+              "disciplinary_focus": "Historical Interpretation",
+              "question_badge": "Historical Interpretation",
+              "model_answer": "She meant the sit-ins were not simply about buying lunch; they aimed to overturn the whole racial power system and train ordinary young people—women and men alike—to lead.",
+              "source_context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960. **Class Discussion:** Why did Baker worry that having one famous leader could weaken local protest groups?",
+              "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sB.mp3",
+              "teacher_notes": {
+                "source_context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960. **Class Discussion:** Why did Baker worry that having one famous leader could weaken local protest groups?",
+                "discussion_question": "Why did Baker worry that having one famous leader could weaken local protest groups?"
+              },
+              "studio_voice_label": "Ella Baker Urges \"More Than a Ha…"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
           "image_alt": "Portrait of veteran civil rights organiser Ella Josephine Baker",
           "caption": "Ella Josephine Baker (1903–1986), veteran organiser who guided students in founding SNCC at Shaw University in April 1960 (Public Domain)."
@@ -4052,7 +4226,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
           "content": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
           "body": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l3_sit_ins_freedom_rides_source_c",
+              "letter": "C",
+              "type": "Eyewitness Account",
+              "text_type": "eyewitness account",
+              "title": "Source C (Eyewitness Account): Freedom Rider Jim Peck on the Birmingham Mob Attack (14 May 1961)",
+              "text": "\"When we walked off the bus into the white waiting room, a crowd armed with iron pipes rushed us while not a single policeman stood in sight. Within seconds Walter Bergman and I were beaten to the floor.\"",
+              "citation": "Adapted from Jim Peck, Freedom Ride (1962), describing the Trailways bus attack in Birmingham, Alabama, 14 May 1961.",
+              "provenance": "Adapted from Jim Peck, Freedom Ride (1962), describing the Trailways bus attack in Birmingham, Alabama, 14 May 1961.",
+              "context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches.",
+              "question": "How does white Freedom Rider Jim Peck’s account show the link between local police and KKK violence in 1961?",
+              "disciplinary_focus": "Cross-Referencing",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "Peck confirms that Birmingham police stayed completely out of sight while armed attackers beat Black and white riders inside the station, matching reports that Police Commissioner Bull Connor gave Klansmen 15 minutes unopposed.",
+              "source_context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches. **Class Discussion:** Why did interracial teams of Black and white riders riding together enrage Southern segregationists?",
+              "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sC.mp3",
+              "teacher_notes": {
+                "source_context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches. **Class Discussion:** Why did interracial teams of Black and white riders riding together enrage Southern segregationists?",
+                "discussion_question": "Why did interracial teams of Black and white riders riding together enrage Southern segregationists?"
+              },
+              "studio_voice_label": "Freedom Rider Jim Peck on the Bi…"
+            }
+          ],
           "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
           "image_alt": "Greyhound bus carrying Freedom Riders engulfed in flames near Anniston, Alabama, 14 May 1961",
           "caption": "Greyhound bus carrying interracial Freedom Riders firebombed by a white supremacist mob outside Anniston, Alabama (14 May 1961, National Park Service, CC0)."
@@ -4066,7 +4263,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[3.4]</span> Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader <strong>Diane Nash</strong> refused to let mob fear kill peaceful protest. She sent fresh <strong>SNCC</strong> riders straight into Birmingham to keep buses moving.</p>\n<p>Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses. Even so, Mississippi police arrested riders in Jackson. Over 300 activists chose \"Jail, No Bail\", packing harsh <strong>Parchman Farm</strong> prison until news spread nationwide.</p>",
           "content": "<p><span class=\"para-ref\">[3.4]</span> Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader <strong>Diane Nash</strong> refused to let mob fear kill peaceful protest. She sent fresh <strong>SNCC</strong> riders straight into Birmingham to keep buses moving.</p>\n<p>Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses. Even so, Mississippi police arrested riders in Jackson. Over 300 activists chose \"Jail, No Bail\", packing harsh <strong>Parchman Farm</strong> prison until news spread nationwide.</p>",
           "body": "<p><span class=\"para-ref\">[3.4]</span> Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader <strong>Diane Nash</strong> refused to let mob fear kill peaceful protest. She sent fresh <strong>SNCC</strong> riders straight into Birmingham to keep buses moving.</p>\n<p>Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses. Even so, Mississippi police arrested riders in Jackson. Over 300 activists chose \"Jail, No Bail\", packing harsh <strong>Parchman Farm</strong> prison until news spread nationwide.</p>",
-          "sources": []
+          "sources": [
+            {
+              "id": "l3_sit_ins_freedom_rides_source_d",
+              "letter": "D",
+              "type": "Rule Sheet",
+              "text_type": "rule sheet",
+              "title": "Source D (Rule Sheet): SNCC Statement of Purpose & Non-Violent Rules (1960)",
+              "text": "\"Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence. May God bless each of you.\"",
+              "citation": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
+              "provenance": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
+              "context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them.",
+              "question": "Why did SNCC print strict rules forbidding students from shouting or hitting back?",
+              "disciplinary_focus": "Tactical Purpose",
+              "question_badge": "Tactical Purpose",
+              "model_answer": "Strict non-violence ensured police and store owners could not excuse arrests as \"riots\", forcing onlookers to see who was truly peaceful and who was violent.",
+              "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
+              "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sD.mp3",
+              "teacher_notes": {
+                "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
+                "discussion_question": "How hard would it have been to follow these rules inside a hostile cafe in 1960?"
+              },
+              "studio_voice_label": "SNCC Statement of Purpose & Non-…"
+            }
+          ]
         },
         {
           "act": 5,
@@ -4077,7 +4297,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[3.5]</span> Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 <strong>ICC Ruling</strong>. Every bus and rail depot had to strip \"White\" and \"Colored\" signs by 1 November.</p>\n<p>By late 1961, students had changed the whole tempo of protest. Older lawyers waited years for judges to rule. In contrast, <strong>SNCC</strong> and <strong>CORE</strong> used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America.</p>",
           "content": "<p><span class=\"para-ref\">[3.5]</span> Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 <strong>ICC Ruling</strong>. Every bus and rail depot had to strip \"White\" and \"Colored\" signs by 1 November.</p>\n<p>By late 1961, students had changed the whole tempo of protest. Older lawyers waited years for judges to rule. In contrast, <strong>SNCC</strong> and <strong>CORE</strong> used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America.</p>",
           "body": "<p><span class=\"para-ref\">[3.5]</span> Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 <strong>ICC Ruling</strong>. Every bus and rail depot had to strip \"White\" and \"Colored\" signs by 1 November.</p>\n<p>By late 1961, students had changed the whole tempo of protest. Older lawyers waited years for judges to rule. In contrast, <strong>SNCC</strong> and <strong>CORE</strong> used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l3_sit_ins_freedom_rides_source_e",
+              "letter": "E",
+              "type": "Federal Order",
+              "text_type": "federal order",
+              "title": "Source E (Federal Order): Interstate Commerce Commission Order No. MC-C-3358 (22 September 1961)",
+              "text": "\"No motor common carrier of passengers shall operate any vehicle or terminal upon which seating or waiting-room facilities are separated by race, color, creed, or national origin.\"",
+              "citation": "Interstate Commerce Commission Order MC-C-3358, 22 September 1961 (effective 1 November 1961).",
+              "provenance": "Interstate Commerce Commission Order MC-C-3358, 22 September 1961 (effective 1 November 1961).",
+              "context": "Robert Kennedy petitioned the ICC in May 1961 after the Anniston firebombing and Parchman arrests embarrassed the United States.",
+              "question": "How did the September 1961 ICC order differ from earlier vague court rulings?",
+              "disciplinary_focus": "Consequence & Impact",
+              "question_badge": "Consequence & Impact",
+              "model_answer": "Unlike earlier unenforced court decisions, the ICC order set a clear deadline of 1 November 1961 and required companies to remove segregation signs in every interstate station or lose their operating licences.",
+              "source_context": "Robert Kennedy petitioned the ICC in May 1961 after the Anniston firebombing and Parchman arrests embarrassed the United States. **Class Discussion:** Would the ICC have acted in September 1961 without the 300+ Freedom Riders filling Parchman prison?",
+              "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sE.mp3",
+              "teacher_notes": {
+                "source_context": "Robert Kennedy petitioned the ICC in May 1961 after the Anniston firebombing and Parchman arrests embarrassed the United States. **Class Discussion:** Would the ICC have acted in September 1961 without the 300+ Freedom Riders filling Parchman prison?",
+                "discussion_question": "Would the ICC have acted in September 1961 without the 300+ Freedom Riders filling Parchman prison?"
+              },
+              "studio_voice_label": "Interstate Commerce Commission O…"
+            }
+          ],
           "concept_widget": {
             "layout": "scale",
             "placement": "post_stage_5",
@@ -4130,36 +4373,15 @@ window.UNIT_DATA = {
           },
           "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
           "caption": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
-          "studio_voice_label": "Student Sit-In at a Woolworth Co…"
+          "studio_voice_label": "Student Sit-In at a Woolworth Co…",
+          "src": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_b",
           "letter": "B",
-          "type": "Rule Sheet",
-          "text_type": "rule sheet",
-          "title": "Source B (Rule Sheet): SNCC Statement of Purpose & Non-Violent Rules (1960)",
-          "text": "\"Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence. May God bless each of you.\"",
-          "citation": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
-          "provenance": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
-          "context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them.",
-          "question": "Why did SNCC print strict rules forbidding students from shouting or hitting back?",
-          "disciplinary_focus": "Tactical Purpose",
-          "question_badge": "Tactical Purpose",
-          "model_answer": "Strict non-violence ensured police and store owners could not excuse arrests as \"riots\", forcing onlookers to see who was truly peaceful and who was violent.",
-          "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
-          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sB.mp3",
-          "teacher_notes": {
-            "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
-            "discussion_question": "How hard would it have been to follow these rules inside a hostile cafe in 1960?"
-          },
-          "studio_voice_label": "SNCC Statement of Purpose & Non-…"
-        },
-        {
-          "id": "l3_sit_ins_freedom_rides_source_c",
-          "letter": "C",
           "type": "Speech",
           "text_type": "speech",
-          "title": "Source C (Speech): Ella Baker Urges \"More Than a Hamburger\" (April 1960)",
+          "title": "Source B (Speech): Ella Baker Urges \"More Than a Hamburger\" (April 1960)",
           "text": "\"The student sit-ins are about something much bigger than a hamburger or even a giant-sized Coke. You are challenging the whole pattern of second-class citizenship—and you must keep your own voices independent.\"",
           "citation": "Adapted from Ella Baker’s speech \"Bigger Than a Hamburger\" at the founding of SNCC, Raleigh, April 1960.",
           "provenance": "Adapted from Ella Baker’s speech \"Bigger Than a Hamburger\" at the founding of SNCC, Raleigh, April 1960.",
@@ -4169,7 +4391,7 @@ window.UNIT_DATA = {
           "question_badge": "Historical Interpretation",
           "model_answer": "She meant the sit-ins were not simply about buying lunch; they aimed to overturn the whole racial power system and train ordinary young people—women and men alike—to lead.",
           "source_context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960. **Class Discussion:** Why did Baker worry that having one famous leader could weaken local protest groups?",
-          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sC.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sB.mp3",
           "teacher_notes": {
             "source_context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960. **Class Discussion:** Why did Baker worry that having one famous leader could weaken local protest groups?",
             "discussion_question": "Why did Baker worry that having one famous leader could weaken local protest groups?"
@@ -4177,11 +4399,11 @@ window.UNIT_DATA = {
           "studio_voice_label": "Ella Baker Urges \"More Than a Ha…"
         },
         {
-          "id": "l3_sit_ins_freedom_rides_source_d",
-          "letter": "D",
+          "id": "l3_sit_ins_freedom_rides_source_c",
+          "letter": "C",
           "type": "Eyewitness Account",
           "text_type": "eyewitness account",
-          "title": "Source D (Eyewitness Account): Freedom Rider Jim Peck on the Birmingham Mob Attack (14 May 1961)",
+          "title": "Source C (Eyewitness Account): Freedom Rider Jim Peck on the Birmingham Mob Attack (14 May 1961)",
           "text": "\"When we walked off the bus into the white waiting room, a crowd armed with iron pipes rushed us while not a single policeman stood in sight. Within seconds Walter Bergman and I were beaten to the floor.\"",
           "citation": "Adapted from Jim Peck, Freedom Ride (1962), describing the Trailways bus attack in Birmingham, Alabama, 14 May 1961.",
           "provenance": "Adapted from Jim Peck, Freedom Ride (1962), describing the Trailways bus attack in Birmingham, Alabama, 14 May 1961.",
@@ -4191,12 +4413,34 @@ window.UNIT_DATA = {
           "question_badge": "Cross-Referencing",
           "model_answer": "Peck confirms that Birmingham police stayed completely out of sight while armed attackers beat Black and white riders inside the station, matching reports that Police Commissioner Bull Connor gave Klansmen 15 minutes unopposed.",
           "source_context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches. **Class Discussion:** Why did interracial teams of Black and white riders riding together enrage Southern segregationists?",
-          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sD.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sC.mp3",
           "teacher_notes": {
             "source_context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches. **Class Discussion:** Why did interracial teams of Black and white riders riding together enrage Southern segregationists?",
             "discussion_question": "Why did interracial teams of Black and white riders riding together enrage Southern segregationists?"
           },
           "studio_voice_label": "Freedom Rider Jim Peck on the Bi…"
+        },
+        {
+          "id": "l3_sit_ins_freedom_rides_source_d",
+          "letter": "D",
+          "type": "Rule Sheet",
+          "text_type": "rule sheet",
+          "title": "Source D (Rule Sheet): SNCC Statement of Purpose & Non-Violent Rules (1960)",
+          "text": "\"Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence. May God bless each of you.\"",
+          "citation": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
+          "provenance": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
+          "context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them.",
+          "question": "Why did SNCC print strict rules forbidding students from shouting or hitting back?",
+          "disciplinary_focus": "Tactical Purpose",
+          "question_badge": "Tactical Purpose",
+          "model_answer": "Strict non-violence ensured police and store owners could not excuse arrests as \"riots\", forcing onlookers to see who was truly peaceful and who was violent.",
+          "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
+          "studio_audio": "/audio/sources/us_civil_rights/l3_sit_ins_freedom_rides_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
+            "discussion_question": "How hard would it have been to follow these rules inside a hostile cafe in 1960?"
+          },
+          "studio_voice_label": "SNCC Statement of Purpose & Non-…"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_e",
@@ -4454,7 +4698,7 @@ window.UNIT_DATA = {
           "tourId": "uscr_r3_durham_sitin_1960",
           "qrLabel": "Durham Tour",
           "extract": "“Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence. May God bless each of you.”",
-          "attribution": "SNCC & Nashville Sit-In Rules (1960) • Source B • Pair with Durham Sit-In (Audio Tour)",
+          "attribution": "SNCC & Nashville Sit-In Rules (1960) • Source D • Pair with Durham Sit-In (Audio Tour)",
           "prompt": "Using SNCC’s 1960 rule sheet above alongside the Durham sit-in tour, why did calm appearance and strict self-control make sit-ins so hard for segregationists to defeat?",
           "lines": 3
         }
@@ -4837,12 +5081,12 @@ window.UNIT_DATA = {
         "objectives": [
           {
             "objective": "Explain why student sit-ins spread so rapidly across 55 cities in spring 1960.",
-            "primer": "Compare Block [3.1] with Source A and Source B.",
+            "primer": "Compare Block [3.1] with Source A and Source D.",
             "question": "Why did smart dress and strict non-violence turn white counter violence into a defeat for segregationists?"
           },
           {
             "objective": "Trace how the 1961 Freedom Rides forced the September 1961 ICC ban.",
-            "primer": "Use the Page 7 d3-geo South map alongside Source D and Source E.",
+            "primer": "Use the Page 7 d3-geo South map alongside Source C and Source E.",
             "question": "Why was Diane Nash’s decision to continue the rides after Anniston the decisive turning point?"
           }
         ],
@@ -4877,7 +5121,8 @@ window.UNIT_DATA = {
           "55 Cities Sit In",
           "Ella Baker Guides SNCC",
           "Anniston Bus Burned",
-          "ICC Terminal Ban"
+          "ICC Terminal Ban",
+          "Youth Transformed Pace"
         ],
         "cards": [
           {
@@ -4909,7 +5154,7 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "Ella Baker & SNCC",
             "date": "15–17 Apr 1960",
-            "img": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+            "img": "/images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg",
             "mode": "caviglioli_svg",
             "stat": "EASTER 1960",
             "html": "Veteran organiser <strong>Ella Baker</strong> gathered sit-in students in Raleigh. She urged them to build <strong>SNCC</strong> as a youth-led movement rather than obeying older church ministers.",
@@ -5244,7 +5489,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[4.1]</span> Birmingham, Alabama was nicknamed \"Bombingham\" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched <strong>Project C</strong> in April 1963. Peaceful boycotts tested brutal police chief Eugene \"<strong>Bull Connor</strong>\".</p>\n<p>Jailed on Good Friday, King answered eight white local priests who begged him to \"wait\". Writing on newspaper scraps, his <strong>Letter from Birmingham Jail</strong> explained why direct action could not pause: \"Justice too long delayed is justice denied.\"</p>",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Birmingham, Alabama was nicknamed \"Bombingham\" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched <strong>Project C</strong> in April 1963. Peaceful boycotts tested brutal police chief Eugene \"<strong>Bull Connor</strong>\".</p>\n<p>Jailed on Good Friday, King answered eight white local priests who begged him to \"wait\". Writing on newspaper scraps, his <strong>Letter from Birmingham Jail</strong> explained why direct action could not pause: \"Justice too long delayed is justice denied.\"</p>",
           "body": "<p><span class=\"para-ref\">[4.1]</span> Birmingham, Alabama was nicknamed \"Bombingham\" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched <strong>Project C</strong> in April 1963. Peaceful boycotts tested brutal police chief Eugene \"<strong>Bull Connor</strong>\".</p>\n<p>Jailed on Good Friday, King answered eight white local priests who begged him to \"wait\". Writing on newspaper scraps, his <strong>Letter from Birmingham Jail</strong> explained why direct action could not pause: \"Justice too long delayed is justice denied.\"</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l4_birmingham_march_washington_source_a",
+              "letter": "A",
+              "type": "Letter",
+              "text_type": "letter",
+              "title": "Source A (Letter): Martin Luther King Jr., \"Letter from Birmingham Jail\" (16 April 1963)",
+              "text": "\"For years now I have heard the word 'Wait!' This 'Wait' has almost always meant 'Never.' We must see with the legal scholar that justice too long delayed is justice denied.\"",
+              "citation": "Martin Luther King Jr., Letter from Birmingham Jail, addressed to eight white Alabama clergymen, 16 April 1963.",
+              "provenance": "Martin Luther King Jr., Letter from Birmingham Jail, addressed to eight white Alabama clergymen, 16 April 1963.",
+              "context": "Eight white moderate clergymen had published a newspaper letter calling King’s Birmingham campaign \"unwise and untimely\".",
+              "question": "Why did King reject the white clergymen’s advice to stop street protests and \"wait\" for courts?",
+              "disciplinary_focus": "Author’s Purpose",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "King explained that \"Wait\" had meant \"Never\" for Black families enduring bombings and humiliations, so peaceful crisis protests were necessary to force real talks.",
+              "source_context": "Eight white moderate clergymen had published a newspaper letter calling King’s Birmingham campaign \"unwise and untimely\". **Class Discussion:** How does King’s phrase \"justice too long delayed is justice denied\" echo the failure of Brown II (1955)?",
+              "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Eight white moderate clergymen had published a newspaper letter calling King’s Birmingham campaign \"unwise and untimely\". **Class Discussion:** How does King’s phrase \"justice too long delayed is justice denied\" echo the failure of Brown II (1955)?",
+                "discussion_question": "How does King’s phrase \"justice too long delayed is justice denied\" echo the failure of Brown II (1955)?"
+              },
+              "studio_voice_label": "Martin Luther King Jr."
+            }
+          ],
           "stage_hook_map": {
             "id": "uscr-l4-birmingham-washington-map",
             "image": "/images/us_civil_rights/maps/uscr_map_l4_birmingham_march_washington_1963.svg",
@@ -5343,7 +5611,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[4.2]</span> By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the <strong>Children’s Crusade</strong> began.</p>\n<p>The next day, <strong>Bull Connor</strong> snapped. Police set German Shepherd dogs and fierce fire hoses on the children, tearing bark off trees and bruising young bodies. Shocking front-page photos horrified President John F. Kennedy, and city shops opened mixed counters on 10 May.</p>",
           "content": "<p><span class=\"para-ref\">[4.2]</span> By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the <strong>Children’s Crusade</strong> began.</p>\n<p>The next day, <strong>Bull Connor</strong> snapped. Police set German Shepherd dogs and fierce fire hoses on the children, tearing bark off trees and bruising young bodies. Shocking front-page photos horrified President John F. Kennedy, and city shops opened mixed counters on 10 May.</p>",
           "body": "<p><span class=\"para-ref\">[4.2]</span> By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the <strong>Children’s Crusade</strong> began.</p>\n<p>The next day, <strong>Bull Connor</strong> snapped. Police set German Shepherd dogs and fierce fire hoses on the children, tearing bark off trees and bruising young bodies. Shocking front-page photos horrified President John F. Kennedy, and city shops opened mixed counters on 10 May.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l4_birmingham_march_washington_source_b",
+              "letter": "B",
+              "type": "Oral Account",
+              "text_type": "oral account",
+              "title": "Source B (Oral Account): Teenager Audrey Faye Hendricks on Joining the Children’s Crusade (May 1963)",
+              "text": "\"I was nine years old, and I wanted my freedom too. My parents worked and could be fired, so us children marched out of Sixteenth Street Church singing freedom songs—we stayed in jail five days so we could sit at a lunch counter.\"",
+              "citation": "Adapted from oral testimony of Audrey Faye Hendricks, youngest jailed child during the May 1963 Birmingham Children’s Crusade.",
+              "provenance": "Adapted from oral testimony of Audrey Faye Hendricks, youngest jailed child during the May 1963 Birmingham Children’s Crusade.",
+              "context": "Over 1,000 children were arrested in Birmingham in May 1963, packing city jails and juvenile holding pens.",
+              "question": "According to Audrey Hendricks, why were school pupils willing to face arrest when adults held back?",
+              "disciplinary_focus": "Human Agency",
+              "question_badge": "Human Agency",
+              "model_answer": "Working parents risked losing their jobs and family homes if arrested, whereas schoolchildren had no jobs for white bosses to fire them from and passionately wanted freedom too.",
+              "source_context": "Over 1,000 children were arrested in Birmingham in May 1963, packing city jails and juvenile holding pens. **Class Discussion:** Did civil rights leaders take an unfair risk using children in Birmingham, or was it the only way to save the campaign?",
+              "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sB.mp3",
+              "teacher_notes": {
+                "source_context": "Over 1,000 children were arrested in Birmingham in May 1963, packing city jails and juvenile holding pens. **Class Discussion:** Did civil rights leaders take an unfair risk using children in Birmingham, or was it the only way to save the campaign?",
+                "discussion_question": "Did civil rights leaders take an unfair risk using children in Birmingham, or was it the only way to save the campaign?"
+              },
+              "studio_voice_label": "Teenager Audrey Faye Hendricks o…"
+            }
+          ],
           "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
           "image_alt": "Birmingham police officer using a German Shepherd dog against a young Black demonstrator, May 1963",
           "caption": "Birmingham police unleash dogs on young peaceful protesters during Project C (May 1963, Bill Hudson / Public Domain)."
@@ -5357,7 +5648,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[4.3]</span> Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live on television.</p>\n<p>For the first time, Kennedy called civil rights a \"moral issue\" and backed a strong <strong>Civil Rights Bill</strong> banning segregation in cafes, hotels, and jobs. Hours later, Mississippi NAACP leader <strong>Medgar Evers</strong> was shot dead in his driveway, proving white backlash stayed fierce.</p>",
           "content": "<p><span class=\"para-ref\">[4.3]</span> Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live on television.</p>\n<p>For the first time, Kennedy called civil rights a \"moral issue\" and backed a strong <strong>Civil Rights Bill</strong> banning segregation in cafes, hotels, and jobs. Hours later, Mississippi NAACP leader <strong>Medgar Evers</strong> was shot dead in his driveway, proving white backlash stayed fierce.</p>",
           "body": "<p><span class=\"para-ref\">[4.3]</span> Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live on television.</p>\n<p>For the first time, Kennedy called civil rights a \"moral issue\" and backed a strong <strong>Civil Rights Bill</strong> banning segregation in cafes, hotels, and jobs. Hours later, Mississippi NAACP leader <strong>Medgar Evers</strong> was shot dead in his driveway, proving white backlash stayed fierce.</p>",
-          "sources": []
+          "sources": [
+            {
+              "id": "l4_birmingham_march_washington_source_c",
+              "letter": "C",
+              "type": "Photograph",
+              "text_type": "photograph",
+              "title": "Source C (Photograph): The March on Washington Crowd Along the Reflecting Pool (28 August 1963)",
+              "text": "Wide archival photograph looking from the Lincoln Memorial across 250,000 Black and white demonstrators flanking the Reflecting Pool toward the Washington Monument.",
+              "citation": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
+              "provenance": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
+              "context": "Some White House advisers had feared riots, yet 250,000 marchers dispersed peacefully in one afternoon.",
+              "question": "What does the scale and setting of this photograph reveal about why March organisers chose the Lincoln Memorial?",
+              "disciplinary_focus": "Visual Evidence",
+              "question_badge": "Visual Evidence",
+              "model_answer": "Gathering 250,000 peaceful citizens in front of Abraham Lincoln’s statue linked modern civil rights directly to emancipation and pressed Congress just a mile away.",
+              "source_context": "Some White House advisers had feared riots, yet 250,000 marchers dispersed peacefully in one afternoon. **Class Discussion:** Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?",
+              "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sC.mp3",
+              "teacher_notes": {
+                "source_context": "Some White House advisers had feared riots, yet 250,000 marchers dispersed peacefully in one afternoon. **Class Discussion:** Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?",
+                "discussion_question": "Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?"
+              },
+              "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+              "caption": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
+              "studio_voice_label": "The March on Washington Crowd Al…",
+              "src": "/units/usa/assets/sources/march-on-washington-crowd.jpg"
+            }
+          ]
         },
         {
           "act": 4,
@@ -5368,7 +5685,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[4.4]</span> To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 <strong>March on Washington</strong> for Jobs and Freedom.</p>\n<p>Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial, hearing gospel songs from Mahalia Jackson. Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before <strong>Martin Luther King Jr.</strong> shared his \"I Have a Dream\" speech.</p>",
           "content": "<p><span class=\"para-ref\">[4.4]</span> To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 <strong>March on Washington</strong> for Jobs and Freedom.</p>\n<p>Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial, hearing gospel songs from Mahalia Jackson. Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before <strong>Martin Luther King Jr.</strong> shared his \"I Have a Dream\" speech.</p>",
           "body": "<p><span class=\"para-ref\">[4.4]</span> To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 <strong>March on Washington</strong> for Jobs and Freedom.</p>\n<p>Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial, hearing gospel songs from Mahalia Jackson. Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before <strong>Martin Luther King Jr.</strong> shared his \"I Have a Dream\" speech.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l4_birmingham_march_washington_source_d",
+              "letter": "D",
+              "type": "Draft Speech",
+              "text_type": "draft speech",
+              "title": "Source D (Draft Speech): John Lewis’s SNCC Warning at the March on Washington (28 August 1963)",
+              "text": "\"To those who have said, 'Be patient and wait,' we must say that we cannot be patient. We do not want our freedom gradually, but we want to be free now!\"",
+              "citation": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
+              "provenance": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
+              "context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department.",
+              "question": "How did young SNCC leader John Lewis’s tone in Washington differ from President Kennedy’s slower caution?",
+              "disciplinary_focus": "Cross-Referencing",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "While older organisers softened Lewis’s draft so it would not anger Congress, Lewis still demanded immediate freedom and warned SNCC would not support a weak compromise bill.",
+              "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
+              "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sD.mp3",
+              "teacher_notes": {
+                "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
+                "discussion_question": "Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?"
+              },
+              "studio_voice_label": "John Lewis’s SNCC Warning at the…"
+            }
+          ],
           "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
           "image_alt": "Dr Martin Luther King Jr. waving to 250,000 marchers at the Lincoln Memorial, 28 August 1963",
           "caption": "Dr Martin Luther King Jr. addressing the 250,000-strong March on Washington for Jobs and Freedom (28 August 1963, USIA / Public Domain)."
@@ -5382,7 +5722,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[4.5]</span> Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls: Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair.</p>\n<p>Two months later, President Kennedy was shot dead in Dallas. New President <strong>Lyndon B. Johnson</strong> used his Senate skill to break an eighty-three-day Southern blocking speech. On <strong>2 July 1964</strong>, he signed the <strong>Civil Rights Act</strong> banning public segregation and job bias.</p>",
           "content": "<p><span class=\"para-ref\">[4.5]</span> Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls: Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair.</p>\n<p>Two months later, President Kennedy was shot dead in Dallas. New President <strong>Lyndon B. Johnson</strong> used his Senate skill to break an eighty-three-day Southern blocking speech. On <strong>2 July 1964</strong>, he signed the <strong>Civil Rights Act</strong> banning public segregation and job bias.</p>",
           "body": "<p><span class=\"para-ref\">[4.5]</span> Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls: Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair.</p>\n<p>Two months later, President Kennedy was shot dead in Dallas. New President <strong>Lyndon B. Johnson</strong> used his Senate skill to break an eighty-three-day Southern blocking speech. On <strong>2 July 1964</strong>, he signed the <strong>Civil Rights Act</strong> banning public segregation and job bias.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l4_birmingham_march_washington_source_e",
+              "letter": "E",
+              "type": "Statute",
+              "text_type": "statute",
+              "title": "Source E (Statute): Title II of the Civil Rights Act of 1964 (2 July 1964)",
+              "text": "\"All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, privileges, advantages, and accommodations of any place of public accommodation... without discrimination or segregation on the ground of race, color, religion, or national origin.\"",
+              "citation": "Public Law 88-352, The Civil Rights Act of 1964, Section 201(a), signed 2 July 1964.",
+              "provenance": "Public Law 88-352, The Civil Rights Act of 1964, Section 201(a), signed 2 July 1964.",
+              "context": "Southern senators talked for 83 days in a filibuster before northern Republicans and Democrats voted to close debate.",
+              "question": "What did the 1964 Civil Rights Act finally outlaw—and what huge right was still missing from it?",
+              "disciplinary_focus": "Scope & Limits",
+              "question_badge": "Scope & Limits",
+              "model_answer": "The 1964 Act outlawed racial separation in public hotels, cafes, theatres, and jobs, yet it still did not abolish state literacy tests or enforce Black voting registration across the Deep South.",
+              "source_context": "Southern senators talked for 83 days in a filibuster before northern Republicans and Democrats voted to close debate. **Class Discussion:** Why did civil rights activists celebrate on 2 July 1964 yet immediately return south to fight for the vote?",
+              "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sE.mp3",
+              "teacher_notes": {
+                "source_context": "Southern senators talked for 83 days in a filibuster before northern Republicans and Democrats voted to close debate. **Class Discussion:** Why did civil rights activists celebrate on 2 July 1964 yet immediately return south to fight for the vote?",
+                "discussion_question": "Why did civil rights activists celebrate on 2 July 1964 yet immediately return south to fight for the vote?"
+              },
+              "studio_voice_label": "Title II of the Civil Rights Act…"
+            }
+          ],
           "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
           "image_alt": "President Lyndon B. Johnson signing the Civil Rights Act of 1964 with Martin Luther King Jr. standing behind",
           "caption": "President Lyndon B. Johnson signing the Civil Rights Act of 1964 in the White House East Room, with Dr King standing behind him (2 July 1964, White House / Public Domain).",
@@ -5459,31 +5822,9 @@ window.UNIT_DATA = {
         {
           "id": "l4_birmingham_march_washington_source_c",
           "letter": "C",
-          "type": "Draft Speech",
-          "text_type": "draft speech",
-          "title": "Source C (Draft Speech): John Lewis’s SNCC Warning at the March on Washington (28 August 1963)",
-          "text": "\"To those who have said, 'Be patient and wait,' we must say that we cannot be patient. We do not want our freedom gradually, but we want to be free now!\"",
-          "citation": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
-          "provenance": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
-          "context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department.",
-          "question": "How did young SNCC leader John Lewis’s tone in Washington differ from President Kennedy’s slower caution?",
-          "disciplinary_focus": "Cross-Referencing",
-          "question_badge": "Cross-Referencing",
-          "model_answer": "While older organisers softened Lewis’s draft so it would not anger Congress, Lewis still demanded immediate freedom and warned SNCC would not support a weak compromise bill.",
-          "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
-          "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sC.mp3",
-          "teacher_notes": {
-            "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
-            "discussion_question": "Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?"
-          },
-          "studio_voice_label": "John Lewis’s SNCC Warning at the…"
-        },
-        {
-          "id": "l4_birmingham_march_washington_source_d",
-          "letter": "D",
           "type": "Photograph",
           "text_type": "photograph",
-          "title": "Source D (Photograph): The March on Washington Crowd Along the Reflecting Pool (28 August 1963)",
+          "title": "Source C (Photograph): The March on Washington Crowd Along the Reflecting Pool (28 August 1963)",
           "text": "Wide archival photograph looking from the Lincoln Memorial across 250,000 Black and white demonstrators flanking the Reflecting Pool toward the Washington Monument.",
           "citation": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
           "provenance": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
@@ -5493,14 +5834,37 @@ window.UNIT_DATA = {
           "question_badge": "Visual Evidence",
           "model_answer": "Gathering 250,000 peaceful citizens in front of Abraham Lincoln’s statue linked modern civil rights directly to emancipation and pressed Congress just a mile away.",
           "source_context": "Some White House advisers had feared riots, yet 250,000 marchers dispersed peacefully in one afternoon. **Class Discussion:** Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?",
-          "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sD.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sC.mp3",
           "teacher_notes": {
             "source_context": "Some White House advisers had feared riots, yet 250,000 marchers dispersed peacefully in one afternoon. **Class Discussion:** Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?",
             "discussion_question": "Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?"
           },
           "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
           "caption": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
-          "studio_voice_label": "The March on Washington Crowd Al…"
+          "studio_voice_label": "The March on Washington Crowd Al…",
+          "src": "/units/usa/assets/sources/march-on-washington-crowd.jpg"
+        },
+        {
+          "id": "l4_birmingham_march_washington_source_d",
+          "letter": "D",
+          "type": "Draft Speech",
+          "text_type": "draft speech",
+          "title": "Source D (Draft Speech): John Lewis’s SNCC Warning at the March on Washington (28 August 1963)",
+          "text": "\"To those who have said, 'Be patient and wait,' we must say that we cannot be patient. We do not want our freedom gradually, but we want to be free now!\"",
+          "citation": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
+          "provenance": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
+          "context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department.",
+          "question": "How did young SNCC leader John Lewis’s tone in Washington differ from President Kennedy’s slower caution?",
+          "disciplinary_focus": "Cross-Referencing",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "While older organisers softened Lewis’s draft so it would not anger Congress, Lewis still demanded immediate freedom and warned SNCC would not support a weak compromise bill.",
+          "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
+          "studio_audio": "/audio/sources/us_civil_rights/l4_birmingham_march_washington_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
+            "discussion_question": "Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?"
+          },
+          "studio_voice_label": "John Lewis’s SNCC Warning at the…"
         },
         {
           "id": "l4_birmingham_march_washington_source_e",
@@ -6129,7 +6493,7 @@ window.UNIT_DATA = {
           },
           {
             "objective": "Evaluate the strengths and limits of the 2 July 1964 Civil Rights Act.",
-            "primer": "Compare Source D (March on Washington) and Source E (1964 Statute).",
+            "primer": "Compare Source C (March on Washington) and Source E (1964 Statute).",
             "question": "If cafes and hotels were desegregated in 1964, why was the civil rights struggle only half won?"
           }
         ],
@@ -6164,7 +6528,8 @@ window.UNIT_DATA = {
           "Project C & Jail Letter",
           "Children’s Crusade TV",
           "250,000 in Washington",
-          "1964 Civil Rights Act"
+          "1964 Civil Rights Act",
+          "Moral Crisis Won Law"
         ],
         "cards": [
           {
@@ -7481,7 +7846,8 @@ window.UNIT_DATA = {
           "6.7% Voter Lockout",
           "Freedom Summer & Hamer",
           "Bloody Sunday Bridge",
-          "1965 Voting Rights Act"
+          "1965 Voting Rights Act",
+          "Northern Poverty Unbroken"
         ],
         "cards": [
           {
@@ -7848,7 +8214,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
           "content": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
           "body": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l6_malcolm_x_black_power_source_a",
+              "letter": "A",
+              "type": "Speech",
+              "text_type": "speech",
+              "title": "Source A (Speech): Malcolm X, \"The Ballot or the Bullet\" (3 April 1964)",
+              "text": "\"I am nonviolent with those who are nonviolent with me. But when you drop that violence on me, then you’ve made me go insane, and I’m not responsible for what I do.\"",
+              "citation": "Malcolm X, \"The Ballot or the Bullet\", Cory Methodist Church, Cleveland, Ohio, 3 April 1964.",
+              "provenance": "Malcolm X, \"The Ballot or the Bullet\", Cory Methodist Church, Cleveland, Ohio, 3 April 1964.",
+              "context": "Delivered weeks after leaving the Nation of Islam, this speech urged Black voters to unite politically instead of trusting white party promises.",
+              "question": "How does Malcolm X carefully distinguish self-defence from random violence in this speech?",
+              "disciplinary_focus": "Author’s Purpose",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "Malcolm X states he is peaceful toward peaceful people, yet refuses to stay defenceless if attacked—arguing Black citizens have the same natural right of self-defence as anyone else.",
+              "source_context": "Delivered weeks after leaving the Nation of Islam, this speech urged Black voters to unite politically instead of trusting white party promises. **Class Discussion:** Why did Malcolm X’s speech appeal especially to young people living in northern industrial cities?",
+              "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Delivered weeks after leaving the Nation of Islam, this speech urged Black voters to unite politically instead of trusting white party promises. **Class Discussion:** Why did Malcolm X’s speech appeal especially to young people living in northern industrial cities?",
+                "discussion_question": "Why did Malcolm X’s speech appeal especially to young people living in northern industrial cities?"
+              },
+              "studio_voice_label": "Malcolm X"
+            }
+          ],
           "image": "/units/usa/assets/sources/malcolm-x-newspaper.jpg",
           "image_alt": "Malcolm X holding up Muhammad Speaks newspaper reading Our Freedom Can’t Wait, 1963",
           "caption": "Malcolm X holding up Muhammad Speaks newspaper (\"OUR FREEDOM CAN’T WAIT!\", March 1963, Library of Congress, Public Domain).",
@@ -7947,7 +8336,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[6.2]</span> Outside the South, <strong>de facto segregation</strong> worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed northern jobs or housing.</p>\n<p>Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people. In 1967, major unrest struck Newark and Detroit, where 43 died. The 1968 <strong>Kerner Commission</strong> warned America was splitting into \"two societies, one black, one white\".</p>",
           "content": "<p><span class=\"para-ref\">[6.2]</span> Outside the South, <strong>de facto segregation</strong> worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed northern jobs or housing.</p>\n<p>Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people. In 1967, major unrest struck Newark and Detroit, where 43 died. The 1968 <strong>Kerner Commission</strong> warned America was splitting into \"two societies, one black, one white\".</p>",
           "body": "<p><span class=\"para-ref\">[6.2]</span> Outside the South, <strong>de facto segregation</strong> worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed northern jobs or housing.</p>\n<p>Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people. In 1967, major unrest struck Newark and Detroit, where 43 died. The 1968 <strong>Kerner Commission</strong> warned America was splitting into \"two societies, one black, one white\".</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l6_malcolm_x_black_power_source_b",
+              "letter": "B",
+              "type": "Photograph",
+              "text_type": "photograph",
+              "title": "Source B (Photograph): Aerial View of the Watts Uprising, Los Angeles (August 1965)",
+              "text": "Aerial photograph looking across residential streets in Watts, Los Angeles, where thick black smoke rises from burning shops along Avalon Boulevard.",
+              "citation": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
+              "provenance": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
+              "context": "Over 14,000 National Guard troops entered Watts; 34 people died and property damage exceeded $40 million.",
+              "question": "Why did a fierce six-day uprising erupt in Watts, California just days after the 1965 Voting Rights Act was signed?",
+              "disciplinary_focus": "Causation & Context",
+              "question_badge": "Causation & Context",
+              "model_answer": "In Watts, Black residents already had the vote yet suffered joblessness, blocked housing, and harsh white policing—proving Southern voting laws had not solved northern and western poverty.",
+              "source_context": "Over 14,000 National Guard troops entered Watts; 34 people died and property damage exceeded $40 million. **Class Discussion:** Why did newspapers in 1965 often focus only on the smoke and fires rather than the housing and policing causes underneath?",
+              "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sB.mp3",
+              "teacher_notes": {
+                "source_context": "Over 14,000 National Guard troops entered Watts; 34 people died and property damage exceeded $40 million. **Class Discussion:** Why did newspapers in 1965 often focus only on the smoke and fires rather than the housing and policing causes underneath?",
+                "discussion_question": "Why did newspapers in 1965 often focus only on the smoke and fires rather than the housing and policing causes underneath?"
+              },
+              "image": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg",
+              "caption": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
+              "studio_voice_label": "Aerial View of the Watts Uprisin…",
+              "src": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_4_b1_chicago_west_side_housing_nara.jpg",
           "image_alt": "Family on the wooden porch of ageing tenement housing on Chicago’s West Side",
           "caption": "Family outside ageing wooden tenement housing on Chicago’s West Side (John H. White / NARA, Public Domain)."
@@ -7961,7 +8376,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[6.3]</span> Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had earlier integrated Mississippi’s main university in 1962.</p>\n<p>King and new SNCC chief <strong>Stokely Carmichael</strong> flew south to finish Meredith’s walk. Fresh from his twenty-seventh arrest, Carmichael told crowds in Greenwood he would no longer beg for help. He sparked chants of \"<strong>Black Power!</strong>\", calling for Black leadership and cultural pride.</p>",
           "content": "<p><span class=\"para-ref\">[6.3]</span> Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had earlier integrated Mississippi’s main university in 1962.</p>\n<p>King and new SNCC chief <strong>Stokely Carmichael</strong> flew south to finish Meredith’s walk. Fresh from his twenty-seventh arrest, Carmichael told crowds in Greenwood he would no longer beg for help. He sparked chants of \"<strong>Black Power!</strong>\", calling for Black leadership and cultural pride.</p>",
           "body": "<p><span class=\"para-ref\">[6.3]</span> Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had earlier integrated Mississippi’s main university in 1962.</p>\n<p>King and new SNCC chief <strong>Stokely Carmichael</strong> flew south to finish Meredith’s walk. Fresh from his twenty-seventh arrest, Carmichael told crowds in Greenwood he would no longer beg for help. He sparked chants of \"<strong>Black Power!</strong>\", calling for Black leadership and cultural pride.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l6_malcolm_x_black_power_source_c",
+              "letter": "C",
+              "type": "Newspaper Front Page",
+              "text_type": "newspaper front page",
+              "title": "Source C (Newspaper Front Page): Detroit Free Press Reports Federal Paratroopers (25 July 1967)",
+              "text": "Front page reading \"Paratroopers Roll into Riot Areas — As Gun Battles & Looting Spread; 14 Killed; Damage $150 Million — LBJ Approves All-Out Drive To End Strife.\"",
+              "citation": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
+              "provenance": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
+              "context": "By the end of the five-day Detroit uprising, 43 people were dead and 4,700 US Army paratroopers had entered the city.",
+              "question": "What impression of the 1967 Detroit uprising did a mainstream white-owned newspaper headline give its readers?",
+              "disciplinary_focus": "Media Framing",
+              "question_badge": "Media Framing",
+              "model_answer": "The front page focuses heavily on gun battles, looting, dollar damage, and army force, giving far less space to the overcrowded housing and police raids that triggered the unrest.",
+              "source_context": "By the end of the five-day Detroit uprising, 43 people were dead and 4,700 US Army paratroopers had entered the city. **Class Discussion:** Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?",
+              "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sC.mp3",
+              "teacher_notes": {
+                "source_context": "By the end of the five-day Detroit uprising, 43 people were dead and 4,700 US Army paratroopers had entered the city. **Class Discussion:** Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?",
+                "discussion_question": "Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?"
+              },
+              "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
+              "caption": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
+              "studio_voice_label": "Detroit Free Press Reports Feder…",
+              "src": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_3_b1_meredith_march_against_fear_1966.jpg",
           "image_alt": "James Meredith lying wounded by the roadside after being shot during his March Against Fear, June 1966",
           "caption": "James Meredith wounded on Highway 51 in Mississippi during his solo March Against Fear (6 June 1966, Jack R. Thornell / Public Domain)."
@@ -7975,7 +8416,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
           "content": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
           "body": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l6_malcolm_x_black_power_source_d",
+              "letter": "D",
+              "type": "Manifesto",
+              "text_type": "manifesto",
+              "title": "Source D (Manifesto): Black Panther Party Ten-Point Programme (15 October 1966)",
+              "text": "\"1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people... 4. We want decent housing, fit for shelter of human beings. 5. We want education that teaches us our true history.\"",
+              "citation": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
+              "provenance": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
+              "context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week.",
+              "question": "How does reading the Black Panthers’ Ten-Point Programme challenge the stereotype that they cared only about guns?",
+              "disciplinary_focus": "Myth vs Reality",
+              "question_badge": "Myth vs Reality",
+              "model_answer": "While police clashes dominated TV news, the Panthers’ founding demands centred on jobs, decent homes, fair courts, and Black history—backed up by free children’s breakfast clubs.",
+              "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
+              "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sD.mp3",
+              "teacher_notes": {
+                "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
+                "discussion_question": "Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?"
+              },
+              "studio_voice_label": "Black Panther Party Ten-Point Pr…"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_3_b2_huey_newton_black_panthers.jpg",
           "image_alt": "Huey P. Newton speaking alongside Elaine Brown and Black Panther members at a press conference",
           "caption": "Black Panther Party co-founder Huey P. Newton speaking at a press conference alongside Elaine Brown (Public Domain)."
@@ -7989,7 +8453,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[6.5]</span> Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis dustmen holding signs reading \"I AM A MAN\".</p>\n<p>On 4 April 1968, a gunman shot King dead on a Memphis motel balcony. Grief and fury set off riots across over a hundred cities. A week later, Congress passed the <strong>Fair Housing Act</strong> to ban racism in renting or selling homes, though deep poverty endured.</p>",
           "content": "<p><span class=\"para-ref\">[6.5]</span> Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis dustmen holding signs reading \"I AM A MAN\".</p>\n<p>On 4 April 1968, a gunman shot King dead on a Memphis motel balcony. Grief and fury set off riots across over a hundred cities. A week later, Congress passed the <strong>Fair Housing Act</strong> to ban racism in renting or selling homes, though deep poverty endured.</p>",
           "body": "<p><span class=\"para-ref\">[6.5]</span> Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis dustmen holding signs reading \"I AM A MAN\".</p>\n<p>On 4 April 1968, a gunman shot King dead on a Memphis motel balcony. Grief and fury set off riots across over a hundred cities. A week later, Congress passed the <strong>Fair Housing Act</strong> to ban racism in renting or selling homes, though deep poverty endured.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l6_malcolm_x_black_power_source_e",
+              "letter": "E",
+              "type": "Government Report",
+              "text_type": "government report",
+              "title": "Source E (Government Report): Summary of the Kerner Commission (29 February 1968)",
+              "text": "\"Our nation is moving toward two societies, one black, one white—separate and unequal... White society is deeply implicated in the ghetto. White institutions created it, white institutions maintain it, and white society condones it.\"",
+              "citation": "Report of the National Advisory Commission on Civil Disorders (The Kerner Commission), 29 February 1968.",
+              "provenance": "Report of the National Advisory Commission on Civil Disorders (The Kerner Commission), 29 February 1968.",
+              "context": "Johnson felt furious that the report ignored his 1964 and 1965 laws and refused to thank the commission publicly.",
+              "question": "Why did this official government report shock President Johnson and white politicians in 1968?",
+              "disciplinary_focus": "Historical Significance",
+              "question_badge": "Historical Significance",
+              "model_answer": "Instead of blaming outside agitators for the 1967 riots, the President’s own white-led commission blamed white racism, segregated housing, and job discrimination for creating two unequal Americas.",
+              "source_context": "Johnson felt furious that the report ignored his 1964 and 1965 laws and refused to thank the commission publicly. **Class Discussion:** Why did many Americans find it easier to cheer King’s 1963 \"Dream\" in Alabama than to fund fair housing in their own northern suburbs?",
+              "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sE.mp3",
+              "teacher_notes": {
+                "source_context": "Johnson felt furious that the report ignored his 1964 and 1965 laws and refused to thank the commission publicly. **Class Discussion:** Why did many Americans find it easier to cheer King’s 1963 \"Dream\" in Alabama than to fund fair housing in their own northern suburbs?",
+                "discussion_question": "Why did many Americans find it easier to cheer King’s 1963 \"Dream\" in Alabama than to fund fair housing in their own northern suburbs?"
+              },
+              "studio_voice_label": "Summary of the Kerner Commission…"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_4_b4_mlk_memphis_sanitation_march_1968.jpg",
           "image_alt": "Dr Martin Luther King Jr. marching arm-in-arm with Memphis sanitation strikers carrying I AM A MAN placards, March 1968",
           "caption": "Dr Martin Luther King Jr. marching with Memphis sanitation workers carrying \"I AM A MAN\" signs (28 March 1968, Public Domain).",
@@ -8065,36 +8552,15 @@ window.UNIT_DATA = {
           },
           "image": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg",
           "caption": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
-          "studio_voice_label": "Aerial View of the Watts Uprisin…"
+          "studio_voice_label": "Aerial View of the Watts Uprisin…",
+          "src": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg"
         },
         {
           "id": "l6_malcolm_x_black_power_source_c",
           "letter": "C",
-          "type": "Manifesto",
-          "text_type": "manifesto",
-          "title": "Source C (Manifesto): Black Panther Party Ten-Point Programme (15 October 1966)",
-          "text": "\"1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people... 4. We want decent housing, fit for shelter of human beings. 5. We want education that teaches us our true history.\"",
-          "citation": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
-          "provenance": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
-          "context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week.",
-          "question": "How does reading the Black Panthers’ Ten-Point Programme challenge the stereotype that they cared only about guns?",
-          "disciplinary_focus": "Myth vs Reality",
-          "question_badge": "Myth vs Reality",
-          "model_answer": "While police clashes dominated TV news, the Panthers’ founding demands centred on jobs, decent homes, fair courts, and Black history—backed up by free children’s breakfast clubs.",
-          "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
-          "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sC.mp3",
-          "teacher_notes": {
-            "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
-            "discussion_question": "Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?"
-          },
-          "studio_voice_label": "Black Panther Party Ten-Point Pr…"
-        },
-        {
-          "id": "l6_malcolm_x_black_power_source_d",
-          "letter": "D",
           "type": "Newspaper Front Page",
           "text_type": "newspaper front page",
-          "title": "Source D (Newspaper Front Page): Detroit Free Press Reports Federal Paratroopers (25 July 1967)",
+          "title": "Source C (Newspaper Front Page): Detroit Free Press Reports Federal Paratroopers (25 July 1967)",
           "text": "Front page reading \"Paratroopers Roll into Riot Areas — As Gun Battles & Looting Spread; 14 Killed; Damage $150 Million — LBJ Approves All-Out Drive To End Strife.\"",
           "citation": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
           "provenance": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
@@ -8104,14 +8570,37 @@ window.UNIT_DATA = {
           "question_badge": "Media Framing",
           "model_answer": "The front page focuses heavily on gun battles, looting, dollar damage, and army force, giving far less space to the overcrowded housing and police raids that triggered the unrest.",
           "source_context": "By the end of the five-day Detroit uprising, 43 people were dead and 4,700 US Army paratroopers had entered the city. **Class Discussion:** Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?",
-          "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sD.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sC.mp3",
           "teacher_notes": {
             "source_context": "By the end of the five-day Detroit uprising, 43 people were dead and 4,700 US Army paratroopers had entered the city. **Class Discussion:** Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?",
             "discussion_question": "Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?"
           },
           "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
           "caption": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
-          "studio_voice_label": "Detroit Free Press Reports Feder…"
+          "studio_voice_label": "Detroit Free Press Reports Feder…",
+          "src": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg"
+        },
+        {
+          "id": "l6_malcolm_x_black_power_source_d",
+          "letter": "D",
+          "type": "Manifesto",
+          "text_type": "manifesto",
+          "title": "Source D (Manifesto): Black Panther Party Ten-Point Programme (15 October 1966)",
+          "text": "\"1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people... 4. We want decent housing, fit for shelter of human beings. 5. We want education that teaches us our true history.\"",
+          "citation": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
+          "provenance": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15 October 1966.",
+          "context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week.",
+          "question": "How does reading the Black Panthers’ Ten-Point Programme challenge the stereotype that they cared only about guns?",
+          "disciplinary_focus": "Myth vs Reality",
+          "question_badge": "Myth vs Reality",
+          "model_answer": "While police clashes dominated TV news, the Panthers’ founding demands centred on jobs, decent homes, fair courts, and Black history—backed up by free children’s breakfast clubs.",
+          "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
+          "studio_audio": "/audio/sources/us_civil_rights/l6_malcolm_x_black_power_sD.mp3",
+          "teacher_notes": {
+            "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
+            "discussion_question": "Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?"
+          },
+          "studio_voice_label": "Black Panther Party Ten-Point Pr…"
         },
         {
           "id": "l6_malcolm_x_black_power_source_e",
@@ -8774,7 +9263,7 @@ window.UNIT_DATA = {
           },
           {
             "objective": "Evaluate the appeal and community work of Malcolm X and the Black Panther Party.",
-            "primer": "Compare Source A (Malcolm X) and Source C (Panther Ten-Point Programme).",
+            "primer": "Compare Source A (Malcolm X) and Source D (Panther Ten-Point Programme).",
             "question": "Why is reducing the Black Panthers to armed patrols historically misleading?"
           }
         ],
@@ -8809,7 +9298,8 @@ window.UNIT_DATA = {
           "Malcolm X’s Self-Defence",
           "Watts & Detroit Slums",
           "Black Power & Panthers",
-          "Memphis & Fair Housing"
+          "Memphis & Fair Housing",
+          "Second Protest Wave"
         ],
         "cards": [
           {
@@ -9178,7 +9668,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[7.1]</span> Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten <strong>colour bar</strong> let landlords hang \"No Coloureds\" signs, shut out Black workers, and fuel 1958 Notting Hill mob attacks.</p>\n<p>British resistance grew partly through transatlantic links. Trinidad-born activist <strong>Claudia Jones</strong> was forced out of America to London in 1955. She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity.</p>",
           "content": "<p><span class=\"para-ref\">[7.1]</span> Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten <strong>colour bar</strong> let landlords hang \"No Coloureds\" signs, shut out Black workers, and fuel 1958 Notting Hill mob attacks.</p>\n<p>British resistance grew partly through transatlantic links. Trinidad-born activist <strong>Claudia Jones</strong> was forced out of America to London in 1955. She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity.</p>",
           "body": "<p><span class=\"para-ref\">[7.1]</span> Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten <strong>colour bar</strong> let landlords hang \"No Coloureds\" signs, shut out Black workers, and fuel 1958 Notting Hill mob attacks.</p>\n<p>British resistance grew partly through transatlantic links. Trinidad-born activist <strong>Claudia Jones</strong> was forced out of America to London in 1955. She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l7_global_protest_bristol_mexico_source_a",
+              "letter": "A",
+              "type": "Newspaper",
+              "text_type": "newspaper",
+              "title": "Source A (Newspaper): Claudia Jones’s West Indian Gazette After Notting Hill (1959)",
+              "text": "\"Our people are determined to stay in Britain and fight every racial insult—not by hiding indoors, but by showing our pride, our music, and our united demand for equal British citizenship.\"",
+              "citation": "Adapted from Claudia Jones’s editorial writing for the West Indian Gazette and the 1959 St Pancras Caribbean Carnival.",
+              "provenance": "Adapted from Claudia Jones’s editorial writing for the West Indian Gazette and the 1959 St Pancras Caribbean Carnival.",
+              "context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers.",
+              "question": "Why did Claudia Jones see newspapers and cultural carnival as tools of civil rights resistance in Britain?",
+              "disciplinary_focus": "Multi-Perspective Voice",
+              "question_badge": "Multi-Perspective Voice",
+              "model_answer": "After racist street attacks in 1958, Jones used Black-run print and public carnival to give Caribbean Britons confidence, visibility, and an organised political voice.",
+              "source_context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers. **Class Discussion:** How does Claudia Jones’s life itself connect US civil rights and Black British history?",
+              "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers. **Class Discussion:** How does Claudia Jones’s life itself connect US civil rights and Black British history?",
+                "discussion_question": "How does Claudia Jones’s life itself connect US civil rights and Black British history?"
+              },
+              "studio_voice_label": "Claudia Jones’s West Indian Gaze…"
+            }
+          ],
           "image": "/images/post_war_britain/claudia_jones_portrait.jpg",
           "image_alt": "Portrait of journalist and activist Claudia Jones, founder of the West Indian Gazette",
           "caption": "Claudia Jones (1915–1964), deported from the US in 1955, who founded Britain’s West Indian Gazette and the 1959 Caribbean Carnival (Public Domain).",
@@ -9277,7 +9790,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[7.2]</span> In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker <strong>Paul Stephenson</strong> tested this ban. He booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black.</p>\n<p>Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the <strong>Bristol Bus Boycott</strong>. Backed by Bristol students, MP Tony Benn, and Learie Constantine, they won. Bristol dropped its ban on <strong>28 August 1963</strong>, the very day King spoke in Washington.</p>",
           "content": "<p><span class=\"para-ref\">[7.2]</span> In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker <strong>Paul Stephenson</strong> tested this ban. He booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black.</p>\n<p>Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the <strong>Bristol Bus Boycott</strong>. Backed by Bristol students, MP Tony Benn, and Learie Constantine, they won. Bristol dropped its ban on <strong>28 August 1963</strong>, the very day King spoke in Washington.</p>",
           "body": "<p><span class=\"para-ref\">[7.2]</span> In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker <strong>Paul Stephenson</strong> tested this ban. He booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black.</p>\n<p>Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the <strong>Bristol Bus Boycott</strong>. Backed by Bristol students, MP Tony Benn, and Learie Constantine, they won. Bristol dropped its ban on <strong>28 August 1963</strong>, the very day King spoke in Washington.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l7_global_protest_bristol_mexico_source_b",
+              "letter": "B",
+              "type": "Recollection",
+              "text_type": "recollection",
+              "title": "Source B (Recollection): Paul Stephenson Explains Testing Bristol’s Bus Ban (April 1963)",
+              "text": "\"Guy Bailey was a good, clean, bright lad. When I phoned to say he was West Indian, the manager said, 'We don’t employ coloured people.' We remembered Montgomery and Rosa Parks, and said: we will boycott every bus in Bristol until this ban goes.\"",
+              "citation": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
+              "provenance": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
+              "context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson.",
+              "question": "How does Paul Stephenson’s memory show both home-grown British planning and direct inspiration from America?",
+              "disciplinary_focus": "Transatlantic Links",
+              "question_badge": "Transatlantic Links",
+              "model_answer": "Stephenson proved Bristol’s racism himself by arranging Guy Bailey’s rejected interview, then deliberately borrowed Montgomery and Rosa Parks’s bus boycott tactic to defeat the company.",
+              "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
+              "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sB.mp3",
+              "teacher_notes": {
+                "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
+                "discussion_question": "Why was testing the job interview directly more effective than complaining privately to city councillors?"
+              },
+              "studio_voice_label": "Paul Stephenson Explains Testing…"
+            }
+          ],
           "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
           "image_alt": "Preserved green-and-cream Bristol Omnibus Company bus from the 1960s fleet",
           "caption": "Preserved green-and-cream Bristol Omnibus Company bus from the fleet boycotted in 1963 (CC BY 2.0)."
@@ -9291,7 +9827,33 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[7.3]</span> Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin Luther King Jr. stopped in London and urged Black and Asian Britons to unite.</p>\n<p>Days later, campaigners formed CARD to push for fairer laws. Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed Britain’s first <strong>Race Relations Act 1965</strong>. It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes.</p>",
           "content": "<p><span class=\"para-ref\">[7.3]</span> Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin Luther King Jr. stopped in London and urged Black and Asian Britons to unite.</p>\n<p>Days later, campaigners formed CARD to push for fairer laws. Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed Britain’s first <strong>Race Relations Act 1965</strong>. It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes.</p>",
           "body": "<p><span class=\"para-ref\">[7.3]</span> Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin Luther King Jr. stopped in London and urged Black and Asian Britons to unite.</p>\n<p>Days later, campaigners formed CARD to push for fairer laws. Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed Britain’s first <strong>Race Relations Act 1965</strong>. It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l7_global_protest_bristol_mexico_source_c",
+              "letter": "C",
+              "type": "Letter",
+              "text_type": "letter",
+              "title": "Source C (Letter): Tony Benn MP Backs the Bristol Bus Boycott (May 1963)",
+              "text": "\"I shall stay off the buses even if I have to find a bike... The Colour Bar is an insult to every principle of human dignity in Britain.\"",
+              "citation": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
+              "provenance": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
+              "context": "Even Prime Minister Harold Macmillan stayed silent in public, yet Labour opposition leaders and students kept Bristol in the headlines.",
+              "question": "Why did backing from white British politicians like Tony Benn and Sir Learie Constantine help win the boycott?",
+              "disciplinary_focus": "Allies & Power",
+              "question_badge": "Allies & Power",
+              "model_answer": "Support from local MPs, students, and respected Caribbean statesman Learie Constantine put intense national embarrassment on Bristol’s bus managers and trade union.",
+              "source_context": "Even Prime Minister Harold Macmillan stayed silent in public, yet Labour opposition leaders and students kept Bristol in the headlines. **Class Discussion:** Compare Tony Benn’s support in Bristol with white students joining Freedom Summer in Mississippi—when do allies help most without taking over?",
+              "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sC.mp3",
+              "teacher_notes": {
+                "source_context": "Even Prime Minister Harold Macmillan stayed silent in public, yet Labour opposition leaders and students kept Bristol in the headlines. **Class Discussion:** Compare Tony Benn’s support in Bristol with white students joining Freedom Summer in Mississippi—when do allies help most without taking over?",
+                "discussion_question": "Compare Tony Benn’s support in Bristol with white students joining Freedom Summer in Mississippi—when do allies help most without taking over?"
+              },
+              "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
+              "caption": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
+              "studio_voice_label": "Tony Benn MP Backs the Bristol B…",
+              "src": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg"
+            }
+          ],
           "image": "/images/post_war_britain/bristol_bus_boycott_plaque.jpg",
           "image_alt": "Commemorative plaque at Bristol Bus Station depicting the 1963 boycott leaders and Sikh conductor Raghbir Singh",
           "caption": "Commemorative plaque at Bristol Bus Station honouring Guy Bailey, Paul Stephenson, Owen Henry, Roy Hackett, and first Asian conductor Raghbir Singh (CDPA s.62 / PD)."
@@ -9305,7 +9867,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[7.4]</span> Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and Caribbean groups fighting Britain’s colour bar.</p>\n<p>On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights. White Australian runner Peter Norman wore their rights badge beside them in global support.</p>",
           "content": "<p><span class=\"para-ref\">[7.4]</span> Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and Caribbean groups fighting Britain’s colour bar.</p>\n<p>On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights. White Australian runner Peter Norman wore their rights badge beside them in global support.</p>",
           "body": "<p><span class=\"para-ref\">[7.4]</span> Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and Caribbean groups fighting Britain’s colour bar.</p>\n<p>On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights. White Australian runner Peter Norman wore their rights badge beside them in global support.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l7_global_protest_bristol_mexico_source_d",
+              "letter": "D",
+              "type": "Interview",
+              "text_type": "interview",
+              "title": "Source D (Interview): Tommie Smith Explains the 1968 Mexico City Podium Protest (1968)",
+              "text": "\"My raised right hand stood for the power in Black America. John’s raised left hand stood for unity. Our black socks without shoes stood for Black poverty—and Peter Norman wore our human rights badge because dignity belongs to everyone.\"",
+              "citation": "Adapted from Olympic gold medallist Tommie Smith’s 1968 explanations of the 16 October Mexico City victory-stand protest.",
+              "provenance": "Adapted from Olympic gold medallist Tommie Smith’s 1968 explanations of the 16 October Mexico City victory-stand protest.",
+              "context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team.",
+              "question": "What did each visual detail of the 1968 Mexico City protest—gloves, black socks, and badges—communicate to television viewers worldwide?",
+              "disciplinary_focus": "Symbolism & Solidarity",
+              "question_badge": "Symbolism & Solidarity",
+              "model_answer": "Without saying a single word, the athletes used raised fists for Black power and unity, shoeless black socks for poverty, and human-rights badges shared with Australian Peter Norman to broadcast global inequality.",
+              "source_context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team. **Class Discussion:** Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?",
+              "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sD.mp3",
+              "teacher_notes": {
+                "source_context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team. **Class Discussion:** Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?",
+                "discussion_question": "Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?"
+              },
+              "studio_voice_label": "Tommie Smith Explains the 1968 M…"
+            }
+          ],
           "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
           "image_alt": "San Jose State University commemorative plaque honouring Tommie Smith and John Carlos’s 1968 Olympic protest",
           "caption": "Memorial plaque commemorating Tommie Smith and John Carlos’s 1968 Mexico City Olympic human-rights protest (CC0)."
@@ -9319,7 +9904,30 @@ window.UNIT_DATA = {
           "text": "<p><span class=\"para-ref\">[7.5]</span> Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to Mexico City, Northern Ireland, and Indigenous rights marches in Australia.</p>\n<p>Yet British and global groups never simply copied America. Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots. Together they turned shared ideas into home-grown wins that reshaped British law.</p>",
           "content": "<p><span class=\"para-ref\">[7.5]</span> Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to Mexico City, Northern Ireland, and Indigenous rights marches in Australia.</p>\n<p>Yet British and global groups never simply copied America. Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots. Together they turned shared ideas into home-grown wins that reshaped British law.</p>",
           "body": "<p><span class=\"para-ref\">[7.5]</span> Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to Mexico City, Northern Ireland, and Indigenous rights marches in Australia.</p>\n<p>Yet British and global groups never simply copied America. Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots. Together they turned shared ideas into home-grown wins that reshaped British law.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "l7_global_protest_bristol_mexico_source_e",
+              "letter": "E",
+              "type": "Statute",
+              "text_type": "statute",
+              "title": "Source E (Statute): UK Race Relations Act 1965, Section 1 (8 November 1965)",
+              "text": "\"It shall be unlawful for any person, being the proprietor or manager of... any hotel, restaurant, cafe, public house, or place of public entertainment, to practise discrimination on the ground of colour, race, or ethnic or national origins.\"",
+              "citation": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
+              "provenance": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
+              "context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar.",
+              "question": "Compare Section 1 of Britain’s 1965 Race Relations Act with Title II of the 1964 US Civil Rights Act—what huge area did Britain’s 1965 law still leave out?",
+              "disciplinary_focus": "Cross-Referencing",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "Like Title II of the US 1964 Act, Britain’s 1965 law banned racial discrimination in public venues like pubs and cafes, yet it completely left out housing and jobs—forcing a second Race Relations Act in 1968.",
+              "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
+              "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sE.mp3",
+              "teacher_notes": {
+                "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
+                "discussion_question": "Why do laws often arrive in stages only after campaigners expose their early gaps?"
+              },
+              "studio_voice_label": "UK Race Relations Act 1965"
+            }
+          ],
           "concept_widget": {
             "layout": "continuity",
             "placement": "post_stage_5",
@@ -9354,31 +9962,9 @@ window.UNIT_DATA = {
         {
           "id": "l7_global_protest_bristol_mexico_source_a",
           "letter": "A",
-          "type": "Recollection",
-          "text_type": "recollection",
-          "title": "Source A (Recollection): Paul Stephenson Explains Testing Bristol’s Bus Ban (April 1963)",
-          "text": "\"Guy Bailey was a good, clean, bright lad. When I phoned to say he was West Indian, the manager said, 'We don’t employ coloured people.' We remembered Montgomery and Rosa Parks, and said: we will boycott every bus in Bristol until this ban goes.\"",
-          "citation": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
-          "provenance": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
-          "context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson.",
-          "question": "How does Paul Stephenson’s memory show both home-grown British planning and direct inspiration from America?",
-          "disciplinary_focus": "Transatlantic Links",
-          "question_badge": "Transatlantic Links",
-          "model_answer": "Stephenson proved Bristol’s racism himself by arranging Guy Bailey’s rejected interview, then deliberately borrowed Montgomery and Rosa Parks’s bus boycott tactic to defeat the company.",
-          "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
-          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sA.mp3",
-          "teacher_notes": {
-            "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
-            "discussion_question": "Why was testing the job interview directly more effective than complaining privately to city councillors?"
-          },
-          "studio_voice_label": "Paul Stephenson Explains Testing…"
-        },
-        {
-          "id": "l7_global_protest_bristol_mexico_source_b",
-          "letter": "B",
           "type": "Newspaper",
           "text_type": "newspaper",
-          "title": "Source B (Newspaper): Claudia Jones’s West Indian Gazette After Notting Hill (1959)",
+          "title": "Source A (Newspaper): Claudia Jones’s West Indian Gazette After Notting Hill (1959)",
           "text": "\"Our people are determined to stay in Britain and fight every racial insult—not by hiding indoors, but by showing our pride, our music, and our united demand for equal British citizenship.\"",
           "citation": "Adapted from Claudia Jones’s editorial writing for the West Indian Gazette and the 1959 St Pancras Caribbean Carnival.",
           "provenance": "Adapted from Claudia Jones’s editorial writing for the West Indian Gazette and the 1959 St Pancras Caribbean Carnival.",
@@ -9388,12 +9974,34 @@ window.UNIT_DATA = {
           "question_badge": "Multi-Perspective Voice",
           "model_answer": "After racist street attacks in 1958, Jones used Black-run print and public carnival to give Caribbean Britons confidence, visibility, and an organised political voice.",
           "source_context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers. **Class Discussion:** How does Claudia Jones’s life itself connect US civil rights and Black British history?",
-          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sB.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sA.mp3",
           "teacher_notes": {
             "source_context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers. **Class Discussion:** How does Claudia Jones’s life itself connect US civil rights and Black British history?",
             "discussion_question": "How does Claudia Jones’s life itself connect US civil rights and Black British history?"
           },
           "studio_voice_label": "Claudia Jones’s West Indian Gaze…"
+        },
+        {
+          "id": "l7_global_protest_bristol_mexico_source_b",
+          "letter": "B",
+          "type": "Recollection",
+          "text_type": "recollection",
+          "title": "Source B (Recollection): Paul Stephenson Explains Testing Bristol’s Bus Ban (April 1963)",
+          "text": "\"Guy Bailey was a good, clean, bright lad. When I phoned to say he was West Indian, the manager said, 'We don’t employ coloured people.' We remembered Montgomery and Rosa Parks, and said: we will boycott every bus in Bristol until this ban goes.\"",
+          "citation": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
+          "provenance": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
+          "context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson.",
+          "question": "How does Paul Stephenson’s memory show both home-grown British planning and direct inspiration from America?",
+          "disciplinary_focus": "Transatlantic Links",
+          "question_badge": "Transatlantic Links",
+          "model_answer": "Stephenson proved Bristol’s racism himself by arranging Guy Bailey’s rejected interview, then deliberately borrowed Montgomery and Rosa Parks’s bus boycott tactic to defeat the company.",
+          "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
+          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sB.mp3",
+          "teacher_notes": {
+            "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
+            "discussion_question": "Why was testing the job interview directly more effective than complaining privately to city councillors?"
+          },
+          "studio_voice_label": "Paul Stephenson Explains Testing…"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_c",
@@ -9417,36 +10025,15 @@ window.UNIT_DATA = {
           },
           "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
           "caption": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
-          "studio_voice_label": "Tony Benn MP Backs the Bristol B…"
+          "studio_voice_label": "Tony Benn MP Backs the Bristol B…",
+          "src": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_d",
           "letter": "D",
-          "type": "Statute",
-          "text_type": "statute",
-          "title": "Source D (Statute): UK Race Relations Act 1965, Section 1 (8 November 1965)",
-          "text": "\"It shall be unlawful for any person, being the proprietor or manager of... any hotel, restaurant, cafe, public house, or place of public entertainment, to practise discrimination on the ground of colour, race, or ethnic or national origins.\"",
-          "citation": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
-          "provenance": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
-          "context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar.",
-          "question": "Compare Section 1 of Britain’s 1965 Race Relations Act with Title II of the 1964 US Civil Rights Act—what huge area did Britain’s 1965 law still leave out?",
-          "disciplinary_focus": "Cross-Referencing",
-          "question_badge": "Cross-Referencing",
-          "model_answer": "Like Title II of the US 1964 Act, Britain’s 1965 law banned racial discrimination in public venues like pubs and cafes, yet it completely left out housing and jobs—forcing a second Race Relations Act in 1968.",
-          "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
-          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sD.mp3",
-          "teacher_notes": {
-            "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
-            "discussion_question": "Why do laws often arrive in stages only after campaigners expose their early gaps?"
-          },
-          "studio_voice_label": "UK Race Relations Act 1965"
-        },
-        {
-          "id": "l7_global_protest_bristol_mexico_source_e",
-          "letter": "E",
           "type": "Interview",
           "text_type": "interview",
-          "title": "Source E (Interview): Tommie Smith Explains the 1968 Mexico City Podium Protest (1968)",
+          "title": "Source D (Interview): Tommie Smith Explains the 1968 Mexico City Podium Protest (1968)",
           "text": "\"My raised right hand stood for the power in Black America. John’s raised left hand stood for unity. Our black socks without shoes stood for Black poverty—and Peter Norman wore our human rights badge because dignity belongs to everyone.\"",
           "citation": "Adapted from Olympic gold medallist Tommie Smith’s 1968 explanations of the 16 October Mexico City victory-stand protest.",
           "provenance": "Adapted from Olympic gold medallist Tommie Smith’s 1968 explanations of the 16 October Mexico City victory-stand protest.",
@@ -9456,12 +10043,34 @@ window.UNIT_DATA = {
           "question_badge": "Symbolism & Solidarity",
           "model_answer": "Without saying a single word, the athletes used raised fists for Black power and unity, shoeless black socks for poverty, and human-rights badges shared with Australian Peter Norman to broadcast global inequality.",
           "source_context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team. **Class Discussion:** Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?",
-          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sE.mp3",
+          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sD.mp3",
           "teacher_notes": {
             "source_context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team. **Class Discussion:** Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?",
             "discussion_question": "Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?"
           },
           "studio_voice_label": "Tommie Smith Explains the 1968 M…"
+        },
+        {
+          "id": "l7_global_protest_bristol_mexico_source_e",
+          "letter": "E",
+          "type": "Statute",
+          "text_type": "statute",
+          "title": "Source E (Statute): UK Race Relations Act 1965, Section 1 (8 November 1965)",
+          "text": "\"It shall be unlawful for any person, being the proprietor or manager of... any hotel, restaurant, cafe, public house, or place of public entertainment, to practise discrimination on the ground of colour, race, or ethnic or national origins.\"",
+          "citation": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
+          "provenance": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
+          "context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar.",
+          "question": "Compare Section 1 of Britain’s 1965 Race Relations Act with Title II of the 1964 US Civil Rights Act—what huge area did Britain’s 1965 law still leave out?",
+          "disciplinary_focus": "Cross-Referencing",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "Like Title II of the US 1964 Act, Britain’s 1965 law banned racial discrimination in public venues like pubs and cafes, yet it completely left out housing and jobs—forcing a second Race Relations Act in 1968.",
+          "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
+          "studio_audio": "/audio/sources/us_civil_rights/l7_global_protest_bristol_mexico_sE.mp3",
+          "teacher_notes": {
+            "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
+            "discussion_question": "Why do laws often arrive in stages only after campaigners expose their early gaps?"
+          },
+          "studio_voice_label": "UK Race Relations Act 1965"
         }
       ],
       "tasks": [
@@ -9716,7 +10325,7 @@ window.UNIT_DATA = {
           "tourId": "uscr_r7_bristol_march_1963",
           "qrLabel": "Bristol 1963",
           "extract": "“Guy Bailey was a good, clean, bright lad. When I phoned to say he was West Indian, the manager said, ‘We don’t employ coloured people.’ We remembered Montgomery and Rosa Parks, and said: we will boycott every bus in Bristol until this ban goes.”",
-          "attribution": "Paul Stephenson recalling April 1963 • Source A • Pair with Bristol March Tour",
+          "attribution": "Paul Stephenson recalling April 1963 • Source B • Pair with Bristol March Tour",
           "prompt": "How do Paul Stephenson’s own words support both Tuck’s transatlantic argument and Perry’s emphasis on local British agency?",
           "lines": 3
         }
@@ -10099,12 +10708,12 @@ window.UNIT_DATA = {
         "objectives": [
           {
             "objective": "Compare written Southern Jim Crow laws with Britain’s unwritten post-war colour bar.",
-            "primer": "Use Block [7.1]–[7.3] alongside Source B (Jones) and Source D (1965 UK Act).",
+            "primer": "Use Block [7.1]–[7.3] alongside Source A (Jones) and Source E (1965 UK Act).",
             "question": "Why was an unwritten British colour bar harder to prove—and how did Guy Bailey’s test expose it?"
           },
           {
             "objective": "Evaluate how far British and global protest copied the US versus grew from local roots.",
-            "primer": "Use the Page 17 Historians’ Debate Audit + Bristol March photo alongside Source A, C, and E.",
+            "primer": "Use the Page 17 Historians’ Debate Audit + Bristol March photo alongside Source B, C, and E.",
             "question": "Why is the 28 August 1963 coincidence between Bristol and Washington symbolic of a two-way exchange?"
           }
         ],
@@ -10139,14 +10748,15 @@ window.UNIT_DATA = {
           "UK Colour Bar & Jones",
           "Bristol 1963 Victory",
           "1965 & 1968 UK Acts",
-          "Mexico City Global 1968"
+          "Mexico City Global 1968",
+          "Two-Way Global Exchange"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "heading": "Britain’s Colour Bar",
             "date": "1948–1962",
-            "img": "/images/post_war_britain/claudia_jones_portrait.jpg",
+            "img": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
             "mode": "caviglioli_svg",
             "stat": "1958–1959",
             "html": "Britain had <strong>no Jim Crow laws</strong>, yet an unwritten <strong>colour bar</strong> shut Caribbean and Asian Britons out of jobs and flats. After 1958 racist riots, <strong>Claudia Jones</strong> launched a newspaper and London’s first carnival.",

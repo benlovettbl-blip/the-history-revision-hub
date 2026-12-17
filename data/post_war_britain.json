@@ -2292,23 +2292,23 @@
           "sources": [
             {
               "letter": "A",
-              "id": "pwb_l2_src_a",
-              "type": "written",
-              "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
-              "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
-              "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
-              "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
-              "question_badge": "Perspective & Voice",
-              "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
-              "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
-              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
+              "title": "Source A (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
+              "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+              "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+              "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
+              "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
+              "question_badge": "Historical Significance",
+              "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
+              "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
               "teacher_notes": {
-                "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
-                "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
+                "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
+                "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
               },
-              "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-              "studio_voice_label": "Vernesta Camilla Cyril OBE"
+              "id": "pwb_l2_src_a",
+              "type": "visual",
+              "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+              "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
+              "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
             }
           ],
           "image": "/images/post_war_britain/pwb_l2_b0_evacuees_devon_1941_d3106.jpg",
@@ -2316,23 +2316,23 @@
           "image_alt": "Group of evacuated British city schoolchildren in woollen coats, flat caps, and knee socks carrying cardboard gas-mask boxes slung over their shoulders as they peer into a wooden farm barn at Dartington in Devon in 1941",
           "source": {
             "letter": "A",
-            "id": "pwb_l2_src_a",
-            "type": "written",
-            "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
-            "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
-            "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
-            "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
-            "question_badge": "Perspective & Voice",
-            "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
-            "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
-            "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
+            "title": "Source A (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
+            "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+            "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+            "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
+            "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
+            "question_badge": "Historical Significance",
+            "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
+            "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
             "teacher_notes": {
-              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
-              "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
+              "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
+              "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
             },
-            "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
-            "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-            "studio_voice_label": "Vernesta Camilla Cyril OBE"
+            "id": "pwb_l2_src_a",
+            "type": "visual",
+            "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+            "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
+            "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> City schoolchildren stood on busy train platforms in September 1939 wearing name tags and carrying gas-mask boxes in <strong>Operation Pied Piper</strong>. Sending 1.5 million mothers and children to quiet country villages shocked wealthy host families. Many saw deep urban poverty, with rickets, lice, and hunger, up close for the first time.</p><p class=\"prose-p\">Back in bombed cities, nightly <strong>Blitz</strong> air raids, warden patrols, and shared food rations pulled rich and poor neighbours together. Crowding into the same shelters and queues built strong cross-class unity. Millions vowed peacetime Britain would never slip back into pre-war hardship.</p>"
         },
@@ -2345,44 +2345,44 @@
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
-              "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
-              "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
-              "question_badge": "Source Inference",
-              "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
-              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
-              "teacher_notes": {
-                "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
-                "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
-              },
               "id": "pwb_l2_src_b",
               "type": "written",
-              "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
-              "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
-              "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+              "title": "Source B (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+              "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
+              "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
+              "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
+              "question_badge": "Perspective & Voice",
+              "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
+              "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
+              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
+              "teacher_notes": {
+                "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+                "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
+              },
+              "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
               "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
-              "studio_voice_label": "Sylvia Diggory"
+              "studio_voice_label": "Vernesta Camilla Cyril OBE"
             }
           ],
           "source": {
             "letter": "B",
-            "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
-            "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
-            "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
-            "question_badge": "Source Inference",
-            "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
-            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
-            "teacher_notes": {
-              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
-              "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
-            },
             "id": "pwb_l2_src_b",
             "type": "written",
-            "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
-            "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
-            "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+            "title": "Source B (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+            "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
+            "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
+            "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
+            "question_badge": "Perspective & Voice",
+            "question": "What challenges did Caribbean nurses face after arriving in Britain to staff the new NHS, and why is their testimony vital to understanding 1948?",
+            "model_answer": "Caribbean nurses faced intense isolation, lack of support, and direct racial persecution despite being recruited to serve British hospitals. Their testimonies reveal that the post-war NHS depended heavily on Commonwealth migrants whose sacrifices were often hidden behind ministerial speeches.",
+            "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation.",
+            "teacher_notes": {
+              "source_context": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+              "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
+            },
+            "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
             "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
-            "studio_voice_label": "Sylvia Diggory"
+            "studio_voice_label": "Vernesta Camilla Cyril OBE"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Londoners queued in winter fog outside the state bookshop on Kingsway in December 1942 to buy a thick white report. Economist <strong>Sir William Beveridge</strong> had written <em>Social Insurance and Allied Services</em>. Known as the <strong>Beveridge Report</strong>, it sold over 630,000 copies to hopeful families within weeks.</p><p class=\"prose-p\">Beveridge urged Britain to slay <strong>five giants</strong> blocking progress: Want or poverty, Disease, Ignorance, Squalor in slum homes, and Idleness from joblessness. Paid through weekly shared insurance, his plan promised <strong>cradle to grave</strong> care for all citizens. Illness, old age, or lost work would no longer ruin families.</p>",
           "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
@@ -2517,44 +2517,44 @@
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
-              "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-              "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-              "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
-              "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
-              "question_badge": "Historical Significance",
-              "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
-              "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+              "title": "Source E (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+              "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+              "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+              "question_badge": "Source Inference",
+              "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
               "teacher_notes": {
-                "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
-                "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
+                "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+                "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
               },
               "id": "pwb_l2_src_e",
-              "type": "visual",
-              "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
-              "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
-              "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
+              "type": "written",
+              "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+              "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+              "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_2_sE.mp3",
+              "studio_voice_label": "Sylvia Diggory"
             }
           ],
           "source": {
             "letter": "E",
-            "title": "Source E (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
-            "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-            "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-            "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
-            "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
-            "question_badge": "Historical Significance",
-            "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
-            "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+            "title": "Source E (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+            "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+            "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+            "question_badge": "Source Inference",
+            "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
             "teacher_notes": {
-              "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
-              "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
+              "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+              "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
             },
             "id": "pwb_l2_src_e",
-            "type": "visual",
-            "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
-            "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
-            "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
+            "type": "written",
+            "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+            "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+            "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_2_sE.mp3",
+            "studio_voice_label": "Sylvia Diggory"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Welsh Health Minister <strong>Aneurin Bevan</strong> opened the <strong>National Health Service</strong>, the NHS, at Park Hospital near Manchester on 5 July 1948. Thirteen-year-old patient <strong>Sylvia Diggory</strong> shook his hand on the ward. Months earlier, doctors in the <strong>British Medical Association</strong>, the BMA, had threatened to strike, fearing lost fees as state staff.</p><p class=\"prose-p\">Bevan won top hospital doctors round by allowing paid private beds, joking that he had <strong>“stuffed their mouths with gold”</strong>. Opening on time, the NHS gave free medical care to all at the point of use.</p><p class=\"prose-p\">Nine years after evacuated children exposed pre-war sickness, parents across Britain no longer counted coins before calling a doctor.</p>",
           "concept_widget": {
@@ -2592,9 +2592,29 @@
       "sources": [
         {
           "letter": "A",
+          "title": "Source A (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
+          "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+          "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+          "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
+          "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
+          "question_badge": "Historical Significance",
+          "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
+          "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+          "teacher_notes": {
+            "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
+            "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
+          },
           "id": "pwb_l2_src_a",
+          "type": "visual",
+          "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+          "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
+          "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
+        },
+        {
+          "letter": "B",
+          "id": "pwb_l2_src_b",
           "type": "written",
-          "title": "Source A (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
+          "title": "Source B (Oral History): Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)",
           "context": "Facing severe post-war staffing shortages, Britain actively recruited nurses, midwives, and hospital workers from the Caribbean and Ireland to sustain the new NHS from 1948 onwards. Many arrived as teenagers or young women and endured racial hostility alongside gruelling hospital shifts.",
           "text": "“Because thinking of that long journey and all the problems I faced, I say persecution, they finished beating me up, you know... and to come out on this end and you can give younger people the experience because, you had nobody there for you, you had to make your decisions...”",
           "caption": "Saint Lucian-born Windrush nurse and midwife Vernesta Camilla Cyril OBE recalling the isolation, racism, and resilience of migrant healthcare workers who helped build Britain’s NHS.",
@@ -2607,28 +2627,8 @@
             "hinge_question": "Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?"
           },
           "citation": "Vernesta Camilla Cyril OBE, Windrush Cymru Oral History Interview with Dr Adeola Dewis (27 June 2019), People’s Collection Wales, Story 1606366 (UK CDPA 1988 s.30(1ZA), 50 words).",
-          "studio_audio": "/audio/sources/post_war_britain/lesson_2_sA.mp3",
-          "studio_voice_label": "Vernesta Camilla Cyril OBE"
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
-          "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
-          "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
-          "question_badge": "Source Inference",
-          "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
-          "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
-          "teacher_notes": {
-            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
-            "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
-          },
-          "id": "pwb_l2_src_b",
-          "type": "written",
-          "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
-          "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
-          "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
           "studio_audio": "/audio/sources/post_war_britain/lesson_2_sB.mp3",
-          "studio_voice_label": "Sylvia Diggory"
+          "studio_voice_label": "Vernesta Camilla Cyril OBE"
         },
         {
           "letter": "C",
@@ -2677,23 +2677,23 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Material Culture): Free NHS Cellulose Acetate Spectacles (1948)",
-          "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-          "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-          "caption": "A pair of 1948 standard-issue pink cellulose acetate coil spring NHS spectacles with round lenses, distributed completely free of charge to patients (Wellcome Collection L0059061).",
-          "citation": "Wellcome Collection, London, Catalogue ID: L0059061.",
-          "question_badge": "Historical Significance",
-          "model_answer": "The massive rush demonstrated the vast unmet healthcare needs of millions of working-class Britons who had previously been forced to endure untreated vision and dental problems due to private costs.",
-          "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
+          "title": "Source E (Patient Recollection): Sylvia Diggory, First NHS Patient, Remembering 5 July 1948",
+          "caption": "Sylvia Diggory (née Beckingham), who at age 13 became the very first NHS patient at Park Hospital in Manchester on 5 July 1948, recalling Health Minister Aneurin Bevan visiting her bedside.",
+          "citation": "Sylvia Diggory, BBC Panorama interview (January 1988), cross-referenced with Manchester Guardian (6 July 1948); quoted in The Oxford Blue (UK CDPA 1988 s.30(1ZA), 50 words).",
+          "question_badge": "Source Inference",
+          "model_answer": "Working-class adults talked constantly about the relief of receiving hospital treatment without facing crippling medical bills. Her memory shows how deeply ordinary families felt the shift from private healthcare fees to free care at the point of need.",
+          "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience.",
           "teacher_notes": {
-            "source_context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Hinge Question:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
-            "hinge_question": "How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
+            "source_context": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
+            "hinge_question": "How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
           },
           "id": "pwb_l2_src_e",
-          "type": "visual",
-          "context": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients.",
-          "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
-          "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
+          "type": "written",
+          "context": "Before July 1948, working-class families often delayed seeing a doctor because they could not afford fees. Thirteen-year-old Sylvia Beckingham was being treated for acute kidney disease at Park Hospital, Manchester, when the hospital formally entered the National Health Service at midnight on 5 July 1948.",
+          "question": "Why did even a 13-year-old girl in 1948 recognise from adults’ conversations that the launch of the NHS was \"a great change\"?",
+          "text": "“Mr Bevan asked me if I understood the significance of the occasion and told me that it was a milestone in history – the most civilised step any country had ever taken. I had earwigged at adults’ conversations and I knew this was a great change that was coming about...”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_2_sE.mp3",
+          "studio_voice_label": "Sylvia Diggory"
         }
       ],
       "comprehension": [
@@ -2733,7 +2733,7 @@
           },
           {
             "objective": "Analyse how Aneurin Bevan overcame the British Medical Association to establish the NHS on 5 July 1948.",
-            "primer": "Examine paragraphs [2.5] and [2.6] alongside Sources D and E. Interrogate Bevan's famous 'mouths stuffed with gold' compromise.",
+            "primer": "Examine paragraphs [2.5] and [2.6] alongside Sources D and A. Interrogate Bevan's famous 'mouths stuffed with gold' compromise.",
             "question": "How did Bevan's pragmatic concessions preserve private practice while securing universal free healthcare?"
           }
         ],
@@ -2768,8 +2768,8 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source B (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source B (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source B (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source E (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source B (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source E (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -2795,8 +2795,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source E (Free NHS Cellulose Acetate Spectacles (1948)).",
-                "activity": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source E (Free NHS Cellulose Acetate Spectacles (1948))."
+                "instruction": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source A (Free NHS Cellulose Acetate Spectacles (1948)).",
+                "activity": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source A (Free NHS Cellulose Acetate Spectacles (1948))."
               },
               {
                 "phase": "Phase 3: Deep Thinking Lab: Causal Priority Pyramid — Building the Welfare State & NHS (p. 10) (10 mins)",
@@ -2817,7 +2817,7 @@
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Wartime social solidarity, the 1942 Beveridge Report ('Five Giants'), Attlee's July 1945 Labour landslide, and Aneurin Bevan's 5 July 1948 National Health Service — Feature & Source Analysis.",
         "hinge_question": "Why did British voters cheer Winston Churchill as the hero of VE Day in May 1945, yet hand Clement Attlee's Labour Party a 146-seat landslide just two months later?",
-        "hinge_guidance": "Strong answers connect wartime social awakening to interwar memory using Blocks [2.1]–[2.3] and Sources A–C: Operation Pied Piper evacuation (Source A) and the Blitz had united social classes and sold 630,000 copies of the 1942 Beveridge Report promising to slay the 'Five Giants', whereas voters associated Churchill's Conservative Party with 1930s mass unemployment, the Jarrow March, and hated Means Tests—trusting Attlee's 'Let Us Face the Future' manifesto to actually build a 'cradle to grave' Welfare State. Probe pupils who assume doctors universally welcomed the free NHS in 1948—highlight Bevan's tough negotiations with the British Medical Association.",
+        "hinge_guidance": "Strong answers connect wartime social awakening to interwar memory using Blocks [2.1]–[2.3] and Sources A–C: Operation Pied Piper evacuation (Source B) and the Blitz had united social classes and sold 630,000 copies of the 1942 Beveridge Report promising to slay the 'Five Giants', whereas voters associated Churchill's Conservative Party with 1930s mass unemployment, the Jarrow March, and hated Means Tests—trusting Attlee's 'Let Us Face the Future' manifesto to actually build a 'cradle to grave' Welfare State. Probe pupils who assume doctors universally welcomed the free NHS in 1948—highlight Bevan's tough negotiations with the British Medical Association.",
         "misconceptions": [
           {
             "misconception": "Pupils assume free doctors, hospitals, and spectacles had always existed in Britain or were welcomed effortlessly by every doctor in 1948.",
@@ -2829,11 +2829,11 @@
           },
           {
             "misconception": "Pupils assume Sir William Beveridge was a Labour MP who wrote his report after the war ended in 1945.",
-            "correction": "Beveridge was a Liberal civil servant and economist whose bestselling report (Cmd. 6404, Source B) was published in the middle of the Second World War in late 1942, giving Britons a shared post-war blueprint worth fighting for."
+            "correction": "Beveridge was a Liberal civil servant and economist whose bestselling report (Cmd. 6404, Source E) was published in the middle of the Second World War in late 1942, giving Britons a shared post-war blueprint worth fighting for."
           }
         ],
         "send_adaptation": "Use the Block 2 profile deck to memorise Beveridge's 'Five Giants' (Want, Disease, Ignorance, Squalor, Idleness) with concrete one-word translations (poverty, sickness, poor schooling, slums, unemployment) before completing the scaffolded 'Two Key Features' Recto task.",
-        "stretch_challenge": "Use the rush for free NHS spectacles and dental care in summer 1948 (Source E) alongside Bevan's 1946 parliamentary speech (Source D) to evaluate why early NHS costs immediately exceeded Treasury forecasts: was the surge evidence of public abuse or decades of untreated working-class illness?"
+        "stretch_challenge": "Use the rush for free NHS spectacles and dental care in summer 1948 (Source A) alongside Bevan's 1946 parliamentary speech (Source D) to evaluate why early NHS costs immediately exceeded Treasury forecasts: was the surge evidence of public abuse or decades of untreated working-class illness?"
       },
       "pair_share": {
         "prompt": "Discuss with your partner: Why did the experience of total war lead directly to the creation of the Welfare State?",
@@ -4237,46 +4237,44 @@
           "sources": [
             {
               "letter": "A",
-              "title": "Source A (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
-              "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
-              "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
-              "question_badge": "Author's Purpose",
-              "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
-              "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+              "title": "Source A (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
+              "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+              "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+              "caption": "The official Ministry of Transport passenger manifest header for HMT Empire Windrush, docking at Tilbury on 22 June 1948, listing occupations including mechanics, clerks, and nurses (The National Archives, BT 26/1237).",
+              "citation": "The National Archives (Kew), Board of Trade Passenger Lists, BT 26/1237.",
+              "question_badge": "Source Inference",
+              "model_answer": "The manifest reveals that passengers were skilled professionals—including carpenters, welders, mechanics, clerks, and nurses—who arrived specifically to fill essential vacancies in Britain's postwar economy.",
+              "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
               "teacher_notes": {
-                "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
-                "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
+                "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Hinge Question:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
+                "hinge_question": "Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?"
               },
               "id": "pwb_l3_src_a",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
-              "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_3_sA.mp3",
-              "studio_voice_label": "The British Nationality Act 1948…"
+              "type": "visual",
+              "context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
+              "image_alt": "Official Board of Trade inward passenger manifest header typed M.V. EMPIRE WINDRUSH, Port of Arrival Tilbury, stamped Immigration Office London 22 JUN 1948",
+              "question": "What does the official passenger manifest in Source A reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
             }
           ],
           "source": {
             "letter": "A",
-            "title": "Source A (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
-            "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
-            "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
-            "question_badge": "Author's Purpose",
-            "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
-            "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+            "title": "Source A (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
+            "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+            "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+            "caption": "The official Ministry of Transport passenger manifest header for HMT Empire Windrush, docking at Tilbury on 22 June 1948, listing occupations including mechanics, clerks, and nurses (The National Archives, BT 26/1237).",
+            "citation": "The National Archives (Kew), Board of Trade Passenger Lists, BT 26/1237.",
+            "question_badge": "Source Inference",
+            "model_answer": "The manifest reveals that passengers were skilled professionals—including carpenters, welders, mechanics, clerks, and nurses—who arrived specifically to fill essential vacancies in Britain's postwar economy.",
+            "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
             "teacher_notes": {
-              "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
-              "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
+              "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Hinge Question:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
+              "hinge_question": "Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?"
             },
             "id": "pwb_l3_src_a",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
-            "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
-            "studio_audio": "/audio/sources/post_war_britain/lesson_3_sA.mp3",
-            "studio_voice_label": "The British Nationality Act 1948…"
+            "type": "visual",
+            "context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
+            "image_alt": "Official Board of Trade inward passenger manifest header typed M.V. EMPIRE WINDRUSH, Port of Arrival Tilbury, stamped Immigration Office London 22 JUN 1948",
+            "question": "What does the official passenger manifest in Source A reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Weeds spread across bombed British streets in 1945 while hospitals and bus depots ran short of staff. Clearing Blitz rubble and fixing broken roads and homes called for huge numbers of workers. Yet hundreds of thousands of young British men had died in the war.</p><p class=\"prose-p\">By 1948, coal mines, the new NHS, London buses, and British Rail badly needed nurses, drivers, and track hands. State offices posted job adverts across the <strong>Commonwealth</strong>, the group of Britain and its former colonies. Soon thousands from the Caribbean, India, and Pakistan sailed to help rebuild Britain.</p>",
           "image": "/images/post_war_britain/pwb_l3_b0_london_blitz_damage_hu36188.jpg",
@@ -4292,44 +4290,46 @@
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
-              "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-              "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-              "caption": "The official Ministry of Transport passenger manifest header for HMT Empire Windrush, docking at Tilbury on 22 June 1948, listing occupations including mechanics, clerks, and nurses (The National Archives, BT 26/1237).",
-              "citation": "The National Archives (Kew), Board of Trade Passenger Lists, BT 26/1237.",
-              "question_badge": "Source Inference",
-              "model_answer": "The manifest reveals that passengers were skilled professionals—including carpenters, welders, mechanics, clerks, and nurses—who arrived specifically to fill essential vacancies in Britain's postwar economy.",
-              "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
+              "title": "Source B (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
+              "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
+              "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
+              "question_badge": "Author's Purpose",
+              "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
+              "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
               "teacher_notes": {
-                "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Hinge Question:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
-                "hinge_question": "Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?"
+                "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
+                "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
               },
               "id": "pwb_l3_src_b",
-              "type": "visual",
-              "context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
-              "image_alt": "Official Board of Trade inward passenger manifest header typed M.V. EMPIRE WINDRUSH, Port of Arrival Tilbury, stamped Immigration Office London 22 JUN 1948",
-              "question": "What does the official passenger manifest in Source B reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
+              "type": "written",
+              "src": "",
+              "image": "",
+              "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+              "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_3_sB.mp3",
+              "studio_voice_label": "The British Nationality Act 1948…"
             }
           ],
           "source": {
             "letter": "B",
-            "title": "Source B (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
-            "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-            "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-            "caption": "The official Ministry of Transport passenger manifest header for HMT Empire Windrush, docking at Tilbury on 22 June 1948, listing occupations including mechanics, clerks, and nurses (The National Archives, BT 26/1237).",
-            "citation": "The National Archives (Kew), Board of Trade Passenger Lists, BT 26/1237.",
-            "question_badge": "Source Inference",
-            "model_answer": "The manifest reveals that passengers were skilled professionals—including carpenters, welders, mechanics, clerks, and nurses—who arrived specifically to fill essential vacancies in Britain's postwar economy.",
-            "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
+            "title": "Source B (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
+            "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
+            "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
+            "question_badge": "Author's Purpose",
+            "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
+            "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
             "teacher_notes": {
-              "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Hinge Question:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
-              "hinge_question": "Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?"
+              "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
+              "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
             },
             "id": "pwb_l3_src_b",
-            "type": "visual",
-            "context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
-            "image_alt": "Official Board of Trade inward passenger manifest header typed M.V. EMPIRE WINDRUSH, Port of Arrival Tilbury, stamped Immigration Office London 22 JUN 1948",
-            "question": "What does the official passenger manifest in Source B reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
+            "type": "written",
+            "src": "",
+            "image": "",
+            "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+            "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_3_sB.mp3",
+            "studio_voice_label": "The British Nationality Act 1948…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Schoolchildren growing up in Jamaica, Trinidad, or Barbados learned British history in class and held British passports. In July 1948, Clement Attlee’s Labour government passed the <strong>British Nationality Act 1948</strong>. This law made one shared status: <strong>Citizens of the UK and Colonies</strong>, shortened to CUKC.</p><p class=\"prose-p\">Under the Act, all 800 million people across the Empire and Commonwealth held free rights to enter, live, and work in Britain. They came not as foreign guests, but as equal British citizens. Once settled in a town, new arrivals could also vote straight away in British elections.</p>",
           "image": "/images/migrants_britain/l13_b4_empire_windrush_arrival_june_1948.jpg",
@@ -4689,28 +4689,7 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
-          "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
-          "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
-          "question_badge": "Author's Purpose",
-          "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
-          "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
-          "teacher_notes": {
-            "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
-            "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
-          },
-          "id": "pwb_l3_src_a",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
-          "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
-          "studio_audio": "/audio/sources/post_war_britain/lesson_3_sA.mp3",
-          "studio_voice_label": "The British Nationality Act 1948…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
+          "title": "Source A (Official Document): Passenger Manifest for HMT Empire Windrush (22 June 1948)",
           "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
           "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
           "caption": "The official Ministry of Transport passenger manifest header for HMT Empire Windrush, docking at Tilbury on 22 June 1948, listing occupations including mechanics, clerks, and nurses (The National Archives, BT 26/1237).",
@@ -4722,11 +4701,32 @@
             "source_context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Hinge Question:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
             "hinge_question": "Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?"
           },
-          "id": "pwb_l3_src_b",
+          "id": "pwb_l3_src_a",
           "type": "visual",
           "context": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237).",
           "image_alt": "Official Board of Trade inward passenger manifest header typed M.V. EMPIRE WINDRUSH, Port of Arrival Tilbury, stamped Immigration Office London 22 JUN 1948",
-          "question": "What does the official passenger manifest in Source B reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
+          "question": "What does the official passenger manifest in Source A reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Statutory Text): The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)",
+          "text": "“Every person who under this Act is a citizen of the United Kingdom and Colonies or who under any enactment for the time being in force in any country mentioned in subsection (3) of this section is a citizen of that country shall by virtue of that citizenship have the status of a British subject. Citizens of the United Kingdom and Colonies shall possess the unrestricted right of entry, residence, and employment within the United Kingdom.”",
+          "citation": "British Nationality Act 1948 (11 & 12 Geo. 6. c. 56), Section 1.",
+          "question_badge": "Author's Purpose",
+          "model_answer": "The government passed the Act to preserve the unity of the British Empire and Commonwealth by maintaining a single global British citizenship, while simultaneously addressing acute industrial and healthcare labour shortages at home.",
+          "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+          "teacher_notes": {
+            "source_context": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Hinge Question:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
+            "hinge_question": "Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?"
+          },
+          "id": "pwb_l3_src_b",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "context": "The statutory text of the British Nationality Act 1948 passed by Parliament.",
+          "question": "Why did Clement Attlee's government pass the British Nationality Act in 1948 granting unrestricted entry to Commonwealth citizens?",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_3_sB.mp3",
+          "studio_voice_label": "The British Nationality Act 1948…"
         },
         {
           "letter": "C",
@@ -4863,15 +4863,15 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source B (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source B (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source B (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source A (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source B (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source A (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
                 "time": "8m",
                 "label": "Class Discussion Check",
-                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source A) and their lived experience on British streets in the 1950s (Source D)?\"",
-                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source A) and their lived experience on British streets in the 1950s (Source D)?\""
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source B) and their lived experience on British streets in the 1950s (Source D)?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source B) and their lived experience on British streets in the 1950s (Source D)?\""
               }
             ]
           },
@@ -4911,12 +4911,12 @@
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Post-war labour shortages, the British Nationality Act 1948, HMT Empire Windrush (22 June 1948), the 1950s housing 'colour bar', 'pardner' savings, and Claudia Jones's 1959 Caribbean Carnival — Historical Interpretations.",
-        "hinge_question": "Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source A) and their lived experience on British streets in the 1950s (Source D)?",
+        "hinge_question": "Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source B) and their lived experience on British streets in the 1950s (Source D)?",
         "hinge_guidance": "Look for pupils contrasting statutory law with everyday informal discrimination: legally, the 1948 Act confirmed all 800 million Empire and Commonwealth subjects as full Citizens of the UK and Colonies (CUKC) with unrestricted rights to work, settle, and vote—answering urgent recruitment in the new NHS and rail networks (Sources A–C); socially, however, no anti-discrimination law yet governed private landlords or banks, leaving skilled pioneers facing 'No Irish, No Blacks, No Dogs' rooming signs (Source D) and bank mortgage refusals until families pooled 'pardner' savings and Claudia Jones launched the West Indian Gazette and 1959 St Pancras Carnival after the 1958 Notting Hill riots (Source E).",
         "misconceptions": [
           {
             "misconception": "Pupils often assume passengers aboard HMT Empire Windrush in June 1948 were foreign immigrants arriving without British legal status or skills.",
-            "correction": "Under the British Nationality Act 1948 (Source A), Caribbean arrivals were British subjects carrying British rights, many were returning RAF wartime veterans, and the official ship manifest (Source B) records skilled nurses, mechanics, welders, carpenters, and clerks."
+            "correction": "Under the British Nationality Act 1948 (Source B), Caribbean arrivals were British subjects carrying British rights, many were returning RAF wartime veterans, and the official ship manifest (Source A) records skilled nurses, mechanics, welders, carpenters, and clerks."
           },
           {
             "misconception": "Pupils think HMT Empire Windrush was the very first time any Black people had lived in Britain—or that migration stopped after that one ship.",
@@ -6461,44 +6461,44 @@
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
-              "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
-              "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
-              "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
-              "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
-              "question_badge": "Source Inference",
-              "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
-              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
+              "title": "Source C (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+              "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+              "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+              "question_badge": "Perspective & Voice",
+              "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
               "teacher_notes": {
-                "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
-                "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
+                "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+                "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
               },
               "id": "pwb_l4_src_c",
-              "type": "visual",
-              "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
-              "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-              "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
+              "type": "written",
+              "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+              "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+              "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_4_sC.mp3",
+              "studio_voice_label": "Roy Hackett Confronts the Bristo…"
             }
           ],
           "source": {
             "letter": "C",
-            "title": "Source C (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
-            "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
-            "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
-            "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
-            "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
-            "question_badge": "Source Inference",
-            "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
-            "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
+            "title": "Source C (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+            "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+            "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+            "question_badge": "Perspective & Voice",
+            "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
             "teacher_notes": {
-              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
-              "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
+              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+              "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
             },
             "id": "pwb_l4_src_c",
-            "type": "visual",
-            "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
-            "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-            "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
+            "type": "written",
+            "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+            "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+            "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_4_sC.mp3",
+            "studio_voice_label": "Roy Hackett Confronts the Bristo…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Half-empty red buses rolled past crowded pavements right through spring 1963. On 30 April, Paul Stephenson joined <strong>Roy Hackett</strong>, Owen Henry, and Audley Evans of the <strong>West Indian Development Council</strong>. Together they called a citywide bus boycott against the Bristol Omnibus Company.</p><p class=\"prose-p\">Campaigners took heart from <strong>Dr Martin Luther King Jr</strong> and the 1955 Montgomery bus boycott in Alabama. Next morning, Bristol’s 3,000 West Indians and many white allies stayed off every company bus. Thousands walked miles to work, slashing ticket sales and drawing national TV news to British racism.</p>"
         },
@@ -6511,44 +6511,44 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
-              "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
-              "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
-              "question_badge": "Perspective & Voice",
-              "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
-              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
+              "title": "Source D (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
+              "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+              "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+              "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
+              "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
+              "question_badge": "Source Inference",
+              "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
+              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
               "teacher_notes": {
-                "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
-                "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
+                "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
+                "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
               },
               "id": "pwb_l4_src_d",
-              "type": "written",
-              "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
-              "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
-              "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
-              "studio_voice_label": "Roy Hackett Confronts the Bristo…"
+              "type": "visual",
+              "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
+              "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
+              "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source D, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
             }
           ],
           "source": {
             "letter": "D",
-            "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
-            "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
-            "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
-            "question_badge": "Perspective & Voice",
-            "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
-            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
+            "title": "Source D (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
+            "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+            "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+            "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
+            "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
+            "question_badge": "Source Inference",
+            "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
+            "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
             "teacher_notes": {
-              "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
-              "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
+              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
+              "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
             },
             "id": "pwb_l4_src_d",
-            "type": "written",
-            "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
-            "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
-            "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
-            "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
-            "studio_voice_label": "Roy Hackett Confronts the Bristo…"
+            "type": "visual",
+            "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
+            "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
+            "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source D, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Hundreds of <strong>University of Bristol students</strong> marched through town in early May 1963 holding protest signs. They picketed the central bus station beside Black church groups and Trinidadian test cricketer <strong>Learie Constantine</strong>.</p><p class=\"prose-p\">National leaders soon gave loud public backing to the boycott. Local MP <strong>Tony Benn</strong> joined the boycott and refused to speak beside segregated union leaders. Soon Labour leader <strong>Harold Wilson</strong> told a London crowd that Labour would pass new laws against race bias. After four months of united pressure, bus bosses stood alone.</p>",
           "image": "/images/post_war_britain/pwb_l4_b3_bristol_buses_wills_memorial.jpg",
@@ -6656,7 +6656,27 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
+          "title": "Source C (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
+          "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
+          "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
+          "question_badge": "Perspective & Voice",
+          "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
+          "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
+          "teacher_notes": {
+            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+            "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
+          },
+          "id": "pwb_l4_src_c",
+          "type": "written",
+          "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
+          "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
+          "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_4_sC.mp3",
+          "studio_voice_label": "Roy Hackett Confronts the Bristo…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Press Photograph): University of Bristol Students Marching in Support of the Boycott (May 1963)",
           "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
           "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
           "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
@@ -6668,31 +6688,11 @@
             "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
             "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
           },
-          "id": "pwb_l4_src_c",
+          "id": "pwb_l4_src_d",
           "type": "visual",
           "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
           "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-          "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Oral History Retrospective): Roy Hackett Confronts the Bristol Omnibus Company (1963)",
-          "caption": "Retrospective account quoting West Indian Development Council co-founder Roy Hackett confronting Bristol Omnibus Company management in early 1963 over its racial hiring ban.",
-          "citation": "Bristol Archives (Black Bristol Archives Partnership); published in The Guardian / We Are Brig retrospective (11 March 2019), quoting Roy Hackett directly (UK CDPA 1988 s.30(1ZA), 59 words).",
-          "question_badge": "Perspective & Voice",
-          "model_answer": "Seeing a fellow Black resident humiliated in the street drove Hackett to confront company bosses directly and threaten to halt the buses unless racial exclusion ended. It shows that ordinary Caribbean residents initiated and led the struggle long before politicians intervened.",
-          "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4.",
-          "teacher_notes": {
-            "source_context": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
-            "hinge_question": "Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?"
-          },
-          "id": "pwb_l4_src_d",
-          "type": "written",
-          "context": "Born in Jamaica in 1928, Roy Hackett arrived in Bristol in 1952 and co-founded the Commonwealth Co-ordinated Committee and West Indian Development Council to fight housing and workplace discrimination alongside Paul Stephenson, Owen Henry, Audley Evans, and Prince Brown.",
-          "question": "How does Roy Hackett’s confrontation show how grassroots Black British activists took direct action to challenge the colour bar?",
-          "text": "“One day in early 1963, Roy Hackett was walking in Broadmead, Bristol, when he saw a man crying... because the company had told him he could not get an interview for a job there solely because he was black... Hackett marched straight into the bus company... ‘If he can’t drive it, then the bus won’t be moving, will it?’”",
-          "studio_audio": "/audio/sources/post_war_britain/lesson_4_sD.mp3",
-          "studio_voice_label": "Roy Hackett Confronts the Bristo…"
+          "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source D, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
         },
         {
           "letter": "E",
@@ -6753,7 +6753,7 @@
           },
           {
             "objective": "Evaluate the causal link between the boycott's victory on 28 August 1963 and the passage of the Race Relations Acts of 1965 and 1968.",
-            "primer": "Guide pupils through paragraphs [4.5] and [4.6] and Sources C and E. Trace the legal shift from conciliation to statutory bans.",
+            "primer": "Guide pupils through paragraphs [4.5] and [4.6] and Sources D and E. Trace the legal shift from conciliation to statutory bans.",
             "question": "Why did the Bristol Bus Boycott convince Harold Wilson's government that legal legislation was essential to protect racial equality?"
           }
         ],
@@ -6815,8 +6815,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source C (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source D (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73)).",
-                "activity": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source C (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source D (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73))."
+                "instruction": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source D (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source C (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73)).",
+                "activity": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source D (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source C (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73))."
               },
               {
                 "phase": "Phase 3: Deep Thinking Lab: Protest Map & Primary Source — Bristol Boycott to Whitehall Law (p. 20) (10 mins)",
@@ -6837,7 +6837,7 @@
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Institutional discrimination, the April–August 1963 Bristol Bus Boycott (Paul Stephenson, Guy Bailey, Roy Hackett, Tony Benn), and the Race Relations Acts of 1965 and 1968 — Chronological Narrative.",
         "hinge_question": "Why was racial refusal to hire Guy Bailey completely legal in Bristol in April 1963—and how did a four-month local bus boycott help change the law across the whole of Britain?",
-        "hinge_guidance": "Strong answers connect three links in the causal chain: first, Britain had zero laws banning racial discrimination in employment before 1965, allowing the state-owned Bristol Omnibus Company and local TGWU branch to bar Black and Asian crews despite 200 staff vacancies (Block [4.1] and Source A); second, Paul Stephenson's deliberate telephone check over qualified eighteen-year-old Guy Bailey proved the ban was purely racial, sparking a Montgomery-inspired boycott backed by West Indian commuters, marching Bristol University students (Source C), Tony Benn (Source D), and Opposition leader Harold Wilson; third, forcing the company's surrender on 28 August 1963 gave Wilson's incoming Labour government the momentum to pass the 1965 and 1968 Race Relations Acts (Source E).",
+        "hinge_guidance": "Strong answers connect three links in the causal chain: first, Britain had zero laws banning racial discrimination in employment before 1965, allowing the state-owned Bristol Omnibus Company and local TGWU branch to bar Black and Asian crews despite 200 staff vacancies (Block [4.1] and Source A); second, Paul Stephenson's deliberate telephone check over qualified eighteen-year-old Guy Bailey proved the ban was purely racial, sparking a Montgomery-inspired boycott backed by West Indian commuters, marching Bristol University students (Source D), Tony Benn (Source C), and Opposition leader Harold Wilson; third, forcing the company's surrender on 28 August 1963 gave Wilson's incoming Labour government the momentum to pass the 1965 and 1968 Race Relations Acts (Source E).",
         "misconceptions": [
           {
             "misconception": "Pupils assume the civil rights movement of the 1950s and 1960s happened only in the American South under Martin Luther King Jr and Rosa Parks.",
@@ -8265,44 +8265,44 @@
           "sources": [
             {
               "letter": "B",
-              "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
-              "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
-              "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
-              "question_badge": "Source Inference",
-              "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
-              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
+              "title": "Source B (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
+              "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+              "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+              "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
+              "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
+              "question_badge": "Author's Purpose",
+              "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
+              "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
               "teacher_notes": {
-                "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
-                "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
+                "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
+                "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
               },
               "id": "pwb_l5_src_b",
-              "type": "written",
-              "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
-              "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
-              "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
-              "studio_voice_label": "Ann Pettitt"
+              "type": "visual",
+              "context": "Official publication cover of the Home Office manual Protect and Survive.",
+              "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
+              "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?"
             }
           ],
           "source": {
             "letter": "B",
-            "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
-            "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
-            "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
-            "question_badge": "Source Inference",
-            "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
-            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
+            "title": "Source B (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
+            "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+            "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+            "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
+            "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
+            "question_badge": "Author's Purpose",
+            "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
+            "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
             "teacher_notes": {
-              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
-              "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
+              "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
+              "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
             },
             "id": "pwb_l5_src_b",
-            "type": "written",
-            "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
-            "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
-            "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
-            "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
-            "studio_voice_label": "Ann Pettitt"
+            "type": "visual",
+            "context": "Official publication cover of the Home Office manual Protect and Survive.",
+            "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
+            "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Artist <strong>Gerald Holtom</strong> bent over his London drawing board in early 1958 to sketch a stark black-and-white circle for peace marchers. Inside the ring, straight bars merged the naval flag signs <strong>N for Nuclear</strong> and <strong>D for Disarmament</strong>. Holtom refused copyright so anyone on Earth could paint his badge on banners.</p><p class=\"prose-p\">That February, campaigners set up the <strong>Campaign for Nuclear Disarmament</strong>, known as <strong>CND</strong>, and chose Holtom’s sign. Led by thinker <strong>Bertrand Russell</strong> and Canon John Collins, CND warned against deadly fallout and urged one-sided arms cuts.</p>",
           "stage_hook_map": {
@@ -8467,44 +8467,44 @@
           "sources": [
             {
               "letter": "C",
-              "title": "Source C (Architectural Photograph): The Royal Observer Corps Semi-Subterranean Bunker at York (1961)",
-              "src": "/images/york_cold_war_bunker.jpg",
-              "image": "/images/york_cold_war_bunker.jpg",
-              "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
-              "citation": "English Heritage / Royal Observer Corps Archive, York.",
+              "title": "Source C (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+              "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+              "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
               "question_badge": "Source Inference",
-              "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
-              "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+              "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
               "teacher_notes": {
-                "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
-                "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
+                "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+                "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
               },
               "id": "pwb_l5_src_c",
-              "type": "visual",
-              "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
-              "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
-              "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
+              "type": "written",
+              "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+              "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+              "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_5_sC.mp3",
+              "studio_voice_label": "Ann Pettitt"
             }
           ],
           "source": {
             "letter": "C",
-            "title": "Source C (Architectural Photograph): The Royal Observer Corps Semi-Subterranean Bunker at York (1961)",
-            "src": "/images/york_cold_war_bunker.jpg",
-            "image": "/images/york_cold_war_bunker.jpg",
-            "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
-            "citation": "English Heritage / Royal Observer Corps Archive, York.",
+            "title": "Source C (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+            "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+            "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
             "question_badge": "Source Inference",
-            "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
-            "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+            "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
             "teacher_notes": {
-              "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
-              "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
+              "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+              "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
             },
             "id": "pwb_l5_src_c",
-            "type": "visual",
-            "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
-            "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
-            "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
+            "type": "written",
+            "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+            "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+            "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+            "studio_audio": "/audio/sources/post_war_britain/lesson_5_sC.mp3",
+            "studio_voice_label": "Ann Pettitt"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Rain-soaked marchers met in Trafalgar Square over Easter weekend in 1958 behind jazz bands and black-and-white peace signs. Across four cold days, they walked <strong>52 miles</strong> west along the Bath Road into Berkshire. Their goal was the wire fence at <strong>Aldermaston</strong>, the secret base building British nuclear warheads.</p><p class=\"prose-p\">What began with several thousand walkers swelled each Easter into long columns filling country lanes. Students, pacifists, young families, and jazz fans marched arm in arm. Walking together forged a bold youth culture that questioned state secrecy and atomic risk.</p>",
           "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
@@ -8520,44 +8520,44 @@
           "sources": [
             {
               "letter": "D",
-              "title": "Source D (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
-              "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-              "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-              "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
-              "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
-              "question_badge": "Author's Purpose",
-              "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
-              "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
+              "title": "Source D (Architectural Photograph): The Royal Observer Corps Bunker at York (1961)",
+              "src": "/images/york_cold_war_bunker.jpg",
+              "image": "/images/york_cold_war_bunker.jpg",
+              "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
+              "citation": "English Heritage / Royal Observer Corps Archive, York.",
+              "question_badge": "Source Inference",
+              "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
+              "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
               "teacher_notes": {
-                "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
-                "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
+                "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
+                "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
               },
               "id": "pwb_l5_src_d",
               "type": "visual",
-              "context": "Official publication cover of the Home Office manual Protect and Survive.",
-              "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
-              "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?"
+              "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+              "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
+              "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
             }
           ],
           "source": {
             "letter": "D",
-            "title": "Source D (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
-            "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-            "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-            "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
-            "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
-            "question_badge": "Author's Purpose",
-            "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
-            "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
+            "title": "Source D (Architectural Photograph): The Royal Observer Corps Bunker at York (1961)",
+            "src": "/images/york_cold_war_bunker.jpg",
+            "image": "/images/york_cold_war_bunker.jpg",
+            "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
+            "citation": "English Heritage / Royal Observer Corps Archive, York.",
+            "question_badge": "Source Inference",
+            "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
+            "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
             "teacher_notes": {
-              "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
-              "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
+              "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
+              "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
             },
             "id": "pwb_l5_src_d",
             "type": "visual",
-            "context": "Official publication cover of the Home Office manual Protect and Survive.",
-            "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
-            "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?"
+            "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+            "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
+            "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Ordinary British families had no public bomb shelters near home. Quietly, however, heavy steel blast doors behind a quiet York suburb led down into the <strong>York Cold War Bunker</strong>. Opened in 1961, it was one of twenty-nine hidden command posts built for <strong>Royal Observer Corps</strong> volunteers, known as the ROC.</p><p class=\"prose-p\">Shielded by thick concrete walls, air filters, and tinned food, sixty volunteers could live sealed underground for thirty days. Using Geiger counters and clear map boards, crews tracked nuclear blasts and lethal fallout drifting across northern England.</p>",
           "concept_widget": {
@@ -8618,7 +8618,7 @@
               "src": "",
               "image": "",
               "context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
-              "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source D?",
+              "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
               "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
               "studio_voice_label": "E. P. Thompson (1980)"
             }
@@ -8640,7 +8640,7 @@
             "src": "",
             "image": "",
             "context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
-            "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source D?",
+            "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
             "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
             "studio_voice_label": "E. P. Thompson (1980)"
           },
@@ -8670,47 +8670,7 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
-          "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
-          "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
-          "question_badge": "Source Inference",
-          "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
-          "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
-          "teacher_notes": {
-            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
-            "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
-          },
-          "id": "pwb_l5_src_b",
-          "type": "written",
-          "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
-          "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
-          "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
-          "studio_audio": "/audio/sources/post_war_britain/lesson_5_sB.mp3",
-          "studio_voice_label": "Ann Pettitt"
-        },
-        {
-          "letter": "C",
-          "title": "Source C (Architectural Photograph): The Royal Observer Corps Bunker at York (1961)",
-          "src": "/images/york_cold_war_bunker.jpg",
-          "image": "/images/york_cold_war_bunker.jpg",
-          "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
-          "citation": "English Heritage / Royal Observer Corps Archive, York.",
-          "question_badge": "Source Inference",
-          "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
-          "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
-          "teacher_notes": {
-            "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
-            "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
-          },
-          "id": "pwb_l5_src_c",
-          "type": "visual",
-          "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
-          "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
-          "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
+          "title": "Source B (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
           "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
           "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
           "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
@@ -8722,11 +8682,51 @@
             "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Hinge Question:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
             "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
           },
-          "id": "pwb_l5_src_d",
+          "id": "pwb_l5_src_b",
           "type": "visual",
           "context": "Official publication cover of the Home Office manual Protect and Survive.",
           "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
           "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
+          "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
+          "citation": "Ann Pettitt, Walking to Greenham (2006); quoted in Lacuna Magazine (UK CDPA 1988 s.30(1ZA), 43 words).",
+          "question_badge": "Source Inference",
+          "model_answer": "Her image of a \"solid wall, with no chink of light\" shows that mothers felt nuclear weapons threatened to close off their children’s entire future. Rather than remaining helpless, she and thousands of women turned that fear into sustained non-violent direct action.",
+          "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest.",
+          "teacher_notes": {
+            "source_context": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
+            "hinge_question": "How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?"
+          },
+          "id": "pwb_l5_src_c",
+          "type": "written",
+          "context": "In August 1981, worried by NATO plans to station 96 US nuclear cruise missiles at RAF Greenham Common in Berkshire, Ann Pettitt and fellow women marched 120 miles from Cardiff to the base. Their protest grew into the famous Greenham Common Women’s Peace Camp.",
+          "question": "How does Ann Pettitt’s recollection help us understand the emotional fear that motivated thousands of women to protest at Greenham Common?",
+          "text": "“I remember looking at my two children, bright-eyed and muddy, and trying to think about the future – it was like looking at a solid wall, with no chink of light, no windows or doors. I began to aim punches at the wall.”",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_5_sC.mp3",
+          "studio_voice_label": "Ann Pettitt"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Architectural Photograph): The Royal Observer Corps Bunker at York (1961)",
+          "src": "/images/york_cold_war_bunker.jpg",
+          "image": "/images/york_cold_war_bunker.jpg",
+          "caption": "The blast-proof entrance and decontamination airlock of the semi-subterranean York Cold War Bunker, built in 1961 as the ROC No. 20 Group Headquarters (English Heritage).",
+          "citation": "English Heritage / Royal Observer Corps Archive, York.",
+          "question_badge": "Source Inference",
+          "model_answer": "It reveals that the government anticipated catastrophic surface destruction in a thermonuclear exchange, focusing resources on preserving command continuity and fallout tracking rather than public shelters.",
+          "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+          "teacher_notes": {
+            "source_context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Hinge Question:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
+            "hinge_question": "Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?"
+          },
+          "id": "pwb_l5_src_d",
+          "type": "visual",
+          "context": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire.",
+          "image_alt": "Reinforced green concrete blast entrance, steel airlock door, and communications mast atop the earth-covered Royal Observer Corps No. 20 Group Cold War Bunker in York",
+          "question": "What does the construction of blast-proof command bunkers like the York bunker reveal about British military planning during the Cold War?"
         },
         {
           "letter": "E",
@@ -8745,7 +8745,7 @@
           "src": "",
           "image": "",
           "context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
-          "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source D?",
+          "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
           "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
           "studio_voice_label": "E. P. Thompson (1980)"
         }
@@ -8822,15 +8822,15 @@
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source B (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source B (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source C (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source C (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
                 "time": "8m",
                 "label": "Class Discussion Check",
-                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source C) with the 1980 'Protect and Survive' household pamphlet (Source D), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\"",
-                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source C) with the 1980 'Protect and Survive' household pamphlet (Source D), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\""
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source D) with the 1980 'Protect and Survive' household pamphlet (Source B), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source D) with the 1980 'Protect and Survive' household pamphlet (Source B), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\""
               }
             ]
           },
@@ -8849,8 +8849,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source C (The Royal Observer Corps Bunker at York (1961)), Source D (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980)).",
-                "activity": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source C (The Royal Observer Corps Bunker at York (1961)), Source D (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980))."
+                "instruction": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source D (The Royal Observer Corps Bunker at York (1961)), Source B (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980)).",
+                "activity": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source D (The Royal Observer Corps Bunker at York (1961)), Source B (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980))."
               },
               {
                 "phase": "Phase 3: Deep Thinking Lab: Living Anxiety & Protest Graph — Nuclear Fear 1952–1983 (p. 24) (10 mins)",
@@ -8870,8 +8870,8 @@
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Britain's nuclear deterrent (1952–57), CND & the 1958 Aldermaston Marches, the 1961 York Cold War Bunker, the 1980 'Protect and Survive' booklet, and Greenham Common — Evaluative Essay.",
-        "hinge_question": "When we compare the blast-proof 1961 York Cold War Bunker (Source C) with the 1980 'Protect and Survive' household pamphlet (Source D), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?",
-        "hinge_guidance": "Reward balanced evaluation weighing both perspectives from Sources A–E and the Block 4 spectrum slider: critics like historian E. P. Thompson ('Protest and Survive', Source E) and the 30,000 women encircling RAF Greenham Common pointed out that unscrewing interior wooden doors and piling suitcases indoors could never survive megaton hydrogen bombs—while the state built reinforced concrete ROC bunkers like York (Source C) only to track fallout and preserve official command; defenders of deterrence (Source A and Source D's Home Office authors) argued independent nuclear weapons prevented a Soviet strike from ever happening and calm domestic routines would curb panic and protect survivors on the outer fringes of fallout zones.",
+        "hinge_question": "When we compare the blast-proof 1961 York Cold War Bunker (Source D) with the 1980 'Protect and Survive' household pamphlet (Source B), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?",
+        "hinge_guidance": "Reward balanced evaluation weighing both perspectives from Sources A–E and the Block 4 spectrum slider: critics like historian E. P. Thompson ('Protest and Survive', Source E) and the 30,000 women encircling RAF Greenham Common pointed out that unscrewing interior wooden doors and piling suitcases indoors could never survive megaton hydrogen bombs—while the state built reinforced concrete ROC bunkers like York (Source D) only to track fallout and preserve official command; defenders of deterrence (Source A and Source B's Home Office authors) argued independent nuclear weapons prevented a Soviet strike from ever happening and calm domestic routines would curb panic and protect survivors on the outer fringes of fallout zones.",
         "misconceptions": [
           {
             "misconception": "Pupils assume only the United States and Soviet Union possessed nuclear weapons during the Cold War.",
@@ -8879,11 +8879,11 @@
           },
           {
             "misconception": "Pupils recognise the circular peace symbol from modern fashion without knowing its British Cold War origin.",
-            "correction": "Designer Gerald Holtom sketched the emblem in February 1958 specifically for Britain's Campaign for Nuclear Disarmament (CND), combining the naval flag-semaphore signals for 'N' (Nuclear) and 'D' (Disarmament) inside a circle representing Earth (Source B)."
+            "correction": "Designer Gerald Holtom sketched the emblem in February 1958 specifically for Britain's Campaign for Nuclear Disarmament (CND), combining the naval flag-semaphore signals for 'N' (Nuclear) and 'D' (Disarmament) inside a circle representing Earth (Source C)."
           },
           {
             "misconception": "Pupils confuse WWII Anderson garden shelters with 1980s Cold War nuclear civil defence.",
-            "correction": "Against megaton thermonuclear blasts and a four-minute missile warning, Britain built no public fallout shelters for civilians—issuing instead the 1980 'Protect and Survive' booklet advising families to build an indoor 'Inner Refuge' from doors and sandbags (Source C)."
+            "correction": "Against megaton thermonuclear blasts and a four-minute missile warning, Britain built no public fallout shelters for civilians—issuing instead the 1980 'Protect and Survive' booklet advising families to build an indoor 'Inner Refuge' from doors and sandbags (Source D)."
           }
         ],
         "send_adaptation": "Locate Aldermaston, York Cold War Bunker, and RAF Greenham Common on the Block 2 Reference Map, then use the Block 4 spectrum slider to organise 'Genuine Deterrence & Calm' vs 'Political Reassurance & CND Protest' before writing the Recto balanced judgement essay.",

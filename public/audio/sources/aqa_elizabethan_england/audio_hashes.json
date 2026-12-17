@@ -1,75 +1,103 @@
 {
   "version": 1,
   "clips": {
-    "lesson_11_sC": {
-      "hash": "1d560abccc5088fc",
-      "bytes": 45356,
-      "voiceKey": "female_historian",
-      "badge": "Mary",
-      "updatedAt": "2026-12-02T01:13:06.435Z"
-    },
-    "lesson_11_sD": {
-      "hash": "4d83391c91e8b7b6",
-      "bytes": 69836,
-      "voiceKey": "female_historian",
-      "badge": "Mary",
-      "updatedAt": "2026-12-02T01:13:06.732Z"
-    },
-    "lesson_1_sC": {
+    "lesson_1_sA": {
       "hash": "bdad42f5601787de",
       "bytes": 68396,
       "voiceKey": "female_historian",
       "badge": "Lady Margaret Hoby’s Yorkshire G…",
       "updatedAt": "2026-12-02T01:13:08.223Z"
     },
-    "lesson_1_sE": {
+    "lesson_1_sC": {
       "hash": "177cc8996ec4eeae",
       "bytes": 63308,
       "voiceKey": "female_historian",
       "badge": "A Yeoman Witness Describes a Roy…",
       "updatedAt": "2026-12-02T01:13:08.507Z"
     },
+    "lesson_1_sD": {
+      "hash": "c7e8d7a26f5b60e8",
+      "bytes": 59756,
+      "voiceKey": "male_historian",
+      "badge": "Sir Francis Walsingham Warns a C…",
+      "updatedAt": "2026-12-02T01:13:22.388Z"
+    },
+    "lesson_1_sE": {
+      "hash": "f5e0ddbb441429ee",
+      "bytes": 63788,
+      "voiceKey": "male_historian",
+      "badge": "Sir Robert Naunton Recalls Eliza…",
+      "updatedAt": "2026-12-02T01:13:22.079Z"
+    },
     "lesson_2_sA": {
+      "hash": "d42e619f21725f8e",
+      "bytes": 56876,
+      "voiceKey": "male_historian",
+      "badge": "A Surrey Mustard-Maker Petitions…",
+      "updatedAt": "2026-12-02T01:13:22.949Z"
+    },
+    "lesson_2_sC": {
       "hash": "35ba65266060e534",
       "bytes": 57260,
       "voiceKey": "female_historian",
       "badge": "Peter Wentworth Challenges the Q…",
       "updatedAt": "2026-12-02T01:13:08.798Z"
     },
-    "lesson_2_sB": {
+    "lesson_2_sD": {
       "hash": "7ba9d6d7cc9acd67",
       "bytes": 49292,
       "voiceKey": "female_historian",
       "badge": "MPs Protest Over Monopolies in t…",
       "updatedAt": "2026-12-02T01:13:09.081Z"
     },
+    "lesson_2_sE": {
+      "hash": "4e520a163a47d907",
+      "bytes": 63788,
+      "voiceKey": "male_historian",
+      "badge": "Privy Council Orders to County J…",
+      "updatedAt": "2026-12-02T01:13:22.676Z"
+    },
     "lesson_3_sA": {
-      "hash": "7565ce834c675871",
-      "bytes": 62156,
-      "voiceKey": "female_historian",
-      "badge": "Elizabeth I Answers Parliament’s…",
-      "updatedAt": "2026-12-02T01:13:09.371Z"
-    },
-    "lesson_3_sD": {
-      "hash": "91064b6afd147d4f",
-      "bytes": 73868,
-      "voiceKey": "female_historian",
-      "badge": "Spanish Ambassador De Silva Repo…",
-      "updatedAt": "2026-12-02T01:13:09.727Z"
-    },
-    "lesson_3_sE": {
       "hash": "ae6938f5deded215",
       "bytes": 68300,
       "voiceKey": "female_historian",
       "badge": "Privy Council Order Controlling…",
       "updatedAt": "2026-12-02T01:13:10.037Z"
     },
-    "lesson_4_sA": {
-      "hash": "5efc533ad73b6cf4",
-      "bytes": 81356,
+    "lesson_3_sB": {
+      "hash": "91064b6afd147d4f",
+      "bytes": 73868,
       "voiceKey": "female_historian",
-      "badge": "Queen Elizabeth I’s Golden Speec…",
-      "updatedAt": "2026-12-02T01:13:10.425Z"
+      "badge": "Spanish Ambassador De Silva Repo…",
+      "updatedAt": "2026-12-02T01:13:09.727Z"
+    },
+    "lesson_3_sC": {
+      "hash": "cd8a9c7c307cda44",
+      "bytes": 62060,
+      "voiceKey": "male_historian",
+      "badge": "John Stubbs Condemns the French…",
+      "updatedAt": "2026-12-02T01:13:23.246Z"
+    },
+    "lesson_3_sE": {
+      "hash": "7565ce834c675871",
+      "bytes": 62156,
+      "voiceKey": "female_historian",
+      "badge": "Elizabeth I Answers Parliament’s…",
+      "updatedAt": "2026-12-02T01:13:09.371Z"
+    },
+    "lesson_4_sA": {
+      "hash": "258fb66c50a453d9",
+      "bytes": 63020,
+      "voiceKey": "male_historian",
+      "badge": "Sir John Harington Notes the Que…",
+      "updatedAt": "2026-12-02T01:13:23.806Z"
+    },
+    "lesson_4_sC": {
+      "hash": "835f6b22fbe38c61",
+      "bytes": 58220,
+      "voiceKey": "male_historian",
+      "badge": "Essex’s Desperate Letter Before…",
+      "updatedAt": "2026-12-02T01:13:23.530Z"
     },
     "lesson_4_sD": {
       "hash": "25d50f86e4027128",
@@ -78,7 +106,49 @@
       "badge": "A London Apprentice Witness to E…",
       "updatedAt": "2026-12-02T01:13:10.800Z"
     },
+    "lesson_4_sE": {
+      "hash": "5efc533ad73b6cf4",
+      "bytes": 81356,
+      "voiceKey": "female_historian",
+      "badge": "Queen Elizabeth I’s Golden Speec…",
+      "updatedAt": "2026-12-02T01:13:10.425Z"
+    },
+    "lesson_5_sA": {
+      "hash": "a60bfeabd8266537",
+      "bytes": 82988,
+      "voiceKey": "male_historian",
+      "badge": "William Harrison Describes Diet…",
+      "updatedAt": "2026-12-02T01:13:24.121Z"
+    },
+    "lesson_5_sC": {
+      "hash": "31a81d84ec636f73",
+      "bytes": 51788,
+      "voiceKey": "male_historian",
+      "badge": "Bess of Hardwick Instructs Build…",
+      "updatedAt": "2026-12-02T01:13:19.489Z"
+    },
+    "lesson_5_sE": {
+      "hash": "52db38ee8ccccaa8",
+      "bytes": 76556,
+      "voiceKey": "male_historian",
+      "badge": "A Suffolk Parish Inventory of a…",
+      "updatedAt": "2026-12-02T01:13:19.824Z"
+    },
+    "lesson_6_sA": {
+      "hash": "5be2c13364ad3d51",
+      "bytes": 64844,
+      "voiceKey": "male_historian",
+      "badge": "Testimony of a London Silk-Weave…",
+      "updatedAt": "2026-12-02T01:13:20.708Z"
+    },
     "lesson_6_sB": {
+      "hash": "f34bed29919915d6",
+      "bytes": 76748,
+      "voiceKey": "male_historian",
+      "badge": "Swiss Traveller Thomas Platter V…",
+      "updatedAt": "2026-12-02T01:13:20.127Z"
+    },
+    "lesson_6_sC": {
       "hash": "7e70572c6c7b97bc",
       "bytes": 69356,
       "voiceKey": "female_historian",
@@ -92,12 +162,68 @@
       "badge": "Royal Privy Council Order Protec…",
       "updatedAt": "2026-12-02T01:13:11.415Z"
     },
+    "lesson_6_sE": {
+      "hash": "0bcc56a56d8cec30",
+      "bytes": 66956,
+      "voiceKey": "male_historian",
+      "badge": "Lord Mayor and Aldermen Petition…",
+      "updatedAt": "2026-12-02T01:13:20.423Z"
+    },
+    "lesson_7_sC": {
+      "hash": "cd5cf8fbdb4fa715",
+      "bytes": 65996,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Harman Warns Gentlemen Ag…",
+      "updatedAt": "2026-12-02T01:13:21.006Z"
+    },
+    "lesson_7_sD": {
+      "hash": "a08c341de1ed4f67",
+      "bytes": 74636,
+      "voiceKey": "male_historian",
+      "badge": "Entries from the Norwich Census…",
+      "updatedAt": "2026-12-02T01:13:21.311Z"
+    },
     "lesson_7_sE": {
       "hash": "41f42393e722f34b",
       "bytes": 75116,
       "voiceKey": "female_historian",
       "badge": "Clause from the Act for the Reli…",
       "updatedAt": "2026-12-02T01:13:11.779Z"
+    },
+    "lesson_8_sA": {
+      "hash": "d6e2525059e03114",
+      "bytes": 65132,
+      "voiceKey": "male_historian",
+      "badge": "Spanish Ambassador Mendoza Deman…",
+      "updatedAt": "2026-12-02T01:13:16.173Z"
+    },
+    "lesson_8_sB": {
+      "hash": "c3d27bf256461723",
+      "bytes": 71084,
+      "voiceKey": "male_historian",
+      "badge": "An Early Witness Account of Slav…",
+      "updatedAt": "2026-12-02T01:13:21.608Z"
+    },
+    "lesson_8_sD": {
+      "hash": "a153703b719e952b",
+      "bytes": 65900,
+      "voiceKey": "male_historian",
+      "badge": "Algonquian Chief Wingina’s Respo…",
+      "updatedAt": "2026-12-02T01:13:15.885Z"
+    },
+    "lesson_9_sA": {
+      "hash": "ea1dd88110273ced",
+      "bytes": 66572,
+      "voiceKey": "male_historian",
+      "badge": "From Elizabeth’s Injunctions on…",
+      "updatedAt": "2026-12-02T01:13:16.482Z"
+    },
+    "lesson_9_sB": {
+      "hash": "3a9b3658b57d22fb",
+      "bytes": 64268,
+      "voiceKey": "male_historian",
+      "badge": "Jesuit Missionary Edmund Campion…",
+      "updatedAt": "2026-12-02T01:13:16.793Z"
     },
     "lesson_9_sE": {
       "hash": "afd274cbb83cd4f8",
@@ -106,7 +232,14 @@
       "badge": "York Butcher’s Wife Margaret Cli…",
       "updatedAt": "2026-12-02T01:13:12.082Z"
     },
-    "lesson_10_sB": {
+    "lesson_10_sA": {
+      "hash": "79ba8c62e7f4c3e6",
+      "bytes": 80780,
+      "voiceKey": "male_historian",
+      "badge": "Petition of Loyal Warwickshire P…",
+      "updatedAt": "2026-12-02T01:13:17.505Z"
+    },
+    "lesson_10_sC": {
       "hash": "b2341862270eb56e",
       "bytes": 64076,
       "voiceKey": "female_historian",
@@ -114,6 +247,13 @@
       "updatedAt": "2026-12-02T01:13:12.367Z"
     },
     "lesson_10_sD": {
+      "hash": "c826165180668280",
+      "bytes": 77996,
+      "voiceKey": "male_historian",
+      "badge": "Archbishop John Whitgift’s Three…",
+      "updatedAt": "2026-12-02T01:13:17.172Z"
+    },
+    "lesson_10_sE": {
       "hash": "4447291b54e99300",
       "bytes": 73292,
       "voiceKey": "female_historian",
@@ -127,14 +267,42 @@
       "badge": "Elizabeth Explains Her Hesitatio…",
       "updatedAt": "2026-12-02T01:13:12.988Z"
     },
-    "lesson_12_sE": {
+    "lesson_11_sD": {
+      "hash": "1d560abccc5088fc",
+      "bytes": 45356,
+      "voiceKey": "female_historian",
+      "badge": "Mary",
+      "updatedAt": "2026-12-02T01:13:06.435Z"
+    },
+    "lesson_11_sE": {
+      "hash": "4d83391c91e8b7b6",
+      "bytes": 69836,
+      "voiceKey": "female_historian",
+      "badge": "Mary",
+      "updatedAt": "2026-12-02T01:13:06.732Z"
+    },
+    "lesson_12_sA": {
+      "hash": "8c78d29ed4e8022c",
+      "bytes": 71756,
+      "voiceKey": "male_historian",
+      "badge": "King Philip II’s Secret Instruct…",
+      "updatedAt": "2026-12-02T01:13:17.841Z"
+    },
+    "lesson_12_sB": {
       "hash": "d6b56fbbf27c3ea0",
       "bytes": 67916,
       "voiceKey": "male_historian",
       "badge": "Lord Admiral Charles Howard Writ…",
       "updatedAt": "2026-12-02T01:13:14.120Z"
     },
-    "lesson_13_sA": {
+    "lesson_12_sE": {
+      "hash": "d1313bd31ccde1ef",
+      "bytes": 78476,
+      "voiceKey": "male_historian",
+      "badge": "Eyewitness Account from the Span…",
+      "updatedAt": "2026-12-02T01:13:18.185Z"
+    },
+    "lesson_13_sC": {
       "hash": "cf6f0b7a6bdf546e",
       "bytes": 80108,
       "voiceKey": "male_historian",
@@ -154,174 +322,6 @@
       "voiceKey": "male_historian",
       "badge": "Anonymous Petition of a Stamford…",
       "updatedAt": "2026-12-02T01:13:15.096Z"
-    },
-    "lesson_8_sC": {
-      "hash": "a153703b719e952b",
-      "bytes": 65900,
-      "voiceKey": "male_historian",
-      "badge": "Algonquian Chief Wingina’s Respo…",
-      "updatedAt": "2026-12-02T01:13:15.885Z"
-    },
-    "lesson_8_sE": {
-      "hash": "d6e2525059e03114",
-      "bytes": 65132,
-      "voiceKey": "male_historian",
-      "badge": "Spanish Ambassador Mendoza Deman…",
-      "updatedAt": "2026-12-02T01:13:16.173Z"
-    },
-    "lesson_9_sA": {
-      "hash": "ea1dd88110273ced",
-      "bytes": 66572,
-      "voiceKey": "male_historian",
-      "badge": "From Elizabeth’s Injunctions on…",
-      "updatedAt": "2026-12-02T01:13:16.482Z"
-    },
-    "lesson_9_sC": {
-      "hash": "3a9b3658b57d22fb",
-      "bytes": 64268,
-      "voiceKey": "male_historian",
-      "badge": "Jesuit Missionary Edmund Campion…",
-      "updatedAt": "2026-12-02T01:13:16.793Z"
-    },
-    "lesson_10_sC": {
-      "hash": "c826165180668280",
-      "bytes": 77996,
-      "voiceKey": "male_historian",
-      "badge": "Archbishop John Whitgift’s Three…",
-      "updatedAt": "2026-12-02T01:13:17.172Z"
-    },
-    "lesson_10_sE": {
-      "hash": "79ba8c62e7f4c3e6",
-      "bytes": 80780,
-      "voiceKey": "male_historian",
-      "badge": "Petition of Loyal Warwickshire P…",
-      "updatedAt": "2026-12-02T01:13:17.505Z"
-    },
-    "lesson_12_sA": {
-      "hash": "8c78d29ed4e8022c",
-      "bytes": 71756,
-      "voiceKey": "male_historian",
-      "badge": "King Philip II’s Secret Instruct…",
-      "updatedAt": "2026-12-02T01:13:17.841Z"
-    },
-    "lesson_12_sC": {
-      "hash": "d1313bd31ccde1ef",
-      "bytes": 78476,
-      "voiceKey": "male_historian",
-      "badge": "Eyewitness Account from the Span…",
-      "updatedAt": "2026-12-02T01:13:18.185Z"
-    },
-    "lesson_5_sC": {
-      "hash": "31a81d84ec636f73",
-      "bytes": 51788,
-      "voiceKey": "male_historian",
-      "badge": "Bess of Hardwick Instructs Build…",
-      "updatedAt": "2026-12-02T01:13:19.489Z"
-    },
-    "lesson_5_sE": {
-      "hash": "52db38ee8ccccaa8",
-      "bytes": 76556,
-      "voiceKey": "male_historian",
-      "badge": "A Suffolk Parish Inventory of a…",
-      "updatedAt": "2026-12-02T01:13:19.824Z"
-    },
-    "lesson_6_sA": {
-      "hash": "f34bed29919915d6",
-      "bytes": 76748,
-      "voiceKey": "male_historian",
-      "badge": "Swiss Traveller Thomas Platter V…",
-      "updatedAt": "2026-12-02T01:13:20.127Z"
-    },
-    "lesson_6_sC": {
-      "hash": "0bcc56a56d8cec30",
-      "bytes": 66956,
-      "voiceKey": "male_historian",
-      "badge": "Lord Mayor and Aldermen Petition…",
-      "updatedAt": "2026-12-02T01:13:20.423Z"
-    },
-    "lesson_6_sE": {
-      "hash": "5be2c13364ad3d51",
-      "bytes": 64844,
-      "voiceKey": "male_historian",
-      "badge": "Testimony of a London Silk-Weave…",
-      "updatedAt": "2026-12-02T01:13:20.708Z"
-    },
-    "lesson_7_sA": {
-      "hash": "cd5cf8fbdb4fa715",
-      "bytes": 65996,
-      "voiceKey": "male_historian",
-      "badge": "Thomas Harman Warns Gentlemen Ag…",
-      "updatedAt": "2026-12-02T01:13:21.006Z"
-    },
-    "lesson_7_sC": {
-      "hash": "a08c341de1ed4f67",
-      "bytes": 74636,
-      "voiceKey": "male_historian",
-      "badge": "Entries from the Norwich Census…",
-      "updatedAt": "2026-12-02T01:13:21.311Z"
-    },
-    "lesson_8_sA": {
-      "hash": "c3d27bf256461723",
-      "bytes": 71084,
-      "voiceKey": "male_historian",
-      "badge": "An Early Witness Account of Slav…",
-      "updatedAt": "2026-12-02T01:13:21.608Z"
-    },
-    "lesson_1_sA": {
-      "hash": "f5e0ddbb441429ee",
-      "bytes": 63788,
-      "voiceKey": "male_historian",
-      "badge": "Sir Robert Naunton Recalls Eliza…",
-      "updatedAt": "2026-12-02T01:13:22.079Z"
-    },
-    "lesson_1_sD": {
-      "hash": "c7e8d7a26f5b60e8",
-      "bytes": 59756,
-      "voiceKey": "male_historian",
-      "badge": "Sir Francis Walsingham Warns a C…",
-      "updatedAt": "2026-12-02T01:13:22.388Z"
-    },
-    "lesson_2_sC": {
-      "hash": "4e520a163a47d907",
-      "bytes": 63788,
-      "voiceKey": "male_historian",
-      "badge": "Privy Council Orders to County J…",
-      "updatedAt": "2026-12-02T01:13:22.676Z"
-    },
-    "lesson_2_sE": {
-      "hash": "d42e619f21725f8e",
-      "bytes": 56876,
-      "voiceKey": "male_historian",
-      "badge": "A Surrey Mustard-Maker Petitions…",
-      "updatedAt": "2026-12-02T01:13:22.949Z"
-    },
-    "lesson_3_sC": {
-      "hash": "cd8a9c7c307cda44",
-      "bytes": 62060,
-      "voiceKey": "male_historian",
-      "badge": "John Stubbs Condemns the French…",
-      "updatedAt": "2026-12-02T01:13:23.246Z"
-    },
-    "lesson_4_sC": {
-      "hash": "835f6b22fbe38c61",
-      "bytes": 58220,
-      "voiceKey": "male_historian",
-      "badge": "Essex’s Desperate Letter Before…",
-      "updatedAt": "2026-12-02T01:13:23.530Z"
-    },
-    "lesson_4_sE": {
-      "hash": "258fb66c50a453d9",
-      "bytes": 63020,
-      "voiceKey": "male_historian",
-      "badge": "Sir John Harington Notes the Que…",
-      "updatedAt": "2026-12-02T01:13:23.806Z"
-    },
-    "lesson_5_sA": {
-      "hash": "a60bfeabd8266537",
-      "bytes": 82988,
-      "voiceKey": "male_historian",
-      "badge": "William Harrison Describes Diet…",
-      "updatedAt": "2026-12-02T01:13:24.121Z"
     }
   }
 }

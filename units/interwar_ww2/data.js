@@ -341,7 +341,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Delivered days before 30,000 Blackshirts converged on Rome. **Class Discussion:** Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?",
               "discussion_question": "Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?"
-            }
+            },
+            "studio_voice_label": "Benito Mussolini Boasts of Fasci…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1919, new elected councils promised free votes and peace. Yet war debts, border anger, and food shortages soon split voters. In Italy, angry veterans felt cheated of land while factory strikes shook northern towns.</p><p class=\"prose-p\"><strong>Benito Mussolini</strong> built armed <strong>Blackshirt</strong> squads who beat unionists and wrecked socialist halls. In October 1922, thirty thousand Blackshirts joined the <strong>March on Rome</strong>. Fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.</p>",
           "stage_hook_map": {
@@ -443,44 +444,45 @@ const interwar_ww2_data = {
             {
               "id": "l1_collapse_of_democracy_src_b",
               "letter": "B",
-              "title": "Source B (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
-              "text": "“We dug frozen clay with iron pickaxes at minus thirty degrees for twelve hours a day. Anyone who stopped to rub his numb fingers was written down as a wrecker. Our crime was not treason; the state simply needed unpaid hands to build canals and timber towns.” — Testimony of a former White Sea Canal prisoner (recorded post-war).",
-              "citation": "Archival photograph of Soviet Gulag timber and canal labourers (1930s), paired with survivor testimony from the Belomor camp system.",
-              "question_badge": "Corroboration",
-              "question": "How does Source B challenge official Soviet propaganda celebrating the Five-Year Plans?",
-              "model_answer": "While official posters celebrated heroic workers building socialism, Source B exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
-              "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
-              "context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
+              "title": "Source B (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
+              "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
+              "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
+              "question_badge": "Cross-Referencing",
+              "question": "How do the Decree and Otto Wels’s speech in Source B show how terror and law worked together in 1933?",
+              "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
+              "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+              "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
-              "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+              "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+              "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3",
               "teacher_notes": {
-                "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
-                "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
+                "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
+                "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
               },
-              "studio_voice_label": "Forced Labour in a Soviet Gulag…"
+              "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
             }
           ],
           "source": {
             "id": "l1_collapse_of_democracy_src_b",
             "letter": "B",
-            "title": "Source B (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
-            "text": "“We dug frozen clay with iron pickaxes at minus thirty degrees for twelve hours a day. Anyone who stopped to rub his numb fingers was written down as a wrecker. Our crime was not treason; the state simply needed unpaid hands to build canals and timber towns.” — Testimony of a former White Sea Canal prisoner (recorded post-war).",
-            "citation": "Archival photograph of Soviet Gulag timber and canal labourers (1930s), paired with survivor testimony from the Belomor camp system.",
-            "question_badge": "Corroboration",
-            "question": "How does Source B challenge official Soviet propaganda celebrating the Five-Year Plans?",
-            "model_answer": "While official posters celebrated heroic workers building socialism, Source B exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
-            "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
-            "context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
+            "title": "Source B (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
+            "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
+            "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
+            "question_badge": "Cross-Referencing",
+            "question": "How do the Decree and Otto Wels’s speech in Source B show how terror and law worked together in 1933?",
+            "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
+            "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+            "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
-            "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+            "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+            "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3",
             "teacher_notes": {
-              "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
-              "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
-            }
+              "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
+              "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
+            },
+            "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
           },
           "image": "/images/interwar_ww2/l01_b2_wall_street_crash_1929.jpg",
           "image_alt": "Crowds gathering outside the New York Stock Exchange on Wall Street during the October 1929 crash",
@@ -497,44 +499,45 @@ const interwar_ww2_data = {
             {
               "id": "l1_collapse_of_democracy_src_c",
               "letter": "C",
-              "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-              "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
-              "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
-              "question_badge": "Author’s Purpose",
-              "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
-              "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
-              "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
-              "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
+              "title": "Source C (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
+              "text": "“We dug frozen clay with iron pickaxes at minus thirty degrees for twelve hours a day. Anyone who stopped to rub his numb fingers was written down as a wrecker. Our crime was not treason; the state simply needed unpaid hands to build canals and timber towns.” — Testimony of a former White Sea Canal prisoner (recorded post-war).",
+              "citation": "Archival photograph of Soviet Gulag timber and canal labourers (1930s), paired with survivor testimony from the Belomor camp system.",
+              "question_badge": "Corroboration",
+              "question": "How does Source C challenge official Soviet propaganda celebrating the Five-Year Plans?",
+              "model_answer": "While official posters celebrated heroic workers building socialism, Source C exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
+              "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
+              "context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
-              "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+              "src": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+              "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3",
               "teacher_notes": {
-                "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
-                "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
+                "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
+                "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
               },
-              "studio_voice_label": "“The Temporary Triangle”"
+              "studio_voice_label": "Forced Labour in a Soviet Gulag…"
             }
           ],
           "source": {
             "id": "l1_collapse_of_democracy_src_c",
             "letter": "C",
-            "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-            "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
-            "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
-            "question_badge": "Author’s Purpose",
-            "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
-            "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
-            "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
-            "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
+            "title": "Source C (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
+            "text": "“We dug frozen clay with iron pickaxes at minus thirty degrees for twelve hours a day. Anyone who stopped to rub his numb fingers was written down as a wrecker. Our crime was not treason; the state simply needed unpaid hands to build canals and timber towns.” — Testimony of a former White Sea Canal prisoner (recorded post-war).",
+            "citation": "Archival photograph of Soviet Gulag timber and canal labourers (1930s), paired with survivor testimony from the Belomor camp system.",
+            "question_badge": "Corroboration",
+            "question": "How does Source C challenge official Soviet propaganda celebrating the Five-Year Plans?",
+            "model_answer": "While official posters celebrated heroic workers building socialism, Source C exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
+            "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
+            "context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
-            "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+            "src": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+            "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3",
             "teacher_notes": {
-              "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
-              "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
-            }
+              "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
+              "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
+            },
+            "studio_voice_label": "Forced Labour in a Soviet Gulag…"
           },
           "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
           "image_alt": "Soviet parade carrying giant banners and portraits of Joseph Stalin in Moscow during the 1930s",
@@ -588,7 +591,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Two days after this carefully staged ceremony, Hitler’s Enabling Act ended parliamentary rule. **Class Discussion:** What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?",
               "discussion_question": "What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?"
-            }
+            },
+            "studio_voice_label": "Hitler Bows to President Hindenb…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> While Stalin’s terror grew in the east, <strong>Adolf Hitler</strong> offered Germans a fierce reply to hardship. In sharp speeches, Hitler blamed the 1919 Treaty of Versailles, elected leaders, and Jewish citizens for defeat and slump.</p><p class=\"prose-p\">Josef Goebbels flooded towns with radio talks, films, and torchlit rallies. Brown-shirted <strong>SA Stormtroopers</strong> fought communists in the streets. Rich business owners feared a Soviet-style revolt and funded Hitler’s drives. By July 1932, the <strong>Nazi Party</strong> was the largest group in parliament.</p>"
         },
@@ -602,44 +606,45 @@ const interwar_ww2_data = {
             {
               "id": "l1_collapse_of_democracy_src_e",
               "letter": "E",
-              "title": "Source E (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
-              "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
-              "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
-              "question_badge": "Cross-Referencing",
-              "question": "How do the Decree and Otto Wels’s speech in Source E show how terror and law worked together in 1933?",
-              "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
-              "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
-              "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+              "title": "Source E (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
+              "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
+              "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
+              "question_badge": "Author’s Purpose",
+              "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source E?",
+              "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
+              "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
+              "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
-              "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+              "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+              "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sE.mp3",
               "teacher_notes": {
-                "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
-                "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
+                "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
+                "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
               },
-              "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
+              "studio_voice_label": "“The Temporary Triangle”"
             }
           ],
           "source": {
             "id": "l1_collapse_of_democracy_src_e",
             "letter": "E",
-            "title": "Source E (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
-            "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
-            "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
-            "question_badge": "Cross-Referencing",
-            "question": "How do the Decree and Otto Wels’s speech in Source E show how terror and law worked together in 1933?",
-            "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
-            "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
-            "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+            "title": "Source E (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
+            "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
+            "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
+            "question_badge": "Author’s Purpose",
+            "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source E?",
+            "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
+            "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
+            "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
-            "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+            "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+            "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sE.mp3",
             "teacher_notes": {
-              "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
-              "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
-            }
+              "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
+              "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
+            },
+            "studio_voice_label": "“The Temporary Triangle”"
           },
           "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
           "image_alt": "Adolf Hitler standing among conservative German cabinet ministers on 30 January 1933",
@@ -672,44 +677,44 @@ const interwar_ww2_data = {
         {
           "id": "l1_collapse_of_democracy_src_b",
           "letter": "B",
-          "title": "Source B (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
+          "title": "Source B (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
+          "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
+          "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
+          "question_badge": "Cross-Referencing",
+          "question": "How do the Decree and Otto Wels’s speech in Source B show how terror and law worked together in 1933?",
+          "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
+          "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+          "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+          "type": "visual",
+          "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+          "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+          "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3",
+          "teacher_notes": {
+            "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
+            "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
+          },
+          "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
+        },
+        {
+          "id": "l1_collapse_of_democracy_src_c",
+          "letter": "C",
+          "title": "Source C (Photograph & Testimony): Forced Labour in a Soviet Gulag Camp (c. 1933–1937)",
           "text": "“We dug frozen clay with iron pickaxes at minus thirty degrees for twelve hours a day. Anyone who stopped to rub his numb fingers was written down as a wrecker. Our crime was not treason; the state simply needed unpaid hands to build canals and timber towns.” — Testimony of a former White Sea Canal prisoner (recorded post-war).",
           "citation": "Archival photograph of Soviet Gulag timber and canal labourers (1930s), paired with survivor testimony from the Belomor camp system.",
           "question_badge": "Corroboration",
-          "question": "How does Source B challenge official Soviet propaganda celebrating the Five-Year Plans?",
-          "model_answer": "While official posters celebrated heroic workers building socialism, Source B exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
+          "question": "How does Source C challenge official Soviet propaganda celebrating the Five-Year Plans?",
+          "model_answer": "While official posters celebrated heroic workers building socialism, Source C exposes how giant projects like the White Sea Canal relied on starving, freezing forced labourers arrested on false charges.",
           "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
           "context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s.",
           "type": "visual",
           "src": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
           "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3",
           "teacher_notes": {
             "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
             "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
           },
           "studio_voice_label": "Forced Labour in a Soviet Gulag…"
-        },
-        {
-          "id": "l1_collapse_of_democracy_src_c",
-          "letter": "C",
-          "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-          "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
-          "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
-          "question_badge": "Author’s Purpose",
-          "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
-          "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
-          "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
-          "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
-          "type": "visual",
-          "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
-          "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3",
-          "teacher_notes": {
-            "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
-            "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
-          },
-          "studio_voice_label": "“The Temporary Triangle”"
         },
         {
           "id": "l1_collapse_of_democracy_src_d",
@@ -735,23 +740,23 @@ const interwar_ww2_data = {
         {
           "id": "l1_collapse_of_democracy_src_e",
           "letter": "E",
-          "title": "Source E (State Decree & Testimony): The Reichstag Fire Decree (28 February 1933) & Social Democrat Warning",
-          "text": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association... are permissible beyond the legal limits otherwise prescribed.” — Article 1, Decree for the Protection of People and State, 28 February 1933.\n\n“You can take our freedom and our lives, but you cannot take our honour.” — Otto Wels, Social Democratic leader, speaking against the Enabling Act in the Reichstag, 23 March 1933 (shortly before fleeing into exile).",
-          "citation": "Reichsgesetzblatt I (28 February 1933) & Otto Wels’s final parliamentary speech (23 March 1933).",
-          "question_badge": "Cross-Referencing",
-          "question": "How do the Decree and Otto Wels’s speech in Source E show how terror and law worked together in 1933?",
-          "model_answer": "The decree used legal wording to abolish civil rights overnight after the Reichstag Fire, allowing SA guards to arrest opponents before Wels bravely spoke out against a silenced parliament.",
-          "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
-          "context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber.",
+          "title": "Source E (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
+          "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
+          "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
+          "question_badge": "Author’s Purpose",
+          "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source E?",
+          "model_answer": "Partridge mocks conservative politicians who believed they controlled Hitler, warning that Hitler is already sitting in the driving seat while they carry him into total power.",
+          "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
+          "context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler.",
           "type": "visual",
-          "src": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
-          "image": "/images/interwar_ww2/l01_src_e_reichstag_fire_decree_1933.jpg",
+          "src": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+          "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l1_collapse_of_democracy_sE.mp3",
           "teacher_notes": {
-            "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
-            "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
+            "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
+            "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
           },
-          "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
+          "studio_voice_label": "“The Temporary Triangle”"
         }
       ],
       "comprehension": [
@@ -1828,7 +1833,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help. **Class Discussion:** Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?",
               "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
-            }
+            },
+            "studio_voice_label": "Emperor Haile Selassie Appeals t…"
           },
           "image": "/images/interwar_ww2/l02_b1_italian_troops_abyssinia_1935.jpg",
           "image_alt": "Italian soldiers marching through occupied Abyssinia (Ethiopia) in 1935",
@@ -1930,44 +1936,45 @@ const interwar_ww2_data = {
             {
               "id": "l2_appeasement_road_to_war_src_b",
               "letter": "B",
-              "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
-              "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
-              "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
-              "question_badge": "Source Inference",
-              "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
-              "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
-              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
-              "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+              "title": "Source B (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+              "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+              "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
+              "question_badge": "Cross-Referencing",
+              "question": "What does Source B reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+              "model_answer": "Source B shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+              "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
-              "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+              "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
+              "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
               "teacher_notes": {
-                "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
-                "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
+                "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+                "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
               },
-              "studio_voice_label": "Ethiopian Defenders at War Again…"
+              "studio_voice_label": "Chamberlain Negotiates Directly…"
             }
           ],
           "source": {
             "id": "l2_appeasement_road_to_war_src_b",
             "letter": "B",
-            "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
-            "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
-            "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
-            "question_badge": "Source Inference",
-            "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
-            "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
-            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
-            "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+            "title": "Source B (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+            "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+            "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
+            "question_badge": "Cross-Referencing",
+            "question": "What does Source B reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+            "model_answer": "Source B shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+            "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
-            "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+            "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
+            "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
             "teacher_notes": {
-              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
-              "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
-            }
+              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+              "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
+            },
+            "studio_voice_label": "Chamberlain Negotiates Directly…"
           },
           "image": "/images/interwar_ww2/l02_b2_guernica_ruins_1937.jpg",
           "image_alt": "Bombed ruins of the Basque town of Guernica in Spain after the April 1937 air raid",
@@ -2021,7 +2028,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Huge cheering crowds filled Downing Street when Chamberlain returned from Munich with a signed piece of paper. **Class Discussion:** Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?",
               "discussion_question": "Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?"
-            }
+            },
+            "studio_voice_label": "Neville Chamberlain Returns from…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Next, Hitler demanded the German-speaking <strong>Sudetenland</strong> from Czechoslovakia. Czech border forts and thirty-five army divisions stood ready to fight. Yet Britain, France, and the Dominions dreaded a repeat of 1914 trenches, while British radar stations and Spitfire squadrons were still unfinished.</p><p class=\"prose-p\">On 29 September 1938, Chamberlain, Daladier, Mussolini, and Hitler signed the <strong>Munich Agreement</strong>, handing the Sudetenland to Germany without inviting Czech leaders. Chamberlain waved a peace pledge in London promising <strong>“peace for our time”</strong>. Critics like <strong>Winston Churchill</strong> condemned it as a “total defeat.”</p>"
         },
@@ -2035,44 +2043,45 @@ const interwar_ww2_data = {
             {
               "id": "l2_appeasement_road_to_war_src_d",
               "letter": "D",
-              "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
-              "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
-              "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
-              "question_badge": "Cross-Referencing",
-              "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
-              "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
-              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
-              "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+              "title": "Source D (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
+              "text": "Following the August 1939 Nazi–Soviet Pact and joint invasion of Poland, Clifford Berryman draws Hitler and Stalin walking down the aisle as newlyweds eyeing one another nervously.",
+              "citation": "Clifford K. Berryman, Washington Evening Star, October 1939.",
+              "question_badge": "Source Inference",
+              "question": "Why does Source D imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
+              "model_answer": "Hitler and Stalin hated each other’s ideologies, so Berryman hints both dictators signed the Pact purely to carve up Poland and delay fighting one another.",
+              "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
+              "context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
-              "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
+              "src": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
+              "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
               "teacher_notes": {
-                "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
-                "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
+                "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
+                "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
               },
-              "studio_voice_label": "Chamberlain Negotiates Directly…"
+              "studio_voice_label": "“Wonder How Long the Honeymoon W…"
             }
           ],
           "source": {
             "id": "l2_appeasement_road_to_war_src_d",
             "letter": "D",
-            "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
-            "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
-            "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
-            "question_badge": "Cross-Referencing",
-            "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
-            "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
-            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
-            "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+            "title": "Source D (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
+            "text": "Following the August 1939 Nazi–Soviet Pact and joint invasion of Poland, Clifford Berryman draws Hitler and Stalin walking down the aisle as newlyweds eyeing one another nervously.",
+            "citation": "Clifford K. Berryman, Washington Evening Star, October 1939.",
+            "question_badge": "Source Inference",
+            "question": "Why does Source D imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
+            "model_answer": "Hitler and Stalin hated each other’s ideologies, so Berryman hints both dictators signed the Pact purely to carve up Poland and delay fighting one another.",
+            "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
+            "context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
-            "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
+            "src": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
+            "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
             "teacher_notes": {
-              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
-              "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
-            }
+              "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
+              "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
+            },
+            "studio_voice_label": "“Wonder How Long the Honeymoon W…"
           },
           "image": "/images/interwar_ww2/l02_b4_nazi_soviet_pact_1939.jpg",
           "image_alt": "Joseph Stalin smiling alongside German Foreign Minister Joachim von Ribbentrop at the signing of the Nazi-Soviet Pact in August 1939",
@@ -2089,44 +2098,45 @@ const interwar_ww2_data = {
             {
               "id": "l2_appeasement_road_to_war_src_e",
               "letter": "E",
-              "title": "Source E (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
-              "text": "Following the August 1939 Nazi–Soviet Pact and joint invasion of Poland, Clifford Berryman draws Hitler and Stalin walking down the aisle as newlyweds eyeing one another nervously.",
-              "citation": "Clifford K. Berryman, Washington Evening Star, October 1939.",
+              "title": "Source E (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+              "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+              "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
               "question_badge": "Source Inference",
-              "question": "Why does Source E imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
-              "model_answer": "Hitler and Stalin hated each other’s ideologies, so Berryman hints both dictators signed the Pact purely to carve up Poland and delay fighting one another.",
-              "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
-              "context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
+              "question": "What does Source E reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+              "model_answer": "Source E shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+              "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
-              "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
+              "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+              "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3",
               "teacher_notes": {
-                "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
-                "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
+                "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?",
+                "discussion_question": "Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?"
               },
-              "studio_voice_label": "“Wonder How Long the Honeymoon W…"
+              "studio_voice_label": "Ethiopian Defenders at War Again…"
             }
           ],
           "source": {
             "id": "l2_appeasement_road_to_war_src_e",
             "letter": "E",
-            "title": "Source E (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
-            "text": "Following the August 1939 Nazi–Soviet Pact and joint invasion of Poland, Clifford Berryman draws Hitler and Stalin walking down the aisle as newlyweds eyeing one another nervously.",
-            "citation": "Clifford K. Berryman, Washington Evening Star, October 1939.",
+            "title": "Source E (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+            "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+            "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
             "question_badge": "Source Inference",
-            "question": "Why does Source E imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
-            "model_answer": "Hitler and Stalin hated each other’s ideologies, so Berryman hints both dictators signed the Pact purely to carve up Poland and delay fighting one another.",
-            "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
-            "context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
+            "question": "What does Source E reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+            "model_answer": "Source E shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+            "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
-            "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
+            "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+            "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3",
             "teacher_notes": {
-              "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
-              "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
-            }
+              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?",
+              "discussion_question": "Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?"
+            },
+            "studio_voice_label": "Ethiopian Defenders at War Again…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>"
         }
@@ -2156,23 +2166,23 @@ const interwar_ww2_data = {
         {
           "id": "l2_appeasement_road_to_war_src_b",
           "letter": "B",
-          "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
-          "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
-          "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
-          "question_badge": "Source Inference",
-          "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
-          "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
-          "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
-          "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+          "title": "Source B (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+          "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+          "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
+          "question_badge": "Cross-Referencing",
+          "question": "What does Source B reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+          "model_answer": "Source B shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+          "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+          "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
           "type": "visual",
-          "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
-          "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+          "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
+          "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
           "teacher_notes": {
-            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
-            "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
+            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+            "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
           },
-          "studio_voice_label": "Ethiopian Defenders at War Again…"
+          "studio_voice_label": "Chamberlain Negotiates Directly…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_c",
@@ -2198,44 +2208,44 @@ const interwar_ww2_data = {
         {
           "id": "l2_appeasement_road_to_war_src_d",
           "letter": "D",
-          "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
-          "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
-          "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
-          "question_badge": "Cross-Referencing",
-          "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
-          "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
-          "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
-          "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
-          "type": "visual",
-          "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
-          "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
-          "teacher_notes": {
-            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
-            "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
-          },
-          "studio_voice_label": "Chamberlain Negotiates Directly…"
-        },
-        {
-          "id": "l2_appeasement_road_to_war_src_e",
-          "letter": "E",
-          "title": "Source E (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
+          "title": "Source D (Cartoon): “Wonder How Long the Honeymoon Will Last?” — Berryman (October 1939)",
           "text": "Following the August 1939 Nazi–Soviet Pact and joint invasion of Poland, Clifford Berryman draws Hitler and Stalin walking down the aisle as newlyweds eyeing one another nervously.",
           "citation": "Clifford K. Berryman, Washington Evening Star, October 1939.",
           "question_badge": "Source Inference",
-          "question": "Why does Source E imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
+          "question": "Why does Source D imply the Nazi–Soviet Pact was a marriage of convenience rather than true friendship?",
           "model_answer": "Hitler and Stalin hated each other’s ideologies, so Berryman hints both dictators signed the Pact purely to carve up Poland and delay fighting one another.",
           "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
           "context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland.",
           "type": "visual",
           "src": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
           "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
           "teacher_notes": {
             "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
             "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
           },
           "studio_voice_label": "“Wonder How Long the Honeymoon W…"
+        },
+        {
+          "id": "l2_appeasement_road_to_war_src_e",
+          "letter": "E",
+          "title": "Source E (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+          "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+          "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+          "question_badge": "Source Inference",
+          "question": "What does Source E reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+          "model_answer": "Source E shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+          "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+          "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+          "type": "visual",
+          "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+          "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
+          "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3",
+          "teacher_notes": {
+            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?",
+            "discussion_question": "Compare Source A and Source E: how did Western caution over European alliances shape events in East Africa in 1936?"
+          },
+          "studio_voice_label": "Ethiopian Defenders at War Again…"
         }
       ],
       "comprehension": [
@@ -2270,17 +2280,17 @@ const interwar_ww2_data = {
         "objectives": [
           {
             "objective": "Trace how western inaction in Abyssinia (1935) and the Rhineland (1936) undermined collective security.",
-            "primer": "Connect Haile Selassie’s speech (Source A) with the 1936 Abyssinian defenders photograph (Source B).",
+            "primer": "Connect Haile Selassie’s speech (Source A) with the 1936 Abyssinian defenders photograph (Source E).",
             "question": "Why did Britain and France hesitate to cut off Italian oil in 1935?"
           },
           {
             "objective": "Evaluate Chamberlain’s aims at Munich (1938) alongside the strategic cost to Czechoslovakia and Soviet trust.",
-            "primer": "Contrast Source C (Chamberlain) with Source D (September 1938 talks) and the two historian extracts on Page 5.",
+            "primer": "Contrast Source C (Chamberlain) with Source B (September 1938 talks) and the two historian extracts on Page 5.",
             "question": "What did Britain gain and what did it lose in the eleven months after Munich?"
           },
           {
             "objective": "Explain why the occupation of Prague and the August 1939 Nazi–Soviet Pact made war over Poland unavoidable.",
-            "primer": "Use Blocks [2.4]–[2.5] and Source E.",
+            "primer": "Use Blocks [2.4]–[2.5] and Source D.",
             "question": "Why did Stalin sign a non-aggression pact with Hitler in August 1939?"
           }
         ],
@@ -3284,44 +3294,45 @@ const interwar_ww2_data = {
             {
               "id": "l3_1940_survival_and_blitz_src_a",
               "letter": "A",
-              "title": "Source A (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
-              "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
-              "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
-              "question_badge": "Source Inference",
-              "question": "What does Source A show about who actually fought the Battle of Britain?",
-              "model_answer": "Source A proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
-              "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
-              "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
+              "title": "Source A (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
+              "text": "Women’s Auxiliary Air Force (WAAF) telephone operators wear headsets and shift counters across a giant map table, feeding radar and Observer Corps tracks directly to squadron controllers.",
+              "citation": "Imperial War Museum photograph CH 1404, Duxford, Cambridgeshire, September 1940.",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Source A support the claim that technology and organisation mattered as much as pilots in 1940?",
+              "model_answer": "Without WAAF plotters turning Chain Home radar signals into instant map plots, Fighter Command pilots could not have scrambled to the right height and location before bombs fell.",
+              "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
+              "context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
-              "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+              "src": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
+              "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3",
               "teacher_notes": {
-                "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
-                "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
+                "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
+                "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
               },
-              "studio_voice_label": "No. 303 Polish Fighter Squadron…"
+              "studio_voice_label": "WAAF Operators in Fighter Comman…"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_a",
             "letter": "A",
-            "title": "Source A (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
-            "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
-            "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
-            "question_badge": "Source Inference",
-            "question": "What does Source A show about who actually fought the Battle of Britain?",
-            "model_answer": "Source A proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
-            "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
-            "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
+            "title": "Source A (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
+            "text": "Women’s Auxiliary Air Force (WAAF) telephone operators wear headsets and shift counters across a giant map table, feeding radar and Observer Corps tracks directly to squadron controllers.",
+            "citation": "Imperial War Museum photograph CH 1404, Duxford, Cambridgeshire, September 1940.",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Source A support the claim that technology and organisation mattered as much as pilots in 1940?",
+            "model_answer": "Without WAAF plotters turning Chain Home radar signals into instant map plots, Fighter Command pilots could not have scrambled to the right height and location before bombs fell.",
+            "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
+            "context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
-            "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+            "src": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
+            "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3",
             "teacher_notes": {
-              "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
-              "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
-            }
+              "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
+              "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
+            },
+            "studio_voice_label": "WAAF Operators in Fighter Comman…"
           },
           "image": "/images/interwar_ww2/l03_b1_dunkirk_beaches_1940.jpg",
           "image_alt": "Long queues of British and Allied soldiers waiting on the beach at Dunkirk for evacuation ships in May 1940",
@@ -3423,44 +3434,45 @@ const interwar_ww2_data = {
             {
               "id": "l3_1940_survival_and_blitz_src_b",
               "letter": "B",
-              "title": "Source B (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
-              "text": "Women’s Auxiliary Air Force (WAAF) telephone operators wear headsets and shift counters across a giant map table, feeding radar and Observer Corps tracks directly to squadron controllers.",
-              "citation": "Imperial War Museum photograph CH 1404, Duxford, Cambridgeshire, September 1940.",
-              "question_badge": "Cross-Referencing",
-              "question": "How does Source B support the claim that technology and organisation mattered as much as pilots in 1940?",
-              "model_answer": "Without WAAF plotters turning Chain Home radar signals into instant map plots, Fighter Command pilots could not have scrambled to the right height and location before bombs fell.",
-              "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
-              "context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
+              "title": "Source B (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
+              "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
+              "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
+              "question_badge": "Source Inference",
+              "question": "What does Source B show about who actually fought the Battle of Britain?",
+              "model_answer": "Source B proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
+              "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
+              "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
-              "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
+              "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+              "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3",
               "teacher_notes": {
-                "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
-                "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
+                "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
+                "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
               },
-              "studio_voice_label": "WAAF Operators in Fighter Comman…"
+              "studio_voice_label": "No. 303 Polish Fighter Squadron…"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_b",
             "letter": "B",
-            "title": "Source B (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
-            "text": "Women’s Auxiliary Air Force (WAAF) telephone operators wear headsets and shift counters across a giant map table, feeding radar and Observer Corps tracks directly to squadron controllers.",
-            "citation": "Imperial War Museum photograph CH 1404, Duxford, Cambridgeshire, September 1940.",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Source B support the claim that technology and organisation mattered as much as pilots in 1940?",
-            "model_answer": "Without WAAF plotters turning Chain Home radar signals into instant map plots, Fighter Command pilots could not have scrambled to the right height and location before bombs fell.",
-            "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
-            "context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
+            "title": "Source B (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
+            "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
+            "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
+            "question_badge": "Source Inference",
+            "question": "What does Source B show about who actually fought the Battle of Britain?",
+            "model_answer": "Source B proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
+            "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
+            "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
-            "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
+            "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+            "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3",
             "teacher_notes": {
-              "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
-              "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
-            }
+              "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
+              "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
+            },
+            "studio_voice_label": "No. 303 Polish Fighter Squadron…"
           },
           "image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
           "image_alt": "RAF Flight Sergeant pilot climbing out of a Supermarine Spitfire cockpit assisted by ground crew in 1940",
@@ -3477,44 +3489,45 @@ const interwar_ww2_data = {
             {
               "id": "l3_1940_survival_and_blitz_src_c",
               "letter": "C",
-              "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
-              "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
-              "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
-              "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
-              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
-              "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+              "title": "Source C (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
+              "text": "“Down under the railway arches in Stepney the air smells of wet wool, cabbage, and fear. There are only two buckets behind a blanket for three hundred people. Meanwhile, at the Savoy Hotel in the West End, rich guests dine before going down to dry basement bunks. If the government expects unity, let them give Docklands deep shelters first.” — Mass Observation Diarist, September 1940.",
+              "citation": "Mass Observation Archive diary extract (September 1940), paired with WVS tea-wagon shelter relief photograph.",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Source C directly challenge the cheerful message shown in Source D and Source E?",
+              "model_answer": "Source C reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
+              "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
+              "context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
-              "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+              "src": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
+              "image": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
               "teacher_notes": {
-                "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
-                "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
+                "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
+                "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
               },
-              "studio_voice_label": "“The Current Is Carried On” (1940)"
+              "studio_voice_label": "Mass Observation Account from Lo…"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_c",
             "letter": "C",
-            "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
-            "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
-            "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
-            "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
-            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
-            "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+            "title": "Source C (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
+            "text": "“Down under the railway arches in Stepney the air smells of wet wool, cabbage, and fear. There are only two buckets behind a blanket for three hundred people. Meanwhile, at the Savoy Hotel in the West End, rich guests dine before going down to dry basement bunks. If the government expects unity, let them give Docklands deep shelters first.” — Mass Observation Diarist, September 1940.",
+            "citation": "Mass Observation Archive diary extract (September 1940), paired with WVS tea-wagon shelter relief photograph.",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Source C directly challenge the cheerful message shown in Source D and Source E?",
+            "model_answer": "Source C reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
+            "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
+            "context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
-            "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+            "src": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
+            "image": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
             "teacher_notes": {
-              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
-              "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
-            }
+              "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
+              "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
+            },
+            "studio_voice_label": "Mass Observation Account from Lo…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> From September 1940 to May 1941, German <strong>Blitz</strong> bombers hit London, Coventry, Belfast, and Clydebank, killing over <strong>forty thousand civilians</strong>. Neighbours pulled strangers from rubble. Wardens and women volunteers kept tea vans and fire pumps running.</p><p class=\"prose-p\">Yet <strong>Ministry of Information</strong> posters showing smiling Londoners hid sharp class divides. Rich guests slept in dry West End hotel cellars, while East End dockers packed damp railway arches lacking toilets. Private <strong>Mass Observation</strong> diaries recorded exhaustion, anger at high black-market prices, and quiet fear.</p>"
         },
@@ -3528,44 +3541,45 @@ const interwar_ww2_data = {
             {
               "id": "l3_1940_survival_and_blitz_src_d",
               "letter": "D",
-              "title": "Source D (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
-              "text": "“Down under the railway arches in Stepney the air smells of wet wool, cabbage, and fear. There are only two buckets behind a blanket for three hundred people. Meanwhile, at the Savoy Hotel in the West End, rich guests dine before going down to dry basement bunks. If the government expects unity, let them give Docklands deep shelters first.” — Mass Observation Diarist, September 1940.",
-              "citation": "Mass Observation Archive diary extract (September 1940), paired with WVS tea-wagon shelter relief photograph.",
-              "question_badge": "Cross-Referencing",
-              "question": "How does Source D directly challenge the cheerful message shown in Source C and Source E?",
-              "model_answer": "Source D reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
-              "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
-              "context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
+              "title": "Source D (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+              "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+              "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did the Ministry of Information release Source D under the caption “The Current Is Carried On”, and how should historians use it?",
+              "model_answer": "The government released Source D to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+              "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
               "type": "visual",
-              "src": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
-              "image": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
+              "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+              "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3",
               "teacher_notes": {
-                "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
-                "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
+                "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+                "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
               },
-              "studio_voice_label": "Mass Observation Account from Lo…"
+              "studio_voice_label": "“The Current Is Carried On” (1940)"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_d",
             "letter": "D",
-            "title": "Source D (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
-            "text": "“Down under the railway arches in Stepney the air smells of wet wool, cabbage, and fear. There are only two buckets behind a blanket for three hundred people. Meanwhile, at the Savoy Hotel in the West End, rich guests dine before going down to dry basement bunks. If the government expects unity, let them give Docklands deep shelters first.” — Mass Observation Diarist, September 1940.",
-            "citation": "Mass Observation Archive diary extract (September 1940), paired with WVS tea-wagon shelter relief photograph.",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Source D directly challenge the cheerful message shown in Source C and Source E?",
-            "model_answer": "Source D reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
-            "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
-            "context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
+            "title": "Source D (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+            "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+            "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why did the Ministry of Information release Source D under the caption “The Current Is Carried On”, and how should historians use it?",
+            "model_answer": "The government released Source D to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+            "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
             "type": "visual",
-            "src": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
-            "image": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
+            "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+            "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3",
             "teacher_notes": {
-              "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
-              "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
-            }
+              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+              "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
+            },
+            "studio_voice_label": "“The Current Is Carried On” (1940)"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Keeping Britain alive during the <strong>Blitz</strong> demanded total effort at home. Parliament brought in strict <strong>rationing</strong> of butter, meat, sugar, and petrol so families ate fairly while shops ran low. Citizens dug allotments on bomb sites and gave scrap iron.</p><p class=\"prose-p\">Record numbers of women stepped into wartime jobs. Millions worked long shifts filling shells at Woolwich, farming in the <strong>Women’s Land Army</strong>, and guiding guns with <strong>ATS crews</strong>. Pay still trailed men’s wages, yet women’s labour kept Britain’s war works open.</p>"
         },
@@ -3592,8 +3606,8 @@ const interwar_ww2_data = {
               "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
               "teacher_notes": {
-                "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
-                "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
+                "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?",
+                "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
               },
               "studio_voice_label": "Ministry of Information “Keep Ca…"
             }
@@ -3614,9 +3628,10 @@ const interwar_ww2_data = {
             "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
             "teacher_notes": {
-              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
-              "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
-            }
+              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?",
+              "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
+            },
+            "studio_voice_label": "Ministry of Information “Keep Ca…"
           },
           "image": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
           "image_alt": "Women of the WRNS (Wrens) operating the Colossus electronic codebreaking machine at Bletchley Park",
@@ -3628,39 +3643,18 @@ const interwar_ww2_data = {
         {
           "id": "l3_1940_survival_and_blitz_src_a",
           "letter": "A",
-          "title": "Source A (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
-          "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
-          "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
-          "question_badge": "Source Inference",
-          "question": "What does Source A show about who actually fought the Battle of Britain?",
-          "model_answer": "Source A proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
-          "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
-          "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
-          "type": "visual",
-          "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
-          "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3",
-          "teacher_notes": {
-            "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
-            "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
-          },
-          "studio_voice_label": "No. 303 Polish Fighter Squadron…"
-        },
-        {
-          "id": "l3_1940_survival_and_blitz_src_b",
-          "letter": "B",
-          "title": "Source B (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
+          "title": "Source A (Photograph): WAAF Operators in Fighter Command’s Sector “G” Operations Room, Duxford (Sept 1940)",
           "text": "Women’s Auxiliary Air Force (WAAF) telephone operators wear headsets and shift counters across a giant map table, feeding radar and Observer Corps tracks directly to squadron controllers.",
           "citation": "Imperial War Museum photograph CH 1404, Duxford, Cambridgeshire, September 1940.",
           "question_badge": "Cross-Referencing",
-          "question": "How does Source B support the claim that technology and organisation mattered as much as pilots in 1940?",
+          "question": "How does Source A support the claim that technology and organisation mattered as much as pilots in 1940?",
           "model_answer": "Without WAAF plotters turning Chain Home radar signals into instant map plots, Fighter Command pilots could not have scrambled to the right height and location before bombs fell.",
           "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
           "context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background.",
           "type": "visual",
           "src": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
           "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3",
           "teacher_notes": {
             "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
             "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
@@ -3668,46 +3662,67 @@ const interwar_ww2_data = {
           "studio_voice_label": "WAAF Operators in Fighter Comman…"
         },
         {
-          "id": "l3_1940_survival_and_blitz_src_c",
-          "letter": "C",
-          "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
-          "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
-          "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
-          "question_badge": "Reliability & Provenance",
-          "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
-          "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
-          "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
-          "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+          "id": "l3_1940_survival_and_blitz_src_b",
+          "letter": "B",
+          "title": "Source B (Photograph & Testimony): No. 303 Polish Fighter Squadron in the Battle of Britain (1940)",
+          "text": "“We flew with a fury that surprised even the RAF commanders. Our own country had been torn apart in 1939, and here over Kent we finally had Spitfires and Hurricanes to strike back alongside British and Czech comrades.” — Recollection of a Polish Fighter Command pilot (1940).",
+          "citation": "Imperial War Museum photograph CH 1537 (No. 303 Polish Squadron Hurricane pilots, 1940) paired with squadron account.",
+          "question_badge": "Source Inference",
+          "question": "What does Source B show about who actually fought the Battle of Britain?",
+          "model_answer": "Source B proves the Battle of Britain was an international effort: exiled Polish, Czech, and Commonwealth pilots flew alongside British airmen and achieved some of the highest victory totals.",
+          "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
+          "context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit.",
           "type": "visual",
-          "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
-          "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
+          "src": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+          "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3",
           "teacher_notes": {
-            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
-            "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
+            "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
+            "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
           },
-          "studio_voice_label": "“The Current Is Carried On” (1940)"
+          "studio_voice_label": "No. 303 Polish Fighter Squadron…"
         },
         {
-          "id": "l3_1940_survival_and_blitz_src_d",
-          "letter": "D",
-          "title": "Source D (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
+          "id": "l3_1940_survival_and_blitz_src_c",
+          "letter": "C",
+          "title": "Source C (Diary & Relief Photo): Mass Observation Account from London’s East End (September 1940)",
           "text": "“Down under the railway arches in Stepney the air smells of wet wool, cabbage, and fear. There are only two buckets behind a blanket for three hundred people. Meanwhile, at the Savoy Hotel in the West End, rich guests dine before going down to dry basement bunks. If the government expects unity, let them give Docklands deep shelters first.” — Mass Observation Diarist, September 1940.",
           "citation": "Mass Observation Archive diary extract (September 1940), paired with WVS tea-wagon shelter relief photograph.",
           "question_badge": "Cross-Referencing",
-          "question": "How does Source D directly challenge the cheerful message shown in Source C and Source E?",
-          "model_answer": "Source D reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
+          "question": "How does Source C directly challenge the cheerful message shown in Source D and Source E?",
+          "model_answer": "Source C reveals sharp class inequality, filthy East End shelter conditions, and angry resentment toward wealthier West End hotels—directly contradicting official claims that bombs hit rich and poor alike.",
           "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
           "context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters.",
           "type": "visual",
           "src": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
           "image": "/images/interwar_ww2/l03_src_c_wvs_tea_shelter.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
           "teacher_notes": {
             "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
             "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
           },
           "studio_voice_label": "Mass Observation Account from Lo…"
+        },
+        {
+          "id": "l3_1940_survival_and_blitz_src_d",
+          "letter": "D",
+          "title": "Source D (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+          "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+          "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did the Ministry of Information release Source D under the caption “The Current Is Carried On”, and how should historians use it?",
+          "model_answer": "The government released Source D to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+          "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+          "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+          "type": "visual",
+          "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+          "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
+          "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+            "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
+          },
+          "studio_voice_label": "“The Current Is Carried On” (1940)"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_e",
@@ -3725,8 +3740,8 @@ const interwar_ww2_data = {
           "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
           "teacher_notes": {
-            "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
-            "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
+            "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?",
+            "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
           },
           "studio_voice_label": "Ministry of Information “Keep Ca…"
         }
@@ -3763,13 +3778,13 @@ const interwar_ww2_data = {
         "objectives": [
           {
             "objective": "Evaluate the strategic significance of Dunkirk alongside the Dowding System and Allied pilots in stopping invasion.",
-            "primer": "Connect Blocks [3.1]–[3.2] with Sources A and B.",
+            "primer": "Connect Blocks [3.1]–[3.2] with Sources B and A.",
             "question": "Why was WAAF plotting as vital to Fighter Command as Spitfire speed?"
           },
           {
             "objective": "Cross-reference wartime propaganda against private Mass Observation evidence to test the “Blitz Spirit” myth.",
-            "primer": "Guide pupils through Churchill’s 1940 broadcast vs the Aldwych Tube photograph on Page 7 alongside Source D.",
-            "question": "How did official Blitz repair photographs like “The Current Is Carried On” (Source C) serve British morale policy?"
+            "primer": "Guide pupils through Churchill’s 1940 broadcast vs the Aldwych Tube photograph on Page 7 alongside Source C.",
+            "question": "How did official Blitz repair photographs like “The Current Is Carried On” (Source D) serve British morale policy?"
           },
           {
             "objective": "Explain the hidden contribution of Bletchley Park mathematicians and Wrens to survival.",
@@ -4773,44 +4788,45 @@ const interwar_ww2_data = {
             {
               "id": "l4_global_turning_points_src_a",
               "letter": "A",
-              "title": "Source A (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
-              "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
-              "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
-              "question_badge": "Source Inference",
-              "question": "What does Source A show about why Soviet defenders refused to retreat at Stalingrad?",
-              "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
-              "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-              "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-              "type": "written",
-              "src": "",
-              "image": "",
+              "title": "Source A (Photograph): Ruins of the Reichstag in Berlin, June 1945",
+              "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
+              "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
+              "question_badge": "Corroboration",
+              "question": "How does Source A illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
+              "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
+              "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+              "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+              "type": "visual",
+              "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+              "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sA.mp3",
               "teacher_notes": {
-                "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
-                "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
+                "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
+                "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
               },
-              "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
+              "studio_voice_label": "Ruins of the Reichstag in Berlin…"
             }
           ],
           "source": {
             "id": "l4_global_turning_points_src_a",
             "letter": "A",
-            "title": "Source A (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
-            "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
-            "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
-            "question_badge": "Source Inference",
-            "question": "What does Source A show about why Soviet defenders refused to retreat at Stalingrad?",
-            "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
-            "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-            "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-            "type": "written",
-            "src": "",
-            "image": "",
+            "title": "Source A (Photograph): Ruins of the Reichstag in Berlin, June 1945",
+            "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
+            "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
+            "question_badge": "Corroboration",
+            "question": "How does Source A illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
+            "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
+            "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+            "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+            "type": "visual",
+            "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+            "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sA.mp3",
             "teacher_notes": {
-              "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
-              "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
-            }
+              "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
+              "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
+            },
+            "studio_voice_label": "Ruins of the Reichstag in Berlin…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong>. Three million Axis troops stormed into the Soviet Union, while mobile SS squads began the mass murder of Jewish towns and civilians behind the front.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then declared war on the <strong>United States</strong>, uniting British, Soviet, and US power against him.</p>",
           "stage_hook_map": {
@@ -4912,44 +4928,45 @@ const interwar_ww2_data = {
             {
               "id": "l4_global_turning_points_src_b",
               "letter": "B",
-              "title": "Source B (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
-              "text": "Official Admiralty chart plotting British destroyer escorts shielding Allied merchant ships carrying tanks and supplies through freezing Arctic waters to Murmansk, USSR, against German surface raiders and U-boats.",
-              "citation": "British Admiralty Naval Staff History, Map 27: Convoys JW.51B & RA.51 (28–31 December 1942).",
-              "question_badge": "Cross-Referencing",
-              "question": "How does Source B prove the Soviet, British, and North American war efforts depended on one another?",
-              "model_answer": "The chart shows Royal Navy warships risking freezing Arctic storms to deliver British and American tanks, trucks, and food directly to Soviet ports while the Battle of Stalingrad raged.",
-              "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
-              "context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
-              "type": "visual",
-              "src": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
-              "image": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
+              "title": "Source B (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
+              "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
+              "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
+              "question_badge": "Author’s Purpose",
+              "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source B?",
+              "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
+              "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+              "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3",
               "teacher_notes": {
-                "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
-                "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
+                "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?",
+                "discussion_question": "Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?"
               },
-              "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
+              "studio_voice_label": "British Eighth Army Trooper Afte…"
             }
           ],
           "source": {
             "id": "l4_global_turning_points_src_b",
             "letter": "B",
-            "title": "Source B (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
-            "text": "Official Admiralty chart plotting British destroyer escorts shielding Allied merchant ships carrying tanks and supplies through freezing Arctic waters to Murmansk, USSR, against German surface raiders and U-boats.",
-            "citation": "British Admiralty Naval Staff History, Map 27: Convoys JW.51B & RA.51 (28–31 December 1942).",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Source B prove the Soviet, British, and North American war efforts depended on one another?",
-            "model_answer": "The chart shows Royal Navy warships risking freezing Arctic storms to deliver British and American tanks, trucks, and food directly to Soviet ports while the Battle of Stalingrad raged.",
-            "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
-            "context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
-            "type": "visual",
-            "src": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
-            "image": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
+            "title": "Source B (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
+            "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
+            "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
+            "question_badge": "Author’s Purpose",
+            "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source B?",
+            "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
+            "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+            "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+            "type": "written",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3",
             "teacher_notes": {
-              "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
-              "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
-            }
+              "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?",
+              "discussion_question": "Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?"
+            },
+            "studio_voice_label": "British Eighth Army Trooper Afte…"
           },
           "image": "/images/interwar_ww2/l04_b2_el_alamein_1942.jpg",
           "image_alt": "British and Commonwealth Crusader tanks advancing through desert dust at the Battle of El Alamein in October 1942",
@@ -4966,44 +4983,45 @@ const interwar_ww2_data = {
             {
               "id": "l4_global_turning_points_src_c",
               "letter": "C",
-              "title": "Source C (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
-              "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
-              "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
-              "question_badge": "Author’s Purpose",
-              "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source C?",
-              "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
-              "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
-              "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
-              "type": "written",
-              "src": "",
-              "image": "",
+              "title": "Source C (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
+              "text": "Official Admiralty chart plotting British destroyer escorts shielding Allied merchant ships carrying tanks and supplies through freezing Arctic waters to Murmansk, USSR, against German surface raiders and U-boats.",
+              "citation": "British Admiralty Naval Staff History, Map 27: Convoys JW.51B & RA.51 (28–31 December 1942).",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Source C prove the Soviet, British, and North American war efforts depended on one another?",
+              "model_answer": "The chart shows Royal Navy warships risking freezing Arctic storms to deliver British and American tanks, trucks, and food directly to Soviet ports while the Battle of Stalingrad raged.",
+              "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
+              "context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
+              "type": "visual",
+              "src": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
+              "image": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3",
               "teacher_notes": {
-                "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?",
-                "discussion_question": "Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?"
+                "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
+                "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
               },
-              "studio_voice_label": "British Eighth Army Trooper Afte…"
+              "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
             }
           ],
           "source": {
             "id": "l4_global_turning_points_src_c",
             "letter": "C",
-            "title": "Source C (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
-            "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
-            "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
-            "question_badge": "Author’s Purpose",
-            "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source C?",
-            "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
-            "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
-            "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
-            "type": "written",
-            "src": "",
-            "image": "",
+            "title": "Source C (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
+            "text": "Official Admiralty chart plotting British destroyer escorts shielding Allied merchant ships carrying tanks and supplies through freezing Arctic waters to Murmansk, USSR, against German surface raiders and U-boats.",
+            "citation": "British Admiralty Naval Staff History, Map 27: Convoys JW.51B & RA.51 (28–31 December 1942).",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Source C prove the Soviet, British, and North American war efforts depended on one another?",
+            "model_answer": "The chart shows Royal Navy warships risking freezing Arctic storms to deliver British and American tanks, trucks, and food directly to Soviet ports while the Battle of Stalingrad raged.",
+            "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
+            "context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
+            "type": "visual",
+            "src": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
+            "image": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3",
             "teacher_notes": {
-              "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?",
-              "discussion_question": "Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?"
-            }
+              "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
+              "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
+            },
+            "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
           },
           "image": "/images/interwar_ww2/l04_b3_atlantic_convoy_photo_1942.jpg",
           "image_alt": "Allied escort aircraft carrier steaming through Atlantic waves to protect wartime merchant convoys in February 1943",
@@ -5020,44 +5038,45 @@ const interwar_ww2_data = {
             {
               "id": "l4_global_turning_points_src_d",
               "letter": "D",
-              "title": "Source D (Photograph): Ruins of the Reichstag in Berlin, June 1945",
-              "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
-              "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
-              "question_badge": "Corroboration",
-              "question": "How does Source D illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
-              "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
-              "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-              "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-              "type": "visual",
-              "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
-              "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+              "title": "Source D (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
+              "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
+              "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
+              "question_badge": "Source Inference",
+              "question": "What does Source D show about why Soviet defenders refused to retreat at Stalingrad?",
+              "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
+              "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
+              "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sD.mp3",
               "teacher_notes": {
-                "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
-                "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
+                "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
+                "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
               },
-              "studio_voice_label": "Ruins of the Reichstag in Berlin…"
+              "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
             }
           ],
           "source": {
             "id": "l4_global_turning_points_src_d",
             "letter": "D",
-            "title": "Source D (Photograph): Ruins of the Reichstag in Berlin, June 1945",
-            "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
-            "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
-            "question_badge": "Corroboration",
-            "question": "How does Source D illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
-            "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
-            "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-            "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-            "type": "visual",
-            "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
-            "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+            "title": "Source D (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
+            "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
+            "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
+            "question_badge": "Source Inference",
+            "question": "What does Source D show about why Soviet defenders refused to retreat at Stalingrad?",
+            "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
+            "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
+            "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
+            "type": "written",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sD.mp3",
             "teacher_notes": {
-              "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
-              "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
-            }
+              "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
+              "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
+            },
+            "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Even as El Alamein turned in Egypt, the war’s bloodiest clash gripped <strong>Stalingrad</strong> on the Volga River. German bombs smashed the city to rubble. Still, Soviet soldiers and factory workers fought room by room through ruined steelworks.</p><p class=\"prose-p\">In November 1942, Soviet armies trapped the German Sixth Army inside a freezing ring. Refusing Hitler’s order to die fighting, ninety-one thousand starving troops surrendered on 2 February 1943. Roughly <strong>four-fifths of German army losses</strong> fell on the <strong>Eastern Front</strong>, and Berlin never regained the lead.</p>"
         },
@@ -5108,7 +5127,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Over 950 railway and telegraph sabotage operations occurred across France on the night before D-Day. **Class Discussion:** Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?",
               "discussion_question": "Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?"
-            }
+            },
+            "studio_voice_label": "French Resistance Sabotage Befor…"
           },
           "image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
           "image_alt": "Allied soldiers wading ashore from a landing craft onto Normandy beach on D-Day, 6 June 1944",
@@ -5120,39 +5140,60 @@ const interwar_ww2_data = {
         {
           "id": "l4_global_turning_points_src_a",
           "letter": "A",
-          "title": "Source A (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
-          "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
-          "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
-          "question_badge": "Source Inference",
-          "question": "What does Source A show about why Soviet defenders refused to retreat at Stalingrad?",
-          "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
-          "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-          "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
-          "type": "written",
-          "src": "",
-          "image": "",
+          "title": "Source A (Photograph): Ruins of the Reichstag in Berlin, June 1945",
+          "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
+          "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
+          "question_badge": "Corroboration",
+          "question": "How does Source A illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
+          "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
+          "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+          "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
+          "type": "visual",
+          "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+          "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sA.mp3",
           "teacher_notes": {
-            "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
-            "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
+            "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
+            "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
           },
-          "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
+          "studio_voice_label": "Ruins of the Reichstag in Berlin…"
         },
         {
           "id": "l4_global_turning_points_src_b",
           "letter": "B",
-          "title": "Source B (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
+          "title": "Source B (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
+          "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
+          "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source B?",
+          "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
+          "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+          "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3",
+          "teacher_notes": {
+            "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?",
+            "discussion_question": "Look at who stood beside the writer in Source B: why is it inaccurate to describe El Alamein as purely a “British” battle?"
+          },
+          "studio_voice_label": "British Eighth Army Trooper Afte…"
+        },
+        {
+          "id": "l4_global_turning_points_src_c",
+          "letter": "C",
+          "title": "Source C (Naval Map & Log): Convoy JW.51B & RA.51 Movements in the Barents Sea (December 1942)",
           "text": "Official Admiralty chart plotting British destroyer escorts shielding Allied merchant ships carrying tanks and supplies through freezing Arctic waters to Murmansk, USSR, against German surface raiders and U-boats.",
           "citation": "British Admiralty Naval Staff History, Map 27: Convoys JW.51B & RA.51 (28–31 December 1942).",
           "question_badge": "Cross-Referencing",
-          "question": "How does Source B prove the Soviet, British, and North American war efforts depended on one another?",
+          "question": "How does Source C prove the Soviet, British, and North American war efforts depended on one another?",
           "model_answer": "The chart shows Royal Navy warships risking freezing Arctic storms to deliver British and American tanks, trucks, and food directly to Soviet ports while the Battle of Stalingrad raged.",
           "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
           "context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR.",
           "type": "visual",
           "src": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
           "image": "/images/interwar_ww2/l04_src_b_arctic_convoy_map_1942.jpg",
-          "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3",
           "teacher_notes": {
             "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
             "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
@@ -5160,46 +5201,25 @@ const interwar_ww2_data = {
           "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
         },
         {
-          "id": "l4_global_turning_points_src_c",
-          "letter": "C",
-          "title": "Source C (Soldier’s Letter): British Eighth Army Trooper After El Alamein (November 1942)",
-          "text": "“Dear Mum, The noise of nine hundred guns opening at once shook the sand under our boots like an earthquake. Beside us stood Australian artillerymen and Indian infantry cutting through minefields in pitch dark. It is the first time Jerry has run non-stop in three years—tell Dad the bells can ring at home.”",
-          "citation": "Composite archival account based on Eighth Army letters from Egypt, November 1942 (IWM Sound & Documents Archive).",
-          "question_badge": "Author’s Purpose",
-          "question": "Why did Churchill order church bells rung across Britain after El Alamein, as mentioned in Source C?",
-          "model_answer": "After three long years of retreats from Dunkirk to Singapore, victory at El Alamein by British, Australian, and Indian forces proved the Axis could finally be beaten on land.",
-          "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
-          "context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.”",
+          "id": "l4_global_turning_points_src_d",
+          "letter": "D",
+          "title": "Source D (Diary): Lieutenant Vasily Chuikov & Street Fighting Inside Stalingrad (October 1942)",
+          "text": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
+          "citation": "Lieutenant-General Vasily Chuikov, 62nd Army headquarters notes during the defence of Stalingrad, October 1942.",
+          "question_badge": "Source Inference",
+          "question": "What does Source D show about why Soviet defenders refused to retreat at Stalingrad?",
+          "model_answer": "Fighting metres apart inside ruined factories with the Volga River behind them, Soviet troops knew retreat meant annihilation and turned every staircase into a fortress to bleed German strength.",
+          "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
+          "context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides.",
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3",
-          "teacher_notes": {
-            "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?",
-            "discussion_question": "Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?"
-          },
-          "studio_voice_label": "British Eighth Army Trooper Afte…"
-        },
-        {
-          "id": "l4_global_turning_points_src_d",
-          "letter": "D",
-          "title": "Source D (Photograph): Ruins of the Reichstag in Berlin, June 1945",
-          "text": "Shell-scarred pillars and chalked Red Army soldiers’ signatures cover the shattered Reichstag building in Berlin weeks after Nazi Germany’s unconditional surrender.",
-          "citation": "Imperial War Museum photograph BU 8568, Berlin, June 1945.",
-          "question_badge": "Corroboration",
-          "question": "How does Source D illustrate the final outcome of the two-front strategy decided between 1942 and 1944?",
-          "model_answer": "The shattered Reichstag confirms that Germany’s cities and regime collapsed completely once Soviet armies from the east and D-Day forces from the west closed in together.",
-          "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-          "context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference.",
-          "type": "visual",
-          "src": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
-          "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l4_global_turning_points_sD.mp3",
           "teacher_notes": {
-            "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
-            "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
+            "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
+            "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
           },
-          "studio_voice_label": "Ruins of the Reichstag in Berlin…"
+          "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
         },
         {
           "id": "l4_global_turning_points_src_e",
@@ -5265,11 +5285,11 @@ const interwar_ww2_data = {
           },
           {
             "objective": "Evaluate the combined role of D-Day landings, Resistance sabotage, and the Eastern Front in Germany’s 1945 defeat.",
-            "primer": "Pair Sources D and E with Block [4.5].",
+            "primer": "Pair Sources A and E with Block [4.5].",
             "question": "If Stalingrad caused four-fifths of German army losses, why was D-Day still crucial in 1944?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A runs Enquiry 3 Do Now recall, reading of Blocks [4.1]–[4.5] onto Lesson Notes (p. 8), and Source A–C comparison. Lesson 4B completes Sources D–E, the Open Causation Web + What If Check + Partner Check on Page 9, and extended writing in the digital app (or p. 15 Open Response page)."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A runs Enquiry 3 Do Now recall, reading of Blocks [4.1]–[4.5] onto Lesson Notes (p. 8), and Source D–C comparison. Lesson 4B completes Sources D–E, the Open Causation Web + What If Check + Partner Check on Page 9, and extended writing in the digital app (or p. 15 Open Response page)."
       },
       "pair_share": [
         "Why did Hitler’s invasion of the USSR and Japan’s attack on Pearl Harbor change the balance of industrial power?",
@@ -6275,7 +6295,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "British military censors read thousands of Indian soldiers’ letters home to monitor morale and political unrest. **Class Discussion:** How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?",
               "discussion_question": "How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?"
-            }
+            },
+            "studio_voice_label": "Indian Sikh Troops Serving in No…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>",
           "stage_hook_map": {
@@ -6414,7 +6435,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Over 40,000 East African troops served in Burma alongside West African, Indian, and British brigades. **Class Discussion:** Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?",
               "discussion_question": "Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?"
-            }
+            },
+            "studio_voice_label": "11th East African Division Cross…"
           },
           "image": "/images/interwar_ww2/l05_b2_west_african_troops_burma_1944.jpg",
           "image_alt": "West African Chindit soldiers boarding an RAF Dakota transport aircraft in Burma during Operation Thursday, 1944",
@@ -6468,7 +6490,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "When Japan struck Pearl Harbor and Singapore months later, Australian leaders had to bring troops home to defend Australia itself. **Class Discussion:** Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?",
               "discussion_question": "Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?"
-            }
+            },
+            "studio_voice_label": "Australian 2/13th Infantry Batta…"
           },
           "image": "/images/interwar_ww2/l05_b4_canadian_juno_beach_1944.jpg",
           "image_alt": "Canadian soldiers aboard a landing craft heading toward Juno Beach in Normandy on D-Day, 6 June 1944",
@@ -6485,44 +6508,45 @@ const interwar_ww2_data = {
             {
               "id": "l5_empire_commonwealth_victory_src_d",
               "letter": "D",
-              "title": "Source D (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
-              "text": "“When I sailed from Trinidad in 1941, I volunteered to fight Nazi racism. Flying eighty raids over Germany in Mosquitos was terrifying, and when I returned to Britain after the war, many landlords still slammed doors in our faces. We had helped save Britain, yet had to fight all over again for simple respect.”",
-              "citation": "Oral history summary of Squadron Leader Ulric Cross DSO DFC (Trinidad and Tobago, RAF No. 139 Pathfinder Squadron).",
-              "question_badge": "Reliability & Provenance",
-              "question": "What contrast does Ulric Cross’s testimony reveal between wartime RAF service and post-war Britain?",
-              "model_answer": "Cross flew eighty hazardous Pathfinder missions to defeat fascism, yet experienced racial rejection in post-war housing—explaining why veterans became pioneers of civil rights.",
-              "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
-              "context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
+              "title": "Source D (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
+              "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
+              "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
+              "question_badge": "Corroboration",
+              "question": "How does Source D highlight the sharp contradictions inside Britain’s imperial war effort?",
+              "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
+              "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+              "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3",
               "teacher_notes": {
-                "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
-                "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
+                "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
+                "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
               },
-              "studio_voice_label": "Ulric Cross"
+              "studio_voice_label": "Winston Churchill vs Bengal Reli…"
             }
           ],
           "source": {
             "id": "l5_empire_commonwealth_victory_src_d",
             "letter": "D",
-            "title": "Source D (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
-            "text": "“When I sailed from Trinidad in 1941, I volunteered to fight Nazi racism. Flying eighty raids over Germany in Mosquitos was terrifying, and when I returned to Britain after the war, many landlords still slammed doors in our faces. We had helped save Britain, yet had to fight all over again for simple respect.”",
-            "citation": "Oral history summary of Squadron Leader Ulric Cross DSO DFC (Trinidad and Tobago, RAF No. 139 Pathfinder Squadron).",
-            "question_badge": "Reliability & Provenance",
-            "question": "What contrast does Ulric Cross’s testimony reveal between wartime RAF service and post-war Britain?",
-            "model_answer": "Cross flew eighty hazardous Pathfinder missions to defeat fascism, yet experienced racial rejection in post-war housing—explaining why veterans became pioneers of civil rights.",
-            "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
-            "context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
+            "title": "Source D (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
+            "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
+            "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
+            "question_badge": "Corroboration",
+            "question": "How does Source D highlight the sharp contradictions inside Britain’s imperial war effort?",
+            "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
+            "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+            "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3",
             "teacher_notes": {
-              "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
-              "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
-            }
+              "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
+              "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
+            },
+            "studio_voice_label": "Winston Churchill vs Bengal Reli…"
           },
           "image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
           "image_alt": "Indian Army soldiers mingling with troops of the 81st West African Division during training in India, 1944",
@@ -6539,44 +6563,45 @@ const interwar_ww2_data = {
             {
               "id": "l5_empire_commonwealth_victory_src_e",
               "letter": "E",
-              "title": "Source E (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
-              "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
-              "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
-              "question_badge": "Corroboration",
-              "question": "How does Source E highlight the sharp contradictions inside Britain’s imperial war effort?",
-              "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
-              "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
-              "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+              "title": "Source E (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
+              "text": "“When I sailed from Trinidad in 1941, I volunteered to fight Nazi racism. Flying eighty raids over Germany in Mosquitos was terrifying, and when I returned to Britain after the war, many landlords still slammed doors in our faces. We had helped save Britain, yet had to fight all over again for simple respect.”",
+              "citation": "Oral history summary of Squadron Leader Ulric Cross DSO DFC (Trinidad and Tobago, RAF No. 139 Pathfinder Squadron).",
+              "question_badge": "Reliability & Provenance",
+              "question": "What contrast does Ulric Cross’s testimony reveal between wartime RAF service and post-war Britain?",
+              "model_answer": "Cross flew eighty hazardous Pathfinder missions to defeat fascism, yet experienced racial rejection in post-war housing—explaining why veterans became pioneers of civil rights.",
+              "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
+              "context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sE.mp3",
               "teacher_notes": {
-                "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
-                "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
+                "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
+                "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
               },
-              "studio_voice_label": "Winston Churchill vs Bengal Reli…"
+              "studio_voice_label": "Ulric Cross"
             }
           ],
           "source": {
             "id": "l5_empire_commonwealth_victory_src_e",
             "letter": "E",
-            "title": "Source E (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
-            "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
-            "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
-            "question_badge": "Corroboration",
-            "question": "How does Source E highlight the sharp contradictions inside Britain’s imperial war effort?",
-            "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
-            "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
-            "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+            "title": "Source E (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
+            "text": "“When I sailed from Trinidad in 1941, I volunteered to fight Nazi racism. Flying eighty raids over Germany in Mosquitos was terrifying, and when I returned to Britain after the war, many landlords still slammed doors in our faces. We had helped save Britain, yet had to fight all over again for simple respect.”",
+            "citation": "Oral history summary of Squadron Leader Ulric Cross DSO DFC (Trinidad and Tobago, RAF No. 139 Pathfinder Squadron).",
+            "question_badge": "Reliability & Provenance",
+            "question": "What contrast does Ulric Cross’s testimony reveal between wartime RAF service and post-war Britain?",
+            "model_answer": "Cross flew eighty hazardous Pathfinder missions to defeat fascism, yet experienced racial rejection in post-war housing—explaining why veterans became pioneers of civil rights.",
+            "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
+            "context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London.",
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sE.mp3",
             "teacher_notes": {
-              "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
-              "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
-            }
+              "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
+              "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
+            },
+            "studio_voice_label": "Ulric Cross"
           },
           "image": "/images/interwar_ww2/l05_b5_windrush_commonwealth_1948.jpg",
           "image_alt": "The passenger liner HMT Empire Windrush arriving in Britain in June 1948 carrying Caribbean citizens and RAF veterans",
@@ -6651,7 +6676,28 @@ const interwar_ww2_data = {
         {
           "id": "l5_empire_commonwealth_victory_src_d",
           "letter": "D",
-          "title": "Source D (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
+          "title": "Source D (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
+          "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
+          "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
+          "question_badge": "Corroboration",
+          "question": "How does Source D highlight the sharp contradictions inside Britain’s imperial war effort?",
+          "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
+          "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+          "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
+            "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
+          },
+          "studio_voice_label": "Winston Churchill vs Bengal Reli…"
+        },
+        {
+          "id": "l5_empire_commonwealth_victory_src_e",
+          "letter": "E",
+          "title": "Source E (Testimony): Ulric Cross, Trinidadian RAF Pathfinder Navigator (1943–1945)",
           "text": "“When I sailed from Trinidad in 1941, I volunteered to fight Nazi racism. Flying eighty raids over Germany in Mosquitos was terrifying, and when I returned to Britain after the war, many landlords still slammed doors in our faces. We had helped save Britain, yet had to fight all over again for simple respect.”",
           "citation": "Oral history summary of Squadron Leader Ulric Cross DSO DFC (Trinidad and Tobago, RAF No. 139 Pathfinder Squadron).",
           "question_badge": "Reliability & Provenance",
@@ -6662,33 +6708,12 @@ const interwar_ww2_data = {
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3",
+          "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sE.mp3",
           "teacher_notes": {
             "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
             "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
           },
           "studio_voice_label": "Ulric Cross"
-        },
-        {
-          "id": "l5_empire_commonwealth_victory_src_e",
-          "letter": "E",
-          "title": "Source E (Speech & Evidence): Winston Churchill vs Bengal Relief Figures (1943)",
-          "text": "“If food is so scarce, why hasn’t Gandhi died yet?” — Quoted Cabinet remark attributed to Winston Churchill during heated 1943 debates over Bengal relief shipping (recorded in Secretary of State Leo Amery’s diaries).\n\nOfficial 1945 Famine Inquiry Commission estimate: between 1.5 million and 3 million civilians died in Bengal from starvation and disease during 1943–1944.",
-          "citation": "Leo Amery Diaries (1943–1944) and Woodhead Famine Inquiry Commission Report (1945).",
-          "question_badge": "Corroboration",
-          "question": "How does Source E highlight the sharp contradictions inside Britain’s imperial war effort?",
-          "model_answer": "While millions of Indian volunteers bled to defend the empire, British Cabinet priorities restricted grain ships to Bengal, exposing harsh racial hierarchy at the heart of imperial wartime decisions.",
-          "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
-          "context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine.",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sE.mp3",
-          "teacher_notes": {
-            "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
-            "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
-          },
-          "studio_voice_label": "Winston Churchill vs Bengal Reli…"
         }
       ],
       "comprehension": [
@@ -6728,7 +6753,7 @@ const interwar_ww2_data = {
           },
           {
             "objective": "Examine the tension between imperial loyalty and anti-colonial protest during the 1943 Bengal Famine.",
-            "primer": "Pair Block [5.4] with Source E carefully and sensitively.",
+            "primer": "Pair Block [5.4] with Source D carefully and sensitively.",
             "question": "Why did Mahatma Gandhi launch Quit India in 1942 even while Japan approached India’s border?"
           },
           {
@@ -7716,44 +7741,45 @@ const interwar_ww2_data = {
             {
               "id": "l6_pacific_atomic_aftermath_src_a",
               "letter": "A",
-              "title": "Source A (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
-              "text": "“The atomic bomb should be used against Japan as soon as possible, against a war plant surrounded by workers’ homes, and without prior warning as to the nature of the weapon... No technical demonstration was likely to bring an end to the war.”",
-              "citation": "Minutes of the US Interim Committee advising President Harry Truman, 1 June 1945 (Harry S. Truman Library).",
-              "question_badge": "Author’s Purpose",
-              "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source A?",
-              "model_answer": "Advisers feared a technical test would fail to shock Tokyo’s military leaders—or worse, misfire—arguing only devastating surprise on a city would force immediate surrender.",
-              "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
-              "context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
-              "type": "written",
-              "src": "",
-              "image": "",
+              "title": "Source A (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
+              "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
+              "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
+              "question_badge": "Cross-Referencing",
+              "question": "How does Source A show both the end of the Second World War and the breadth of the Allied coalition?",
+              "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
+              "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+              "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+              "type": "visual",
+              "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+              "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3",
               "teacher_notes": {
-                "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?",
-                "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
+                "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
+                "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
               },
-              "studio_voice_label": "US Interim Committee Recommends…"
+              "studio_voice_label": "Japanese Foreign Minister Shigem…"
             }
           ],
           "source": {
             "id": "l6_pacific_atomic_aftermath_src_a",
             "letter": "A",
-            "title": "Source A (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
-            "text": "“The atomic bomb should be used against Japan as soon as possible, against a war plant surrounded by workers’ homes, and without prior warning as to the nature of the weapon... No technical demonstration was likely to bring an end to the war.”",
-            "citation": "Minutes of the US Interim Committee advising President Harry Truman, 1 June 1945 (Harry S. Truman Library).",
-            "question_badge": "Author’s Purpose",
-            "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source A?",
-            "model_answer": "Advisers feared a technical test would fail to shock Tokyo’s military leaders—or worse, misfire—arguing only devastating surprise on a city would force immediate surrender.",
-            "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
-            "context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
-            "type": "written",
-            "src": "",
-            "image": "",
+            "title": "Source A (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
+            "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
+            "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
+            "question_badge": "Cross-Referencing",
+            "question": "How does Source A show both the end of the Second World War and the breadth of the Allied coalition?",
+            "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
+            "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+            "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+            "type": "visual",
+            "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+            "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3",
             "teacher_notes": {
-              "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?",
-              "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
-            }
+              "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
+              "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
+            },
+            "studio_voice_label": "Japanese Foreign Minister Shigem…"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Seeking oil and rubber blocked by US trade bans, Japanese planes bombed <strong>Pearl Harbor</strong> on 7 December 1941. Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma.</p><p class=\"prose-p\">Britain’s naval base at <strong>Singapore</strong> fell on <strong>15 February 1942</strong>, sending eighty thousand British, Australian, and Indian troops into brutal prison camps. Churchill called it Britain’s worst defeat. Across Asia, people saw European empires could fall.</p>",
           "stage_hook_map": {
@@ -7855,44 +7881,45 @@ const interwar_ww2_data = {
             {
               "id": "l6_pacific_atomic_aftermath_src_b",
               "letter": "B",
-              "title": "Source B (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
-              "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
-              "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
-              "question_badge": "Reliability & Provenance",
-              "question": "How does Emperor Hirohito’s broadcast in Source B explain Japan’s surrender?",
-              "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
-              "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
-              "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+              "title": "Source B (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
+              "text": "“The atomic bomb should be used against Japan as soon as possible, against a war plant surrounded by workers’ homes, and without prior warning as to the nature of the weapon... No technical demonstration was likely to bring an end to the war.”",
+              "citation": "Minutes of the US Interim Committee advising President Harry Truman, 1 June 1945 (Harry S. Truman Library).",
+              "question_badge": "Author’s Purpose",
+              "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source B?",
+              "model_answer": "Advisers feared a technical test would fail to shock Tokyo’s military leaders—or worse, misfire—arguing only devastating surprise on a city would force immediate surrender.",
+              "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
+              "context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
               "type": "written",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sB.mp3",
               "teacher_notes": {
-                "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
-                "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
+                "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?",
+                "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?"
               },
-              "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
+              "studio_voice_label": "US Interim Committee Recommends…"
             }
           ],
           "source": {
             "id": "l6_pacific_atomic_aftermath_src_b",
             "letter": "B",
-            "title": "Source B (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
-            "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
-            "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
-            "question_badge": "Reliability & Provenance",
-            "question": "How does Emperor Hirohito’s broadcast in Source B explain Japan’s surrender?",
-            "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
-            "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
-            "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+            "title": "Source B (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
+            "text": "“The atomic bomb should be used against Japan as soon as possible, against a war plant surrounded by workers’ homes, and without prior warning as to the nature of the weapon... No technical demonstration was likely to bring an end to the war.”",
+            "citation": "Minutes of the US Interim Committee advising President Harry Truman, 1 June 1945 (Harry S. Truman Library).",
+            "question_badge": "Author’s Purpose",
+            "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source B?",
+            "model_answer": "Advisers feared a technical test would fail to shock Tokyo’s military leaders—or worse, misfire—arguing only devastating surprise on a city would force immediate surrender.",
+            "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
+            "context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
             "type": "written",
             "src": "",
             "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sB.mp3",
             "teacher_notes": {
-              "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
-              "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
-            }
+              "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?",
+              "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?"
+            },
+            "studio_voice_label": "US Interim Committee Recommends…"
           },
           "image": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
           "image_alt": "British General Arthur Percival negotiating the surrender of Singapore with Japanese General Tomoyuki Yamashita on 15 February 1942",
@@ -7946,7 +7973,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Setsuko Thurlow spent seventy years campaigning worldwide for nuclear disarmament, accepting the 2017 Nobel Peace Prize on behalf of ICAN. **Class Discussion:** Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?",
               "discussion_question": "Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?"
-            }
+            },
+            "studio_voice_label": "Setsuko Thurlow (1945)"
           },
           "image": "/images/interwar_ww2/l06_b3_hiroshima_aftermath_1945.jpg",
           "image_alt": "Shattered ruins of Hiroshima city centre photographed in October 1945 two months after the atomic bombing",
@@ -7963,44 +7991,45 @@ const interwar_ww2_data = {
             {
               "id": "l6_pacific_atomic_aftermath_src_d",
               "letter": "D",
-              "title": "Source D (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
-              "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
-              "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
-              "question_badge": "Cross-Referencing",
-              "question": "How does Source D show both the end of the Second World War and the breadth of the Allied coalition?",
-              "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
-              "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-              "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-              "type": "visual",
-              "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
-              "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+              "title": "Source D (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
+              "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
+              "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
+              "question_badge": "Reliability & Provenance",
+              "question": "How does Emperor Hirohito’s broadcast in Source D explain Japan’s surrender?",
+              "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
+              "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+              "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sD.mp3",
               "teacher_notes": {
-                "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
-                "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
+                "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
+                "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
               },
-              "studio_voice_label": "Japanese Foreign Minister Shigem…"
+              "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
             }
           ],
           "source": {
             "id": "l6_pacific_atomic_aftermath_src_d",
             "letter": "D",
-            "title": "Source D (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
-            "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
-            "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Source D show both the end of the Second World War and the breadth of the Allied coalition?",
-            "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
-            "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-            "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-            "type": "visual",
-            "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
-            "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+            "title": "Source D (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
+            "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
+            "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
+            "question_badge": "Reliability & Provenance",
+            "question": "How does Emperor Hirohito’s broadcast in Source D explain Japan’s surrender?",
+            "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
+            "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+            "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+            "type": "written",
+            "src": "",
+            "image": "",
             "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sD.mp3",
             "teacher_notes": {
-              "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
-              "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
-            }
+              "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
+              "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
+            },
+            "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
           },
           "image": "/images/interwar_ww2/l06_b4_hiroshima_cloud_1945.jpg",
           "image_alt": "Giant mushroom cloud rising over Hiroshima on 6 August 1945",
@@ -8054,7 +8083,8 @@ const interwar_ww2_data = {
             "teacher_notes": {
               "source_context": "Just four years later, in August 1949, the Soviet Union tested its first atomic bomb—launching a forty-year nuclear standoff. **Class Discussion:** Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?",
               "discussion_question": "Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?"
-            }
+            },
+            "studio_voice_label": "Truman"
           },
           "image": "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
           "image_alt": "Churchill, Roosevelt, and Stalin seated together at the Yalta Conference in Crimea, February 1945",
@@ -8066,44 +8096,44 @@ const interwar_ww2_data = {
         {
           "id": "l6_pacific_atomic_aftermath_src_a",
           "letter": "A",
-          "title": "Source A (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
+          "title": "Source A (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
+          "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
+          "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Source A show both the end of the Second World War and the breadth of the Allied coalition?",
+          "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
+          "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+          "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
+          "type": "visual",
+          "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+          "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+          "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3",
+          "teacher_notes": {
+            "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
+            "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
+          },
+          "studio_voice_label": "Japanese Foreign Minister Shigem…"
+        },
+        {
+          "id": "l6_pacific_atomic_aftermath_src_b",
+          "letter": "B",
+          "title": "Source B (Memorandum): US Interim Committee Recommends Atomic Use Without Warning (1 June 1945)",
           "text": "“The atomic bomb should be used against Japan as soon as possible, against a war plant surrounded by workers’ homes, and without prior warning as to the nature of the weapon... No technical demonstration was likely to bring an end to the war.”",
           "citation": "Minutes of the US Interim Committee advising President Harry Truman, 1 June 1945 (Harry S. Truman Library).",
           "question_badge": "Author’s Purpose",
-          "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source A?",
+          "question": "Why did Truman’s advisers reject giving Japan a harmless demonstration warning in Source B?",
           "model_answer": "Advisers feared a technical test would fail to shock Tokyo’s military leaders—or worse, misfire—arguing only devastating surprise on a city would force immediate surrender.",
           "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
           "context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945.",
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3",
-          "teacher_notes": {
-            "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?",
-            "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
-          },
-          "studio_voice_label": "US Interim Committee Recommends…"
-        },
-        {
-          "id": "l6_pacific_atomic_aftermath_src_b",
-          "letter": "B",
-          "title": "Source B (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
-          "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
-          "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
-          "question_badge": "Reliability & Provenance",
-          "question": "How does Emperor Hirohito’s broadcast in Source B explain Japan’s surrender?",
-          "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
-          "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
-          "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
-          "type": "written",
-          "src": "",
-          "image": "",
           "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sB.mp3",
           "teacher_notes": {
-            "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
-            "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
+            "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?",
+            "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?"
           },
-          "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
+          "studio_voice_label": "US Interim Committee Recommends…"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_c",
@@ -8129,23 +8159,23 @@ const interwar_ww2_data = {
         {
           "id": "l6_pacific_atomic_aftermath_src_d",
           "letter": "D",
-          "title": "Source D (Photograph): Japanese Foreign Minister Shigemitsu Signs Surrender on USS Missouri (2 Sept 1945)",
-          "text": "In Tokyo Bay beneath Allied battleships, Japanese Foreign Minister Mamoru Shigemitsu signs the Instrument of Surrender watched by US, British, Soviet, Chinese, Australian, and Canadian officers.",
-          "citation": "US National Archives photograph, Tokyo Bay, 2 September 1945.",
-          "question_badge": "Cross-Referencing",
-          "question": "How does Source D show both the end of the Second World War and the breadth of the Allied coalition?",
-          "model_answer": "Signed before British, Soviet, Chinese, Australian, Canadian, and American officers, the ceremony formally closed six years of global fighting across Europe and the Pacific.",
-          "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-          "context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri.",
-          "type": "visual",
-          "src": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
-          "image": "/images/interwar_ww2/l06_src_c_uss_missouri_surrender_1945.jpg",
+          "title": "Source D (Cabinet Record): Emperor Hirohito’s Surrender Broadcast vs General Anami’s Refusal (August 1945)",
+          "text": "“Should we continue to fight, not only would it result in an ultimate collapse and obliteration of the Japanese nation, but also it would lead to the total extinction of human civilization... The enemy has begun to employ a new and most cruel bomb.” — Emperor Hirohito’s radio broadcast, 15 August 1945.",
+          "citation": "Imperial Rescript on the Termination of the War (Gyokuon-hōsō), broadcast 15 August 1945.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Emperor Hirohito’s broadcast in Source D explain Japan’s surrender?",
+          "model_answer": "Hirohito cited the “new and most cruel bomb” to justify surrender to his armed forces and public as an act saving Japan from total destruction rather than cowardice.",
+          "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+          "context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria.",
+          "type": "written",
+          "src": "",
+          "image": "",
           "studio_audio": "/audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sD.mp3",
           "teacher_notes": {
-            "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
-            "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
+            "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
+            "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
           },
-          "studio_voice_label": "Japanese Foreign Minister Shigem…"
+          "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_e",
@@ -8206,7 +8236,7 @@ const interwar_ww2_data = {
           },
           {
             "objective": "Weigh human cost (Hibakusha testimony) alongside competing explanations for dropping the atomic bombs.",
-            "primer": "Keep classroom register solemn; pair Source A (Interim Committee) with Source C (Setsuko Thurlow).",
+            "primer": "Keep classroom register solemn; pair Source B (Interim Committee) with Source C (Setsuko Thurlow).",
             "question": "Why do historians consider Soviet entry on 8 August 1945 alongside the Hiroshima and Nagasaki bombings?"
           },
           {

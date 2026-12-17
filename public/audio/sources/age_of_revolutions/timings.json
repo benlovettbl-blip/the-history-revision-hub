@@ -1,211 +1,4 @@
 {
-  "l1_fall_of_old_regime_sA": {
-    "dur": 18.79,
-    "sentences": [
-      [
-        0.08,
-        18.51
-      ]
-    ]
-  },
-  "l1_fall_of_old_regime_sB": {
-    "dur": 16.19,
-    "sentences": [
-      [
-        0.08,
-        1.64
-      ],
-      [
-        2.4,
-        3.24
-      ],
-      [
-        3.4,
-        6.79
-      ],
-      [
-        7.57,
-        8.52
-      ],
-      [
-        9.14,
-        10.56
-      ],
-      [
-        11.47,
-        12.19
-      ],
-      [
-        12.35,
-        15.85
-      ]
-    ]
-  },
-  "l1_fall_of_old_regime_sC": {
-    "dur": 20.78,
-    "sentences": [
-      [
-        0.08,
-        14.28
-      ],
-      [
-        14.8,
-        20.5
-      ]
-    ]
-  },
-  "l1_fall_of_old_regime_sD": {
-    "dur": 18,
-    "sentences": [
-      [
-        0.08,
-        4.06
-      ],
-      [
-        5.16,
-        17.66
-      ]
-    ]
-  },
-  "l1_fall_of_old_regime_sE": {
-    "dur": 18.4,
-    "sentences": [
-      [
-        0.19,
-        9.18
-      ],
-      [
-        10.02,
-        18.06
-      ]
-    ]
-  },
-  "l2_liberty_equality_or_terror_sA": {
-    "dur": 12.72,
-    "sentences": [
-      [
-        0.27,
-        4.87
-      ],
-      [
-        5.43,
-        12.41
-      ]
-    ]
-  },
-  "l2_liberty_equality_or_terror_sB": {
-    "dur": 17.76,
-    "sentences": [
-      [
-        0.08,
-        10.73
-      ],
-      [
-        11.37,
-        17.45
-      ]
-    ]
-  },
-  "l2_liberty_equality_or_terror_sC": {
-    "dur": 18.91,
-    "sentences": [
-      [
-        0.08,
-        18.58
-      ]
-    ]
-  },
-  "l2_liberty_equality_or_terror_sD": {
-    "dur": 18.19,
-    "sentences": [
-      [
-        0.08,
-        6.92
-      ],
-      [
-        7.3,
-        17.86
-      ]
-    ]
-  },
-  "l2_liberty_equality_or_terror_sE": {
-    "dur": 16.37,
-    "sentences": [
-      [
-        0.08,
-        9.91
-      ],
-      [
-        11.6,
-        14.62
-      ]
-    ]
-  },
-  "l3_napoleon_bonaparte_sA": {
-    "dur": 24.91,
-    "sentences": [
-      [
-        0.08,
-        4.61
-      ],
-      [
-        5.09,
-        14.3
-      ],
-      [
-        14.88,
-        24.56
-      ]
-    ]
-  },
-  "l3_napoleon_bonaparte_sB": {
-    "dur": 24.23,
-    "sentences": [
-      [
-        0.22,
-        10.31
-      ],
-      [
-        11.01,
-        23.91
-      ]
-    ]
-  },
-  "l3_napoleon_bonaparte_sC": {
-    "dur": 18.27,
-    "sentences": [
-      [
-        0.08,
-        4.76
-      ],
-      [
-        5.5,
-        17.93
-      ]
-    ]
-  },
-  "l3_napoleon_bonaparte_sD": {
-    "dur": 16.26,
-    "sentences": [
-      [
-        0.23,
-        8.27
-      ],
-      [
-        9.3,
-        14.79
-      ]
-    ]
-  },
-  "l3_napoleon_bonaparte_sE": {
-    "dur": 13.57,
-    "sentences": [
-      [
-        0.26,
-        13.26
-      ]
-    ]
-  },
   "l4_revolution_abroad_reform_home_sA": {
     "dur": 17.72,
     "sentences": [
@@ -279,6 +72,213 @@
       ]
     ]
   },
+  "l1_fall_of_old_regime_sA": {
+    "dur": 18.79,
+    "sentences": [
+      [
+        0.08,
+        18.51
+      ]
+    ]
+  },
+  "l1_fall_of_old_regime_sB": {
+    "dur": 18,
+    "sentences": [
+      [
+        0.08,
+        4.06
+      ],
+      [
+        5.16,
+        17.66
+      ]
+    ]
+  },
+  "l1_fall_of_old_regime_sC": {
+    "dur": 16.19,
+    "sentences": [
+      [
+        0.08,
+        1.64
+      ],
+      [
+        2.4,
+        3.24
+      ],
+      [
+        3.4,
+        6.79
+      ],
+      [
+        7.57,
+        8.52
+      ],
+      [
+        9.14,
+        10.56
+      ],
+      [
+        11.47,
+        12.19
+      ],
+      [
+        12.35,
+        15.85
+      ]
+    ]
+  },
+  "l1_fall_of_old_regime_sD": {
+    "dur": 20.78,
+    "sentences": [
+      [
+        0.08,
+        14.28
+      ],
+      [
+        14.8,
+        20.5
+      ]
+    ]
+  },
+  "l1_fall_of_old_regime_sE": {
+    "dur": 18.4,
+    "sentences": [
+      [
+        0.19,
+        9.18
+      ],
+      [
+        10.02,
+        18.06
+      ]
+    ]
+  },
+  "l2_liberty_equality_or_terror_sA": {
+    "dur": 12.72,
+    "sentences": [
+      [
+        0.27,
+        4.87
+      ],
+      [
+        5.43,
+        12.41
+      ]
+    ]
+  },
+  "l2_liberty_equality_or_terror_sB": {
+    "dur": 17.76,
+    "sentences": [
+      [
+        0.08,
+        10.73
+      ],
+      [
+        11.37,
+        17.45
+      ]
+    ]
+  },
+  "l2_liberty_equality_or_terror_sC": {
+    "dur": 18.91,
+    "sentences": [
+      [
+        0.08,
+        18.58
+      ]
+    ]
+  },
+  "l2_liberty_equality_or_terror_sD": {
+    "dur": 16.37,
+    "sentences": [
+      [
+        0.08,
+        9.91
+      ],
+      [
+        11.6,
+        14.62
+      ]
+    ]
+  },
+  "l2_liberty_equality_or_terror_sE": {
+    "dur": 18.19,
+    "sentences": [
+      [
+        0.08,
+        6.92
+      ],
+      [
+        7.3,
+        17.86
+      ]
+    ]
+  },
+  "l3_napoleon_bonaparte_sA": {
+    "dur": 24.23,
+    "sentences": [
+      [
+        0.22,
+        10.31
+      ],
+      [
+        11.01,
+        23.91
+      ]
+    ]
+  },
+  "l3_napoleon_bonaparte_sB": {
+    "dur": 24.91,
+    "sentences": [
+      [
+        0.08,
+        4.61
+      ],
+      [
+        5.09,
+        14.3
+      ],
+      [
+        14.88,
+        24.56
+      ]
+    ]
+  },
+  "l3_napoleon_bonaparte_sC": {
+    "dur": 13.57,
+    "sentences": [
+      [
+        0.26,
+        13.26
+      ]
+    ]
+  },
+  "l3_napoleon_bonaparte_sD": {
+    "dur": 18.27,
+    "sentences": [
+      [
+        0.08,
+        4.76
+      ],
+      [
+        5.5,
+        17.93
+      ]
+    ]
+  },
+  "l3_napoleon_bonaparte_sE": {
+    "dur": 16.26,
+    "sentences": [
+      [
+        0.23,
+        8.27
+      ],
+      [
+        9.3,
+        14.79
+      ]
+    ]
+  },
   "l5_petitions_to_deeds_not_words_sA": {
     "dur": 16.52,
     "sentences": [
@@ -289,15 +289,6 @@
     ]
   },
   "l5_petitions_to_deeds_not_words_sB": {
-    "dur": 14.74,
-    "sentences": [
-      [
-        0.08,
-        14.45
-      ]
-    ]
-  },
-  "l5_petitions_to_deeds_not_words_sC": {
     "dur": 17.02,
     "sentences": [
       [
@@ -310,7 +301,7 @@
       ]
     ]
   },
-  "l5_petitions_to_deeds_not_words_sD": {
+  "l5_petitions_to_deeds_not_words_sC": {
     "dur": 19.38,
     "sentences": [
       [
@@ -323,7 +314,7 @@
       ]
     ]
   },
-  "l5_petitions_to_deeds_not_words_sE": {
+  "l5_petitions_to_deeds_not_words_sD": {
     "dur": 22.25,
     "sentences": [
       [
@@ -336,7 +327,25 @@
       ]
     ]
   },
+  "l5_petitions_to_deeds_not_words_sE": {
+    "dur": 14.74,
+    "sentences": [
+      [
+        0.08,
+        14.45
+      ]
+    ]
+  },
   "l6_militancy_martyrdom_backlash_sA": {
+    "dur": 13.7,
+    "sentences": [
+      [
+        0.08,
+        13.27
+      ]
+    ]
+  },
+  "l6_militancy_martyrdom_backlash_sB": {
     "dur": 20.41,
     "sentences": [
       [
@@ -349,25 +358,7 @@
       ]
     ]
   },
-  "l6_militancy_martyrdom_backlash_sB": {
-    "dur": 15.14,
-    "sentences": [
-      [
-        0.31,
-        14.84
-      ]
-    ]
-  },
   "l6_militancy_martyrdom_backlash_sC": {
-    "dur": 13.7,
-    "sentences": [
-      [
-        0.08,
-        13.27
-      ]
-    ]
-  },
-  "l6_militancy_martyrdom_backlash_sD": {
     "dur": 27.77,
     "sentences": [
       [
@@ -377,6 +368,15 @@
       [
         24.01,
         27.44
+      ]
+    ]
+  },
+  "l6_militancy_martyrdom_backlash_sD": {
+    "dur": 15.14,
+    "sentences": [
+      [
+        0.31,
+        14.84
       ]
     ]
   },
@@ -407,19 +407,6 @@
     ]
   },
   "l7_war_1918_and_equal_vote_sB": {
-    "dur": 18.16,
-    "sentences": [
-      [
-        0.08,
-        7.7
-      ],
-      [
-        8.43,
-        17.68
-      ]
-    ]
-  },
-  "l7_war_1918_and_equal_vote_sC": {
     "dur": 20.46,
     "sentences": [
       [
@@ -428,7 +415,7 @@
       ]
     ]
   },
-  "l7_war_1918_and_equal_vote_sD": {
+  "l7_war_1918_and_equal_vote_sC": {
     "dur": 17.26,
     "sentences": [
       [
@@ -438,6 +425,19 @@
       [
         15.09,
         16.94
+      ]
+    ]
+  },
+  "l7_war_1918_and_equal_vote_sD": {
+    "dur": 18.16,
+    "sentences": [
+      [
+        0.08,
+        7.7
+      ],
+      [
+        8.43,
+        17.68
       ]
     ]
   },

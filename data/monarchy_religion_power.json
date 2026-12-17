@@ -6119,46 +6119,48 @@
             "id": "monarchy_religion_power_l4_src_a",
             "letter": "A",
             "type": "written",
-            "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
-            "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
-            "author": "Colonel Thomas Rainsborough (Putney Debates)",
-            "date": "29 October 1647",
-            "question_badge": "Source Inference",
-            "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
-            "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
-            "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
+            "title": "Source A (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+            "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+            "author": "Leveller Women Petitioners of London",
+            "date": "May 1649",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+            "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
+            "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
             "teacher_notes": {
-              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
-              "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
+              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+              "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
             },
-            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
-            "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-            "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-            "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
+            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+            "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+            "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+            "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
+            "studio_voice_label": "The Leveller Women’s Petition to…"
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l4_src_a",
               "letter": "A",
               "type": "written",
-              "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
-              "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
-              "author": "Colonel Thomas Rainsborough (Putney Debates)",
-              "date": "29 October 1647",
-              "question_badge": "Source Inference",
-              "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
-              "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
-              "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
+              "title": "Source A (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+              "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+              "author": "Leveller Women Petitioners of London",
+              "date": "May 1649",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+              "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
+              "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
               "teacher_notes": {
-                "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
-                "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
+                "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+                "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
               },
-              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
-              "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-              "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-              "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+              "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+              "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+              "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
-              "studio_voice_label": "Colonel Thomas Rainsborough on E…"
+              "studio_voice_label": "The Leveller Women’s Petition to…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowned in 1625, Stuart monarch King Charles I believed firmly in the <strong>Divine Right of Kings</strong>. He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs challenged his taxes, Charles dismissed Parliament and began eleven years of <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise money without MPs, Charles forced inland towns to pay <strong>Ship Money</strong>, an ancient coastal naval tax. In 1637, wealthy MP John Hampden refused to pay this inland demand. His narrow court defeat stirred angry tax protests across England.</p>",
@@ -6231,46 +6233,48 @@
             "id": "monarchy_religion_power_l4_src_c",
             "letter": "C",
             "type": "written",
-            "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
-            "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
-            "author": "Leveller Women Petitioners of London",
-            "date": "May 1649",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
-            "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
-            "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
+            "title": "Source C (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+            "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+            "author": "Colonel Thomas Rainsborough (Putney Debates)",
+            "date": "29 October 1647",
+            "question_badge": "Source Inference",
+            "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+            "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+            "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
             "teacher_notes": {
-              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-              "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
+              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+              "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
             },
-            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-            "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-            "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-            "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
+            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+            "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+            "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+            "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sC.mp3",
+            "studio_voice_label": "Colonel Thomas Rainsborough on E…"
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l4_src_c",
               "letter": "C",
               "type": "written",
-              "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
-              "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
-              "author": "Leveller Women Petitioners of London",
-              "date": "May 1649",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
-              "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
-              "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
+              "title": "Source C (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+              "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+              "author": "Colonel Thomas Rainsborough (Putney Debates)",
+              "date": "29 October 1647",
+              "question_badge": "Source Inference",
+              "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+              "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+              "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
               "teacher_notes": {
-                "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-                "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
+                "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+                "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
               },
-              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-              "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-              "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-              "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
+              "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+              "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+              "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+              "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sC.mp3",
-              "studio_voice_label": "The Leveller Women’s Petition to…"
+              "studio_voice_label": "Colonel Thomas Rainsborough on E…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
@@ -6342,7 +6346,7 @@
             "type": "visual",
             "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
             "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
-            "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
+            "title": "Source E (Constitutional Monarchy): The Bill of Rights Printed Statute Text (16 December 1689)",
             "caption": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise standing armies without parliamentary consent.",
             "author": "Convention Parliament of England under William and Mary",
             "date": "16 December 1689",
@@ -6363,7 +6367,7 @@
               "type": "visual",
               "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
               "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
-              "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
+              "title": "Source E (Constitutional Monarchy): The Bill of Rights Printed Statute Text (16 December 1689)",
               "caption": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise standing armies without parliamentary consent.",
               "author": "Convention Parliament of England under William and Mary",
               "date": "16 December 1689",
@@ -6386,24 +6390,24 @@
           "id": "monarchy_religion_power_l4_src_a",
           "letter": "A",
           "type": "written",
-          "title": "Source A (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
-          "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
-          "author": "Colonel Thomas Rainsborough (Putney Debates)",
-          "date": "29 October 1647",
-          "question_badge": "Source Inference",
-          "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
-          "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
-          "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
+          "title": "Source A (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+          "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
+          "author": "Leveller Women Petitioners of London",
+          "date": "May 1649",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+          "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
+          "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
           "teacher_notes": {
-            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
-            "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
+            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+            "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
           },
-          "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
-          "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-          "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-          "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+          "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+          "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+          "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
+          "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
-          "studio_voice_label": "Colonel Thomas Rainsborough on E…"
+          "studio_voice_label": "The Leveller Women’s Petition to…"
         },
         {
           "id": "monarchy_religion_power_l4_src_b",
@@ -6432,24 +6436,24 @@
           "id": "monarchy_religion_power_l4_src_c",
           "letter": "C",
           "type": "written",
-          "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
-          "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
-          "author": "Leveller Women Petitioners of London",
-          "date": "May 1649",
-          "question_badge": "Reliability & Provenance",
-          "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
-          "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
-          "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
+          "title": "Source C (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+          "caption": "Transcript of Leveller sympathiser Colonel Thomas Rainsborough arguing for universal male suffrage against army commanders at the Putney Debates in October 1647.",
+          "author": "Colonel Thomas Rainsborough (Putney Debates)",
+          "date": "29 October 1647",
+          "question_badge": "Source Inference",
+          "question": "How did the English Civil War open the door to radical new ideas about ordinary people’s right to vote?",
+          "model_answer": "Ordinary soldiers who had risked their lives fighting the King began arguing that even the \"poorest he\" deserved a voice in choosing the government he had to obey. Rainsborough’s speech shows that the Civil War sparked demands for democracy far beyond what wealthy MPs wanted.",
+          "context": "After defeating Charles I in the First Civil War, ordinary soldiers and radical officers of the New Model Army met their generals in Putney Church in autumn 1647 to debate who should have the right to vote in England’s new constitution.",
           "teacher_notes": {
-            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-            "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
+            "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
+            "hinge_question": "Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?"
           },
-          "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-          "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-          "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-          "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
+          "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
+          "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+          "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
+          "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sC.mp3",
-          "studio_voice_label": "The Leveller Women’s Petition to…"
+          "studio_voice_label": "Colonel Thomas Rainsborough on E…"
         },
         {
           "id": "monarchy_religion_power_l4_src_d",
@@ -6504,7 +6508,7 @@
         "objectives": [
           {
             "objective": "Explain why Charles I’s Personal Rule and Ship Money provoked constitutional outrage.",
-            "primer": "Review Section 4.1. Discuss why extending coastal Ship Money to inland counties like Buckinghamshire made MPs believe Charles was attempting to rule permanently without Parliament. Use Source A (Van Dyck) to examine royal absolutist ideology.",
+            "primer": "Review Section 4.1. Discuss why extending coastal Ship Money to inland counties like Buckinghamshire made MPs believe Charles was attempting to rule permanently without Parliament. Use Source C (Van Dyck) to examine royal absolutist ideology.",
             "question": "Why did John Hampden’s refusal to pay 20 shillings in Ship Money turn into a national test case?"
           },
           {
@@ -6514,7 +6518,7 @@
           },
           {
             "objective": "Evaluate how the 1689 Bill of Rights permanently limited royal sovereignty.",
-            "primer": "Study Section 4.5. Contrast the divine absolutism of Charles I with the statutory, conditional monarchy accepted by William and Mary in 1689. Use Source C (Regicide Broadside) to reflect on the trauma of regicide.",
+            "primer": "Study Section 4.5. Contrast the divine absolutism of Charles I with the statutory, conditional monarchy accepted by William and Mary in 1689. Use Source A (Regicide Broadside) to reflect on the trauma of regicide.",
             "question": "How did the Bill of Rights ensure that no future British monarch could ever rule without Parliament?"
           }
         ],
@@ -6536,7 +6540,7 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (King Charles I in Three Positions (Sir Anthony van…) and Source B (The Grand Remonstrance (1 December 1641), Clauses 10…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source C (King Charles I in Three Positions (Sir Anthony van…) and Source B (The Grand Remonstrance (1 December 1641), Clauses 10…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -6556,7 +6560,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Trial & Execution of Charles I\" and \"The Glorious Revolution & The Bill of Rights\") to complete the Verso spine, then interrogate Source C (The Battle of Naseby (Edward Radclyffe, 14 June 1645)), Source D (The Death Warrant of King Charles I Signed by 59…), Source E (The Bill of Rights Parchment Roll (16 December 1689)) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Trial & Execution of Charles I\" and \"The Glorious Revolution & The Bill of Rights\") to complete the Verso spine, then interrogate Source A (The Battle of Naseby (Edward Radclyffe, 14 June 1645)), Source D (The Death Warrant of King Charles I Signed by 59…), Source E (The Bill of Rights Parchment Roll (16 December 1689)) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -6573,7 +6577,7 @@
         },
         "curriculum_link": "KS3 Britain 1509–1745: The English Civil War, Regicide (1649), Restoration, and Glorious Revolution — tracing the breakdown of absolute Stuart monarchy.",
         "hinge_question": "When MPs fought King Charles I in 1642 most still claimed to be loyal to the Crown—so why did a Rump Parliament take the unprecedented step of putting their anointed King on trial and beheading him in January 1649?",
-        "hinge_guidance": "Look for two converging causes: Charles I's stubborn belief in Divine Right (Source A) led him to reject every negotiated compromise after Naseby (Source C) and secretly trigger a bloody Second Civil War with Scottish allies in 1648, convincing the radicalised New Model Army that peace was impossible while the 'man of blood' lived. Probe pupils who skip Pride's Purge (December 1648)—remind them most moderate MPs opposed regicide and had to be barred by soldiers first.",
+        "hinge_guidance": "Look for two converging causes: Charles I's stubborn belief in Divine Right (Source C) led him to reject every negotiated compromise after Naseby (Source A) and secretly trigger a bloody Second Civil War with Scottish allies in 1648, convincing the radicalised New Model Army that peace was impossible while the 'man of blood' lived. Probe pupils who skip Pride's Purge (December 1648)—remind them most moderate MPs opposed regicide and had to be barred by soldiers first.",
         "misconceptions": [
           {
             "misconception": "Parliament fought the English Civil War in 1642 intending to abolish the monarchy and execute Charles I from the start.",
@@ -6581,14 +6585,14 @@
           },
           {
             "misconception": "The Civil War was simply rich Cavaliers on horseback fighting poor peasant Roundheads.",
-            "correction": "The conflict split nobles, gentry, and families on both sides along religious and constitutional lines; Parliament won only after creating the disciplined, merit-promoted professional New Model Army in 1645 under Fairfax and Cromwell (Source C)."
+            "correction": "The conflict split nobles, gentry, and families on both sides along religious and constitutional lines; Parliament won only after creating the disciplined, merit-promoted professional New Model Army in 1645 under Fairfax and Cromwell (Source A)."
           },
           {
             "misconception": "Executing Charles I in 1649 permanently ended the monarchy in Britain.",
             "correction": "After eleven years of republican Commonwealth and Cromwell's rule, the Stuart monarchy returned under Charles II in 1660—before the 1688 Glorious Revolution and 1689 Bill of Rights (Source E) bound William III and Mary II beneath parliamentary law."
           }
         ],
-        "send_adaptation": "Pre-teach Divine Right (the belief that kings answer only to God) and Regicide (putting a reigning monarch on trial and executing them). Pair Van Dyck's triple portrait of Charles I (Source A) with the 59-signature 1649 Death Warrant (Source D) to make the shift from untouchable king to accountable prisoner concrete.",
+        "send_adaptation": "Pre-teach Divine Right (the belief that kings answer only to God) and Regicide (putting a reigning monarch on trial and executing them). Pair Van Dyck's triple portrait of Charles I (Source C) with the 59-signature 1649 Death Warrant (Source D) to make the shift from untouchable king to accountable prisoner concrete.",
         "stretch_challenge": "Push higher-attaining pupils to compare the violent 1649 Regicide with the 1688–89 Glorious Revolution and Bill of Rights (Source E): why did the 1689 constitutional settlement endure permanently whereas the 1649 republican experiment collapsed within eleven years?"
       },
       "tasks": [

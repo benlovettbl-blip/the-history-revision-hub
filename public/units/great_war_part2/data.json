@@ -1835,12 +1835,12 @@
           },
           {
             "objective": "Analyse the physical and psychological horrors of trench life and industrial weaponry.",
-            "primer": "Focus on paragraphs [2.1] to [2.3], Private Savage’s diary (Source C), and Wilfred Owen’s poetry (Source E). Contrast the daily misery of trench foot, mud, and rats with the devastating psychological trauma of continuous artillery bombardment (shell shock).",
+            "primer": "Focus on paragraphs [2.1] to [2.3], Private Savage’s diary (Source D), and Wilfred Owen’s poetry (Source E). Contrast the daily misery of trench foot, mud, and rats with the devastating psychological trauma of continuous artillery bombardment (shell shock).",
             "question": "How did the reality of chemical warfare (chlorine and mustard gas) shatter traditional notions of heroic combat?"
           },
           {
             "objective": "Evaluate the historians' debate surrounding General Haig and the Battle of the Somme.",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Haig’s official dispatch (Source B) with the forensic scalpel, complete the butcher vs victor ledger audit, and compose the 16-mark essay evaluating the \"learning curve\".",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Haig’s official dispatch (Source C) with the forensic scalpel, complete the butcher vs victor ledger audit, and compose the 16-mark essay evaluating the \"learning curve\".",
             "question": "Was Douglas Haig an inflexible butcher who needlessly sacrificed his men, or an adaptable commander dealing with an unprecedented industrial war?"
           }
         ],
@@ -1897,7 +1897,7 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (British War Office Standard Fire Trench Construction…) and Source B (Royal Army Medical Corps (RAMC) Inspection of Trench…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (British War Office Standard Fire Trench Construction…) and Source C (Royal Army Medical Corps (RAMC) Inspection of Trench…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -1917,7 +1917,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"1 July 1916: The Catastrophe of the Somme\" and \"Combined-Arms Tactics & 1918 Breakthrough\") to complete the Verso spine, then interrogate Source C (Fourth Army Operational Plan for the Somme Offensive…), Source D (Private George Coppard, Machine Gun Corps (The Somme,…), Source E (A. J. P. Taylor vs John Keegan on British Leadership) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"1 July 1916: The Catastrophe of the Somme\" and \"Combined-Arms Tactics & 1918 Breakthrough\") to complete the Verso spine, then interrogate Source D (Fourth Army Operational Plan for the Somme Offensive…), Source B (Private George Coppard, Machine Gun Corps (The Somme,…), Source E (A. J. P. Taylor vs John Keegan on British Leadership) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -1933,7 +1933,7 @@
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Industrial firepower, Western Front trench systems, 1 July 1916 on the Somme, and 1916–1918 combined-arms evolution — Source Cross-Referencing & Interpretations.",
-        "hinge_question": "When we cross-reference General Haig's pre-battle Fourth Army plan (Source C) with Private George Coppard's eyewitness memoir (Source D), why did 1 July 1916 turn into a catastrophe of 57,470 British casualties?",
+        "hinge_question": "When we cross-reference General Haig's pre-battle Fourth Army plan (Source D) with Private George Coppard's eyewitness memoir (Source B), why did 1 July 1916 turn into a catastrophe of 57,470 British casualties?",
         "hinge_guidance": "Look for precise tactical analysis rather than personal insults against generals: Haig assumed a seven-day, 1.5-million-shell bombardment would cut German wire and crush trenches, but shrapnel failed to clear barbed wire while German Maxim crews waited thirty feet underground in concrete dugouts before emerging to sweep No Man's Land. Probe pupils who rely solely on 'lions led by donkeys' stereotypes; direct them to Block [2.5] on 1916–1918 tactical adaptation (Mark I tanks, sound-ranging artillery, creeping barrages, spotter aircraft) and Source E (Taylor vs Keegan) for historians' debate.",
         "misconceptions": [
           {
@@ -1946,12 +1946,12 @@
           },
           {
             "misconception": "Pupils assume 'shell shock' was cowardice or a minor temporary fright rather than a severe medical injury.",
-            "correction": "Relentless concussive bombardments inflicted debilitating neurological and psychological trauma (recognised today as PTSD), documented alongside gangrenous trench foot in RAMC medical inspection reports (Source B)."
+            "correction": "Relentless concussive bombardments inflicted debilitating neurological and psychological trauma (recognised today as PTSD), documented alongside gangrenous trench foot in RAMC medical inspection reports (Source C)."
           }
         ],
         "send_adaptation": "Use the aerial reconnaissance photo and War Office cross-section schematic (Source A) to label zig-zag traverses and the three trench tiers visually before completing the scaffolded 'Two Key Features' Recto task, then use the Block 5 Tactical Evolution Stepper to trace 1916–1918 combined-arms breakthroughs.",
         "stretch_challenge": "Evaluate A. J. P. Taylor and John Keegan in Source E alongside the 1918 Hundred Days Offensive in Block [2.5]: if British armies mastered combined-arms victory by 1918, why does 1 July 1916 still dominate British public memory?",
-        "safeguarding_impartiality": "Sensitive Trauma & Bereavement Framing: Discuss gangrenous trench foot, shell shock (Source B), and mass Somme casualties clinically and respectfully without graphic sensationalism or trivialising trench games, keeping in mind pupils with serving Armed Forces family members."
+        "safeguarding_impartiality": "Sensitive Trauma & Bereavement Framing: Discuss gangrenous trench foot, shell shock (Source C), and mass Somme casualties clinically and respectfully without graphic sensationalism or trivialising trench games, keeping in mind pupils with serving Armed Forces family members."
       },
       "tasks": [
         {
@@ -2761,7 +2761,26 @@
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
+          "title": "Source B (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
+          "text": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the shafts... The sound was like a thousand canvas sheets tearing. Our waves were mown down like corn before a scythe. Hundreds were hung up on the barbed wire like dead meat.",
+          "caption": "Private George Coppard, Machine Gun Corps, recalling the assault on 1 July 1916 in his memoir 'With a Machine Gun to Cambrai'.",
+          "citation": "Imperial War Museum, London / Cassell & Co., 1969.",
+          "context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Private Coppard's account directly refute the predictions made by General Haig in Source D?",
+          "model_answer": "While Haig predicted all German defences would be flattened and casualties would be slight, Coppard reveals the barbed wire was intact and German machine-gunners emerged from deep concrete bunkers to slaughter the advancing British troops.",
+          "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
+          "teacher_notes": {
+            "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
+            "hinge_question": "How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?"
+          },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sB.mp3",
+          "studio_voice_label": "Pte. George Coppard (1 July 1916)"
+        },
+        {
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
           "text": "“Undoubtedly, up and down the long reaching kilometers of ‘Front’ there was action, and ‘moments of intense fright’ which produced fine deeds of valor, courage and nobility. But where there is little or no action there is a stagnant place, and in that stagnant place is much ugliness. [...] Many little lives foam up in this backwash... weak, hideous or repellent.”",
           "caption": "Extract from The Backwash of War (1916) by American frontline nurse Ellen N. La Motte, based on her service in a French field hospital in Belgium.",
           "citation": "Ellen N. La Motte, The Backwash of War (New York: G.P. Putnam’s Sons, 1916); Project Gutenberg EBook #57138 (UK CDPA 1988 s.30(1ZA), 61 words).",
@@ -2774,13 +2793,13 @@
             "source_context": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
             "hinge_question": "How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sB.mp3",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sC.mp3",
           "studio_voice_label": "Ellen N. La Motte (1916)"
         },
         {
-          "letter": "C",
+          "letter": "D",
           "type": "written",
-          "title": "Source C (High Command Directive): Fourth Army Operational Plan for the Somme Offensive (June 1916)",
+          "title": "Source D (High Command Directive): Fourth Army Operational Plan for the Somme Offensive (June 1916)",
           "text": "General Headquarters Operational Directive (Fourth Army): 'The preliminary bombardment will be so intense, prolonged, and effective that all hostile wire will be cut and enemy trenches completely pulverized... The infantry will advance with fixed bayonets in steady lines, occupying the hostile positions with slight loss, as the defenders will be annihilated or completely stunned.'",
           "caption": "Extract from General Headquarters Fourth Army Operational Directive issued by General Sir Douglas Haig prior to the 1 July 1916 Somme offensive (The National Archives, WO 158/17).",
           "citation": "The National Archives (TNA), Kew, WO 158/17.",
@@ -2793,27 +2812,8 @@
             "source_context": "Haig placed absolute faith in the power of a seven-day artillery bombardment of 1.5 million shells to destroy German defences before his infantry moved forward on 1 July 1916. **Class Discussion:** Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?",
             "hinge_question": "Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sC.mp3",
-          "studio_voice_label": "Fourth Army Somme Plan (June 1916)"
-        },
-        {
-          "letter": "D",
-          "type": "written",
-          "title": "Source D (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
-          "text": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the shafts... The sound was like a thousand canvas sheets tearing. Our waves were mown down like corn before a scythe. Hundreds were hung up on the barbed wire like dead meat.",
-          "caption": "Private George Coppard, Machine Gun Corps, recalling the assault on 1 July 1916 in his memoir 'With a Machine Gun to Cambrai'.",
-          "citation": "Imperial War Museum, London / Cassell & Co., 1969.",
-          "context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
-          "question_badge": "Cross-Referencing",
-          "question": "How does Private Coppard's account directly refute the predictions made by General Haig in Source C?",
-          "model_answer": "While Haig predicted all German defences would be flattened and casualties would be slight, Coppard reveals the barbed wire was intact and German machine-gunners emerged from deep concrete bunkers to slaughter the advancing British troops.",
-          "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
-          "teacher_notes": {
-            "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
-            "hinge_question": "How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?"
-          },
           "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sD.mp3",
-          "studio_voice_label": "Pte. George Coppard (1 July 1916)"
+          "studio_voice_label": "Fourth Army Somme Plan (June 1916)"
         },
         {
           "letter": "E",
@@ -5056,12 +5056,12 @@
           },
           {
             "objective": "Analyse the conscription crisis of 1916 and the treatment of Conscientious Objectors.",
-            "primer": "Focus on paragraphs [2.1] to [2.3] and the Richmond Castle source (Source D). Contrast the moral stance of Absolutists with the hostile tribunals and state punishment they endured.",
+            "primer": "Focus on paragraphs [2.1] to [2.3] and the Richmond Castle source (Source C). Contrast the moral stance of Absolutists with the hostile tribunals and state punishment they endured.",
             "question": "Why did the British military view Conscientious Objectors as a dangerous existential threat during wartime?"
           },
           {
             "objective": "Evaluate the historians' debate on whether the war liberated British women or exploited them.",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate the DORA extract (Source B) using the word scalpel, complete the liberation vs exploitation ledger audit, and compose the 12-mark essay.",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate the DORA extract (Source E) using the word scalpel, complete the liberation vs exploitation ledger audit, and compose the 12-mark essay.",
             "question": "Was the 1918 Representation of the People Act a genuine reward for Munitionettes, or a conservative compromise designed to exclude young female workers?"
           }
         ],
@@ -5090,7 +5090,7 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The Defence of the Realm Act (DORA), Section 1 (8…) and Source E (Ministry of Food Child's Ration Book, Weymouth Rural…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (The Defence of the Realm Act (DORA), Section 1 (8…) and Source B (Ministry of Food Child's Ration Book, Weymouth Rural…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -5110,7 +5110,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Canary Girls & Female Industrial Mobilisation\" and \"Unrestricted Submarine Warfare, Food Shortages & Rationing\") to complete the Verso spine, then interrogate Source C (Lilian Miles, Munitionette at Chilwell National Shell…), Source D (Southwark Military Service Tribunal (April 1916)), Source B (The Richmond Castle Cells of the 'Richmond Sixteen'…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Canary Girls & Female Industrial Mobilisation\" and \"Unrestricted Submarine Warfare, Food Shortages & Rationing\") to complete the Verso spine, then interrogate Source D (Lilian Miles, Munitionette at Chilwell National Shell…), Source C (Southwark Military Service Tribunal (April 1916)), Source E (The Richmond Castle Cells of the 'Richmond Sixteen'…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -5127,23 +5127,23 @@
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Total war on the British Home Front — DORA (1914), the 1915 Shell Crisis, January 1916 conscription, Conscientious Objectors, 'Canary Girls', and 1918 rationing (Chronological Narrative).",
         "hinge_question": "How did total war between 1914 and 1918 overturn Victorian 'laissez-faire' freedom and draw the British state into almost every corner of civilian life?",
-        "hinge_guidance": "Listen for concrete examples spanning governance, industry, military service, and food: DORA (August 1914, Source A) imposed censorship, blackouts, and pub rules; the May 1915 Shell Crisis forced Lloyd George's Ministry of Munitions to take over factories staffed by nearly one million female 'Canary Girls' producing 80 percent of shells (Source C); the January 1916 Military Service Act ended voluntary tradition with conscription; and unrestricted U-boat attacks in 1917 forced compulsory ration books by early 1918 (Source B). Probe pupils who confuse WWI rationing (introduced late, in early 1918) with WWII rationing (introduced straight away in 1940).",
+        "hinge_guidance": "Listen for concrete examples spanning governance, industry, military service, and food: DORA (August 1914, Source A) imposed censorship, blackouts, and pub rules; the May 1915 Shell Crisis forced Lloyd George's Ministry of Munitions to take over factories staffed by nearly one million female 'Canary Girls' producing 80 percent of shells (Source D); the January 1916 Military Service Act ended voluntary tradition with conscription; and unrestricted U-boat attacks in 1917 forced compulsory ration books by early 1918 (Source E). Probe pupils who confuse WWI rationing (introduced late, in early 1918) with WWII rationing (introduced straight away in 1940).",
         "misconceptions": [
           {
             "misconception": "Pupils often confuse the two world wars and assume compulsory food ration books began in Britain in 1914.",
-            "correction": "Compulsory ration books for sugar, meat, and butter were only introduced in early 1918 (Source E) after unrestricted German U-boat warfare in 1917 cut Britain's wheat reserves to roughly six weeks."
+            "correction": "Compulsory ration books for sugar, meat, and butter were only introduced in early 1918 (Source B) after unrestricted German U-boat warfare in 1917 cut Britain's wheat reserves to roughly six weeks."
           },
           {
             "misconception": "Pupils assume all 16,000 Conscientious Objectors refused every form of wartime help out of fear.",
-            "correction": "Many objectors served bravely as unarmed stretcher-bearers, while 'absolutists' like the Richmond Sixteen (Source B) endured prison chains and death sentences in France rather than betray deeply held religious or moral convictions."
+            "correction": "Many objectors served bravely as unarmed stretcher-bearers, while 'absolutists' like the Richmond Sixteen (Source E) endured prison chains and death sentences in France rather than betray deeply held religious or moral convictions."
           },
           {
             "misconception": "Pupils think factory work for female 'Munitionettes' was safe, well-paid, and led to equal voting rights for young women in 1918.",
-            "correction": "Munitions workers endured twelve-hour shifts handling toxic TNT that turned skin yellow ('Canary Girls', Source C) and lethal blasts like Silvertown (1917, 73 killed), yet the 1918 voting Act excluded most young munitions workers under age thirty."
+            "correction": "Munitions workers endured twelve-hour shifts handling toxic TNT that turned skin yellow ('Canary Girls', Source D) and lethal blasts like Silvertown (1917, 73 killed), yet the 1918 voting Act excluded most young munitions workers under age thirty."
           }
         ],
         "send_adaptation": "Use the Block 3 profile deck to clarify the difference between volunteers, conscripts, and conscientious objectors, then follow the three-phase structure strip on the Recto task (May 1915 Shell Crisis -> Lloyd George's Ministry of Munitions -> January 1916 Military Service Act).",
-        "stretch_challenge": "Compare the Southwark Military Service Tribunal transcript (Source D) with Norman Gaudie's Richmond Castle cell inscription (Source E): why did a liberal democracy feel compelled to prosecute tiny numbers of absolutist objectors so harshly in 1916?"
+        "stretch_challenge": "Compare the Southwark Military Service Tribunal transcript (Source C) with Norman Gaudie's Richmond Castle cell inscription (Source B): why did a liberal democracy feel compelled to prosecute tiny numbers of absolutist objectors so harshly in 1916?"
       },
       "vocab_cloze_text": "During the First World War, daily life on the British [Home Front] was transformed by total war. In August 1914, Parliament passed [DORA], giving the government control over mines, railways, pub hours, and press censorship. As casualty lists grew, the state ended voluntary enlistment by introducing compulsory [Conscription] in 1916. Those who refused on moral grounds were branded a [Conscientious Objector] and imprisoned. To replace men at the front, over one million women became [Munitionettes], risking toxic chemical jaundice as [Canary Girls] filling artillery shells. Under pressure from German U-boats, the government introduced [Compulsory Rationing] in 1918. In recognition of changing times, Parliament passed the [Representation of the People Act] in 1918, granting the vote to men over 21 and women over 30.",
       "video": [
@@ -5821,7 +5821,7 @@
           "studio_voice_label": "DORA Section 1 (Aug 1914)"
         },
         {
-          "letter": "E",
+          "letter": "B",
           "type": "visual",
           "title": "Source B (Archival Photograph & Inscription): The Richmond Castle Cells of the 'Richmond Sixteen' (1916)",
           "image": "/images/great_war_part2/gw2_l4_s4_richmond_castle_yorkshire.jpg",
@@ -5838,33 +5838,14 @@
             "source_context": "The 'Richmond Sixteen' were absolutist Conscientious Objectors who refused to put on military uniform or follow military commands. Transported to Boulogne under military law, they were sentenced to death before public uproar forced the government to commute sentences to ten years' hard labour in civil prisons. **Class Discussion:** Why did the British military take Conscientious Objectors to the frontlines in France under threat of execution, rather than simply imprisoning them in Britain?",
             "hinge_question": "Why did the British military take Conscientious Objectors to the frontlines in France under threat of execution, rather than simply imprisoning them in Britain?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sE.mp3",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sB.mp3",
           "studio_voice_label": "Norman Gaudie · Richmond Cell (1916)",
           "image_alt": "Fortified stone curtain wall and towering Norman Great Tower (Keep) of Richmond Castle in North Yorkshire rising above green grounds under an overcast sky"
         },
         {
           "letter": "C",
           "type": "written",
-          "title": "Source C (Personal Diary): Lilian Miles, Munitionette at Chilwell National Shell Factory (1917)",
-          "text": "We worked twelve-hour shifts six days a week, standing over vats of molten amatol and powdered cordite. Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us 'Canary Girls'. We taste TNT in our bread, in our tea, in our spit. Last month, a girl in shed 4 dropped a primer; there was a roar like judgment day and three women were blown to atoms. We had to wash the walls and be back at our benches by morning.",
-          "caption": "Extract from the personal diary of munitions worker Lilian Miles at Chilwell Shell Filling Factory, Nottinghamshire, 1917.",
-          "citation": "Nottinghamshire Archives / Imperial War Museum Documents Collection.",
-          "context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918).",
-          "question_badge": "Source Inference",
-          "question": "What does Lilian Miles' diary reveal about the physical hazards endured by female factory workers during the war?",
-          "model_answer": "Miles reveals that munitions workers suffered severe toxic jaundice from handling poisonous explosive powders and lived in constant terror of catastrophic industrial explosions that obliterated colleagues.",
-          "source_context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918).",
-          "teacher_notes": {
-            "source_context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918). **Class Discussion:** Why were working-class women willing to endure lethal chemical poisoning and explosion risks in munitions factories for wages lower than their male counterparts?",
-            "hinge_question": "Why were working-class women willing to endure lethal chemical poisoning and explosion risks in munitions factories for wages lower than their male counterparts?"
-          },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sC.mp3",
-          "studio_voice_label": "Lilian Miles · Munitionette (1917)"
-        },
-        {
-          "letter": "D",
-          "type": "written",
-          "title": "Source D (Tribunal Hearing Minutes): Southwark Military Service Tribunal (April 1916)",
+          "title": "Source C (Tribunal Hearing Minutes): Southwark Military Service Tribunal (April 1916)",
           "text": "Chairman to Applicant (a 22-year-old clerk claiming moral objection): 'You say taking human life is contrary to Christian teaching. If you saw a German soldier attempting to murder your mother or ravish your sister, would you not strike him down?'<br>Applicant: 'I would do everything to restrain him, but I could not deliberately kill him. My conscience forbids me from taking another man's life under any state command.'<br>Chairman: 'That is utter nonsense and cowardly evasion! True religion calls upon every man to defend his hearth and home. Application for total exemption refused. Assigned to Non-Combatant Corps.'",
           "caption": "Minutes of proceedings before the Southwark Local Military Service Tribunal, London, April 1916.",
           "citation": "London Metropolitan Archives (LMA) / Southwark Local Studies Library.",
@@ -5877,11 +5858,30 @@
             "source_context": "Following the 1916 Military Service Act introducing conscription, over 16,000 men applied for exemption as Conscientious Objectors. Local tribunals comprised of conservative civic elders were openly hostile, frequently badgering applicants with hypothetical scenarios about violence against female relatives. **Class Discussion:** Why did tribunal chairmen almost universally ask Conscientious Objectors what they would do if a German attacked their mother or sister?",
             "hinge_question": "Why did tribunal chairmen almost universally ask Conscientious Objectors what they would do if a German attacked their mother or sister?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sD.mp3",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sC.mp3",
           "studio_voice_label": "2-Voice Tribunal Hearing (1916)"
         },
         {
-          "letter": "B",
+          "letter": "D",
+          "type": "written",
+          "title": "Source D (Personal Diary): Lilian Miles, Munitionette at Chilwell National Shell Factory (1917)",
+          "text": "We worked twelve-hour shifts six days a week, standing over vats of molten amatol and powdered cordite. Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us 'Canary Girls'. We taste TNT in our bread, in our tea, in our spit. Last month, a girl in shed 4 dropped a primer; there was a roar like judgment day and three women were blown to atoms. We had to wash the walls and be back at our benches by morning.",
+          "caption": "Extract from the personal diary of munitions worker Lilian Miles at Chilwell Shell Filling Factory, Nottinghamshire, 1917.",
+          "citation": "Nottinghamshire Archives / Imperial War Museum Documents Collection.",
+          "context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918).",
+          "question_badge": "Source Inference",
+          "question": "What does Lilian Miles' diary reveal about the physical hazards endured by female factory workers during the war?",
+          "model_answer": "Miles reveals that munitions workers suffered severe toxic jaundice from handling poisonous explosive powders and lived in constant terror of catastrophic industrial explosions that obliterated colleagues.",
+          "source_context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918).",
+          "teacher_notes": {
+            "source_context": "Over 700,000 women entered munitions factories to resolve the catastrophic 1915 Shell Crisis. Handling toxic chemical compounds caused toxic jaundice, destroyed bone marrow, and cost dozens of lives in accidental plant explosions (e.g. Silvertown 1917, Chilwell 1918). **Class Discussion:** Why were working-class women willing to endure lethal chemical poisoning and explosion risks in munitions factories for wages lower than their male counterparts?",
+            "hinge_question": "Why were working-class women willing to endure lethal chemical poisoning and explosion risks in munitions factories for wages lower than their male counterparts?"
+          },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sD.mp3",
+          "studio_voice_label": "Lilian Miles · Munitionette (1917)"
+        },
+        {
+          "letter": "E",
           "type": "visual",
           "title": "Source E (Archival Artifact): Ministry of Food Child's Ration Book, Weymouth Rural (October 1918)",
           "image": "/images/gw_ration_book.jpg",
@@ -6525,7 +6525,7 @@
           },
           {
             "objective": "Evaluate the historical interpretations of Keynes and MacMillan regarding whether Versailles caused World War II.",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Will Dyson’s \"1940 Class\" cartoon (Source A) and Article 231 (Source B), complete the retribution vs catastrophe ledger audit, and compose the 12-mark essay.",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Will Dyson’s \"1940 Class\" cartoon (Source A) and Article 231 (Source E), complete the retribution vs catastrophe ledger audit, and compose the 12-mark essay.",
             "question": "Was the Treaty of Versailles a \"Carthaginian peace\" that made 1939 inevitable, or a manageable treaty that the Allies failed to enforce?"
           }
         ],
@@ -6554,7 +6554,7 @@
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (General Erich Ludendorff on the 'Black Day of the…) and Source B (The Military Conditions of the 11 November 1918…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (General Erich Ludendorff on the 'Black Day of the…) and Source E (The Military Conditions of the 11 November 1918…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -6574,7 +6574,7 @@
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon\" and \"German Protests & A Fragile 1919 Peace\") to complete the Verso spine, then interrogate Source C (The 'Big Four' at the Paris Peace Conference (27 May…), Source E (The Treaty of Versailles Articles 231 (War Guilt) &…), Source D (Will Dyson, 'Peace and Future Cannon Fodder' (Daily…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon\" and \"German Protests & A Fragile 1919 Peace\") to complete the Verso spine, then interrogate Source B (The 'Big Four' at the Paris Peace Conference (27 May…), Source D (The Treaty of Versailles Articles 231 (War Guilt) &…), Source C (Will Dyson, 'Peace and Future Cannon Fodder' (Daily…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -6591,7 +6591,7 @@
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The November 1918 Armistice, conflicting aims of the Big Three at Paris, the June 1919 Treaty of Versailles, and immediate 1919 German and Allied reactions — Evaluative Essay.",
         "hinge_question": "Why did the conflicting aims of Wilson, Clemenceau, and Lloyd George in Paris guarantee a treaty that was too harsh to win German acceptance yet too lenient to crush German power permanently?",
-        "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source E), sparking Berlin Reichstag protests while Marshal Foch warned of a twenty-year armistice and the US Senate rejected Versailles in November 1919 (Block [5.5]).",
+        "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source D), sparking Berlin Reichstag protests while Marshal Foch warned of a twenty-year armistice and the US Senate rejected Versailles in November 1919 (Block [5.5]).",
         "misconceptions": [
           {
             "misconception": "Pupils sometimes echo interwar German propaganda that the German Army was undefeated on the battlefield in 1918 ('stabbed in the back').",
@@ -6603,7 +6603,7 @@
           },
           {
             "misconception": "Pupils assume German diplomats sat around the table with the Big Three to negotiate the 440 articles of Versailles.",
-            "correction": "Defeated Germany was barred from the negotiations at Paris (Source C) and handed the finished treaty in May 1919 under threat of Allied invasion—why Germans condemned it as a 'Diktat' (dictated peace)."
+            "correction": "Defeated Germany was barred from the negotiations at Paris (Source B) and handed the finished treaty in May 1919 under threat of Allied invasion—why Germans condemned it as a 'Diktat' (dictated peace)."
           }
         ],
         "send_adaptation": "Use the Block 2 Big Three profile deck and Block 5 Immediate 1919 Backlash Stepper to track reactions in Berlin, Paris, and Washington before following the Recto three-paragraph evaluative essay strip.",
@@ -7245,26 +7245,7 @@
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
-          "text": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”",
-          "caption": "Diary entry written in Berlin by English-born aristocrat Evelyn Blücher on 12 November 1918, the day after the Armistice took effect.",
-          "citation": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259 (UK CDPA 1988 s.30(1ZA), 38 words).",
-          "context": "Although fighting stopped at 11 a.m. on 11 November 1918, the Allied naval blockade of Germany remained in force until Germany signed the Treaty of Versailles in June 1919. Evelyn Blücher, an Englishwoman married to a German nobleman, recorded civilian reaction in Berlin.",
-          "question_badge": "Reliability & Provenance",
-          "question": "How does Evelyn Blücher’s diary entry change our understanding of the \"peace\" created by the November 1918 Armistice?",
-          "model_answer": "It reveals that the Armistice did not end suffering for ordinary German civilians, because the continuing naval blockade prolonged severe food shortages and starvation. As an Englishwoman living inside Berlin, Blücher had direct access to civilian reactions rarely recorded in official Allied victory reports.",
-          "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger.",
-          "teacher_notes": {
-            "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
-            "hinge_question": "Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?"
-          },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sB.mp3",
-          "studio_voice_label": "Evelyn Blücher Diary (Nov 1918)"
-        },
-        {
-          "letter": "C",
-          "type": "written",
-          "title": "Source C (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
+          "title": "Source B (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
           "caption": "Eight-point petition submitted to US Secretary of State Robert Lansing and Allied leaders at the Paris Peace Conference by Nguyen Ai Quoc (later known as Ho Chi Minh), 18 June 1919.",
           "citation": "US National Archives (NARA), Record Group 256, Records of the American Commission to Negotiate Peace; DocsTeach (Public Domain, US Federal Archive).",
           "context": "Tens of thousands of Vietnamese soldiers and labourers had served France during the First World War. Inspired by President Woodrow Wilson’s promise of \"self-determination\", a young Vietnamese activist in Paris submitted this respectful petition asking for basic legal rights and representation—but the Big Four never replied.",
@@ -7277,11 +7258,30 @@
             "hinge_question": "How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?"
           },
           "text": "“While waiting for the principle of national self-determination to pass from ideal to reality through the effective recognition of the sacred right of all peoples to decide their own destiny, the inhabitants of the ancient Empire of Annam, at the present time French Indochina, present to the noble Governments of the entente in general and in particular to the honorable French Government the following humble claims...”",
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sC.mp3",
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sB.mp3",
           "studio_voice_label": "Nguyen Ai Quoc Petition (1919)"
         },
         {
-          "letter": "E",
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (State Treaty): The Treaty of Versailles Articles 231 (War Guilt) & 232 (Reparations) (1919)",
+          "text": "Article 231 (War Guilt): 'The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.'<br><br>Article 232 (Reparations): 'The Allied and Associated Governments recognize that the resources of Germany are not adequate to make complete reparation... The amount of such damage shall be determined by an Inter-Allied Commission.'",
+          "caption": "Extract from Articles 231 and 232 of the Treaty of Versailles, signed on 28 June 1919 (Treaty Series No. 4, 1919, Cmd. 153).",
+          "citation": "Treaty Series No. 4 (1919, Cmd. 153) / The National Archives, Kew (FO 925/24185).",
+          "context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion.",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did the Allied powers insist on coupling severe territorial losses with Article 231?",
+          "model_answer": "The Allies coupled territorial cessions with Article 231 to permanently reduce Germany's industrial capacity while legally obligating Germany to pay massive reparations for all wartime destruction.",
+          "source_context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion.",
+          "teacher_notes": {
+            "source_context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
+            "hinge_question": "Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?"
+          },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sC.mp3",
+          "studio_voice_label": "Treaty of Versailles (Art. 231–232)"
+        },
+        {
+          "letter": "D",
           "type": "visual",
           "title": "Source D (Political Cartoon): Will Dyson, 'Peace and Future Cannon Fodder' (Daily Herald, 17 May 1919)",
           "image": "/images/great_war_part2/gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg",
@@ -7300,23 +7300,23 @@
           "image_alt": "Will Dyson’s 17 May 1919 Daily Herald political cartoon titled PEACE AND FUTURE CANNON FODDER showing Clemenceau pausing on temple steps ahead of Wilson, Orlando, and Lloyd George while a naked weeping child stands beside a discarded PEACE TREATY scroll under the label 1940 CLASS"
         },
         {
-          "letter": "D",
+          "letter": "E",
           "type": "written",
-          "title": "Source E (State Treaty): The Treaty of Versailles Articles 231 (War Guilt) & 232 (Reparations) (1919)",
-          "text": "Article 231 (War Guilt): 'The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.'<br><br>Article 232 (Reparations): 'The Allied and Associated Governments recognize that the resources of Germany are not adequate to make complete reparation... The amount of such damage shall be determined by an Inter-Allied Commission.'",
-          "caption": "Extract from Articles 231 and 232 of the Treaty of Versailles, signed on 28 June 1919 (Treaty Series No. 4, 1919, Cmd. 153).",
-          "citation": "Treaty Series No. 4 (1919, Cmd. 153) / The National Archives, Kew (FO 925/24185).",
-          "context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion.",
-          "question_badge": "Author’s Purpose",
-          "question": "Why did the Allied powers insist on coupling severe territorial losses with Article 231?",
-          "model_answer": "The Allies coupled territorial cessions with Article 231 to permanently reduce Germany's industrial capacity while legally obligating Germany to pay massive reparations for all wartime destruction.",
-          "source_context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion.",
+          "title": "Source E (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
+          "text": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”",
+          "caption": "Diary entry written in Berlin by English-born aristocrat Evelyn Blücher on 12 November 1918, the day after the Armistice took effect.",
+          "citation": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259 (UK CDPA 1988 s.30(1ZA), 38 words).",
+          "context": "Although fighting stopped at 11 a.m. on 11 November 1918, the Allied naval blockade of Germany remained in force until Germany signed the Treaty of Versailles in June 1919. Evelyn Blücher, an Englishwoman married to a German nobleman, recorded civilian reaction in Berlin.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Evelyn Blücher’s diary entry change our understanding of the \"peace\" created by the November 1918 Armistice?",
+          "model_answer": "It reveals that the Armistice did not end suffering for ordinary German civilians, because the continuing naval blockade prolonged severe food shortages and starvation. As an Englishwoman living inside Berlin, Blücher had direct access to civilian reactions rarely recorded in official Allied victory reports.",
+          "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger.",
           "teacher_notes": {
-            "source_context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
-            "hinge_question": "Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?"
+            "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
+            "hinge_question": "Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sD.mp3",
-          "studio_voice_label": "Treaty of Versailles (Art. 231–232)"
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sE.mp3",
+          "studio_voice_label": "Evelyn Blücher Diary (Nov 1918)"
         }
       ],
       "visual_story_sheet": {

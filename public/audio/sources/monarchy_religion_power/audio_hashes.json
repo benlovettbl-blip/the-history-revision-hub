@@ -8,13 +8,6 @@
       "badge": "The Book of Common Prayer (1559)",
       "updatedAt": "2026-11-23T23:07:18.470Z"
     },
-    "lesson_4_sB": {
-      "hash": "a66b2136fab5d5f2",
-      "bytes": 121100,
-      "voiceKey": "male_historian",
-      "badge": "The Grand Remonstrance",
-      "updatedAt": "2026-11-23T23:07:19.773Z"
-    },
     "lesson_5_sA": {
       "hash": "3055e56bac149756",
       "bytes": 112172,
@@ -64,13 +57,6 @@
       "badge": "The Execution of Margaret Clithe…",
       "updatedAt": "2026-12-12T22:46:41.650Z"
     },
-    "lesson_4_sC": {
-      "hash": "668a6d5f8d48c4c6",
-      "bytes": 140300,
-      "voiceKey": "female_historian",
-      "badge": "The Leveller Women’s Petition to…",
-      "updatedAt": "2026-12-12T22:46:42.506Z"
-    },
     "lesson_1_sB": {
       "hash": "fe7356479a77d909",
       "bytes": 114956,
@@ -93,6 +79,20 @@
       "updatedAt": "2026-12-12T22:46:49.236Z"
     },
     "lesson_4_sA": {
+      "hash": "668a6d5f8d48c4c6",
+      "bytes": 140300,
+      "voiceKey": "female_historian",
+      "badge": "The Leveller Women’s Petition to…",
+      "updatedAt": "2026-12-12T22:46:42.506Z"
+    },
+    "lesson_4_sB": {
+      "hash": "a66b2136fab5d5f2",
+      "bytes": 121100,
+      "voiceKey": "male_historian",
+      "badge": "The Grand Remonstrance",
+      "updatedAt": "2026-11-23T23:07:19.773Z"
+    },
+    "lesson_4_sC": {
       "hash": "5115172df718dae8",
       "bytes": 112268,
       "voiceKey": "male_historian",

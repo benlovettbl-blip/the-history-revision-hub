@@ -1,13 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_4_sC": {
-      "hash": "7680b59075a01395",
-      "bytes": 85580,
-      "voiceKey": "male_historian",
-      "badge": "Rudyard Kipling (1899)",
-      "updatedAt": "2026-11-23T23:07:09.393Z"
-    },
     "lesson_5_sA": {
       "hash": "73d54baa1c5be394",
       "bytes": 192908,
@@ -36,6 +29,20 @@
       "badge": "Lord Curzon (1901)",
       "updatedAt": "2026-11-23T23:07:11.933Z"
     },
+    "lesson_1_sA": {
+      "hash": "f01c74c10522b3c2",
+      "bytes": 140780,
+      "voiceKey": "male_historian",
+      "badge": "The Navigation Act (1660)",
+      "updatedAt": "2026-11-23T23:07:29.071Z"
+    },
+    "lesson_1_sB": {
+      "hash": "b30ed1b62b986466",
+      "bytes": 160460,
+      "voiceKey": "female_historian",
+      "badge": "Vice-Admiral Cuthbert Collingwoo…",
+      "updatedAt": "2026-11-23T23:12:31.815Z"
+    },
     "lesson_1_sE": {
       "hash": "6c764ecb0fad4961",
       "bytes": 168620,
@@ -44,18 +51,32 @@
       "updatedAt": "2026-12-06T07:20:08.680Z"
     },
     "lesson_2_sA": {
+      "hash": "2013bb01dfe64e2e",
+      "bytes": 126860,
+      "voiceKey": "female_historian",
+      "badge": "Public Statue of Samuel Crompton…",
+      "updatedAt": "2026-11-23T23:12:32.306Z"
+    },
+    "lesson_2_sB": {
+      "hash": "62047e94274ed88f",
+      "bytes": 131852,
+      "voiceKey": "male_historian",
+      "badge": "The British Calico Act (1721)",
+      "updatedAt": "2026-11-23T23:07:23.406Z"
+    },
+    "lesson_2_sC": {
       "hash": "08910fe129135df0",
       "bytes": 86060,
       "voiceKey": "male_historian",
       "badge": "Benjamin West (1795)",
       "updatedAt": "2026-11-23T23:07:22.897Z"
     },
-    "lesson_2_sC": {
-      "hash": "62047e94274ed88f",
-      "bytes": 131852,
-      "voiceKey": "male_historian",
-      "badge": "The British Calico Act (1721)",
-      "updatedAt": "2026-11-23T23:07:23.406Z"
+    "lesson_2_sD": {
+      "hash": "a06c3ead27f49cc2",
+      "bytes": 150764,
+      "voiceKey": "female_historian",
+      "badge": "Petition from the Weavers of Dac…",
+      "updatedAt": "2026-12-06T07:20:24.178Z"
     },
     "lesson_2_sE": {
       "hash": "17e35c0e2ad46956",
@@ -65,6 +86,13 @@
       "updatedAt": "2026-11-23T23:07:23.742Z"
     },
     "lesson_3_sA": {
+      "hash": "e994cbdc98736e54",
+      "bytes": 104588,
+      "voiceKey": "female_historian",
+      "badge": "Reference Map",
+      "updatedAt": "2026-11-23T23:12:33.709Z"
+    },
+    "lesson_3_sB": {
       "hash": "75b5297164425e58",
       "bytes": 93740,
       "voiceKey": "male_historian",
@@ -78,61 +106,12 @@
       "badge": "The Azamgarh Proclamation",
       "updatedAt": "2026-11-23T23:07:25.101Z"
     },
-    "lesson_1_sC": {
-      "hash": "f01c74c10522b3c2",
-      "bytes": 140780,
-      "voiceKey": "male_historian",
-      "badge": "The Navigation Act (1660)",
-      "updatedAt": "2026-11-23T23:07:29.071Z"
-    },
-    "lesson_4_sD": {
-      "hash": "136a481776684536",
-      "bytes": 158060,
-      "voiceKey": "female_historian",
-      "badge": "Testimony of Epondo in the Casem…",
-      "updatedAt": "2026-12-06T07:20:33.443Z"
-    },
-    "lesson_4_sE": {
-      "hash": "88565f56845d6cbe",
-      "bytes": 264908,
-      "voiceKey": "female_historian",
-      "badge": "King Lobengula of Matabeleland…",
-      "updatedAt": "2026-11-23T23:12:22.422Z"
-    },
-    "lesson_1_sD": {
-      "hash": "b30ed1b62b986466",
-      "bytes": 160460,
-      "voiceKey": "female_historian",
-      "badge": "Vice-Admiral Cuthbert Collingwoo…",
-      "updatedAt": "2026-11-23T23:12:31.815Z"
-    },
-    "lesson_2_sB": {
-      "hash": "2013bb01dfe64e2e",
-      "bytes": 126860,
-      "voiceKey": "female_historian",
-      "badge": "Public Statue of Samuel Crompton…",
-      "updatedAt": "2026-11-23T23:12:32.306Z"
-    },
-    "lesson_2_sD": {
-      "hash": "a06c3ead27f49cc2",
-      "bytes": 150764,
-      "voiceKey": "female_historian",
-      "badge": "Petition from the Weavers of Dac…",
-      "updatedAt": "2026-12-06T07:20:24.178Z"
-    },
-    "lesson_3_sB": {
+    "lesson_3_sD": {
       "hash": "f2a60c98f656c0a9",
       "bytes": 107468,
       "voiceKey": "female_historian",
       "badge": "Contemporary Portrait of Rani La…",
       "updatedAt": "2026-12-15T15:04:57.963Z"
-    },
-    "lesson_3_sD": {
-      "hash": "e994cbdc98736e54",
-      "bytes": 104588,
-      "voiceKey": "female_historian",
-      "badge": "Reference Map",
-      "updatedAt": "2026-11-23T23:12:33.709Z"
     },
     "lesson_3_sE": {
       "hash": "ed4288c94dea9031",
@@ -141,19 +120,40 @@
       "badge": "Begum Hazrat Mahal’s Reply to Qu…",
       "updatedAt": "2026-12-06T07:20:29.046Z"
     },
-    "lesson_6_sA": {
-      "hash": "ebf8feabaece353e",
-      "bytes": 143660,
-      "voiceKey": "male_historian",
-      "badge": "Jawaharlal Nehru",
-      "updatedAt": "2026-12-13T13:34:17.390Z"
+    "lesson_4_sB": {
+      "hash": "88565f56845d6cbe",
+      "bytes": 264908,
+      "voiceKey": "female_historian",
+      "badge": "King Lobengula of Matabeleland…",
+      "updatedAt": "2026-11-23T23:12:22.422Z"
     },
-    "lesson_6_sC": {
+    "lesson_4_sD": {
+      "hash": "7680b59075a01395",
+      "bytes": 85580,
+      "voiceKey": "male_historian",
+      "badge": "Rudyard Kipling (1899)",
+      "updatedAt": "2026-11-23T23:07:09.393Z"
+    },
+    "lesson_4_sE": {
+      "hash": "136a481776684536",
+      "bytes": 158060,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of Epondo in the Casem…",
+      "updatedAt": "2026-12-06T07:20:33.443Z"
+    },
+    "lesson_6_sA": {
       "hash": "7c153634065eed93",
       "bytes": 140300,
       "voiceKey": "male_historian",
       "badge": "Kwame Nkrumah at the Old Polo Gr…",
       "updatedAt": "2026-12-13T13:34:17.876Z"
+    },
+    "lesson_6_sB": {
+      "hash": "ebf8feabaece353e",
+      "bytes": 143660,
+      "voiceKey": "male_historian",
+      "badge": "Jawaharlal Nehru",
+      "updatedAt": "2026-12-13T13:34:17.390Z"
     },
     "lesson_6_sE": {
       "hash": "d8e514455008d3e8",

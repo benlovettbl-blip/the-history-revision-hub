@@ -706,49 +706,47 @@ export default {
           "source": {
             "id": "fbe_l1_src_c",
             "letter": "C",
-            "type": "written",
-            "text_type": "verbatim",
-            "title": "Source C (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
-            "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
-            "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
-            "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
-            "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
-            "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-            "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-            "question_badge": "BENGALI EYEWITNESS VOICE",
-            "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-            "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
-            "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
+            "type": "visual",
+            "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
+            "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
+            "title": "Source C (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
+            "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
+            "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
+            "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
+            "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
+            "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
+            "disciplinary_focus": "MILITARY CONSPIRACY",
+            "question_badge": "MILITARY CONSPIRACY",
+            "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
+            "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
             "teacher_notes": {
-              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-              "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
+              "source_context": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
+              "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
             },
-            "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
-            "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
+            "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
           },
           "sources": [
             {
               "id": "fbe_l1_src_c",
               "letter": "C",
-              "type": "written",
-              "text_type": "verbatim",
-              "title": "Source C (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
-              "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
-              "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
-              "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
-              "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
-              "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-              "question_badge": "BENGALI EYEWITNESS VOICE",
-              "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-              "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
-              "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
+              "type": "visual",
+              "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
+              "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
+              "title": "Source C (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
+              "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
+              "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
+              "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
+              "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
+              "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
+              "disciplinary_focus": "MILITARY CONSPIRACY",
+              "question_badge": "MILITARY CONSPIRACY",
+              "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
+              "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
               "teacher_notes": {
-                "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-                "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
+                "source_context": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
+                "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
               },
-              "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
-              "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
+              "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
             }
           ],
           "theme_heading": "The Storm at Calcutta & The Black Hole Myth (1756)",
@@ -763,47 +761,49 @@ export default {
           "source": {
             "id": "fbe_l1_src_d",
             "letter": "D",
-            "type": "visual",
-            "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
-            "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
-            "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-            "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
-            "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
-            "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
-            "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-            "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
-            "disciplinary_focus": "MILITARY CONSPIRACY",
-            "question_badge": "MILITARY CONSPIRACY",
-            "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
-            "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
+            "type": "written",
+            "text_type": "verbatim",
+            "title": "Source D (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
+            "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
+            "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
+            "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
+            "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
+            "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+            "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+            "question_badge": "BENGALI EYEWITNESS VOICE",
+            "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
+            "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+            "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
             "teacher_notes": {
-              "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-              "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
+              "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+              "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
             },
-            "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
+            "studio_audio": "/audio/sources/first_british_empire/lesson_1_sD.mp3",
+            "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
           },
           "sources": [
             {
               "id": "fbe_l1_src_d",
               "letter": "D",
-              "type": "visual",
-              "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
-              "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
-              "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-              "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
-              "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
-              "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
-              "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-              "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
-              "disciplinary_focus": "MILITARY CONSPIRACY",
-              "question_badge": "MILITARY CONSPIRACY",
-              "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
-              "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
+              "type": "written",
+              "text_type": "verbatim",
+              "title": "Source D (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
+              "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
+              "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
+              "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
+              "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
+              "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+              "question_badge": "BENGALI EYEWITNESS VOICE",
+              "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
+              "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+              "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
               "teacher_notes": {
-                "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-                "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
+                "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+                "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
               },
-              "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
+              "studio_audio": "/audio/sources/first_british_empire/lesson_1_sD.mp3",
+              "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
             }
           ],
           "theme_heading": "Treachery at Plassey & Mir Jafar's Betrayal (June 1757)",
@@ -1011,7 +1011,7 @@ export default {
             "model_answer": "Painted in London by an artist who never visited India, the canvas replaces the real military force inside Clive’s army tent after Buxar with an exotic palace ceremony where Shah 'Alam II appears to surrender power willingly. Paired with Said’s concept of Orientalism, this exposes how imperial art was staged to make British domination look peaceful and lawful to a European audience.",
             "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
             "teacher_notes": {
-              "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
+              "source_context": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?",
               "hinge_question": "Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
             },
             "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
@@ -1038,7 +1038,7 @@ export default {
               "model_answer": "Painted in London by an artist who never visited India, the canvas replaces the real military force inside Clive’s army tent after Buxar with an exotic palace ceremony where Shah 'Alam II appears to surrender power willingly. Paired with Said’s concept of Orientalism, this exposes how imperial art was staged to make British domination look peaceful and lawful to a European audience.",
               "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
               "teacher_notes": {
-                "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
+                "source_context": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?",
                 "hinge_question": "Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
               },
               "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
@@ -1135,33 +1135,10 @@ export default {
         {
           "id": "fbe_l1_src_c",
           "letter": "C",
-          "type": "written",
-          "text_type": "verbatim",
-          "title": "Source C (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
-          "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
-          "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
-          "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
-          "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
-          "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-          "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-          "question_badge": "BENGALI EYEWITNESS VOICE",
-          "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-          "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
-          "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
-          "teacher_notes": {
-            "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
-            "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
-          },
-          "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
-          "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
-        },
-        {
-          "id": "fbe_l1_src_d",
-          "letter": "D",
           "type": "visual",
           "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
           "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
-          "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
+          "title": "Source C (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
           "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
           "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
           "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
@@ -1176,6 +1153,29 @@ export default {
             "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
           },
           "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
+        },
+        {
+          "id": "fbe_l1_src_d",
+          "letter": "D",
+          "type": "written",
+          "text_type": "verbatim",
+          "title": "Source D (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
+          "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
+          "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
+          "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
+          "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
+          "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+          "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+          "question_badge": "BENGALI EYEWITNESS VOICE",
+          "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
+          "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+          "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
+          "teacher_notes": {
+            "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+            "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
+          },
+          "studio_audio": "/audio/sources/first_british_empire/lesson_1_sD.mp3",
+          "studio_voice_label": "Ghulam Husain Khan Tabatabai on…"
         },
         {
           "id": "fbe_l1_src_e",
@@ -1281,8 +1281,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook p. 2 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source C (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source D (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)).",
-                "activity": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook p. 2 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source C (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source D (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978))."
+                "instruction": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook p. 2 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source D (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source C (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)).",
+                "activity": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook p. 2 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source D (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source C (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978))."
               },
               {
                 "phase": "Phase 3: Causation Map (p. 3) (10 mins)",
@@ -1303,7 +1303,7 @@ export default {
         },
         "curriculum_link": "KS3 Empire & Global History (1600–1765): Corporate imperialism — analysing how the East India Company shifted from Mughal coastal trading posts to territorial tax ruler of Bengal.",
         "hinge_question": "How did a private London merchant company founded to buy spices in 1600 end up collecting taxes from twenty million people across Bengal by 1765?",
-        "hinge_guidance": "Look for pupils connecting corporate militarisation with opportunistic Indian politics: armed coastal factories (Surat, Madras, Calcutta) and sepoy regiments collided with Nawab Siraj ud-Daulah in 1756, allowing Robert Clive to win Plassey in June 1757 not through sheer military might, but by secretly bribing Siraj's commander Mir Jafar (Source D)—culminating in the 1765 Treaty of Allahabad granting the Diwani (Source E). Probe any pupil who thinks the British government sent a vast royal army from London to conquer all of India in one stroke.",
+        "hinge_guidance": "Look for pupils connecting corporate militarisation with opportunistic Indian politics: armed coastal factories (Surat, Madras, Calcutta) and sepoy regiments collided with Nawab Siraj ud-Daulah in 1756, allowing Robert Clive to win Plassey in June 1757 not through sheer military might, but by secretly bribing Siraj's commander Mir Jafar (Source C)—culminating in the 1765 Treaty of Allahabad granting the Diwani (Source E). Probe any pupil who thinks the British government sent a vast royal army from London to conquer all of India in one stroke.",
         "misconceptions": [
           {
             "misconception": "Pre-colonial India was a poor, backward land that the British government easily conquered in 1600.",
@@ -1315,7 +1315,7 @@ export default {
           },
           {
             "misconception": "Robert Clive won the Battle of Plassey in June 1757 purely because British weapons outmatched Bengal's army.",
-            "correction": "Alongside keeping his gunpowder dry under tarpaulins during the monsoon, Clive won Plassey primarily through political conspiracy—bribing Bengal commander Mir Jafar with the Nawab's throne so his divisions stood idle (Source D)."
+            "correction": "Alongside keeping his gunpowder dry under tarpaulins during the monsoon, Clive won Plassey primarily through political conspiracy—bribing Bengal commander Mir Jafar with the Nawab's throne so his divisions stood idle (Source C)."
           }
         ],
         "send_adaptation": "Pre-teach factory (in 1600s trade, an armed coastal warehouse, NOT a steam mill) and Diwani (the legal right to collect Bengal's land taxes). Walk through the five stages on the India Reference Map—1600 London Charter -> 1615 Surat -> 1756 Calcutta -> 1757 Plassey -> 1765 Allahabad—before scaffolding the causal PEEL paragraphs.",
@@ -4769,9 +4769,62 @@ export default {
             "id": "fbe_l3_src_a",
             "letter": "A",
             "type": "visual",
+            "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+            "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+            "title": "Source A (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
+            "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
+            "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
+            "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
+            "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+            "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
+            "disciplinary_focus": "TACTICAL CAMOUFLAGE",
+            "question_badge": "TACTICAL CAMOUFLAGE",
+            "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
+            "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+            "teacher_notes": {
+              "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
+              "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
+            }
+          },
+          "sources": [
+            {
+              "id": "fbe_l3_src_a",
+              "letter": "A",
+              "type": "visual",
+              "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+              "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+              "title": "Source A (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
+              "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
+              "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
+              "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
+              "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+              "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
+              "disciplinary_focus": "TACTICAL CAMOUFLAGE",
+              "question_badge": "TACTICAL CAMOUFLAGE",
+              "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
+              "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+              "teacher_notes": {
+                "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
+                "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
+              }
+            }
+          ],
+          "theme_heading": "Cromwell’s Western Design & Seizure of Jamaica (1655)",
+          "heading": "Cromwell’s Western Design & Seizure of Jamaica (1655)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> English ruler Oliver Cromwell sent warships into the Caribbean in May 1655 under a plan called the Western Design. His fleet attacked and seized the island of Jamaica from the Spanish Empire. As defeated Spanish settlers fled through the smoke, enslaved Africans seized their chance to break free.</p>\n<p class=\"prose-p\">Those pioneers climbed into Jamaica’s steep, mist-wrapped Blue Mountains and became known as the <strong>Maroons</strong>. High in hidden forest valleys, they cleared plots for crops and built free towns. For decades, Maroon fighters beat back repeated British attacks.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> English ruler Oliver Cromwell sent warships into the Caribbean in May 1655 under a plan called the Western Design. His fleet attacked and seized the island of Jamaica from the Spanish Empire. As defeated Spanish settlers fled through the smoke, enslaved Africans seized their chance to break free.</p>\n<p class=\"prose-p\">Those pioneers climbed into Jamaica’s steep, mist-wrapped Blue Mountains and became known as the <strong>Maroons</strong>. High in hidden forest valleys, they cleared plots for crops and built free towns. For decades, Maroon fighters beat back repeated British attacks.</p>"
+        },
+        {
+          "act": 2,
+          "title": "The Sugar Industrial Complex & The Gang System (1670–1720)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
+          "source": {
+            "id": "fbe_l3_src_b",
+            "letter": "B",
+            "type": "visual",
             "src": "/images/sugar_cane_plantation.jpg",
             "image": "/images/sugar_cane_plantation.jpg",
-            "title": "Source A (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
+            "title": "Source B (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
             "caption": "Aquatint engraving by William Clark depicting the rigorous gang labour system on an Antiguan sugar estate, with field hands cutting cane stalks in disciplined lines under the surveillance of a mounted white overseer.",
             "citation": "British Library, London (Ten Views in the Island of Antigua, Plate 4). Aquatint, 1823.",
             "provenance": "Published in London in 1823 by artist and plantation resident William Clark.",
@@ -4788,12 +4841,12 @@ export default {
           },
           "sources": [
             {
-              "id": "fbe_l3_src_a",
-              "letter": "A",
+              "id": "fbe_l3_src_b",
+              "letter": "B",
               "type": "visual",
               "src": "/images/sugar_cane_plantation.jpg",
               "image": "/images/sugar_cane_plantation.jpg",
-              "title": "Source A (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
+              "title": "Source B (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
               "caption": "Aquatint engraving by William Clark depicting the rigorous gang labour system on an Antiguan sugar estate, with field hands cutting cane stalks in disciplined lines under the surveillance of a mounted white overseer.",
               "citation": "British Library, London (Ten Views in the Island of Antigua, Plate 4). Aquatint, 1823.",
               "provenance": "Published in London in 1823 by artist and plantation resident William Clark.",
@@ -4807,63 +4860,6 @@ export default {
                 "source_context": "Sugar cane cultivation was one of the most gruelling agricultural industries in the world. Enslaved workers laboured up to 14 hours a day in intense tropical heat, cutting stalks with sharp billhooks while dodging venomous snakes. **Class Discussion:** Why did Caribbean sugar plantations operate more like dangerous modern factories than traditional agricultural farms?",
                 "hinge_question": "Why did Caribbean sugar plantations operate more like dangerous modern factories than traditional agricultural farms?"
               }
-            }
-          ],
-          "theme_heading": "Cromwell’s Western Design & Seizure of Jamaica (1655)",
-          "heading": "Cromwell’s Western Design & Seizure of Jamaica (1655)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> English ruler Oliver Cromwell sent warships into the Caribbean in May 1655 under a plan called the Western Design. His fleet attacked and seized the island of Jamaica from the Spanish Empire. As defeated Spanish settlers fled through the smoke, enslaved Africans seized their chance to break free.</p>\n<p class=\"prose-p\">Those pioneers climbed into Jamaica’s steep, mist-wrapped Blue Mountains and became known as the <strong>Maroons</strong>. High in hidden forest valleys, they cleared plots for crops and built free towns. For decades, Maroon fighters beat back repeated British attacks.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> English ruler Oliver Cromwell sent warships into the Caribbean in May 1655 under a plan called the Western Design. His fleet attacked and seized the island of Jamaica from the Spanish Empire. As defeated Spanish settlers fled through the smoke, enslaved Africans seized their chance to break free.</p>\n<p class=\"prose-p\">Those pioneers climbed into Jamaica’s steep, mist-wrapped Blue Mountains and became known as the <strong>Maroons</strong>. High in hidden forest valleys, they cleared plots for crops and built free towns. For decades, Maroon fighters beat back repeated British attacks.</p>"
-        },
-        {
-          "act": 2,
-          "title": "The Sugar Industrial Complex & The Gang System (1670–1720)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
-          "source": {
-            "id": "fbe_l3_src_b",
-            "letter": "B",
-            "type": "written",
-            "text_type": "verbatim",
-            "title": "Source B (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
-            "text": "“I will say the truth to English people who may read this history... I have been a slave myself—I know what slaves feel—I can tell by myself what other slaves feel, and by what they have told me. The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person. I never heard a slave say so... All slaves want to be free—to be free is very sweet.”",
-            "caption": "Verbatim extract from The History of Mary Prince, A West Indian Slave. Related by Herself (London, 1831)—the first autobiography by a Black woman published in Britain.",
-            "citation": "Mary Prince, The History of Mary Prince, A West Indian Slave. Related by Herself (London: F. Westley and A. H. Davis, 1831), pp. 22–23.",
-            "provenance": "Dictated in London by Mary Prince (born enslaved in Bermuda c. 1788, worked in Turks Island salt ponds and Antigua) and published in three editions in 1831.",
-            "context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-            "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-            "question_badge": "CROSS-REFERENCING VOICES",
-            "disciplinary_focus": "CROSS-REFERENCING VOICES",
-            "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
-            "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
-            "teacher_notes": {
-              "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-              "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
-            },
-            "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
-            "studio_voice_label": "Mary Prince Rebukes Claims That…"
-          },
-          "sources": [
-            {
-              "id": "fbe_l3_src_b",
-              "letter": "B",
-              "type": "written",
-              "text_type": "verbatim",
-              "title": "Source B (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
-              "text": "“I will say the truth to English people who may read this history... I have been a slave myself—I know what slaves feel—I can tell by myself what other slaves feel, and by what they have told me. The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person. I never heard a slave say so... All slaves want to be free—to be free is very sweet.”",
-              "caption": "Verbatim extract from The History of Mary Prince, A West Indian Slave. Related by Herself (London, 1831)—the first autobiography by a Black woman published in Britain.",
-              "citation": "Mary Prince, The History of Mary Prince, A West Indian Slave. Related by Herself (London: F. Westley and A. H. Davis, 1831), pp. 22–23.",
-              "provenance": "Dictated in London by Mary Prince (born enslaved in Bermuda c. 1788, worked in Turks Island salt ponds and Antigua) and published in three editions in 1831.",
-              "context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-              "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-              "question_badge": "CROSS-REFERENCING VOICES",
-              "disciplinary_focus": "CROSS-REFERENCING VOICES",
-              "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
-              "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
-              "teacher_notes": {
-                "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-                "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
-              },
-              "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
-              "studio_voice_label": "Mary Prince Rebukes Claims That…"
             }
           ],
           "theme_heading": "The Sugar Industrial Complex & The Gang System (1670–1720)",
@@ -4884,45 +4880,49 @@ export default {
           "source": {
             "id": "fbe_l3_src_c",
             "letter": "C",
-            "type": "visual",
-            "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-            "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-            "title": "Source C (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
-            "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
-            "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
-            "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
-            "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
-            "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
-            "disciplinary_focus": "TACTICAL CAMOUFLAGE",
-            "question_badge": "TACTICAL CAMOUFLAGE",
-            "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
-            "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+            "type": "written",
+            "text_type": "verbatim",
+            "title": "Source C (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
+            "text": "“I will say the truth to English people who may read this history... I have been a slave myself—I know what slaves feel—I can tell by myself what other slaves feel, and by what they have told me. The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person. I never heard a slave say so... All slaves want to be free—to be free is very sweet.”",
+            "caption": "Verbatim extract from The History of Mary Prince, A West Indian Slave. Related by Herself (London, 1831)—the first autobiography by a Black woman published in Britain.",
+            "citation": "Mary Prince, The History of Mary Prince, A West Indian Slave. Related by Herself (London: F. Westley and A. H. Davis, 1831), pp. 22–23.",
+            "provenance": "Dictated in London by Mary Prince (born enslaved in Bermuda c. 1788, worked in Turks Island salt ponds and Antigua) and published in three editions in 1831.",
+            "context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+            "source_context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+            "question_badge": "CROSS-REFERENCING VOICES",
+            "disciplinary_focus": "CROSS-REFERENCING VOICES",
+            "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
+            "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
             "teacher_notes": {
-              "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
-              "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
-            }
+              "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source B) with Mary Prince’s 1831 testimony from Antigua (Source C) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+              "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_3_sC.mp3",
+            "studio_voice_label": "Mary Prince Rebukes Claims That…"
           },
           "sources": [
             {
               "id": "fbe_l3_src_c",
               "letter": "C",
-              "type": "visual",
-              "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-              "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-              "title": "Source C (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
-              "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
-              "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
-              "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
-              "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
-              "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
-              "disciplinary_focus": "TACTICAL CAMOUFLAGE",
-              "question_badge": "TACTICAL CAMOUFLAGE",
-              "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
-              "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+              "type": "written",
+              "text_type": "verbatim",
+              "title": "Source C (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
+              "text": "“I will say the truth to English people who may read this history... I have been a slave myself—I know what slaves feel—I can tell by myself what other slaves feel, and by what they have told me. The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person. I never heard a slave say so... All slaves want to be free—to be free is very sweet.”",
+              "caption": "Verbatim extract from The History of Mary Prince, A West Indian Slave. Related by Herself (London, 1831)—the first autobiography by a Black woman published in Britain.",
+              "citation": "Mary Prince, The History of Mary Prince, A West Indian Slave. Related by Herself (London: F. Westley and A. H. Davis, 1831), pp. 22–23.",
+              "provenance": "Dictated in London by Mary Prince (born enslaved in Bermuda c. 1788, worked in Turks Island salt ponds and Antigua) and published in three editions in 1831.",
+              "context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+              "source_context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+              "question_badge": "CROSS-REFERENCING VOICES",
+              "disciplinary_focus": "CROSS-REFERENCING VOICES",
+              "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
+              "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
               "teacher_notes": {
-                "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
-                "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
-              }
+                "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source B) with Mary Prince’s 1831 testimony from Antigua (Source C) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+                "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
+              },
+              "studio_audio": "/audio/sources/first_british_empire/lesson_3_sC.mp3",
+              "studio_voice_label": "Mary Prince Rebukes Claims That…"
             }
           ],
           "theme_heading": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
@@ -5145,9 +5145,30 @@ export default {
           "id": "fbe_l3_src_a",
           "letter": "A",
           "type": "visual",
+          "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+          "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+          "title": "Source A (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
+          "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
+          "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
+          "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
+          "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+          "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
+          "disciplinary_focus": "TACTICAL CAMOUFLAGE",
+          "question_badge": "TACTICAL CAMOUFLAGE",
+          "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
+          "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
+          "teacher_notes": {
+            "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
+            "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
+          }
+        },
+        {
+          "id": "fbe_l3_src_b",
+          "letter": "B",
+          "type": "visual",
           "src": "/images/sugar_cane_plantation.jpg",
           "image": "/images/sugar_cane_plantation.jpg",
-          "title": "Source A (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
+          "title": "Source B (Exhaustive Labour): Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)",
           "caption": "Aquatint engraving by William Clark depicting the rigorous gang labour system on an Antiguan sugar estate, with field hands cutting cane stalks in disciplined lines under the surveillance of a mounted white overseer.",
           "citation": "British Library, London (Ten Views in the Island of Antigua, Plate 4). Aquatint, 1823.",
           "provenance": "Published in London in 1823 by artist and plantation resident William Clark.",
@@ -5163,48 +5184,27 @@ export default {
           }
         },
         {
-          "id": "fbe_l3_src_b",
-          "letter": "B",
+          "id": "fbe_l3_src_c",
+          "letter": "C",
           "type": "written",
           "text_type": "verbatim",
-          "title": "Source B (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
+          "title": "Source C (Enslaved Woman’s Testimony): Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)",
           "text": "“I will say the truth to English people who may read this history... I have been a slave myself—I know what slaves feel—I can tell by myself what other slaves feel, and by what they have told me. The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person. I never heard a slave say so... All slaves want to be free—to be free is very sweet.”",
           "caption": "Verbatim extract from The History of Mary Prince, A West Indian Slave. Related by Herself (London, 1831)—the first autobiography by a Black woman published in Britain.",
           "citation": "Mary Prince, The History of Mary Prince, A West Indian Slave. Related by Herself (London: F. Westley and A. H. Davis, 1831), pp. 22–23.",
           "provenance": "Dictated in London by Mary Prince (born enslaved in Bermuda c. 1788, worked in Turks Island salt ponds and Antigua) and published in three editions in 1831.",
-          "context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
-          "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+          "context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
+          "source_context": "Notice the contrast with Source B: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
           "question_badge": "CROSS-REFERENCING VOICES",
           "disciplinary_focus": "CROSS-REFERENCING VOICES",
           "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
           "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
           "teacher_notes": {
-            "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+            "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source B) with Mary Prince’s 1831 testimony from Antigua (Source C) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
             "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
           },
-          "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
+          "studio_audio": "/audio/sources/first_british_empire/lesson_3_sC.mp3",
           "studio_voice_label": "Mary Prince Rebukes Claims That…"
-        },
-        {
-          "id": "fbe_l3_src_c",
-          "letter": "C",
-          "type": "visual",
-          "src": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-          "image": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
-          "title": "Source C (Tactical Camouflage & Warfare): Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)",
-          "caption": "Contemporary portrait engraving of Leonard Parkinson, a celebrated commander of the Trelawny Town Maroons during the Second Maroon War (1795–1796), armed with musket, powder horn, and cutlasses.",
-          "citation": "National Maritime Museum, Greenwich, London (PAH3417). Engraving by Abraham Raimbach, 1796.",
-          "provenance": "Sketched from life by a British military observer in Jamaica and published in London in 1796.",
-          "context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
-          "question": "What features of Leonard Parkinson's arms, stance, and attire explain the effectiveness of Maroon fighters in the Jamaican interior?",
-          "disciplinary_focus": "TACTICAL CAMOUFLAGE",
-          "question_badge": "TACTICAL CAMOUFLAGE",
-          "model_answer": "Parkinson is armed with a flintlock musket, powder horn, and cutlass, dressed in lightweight, durable linen suited for rapid mountain movement and guerrilla ambushes through dense tropical foliage.",
-          "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country.",
-          "teacher_notes": {
-            "source_context": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
-            "hinge_question": "Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?"
-          }
         },
         {
           "id": "fbe_l3_src_d",
@@ -5336,7 +5336,7 @@ export default {
         "objectives": [
           {
             "objective": "Describe the organisation and physical brutality of the sugar plantation gang system.",
-            "primer": "Guide students through Paragraphs [3.1] and [3.2] and Source A. Highlight the concept of sugar as an industrial agro-factory where profit outweighed human survival.",
+            "primer": "Guide students through Paragraphs [3.1] and [3.2] and Source B. Highlight the concept of sugar as an industrial agro-factory where profit outweighed human survival.",
             "question": "Class Discussion: Why was life expectancy on Caribbean sugar plantations significantly lower than on North American farms?"
           },
           {
@@ -5346,7 +5346,7 @@ export default {
           },
           {
             "objective": "Analyse how Queen Nanny and the Maroons forced the British Crown into the 1739 Peace Treaty.",
-            "primer": "Read Paragraphs [3.4] and [3.5] and examine Source B. Emphasise how Nanny exploited the terrain of the Blue Mountains, and examine the moral complexity of the 1739 treaty clause requiring the return of future runaways.",
+            "primer": "Read Paragraphs [3.4] and [3.5] and examine Source C. Emphasise how Nanny exploited the terrain of the Blue Mountains, and examine the moral complexity of the 1739 treaty clause requiring the return of future runaways.",
             "question": "Class Discussion: Did the 1739 Treaty represent an uncompromised victory for freedom, or a tragic compromise with the colonial slave system?"
           }
         ],
@@ -5381,8 +5381,8 @@ export default {
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source B (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source B (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source B (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source C (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source B (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source C (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -5408,8 +5408,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook p. 6 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source C (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving)).",
-                "activity": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook p. 6 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source C (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving))."
+                "instruction": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook p. 6 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source A (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving)).",
+                "activity": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook p. 6 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source A (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving))."
               },
               {
                 "phase": "Phase 3: Historians’ Debate (p. 7) (10 mins)",
@@ -5442,7 +5442,7 @@ export default {
           },
           {
             "misconception": "Small Maroon bands could never defeat professional, musket-armed British Army regiments.",
-            "correction": "Led by Asante strategist Queen Nanny (Source D) and captains like Leonard Parkinson (Source C), Maroons exploited steep rainforest ridges, living-branch camouflage, and coded abeng horn signals until Governor Trelawny sued for peace in 1739."
+            "correction": "Led by Asante strategist Queen Nanny (Source D) and captains like Leonard Parkinson (Source A), Maroons exploited steep rainforest ridges, living-branch camouflage, and coded abeng horn signals until Governor Trelawny sued for peace in 1739."
           }
         ],
         "send_adaptation": "Pre-teach Maroon (self-liberated Africans governing free mountain towns) and sabotage (deliberately breaking tools or slowing work to resist oppression). Use Studio Audio and chunk the Interpretations task by highlighting Edward Long's provenance ('Jamaican slave-owning planter, 1774') before contrasting it with modern historians of resistance.",
@@ -10811,46 +10811,54 @@ export default {
             "id": "fbe_l6_src_b",
             "letter": "B",
             "type": "visual",
-            "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-            "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-            "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
-            "title": "Source B (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
-            "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
-            "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
-            "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
-            "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
-            "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-            "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
-            "disciplinary_focus": "VISUAL MOBILISATION",
-            "question_badge": "VISUAL MOBILISATION",
-            "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
+            "src": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
+            "image": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
+            "image_alt": "1789 stipple-engraved frontispiece portrait inscribed Olaudah Equiano, or Gustavus Vassa, the African showing Equiano in Georgian gentleman’s coat holding a Bible open to Acts 4:12",
+            "title": "Source B (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
+            "caption": "Engraved frontispiece commissioned by freed Igbo writer and Sons of Africa leader Olaudah Equiano for his bestselling 1789 autobiography, holding a Bible open to Acts 4:12.",
+            "citation": "National Portrait Gallery, London (NPG D8621, Daniel Orme after W. Denton, 1789). Public Domain.",
+            "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
+            "context": "Having purchased his own freedom for £40, Equiano travelled across Britain on speaking tours through nine editions, demolishing pro-slavery claims that Africans lacked intellect or humanity.",
+            "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
+            "question": "How did Olaudah Equiano’s portrait and self-published 1789 narrative challenge pro-slavery arguments in Parliament?",
+            "disciplinary_focus": "LIVED TESTIMONY",
+            "question_badge": "LIVED TESTIMONY",
+            "model_answer": "Presenting himself as an articulate Christian gentleman recounting firsthand childhood kidnapping and Middle Passage terror, Equiano demolished racist claims used by plantation lobbyists to justify enslavement.",
             "teacher_notes": {
-              "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-              "hinge_question": "How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
-            }
+              "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
+              "hinge_question": "Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?"
+            },
+            "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
+            "text_type": "verbatim",
+            "studio_audio": "/audio/sources/first_british_empire/lesson_6_sB.mp3",
+            "studio_voice_label": "Frontispiece of The Interesting…"
           },
           "sources": [
             {
               "id": "fbe_l6_src_b",
               "letter": "B",
               "type": "visual",
-              "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-              "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-              "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
-              "title": "Source B (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
-              "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
-              "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
-              "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
-              "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
-              "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-              "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
-              "disciplinary_focus": "VISUAL MOBILISATION",
-              "question_badge": "VISUAL MOBILISATION",
-              "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
+              "src": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
+              "image": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
+              "image_alt": "1789 stipple-engraved frontispiece portrait inscribed Olaudah Equiano, or Gustavus Vassa, the African showing Equiano in Georgian gentleman’s coat holding a Bible open to Acts 4:12",
+              "title": "Source B (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
+              "caption": "Engraved frontispiece commissioned by freed Igbo writer and Sons of Africa leader Olaudah Equiano for his bestselling 1789 autobiography, holding a Bible open to Acts 4:12.",
+              "citation": "National Portrait Gallery, London (NPG D8621, Daniel Orme after W. Denton, 1789). Public Domain.",
+              "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
+              "context": "Having purchased his own freedom for £40, Equiano travelled across Britain on speaking tours through nine editions, demolishing pro-slavery claims that Africans lacked intellect or humanity.",
+              "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
+              "question": "How did Olaudah Equiano’s portrait and self-published 1789 narrative challenge pro-slavery arguments in Parliament?",
+              "disciplinary_focus": "LIVED TESTIMONY",
+              "question_badge": "LIVED TESTIMONY",
+              "model_answer": "Presenting himself as an articulate Christian gentleman recounting firsthand childhood kidnapping and Middle Passage terror, Equiano demolished racist claims used by plantation lobbyists to justify enslavement.",
               "teacher_notes": {
-                "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-                "hinge_question": "How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
-              }
+                "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
+                "hinge_question": "Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?"
+              },
+              "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
+              "text_type": "verbatim",
+              "studio_audio": "/audio/sources/first_british_empire/lesson_6_sB.mp3",
+              "studio_voice_label": "Frontispiece of The Interesting…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Freed Black writers in the <strong>Sons of Africa</strong>, led by Olaudah Equiano and Ottobah Cugoano, gave the cause fierce moral power. Equiano’s 1789 eyewitness book told of his capture and the Middle Passage firsthand. Speaking on tour, he convinced thousands of families that slave trading was a crime.</p>\n<p class=\"prose-p\">After MPs rejected a ban in 1791, ordinary women led a vast protest despite having no vote. Roughly 300,000 British homes joined the mass <strong>Sugar Boycott</strong>. Josiah Wedgwood made famous badges, and 519 petitions reached Parliament in 1792.</p>",
@@ -10868,54 +10876,46 @@ export default {
             "id": "fbe_l6_src_c",
             "letter": "C",
             "type": "visual",
-            "src": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
-            "image": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
-            "image_alt": "1789 stipple-engraved frontispiece portrait inscribed Olaudah Equiano, or Gustavus Vassa, the African showing Equiano in Georgian gentleman’s coat holding a Bible open to Acts 4:12",
-            "title": "Source C (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
-            "caption": "Engraved frontispiece commissioned by freed Igbo writer and Sons of Africa leader Olaudah Equiano for his bestselling 1789 autobiography, holding a Bible open to Acts 4:12.",
-            "citation": "National Portrait Gallery, London (NPG D8621, Daniel Orme after W. Denton, 1789). Public Domain.",
-            "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
-            "context": "Having purchased his own freedom for £40, Equiano travelled across Britain on speaking tours through nine editions, demolishing pro-slavery claims that Africans lacked intellect or humanity.",
-            "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
-            "question": "How did Olaudah Equiano’s portrait and self-published 1789 narrative challenge pro-slavery arguments in Parliament?",
-            "disciplinary_focus": "LIVED TESTIMONY",
-            "question_badge": "LIVED TESTIMONY",
-            "model_answer": "Presenting himself as an articulate Christian gentleman recounting firsthand childhood kidnapping and Middle Passage terror, Equiano demolished racist claims used by plantation lobbyists to justify enslavement.",
+            "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+            "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+            "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
+            "title": "Source C (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
+            "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
+            "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
+            "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
+            "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
+            "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+            "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
+            "disciplinary_focus": "VISUAL MOBILISATION",
+            "question_badge": "VISUAL MOBILISATION",
+            "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
             "teacher_notes": {
-              "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
-              "hinge_question": "Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?"
-            },
-            "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
-            "text_type": "verbatim",
-            "studio_audio": "/audio/sources/first_british_empire/lesson_6_sC.mp3",
-            "studio_voice_label": "Frontispiece of The Interesting…"
+              "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+              "hinge_question": "How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
+            }
           },
           "sources": [
             {
               "id": "fbe_l6_src_c",
               "letter": "C",
               "type": "visual",
-              "src": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
-              "image": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
-              "image_alt": "1789 stipple-engraved frontispiece portrait inscribed Olaudah Equiano, or Gustavus Vassa, the African showing Equiano in Georgian gentleman’s coat holding a Bible open to Acts 4:12",
-              "title": "Source C (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
-              "caption": "Engraved frontispiece commissioned by freed Igbo writer and Sons of Africa leader Olaudah Equiano for his bestselling 1789 autobiography, holding a Bible open to Acts 4:12.",
-              "citation": "National Portrait Gallery, London (NPG D8621, Daniel Orme after W. Denton, 1789). Public Domain.",
-              "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
-              "context": "Having purchased his own freedom for £40, Equiano travelled across Britain on speaking tours through nine editions, demolishing pro-slavery claims that Africans lacked intellect or humanity.",
-              "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
-              "question": "How did Olaudah Equiano’s portrait and self-published 1789 narrative challenge pro-slavery arguments in Parliament?",
-              "disciplinary_focus": "LIVED TESTIMONY",
-              "question_badge": "LIVED TESTIMONY",
-              "model_answer": "Presenting himself as an articulate Christian gentleman recounting firsthand childhood kidnapping and Middle Passage terror, Equiano demolished racist claims used by plantation lobbyists to justify enslavement.",
+              "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+              "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+              "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
+              "title": "Source C (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
+              "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
+              "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
+              "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
+              "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
+              "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+              "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
+              "disciplinary_focus": "VISUAL MOBILISATION",
+              "question_badge": "VISUAL MOBILISATION",
+              "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
               "teacher_notes": {
-                "source_context": "Having bought his freedom for £40, Olaudah Equiano self-published his 1789 memoir through nine bestselling editions and toured British industrial towns. Class Discussion: Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?",
-                "hinge_question": "Why was Equiano’s decision to retain copyright and tour Britain himself so powerful in 1789?"
-              },
-              "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
-              "text_type": "verbatim",
-              "studio_audio": "/audio/sources/first_british_empire/lesson_6_sC.mp3",
-              "studio_voice_label": "Frontispiece of The Interesting…"
+                "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+                "hinge_question": "How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
+              }
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Secret forest meetings in Saint-Domingue sparked a mighty revolt on 22 August 1791. Half a million enslaved Africans grew 40% of Europe’s sugar in France’s richest Caribbean island. Stirred by French rights debates, rebels rose and burned over a thousand northern sugar farms within weeks.</p>\n<p class=\"prose-p\">From that uprising stepped <strong>Toussaint Louverture</strong>, a formerly enslaved coachman and sharp leader. Louverture trained freed workers into disciplined regiments skilled in mountain ambushes. Outsmarting rival forces, he led France into abolishing slavery across its colonies in 1794.</p>",
@@ -10969,15 +10969,15 @@ export default {
             "caption": "Verbatim English translation of General Toussaint Louverture’s proclamation issued at Camp Turel, Saint-Domingue on 29 August 1793 (Archives Nationales, Paris).",
             "citation": "Toussaint Louverture, Proclamation at Camp Turel, 29 August 1793 (Archives Nationales d’Outre-Mer, France).",
             "provenance": "Issued in the field on 29 August 1793 by formerly enslaved commander Toussaint Louverture to rally self-liberated fighters across Saint-Domingue as British and Spanish troops invaded the island.",
-            "context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
-            "source_context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+            "context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+            "source_context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
             "question_badge": "AGENCY VS PATERNALISM",
             "disciplinary_focus": "AGENCY VS PATERNALISM",
-            "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source B)?",
+            "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source C)?",
             "model_answer": "Wedgwood’s medallion pictured an enslaved African kneeling helplessly on one knee asking white Britons for mercy, whereas Toussaint Louverture spoke as an undefeated general commanding brothers-in-arms to win Liberty and Equality for themselves.",
             "teacher_notes": {
-              "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?",
-              "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?"
+              "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?",
+              "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_6_sD.mp3",
             "studio_voice_label": "General Toussaint Louverture’s C…"
@@ -10993,15 +10993,15 @@ export default {
               "caption": "Verbatim English translation of General Toussaint Louverture’s proclamation issued at Camp Turel, Saint-Domingue on 29 August 1793 (Archives Nationales, Paris).",
               "citation": "Toussaint Louverture, Proclamation at Camp Turel, 29 August 1793 (Archives Nationales d’Outre-Mer, France).",
               "provenance": "Issued in the field on 29 August 1793 by formerly enslaved commander Toussaint Louverture to rally self-liberated fighters across Saint-Domingue as British and Spanish troops invaded the island.",
-              "context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
-              "source_context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+              "context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+              "source_context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
               "question_badge": "AGENCY VS PATERNALISM",
               "disciplinary_focus": "AGENCY VS PATERNALISM",
-              "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source B)?",
+              "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source C)?",
               "model_answer": "Wedgwood’s medallion pictured an enslaved African kneeling helplessly on one knee asking white Britons for mercy, whereas Toussaint Louverture spoke as an undefeated general commanding brothers-in-arms to win Liberty and Equality for themselves.",
               "teacher_notes": {
-                "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?",
-                "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?"
+                "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?",
+                "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_6_sD.mp3",
               "studio_voice_label": "General Toussaint Louverture’s C…"
@@ -11226,32 +11226,10 @@ export default {
           "id": "fbe_l6_src_b",
           "letter": "B",
           "type": "visual",
-          "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-          "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
-          "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
-          "title": "Source B (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
-          "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
-          "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
-          "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
-          "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
-          "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-          "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
-          "disciplinary_focus": "VISUAL MOBILISATION",
-          "question_badge": "VISUAL MOBILISATION",
-          "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
-          "teacher_notes": {
-            "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
-            "hinge_question": "How does comparing Source B with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
-          }
-        },
-        {
-          "id": "fbe_l6_src_c",
-          "letter": "C",
-          "type": "visual",
           "src": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
           "image": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
           "image_alt": "1789 stipple-engraved frontispiece portrait inscribed Olaudah Equiano, or Gustavus Vassa, the African showing Equiano in Georgian gentleman’s coat holding a Bible open to Acts 4:12",
-          "title": "Source C (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
+          "title": "Source B (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
           "caption": "Engraved frontispiece commissioned by freed Igbo writer and Sons of Africa leader Olaudah Equiano for his bestselling 1789 autobiography, holding a Bible open to Acts 4:12.",
           "citation": "National Portrait Gallery, London (NPG D8621, Daniel Orme after W. Denton, 1789). Public Domain.",
           "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
@@ -11267,8 +11245,30 @@ export default {
           },
           "text": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.”\n— Olaudah Equiano, direct appeal addressed to the Lords and Commons of Parliament in The Interesting Narrative (London, March 1789).",
           "text_type": "verbatim",
-          "studio_audio": "/audio/sources/first_british_empire/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/first_british_empire/lesson_6_sB.mp3",
           "studio_voice_label": "Frontispiece of The Interesting…"
+        },
+        {
+          "id": "fbe_l6_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+          "image": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+          "image_alt": "Josiah Wedgwood white-and-black jasperware cameo medallion inscribed AM I NOT A MAN AND A BROTHER? around a kneeling chained African man",
+          "title": "Source C (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
+          "caption": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees.",
+          "citation": "British Museum (1856,1217.1) / Brooklyn Museum. Jasperware, 32mm, 1787. Public Domain.",
+          "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
+          "context": "Worn on women’s hairpins, bracelets, and men’s snuffboxes, Wedgwood’s cameo turned anti-slavery campaigning into Britain’s first mass-market political badge—though historians also note its kneeling posture cast Africans as passive supplicants.",
+          "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+          "question": "Why did Wedgwood’s medallion succeed in mobilising British households, and what limitation do modern historians note in its design?",
+          "disciplinary_focus": "VISUAL MOBILISATION",
+          "question_badge": "VISUAL MOBILISATION",
+          "model_answer": "Setting the cameo into everyday jewellery made opposition to slave trading fashionable across British homes, though its kneeling posture portrayed enslaved Africans as passive victims pleading for rescue rather than active resisters.",
+          "teacher_notes": {
+            "source_context": "Worn on hairpins, bracelets, and snuffboxes, Wedgwood’s 1787 cameo turned abolition into a nationwide consumer statement—though modern historians note its kneeling figure portrayed Africans begging for freedom rather than fighting for it. Class Discussion: How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?",
+            "hinge_question": "How does comparing Source C with Toussaint Louverture’s revolution reveal two very different images of Black agency?"
+          }
         },
         {
           "id": "fbe_l6_src_d",
@@ -11280,15 +11280,15 @@ export default {
           "caption": "Verbatim English translation of General Toussaint Louverture’s proclamation issued at Camp Turel, Saint-Domingue on 29 August 1793 (Archives Nationales, Paris).",
           "citation": "Toussaint Louverture, Proclamation at Camp Turel, 29 August 1793 (Archives Nationales d’Outre-Mer, France).",
           "provenance": "Issued in the field on 29 August 1793 by formerly enslaved commander Toussaint Louverture to rally self-liberated fighters across Saint-Domingue as British and Spanish troops invaded the island.",
-          "context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
-          "source_context": "Compare Source B with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+          "context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
+          "source_context": "Compare Source C with Source D: Wedgwood’s famous British medallion showed an enslaved man kneeling passively in chains begging white Britons for pity. Toussaint Louverture’s 1793 proclamation speaks as a standing military commander seizing universal \"Liberty and Equality\" by force—defeating Britain’s invading army and terrifying Westminster into rethinking slave imports.",
           "question_badge": "AGENCY VS PATERNALISM",
           "disciplinary_focus": "AGENCY VS PATERNALISM",
-          "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source B)?",
+          "question": "How does Toussaint Louverture’s voice in his 1793 proclamation (Source D) contrast with how enslaved Africans were pictured on Wedgwood’s British medallion (Source C)?",
           "model_answer": "Wedgwood’s medallion pictured an enslaved African kneeling helplessly on one knee asking white Britons for mercy, whereas Toussaint Louverture spoke as an undefeated general commanding brothers-in-arms to win Liberty and Equality for themselves.",
           "teacher_notes": {
-            "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?",
-            "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source B) than an armed Black general like Toussaint Louverture (Source D)?"
+            "source_context": "Issued on the exact day French commissioner Sonthonax was forced to decree emancipation in northern Saint-Domingue, Toussaint’s Camp Turel proclamation shattered European stereotypes of passive captives. **Class Discussion:** Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?",
+            "hinge_question": "Why did British campaigners find it easier to market a kneeling supplicant on teacups (Source C) than an armed Black general like Toussaint Louverture (Source D)?"
           },
           "studio_audio": "/audio/sources/first_british_empire/lesson_6_sD.mp3",
           "studio_voice_label": "General Toussaint Louverture’s C…"
@@ -11674,8 +11674,8 @@ export default {
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source B (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source B (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source C (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source C (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -11701,8 +11701,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook p. 14 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source C (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807)).",
-                "activity": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook p. 14 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source C (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807))."
+                "instruction": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook p. 14 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source B (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807)).",
+                "activity": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook p. 14 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source B (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807))."
               },
               {
                 "phase": "Phase 3: 3-Arena Interaction Map (p. 15) (10 mins)",
@@ -12283,63 +12283,6 @@ export default {
             "id": "fbe_l7_src_a",
             "letter": "A",
             "type": "visual",
-            "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-            "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-            "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
-            "title": "Source A (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
-            "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
-            "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
-            "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
-            "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
-            "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-            "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
-            "disciplinary_focus": "CAMPAIGN EVOLUTION",
-            "question_badge": "CAMPAIGN EVOLUTION",
-            "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
-            "teacher_notes": {
-              "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-              "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
-            }
-          },
-          "sources": [
-            {
-              "id": "fbe_l7_src_a",
-              "letter": "A",
-              "type": "visual",
-              "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-              "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-              "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
-              "title": "Source A (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
-              "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
-              "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
-              "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
-              "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
-              "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-              "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
-              "disciplinary_focus": "CAMPAIGN EVOLUTION",
-              "question_badge": "CAMPAIGN EVOLUTION",
-              "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
-              "teacher_notes": {
-                "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-                "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
-              }
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Outlawing British slave ships in 1807 freed not one worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as <em>HMS Black Joke</em>, chased illegal slavers and freed 160,000 captives at sea. Even so, seven hundred thousand people remained trapped on British estates.</p>\n<p class=\"prose-p\">Hopes that planters would treat workers better on their own soon collapsed. In August 1823, ten thousand enslaved people in Demerara held a peaceful protest over rumoured freedom orders from London. Colonial troops shot hundreds unarmed, and missionary John Smith died in jail.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Outlawing British slave ships in 1807 freed not one worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as <em>HMS Black Joke</em>, chased illegal slavers and freed 160,000 captives at sea. Even so, seven hundred thousand people remained trapped on British estates.</p>\n<p class=\"prose-p\">Hopes that planters would treat workers better on their own soon collapsed. In August 1823, ten thousand enslaved people in Demerara held a peaceful protest over rumoured freedom orders from London. Colonial troops shot hundreds unarmed, and missionary John Smith died in jail.</p>"
-        },
-        {
-          "act": 2,
-          "title": "Sam Sharpe and the Jamaican Baptist War (1831–1832)",
-          "date": "Dec 1831 – Jan 1832",
-          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
-          "image_alt": "1833 hand-coloured lithograph by Adolphe Duperly titled Destruction of the Roehampton Estate January 1832 showing thick smoke rising from stone sugar buildings in St James Parish as enslaved rebels gather on the hillside",
-          "caption": "Adolphe Duperly, Destruction of the Roehampton Estate, January 1832 (Kingston, 1833, National Library of Jamaica) — the largest enslaved uprising in British Caribbean history.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Newspaper reports reaching Montego Bay showed enslaved Jamaicans that Parliament was debating their fate. Baptist deacon <strong>Samuel Sharpe</strong>, himself enslaved, used prayer meetings to plan a peaceful Christmas strike. Workers vowed not to cut sugar cane unless planters paid real wages.</p>\n<p class=\"prose-p\">Estate buildings burned on 27 December 1831, sparking the ten-day <strong>Baptist War</strong> across two hundred plantations as sixty thousand people rose. Troops killed 200 in fighting and hanged 344 prisoners. Before his execution in May 1832, Sharpe declared he preferred the gallows to slavery.</p>",
-          "source": {
-            "id": "fbe_l7_src_b",
-            "letter": "B",
-            "type": "visual",
             "src": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
             "image": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
             "image_alt": "Engraved 1823 survey map inscribed PART OF THE COLONY OF DEMERARA From Mahaica Creek ON THE EAST COAST, TO PLANTATION FRIENDSHIP by Joshua Bryant (Oct 21, 1823) showing narrow coastal sugar estates where 10,000 enslaved people rose in August 1823",
@@ -12360,8 +12303,8 @@ export default {
           },
           "sources": [
             {
-              "id": "fbe_l7_src_b",
-              "letter": "B",
+              "id": "fbe_l7_src_a",
+              "letter": "A",
               "type": "visual",
               "src": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
               "image": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
@@ -12380,6 +12323,65 @@ export default {
                 "source_context": "In August 1823, over 10,000 enslaved people across sixty side-by-side Demerara sugar estates locked managers up with minimal bloodshed to demand their rights, only for colonial militia to massacre hundreds and sentence missionary John Smith to death. Class Discussion: How did the contiguous strip-layout of coastal plantations visible on Bryant’s map help word of the strike spread overnight?",
                 "hinge_question": "How did the contiguous strip-layout of coastal plantations visible on Bryant’s map help word of the strike spread overnight?"
               }
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Outlawing British slave ships in 1807 freed not one worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as <em>HMS Black Joke</em>, chased illegal slavers and freed 160,000 captives at sea. Even so, seven hundred thousand people remained trapped on British estates.</p>\n<p class=\"prose-p\">Hopes that planters would treat workers better on their own soon collapsed. In August 1823, ten thousand enslaved people in Demerara held a peaceful protest over rumoured freedom orders from London. Colonial troops shot hundreds unarmed, and missionary John Smith died in jail.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Outlawing British slave ships in 1807 freed not one worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as <em>HMS Black Joke</em>, chased illegal slavers and freed 160,000 captives at sea. Even so, seven hundred thousand people remained trapped on British estates.</p>\n<p class=\"prose-p\">Hopes that planters would treat workers better on their own soon collapsed. In August 1823, ten thousand enslaved people in Demerara held a peaceful protest over rumoured freedom orders from London. Colonial troops shot hundreds unarmed, and missionary John Smith died in jail.</p>"
+        },
+        {
+          "act": 2,
+          "title": "Sam Sharpe and the Jamaican Baptist War (1831–1832)",
+          "date": "Dec 1831 – Jan 1832",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "image_alt": "1833 hand-coloured lithograph by Adolphe Duperly titled Destruction of the Roehampton Estate January 1832 showing thick smoke rising from stone sugar buildings in St James Parish as enslaved rebels gather on the hillside",
+          "caption": "Adolphe Duperly, Destruction of the Roehampton Estate, January 1832 (Kingston, 1833, National Library of Jamaica) — the largest enslaved uprising in British Caribbean history.",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Newspaper reports reaching Montego Bay showed enslaved Jamaicans that Parliament was debating their fate. Baptist deacon <strong>Samuel Sharpe</strong>, himself enslaved, used prayer meetings to plan a peaceful Christmas strike. Workers vowed not to cut sugar cane unless planters paid real wages.</p>\n<p class=\"prose-p\">Estate buildings burned on 27 December 1831, sparking the ten-day <strong>Baptist War</strong> across two hundred plantations as sixty thousand people rose. Troops killed 200 in fighting and hanged 344 prisoners. Before his execution in May 1832, Sharpe declared he preferred the gallows to slavery.</p>",
+          "source": {
+            "id": "fbe_l7_src_b",
+            "letter": "B",
+            "type": "written",
+            "text_type": "verbatim",
+            "title": "Source B (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
+            "text": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.”\n\n[Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel Sharpe in Montego Bay market square for leading 60,000 enslaved workers in the 1831–1832 Jamaican General Strike.]",
+            "caption": "Eyewitness prison conversation with Deacon Samuel Sharpe recorded in Montego Bay, Jamaica in May 1832 by Baptist missionary Henry Bleby, Death Struggles of Slavery (London, 1853).",
+            "citation": "Henry Bleby, Death Struggles of Slavery: Being a Narrative of Facts and Incidents, Which Occurred in a British Colony, During the Two Years Immediately Preceding Negro Emancipation (London, 1853), p. 118.",
+            "provenance": "Spoken by enslaved Baptist deacon and strike organiser Samuel Sharpe inside Montego Bay Gaol days before his public execution on 23 May 1832.",
+            "context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
+            "source_context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
+            "question_badge": "RESISTANCE FROM BELOW",
+            "disciplinary_focus": "RESISTANCE FROM BELOW",
+            "question": "Why did Samuel Sharpe’s words and the 60,000-strong Jamaican strike of 1831–1832 force the British Parliament to pass the 1833 Abolition Act?",
+            "model_answer": "Sharpe’s willingness to die rather than remain enslaved—backed by 60,000 strikers across 200 estates—convinced British MPs that planters could no longer hold Jamaica down by military terror and that delaying abolition would trigger a full Caribbean revolution.",
+            "teacher_notes": {
+              "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
+              "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
+            },
+            "studio_audio": "/audio/sources/first_british_empire/lesson_7_sB.mp3",
+            "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
+          },
+          "sources": [
+            {
+              "id": "fbe_l7_src_b",
+              "letter": "B",
+              "type": "written",
+              "text_type": "verbatim",
+              "title": "Source B (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
+              "text": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.”\n\n[Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel Sharpe in Montego Bay market square for leading 60,000 enslaved workers in the 1831–1832 Jamaican General Strike.]",
+              "caption": "Eyewitness prison conversation with Deacon Samuel Sharpe recorded in Montego Bay, Jamaica in May 1832 by Baptist missionary Henry Bleby, Death Struggles of Slavery (London, 1853).",
+              "citation": "Henry Bleby, Death Struggles of Slavery: Being a Narrative of Facts and Incidents, Which Occurred in a British Colony, During the Two Years Immediately Preceding Negro Emancipation (London, 1853), p. 118.",
+              "provenance": "Spoken by enslaved Baptist deacon and strike organiser Samuel Sharpe inside Montego Bay Gaol days before his public execution on 23 May 1832.",
+              "context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
+              "source_context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
+              "question_badge": "RESISTANCE FROM BELOW",
+              "disciplinary_focus": "RESISTANCE FROM BELOW",
+              "question": "Why did Samuel Sharpe’s words and the 60,000-strong Jamaican strike of 1831–1832 force the British Parliament to pass the 1833 Abolition Act?",
+              "model_answer": "Sharpe’s willingness to die rather than remain enslaved—backed by 60,000 strikers across 200 estates—convinced British MPs that planters could no longer hold Jamaica down by military terror and that delaying abolition would trigger a full Caribbean revolution.",
+              "teacher_notes": {
+                "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
+                "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
+              },
+              "studio_audio": "/audio/sources/first_british_empire/lesson_7_sB.mp3",
+              "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Newspaper reports reaching Montego Bay showed enslaved Jamaicans that Parliament was debating their fate. Baptist deacon <strong>Samuel Sharpe</strong>, himself enslaved, used prayer meetings to plan a peaceful Christmas strike. Workers vowed not to cut sugar cane unless planters paid real wages.</p>\n<p class=\"prose-p\">Estate buildings burned on 27 December 1831, sparking the ten-day <strong>Baptist War</strong> across two hundred plantations as sixty thousand people rose. Troops killed 200 in fighting and hanged 344 prisoners. Before his execution in May 1832, Sharpe declared he preferred the gallows to slavery.</p>",
@@ -12423,49 +12425,47 @@ export default {
           "source": {
             "id": "fbe_l7_src_c",
             "letter": "C",
-            "type": "written",
-            "text_type": "verbatim",
-            "title": "Source C (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
-            "text": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.”\n\n[Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel Sharpe in Montego Bay market square for leading 60,000 enslaved workers in the 1831–1832 Jamaican General Strike.]",
-            "caption": "Eyewitness prison conversation with Deacon Samuel Sharpe recorded in Montego Bay, Jamaica in May 1832 by Baptist missionary Henry Bleby, Death Struggles of Slavery (London, 1853).",
-            "citation": "Henry Bleby, Death Struggles of Slavery: Being a Narrative of Facts and Incidents, Which Occurred in a British Colony, During the Two Years Immediately Preceding Negro Emancipation (London, 1853), p. 118.",
-            "provenance": "Spoken by enslaved Baptist deacon and strike organiser Samuel Sharpe inside Montego Bay Gaol days before his public execution on 23 May 1832.",
-            "context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
-            "source_context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
-            "question_badge": "RESISTANCE FROM BELOW",
-            "disciplinary_focus": "RESISTANCE FROM BELOW",
-            "question": "Why did Samuel Sharpe’s words and the 60,000-strong Jamaican strike of 1831–1832 force the British Parliament to pass the 1833 Abolition Act?",
-            "model_answer": "Sharpe’s willingness to die rather than remain enslaved—backed by 60,000 strikers across 200 estates—convinced British MPs that planters could no longer hold Jamaica down by military terror and that delaying abolition would trigger a full Caribbean revolution.",
+            "type": "visual",
+            "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+            "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+            "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
+            "title": "Source C (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
+            "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
+            "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
+            "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
+            "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
+            "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+            "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
+            "disciplinary_focus": "CAMPAIGN EVOLUTION",
+            "question_badge": "CAMPAIGN EVOLUTION",
+            "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
             "teacher_notes": {
-              "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
-              "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
-            },
-            "studio_audio": "/audio/sources/first_british_empire/lesson_7_sC.mp3",
-            "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
+              "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+              "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
+            }
           },
           "sources": [
             {
               "id": "fbe_l7_src_c",
               "letter": "C",
-              "type": "written",
-              "text_type": "verbatim",
-              "title": "Source C (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
-              "text": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.”\n\n[Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel Sharpe in Montego Bay market square for leading 60,000 enslaved workers in the 1831–1832 Jamaican General Strike.]",
-              "caption": "Eyewitness prison conversation with Deacon Samuel Sharpe recorded in Montego Bay, Jamaica in May 1832 by Baptist missionary Henry Bleby, Death Struggles of Slavery (London, 1853).",
-              "citation": "Henry Bleby, Death Struggles of Slavery: Being a Narrative of Facts and Incidents, Which Occurred in a British Colony, During the Two Years Immediately Preceding Negro Emancipation (London, 1853), p. 118.",
-              "provenance": "Spoken by enslaved Baptist deacon and strike organiser Samuel Sharpe inside Montego Bay Gaol days before his public execution on 23 May 1832.",
-              "context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
-              "source_context": "Older British histories credited male Westminster MPs alone for the 1833 Abolition Act. Yet missionaries summoned from Jamaica told Parliament’s 1832 Select Committee that literate leaders like Samuel Sharpe would keep rising until slavery ended—forcing reluctant ministers to legislate before Britain lost Jamaica altogether.",
-              "question_badge": "RESISTANCE FROM BELOW",
-              "disciplinary_focus": "RESISTANCE FROM BELOW",
-              "question": "Why did Samuel Sharpe’s words and the 60,000-strong Jamaican strike of 1831–1832 force the British Parliament to pass the 1833 Abolition Act?",
-              "model_answer": "Sharpe’s willingness to die rather than remain enslaved—backed by 60,000 strikers across 200 estates—convinced British MPs that planters could no longer hold Jamaica down by military terror and that delaying abolition would trigger a full Caribbean revolution.",
+              "type": "visual",
+              "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+              "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+              "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
+              "title": "Source C (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
+              "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
+              "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
+              "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
+              "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
+              "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+              "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
+              "disciplinary_focus": "CAMPAIGN EVOLUTION",
+              "question_badge": "CAMPAIGN EVOLUTION",
+              "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
               "teacher_notes": {
-                "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
-                "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
-              },
-              "studio_audio": "/audio/sources/first_british_empire/lesson_7_sC.mp3",
-              "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
+                "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+                "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
+              }
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Planters burned Baptist chapels and blamed preachers, which backfired fiercely back in Britain. Missionary William Knibb returned in 1832 and warned packed halls that slavery could never survive in peace. Women’s groups led by Quaker writer Elizabeth Heyrick demanded freedom at once, not slow reform.</p>\n<p class=\"prose-p\">Power inside Parliament also shifted when the 1832 Great Reform Act cut fifty-six rotten boroughs held by absentee sugar barons. Over 1.3 million Britons signed petitions, including 187,000 women on one giant scroll. Guided by MP Thomas Fowell Buxton, Parliament passed the 1833 <strong>Slavery Abolition Act</strong>.</p>",
@@ -12756,28 +12756,6 @@ export default {
           "id": "fbe_l7_src_a",
           "letter": "A",
           "type": "visual",
-          "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-          "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
-          "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
-          "title": "Source A (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
-          "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
-          "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
-          "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
-          "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
-          "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-          "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
-          "disciplinary_focus": "CAMPAIGN EVOLUTION",
-          "question_badge": "CAMPAIGN EVOLUTION",
-          "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
-          "teacher_notes": {
-            "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
-            "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
-          }
-        },
-        {
-          "id": "fbe_l7_src_b",
-          "letter": "B",
-          "type": "visual",
           "src": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
           "image": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
           "image_alt": "Engraved 1823 survey map inscribed PART OF THE COLONY OF DEMERARA From Mahaica Creek ON THE EAST COAST, TO PLANTATION FRIENDSHIP by Joshua Bryant (Oct 21, 1823) showing narrow coastal sugar estates where 10,000 enslaved people rose in August 1823",
@@ -12797,11 +12775,11 @@ export default {
           }
         },
         {
-          "id": "fbe_l7_src_c",
-          "letter": "C",
+          "id": "fbe_l7_src_b",
+          "letter": "B",
           "type": "written",
           "text_type": "verbatim",
-          "title": "Source C (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
+          "title": "Source B (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
           "text": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.”\n\n[Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel Sharpe in Montego Bay market square for leading 60,000 enslaved workers in the 1831–1832 Jamaican General Strike.]",
           "caption": "Eyewitness prison conversation with Deacon Samuel Sharpe recorded in Montego Bay, Jamaica in May 1832 by Baptist missionary Henry Bleby, Death Struggles of Slavery (London, 1853).",
           "citation": "Henry Bleby, Death Struggles of Slavery: Being a Narrative of Facts and Incidents, Which Occurred in a British Colony, During the Two Years Immediately Preceding Negro Emancipation (London, 1853), p. 118.",
@@ -12816,8 +12794,30 @@ export default {
             "source_context": "Sharpe initially planned a peaceful post-Christmas sit-down strike demanding half the going wage rate to cut ripe sugar cane. Colonial reprisals killed over 500 Jamaicans, yet missionary testimony to Parliament’s 1832 inquiries made Sharpe’s defiance impossible to ignore. **Class Discussion:** Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?",
             "hinge_question": "Did Parliament pass the 1833 Act out of sudden moral generosity, or because Samuel Sharpe made slavery ungovernable?"
           },
-          "studio_audio": "/audio/sources/first_british_empire/lesson_7_sC.mp3",
+          "studio_audio": "/audio/sources/first_british_empire/lesson_7_sB.mp3",
           "studio_voice_label": "Deacon Samuel Sharpe’s Final Wor…"
+        },
+        {
+          "id": "fbe_l7_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+          "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+          "image_alt": "1838 copper anti-slavery token inscribed AM I NOT A WOMAN & A SISTER dated 1838 depicting a kneeling chained enslaved woman looking upward",
+          "title": "Source C (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
+          "caption": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation.",
+          "citation": "Numismatic / Abolitionist Token Collection (HT-81 / Low 54, dated 1838). Public Domain.",
+          "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive Apprenticeship.",
+          "context": "In 1824, Quaker pamphlet writer Elizabeth Heyrick challenged male parliamentary leaders who favoured slow \"gradual\" reform, rallying Ladies’ Anti-Slavery Associations across Britain to demand immediate, unconditional emancipation.",
+          "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+          "question": "What does this 1838 token reveal about how British women’s societies reshaped the anti-slavery campaign after 1824?",
+          "disciplinary_focus": "CAMPAIGN EVOLUTION",
+          "question_badge": "CAMPAIGN EVOLUTION",
+          "model_answer": "By centring enslaved women and organising independent Ladies’ Associations, female activists pushed reluctant male politicians from cautious \"gradual\" reform toward immediate emancipation and ending Apprenticeship in 1838.",
+          "teacher_notes": {
+            "source_context": "Led by Quaker campaigner Elizabeth Heyrick in 1824, British women’s anti-slavery associations broke with cautious male MPs by demanding immediate emancipation and gathering over 1.3 million signatures in 1833. Class Discussion: Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?",
+            "hinge_question": "Why did female campaigners focus specifically on the suffering of enslaved mothers and daughters?"
+          }
         },
         {
           "id": "fbe_l7_src_d",
@@ -13226,8 +13226,8 @@ export default {
                 "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
                 "time": "14m",
                 "label": "Sources A–B Investigation",
-                "instruction": "Interrogate Source A (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source B (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3.",
-                "activity": "Interrogate Source A (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source B (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3."
+                "instruction": "Interrogate Source C (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source A (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source C (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source A (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (8 mins)",
@@ -13253,8 +13253,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
                 "time": "14m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook p. 16 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source C (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\").",
-                "activity": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook p. 16 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source C (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\")."
+                "instruction": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook p. 16 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source B (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\").",
+                "activity": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook p. 16 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source B (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\")."
               },
               {
                 "phase": "Phase 3: Capstone Myth & Agency Audit (p. 17) (10 mins)",

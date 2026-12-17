@@ -25,45 +25,6 @@
     ]
   },
   "l1_collapse_of_democracy_sB": {
-    "dur": 25.87,
-    "sentences": [
-      [
-        0.25,
-        6.69
-      ],
-      [
-        7.62,
-        11.84
-      ],
-      [
-        12.62,
-        19.08
-      ],
-      [
-        20.07,
-        25.59
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sC": {
-    "dur": 18.54,
-    "sentences": [
-      [
-        0.08,
-        18.24
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sD": {
-    "dur": 15.02,
-    "sentences": [
-      [
-        0.08,
-        14.72
-      ]
-    ]
-  },
-  "l1_collapse_of_democracy_sE": {
     "dur": 38.54,
     "sentences": [
       [
@@ -85,6 +46,45 @@
       [
         28.03,
         38.22
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sC": {
+    "dur": 25.87,
+    "sentences": [
+      [
+        0.25,
+        6.69
+      ],
+      [
+        7.62,
+        11.84
+      ],
+      [
+        12.62,
+        19.08
+      ],
+      [
+        20.07,
+        25.59
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sD": {
+    "dur": 15.02,
+    "sentences": [
+      [
+        0.08,
+        14.72
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sE": {
+    "dur": 18.54,
+    "sentences": [
+      [
+        0.08,
+        18.24
       ]
     ]
   },
@@ -118,11 +118,11 @@
     ]
   },
   "l2_appeasement_road_to_war_sB": {
-    "dur": 19.56,
+    "dur": 17.82,
     "sentences": [
       [
-        0.33,
-        19.26
+        0.08,
+        17.5
       ]
     ]
   },
@@ -148,15 +148,6 @@
     ]
   },
   "l2_appeasement_road_to_war_sD": {
-    "dur": 17.82,
-    "sentences": [
-      [
-        0.08,
-        17.5
-      ]
-    ]
-  },
-  "l2_appeasement_road_to_war_sE": {
     "dur": 13.94,
     "sentences": [
       [
@@ -165,7 +156,25 @@
       ]
     ]
   },
+  "l2_appeasement_road_to_war_sE": {
+    "dur": 19.56,
+    "sentences": [
+      [
+        0.33,
+        19.26
+      ]
+    ]
+  },
   "l3_1940_survival_and_blitz_sA": {
+    "dur": 15.38,
+    "sentences": [
+      [
+        0.18,
+        15.05
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sB": {
     "dur": 21.51,
     "sentences": [
       [
@@ -182,25 +191,7 @@
       ]
     ]
   },
-  "l3_1940_survival_and_blitz_sB": {
-    "dur": 15.38,
-    "sentences": [
-      [
-        0.18,
-        15.05
-      ]
-    ]
-  },
   "l3_1940_survival_and_blitz_sC": {
-    "dur": 16.59,
-    "sentences": [
-      [
-        0.08,
-        16.19
-      ]
-    ]
-  },
-  "l3_1940_survival_and_blitz_sD": {
     "dur": 29.9,
     "sentences": [
       [
@@ -225,6 +216,15 @@
       ]
     ]
   },
+  "l3_1940_survival_and_blitz_sD": {
+    "dur": 16.59,
+    "sentences": [
+      [
+        0.08,
+        16.19
+      ]
+    ]
+  },
   "l3_1940_survival_and_blitz_sE": {
     "dur": 20.84,
     "sentences": [
@@ -235,32 +235,15 @@
     ]
   },
   "l4_global_turning_points_sA": {
-    "dur": 22.42,
+    "dur": 13.39,
     "sentences": [
       [
-        0.08,
-        7.34
-      ],
-      [
-        8.57,
-        13.45
-      ],
-      [
-        14.6,
-        21.84
+        0.27,
+        13.09
       ]
     ]
   },
   "l4_global_turning_points_sB": {
-    "dur": 17.29,
-    "sentences": [
-      [
-        0.08,
-        17
-      ]
-    ]
-  },
-  "l4_global_turning_points_sC": {
     "dur": 25.54,
     "sentences": [
       [
@@ -277,12 +260,29 @@
       ]
     ]
   },
-  "l4_global_turning_points_sD": {
-    "dur": 13.39,
+  "l4_global_turning_points_sC": {
+    "dur": 17.29,
     "sentences": [
       [
-        0.27,
-        13.09
+        0.08,
+        17
+      ]
+    ]
+  },
+  "l4_global_turning_points_sD": {
+    "dur": 22.42,
+    "sentences": [
+      [
+        0.08,
+        7.34
+      ],
+      [
+        8.57,
+        13.45
+      ],
+      [
+        14.6,
+        21.84
       ]
     ]
   },
@@ -347,23 +347,6 @@
     ]
   },
   "l5_empire_commonwealth_victory_sD": {
-    "dur": 25.21,
-    "sentences": [
-      [
-        0.08,
-        5.65
-      ],
-      [
-        6.44,
-        16.82
-      ],
-      [
-        17.73,
-        24.89
-      ]
-    ]
-  },
-  "l5_empire_commonwealth_victory_sE": {
     "dur": 30.65,
     "sentences": [
       [
@@ -380,7 +363,33 @@
       ]
     ]
   },
+  "l5_empire_commonwealth_victory_sE": {
+    "dur": 25.21,
+    "sentences": [
+      [
+        0.08,
+        5.65
+      ],
+      [
+        6.44,
+        16.82
+      ],
+      [
+        17.73,
+        24.89
+      ]
+    ]
+  },
   "l6_pacific_atomic_aftermath_sA": {
+    "dur": 17.32,
+    "sentences": [
+      [
+        0.23,
+        17.03
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sB": {
     "dur": 16.67,
     "sentences": [
       [
@@ -390,23 +399,6 @@
       [
         12.51,
         16.36
-      ]
-    ]
-  },
-  "l6_pacific_atomic_aftermath_sB": {
-    "dur": 24.1,
-    "sentences": [
-      [
-        0.08,
-        12.85
-      ],
-      [
-        13.31,
-        18.3
-      ],
-      [
-        19.14,
-        23.74
       ]
     ]
   },
@@ -428,11 +420,19 @@
     ]
   },
   "l6_pacific_atomic_aftermath_sD": {
-    "dur": 17.32,
+    "dur": 24.1,
     "sentences": [
       [
-        0.23,
-        17.03
+        0.08,
+        12.85
+      ],
+      [
+        13.31,
+        18.3
+      ],
+      [
+        19.14,
+        23.74
       ]
     ]
   },

@@ -52,201 +52,6 @@
       ]
     ]
   },
-  "l2_montgomery_little_rock_sA": {
-    "dur": 12.21,
-    "sentences": [
-      [
-        0.08,
-        11.92
-      ]
-    ]
-  },
-  "l2_montgomery_little_rock_sB": {
-    "dur": 18.19,
-    "sentences": [
-      [
-        0.25,
-        7.87
-      ],
-      [
-        8.7,
-        17.91
-      ]
-    ]
-  },
-  "l2_montgomery_little_rock_sC": {
-    "dur": 11.29,
-    "sentences": [
-      [
-        0.08,
-        3.09
-      ],
-      [
-        3.74,
-        10.95
-      ]
-    ]
-  },
-  "l2_montgomery_little_rock_sD": {
-    "dur": 15,
-    "sentences": [
-      [
-        0.25,
-        4.9
-      ],
-      [
-        5.95,
-        6.67
-      ],
-      [
-        6.83,
-        14.66
-      ]
-    ]
-  },
-  "l2_montgomery_little_rock_sE": {
-    "dur": 16.87,
-    "sentences": [
-      [
-        0.08,
-        5.16
-      ],
-      [
-        6.02,
-        16.49
-      ]
-    ]
-  },
-  "l3_sit_ins_freedom_rides_sA": {
-    "dur": 12.75,
-    "sentences": [
-      [
-        0.08,
-        12.45
-      ]
-    ]
-  },
-  "l3_sit_ins_freedom_rides_sB": {
-    "dur": 11.73,
-    "sentences": [
-      [
-        0.08,
-        3.38
-      ],
-      [
-        4.07,
-        5.56
-      ],
-      [
-        6.42,
-        8.74
-      ],
-      [
-        9.68,
-        11.42
-      ]
-    ]
-  },
-  "l3_sit_ins_freedom_rides_sC": {
-    "dur": 16.11,
-    "sentences": [
-      [
-        0.22,
-        7.25
-      ],
-      [
-        7.79,
-        15.81
-      ]
-    ]
-  },
-  "l3_sit_ins_freedom_rides_sD": {
-    "dur": 15.83,
-    "sentences": [
-      [
-        0.08,
-        10.85
-      ],
-      [
-        11.86,
-        15.53
-      ]
-    ]
-  },
-  "l3_sit_ins_freedom_rides_sE": {
-    "dur": 14.67,
-    "sentences": [
-      [
-        0.08,
-        14.26
-      ]
-    ]
-  },
-  "l4_birmingham_march_washington_sA": {
-    "dur": 15.06,
-    "sentences": [
-      [
-        0.08,
-        3.37
-      ],
-      [
-        4.33,
-        7.11
-      ],
-      [
-        8.39,
-        14.72
-      ]
-    ]
-  },
-  "l4_birmingham_march_washington_sB": {
-    "dur": 16.61,
-    "sentences": [
-      [
-        0.08,
-        3.57
-      ],
-      [
-        4.5,
-        16.27
-      ]
-    ]
-  },
-  "l4_birmingham_march_washington_sC": {
-    "dur": 12.5,
-    "sentences": [
-      [
-        0.08,
-        6.54
-      ],
-      [
-        6.99,
-        12.19
-      ]
-    ]
-  },
-  "l4_birmingham_march_washington_sD": {
-    "dur": 15.02,
-    "sentences": [
-      [
-        0.08,
-        14.09
-      ]
-    ]
-  },
-  "l4_birmingham_march_washington_sE": {
-    "dur": 21.93,
-    "sentences": [
-      [
-        0.08,
-        13.96
-      ],
-      [
-        14.51,
-        21.61
-      ]
-    ]
-  },
   "l5_selma_voting_rights_sA": {
     "dur": 18.3,
     "sentences": [
@@ -320,6 +125,201 @@
       ]
     ]
   },
+  "l2_montgomery_little_rock_sA": {
+    "dur": 18.19,
+    "sentences": [
+      [
+        0.25,
+        7.87
+      ],
+      [
+        8.7,
+        17.91
+      ]
+    ]
+  },
+  "l2_montgomery_little_rock_sB": {
+    "dur": 11.29,
+    "sentences": [
+      [
+        0.08,
+        3.09
+      ],
+      [
+        3.74,
+        10.95
+      ]
+    ]
+  },
+  "l2_montgomery_little_rock_sC": {
+    "dur": 15,
+    "sentences": [
+      [
+        0.25,
+        4.9
+      ],
+      [
+        5.95,
+        6.67
+      ],
+      [
+        6.83,
+        14.66
+      ]
+    ]
+  },
+  "l2_montgomery_little_rock_sD": {
+    "dur": 16.87,
+    "sentences": [
+      [
+        0.08,
+        5.16
+      ],
+      [
+        6.02,
+        16.49
+      ]
+    ]
+  },
+  "l2_montgomery_little_rock_sE": {
+    "dur": 12.21,
+    "sentences": [
+      [
+        0.08,
+        11.92
+      ]
+    ]
+  },
+  "l3_sit_ins_freedom_rides_sA": {
+    "dur": 12.75,
+    "sentences": [
+      [
+        0.08,
+        12.45
+      ]
+    ]
+  },
+  "l3_sit_ins_freedom_rides_sB": {
+    "dur": 16.11,
+    "sentences": [
+      [
+        0.22,
+        7.25
+      ],
+      [
+        7.79,
+        15.81
+      ]
+    ]
+  },
+  "l3_sit_ins_freedom_rides_sC": {
+    "dur": 15.83,
+    "sentences": [
+      [
+        0.08,
+        10.85
+      ],
+      [
+        11.86,
+        15.53
+      ]
+    ]
+  },
+  "l3_sit_ins_freedom_rides_sD": {
+    "dur": 11.73,
+    "sentences": [
+      [
+        0.08,
+        3.38
+      ],
+      [
+        4.07,
+        5.56
+      ],
+      [
+        6.42,
+        8.74
+      ],
+      [
+        9.68,
+        11.42
+      ]
+    ]
+  },
+  "l3_sit_ins_freedom_rides_sE": {
+    "dur": 14.67,
+    "sentences": [
+      [
+        0.08,
+        14.26
+      ]
+    ]
+  },
+  "l4_birmingham_march_washington_sA": {
+    "dur": 15.06,
+    "sentences": [
+      [
+        0.08,
+        3.37
+      ],
+      [
+        4.33,
+        7.11
+      ],
+      [
+        8.39,
+        14.72
+      ]
+    ]
+  },
+  "l4_birmingham_march_washington_sB": {
+    "dur": 16.61,
+    "sentences": [
+      [
+        0.08,
+        3.57
+      ],
+      [
+        4.5,
+        16.27
+      ]
+    ]
+  },
+  "l4_birmingham_march_washington_sC": {
+    "dur": 15.02,
+    "sentences": [
+      [
+        0.08,
+        14.09
+      ]
+    ]
+  },
+  "l4_birmingham_march_washington_sD": {
+    "dur": 12.5,
+    "sentences": [
+      [
+        0.08,
+        6.54
+      ],
+      [
+        6.99,
+        12.19
+      ]
+    ]
+  },
+  "l4_birmingham_march_washington_sE": {
+    "dur": 21.93,
+    "sentences": [
+      [
+        0.08,
+        13.96
+      ],
+      [
+        14.51,
+        21.61
+      ]
+    ]
+  },
   "l6_malcolm_x_black_power_sA": {
     "dur": 12.34,
     "sentences": [
@@ -343,6 +343,15 @@
     ]
   },
   "l6_malcolm_x_black_power_sC": {
+    "dur": 18.65,
+    "sentences": [
+      [
+        0.22,
+        17.5
+      ]
+    ]
+  },
+  "l6_malcolm_x_black_power_sD": {
     "dur": 23.38,
     "sentences": [
       [
@@ -383,15 +392,6 @@
       ]
     ]
   },
-  "l6_malcolm_x_black_power_sD": {
-    "dur": 18.65,
-    "sentences": [
-      [
-        0.22,
-        17.5
-      ]
-    ]
-  },
   "l6_malcolm_x_black_power_sE": {
     "dur": 21.07,
     "sentences": [
@@ -410,6 +410,15 @@
     ]
   },
   "l7_global_protest_bristol_mexico_sA": {
+    "dur": 16.77,
+    "sentences": [
+      [
+        0.08,
+        16.45
+      ]
+    ]
+  },
+  "l7_global_protest_bristol_mexico_sB": {
     "dur": 19.08,
     "sentences": [
       [
@@ -423,15 +432,6 @@
       [
         11.61,
         18.75
-      ]
-    ]
-  },
-  "l7_global_protest_bristol_mexico_sB": {
-    "dur": 16.77,
-    "sentences": [
-      [
-        0.08,
-        16.45
       ]
     ]
   },
@@ -449,19 +449,6 @@
     ]
   },
   "l7_global_protest_bristol_mexico_sD": {
-    "dur": 20.06,
-    "sentences": [
-      [
-        0.21,
-        5.96
-      ],
-      [
-        6.21,
-        19.77
-      ]
-    ]
-  },
-  "l7_global_protest_bristol_mexico_sE": {
     "dur": 19.17,
     "sentences": [
       [
@@ -475,6 +462,19 @@
       [
         9.3,
         18.88
+      ]
+    ]
+  },
+  "l7_global_protest_bristol_mexico_sE": {
+    "dur": 20.06,
+    "sentences": [
+      [
+        0.21,
+        5.96
+      ],
+      [
+        6.21,
+        19.77
       ]
     ]
   }

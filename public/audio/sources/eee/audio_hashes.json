@@ -1,27 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_1_sD": {
-      "hash": "88731c9c2faf51dd",
-      "bytes": 116492,
-      "voiceKey": "male_historian",
-      "badge": "Royal Commission of the Peace an…",
-      "updatedAt": "2026-11-23T23:02:27.616Z"
-    },
-    "lesson_1_2_sC": {
-      "hash": "6a72d7067eef6c22",
-      "bytes": 110348,
-      "voiceKey": "male_historian",
-      "badge": "Sir William Cecil's Confidential…",
-      "updatedAt": "2026-11-23T23:02:27.986Z"
-    },
-    "lesson_1_2_sE": {
-      "hash": "d182ec680df1151c",
-      "bytes": 93740,
-      "voiceKey": "male_historian",
-      "badge": "Papal Dispatch of Pope Pius IV C…",
-      "updatedAt": "2026-11-23T23:02:28.365Z"
-    },
     "lesson_1_3_sB": {
       "hash": "fae0df5d90ea8a0c",
       "bytes": 116300,
@@ -42,20 +21,6 @@
       "voiceKey": "male_historian",
       "badge": "Sir William Cecil's Privy Counci…",
       "updatedAt": "2026-11-23T23:02:29.656Z"
-    },
-    "lesson_2_2_sE": {
-      "hash": "c211cf95ccd41122",
-      "bytes": 119948,
-      "voiceKey": "male_historian",
-      "badge": "The Duke of Parma's Dispatch to…",
-      "updatedAt": "2026-11-23T23:02:30.106Z"
-    },
-    "lesson_2_4_sD": {
-      "hash": "21cd50ae8b407514",
-      "bytes": 211340,
-      "voiceKey": "male_historian",
-      "badge": "Duke of Medina Sidonia's Post-Ac…",
-      "updatedAt": "2026-11-23T23:02:30.694Z"
     },
     "lesson_3_1_sB": {
       "hash": "ba81ffd46f5be541",
@@ -99,61 +64,12 @@
       "badge": "Spanish Ambassador Bernardino de…",
       "updatedAt": "2026-11-23T23:02:36.054Z"
     },
-    "lesson_1_4_sD": {
-      "hash": "556ac6b5e0d4c0fd",
-      "bytes": 125132,
-      "voiceKey": "female_historian",
-      "badge": "The Disputed Casket Letters Prod…",
-      "updatedAt": "2026-11-23T23:08:48.991Z"
-    },
-    "lesson_1_4_sE": {
-      "hash": "f2ef2285b050e6b9",
-      "bytes": 117548,
-      "voiceKey": "female_historian",
-      "badge": "Sir Ralph Sadler's Confidential…",
-      "updatedAt": "2026-11-23T23:08:49.413Z"
-    },
-    "lesson_2_3_sB": {
-      "hash": "2714932aa52e5d01",
-      "bytes": 123020,
-      "voiceKey": "female_historian",
-      "badge": "Terms of the Anglo-Dutch Treaty…",
-      "updatedAt": "2026-11-23T23:08:51.599Z"
-    },
-    "lesson_2_3_sC": {
-      "hash": "2ae4fd613e441e6b",
-      "bytes": 128588,
-      "voiceKey": "female_historian",
-      "badge": "Queen Elizabeth I’s Furious Lett…",
-      "updatedAt": "2026-11-23T23:08:52.066Z"
-    },
-    "lesson_2_3_sD": {
-      "hash": "53f9e1f599297282",
-      "bytes": 138572,
-      "voiceKey": "female_historian",
-      "badge": "Sir Francis Drake’s Dispatch to…",
-      "updatedAt": "2026-11-23T23:08:52.517Z"
-    },
-    "lesson_1_1_sC": {
-      "hash": "91acdce57c7710ef",
-      "bytes": 142892,
-      "voiceKey": "female_historian",
-      "badge": "John Knox (1558)",
-      "updatedAt": "2026-11-23T23:08:55.205Z"
-    },
     "lesson_1_3_sA": {
       "hash": "fb4160d3c75bb62c",
       "bytes": 98540,
       "voiceKey": "female_historian",
       "badge": "Bishop John Jewel on the Crucifi…",
       "updatedAt": "2026-11-23T23:08:56.691Z"
-    },
-    "lesson_1_4_sC": {
-      "hash": "fd0c9af7a99c9f58",
-      "bytes": 123308,
-      "voiceKey": "female_historian",
-      "badge": "The Deed of Abdication Extorted…",
-      "updatedAt": "2026-11-23T23:08:57.703Z"
     },
     "lesson_3_2_sE": {
       "hash": "8b9c23813b2fbab3",
@@ -162,13 +78,6 @@
       "badge": "Parliamentary Statute (1576)",
       "updatedAt": "2026-11-24T19:57:09.746Z"
     },
-    "lesson_1_1_sB": {
-      "hash": "588327a2523e1fd7",
-      "bytes": 77420,
-      "voiceKey": "male_historian",
-      "badge": "Sir William Cecil’s Accession Da…",
-      "updatedAt": "2026-12-14T10:25:31.229Z"
-    },
     "lesson_2_1_sB": {
       "hash": "9a36ed81a9638dbe",
       "bytes": 73868,
@@ -176,47 +85,12 @@
       "badge": "Indictment and Trial Record of t…",
       "updatedAt": "2026-12-14T10:25:31.586Z"
     },
-    "lesson_2_2_sA": {
-      "hash": "c6e9c9731135e6a9",
-      "bytes": 72812,
-      "voiceKey": "male_historian",
-      "badge": "Robert Dudley (1584)",
-      "updatedAt": "2026-12-14T10:25:31.914Z"
-    },
-    "lesson_2_2_sB": {
-      "hash": "7c46ffa21261ede6",
-      "bytes": 89324,
-      "voiceKey": "male_historian",
-      "badge": "Eyewitness Account of Drake’s Ra…",
-      "updatedAt": "2026-12-14T10:25:32.286Z"
-    },
-    "lesson_2_2_sC": {
-      "hash": "b1c033c70d6981d1",
-      "bytes": 68972,
-      "voiceKey": "male_historian",
-      "badge": "Sir John Hawkins’s Account of th…",
-      "updatedAt": "2026-12-14T10:25:32.700Z"
-    },
-    "lesson_2_3_sE": {
-      "hash": "3e316ea5a3dba93b",
-      "bytes": 66956,
-      "voiceKey": "male_historian",
-      "badge": "Duke of Parma’s Secret Warning t…",
-      "updatedAt": "2026-12-14T10:25:33.050Z"
-    },
     "lesson_3_3_sD": {
       "hash": "566d4af9b8bbabe7",
       "bytes": 96524,
       "voiceKey": "male_historian",
       "badge": "Richard Hakluyt on Drake’s Circu…",
       "updatedAt": "2026-12-14T10:25:33.446Z"
-    },
-    "lesson_1_4_sA": {
-      "hash": "2c672ac23d157dd8",
-      "bytes": 79340,
-      "voiceKey": "female_historian",
-      "badge": "Mary",
-      "updatedAt": "2026-12-14T10:25:36.790Z"
     },
     "lesson_2_1_sA": {
       "hash": "05559e34da0d2db7",
@@ -231,6 +105,132 @@
       "voiceKey": "female_historian",
       "badge": "Anthony Babington’s Coded Letter…",
       "updatedAt": "2026-12-14T10:25:37.540Z"
+    },
+    "lesson_1_1_sA": {
+      "hash": "588327a2523e1fd7",
+      "bytes": 77420,
+      "voiceKey": "male_historian",
+      "badge": "Sir William Cecil’s Accession Da…",
+      "updatedAt": "2026-12-14T10:25:31.229Z"
+    },
+    "lesson_1_1_sC": {
+      "hash": "91acdce57c7710ef",
+      "bytes": 142892,
+      "voiceKey": "female_historian",
+      "badge": "John Knox (1558)",
+      "updatedAt": "2026-11-23T23:08:55.205Z"
+    },
+    "lesson_1_1_sD": {
+      "hash": "88731c9c2faf51dd",
+      "bytes": 116492,
+      "voiceKey": "male_historian",
+      "badge": "Royal Commission of the Peace an…",
+      "updatedAt": "2026-11-23T23:02:27.616Z"
+    },
+    "lesson_1_2_sD": {
+      "hash": "6a72d7067eef6c22",
+      "bytes": 110348,
+      "voiceKey": "male_historian",
+      "badge": "Sir William Cecil's Confidential…",
+      "updatedAt": "2026-11-23T23:02:27.986Z"
+    },
+    "lesson_1_2_sE": {
+      "hash": "d182ec680df1151c",
+      "bytes": 93740,
+      "voiceKey": "male_historian",
+      "badge": "Papal Dispatch of Pope Pius IV C…",
+      "updatedAt": "2026-11-23T23:02:28.365Z"
+    },
+    "lesson_1_4_sA": {
+      "hash": "2c672ac23d157dd8",
+      "bytes": 79340,
+      "voiceKey": "female_historian",
+      "badge": "Mary",
+      "updatedAt": "2026-12-14T10:25:36.790Z"
+    },
+    "lesson_1_4_sB": {
+      "hash": "556ac6b5e0d4c0fd",
+      "bytes": 125132,
+      "voiceKey": "female_historian",
+      "badge": "The Disputed Casket Letters Prod…",
+      "updatedAt": "2026-11-23T23:08:48.991Z"
+    },
+    "lesson_1_4_sC": {
+      "hash": "fd0c9af7a99c9f58",
+      "bytes": 123308,
+      "voiceKey": "female_historian",
+      "badge": "The Deed of Abdication Extorted…",
+      "updatedAt": "2026-11-23T23:08:57.703Z"
+    },
+    "lesson_1_4_sE": {
+      "hash": "f2ef2285b050e6b9",
+      "bytes": 117548,
+      "voiceKey": "female_historian",
+      "badge": "Sir Ralph Sadler's Confidential…",
+      "updatedAt": "2026-11-23T23:08:49.413Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "c211cf95ccd41122",
+      "bytes": 119948,
+      "voiceKey": "male_historian",
+      "badge": "The Duke of Parma's Dispatch to…",
+      "updatedAt": "2026-11-23T23:02:30.106Z"
+    },
+    "lesson_2_2_sB": {
+      "hash": "b1c033c70d6981d1",
+      "bytes": 68972,
+      "voiceKey": "male_historian",
+      "badge": "Sir John Hawkins’s Account of th…",
+      "updatedAt": "2026-12-14T10:25:32.700Z"
+    },
+    "lesson_2_2_sD": {
+      "hash": "7c46ffa21261ede6",
+      "bytes": 89324,
+      "voiceKey": "male_historian",
+      "badge": "Eyewitness Account of Drake’s Ra…",
+      "updatedAt": "2026-12-14T10:25:32.286Z"
+    },
+    "lesson_2_2_sE": {
+      "hash": "c6e9c9731135e6a9",
+      "bytes": 72812,
+      "voiceKey": "male_historian",
+      "badge": "Robert Dudley (1584)",
+      "updatedAt": "2026-12-14T10:25:31.914Z"
+    },
+    "lesson_2_3_sA": {
+      "hash": "2714932aa52e5d01",
+      "bytes": 123020,
+      "voiceKey": "female_historian",
+      "badge": "Terms of the Anglo-Dutch Treaty…",
+      "updatedAt": "2026-11-23T23:08:51.599Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "2ae4fd613e441e6b",
+      "bytes": 128588,
+      "voiceKey": "female_historian",
+      "badge": "Queen Elizabeth I’s Furious Lett…",
+      "updatedAt": "2026-11-23T23:08:52.066Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "3e316ea5a3dba93b",
+      "bytes": 66956,
+      "voiceKey": "male_historian",
+      "badge": "Duke of Parma’s Secret Warning t…",
+      "updatedAt": "2026-12-14T10:25:33.050Z"
+    },
+    "lesson_2_3_sE": {
+      "hash": "53f9e1f599297282",
+      "bytes": 138572,
+      "voiceKey": "female_historian",
+      "badge": "Sir Francis Drake’s Dispatch to…",
+      "updatedAt": "2026-11-23T23:08:52.517Z"
+    },
+    "lesson_2_4_sA": {
+      "hash": "21cd50ae8b407514",
+      "bytes": 211340,
+      "voiceKey": "male_historian",
+      "badge": "Duke of Medina Sidonia's Post-Ac…",
+      "updatedAt": "2026-11-23T23:02:30.694Z"
     },
     "lesson_3_4_sA": {
       "hash": "78f82ec24fd6604e",
