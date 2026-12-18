@@ -256,7 +256,10 @@
               "text": "Artefact note: Look closely at the horizontal bands across this cracked tan tablet. A temple scribe rolled tiny standing figures across damp mud and pressed neat wedge-shaped reed marks to count barley.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sA.mp3",
               "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…",
-              "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?"
+              "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?",
+              "target_stage": 1,
+              "evidential_move": "Compares Early River Valley Writing",
+              "story_bridge": "While Egypt grew along the Nile, farmers in Ancient Sumer pressed wedge marks into river clay to count barley."
             }
           ]
         },
@@ -291,7 +294,10 @@
               "text": "Artefact note: Follow the long sloping wooden beam from the gardener's hands up past the leafy fruit trees to its rounded back end. Below his bare feet sits a collared brown dog beside lotus-filled water.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3",
               "studio_voice_label": "Tomb of Ipuy Wall Painting of an…",
-              "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?"
+              "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?",
+              "target_stage": 2,
+              "evidential_move": "Explains Wooden Lever Nile Irrigation",
+              "story_bridge": "Matching the story of Nile ditches, this tomb painting shows a gardener swinging a heavy shaduf water lever."
             }
           ]
         },
@@ -326,7 +332,10 @@
               "text": "Artefact note: This close-up carving on dark green siltstone shows a barefoot royal attendant carrying a small washing pot and woven sandals beneath a flower sign, walking right behind the giant figure on the palette.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sC.mp3",
               "studio_voice_label": "Detail of King Narmer’s Royal Sa…",
-              "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?"
+              "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?",
+              "target_stage": 3,
+              "evidential_move": "Marks Pharaoh's Sacred Early Status",
+              "story_bridge": "Carved on the Narmer Palette, a barefoot attendant carries King Narmer's sandals behind the king who united Egypt."
             }
           ]
         }
@@ -352,7 +361,10 @@
           "text": "Artefact note: Look closely at the horizontal bands across this cracked tan tablet. A temple scribe rolled tiny standing figures across damp mud and pressed neat wedge-shaped reed marks to count barley.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sA.mp3",
           "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…",
-          "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?"
+          "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?",
+          "target_stage": 1,
+          "evidential_move": "Compares Early River Valley Writing",
+          "story_bridge": "While Egypt grew along the Nile, farmers in Ancient Sumer pressed wedge marks into river clay to count barley."
         },
         {
           "id": "ks2_ancient_egypt_l1_src_b",
@@ -374,7 +386,10 @@
           "text": "Artefact note: Follow the long sloping wooden beam from the gardener's hands up past the leafy fruit trees to its rounded back end. Below his bare feet sits a collared brown dog beside lotus-filled water.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3",
           "studio_voice_label": "Tomb of Ipuy Wall Painting of an…",
-          "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?"
+          "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?",
+          "target_stage": 2,
+          "evidential_move": "Explains Wooden Lever Nile Irrigation",
+          "story_bridge": "Matching the story of Nile ditches, this tomb painting shows a gardener swinging a heavy shaduf water lever."
         },
         {
           "id": "ks2_ancient_egypt_l1_src_c",
@@ -396,7 +411,10 @@
           "text": "Artefact note: This close-up carving on dark green siltstone shows a barefoot royal attendant carrying a small washing pot and woven sandals beneath a flower sign, walking right behind the giant figure on the palette.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sC.mp3",
           "studio_voice_label": "Detail of King Narmer’s Royal Sa…",
-          "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?"
+          "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?",
+          "target_stage": 3,
+          "evidential_move": "Marks Pharaoh's Sacred Early Status",
+          "story_bridge": "Carved on the Narmer Palette, a barefoot attendant carries King Narmer's sandals behind the king who united Egypt."
         }
       ],
       "causal_domino_spine": {
@@ -1260,7 +1278,10 @@
               "text": "Artefact note: Notice the flat, pale top surface and rough, shell-speckled sides of this thick yellow-brown Giza limestone block. Even one single stone from Khufu's tomb weighs as much as a family car.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sA.mp3",
               "studio_voice_label": "Single Cut Limestone Block from…",
-              "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?"
+              "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?",
+              "target_stage": 1,
+              "evidential_move": "Measures Giant Pyramid Building Scale",
+              "story_bridge": "Khufu's Great Pyramid used over two million heavy limestone blocks like this one, stacked smoothly flat without modern cranes."
             }
           ]
         },
@@ -1295,7 +1316,10 @@
               "text": "Artefact note: Trace this solid metal bar from its narrow, flattened striking end on the left to its gently curved cutting edge on the right, now speckled green after thousands of years.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sB.mp3",
               "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…",
-              "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?"
+              "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?",
+              "target_stage": 2,
+              "evidential_move": "Reveals Soft Copper Quarry Tools",
+              "story_bridge": "With no iron tools yet, quarry masons hammered simple copper chisels like this one to shape every limestone block."
             }
           ]
         },
@@ -1330,7 +1354,10 @@
               "text": "Artefact note: Carved from glossy dark diorite stone, Pharaoh Khafre sits bolt upright wearing a pleated kilt and royal headcloth. Look right behind his neck, where carved bird wings curve around his head.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sC.mp3",
               "studio_voice_label": "Carved Diorite Statue of Pharaoh…",
-              "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?"
+              "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?",
+              "target_stage": 3,
+              "evidential_move": "Links Living Pharaohs To Horus",
+              "story_bridge": "Just as the Great Sphinx linked Khafre to Horus, this dark stone statue shows the falcon god guarding him."
             }
           ]
         }
@@ -1356,7 +1383,10 @@
           "text": "Artefact note: Notice the flat, pale top surface and rough, shell-speckled sides of this thick yellow-brown Giza limestone block. Even one single stone from Khufu's tomb weighs as much as a family car.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sA.mp3",
           "studio_voice_label": "Single Cut Limestone Block from…",
-          "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?"
+          "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?",
+          "target_stage": 1,
+          "evidential_move": "Measures Giant Pyramid Building Scale",
+          "story_bridge": "Khufu's Great Pyramid used over two million heavy limestone blocks like this one, stacked smoothly flat without modern cranes."
         },
         {
           "id": "ks2_ancient_egypt_l2_src_b",
@@ -1378,7 +1408,10 @@
           "text": "Artefact note: Trace this solid metal bar from its narrow, flattened striking end on the left to its gently curved cutting edge on the right, now speckled green after thousands of years.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sB.mp3",
           "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…",
-          "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?"
+          "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?",
+          "target_stage": 2,
+          "evidential_move": "Reveals Soft Copper Quarry Tools",
+          "story_bridge": "With no iron tools yet, quarry masons hammered simple copper chisels like this one to shape every limestone block."
         },
         {
           "id": "ks2_ancient_egypt_l2_src_c",
@@ -1400,7 +1433,10 @@
           "text": "Artefact note: Carved from glossy dark diorite stone, Pharaoh Khafre sits bolt upright wearing a pleated kilt and royal headcloth. Look right behind his neck, where carved bird wings curve around his head.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sC.mp3",
           "studio_voice_label": "Carved Diorite Statue of Pharaoh…",
-          "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?"
+          "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?",
+          "target_stage": 3,
+          "evidential_move": "Links Living Pharaohs To Horus",
+          "story_bridge": "Just as the Great Sphinx linked Khafre to Horus, this dark stone statue shows the falcon god guarding him."
         }
       ],
       "causal_domino_spine": {
@@ -2242,7 +2278,7 @@
             {
               "id": "ks2_ancient_egypt_l3_src_a",
               "letter": "A",
-              "source_letter": "B",
+              "source_letter": "A",
               "type": "written",
               "src": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
               "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
@@ -2259,7 +2295,10 @@
               "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
               "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
-              "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?"
+              "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?",
+              "target_stage": 1,
+              "evidential_move": "Shows How Trained Scribes Organised",
+              "story_bridge": "Near the top of Egypt's social pyramid, skilled scribes wrote neat black columns and red headings on papyrus scrolls."
             }
           ],
           "concept_widget": {
@@ -2307,7 +2346,7 @@
             {
               "id": "ks2_ancient_egypt_l3_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
               "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
@@ -2324,7 +2363,10 @@
               "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
               "studio_voice_label": "Glazed Blue Faience Senet Game B…",
-              "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?"
+              "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?",
+              "target_stage": 2,
+              "evidential_move": "Reveals Wealthy Family Board Games",
+              "story_bridge": "After hot days in mud-brick towns, wealthy families played thirty-square Senet games on bright glazed boards like this."
             }
           ]
         },
@@ -2342,7 +2384,7 @@
             {
               "id": "ks2_ancient_egypt_l3_src_c",
               "letter": "C",
-              "source_letter": "A",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
               "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
@@ -2359,7 +2401,10 @@
               "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
               "studio_voice_label": "The Rosetta Stone Carved in Thre…",
-              "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
+              "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+              "target_stage": 3,
+              "evidential_move": "Unlocks Lost Hieroglyphs By Comparison",
+              "story_bridge": "Found in 1799 with three matching scripts, this dark stone gave Champollion the key to unlock Egyptian hieroglyphs."
             }
           ]
         }
@@ -2368,7 +2413,7 @@
         {
           "id": "ks2_ancient_egypt_l3_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "written",
           "src": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
           "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
@@ -2385,12 +2430,15 @@
           "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
           "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
-          "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?"
+          "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?",
+          "target_stage": 1,
+          "evidential_move": "Shows How Trained Scribes Organised",
+          "story_bridge": "Near the top of Egypt's social pyramid, skilled scribes wrote neat black columns and red headings on papyrus scrolls."
         },
         {
           "id": "ks2_ancient_egypt_l3_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
           "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
@@ -2407,12 +2455,15 @@
           "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
           "studio_voice_label": "Glazed Blue Faience Senet Game B…",
-          "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?"
+          "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?",
+          "target_stage": 2,
+          "evidential_move": "Reveals Wealthy Family Board Games",
+          "story_bridge": "After hot days in mud-brick towns, wealthy families played thirty-square Senet games on bright glazed boards like this."
         },
         {
           "id": "ks2_ancient_egypt_l3_src_c",
           "letter": "C",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
           "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
@@ -2429,7 +2480,10 @@
           "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
           "studio_voice_label": "The Rosetta Stone Carved in Thre…",
-          "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
+          "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+          "target_stage": 3,
+          "evidential_move": "Unlocks Lost Hieroglyphs By Comparison",
+          "story_bridge": "Found in 1799 with three matching scripts, this dark stone gave Champollion the key to unlock Egyptian hieroglyphs."
         }
       ],
       "causal_domino_spine": {
@@ -3310,7 +3364,10 @@
               "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
               "studio_voice_label": "Bronze & Gold-Leaf Statue of Anu…",
-              "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?"
+              "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?",
+              "target_stage": 1,
+              "evidential_move": "Shows Awe For Tomb Guardians",
+              "story_bridge": "Matching stories of jackal-headed Anubis guarding tombs, this bronze statue shows a tiny worshipper kneeling before the tall god."
             }
           ]
         },
@@ -3345,25 +3402,15 @@
               "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
               "studio_voice_label": "Carved Limestone Canopic Jar wit…",
-              "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "The Book of the Dead & Weighing the Heart",
-          "text": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
-          "content": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
-          "image": "/units/ks2_ancient_egypt/assets/dendera_hathor_temple_corridor.jpg",
-          "image_alt": "Carved sandstone temple corridor at Dendera covered from floor to ceiling in sacred Egyptian reliefs",
-          "caption": "Carved stone temple walls at Dendera showing pharaohs and priests making offerings to Egypt’s gods and goddesses.",
-          "image_caption": "Carved stone temple walls at Dendera showing pharaohs and priests making offerings to Egypt’s gods and goddesses.",
-          "isReversed": false,
-          "sources": [
+              "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?",
+              "target_stage": 2,
+              "evidential_move": "Protects Dried Organs For Eternity",
+              "story_bridge": "During seventy-day mummification, priests dried soft organs in natron salt and sealed them inside carved limestone jars like this."
+            },
             {
               "id": "ks2_ancient_egypt_l4_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
               "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
@@ -3380,9 +3427,25 @@
               "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
               "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
-              "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?"
+              "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?",
+              "target_stage": 2,
+              "evidential_move": "Prepares Helpers For Afterlife Farming",
+              "story_bridge": "Alongside Canopic jars inside the tomb, wealthy families tucked blue clay shabti figures to farm wheat for them."
             }
           ],
+          "pair_bridge": "Stone organ jar vs clay afterlife helper"
+        },
+        {
+          "act": 3,
+          "title": "The Book of the Dead & Weighing the Heart",
+          "text": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
+          "content": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
+          "image": "/units/ks2_ancient_egypt/assets/dendera_hathor_temple_corridor.jpg",
+          "image_alt": "Carved sandstone temple corridor at Dendera covered from floor to ceiling in sacred Egyptian reliefs",
+          "caption": "Carved stone temple walls at Dendera showing pharaohs and priests making offerings to Egypt’s gods and goddesses.",
+          "image_caption": "Carved stone temple walls at Dendera showing pharaohs and priests making offerings to Egypt’s gods and goddesses.",
+          "isReversed": false,
+          "sources": [],
           "concept_widget": {
             "discussion_prompt": "How might believing in Weighing the Heart change how Egyptians treated others?",
             "sides": {
@@ -3435,7 +3498,10 @@
           "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
           "studio_voice_label": "Bronze & Gold-Leaf Statue of Anu…",
-          "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?"
+          "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?",
+          "target_stage": 1,
+          "evidential_move": "Shows Awe For Tomb Guardians",
+          "story_bridge": "Matching stories of jackal-headed Anubis guarding tombs, this bronze statue shows a tiny worshipper kneeling before the tall god."
         },
         {
           "id": "ks2_ancient_egypt_l4_src_b",
@@ -3457,12 +3523,15 @@
           "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
           "studio_voice_label": "Carved Limestone Canopic Jar wit…",
-          "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?"
+          "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?",
+          "target_stage": 2,
+          "evidential_move": "Protects Dried Organs For Eternity",
+          "story_bridge": "During seventy-day mummification, priests dried soft organs in natron salt and sealed them inside carved limestone jars like this."
         },
         {
           "id": "ks2_ancient_egypt_l4_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
           "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
@@ -3479,7 +3548,10 @@
           "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
           "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
-          "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?"
+          "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?",
+          "target_stage": 2,
+          "evidential_move": "Prepares Helpers For Afterlife Farming",
+          "story_bridge": "Alongside Canopic jars inside the tomb, wealthy families tucked blue clay shabti figures to farm wheat for them."
         }
       ],
       "causal_domino_spine": {
@@ -4347,7 +4419,10 @@
               "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
               "studio_voice_label": "Seated Limestone Statue of Femal…",
-              "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?"
+              "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
+              "target_stage": 1,
+              "evidential_move": "Claims Kingly Symbols For Queen",
+              "story_bridge": "Crowned full pharaoh around 1479 BC, Hatshepsut ordered statues showing herself in a king's striped headcloth and royal kilt."
             }
           ]
         },
@@ -4382,7 +4457,10 @@
               "text": "Artefact note: Original mineral paint still glows after three thousand years on this sculpted limestone portrait, from the red-and-green ribbon around her tall flat-topped crown down to the rows of petals across her shoulders.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sB.mp3",
               "studio_voice_label": "Painted Limestone Bust of Queen…",
-              "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?"
+              "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?",
+              "target_stage": 2,
+              "evidential_move": "Captures Royal Power At Amarna",
+              "story_bridge": "Crafted in Amarna by sculptor Thutmose, this painted limestone bust wears a unique blue crown showing Nefertiti's royal power."
             }
           ]
         },
@@ -4400,7 +4478,7 @@
             {
               "id": "ks2_ancient_egypt_l5_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg",
               "image": "/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg",
@@ -4417,7 +4495,10 @@
               "text": "Artefact note: Tiny wedge-shaped signs fill this cracked terracotta clay tablet and its smaller matching corner fragment below. Its carved lines record King Hattusili and Pharaoh Ramesses promising: \"He is a brother to me, and I am a brother to him.\"",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sC.mp3",
               "studio_voice_label": "Baked Clay Tablet of the Kadesh…",
-              "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?"
+              "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?",
+              "target_stage": 3,
+              "evidential_move": "Tests Temple Boasts Against Diplomacy",
+              "story_bridge": "Years after Ramesses II raced chariots at Kadesh, this baked clay tablet recorded the world's oldest surviving peace treaty."
             }
           ]
         }
@@ -4443,7 +4524,10 @@
           "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
           "studio_voice_label": "Seated Limestone Statue of Femal…",
-          "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?"
+          "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
+          "target_stage": 1,
+          "evidential_move": "Claims Kingly Symbols For Queen",
+          "story_bridge": "Crowned full pharaoh around 1479 BC, Hatshepsut ordered statues showing herself in a king's striped headcloth and royal kilt."
         },
         {
           "id": "ks2_ancient_egypt_l5_src_b",
@@ -4465,12 +4549,15 @@
           "text": "Artefact note: Original mineral paint still glows after three thousand years on this sculpted limestone portrait, from the red-and-green ribbon around her tall flat-topped crown down to the rows of petals across her shoulders.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sB.mp3",
           "studio_voice_label": "Painted Limestone Bust of Queen…",
-          "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?"
+          "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?",
+          "target_stage": 2,
+          "evidential_move": "Captures Royal Power At Amarna",
+          "story_bridge": "Crafted in Amarna by sculptor Thutmose, this painted limestone bust wears a unique blue crown showing Nefertiti's royal power."
         },
         {
           "id": "ks2_ancient_egypt_l5_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg",
           "image": "/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg",
@@ -4487,7 +4574,10 @@
           "text": "Artefact note: Tiny wedge-shaped signs fill this cracked terracotta clay tablet and its smaller matching corner fragment below. Its carved lines record King Hattusili and Pharaoh Ramesses promising: \"He is a brother to me, and I am a brother to him.\"",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sC.mp3",
           "studio_voice_label": "Baked Clay Tablet of the Kadesh…",
-          "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?"
+          "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?",
+          "target_stage": 3,
+          "evidential_move": "Tests Temple Boasts Against Diplomacy",
+          "story_bridge": "Years after Ramesses II raced chariots at Kadesh, this baked clay tablet recorded the world's oldest surviving peace treaty."
         }
       ],
       "causal_domino_spine": {
@@ -5330,7 +5420,7 @@
             {
               "id": "ks2_ancient_egypt_l6_src_a",
               "letter": "A",
-              "source_letter": "B",
+              "source_letter": "A",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
               "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
@@ -5347,7 +5437,10 @@
               "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
               "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
-              "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
+              "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
+              "target_stage": 1,
+              "evidential_move": "Reveals Intimate Palace Life Inside",
+              "story_bridge": "Hidden under rubble inside Valley tomb KV62, Tutankhamun's golden throne preserved a quiet royal scene for three thousand years."
             }
           ]
         },
@@ -5365,7 +5458,7 @@
             {
               "id": "ks2_ancient_egypt_l6_src_b",
               "letter": "B",
-              "source_letter": "D",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
               "image": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
@@ -5382,7 +5475,10 @@
               "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
               "studio_voice_label": "Silver Coin Stamped with Queen C…",
-              "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
+              "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+              "target_stage": 2,
+              "evidential_move": "Counters Roman Stories With Coins",
+              "story_bridge": "Long before Rome defeated her fleet in 30 BC, Cleopatra VII stamped strong silver coins to show her own rule."
             }
           ]
         },
@@ -5400,7 +5496,7 @@
             {
               "id": "ks2_ancient_egypt_l6_src_c",
               "letter": "C",
-              "source_letter": "A",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
               "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
@@ -5417,7 +5513,10 @@
               "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
               "studio_voice_label": "1923 Photograph of Howard Carter…",
-              "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
+              "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+              "target_stage": 3,
+              "evidential_move": "Highlights Teamwork Inside KV62 Dig",
+              "story_bridge": "Once Hussein Abdel Rassoul found KV62's steps in 1922, Egyptian specialists and Howard Carter carefully braced every fragile treasure."
             }
           ]
         }
@@ -5426,7 +5525,7 @@
         {
           "id": "ks2_ancient_egypt_l6_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
           "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
@@ -5443,12 +5542,15 @@
           "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
           "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
-          "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
+          "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
+          "target_stage": 1,
+          "evidential_move": "Reveals Intimate Palace Life Inside",
+          "story_bridge": "Hidden under rubble inside Valley tomb KV62, Tutankhamun's golden throne preserved a quiet royal scene for three thousand years."
         },
         {
           "id": "ks2_ancient_egypt_l6_src_b",
           "letter": "B",
-          "source_letter": "D",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
           "image": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
@@ -5465,12 +5567,15 @@
           "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
           "studio_voice_label": "Silver Coin Stamped with Queen C…",
-          "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
+          "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+          "target_stage": 2,
+          "evidential_move": "Counters Roman Stories With Coins",
+          "story_bridge": "Long before Rome defeated her fleet in 30 BC, Cleopatra VII stamped strong silver coins to show her own rule."
         },
         {
           "id": "ks2_ancient_egypt_l6_src_c",
           "letter": "C",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
           "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
@@ -5487,7 +5592,10 @@
           "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
           "studio_voice_label": "1923 Photograph of Howard Carter…",
-          "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
+          "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+          "target_stage": 3,
+          "evidential_move": "Highlights Teamwork Inside KV62 Dig",
+          "story_bridge": "Once Hussein Abdel Rassoul found KV62's steps in 1922, Egyptian specialists and Howard Carter carefully braced every fragile treasure."
         }
       ],
       "causal_domino_spine": {

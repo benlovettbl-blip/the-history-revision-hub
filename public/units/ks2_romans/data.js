@@ -240,7 +240,10 @@ window.UNIT_DATA = {
               "model_answer": "Green grass now covers old chalk walls, while wooden fences, gates, and roundhouses rotted away long ago. Only the giant earth banks and deep ditch survive today.",
               "text": "Artefact note: Green grass now covers these towering chalk-and-earth banks and the deep V-shaped ditch curving between them high above the Dorset countryside, dug out by hand over two thousand years ago.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_1_sA.mp3",
-              "studio_voice_label": "Giant Earth Ramparts of Maiden C…"
+              "studio_voice_label": "Giant Earth Ramparts of Maiden C…",
+              "target_stage": 1,
+              "evidential_move": "Reads Surviving Hilltop Earth Defences",
+              "story_bridge": "Built by Iron Age tribes to guard herds and grain, Maiden Castle's grassy banks still tower above Dorset today."
             }
           ]
         },
@@ -273,7 +276,10 @@ window.UNIT_DATA = {
               "model_answer": "Source B has wattle-and-daub walls of woven hazel sticks and clay under a steep straw roof that shed rain. Leaving no chimney stopped wind blowing sparks onto dry thatch, while smoke cured meat overhead.",
               "text": "Artefact note: Red-and-black painted swirls decorate the low circular whitewashed walls beside the sturdy timber doorway, while a thick cone roof rises to a tight peak without any hole at the top.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_1_sB.mp3",
-              "studio_voice_label": "Reconstructed Iron Age Thatched…"
+              "studio_voice_label": "Reconstructed Iron Age Thatched…",
+              "target_stage": 2,
+              "evidential_move": "Tests How Roundhouses Held Warmth",
+              "story_bridge": "Guided by ancient post-holes, builders reconstructed this wattle-and-daub roundhouse to show how thatch held warmth without a chimney."
             }
           ]
         },
@@ -291,7 +297,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l1_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "hybrid",
               "src": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
               "image": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
@@ -307,7 +313,10 @@ window.UNIT_DATA = {
               "text": "Julius Caesar (54 BC): \"The cattle [are] very numerous. For money they use bronze, or gold coins... In Britain tin is produced, and iron... All the Britons dye themselves with woad, which produces a bluish colour, to look terrible in fight.\"<br><br><strong>In plain words:</strong> Britons keep huge herds of cattle, mine tin and iron, and use gold coins. Before battle, warriors paint their skin blue with woad to scare enemies!",
               "provenance": "Celtic gold stater coin paired with Julius Caesar, The Gallic War (54 BC).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_1_sC.mp3",
-              "studio_voice_label": "Iron Age Gold Stater Coin & Juli…"
+              "studio_voice_label": "Iron Age Gold Stater Coin & Juli…",
+              "target_stage": 3,
+              "evidential_move": "Balances Roman Tales With Coins",
+              "story_bridge": "Matching stories of Britain's rich trade, this gold stater coin supports Caesar's notes about British tin, cattle, and wealth."
             }
           ]
         }
@@ -331,7 +340,10 @@ window.UNIT_DATA = {
           "model_answer": "Green grass now covers old chalk walls, while wooden fences, gates, and roundhouses rotted away long ago. Only the giant earth banks and deep ditch survive today.",
           "text": "Artefact note: Green grass now covers these towering chalk-and-earth banks and the deep V-shaped ditch curving between them high above the Dorset countryside, dug out by hand over two thousand years ago.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_1_sA.mp3",
-          "studio_voice_label": "Giant Earth Ramparts of Maiden C…"
+          "studio_voice_label": "Giant Earth Ramparts of Maiden C…",
+          "target_stage": 1,
+          "evidential_move": "Reads Surviving Hilltop Earth Defences",
+          "story_bridge": "Built by Iron Age tribes to guard herds and grain, Maiden Castle's grassy banks still tower above Dorset today."
         },
         {
           "id": "ks2_romans_l1_src_b",
@@ -351,12 +363,15 @@ window.UNIT_DATA = {
           "model_answer": "Source B has wattle-and-daub walls of woven hazel sticks and clay under a steep straw roof that shed rain. Leaving no chimney stopped wind blowing sparks onto dry thatch, while smoke cured meat overhead.",
           "text": "Artefact note: Red-and-black painted swirls decorate the low circular whitewashed walls beside the sturdy timber doorway, while a thick cone roof rises to a tight peak without any hole at the top.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_1_sB.mp3",
-          "studio_voice_label": "Reconstructed Iron Age Thatched…"
+          "studio_voice_label": "Reconstructed Iron Age Thatched…",
+          "target_stage": 2,
+          "evidential_move": "Tests How Roundhouses Held Warmth",
+          "story_bridge": "Guided by ancient post-holes, builders reconstructed this wattle-and-daub roundhouse to show how thatch held warmth without a chimney."
         },
         {
           "id": "ks2_romans_l1_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "hybrid",
           "src": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
           "image": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
@@ -372,7 +387,10 @@ window.UNIT_DATA = {
           "text": "Julius Caesar (54 BC): \"The cattle [are] very numerous. For money they use bronze, or gold coins... In Britain tin is produced, and iron... All the Britons dye themselves with woad, which produces a bluish colour, to look terrible in fight.\"<br><br><strong>In plain words:</strong> Britons keep huge herds of cattle, mine tin and iron, and use gold coins. Before battle, warriors paint their skin blue with woad to scare enemies!",
           "provenance": "Celtic gold stater coin paired with Julius Caesar, The Gallic War (54 BC).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_1_sC.mp3",
-          "studio_voice_label": "Iron Age Gold Stater Coin & Juli…"
+          "studio_voice_label": "Iron Age Gold Stater Coin & Juli…",
+          "target_stage": 3,
+          "evidential_move": "Balances Roman Tales With Coins",
+          "story_bridge": "Matching stories of Britain's rich trade, this gold stater coin supports Caesar's notes about British tin, cattle, and wealth."
         }
       ],
       "causal_domino_spine": {
@@ -1235,7 +1253,10 @@ window.UNIT_DATA = {
               "model_answer": "Roman sculptors smoothed his face and hid his real-life limp and stutter. Marble busts showed emperors looking strong and calm rather than ordinary.",
               "text": "Artefact note: Carved from smooth white marble nearly two thousand years ago, this portrait bust shows a bareheaded Emperor Claudius with neat forward-combed curls, a serious brow, and a calm, steady gaze.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_2_sA.mp3",
-              "studio_voice_label": "Roman Marble Bust of Emperor Cla…"
+              "studio_voice_label": "Roman Marble Bust of Emperor Cla…",
+              "target_stage": 1,
+              "evidential_move": "Spots Sculpted Imperial Image Making",
+              "story_bridge": "Because Roman senators doubted Claudius, sculptors carved smooth marble portraits hiding his limp to show a calm ruler."
             }
           ]
         },
@@ -1268,7 +1289,10 @@ window.UNIT_DATA = {
               "model_answer": "Source B uses curved iron bands fastened onto flexible leather straps inside. They stopped enemy spears and swords while bending smoothly so soldiers could march 20 miles a day and dig camps.",
               "text": "Artefact note: Gleaming horizontal iron bands wrap around the chest beneath layered shoulder plates and a crested brass helmet with cheek-guards, all laced up the front with leather ties and brass hooks.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_2_sB.mp3",
-              "studio_voice_label": "Corbridge-Type Lorica Segmentata…"
+              "studio_voice_label": "Corbridge-Type Lorica Segmentata…",
+              "target_stage": 2,
+              "evidential_move": "Explains Flexible Strip Armour Design",
+              "story_bridge": "Ready to form a testudo shield wall, legionaries wore hinged iron strip armour that bent easily on long marches."
             }
           ]
         },
@@ -1286,7 +1310,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l2_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "hybrid",
               "src": "/units/ks2_romans/assets/richborough_roman_fort.jpg",
               "image": "/units/ks2_romans/assets/richborough_roman_fort.jpg",
@@ -1302,7 +1326,10 @@ window.UNIT_DATA = {
               "text": "Cassius Dio: \"The soldiers were complaining at carrying on a campaign outside the limits of the known world... Plautius first defeated Caratacus... Claudius himself now joined the expedition, including even elephants; he crossed the Thames and captured Camulodunum.\"<br><br><strong>In plain words:</strong> At first, frightened Roman soldiers grumbled about sailing across the sea to Britain. After General Plautius beat Caratacus, Emperor Claudius arrived with war elephants to capture Colchester!",
               "provenance": "Richborough Roman Fort (Kent) paired with Cassius Dio, Roman History (c. AD 215).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_2_sC.mp3",
-              "studio_voice_label": "Richborough Roman Fort (Kent) &…"
+              "studio_voice_label": "Richborough Roman Fort (Kent) &…",
+              "target_stage": 3,
+              "evidential_move": "Pairs Landing Ditches With History",
+              "story_bridge": "Richborough's grassy ditches mark where General Plautius landed in AD 43 before Claudius arrived with tall war elephants."
             }
           ]
         }
@@ -1326,7 +1353,10 @@ window.UNIT_DATA = {
           "model_answer": "Roman sculptors smoothed his face and hid his real-life limp and stutter. Marble busts showed emperors looking strong and calm rather than ordinary.",
           "text": "Artefact note: Carved from smooth white marble nearly two thousand years ago, this portrait bust shows a bareheaded Emperor Claudius with neat forward-combed curls, a serious brow, and a calm, steady gaze.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_2_sA.mp3",
-          "studio_voice_label": "Roman Marble Bust of Emperor Cla…"
+          "studio_voice_label": "Roman Marble Bust of Emperor Cla…",
+          "target_stage": 1,
+          "evidential_move": "Spots Sculpted Imperial Image Making",
+          "story_bridge": "Because Roman senators doubted Claudius, sculptors carved smooth marble portraits hiding his limp to show a calm ruler."
         },
         {
           "id": "ks2_romans_l2_src_b",
@@ -1346,12 +1376,15 @@ window.UNIT_DATA = {
           "model_answer": "Source B uses curved iron bands fastened onto flexible leather straps inside. They stopped enemy spears and swords while bending smoothly so soldiers could march 20 miles a day and dig camps.",
           "text": "Artefact note: Gleaming horizontal iron bands wrap around the chest beneath layered shoulder plates and a crested brass helmet with cheek-guards, all laced up the front with leather ties and brass hooks.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_2_sB.mp3",
-          "studio_voice_label": "Corbridge-Type Lorica Segmentata…"
+          "studio_voice_label": "Corbridge-Type Lorica Segmentata…",
+          "target_stage": 2,
+          "evidential_move": "Explains Flexible Strip Armour Design",
+          "story_bridge": "Ready to form a testudo shield wall, legionaries wore hinged iron strip armour that bent easily on long marches."
         },
         {
           "id": "ks2_romans_l2_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "hybrid",
           "src": "/units/ks2_romans/assets/richborough_roman_fort.jpg",
           "image": "/units/ks2_romans/assets/richborough_roman_fort.jpg",
@@ -1367,7 +1400,10 @@ window.UNIT_DATA = {
           "text": "Cassius Dio: \"The soldiers were complaining at carrying on a campaign outside the limits of the known world... Plautius first defeated Caratacus... Claudius himself now joined the expedition, including even elephants; he crossed the Thames and captured Camulodunum.\"<br><br><strong>In plain words:</strong> At first, frightened Roman soldiers grumbled about sailing across the sea to Britain. After General Plautius beat Caratacus, Emperor Claudius arrived with war elephants to capture Colchester!",
           "provenance": "Richborough Roman Fort (Kent) paired with Cassius Dio, Roman History (c. AD 215).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_2_sC.mp3",
-          "studio_voice_label": "Richborough Roman Fort (Kent) &…"
+          "studio_voice_label": "Richborough Roman Fort (Kent) &…",
+          "target_stage": 3,
+          "evidential_move": "Pairs Landing Ditches With History",
+          "story_bridge": "Richborough's grassy ditches mark where General Plautius landed in AD 43 before Claudius arrived with tall war elephants."
         }
       ],
       "causal_domino_spine": {
@@ -2208,7 +2244,10 @@ window.UNIT_DATA = {
               "text": "Tacitus: \"Prasutagus, king of the Iceni, had named the emperor his heir along with his two daughters... Kingdom and household were alike plundered like prizes of war... Boudicca, with her daughters in a chariot, cried: 'I am avenging lost freedom!'\"<br><br><strong>In plain words:</strong> King Prasutagus shared his riches with Rome to keep his family safe, but greedy Roman officers stole Iceni homes anyway. Queen Boudicca rode out in her chariot to fight back for freedom!",
               "provenance": "Westminster Boudicca monument paired with Tacitus, Annals (c. AD 115).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_3_sA.mp3",
-              "studio_voice_label": "Statue of Boudicca in Her Chario…"
+              "studio_voice_label": "Statue of Boudicca in Her Chario…",
+              "target_stage": 1,
+              "evidential_move": "Separates Later Art From Sources",
+              "story_bridge": "Written by Roman historian Tacitus, this account explains how greedy tax men broke Prasutagus's will and angered Boudicca."
             }
           ]
         },
@@ -2226,7 +2265,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l3_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "visual",
               "src": "/units/ks2_romans/assets/roman_britain_map_ks2.png",
               "image": "/units/ks2_romans/assets/roman_britain_map_ks2.png",
@@ -2241,7 +2280,10 @@ window.UNIT_DATA = {
               "model_answer": "Iceni lands lay right beside Camulodunum and Londinium in the south-east. Roman legions stationed up near Deva had to march all the way down Watling Street.",
               "text": "Artefact note: Trace the dashed brown line of Watling Street running diagonally across yellow Roman Britannia from Richborough, Londinium, and Verulamium in the south-east up towards Deva near north Wales.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_3_sB.mp3",
-              "studio_voice_label": "Map of Roman Britain"
+              "studio_voice_label": "Map of Roman Britain",
+              "target_stage": 2,
+              "evidential_move": "Maps Distance And Road Strategy",
+              "story_bridge": "While Governor Suetonius marched back from faraway Anglesey along Watling Street, Boudicca's rebels burned Colchester, London, and St Albans."
             }
           ]
         },
@@ -2259,7 +2301,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l3_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "visual",
               "src": "/units/ks2_romans/assets/roman_wall_londinium_tower_hill.jpg",
               "image": "/units/ks2_romans/assets/roman_wall_londinium_tower_hill.jpg",
@@ -2274,7 +2316,10 @@ window.UNIT_DATA = {
               "model_answer": "Underground, diggers uncover a scorching red clay destruction layer of ash and melted pots from AD 60. Above ground, Source C shows the strong stone and red-tile walls Rome built around rebuilt Londinium.",
               "text": "Artefact note: Standing beside green grass at Tower Hill in modern London, rows of grey stone blocks are still bound with pale Roman mortar and neat horizontal bands of flat orange-red clay tiles.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_3_sC.mp3",
-              "studio_voice_label": "Rebuilt Roman Stone & Red-Tile W…"
+              "studio_voice_label": "Rebuilt Roman Stone & Red-Tile W…",
+              "target_stage": 3,
+              "evidential_move": "Links Underground Ash To Walls",
+              "story_bridge": "After defeating Boudicca at Watling Street and seeing Londinium's burnt clay layer, Rome wrapped the rebuilt city in stone."
             }
           ],
           "concept_widget": {
@@ -2326,12 +2371,15 @@ window.UNIT_DATA = {
           "text": "Tacitus: \"Prasutagus, king of the Iceni, had named the emperor his heir along with his two daughters... Kingdom and household were alike plundered like prizes of war... Boudicca, with her daughters in a chariot, cried: 'I am avenging lost freedom!'\"<br><br><strong>In plain words:</strong> King Prasutagus shared his riches with Rome to keep his family safe, but greedy Roman officers stole Iceni homes anyway. Queen Boudicca rode out in her chariot to fight back for freedom!",
           "provenance": "Westminster Boudicca monument paired with Tacitus, Annals (c. AD 115).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_3_sA.mp3",
-          "studio_voice_label": "Statue of Boudicca in Her Chario…"
+          "studio_voice_label": "Statue of Boudicca in Her Chario…",
+          "target_stage": 1,
+          "evidential_move": "Separates Later Art From Sources",
+          "story_bridge": "Written by Roman historian Tacitus, this account explains how greedy tax men broke Prasutagus's will and angered Boudicca."
         },
         {
           "id": "ks2_romans_l3_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_romans/assets/roman_britain_map_ks2.png",
           "image": "/units/ks2_romans/assets/roman_britain_map_ks2.png",
@@ -2346,12 +2394,15 @@ window.UNIT_DATA = {
           "model_answer": "Iceni lands lay right beside Camulodunum and Londinium in the south-east. Roman legions stationed up near Deva had to march all the way down Watling Street.",
           "text": "Artefact note: Trace the dashed brown line of Watling Street running diagonally across yellow Roman Britannia from Richborough, Londinium, and Verulamium in the south-east up towards Deva near north Wales.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_3_sB.mp3",
-          "studio_voice_label": "Map of Roman Britain"
+          "studio_voice_label": "Map of Roman Britain",
+          "target_stage": 2,
+          "evidential_move": "Maps Distance And Road Strategy",
+          "story_bridge": "While Governor Suetonius marched back from faraway Anglesey along Watling Street, Boudicca's rebels burned Colchester, London, and St Albans."
         },
         {
           "id": "ks2_romans_l3_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_romans/assets/roman_wall_londinium_tower_hill.jpg",
           "image": "/units/ks2_romans/assets/roman_wall_londinium_tower_hill.jpg",
@@ -2366,7 +2417,10 @@ window.UNIT_DATA = {
           "model_answer": "Underground, diggers uncover a scorching red clay destruction layer of ash and melted pots from AD 60. Above ground, Source C shows the strong stone and red-tile walls Rome built around rebuilt Londinium.",
           "text": "Artefact note: Standing beside green grass at Tower Hill in modern London, rows of grey stone blocks are still bound with pale Roman mortar and neat horizontal bands of flat orange-red clay tiles.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_3_sC.mp3",
-          "studio_voice_label": "Rebuilt Roman Stone & Red-Tile W…"
+          "studio_voice_label": "Rebuilt Roman Stone & Red-Tile W…",
+          "target_stage": 3,
+          "evidential_move": "Links Underground Ash To Walls",
+          "story_bridge": "After defeating Boudicca at Watling Street and seeing Londinium's burnt clay layer, Rome wrapped the rebuilt city in stone."
         }
       ],
       "causal_domino_spine": {
@@ -3197,7 +3251,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l4_src_a",
               "letter": "A",
-              "source_letter": "C",
+              "source_letter": "A",
               "type": "artefact",
               "src": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
               "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
@@ -3213,7 +3267,10 @@ window.UNIT_DATA = {
               "text": "Vindolanda wooden ink letters (c. AD 100): \"On 11 September, sister, for my birthday, I warmly ask that you come to us, to make the day happier... Farewell, my dearest soul.\" \"I have sent you woollen socks, sandals, and underpants.\"<br><br><strong>In plain words:</strong> One wooden letter invites Claudia Severa's best friend to her birthday party on 11 September. Another letter lists a cosy parcel of warm socks, sandals, and underpants for a cold soldier!",
               "provenance": "Wooden ink letters excavated from wet mud at Vindolanda Roman Fort, Northumberland (c. AD 100).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
-              "studio_voice_label": "Vindolanda Wooden Ink Letters —…"
+              "studio_voice_label": "Vindolanda Wooden Ink Letters —…",
+              "target_stage": 1,
+              "evidential_move": "Uncovers Everyday Frontier Friendship Letters",
+              "story_bridge": "Sealed inside Vindolanda's wet mud around AD 100, these thin wooden letters share warm party invitations and wool socks."
             }
           ]
         },
@@ -3231,7 +3288,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l4_src_b",
               "letter": "B",
-              "source_letter": "A",
+              "source_letter": "B",
               "type": "visual",
               "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
               "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
@@ -3246,7 +3303,10 @@ window.UNIT_DATA = {
               "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
               "text": "Artefact note: Spot the two tiny walkers on the grassy path beside this rectangular stone enclosure, where Hadrian's Wall climbs straight along sheer grey rock cliffs high above a northern lake.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_4_sB.mp3",
-              "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
+              "studio_voice_label": "Milecastle 39 on Hadrian's Wall…",
+              "target_stage": 2,
+              "evidential_move": "Shows Gaps In Stone Ruins",
+              "story_bridge": "Standing along Hadrian's 73-mile frontier wall, these low stone outlines mark a milecastle gatehouse stripped of its wooden roof."
             }
           ]
         },
@@ -3264,7 +3324,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l4_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "visual",
               "src": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
               "image": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
@@ -3280,7 +3340,10 @@ window.UNIT_DATA = {
               "text": "Carved Roman tombstones at Arbeia Fort: \"Regina, freedwoman and wife of Barates of Palmyra [in Syria], a woman of the Catuvellaunian tribe, died aged 30.\" — \"Victor, of the Moorish nation [North Africa], aged 20, freedman of Numerianus.\"<br><br><strong>In plain words:</strong> These stone memorials show that people from across the world lived beside Hadrian's Wall. Barates came from Syria and married British-born Regina, while young Victor came from North Africa!",
               "provenance": "Carved Roman tombstones excavated outside Arbeia Fort, South Shields (2nd century AD).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_4_sC.mp3",
-              "studio_voice_label": "Reconstructed Gatehouse & Tombst…"
+              "studio_voice_label": "Reconstructed Gatehouse & Tombst…",
+              "target_stage": 3,
+              "evidential_move": "Proves Multicultural Frontier Community Life",
+              "story_bridge": "Carved tombstones at Arbeia Fort prove people from Syria, North Africa, and southern Britain lived beside Hadrian's Wall."
             }
           ]
         }
@@ -3289,7 +3352,7 @@ window.UNIT_DATA = {
         {
           "id": "ks2_romans_l4_src_a",
           "letter": "A",
-          "source_letter": "C",
+          "source_letter": "A",
           "type": "artefact",
           "src": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
           "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
@@ -3305,12 +3368,15 @@ window.UNIT_DATA = {
           "text": "Vindolanda wooden ink letters (c. AD 100): \"On 11 September, sister, for my birthday, I warmly ask that you come to us, to make the day happier... Farewell, my dearest soul.\" \"I have sent you woollen socks, sandals, and underpants.\"<br><br><strong>In plain words:</strong> One wooden letter invites Claudia Severa's best friend to her birthday party on 11 September. Another letter lists a cosy parcel of warm socks, sandals, and underpants for a cold soldier!",
           "provenance": "Wooden ink letters excavated from wet mud at Vindolanda Roman Fort, Northumberland (c. AD 100).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
-          "studio_voice_label": "Vindolanda Wooden Ink Letters —…"
+          "studio_voice_label": "Vindolanda Wooden Ink Letters —…",
+          "target_stage": 1,
+          "evidential_move": "Uncovers Everyday Frontier Friendship Letters",
+          "story_bridge": "Sealed inside Vindolanda's wet mud around AD 100, these thin wooden letters share warm party invitations and wool socks."
         },
         {
           "id": "ks2_romans_l4_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
           "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
@@ -3325,12 +3391,15 @@ window.UNIT_DATA = {
           "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
           "text": "Artefact note: Spot the two tiny walkers on the grassy path beside this rectangular stone enclosure, where Hadrian's Wall climbs straight along sheer grey rock cliffs high above a northern lake.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_4_sB.mp3",
-          "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
+          "studio_voice_label": "Milecastle 39 on Hadrian's Wall…",
+          "target_stage": 2,
+          "evidential_move": "Shows Gaps In Stone Ruins",
+          "story_bridge": "Standing along Hadrian's 73-mile frontier wall, these low stone outlines mark a milecastle gatehouse stripped of its wooden roof."
         },
         {
           "id": "ks2_romans_l4_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "visual",
           "src": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
           "image": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
@@ -3346,7 +3415,10 @@ window.UNIT_DATA = {
           "text": "Carved Roman tombstones at Arbeia Fort: \"Regina, freedwoman and wife of Barates of Palmyra [in Syria], a woman of the Catuvellaunian tribe, died aged 30.\" — \"Victor, of the Moorish nation [North Africa], aged 20, freedman of Numerianus.\"<br><br><strong>In plain words:</strong> These stone memorials show that people from across the world lived beside Hadrian's Wall. Barates came from Syria and married British-born Regina, while young Victor came from North Africa!",
           "provenance": "Carved Roman tombstones excavated outside Arbeia Fort, South Shields (2nd century AD).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_4_sC.mp3",
-          "studio_voice_label": "Reconstructed Gatehouse & Tombst…"
+          "studio_voice_label": "Reconstructed Gatehouse & Tombst…",
+          "target_stage": 3,
+          "evidential_move": "Proves Multicultural Frontier Community Life",
+          "story_bridge": "Carved tombstones at Arbeia Fort prove people from Syria, North Africa, and southern Britain lived beside Hadrian's Wall."
         }
       ],
       "tasks": [
@@ -4190,7 +4262,10 @@ window.UNIT_DATA = {
               "source_context": "Using a wooden sighting tool called a groma, Roman engineers laid 10,000 miles of stone roads with curved surfaces and side ditches so rainwater ran straight off. **Hinge Question:** Why was building 10,000 miles of all-weather stone roads essential for keeping Roman control over Britain?",
               "text": "Artefact note: Heavy grey gritstone blocks still climb in a dead-straight ribbon right across wild Pennine moorland, worn down the middle with a central stone groove and edged with rough kerbstones.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sA.mp3",
-              "studio_voice_label": "Paved Roman Stone Highway over B…"
+              "studio_voice_label": "Paved Roman Stone Highway over B…",
+              "target_stage": 1,
+              "evidential_move": "Reads Cart Wear On Highways",
+              "story_bridge": "Laid straight across steep moorland with a sighting groma, these heavy gritstone slabs show deep ruts from Roman carts."
             }
           ]
         },
@@ -4208,7 +4283,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l5_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "visual",
               "src": "/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg",
               "image": "/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg",
@@ -4223,7 +4298,10 @@ window.UNIT_DATA = {
               "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
               "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
-              "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"
+              "studio_voice_label": "Underfloor Hypocaust Stone Pilla…",
+              "target_stage": 2,
+              "evidential_move": "Explains Underfloor Hypocaust Heating Design",
+              "story_bridge": "Just like public baths at Aquae Sulis, Chedworth Villa's short stone pillars let hot furnace air warm rich floors."
             }
           ]
         },
@@ -4241,7 +4319,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l5_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg",
               "image": "/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg",
@@ -4256,7 +4334,10 @@ window.UNIT_DATA = {
               "source_context": "Wealthy leaders decorated stone villas like Fishbourne Palace with mosaic floors, while almost nine out of ten country Britons kept living in thatched roundhouses. **Hinge Question:** Does a grand mosaic floor at Fishbourne Palace prove that EVERY family in Roman Britain lived in luxury?",
               "text": "Artefact note: Thousands of tiny cut black, white, red, and yellow cubes form twisted borders, two-handled vases, and sea-horses around a winged boy holding a trident on a dolphin's back.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sC.mp3",
-              "studio_voice_label": "'Cupid on a Dolphin' Floor Mosai…"
+              "studio_voice_label": "'Cupid on a Dolphin' Floor Mosai…",
+              "target_stage": 3,
+              "evidential_move": "Contrasts Palace Luxury With Farms",
+              "story_bridge": "Fishbourne's dolphin mosaic shows how wealthy landowners lived in palaces while nine in ten Britons stayed in roundhouses."
             }
           ],
           "concept_widget": {
@@ -4306,12 +4387,15 @@ window.UNIT_DATA = {
           "source_context": "Using a wooden sighting tool called a groma, Roman engineers laid 10,000 miles of stone roads with curved surfaces and side ditches so rainwater ran straight off. **Hinge Question:** Why was building 10,000 miles of all-weather stone roads essential for keeping Roman control over Britain?",
           "text": "Artefact note: Heavy grey gritstone blocks still climb in a dead-straight ribbon right across wild Pennine moorland, worn down the middle with a central stone groove and edged with rough kerbstones.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_5_sA.mp3",
-          "studio_voice_label": "Paved Roman Stone Highway over B…"
+          "studio_voice_label": "Paved Roman Stone Highway over B…",
+          "target_stage": 1,
+          "evidential_move": "Reads Cart Wear On Highways",
+          "story_bridge": "Laid straight across steep moorland with a sighting groma, these heavy gritstone slabs show deep ruts from Roman carts."
         },
         {
           "id": "ks2_romans_l5_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg",
           "image": "/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg",
@@ -4326,12 +4410,15 @@ window.UNIT_DATA = {
           "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
           "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
-          "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"
+          "studio_voice_label": "Underfloor Hypocaust Stone Pilla…",
+          "target_stage": 2,
+          "evidential_move": "Explains Underfloor Hypocaust Heating Design",
+          "story_bridge": "Just like public baths at Aquae Sulis, Chedworth Villa's short stone pillars let hot furnace air warm rich floors."
         },
         {
           "id": "ks2_romans_l5_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg",
           "image": "/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg",
@@ -4346,7 +4433,10 @@ window.UNIT_DATA = {
           "source_context": "Wealthy leaders decorated stone villas like Fishbourne Palace with mosaic floors, while almost nine out of ten country Britons kept living in thatched roundhouses. **Hinge Question:** Does a grand mosaic floor at Fishbourne Palace prove that EVERY family in Roman Britain lived in luxury?",
           "text": "Artefact note: Thousands of tiny cut black, white, red, and yellow cubes form twisted borders, two-handled vases, and sea-horses around a winged boy holding a trident on a dolphin's back.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_5_sC.mp3",
-          "studio_voice_label": "'Cupid on a Dolphin' Floor Mosai…"
+          "studio_voice_label": "'Cupid on a Dolphin' Floor Mosai…",
+          "target_stage": 3,
+          "evidential_move": "Contrasts Palace Luxury With Farms",
+          "story_bridge": "Fishbourne's dolphin mosaic shows how wealthy landowners lived in palaces while nine in ten Britons stayed in roundhouses."
         }
       ],
       "tasks": [
@@ -5194,7 +5284,10 @@ window.UNIT_DATA = {
               "text": "Zosimus on AD 410: \"The barbarians above the Rhine attacked everywhere at once, and Honorius wrote letters to the cities in Britain, bidding them to guard themselves and look to their own safety.\"<br><br><strong>In plain words:</strong> Because enemy armies were attacking the Roman Empire on every side, Emperor Honorius wrote to British towns in AD 410 warning that they had to protect themselves!",
               "provenance": "Gold coin of Emperor Honorius paired with Greek historian Zosimus, New History (5th century AD).",
               "studio_audio": "/audio/sources/ks2_romans/lesson_6_sA.mp3",
-              "studio_voice_label": "Gold Solidus Coin of Emperor Hon…"
+              "studio_voice_label": "Gold Solidus Coin of Emperor Hon…",
+              "target_stage": 1,
+              "evidential_move": "Contrasts Gold Coins With Crisis",
+              "story_bridge": "Though Honorius struck shiny gold coins, Zosimus wrote in AD 410 that Rome had no legions left for Britain."
             }
           ]
         },
@@ -5227,7 +5320,10 @@ window.UNIT_DATA = {
               "source_context": "Packed inside an oak chest with gold bracelets, silver spoons, and over 15,000 coins, the Hoxne Hoard was buried after AD 407 and found in 1992 by a Suffolk farmer. **Hinge Question:** What does the fact that nobody ever came back to dig up the Hoxne Hoard suggest about Britain around AD 410?",
               "text": "Artefact note: Cast from gleaming silver with golden trim, this hollow spice shaker stands on four tiny feet and shows a finely dressed Roman lady wearing a jewelled collar and holding a scroll.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_6_sB.mp3",
-              "studio_voice_label": "Silver 'Empress' Pepper Pot from…"
+              "studio_voice_label": "Silver 'Empress' Pepper Pot from…",
+              "target_stage": 2,
+              "evidential_move": "Uses Buried Hoards As Clues",
+              "story_bridge": "As sea raids grew and Roman towns shrank, a wealthy Suffolk family hid this silver pepper pot underground forever."
             }
           ]
         },
@@ -5245,7 +5341,7 @@ window.UNIT_DATA = {
             {
               "id": "ks2_romans_l6_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "visual",
               "src": "/units/ks2_romans/assets/york_roman_multangular_tower.jpg",
               "image": "/units/ks2_romans/assets/york_roman_multangular_tower.jpg",
@@ -5260,7 +5356,10 @@ window.UNIT_DATA = {
               "source_context": "Built of neat limestone blocks and red tile bands around AD 306, York's Multangular Tower reminds us that Britain's cities, roads, alphabet, and calendar stand on Roman roots. **Hinge Question:** Which Roman legacy shapes your own life more every day: stone towers like Source C, or our ABC alphabet and calendar?",
               "text": "Artefact note: Rising behind a modern park footpath and black iron lamppost in the heart of York, neat rows of pale Roman limestone blocks still curve cleanly around this ten-sided corner tower.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_6_sC.mp3",
-              "studio_voice_label": "The Roman Multangular Tower at E…"
+              "studio_voice_label": "The Roman Multangular Tower at E…",
+              "target_stage": 3,
+              "evidential_move": "Connects Standing Ruins To Legacy",
+              "story_bridge": "Still standing in modern York beside streetlamps, this ten-sided Roman tower reminds us how Rome shaped Britain's cities."
             }
           ]
         }
@@ -5285,7 +5384,10 @@ window.UNIT_DATA = {
           "text": "Zosimus on AD 410: \"The barbarians above the Rhine attacked everywhere at once, and Honorius wrote letters to the cities in Britain, bidding them to guard themselves and look to their own safety.\"<br><br><strong>In plain words:</strong> Because enemy armies were attacking the Roman Empire on every side, Emperor Honorius wrote to British towns in AD 410 warning that they had to protect themselves!",
           "provenance": "Gold coin of Emperor Honorius paired with Greek historian Zosimus, New History (5th century AD).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_6_sA.mp3",
-          "studio_voice_label": "Gold Solidus Coin of Emperor Hon…"
+          "studio_voice_label": "Gold Solidus Coin of Emperor Hon…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Gold Coins With Crisis",
+          "story_bridge": "Though Honorius struck shiny gold coins, Zosimus wrote in AD 410 that Rome had no legions left for Britain."
         },
         {
           "id": "ks2_romans_l6_src_b",
@@ -5305,12 +5407,15 @@ window.UNIT_DATA = {
           "source_context": "Packed inside an oak chest with gold bracelets, silver spoons, and over 15,000 coins, the Hoxne Hoard was buried after AD 407 and found in 1992 by a Suffolk farmer. **Hinge Question:** What does the fact that nobody ever came back to dig up the Hoxne Hoard suggest about Britain around AD 410?",
           "text": "Artefact note: Cast from gleaming silver with golden trim, this hollow spice shaker stands on four tiny feet and shows a finely dressed Roman lady wearing a jewelled collar and holding a scroll.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_6_sB.mp3",
-          "studio_voice_label": "Silver 'Empress' Pepper Pot from…"
+          "studio_voice_label": "Silver 'Empress' Pepper Pot from…",
+          "target_stage": 2,
+          "evidential_move": "Uses Buried Hoards As Clues",
+          "story_bridge": "As sea raids grew and Roman towns shrank, a wealthy Suffolk family hid this silver pepper pot underground forever."
         },
         {
           "id": "ks2_romans_l6_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_romans/assets/york_roman_multangular_tower.jpg",
           "image": "/units/ks2_romans/assets/york_roman_multangular_tower.jpg",
@@ -5325,7 +5430,10 @@ window.UNIT_DATA = {
           "source_context": "Built of neat limestone blocks and red tile bands around AD 306, York's Multangular Tower reminds us that Britain's cities, roads, alphabet, and calendar stand on Roman roots. **Hinge Question:** Which Roman legacy shapes your own life more every day: stone towers like Source C, or our ABC alphabet and calendar?",
           "text": "Artefact note: Rising behind a modern park footpath and black iron lamppost in the heart of York, neat rows of pale Roman limestone blocks still curve cleanly around this ten-sided corner tower.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_6_sC.mp3",
-          "studio_voice_label": "The Roman Multangular Tower at E…"
+          "studio_voice_label": "The Roman Multangular Tower at E…",
+          "target_stage": 3,
+          "evidential_move": "Connects Standing Ruins To Legacy",
+          "story_bridge": "Still standing in modern York beside streetlamps, this ten-sided Roman tower reminds us how Rome shaped Britain's cities."
         }
       ],
       "tasks": [

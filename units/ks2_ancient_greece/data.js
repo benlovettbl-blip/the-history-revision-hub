@@ -255,21 +255,11 @@ window.UNIT_DATA = {
               "provenance": "Carved limestone Lion Gate at the Bronze Age fortress of Mycenae in southern Greece (c. 1250 BC).",
               "text": "Artefact note: Wedged tightly between massive, rough-cut wall boulders, this triangular limestone carving shows two muscular lions rearing up on their hind legs with front paws resting beside a tall central stone pillar.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sA.mp3",
-              "studio_voice_label": "Carved Stone Lion Gate at Bronze…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "High City & Busy Market: Inside the Acropolis and the Agora",
-          "text": "<span class=\"para-ref\">[1.3]</span> Rival city-states often argued, yet almost every Greek **polis** shared two spaces. High above the roofs stood a walled hill called the **Acropolis** [uh-KROP-uh-liss], meaning high city. Families sheltered behind its thick stone walls when enemies marched near. Citizens also crowned that hill with marble temples for their patron god.<br><br><span class=\"para-ref\">[1.4]</span> Down on flat ground lay the **Agora** [AG-uh-ruh], a sunny open marketplace. Farmers sold figs, goat cheese, and fresh fish there. Potters also stacked painted clay bowls on wooden stalls. Men met each morning to swap news and debate city laws.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Rival city-states often argued, yet almost every Greek **polis** shared two spaces. High above the roofs stood a walled hill called the **Acropolis** [uh-KROP-uh-liss], meaning high city. Families sheltered behind its thick stone walls when enemies marched near. Citizens also crowned that hill with marble temples for their patron god.<br><br><span class=\"para-ref\">[1.4]</span> Down on flat ground lay the **Agora** [AG-uh-ruh], a sunny open marketplace. Farmers sold figs, goat cheese, and fresh fish there. Potters also stacked painted clay bowls on wooden stalls. Men met each morning to swap news and debate city laws.",
-          "image": "/units/ks2_ancient_greece/assets/athens_acropolis_rock_panorama.jpg",
-          "image_alt": "Panoramic view of the steep limestone rock of the Acropolis rising high above Athens",
-          "caption": "The steep fortified rock of the Acropolis rising above Athens — both a safe hilltop refuge and a sacred home for marble temples.",
-          "image_caption": "The steep fortified rock of the Acropolis rising above Athens — both a safe hilltop refuge and a sacred home for marble temples.",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Carved Stone Lion Gate at Bronze…",
+              "target_stage": 1,
+              "evidential_move": "Spots Damage On Fortress Carvings",
+              "story_bridge": "Rising behind Mycenae's massive wall boulders, this carved stone Lion Gate once guarded Bronze Age mainland kings."
+            },
             {
               "id": "ks2_ancient_greece_l1_src_b",
               "letter": "B",
@@ -289,9 +279,25 @@ window.UNIT_DATA = {
               "provenance": "Silver four-drachma owl coin minted by the city of Athens, Greece (c. 450 BC).",
               "text": "Artefact note: Stamped in high relief onto thick silver, a wide-eyed bird perches atop a sideways clay storage jar, framed by raised Greek capital letters and a curved ring of leaves.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sB.mp3",
-              "studio_voice_label": "Silver Athenian Owl Coin With Ol…"
+              "studio_voice_label": "Silver Athenian Owl Coin With Ol…",
+              "target_stage": 1,
+              "evidential_move": "Reads City Identity On Coins",
+              "story_bridge": "Just like rival poleis guarding their own laws, Athens stamped Athena's wise owl and olive leaves on silver coins."
             }
-          ]
+          ],
+          "pair_bridge": "Bronze Age fortress gate vs silver polis coin"
+        },
+        {
+          "act": 2,
+          "title": "High City & Busy Market: Inside the Acropolis and the Agora",
+          "text": "<span class=\"para-ref\">[1.3]</span> Rival city-states often argued, yet almost every Greek **polis** shared two spaces. High above the roofs stood a walled hill called the **Acropolis** [uh-KROP-uh-liss], meaning high city. Families sheltered behind its thick stone walls when enemies marched near. Citizens also crowned that hill with marble temples for their patron god.<br><br><span class=\"para-ref\">[1.4]</span> Down on flat ground lay the **Agora** [AG-uh-ruh], a sunny open marketplace. Farmers sold figs, goat cheese, and fresh fish there. Potters also stacked painted clay bowls on wooden stalls. Men met each morning to swap news and debate city laws.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Rival city-states often argued, yet almost every Greek **polis** shared two spaces. High above the roofs stood a walled hill called the **Acropolis** [uh-KROP-uh-liss], meaning high city. Families sheltered behind its thick stone walls when enemies marched near. Citizens also crowned that hill with marble temples for their patron god.<br><br><span class=\"para-ref\">[1.4]</span> Down on flat ground lay the **Agora** [AG-uh-ruh], a sunny open marketplace. Farmers sold figs, goat cheese, and fresh fish there. Potters also stacked painted clay bowls on wooden stalls. Men met each morning to swap news and debate city laws.",
+          "image": "/units/ks2_ancient_greece/assets/athens_acropolis_rock_panorama.jpg",
+          "image_alt": "Panoramic view of the steep limestone rock of the Acropolis rising high above Athens",
+          "caption": "The steep fortified rock of the Acropolis rising above Athens — both a safe hilltop refuge and a sacred home for marble temples.",
+          "image_caption": "The steep fortified rock of the Acropolis rising above Athens — both a safe hilltop refuge and a sacred home for marble temples.",
+          "isReversed": true,
+          "sources": []
         },
         {
           "act": 3,
@@ -323,7 +329,10 @@ window.UNIT_DATA = {
               "provenance": "Ancient Greek marble stone carved with capital Greek letters in Athens, Greece (c. 500–400 BC).",
               "text": "Artefact note: Scan your eyes from left to right across the weathered white marble surface, where a stonecutter chiselled neat straight rows of capital Greek letters naming harbour towns and local hosts.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sC.mp3",
-              "studio_voice_label": "Ancient Greek Stone Inscription…"
+              "studio_voice_label": "Ancient Greek Stone Inscription…",
+              "target_stage": 3,
+              "evidential_move": "Traces Shared 24-Letter Greek Alphabet",
+              "story_bridge": "Adapting Phoenician letters with vowels let Greek city-states chisel clear stone laws using one shared 24-letter alphabet."
             }
           ]
         }
@@ -348,7 +357,10 @@ window.UNIT_DATA = {
           "provenance": "Carved limestone Lion Gate at the Bronze Age fortress of Mycenae in southern Greece (c. 1250 BC).",
           "text": "Artefact note: Wedged tightly between massive, rough-cut wall boulders, this triangular limestone carving shows two muscular lions rearing up on their hind legs with front paws resting beside a tall central stone pillar.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sA.mp3",
-          "studio_voice_label": "Carved Stone Lion Gate at Bronze…"
+          "studio_voice_label": "Carved Stone Lion Gate at Bronze…",
+          "target_stage": 1,
+          "evidential_move": "Spots Damage On Fortress Carvings",
+          "story_bridge": "Rising behind Mycenae's massive wall boulders, this carved stone Lion Gate once guarded Bronze Age mainland kings."
         },
         {
           "id": "ks2_ancient_greece_l1_src_b",
@@ -369,7 +381,10 @@ window.UNIT_DATA = {
           "provenance": "Silver four-drachma owl coin minted by the city of Athens, Greece (c. 450 BC).",
           "text": "Artefact note: Stamped in high relief onto thick silver, a wide-eyed bird perches atop a sideways clay storage jar, framed by raised Greek capital letters and a curved ring of leaves.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sB.mp3",
-          "studio_voice_label": "Silver Athenian Owl Coin With Ol…"
+          "studio_voice_label": "Silver Athenian Owl Coin With Ol…",
+          "target_stage": 1,
+          "evidential_move": "Reads City Identity On Coins",
+          "story_bridge": "Just like rival poleis guarding their own laws, Athens stamped Athena's wise owl and olive leaves on silver coins."
         },
         {
           "id": "ks2_ancient_greece_l1_src_c",
@@ -390,7 +405,10 @@ window.UNIT_DATA = {
           "provenance": "Ancient Greek marble stone carved with capital Greek letters in Athens, Greece (c. 500–400 BC).",
           "text": "Artefact note: Scan your eyes from left to right across the weathered white marble surface, where a stonecutter chiselled neat straight rows of capital Greek letters naming harbour towns and local hosts.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_1_sC.mp3",
-          "studio_voice_label": "Ancient Greek Stone Inscription…"
+          "studio_voice_label": "Ancient Greek Stone Inscription…",
+          "target_stage": 3,
+          "evidential_move": "Traces Shared 24-Letter Greek Alphabet",
+          "story_bridge": "Adapting Phoenician letters with vowels let Greek city-states chisel clear stone laws using one shared 24-letter alphabet."
         }
       ],
       "causal_domino_spine": {
@@ -1067,8 +1085,8 @@ window.UNIT_DATA = {
         ],
         "source_context": {
           "Source A": "Dug up in the Agora of Athens and dated to 461 BC, this everyday clay pot shard has \"Cimon son of Miltiades\" scratched into its surface. **Hinge Question:** Why did Athenians scratch names onto cheap broken pot shards to banish ambitious politicians for ten years?",
-          "Source B": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source B?",
-          "Source C": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries! **Hinge Question:** Why did Pericles’s sculptor show him wearing a soldier’s helmet tilted calmly back rather than wearing a royal gold crown?"
+          "Source C": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source C?",
+          "Source B": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries! **Hinge Question:** Why did Pericles’s sculptor show him wearing a soldier’s helmet tilted calmly back rather than wearing a royal gold crown?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -1088,7 +1106,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Civic Detective Work (Sources A & B)",
-                "instruction": "Inspect Source C (bust of Pericles) and Source A (pottery ostrakon naming Cimon) in pairs to see how Athenians led and checked leaders."
+                "instruction": "Inspect Source B (bust of Pericles) and Source A (pottery ostrakon naming Cimon) in pairs to see how Athenians led and checked leaders."
               },
               {
                 "time": "42–50m",
@@ -1108,7 +1126,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources C–D",
-                "instruction": "Read Act 3 (boys' and girls' lives in Athens vs Sparta) and examine Source B (Corinthian bronze helmet)."
+                "instruction": "Read Act 3 (boys' and girls' lives in Athens vs Sparta) and examine Source C (Corinthian bronze helmet)."
               },
               {
                 "time": "22–42m",
@@ -1261,9 +1279,37 @@ window.UNIT_DATA = {
               "provenance": "Scratched clay ostrakon voting shard naming Cimon son of Miltiades, dug up in the Agora of Athens (461 BC).",
               "text": "Artefact note: Using a sharp point, someone scratched two bold lines right through the dark black glaze into the orange clay of this broken pot rim: \"KIMON MILTIADO\" — \"Cimon, son of Miltiades.\"",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sA.mp3",
-              "studio_voice_label": "Broken Athenian Pottery Ostrakon…"
+              "studio_voice_label": "Broken Athenian Pottery Ostrakon…",
+              "target_stage": 1,
+              "evidential_move": "Shows Citizen Voting On Pottery",
+              "story_bridge": "On the Pnyx hill, Athenian citizens scratched bossy leaders' names onto broken clay shards to vote them out."
+            },
+            {
+              "id": "ks2_ancient_greece_l2_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
+              "image": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
+              "title": "Source B: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
+              "caption": "A marble portrait bust of famous Athenian leader and general Pericles wearing a soldier’s helmet tilted back on his head, carved with his name in Greek.",
+              "author": "After the Greek Sculptor Cresilas",
+              "date": "Original c. 430 BC",
+              "context": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries!",
+              "source_context": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries! **Hinge Question:** Why did Pericles’s sculptor show him wearing a soldier’s helmet tilted calmly back rather than wearing a royal gold crown?",
+              "question_badge": "Reliability & Provenance",
+              "question": "This statue is a later copy of an older sculpture. Why might it show Pericles looking calmer and grander than in real life?",
+              "model_answer": "Later sculptors wanted Pericles to look like a wise, noble hero. They smoothed away real-life flaws instead of carving an exact likeness.",
+              "provenance": "Carved marble portrait bust of Pericles wearing a Corinthian helmet (ancient copy of a c. 430 BC Greek statue).",
+              "text": "Artefact note: Beneath his neatly curled beard, three lines of Greek capitals carved into the marble block read: \"Pericles, son of Xanthippus, the Athenian.\" Notice the eye-holes of the battle helmet resting high above his brow.",
+              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sB.mp3",
+              "studio_voice_label": "Marble Portrait Bust of Athenian…",
+              "target_stage": 1,
+              "evidential_move": "Questions Idealised Portraits Of Leaders",
+              "story_bridge": "Elected general by the Assembly, Pericles helped poorer citizens join juries, though later sculptors smoothed his marble face."
             }
-          ]
+          ],
+          "pair_bridge": "Ostrakon exile vote vs Pericles's democratic portrait"
         },
         {
           "act": 2,
@@ -1277,25 +1323,28 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_ancient_greece_l2_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_ancient_greece_l2_src_c",
+              "letter": "C",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
               "image": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
-              "title": "Source B: Hammered Bronze Corinthian Warrior Helmet (c. 500 BC)",
+              "title": "Source C: Hammered Bronze Corinthian Warrior Helmet (c. 500 BC)",
               "caption": "A heavy one-piece bronze Greek warrior helmet with narrow eye slits, a thick nose-guard, and cheek plates built for close shield-wall fighting.",
               "author": "Ancient Greek Bronze Armourer",
               "date": "c. 500 BC",
               "context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall!",
-              "source_context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source B?",
+              "source_context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source C?",
               "question_badge": "Source Inference",
-              "question": "Look at the solid sides and narrow eye-holes on Source B. How did this helmet both help and hinder a soldier?",
+              "question": "Look at the solid sides and narrow eye-holes on Source C. How did this helmet both help and hinder a soldier?",
               "model_answer": "Thick bronze shielded the soldier’s head, cheeks, and nose from sharp spears. However, the solid sides and narrow eye-holes blocked hearing and side vision.",
               "provenance": "Hammered bronze Greek hoplite helmet made around 500 BC.",
               "text": "Artefact note: Hammered from a single sheet of dark bronze, this heavy helmet curves smoothly over the whole skull, with tiny rivets bordering the nose-piece, solid side walls, and sweeping cheek guards.",
-              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sB.mp3",
-              "studio_voice_label": "Hammered Bronze Corinthian Warri…"
+              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sC.mp3",
+              "studio_voice_label": "Hammered Bronze Corinthian Warri…",
+              "target_stage": 2,
+              "evidential_move": "Tests Battle Helmet Trade-Offs",
+              "story_bridge": "Trained from age seven inside Sparta's barracks, full-time warriors fought in shield walls wearing heavy bronze helmets like this."
             }
           ]
         },
@@ -1309,29 +1358,7 @@ window.UNIT_DATA = {
           "caption": "Key Stage 2 Athens vs Sparta Comparison Diagram — contrasting Assembly voting and arts in Athens with agoge barracks and freer women in Sparta.",
           "image_caption": "Key Stage 2 Athens vs Sparta Comparison Diagram — contrasting Assembly voting and arts in Athens with agoge barracks and freer women in Sparta.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_ancient_greece_l2_src_c",
-              "letter": "C",
-              "source_letter": "C",
-              "type": "artefact",
-              "src": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
-              "image": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
-              "title": "Source C: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
-              "caption": "A marble portrait bust of famous Athenian leader and general Pericles wearing a soldier’s helmet tilted back on his head, carved with his name in Greek.",
-              "author": "After the Greek Sculptor Cresilas",
-              "date": "Original c. 430 BC",
-              "context": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries!",
-              "source_context": "Elected general year after year by Athens’s citizen Assembly, Pericles championed direct democracy and introduced daily pay so poorer rowers and cobblers could serve on juries! **Hinge Question:** Why did Pericles’s sculptor show him wearing a soldier’s helmet tilted calmly back rather than wearing a royal gold crown?",
-              "question_badge": "Reliability & Provenance",
-              "question": "This statue is a later copy of an older sculpture. Why might it show Pericles looking calmer and grander than in real life?",
-              "model_answer": "Later sculptors wanted Pericles to look like a wise, noble hero. They smoothed away real-life flaws instead of carving an exact likeness.",
-              "provenance": "Carved marble portrait bust of Pericles wearing a Corinthian helmet (ancient copy of a c. 430 BC Greek statue).",
-              "text": "Artefact note: Beneath his neatly curled beard, three lines of Greek capitals carved into the marble block read: \"Pericles, son of Xanthippus, the Athenian.\" Notice the eye-holes of the battle helmet resting high above his brow.",
-              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sC.mp3",
-              "studio_voice_label": "Marble Portrait Bust of Athenian…"
-            }
-          ],
+          "sources": [],
           "concept_widget": {
             "discussion_prompt": "Which city-state would you rather grow up in, and why?",
             "sides": {
@@ -1383,37 +1410,19 @@ window.UNIT_DATA = {
           "provenance": "Scratched clay ostrakon voting shard naming Cimon son of Miltiades, dug up in the Agora of Athens (461 BC).",
           "text": "Artefact note: Using a sharp point, someone scratched two bold lines right through the dark black glaze into the orange clay of this broken pot rim: \"KIMON MILTIADO\" — \"Cimon, son of Miltiades.\"",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sA.mp3",
-          "studio_voice_label": "Broken Athenian Pottery Ostrakon…"
+          "studio_voice_label": "Broken Athenian Pottery Ostrakon…",
+          "target_stage": 1,
+          "evidential_move": "Shows Citizen Voting On Pottery",
+          "story_bridge": "On the Pnyx hill, Athenian citizens scratched bossy leaders' names onto broken clay shards to vote them out."
         },
         {
           "id": "ks2_ancient_greece_l2_src_b",
           "letter": "B",
           "source_letter": "B",
           "type": "artefact",
-          "src": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
-          "image": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
-          "title": "Source B: Hammered Bronze Corinthian Warrior Helmet (c. 500 BC)",
-          "caption": "A heavy one-piece bronze Greek warrior helmet with narrow eye slits, a thick nose-guard, and cheek plates built for close shield-wall fighting.",
-          "author": "Ancient Greek Bronze Armourer",
-          "date": "c. 500 BC",
-          "context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall!",
-          "source_context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source B?",
-          "question_badge": "Source Inference",
-          "question": "Look at the solid sides and narrow eye-holes on Source B. How did this helmet both help and hinder a soldier?",
-          "model_answer": "Thick bronze shielded the soldier’s head, cheeks, and nose from sharp spears. However, the solid sides and narrow eye-holes blocked hearing and side vision.",
-          "provenance": "Hammered bronze Greek hoplite helmet made around 500 BC.",
-          "text": "Artefact note: Hammered from a single sheet of dark bronze, this heavy helmet curves smoothly over the whole skull, with tiny rivets bordering the nose-piece, solid side walls, and sweeping cheek guards.",
-          "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sB.mp3",
-          "studio_voice_label": "Hammered Bronze Corinthian Warri…"
-        },
-        {
-          "id": "ks2_ancient_greece_l2_src_c",
-          "letter": "C",
-          "source_letter": "C",
-          "type": "artefact",
           "src": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
           "image": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
-          "title": "Source C: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
+          "title": "Source B: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
           "caption": "A marble portrait bust of famous Athenian leader and general Pericles wearing a soldier’s helmet tilted back on his head, carved with his name in Greek.",
           "author": "After the Greek Sculptor Cresilas",
           "date": "Original c. 430 BC",
@@ -1424,8 +1433,35 @@ window.UNIT_DATA = {
           "model_answer": "Later sculptors wanted Pericles to look like a wise, noble hero. They smoothed away real-life flaws instead of carving an exact likeness.",
           "provenance": "Carved marble portrait bust of Pericles wearing a Corinthian helmet (ancient copy of a c. 430 BC Greek statue).",
           "text": "Artefact note: Beneath his neatly curled beard, three lines of Greek capitals carved into the marble block read: \"Pericles, son of Xanthippus, the Athenian.\" Notice the eye-holes of the battle helmet resting high above his brow.",
+          "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sB.mp3",
+          "studio_voice_label": "Marble Portrait Bust of Athenian…",
+          "target_stage": 1,
+          "evidential_move": "Questions Idealised Portraits Of Leaders",
+          "story_bridge": "Elected general by the Assembly, Pericles helped poorer citizens join juries, though later sculptors smoothed his marble face."
+        },
+        {
+          "id": "ks2_ancient_greece_l2_src_c",
+          "letter": "C",
+          "source_letter": "C",
+          "type": "artefact",
+          "src": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
+          "image": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
+          "title": "Source C: Hammered Bronze Corinthian Warrior Helmet (c. 500 BC)",
+          "caption": "A heavy one-piece bronze Greek warrior helmet with narrow eye slits, a thick nose-guard, and cheek plates built for close shield-wall fighting.",
+          "author": "Ancient Greek Bronze Armourer",
+          "date": "c. 500 BC",
+          "context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall!",
+          "source_context": "While citizen farmers in Athens fought only when wars broke out, Spartan men trained full-time from age seven to fight inside a bronze-armoured shield wall! **Hinge Question:** What must it have felt like — for sight, hearing, and breathing — fighting inside a heavy bronze helmet like Source C?",
+          "question_badge": "Source Inference",
+          "question": "Look at the solid sides and narrow eye-holes on Source C. How did this helmet both help and hinder a soldier?",
+          "model_answer": "Thick bronze shielded the soldier’s head, cheeks, and nose from sharp spears. However, the solid sides and narrow eye-holes blocked hearing and side vision.",
+          "provenance": "Hammered bronze Greek hoplite helmet made around 500 BC.",
+          "text": "Artefact note: Hammered from a single sheet of dark bronze, this heavy helmet curves smoothly over the whole skull, with tiny rivets bordering the nose-piece, solid side walls, and sweeping cheek guards.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_2_sC.mp3",
-          "studio_voice_label": "Marble Portrait Bust of Athenian…"
+          "studio_voice_label": "Hammered Bronze Corinthian Warri…",
+          "target_stage": 2,
+          "evidential_move": "Tests Battle Helmet Trade-Offs",
+          "story_bridge": "Trained from age seven inside Sparta's barracks, full-time warriors fought in shield walls wearing heavy bronze helmets like this."
         }
       ],
       "causal_domino_spine": {
@@ -2100,8 +2136,8 @@ window.UNIT_DATA = {
         ],
         "source_context": {
           "Source A": "Inside the inner hall of Athens’s Parthenon stood sculptor Phidias’s twelve-metre statue of wise warrior Athena, gleaming with removable gold plates and carved elephant ivory! **Hinge Question:** Why did Greeks place giant statues like Source A inside temples while crowds worshipped outside at open-air stone altars?",
-          "Source B": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source B help historians rediscover Greek myths once told aloud around evening fires?",
-          "Source C": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source C shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?"
+          "Source C": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source C help historians rediscover Greek myths once told aloud around evening fires?",
+          "Source B": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source B shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -2121,12 +2157,12 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Sacred Statue Detective Work (Sources A & B)",
-                "instruction": "Inspect Source C (Artemision bronze Zeus/Poseidon) and Source A (Athena Parthenos statue) to spot divine symbols and powers."
+                "instruction": "Inspect Source B (Artemision bronze Zeus/Poseidon) and Source A (Athena Parthenos statue) to spot divine symbols and powers."
               },
               {
                 "time": "42–50m",
                 "label": "Class Hinge Check",
-                "instruction": "Discuss the Hinge Question: \"Why do archaeologists debate whether Source C shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?\""
+                "instruction": "Discuss the Hinge Question: \"Why do archaeologists debate whether Source B shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?\""
               }
             ]
           },
@@ -2141,7 +2177,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources C–D",
-                "instruction": "Read Act 3 (776 BC Olympia, Sacred Truce, events, and olive wreaths) and examine Source B (Heracles & Hydra vase)."
+                "instruction": "Read Act 3 (776 BC Olympia, Sacred Truce, events, and olive wreaths) and examine Source C (Heracles & Hydra vase)."
               },
               {
                 "time": "22–42m",
@@ -2294,9 +2330,37 @@ window.UNIT_DATA = {
               "provenance": "Ancient marble copy of Phidias’s giant gold-and-ivory statue of Athena from the Parthenon in Athens (original c. 438 BC).",
               "text": "Artefact note: Carved in smooth white marble, Athena wears a tall three-crested headpiece and a heavy chest cloak trimmed with curling shapes, while balancing a smaller robed figure with spread wings upon her right hand.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sA.mp3",
-              "studio_voice_label": "Ancient Marble Copy of Athena Pa…"
+              "studio_voice_label": "Ancient Marble Copy of Athena Pa…",
+              "target_stage": 1,
+              "evidential_move": "Reads Temple Power In Marble",
+              "story_bridge": "Copied from the gold-and-ivory statue inside the Parthenon, this marble Athena shows how Athens honoured its protective goddess."
+            },
+            {
+              "id": "ks2_ancient_greece_l3_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
+              "image": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
+              "title": "Source B: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
+              "caption": "A two-metre-tall hollow bronze statue rescued from an ancient shipwreck off Cape Artemision, showing either Zeus aiming a thunderbolt or Poseidon aiming a trident.",
+              "author": "Classical Greek Master Bronze Sculptor",
+              "date": "c. 460 BC",
+              "context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea.",
+              "source_context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source B shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look closely at the dark, empty holes where his eyes should be. What makes this sea-rescued statue tricky to study?",
+              "model_answer": "Saltwater and shipwrecks stripped away his inlaid stone eyes and missing weapon. Without those clues, experts cannot be sure which god he is.",
+              "provenance": "Classical Greek bronze statue of Zeus or Poseidon rescued from the sea off Cape Artemision (c. 460 BC, Athens).",
+              "text": "Artefact note: Cast in hollow bronze over two thousand years ago, this bearded figure stretches one muscular arm straight ahead to aim, while braided hair frames hollow eye sockets that once held inlaid stone eyes.",
+              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sB.mp3",
+              "studio_voice_label": "Over-Life-Size Bronze Statue of…",
+              "target_stage": 1,
+              "evidential_move": "Debates Missing Bronze Statue Clues",
+              "story_bridge": "Because the weapon in its hand sank at sea, experts debate whether this bronze shows Zeus or Poseidon."
             }
-          ]
+          ],
+          "pair_bridge": "Marble Parthenon Athena vs shipwrecked bronze god"
         },
         {
           "act": 2,
@@ -2310,25 +2374,28 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_ancient_greece_l3_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_ancient_greece_l3_src_c",
+              "letter": "C",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
               "image": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
-              "title": "Source B: Black-Figure Clay Jar Showing Heracles Fighting the Hydra (c. 530 BC)",
+              "title": "Source C: Black-Figure Clay Jar Showing Heracles Fighting the Hydra (c. 530 BC)",
               "caption": "A painted Greek storage jar (amphora) decorated in glossy black silhouette, showing hero Heracles fighting the multi-headed swamp monster Hydra.",
               "author": "Greek Black-Figure Vase Painter",
               "date": "c. 530 BC",
               "context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut!",
-              "source_context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source B help historians rediscover Greek myths once told aloud around evening fires?",
+              "source_context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source C help historians rediscover Greek myths once told aloud around evening fires?",
               "question_badge": "Author’s Purpose",
-              "question": "Count the twisting snake necks on the monster in Source B. Why did Athenian potters paint hero myths onto everyday clay jars?",
+              "question": "Count the twisting snake necks on the monster in Source C. Why did Athenian potters paint hero myths onto everyday clay jars?",
               "model_answer": "This jar shows Heracles fighting the many-headed Hydra monster. Potters painted exciting hero tales so families could spot and share them at mealtimes.",
               "provenance": "Greek black-figure clay storage jar (amphora) showing Heracles battling the Hydra (c. 530 BC).",
               "text": "Artefact note: Across the rounded orange belly of this lidded two-handled clay jar, a warrior wearing a knotted animal skin lunges forward swinging a curved blade at a scaly, coiled creature with twisting necks.",
-              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sB.mp3",
-              "studio_voice_label": "Black-Figure Clay Jar Showing He…"
+              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sC.mp3",
+              "studio_voice_label": "Black-Figure Clay Jar Showing He…",
+              "target_stage": 2,
+              "evidential_move": "Spots Hero Myths On Jars",
+              "story_bridge": "Just as Greeks shared exciting stories of Heracles, potters painted him fighting the multi-headed Hydra on clay jars."
             }
           ]
         },
@@ -2342,29 +2409,7 @@ window.UNIT_DATA = {
           "caption": "Giant fallen column drums at the Temple of Zeus in Olympia — where athletes from rival city-states competed every four years from 776 BC.",
           "image_caption": "Giant fallen column drums at the Temple of Zeus in Olympia — where athletes from rival city-states competed every four years from 776 BC.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_ancient_greece_l3_src_c",
-              "letter": "C",
-              "source_letter": "C",
-              "type": "artefact",
-              "src": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
-              "image": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
-              "title": "Source C: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
-              "caption": "A two-metre-tall hollow bronze statue rescued from an ancient shipwreck off Cape Artemision, showing either Zeus aiming a thunderbolt or Poseidon aiming a trident.",
-              "author": "Classical Greek Master Bronze Sculptor",
-              "date": "c. 460 BC",
-              "context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea.",
-              "source_context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source C shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look closely at the dark, empty holes where his eyes should be. What makes this sea-rescued statue tricky to study?",
-              "model_answer": "Saltwater and shipwrecks stripped away his inlaid stone eyes and missing weapon. Without those clues, experts cannot be sure which god he is.",
-              "provenance": "Classical Greek bronze statue of Zeus or Poseidon rescued from the sea off Cape Artemision (c. 460 BC, Athens).",
-              "text": "Artefact note: Cast in hollow bronze over two thousand years ago, this bearded figure stretches one muscular arm straight ahead to aim, while braided hair frames hollow eye sockets that once held inlaid stone eyes.",
-              "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sC.mp3",
-              "studio_voice_label": "Over-Life-Size Bronze Statue of…"
-            }
-          ]
+          "sources": []
         }
       ],
       "sources": [
@@ -2387,49 +2432,58 @@ window.UNIT_DATA = {
           "provenance": "Ancient marble copy of Phidias’s giant gold-and-ivory statue of Athena from the Parthenon in Athens (original c. 438 BC).",
           "text": "Artefact note: Carved in smooth white marble, Athena wears a tall three-crested headpiece and a heavy chest cloak trimmed with curling shapes, while balancing a smaller robed figure with spread wings upon her right hand.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sA.mp3",
-          "studio_voice_label": "Ancient Marble Copy of Athena Pa…"
+          "studio_voice_label": "Ancient Marble Copy of Athena Pa…",
+          "target_stage": 1,
+          "evidential_move": "Reads Temple Power In Marble",
+          "story_bridge": "Copied from the gold-and-ivory statue inside the Parthenon, this marble Athena shows how Athens honoured its protective goddess."
         },
         {
           "id": "ks2_ancient_greece_l3_src_b",
           "letter": "B",
           "source_letter": "B",
           "type": "artefact",
-          "src": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
-          "image": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
-          "title": "Source B: Black-Figure Clay Jar Showing Heracles Fighting the Hydra (c. 530 BC)",
-          "caption": "A painted Greek storage jar (amphora) decorated in glossy black silhouette, showing hero Heracles fighting the multi-headed swamp monster Hydra.",
-          "author": "Greek Black-Figure Vase Painter",
-          "date": "c. 530 BC",
-          "context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut!",
-          "source_context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source B help historians rediscover Greek myths once told aloud around evening fires?",
-          "question_badge": "Author’s Purpose",
-          "question": "Count the twisting snake necks on the monster in Source B. Why did Athenian potters paint hero myths onto everyday clay jars?",
-          "model_answer": "This jar shows Heracles fighting the many-headed Hydra monster. Potters painted exciting hero tales so families could spot and share them at mealtimes.",
-          "provenance": "Greek black-figure clay storage jar (amphora) showing Heracles battling the Hydra (c. 530 BC).",
-          "text": "Artefact note: Across the rounded orange belly of this lidded two-handled clay jar, a warrior wearing a knotted animal skin lunges forward swinging a curved blade at a scaly, coiled creature with twisting necks.",
+          "src": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
+          "image": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
+          "title": "Source B: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
+          "caption": "A two-metre-tall hollow bronze statue rescued from an ancient shipwreck off Cape Artemision, showing either Zeus aiming a thunderbolt or Poseidon aiming a trident.",
+          "author": "Classical Greek Master Bronze Sculptor",
+          "date": "c. 460 BC",
+          "context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea.",
+          "source_context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source B shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the dark, empty holes where his eyes should be. What makes this sea-rescued statue tricky to study?",
+          "model_answer": "Saltwater and shipwrecks stripped away his inlaid stone eyes and missing weapon. Without those clues, experts cannot be sure which god he is.",
+          "provenance": "Classical Greek bronze statue of Zeus or Poseidon rescued from the sea off Cape Artemision (c. 460 BC, Athens).",
+          "text": "Artefact note: Cast in hollow bronze over two thousand years ago, this bearded figure stretches one muscular arm straight ahead to aim, while braided hair frames hollow eye sockets that once held inlaid stone eyes.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sB.mp3",
-          "studio_voice_label": "Black-Figure Clay Jar Showing He…"
+          "studio_voice_label": "Over-Life-Size Bronze Statue of…",
+          "target_stage": 1,
+          "evidential_move": "Debates Missing Bronze Statue Clues",
+          "story_bridge": "Because the weapon in its hand sank at sea, experts debate whether this bronze shows Zeus or Poseidon."
         },
         {
           "id": "ks2_ancient_greece_l3_src_c",
           "letter": "C",
           "source_letter": "C",
           "type": "artefact",
-          "src": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
-          "image": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
-          "title": "Source C: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
-          "caption": "A two-metre-tall hollow bronze statue rescued from an ancient shipwreck off Cape Artemision, showing either Zeus aiming a thunderbolt or Poseidon aiming a trident.",
-          "author": "Classical Greek Master Bronze Sculptor",
-          "date": "c. 460 BC",
-          "context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea.",
-          "source_context": "Pulled up by sponge divers from an Aegean shipwreck, this towering bronze god was cast around 460 BC, though the weapon in his right hand was lost at sea. **Hinge Question:** Why do archaeologists still debate whether Source C shows Zeus with a thunderbolt or Poseidon with a three-pronged trident?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Look closely at the dark, empty holes where his eyes should be. What makes this sea-rescued statue tricky to study?",
-          "model_answer": "Saltwater and shipwrecks stripped away his inlaid stone eyes and missing weapon. Without those clues, experts cannot be sure which god he is.",
-          "provenance": "Classical Greek bronze statue of Zeus or Poseidon rescued from the sea off Cape Artemision (c. 460 BC, Athens).",
-          "text": "Artefact note: Cast in hollow bronze over two thousand years ago, this bearded figure stretches one muscular arm straight ahead to aim, while braided hair frames hollow eye sockets that once held inlaid stone eyes.",
+          "src": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
+          "image": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
+          "title": "Source C: Black-Figure Clay Jar Showing Heracles Fighting the Hydra (c. 530 BC)",
+          "caption": "A painted Greek storage jar (amphora) decorated in glossy black silhouette, showing hero Heracles fighting the multi-headed swamp monster Hydra.",
+          "author": "Greek Black-Figure Vase Painter",
+          "date": "c. 530 BC",
+          "context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut!",
+          "source_context": "Long before printed storybooks, Athenian potters painted thrilling myths onto clay storage jars — here Heracles battles the Hydra, which grew new snake heads when cut! **Hinge Question:** How do painted clay vases like Source C help historians rediscover Greek myths once told aloud around evening fires?",
+          "question_badge": "Author’s Purpose",
+          "question": "Count the twisting snake necks on the monster in Source C. Why did Athenian potters paint hero myths onto everyday clay jars?",
+          "model_answer": "This jar shows Heracles fighting the many-headed Hydra monster. Potters painted exciting hero tales so families could spot and share them at mealtimes.",
+          "provenance": "Greek black-figure clay storage jar (amphora) showing Heracles battling the Hydra (c. 530 BC).",
+          "text": "Artefact note: Across the rounded orange belly of this lidded two-handled clay jar, a warrior wearing a knotted animal skin lunges forward swinging a curved blade at a scaly, coiled creature with twisting necks.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_3_sC.mp3",
-          "studio_voice_label": "Over-Life-Size Bronze Statue of…"
+          "studio_voice_label": "Black-Figure Clay Jar Showing He…",
+          "target_stage": 2,
+          "evidential_move": "Spots Hero Myths On Jars",
+          "story_bridge": "Just as Greeks shared exciting stories of Heracles, potters painted him fighting the multi-headed Hydra on clay jars."
         }
       ],
       "causal_domino_spine": {
@@ -3300,7 +3354,10 @@ window.UNIT_DATA = {
               "provenance": "Painted black-figure Greek clay jar showing armoured hoplites clashing with spears and shields (c. 510 BC).",
               "text": "Artefact note: Painted in glossy black, deep red, and bright white clay slip on a curved jar, four foot-soldiers stride forward in pairs, raising long weapons high above decorated shields and tall plumed headpieces.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sA.mp3",
-              "studio_voice_label": "Black-Figure Greek Vase Showing…"
+              "studio_voice_label": "Black-Figure Greek Vase Showing…",
+              "target_stage": 1,
+              "evidential_move": "Shows Tight Hoplite Shield Tactics",
+              "story_bridge": "Painted around 510 BC, these striding Greek hoplites carry the round shields and long spears used at Marathon."
             }
           ]
         },
@@ -3334,7 +3391,10 @@ window.UNIT_DATA = {
               "provenance": "Colourful glazed-brick wall frieze of Persian royal guards (\"Immortals\") from King Darius’s palace at Susa, Iran (c. 510 BC).",
               "text": "Artefact note: Moulded across rows of turquoise, yellow, and brown glazed palace bricks, two bearded royal guards stand in profile wearing twisted headbands and long patterned garments, with tasseled cases slung behind their shoulders.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sB.mp3",
-              "studio_voice_label": "Glazed Brick Frieze of Persian I…"
+              "studio_voice_label": "Glazed Brick Frieze of Persian I…",
+              "target_stage": 2,
+              "evidential_move": "Contrasts Persian And Greek Gear",
+              "story_bridge": "Opposing Sparta's hoplites at Thermopylae, King Xerxes's elite Persian Immortals wore woven robes and carried bows and spears."
             }
           ]
         },
@@ -3368,7 +3428,10 @@ window.UNIT_DATA = {
               "provenance": "Ancient Roman marble copy of a Greek portrait bust of Admiral Themistocles (original c. 470 BC).",
               "text": "Artefact note: Carved in pale marble with short-cropped hair, a thick beard, and a stern, thoughtful brow, this portrait bust bears the Greek letters \"THEMISTOKLES\" chiselled neatly along its lower edge.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sC.mp3",
-              "studio_voice_label": "Marble Portrait Bust of Athenian…"
+              "studio_voice_label": "Marble Portrait Bust of Athenian…",
+              "target_stage": 3,
+              "evidential_move": "Weighs Reliability Of Later Copies",
+              "story_bridge": "Admiral Themistocles lured Persia's ships into Salamis's narrow strait, though this portrait is a much later Roman marble copy."
             }
           ]
         }
@@ -3393,7 +3456,10 @@ window.UNIT_DATA = {
           "provenance": "Painted black-figure Greek clay jar showing armoured hoplites clashing with spears and shields (c. 510 BC).",
           "text": "Artefact note: Painted in glossy black, deep red, and bright white clay slip on a curved jar, four foot-soldiers stride forward in pairs, raising long weapons high above decorated shields and tall plumed headpieces.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sA.mp3",
-          "studio_voice_label": "Black-Figure Greek Vase Showing…"
+          "studio_voice_label": "Black-Figure Greek Vase Showing…",
+          "target_stage": 1,
+          "evidential_move": "Shows Tight Hoplite Shield Tactics",
+          "story_bridge": "Painted around 510 BC, these striding Greek hoplites carry the round shields and long spears used at Marathon."
         },
         {
           "id": "ks2_ancient_greece_l4_src_b",
@@ -3414,7 +3480,10 @@ window.UNIT_DATA = {
           "provenance": "Colourful glazed-brick wall frieze of Persian royal guards (\"Immortals\") from King Darius’s palace at Susa, Iran (c. 510 BC).",
           "text": "Artefact note: Moulded across rows of turquoise, yellow, and brown glazed palace bricks, two bearded royal guards stand in profile wearing twisted headbands and long patterned garments, with tasseled cases slung behind their shoulders.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sB.mp3",
-          "studio_voice_label": "Glazed Brick Frieze of Persian I…"
+          "studio_voice_label": "Glazed Brick Frieze of Persian I…",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Persian And Greek Gear",
+          "story_bridge": "Opposing Sparta's hoplites at Thermopylae, King Xerxes's elite Persian Immortals wore woven robes and carried bows and spears."
         },
         {
           "id": "ks2_ancient_greece_l4_src_c",
@@ -3435,7 +3504,10 @@ window.UNIT_DATA = {
           "provenance": "Ancient Roman marble copy of a Greek portrait bust of Admiral Themistocles (original c. 470 BC).",
           "text": "Artefact note: Carved in pale marble with short-cropped hair, a thick beard, and a stern, thoughtful brow, this portrait bust bears the Greek letters \"THEMISTOKLES\" chiselled neatly along its lower edge.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_4_sC.mp3",
-          "studio_voice_label": "Marble Portrait Bust of Athenian…"
+          "studio_voice_label": "Marble Portrait Bust of Athenian…",
+          "target_stage": 3,
+          "evidential_move": "Weighs Reliability Of Later Copies",
+          "story_bridge": "Admiral Themistocles lured Persia's ships into Salamis's narrow strait, though this portrait is a much later Roman marble copy."
         }
       ],
       "causal_domino_spine": {
@@ -4293,7 +4365,10 @@ window.UNIT_DATA = {
               "provenance": "Moulded Ancient Greek clay theatre mask carving with a wide open mouth (c. 300 BC).",
               "text": "Artefact note: Set at the centre of a round pale clay disc, this moulded stage face features parted wavy hair, hollow round eye-holes, and a dramatic, wide-open mouth.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sA.mp3",
-              "studio_voice_label": "Ancient Greek Clay Theatre Mask…"
+              "studio_voice_label": "Ancient Greek Clay Theatre Mask…",
+              "target_stage": 1,
+              "evidential_move": "Reads Emotion From Theatre Masks",
+              "story_bridge": "Inside huge hillside theatres like Epidaurus, bold clay masks with downturned mouths let 14,000 spectators spot tragic sadness."
             }
           ]
         },
@@ -4327,7 +4402,10 @@ window.UNIT_DATA = {
               "provenance": "Ancient marble portrait head of Athenian philosopher Socrates (copy of a 4th-century BC Greek bronze statue).",
               "text": "Artefact note: Unlike smooth statues of young Greek athletes, this white marble head shows a balding forehead, snub nose, and tangled beard. Plato recorded his famous challenge: \"The unexamined life is not worth living.\"",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sB.mp3",
-              "studio_voice_label": "Ancient Marble Portrait Head of…"
+              "studio_voice_label": "Ancient Marble Portrait Head of…",
+              "target_stage": 2,
+              "evidential_move": "Checks Evidence For Oral Thinkers",
+              "story_bridge": "Because Socrates never wrote books while questioning Athenians in the Agora, historians rely on pupils and later portraits."
             }
           ],
           "concept_widget": {
@@ -4386,7 +4464,10 @@ window.UNIT_DATA = {
               "provenance": "Modern dark bronze bust of Greek physician Hippocrates set in a stone niche, inscribed 'HIPPOCRATES / Presented by H.L. and M.S. JACKSON'.",
               "text": "Artefact note: Set inside an arched stone niche above the carved name \"HIPPOCRATES\", this dark bronze bust shows a bearded, cloaked Greek healer. His famous oath begins: \"Into whatever homes I go, I will help the sick.\"",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sC.mp3",
-              "studio_voice_label": "Modern Bronze Memorial Bust of P…"
+              "studio_voice_label": "Modern Bronze Memorial Bust of P…",
+              "target_stage": 3,
+              "evidential_move": "Distinguishes Modern Tributes From Ancient",
+              "story_bridge": "Doctors still honour Hippocrates with modern memorial statues for teaching students on Kos to study natural illness causes."
             }
           ]
         }
@@ -4411,7 +4492,10 @@ window.UNIT_DATA = {
           "provenance": "Moulded Ancient Greek clay theatre mask carving with a wide open mouth (c. 300 BC).",
           "text": "Artefact note: Set at the centre of a round pale clay disc, this moulded stage face features parted wavy hair, hollow round eye-holes, and a dramatic, wide-open mouth.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sA.mp3",
-          "studio_voice_label": "Ancient Greek Clay Theatre Mask…"
+          "studio_voice_label": "Ancient Greek Clay Theatre Mask…",
+          "target_stage": 1,
+          "evidential_move": "Reads Emotion From Theatre Masks",
+          "story_bridge": "Inside huge hillside theatres like Epidaurus, bold clay masks with downturned mouths let 14,000 spectators spot tragic sadness."
         },
         {
           "id": "ks2_ancient_greece_l5_src_b",
@@ -4432,7 +4516,10 @@ window.UNIT_DATA = {
           "provenance": "Ancient marble portrait head of Athenian philosopher Socrates (copy of a 4th-century BC Greek bronze statue).",
           "text": "Artefact note: Unlike smooth statues of young Greek athletes, this white marble head shows a balding forehead, snub nose, and tangled beard. Plato recorded his famous challenge: \"The unexamined life is not worth living.\"",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sB.mp3",
-          "studio_voice_label": "Ancient Marble Portrait Head of…"
+          "studio_voice_label": "Ancient Marble Portrait Head of…",
+          "target_stage": 2,
+          "evidential_move": "Checks Evidence For Oral Thinkers",
+          "story_bridge": "Because Socrates never wrote books while questioning Athenians in the Agora, historians rely on pupils and later portraits."
         },
         {
           "id": "ks2_ancient_greece_l5_src_c",
@@ -4453,7 +4540,10 @@ window.UNIT_DATA = {
           "provenance": "Modern dark bronze bust of Greek physician Hippocrates set in a stone niche, inscribed 'HIPPOCRATES / Presented by H.L. and M.S. JACKSON'.",
           "text": "Artefact note: Set inside an arched stone niche above the carved name \"HIPPOCRATES\", this dark bronze bust shows a bearded, cloaked Greek healer. His famous oath begins: \"Into whatever homes I go, I will help the sick.\"",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sC.mp3",
-          "studio_voice_label": "Modern Bronze Memorial Bust of P…"
+          "studio_voice_label": "Modern Bronze Memorial Bust of P…",
+          "target_stage": 3,
+          "evidential_move": "Distinguishes Modern Tributes From Ancient",
+          "story_bridge": "Doctors still honour Hippocrates with modern memorial statues for teaching students on Kos to study natural illness causes."
         }
       ],
       "causal_domino_spine": {
@@ -5321,7 +5411,10 @@ window.UNIT_DATA = {
               "provenance": "Hellenistic silver coin of Alexander the Great wearing the lion skin of Heracles (c. 325 BC).",
               "text": "Artefact note: Inside a ring of tiny silver dots, a clean-shaven young ruler faces right wearing a thick-maned animal hood whose upper jaw curves above his ear and paws knot under his chin.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sA.mp3",
-              "studio_voice_label": "Silver Coin of Alexander Wearing…"
+              "studio_voice_label": "Silver Coin of Alexander Wearing…",
+              "target_stage": 1,
+              "evidential_move": "Decodes Hero Propaganda On Coins",
+              "story_bridge": "Leading unbeaten armies east from Macedon, young Alexander stamped himself wearing Heracles's lion skin across his silver coins."
             }
           ]
         },
@@ -5355,7 +5448,10 @@ window.UNIT_DATA = {
               "provenance": "Hellenistic bronze statue of the Horse and Jockey rescued from the sea off Cape Artemision (c. 140 BC, Athens).",
               "text": "Artefact note: Rescued in pieces from an Aegean shipwreck, this hollow bronze sculpture freezes a racehorse with front hooves lifted off the ground while its tiny rider twists back to check rival horses behind.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sB.mp3",
-              "studio_voice_label": "Bronze Statue of the Galloping R…"
+              "studio_voice_label": "Bronze Statue of the Galloping R…",
+              "target_stage": 2,
+              "evidential_move": "Explains Roman Taste For Art",
+              "story_bridge": "Rescued from a shipwreck heading toward Rome after 146 BC, this galloping bronze shows how Romans prized Greek art."
             }
           ]
         },
@@ -5389,7 +5485,10 @@ window.UNIT_DATA = {
               "provenance": "18th-century French architectural engraving comparing six classical column capitals, including Greek Dorique, Ionique, and Corinthien designs.",
               "text": "Artefact note: Compare the three rows on this finely shaded architectural chart from top to bottom — starting with the simple top row (Dorique), moving to the middle row (Ionique), and finishing at the tall bottom row (Corinthien).",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sC.mp3",
-              "studio_voice_label": "Architectural Engraving Comparin…"
+              "studio_voice_label": "Architectural Engraving Comparin…",
+              "target_stage": 3,
+              "evidential_move": "Traces Greek Columns Into Today",
+              "story_bridge": "Just like modern museums and town halls today, this chart compares plain Doric, scrolled Ionic, and leafy Corinthian columns."
             }
           ]
         }
@@ -5414,7 +5513,10 @@ window.UNIT_DATA = {
           "provenance": "Hellenistic silver coin of Alexander the Great wearing the lion skin of Heracles (c. 325 BC).",
           "text": "Artefact note: Inside a ring of tiny silver dots, a clean-shaven young ruler faces right wearing a thick-maned animal hood whose upper jaw curves above his ear and paws knot under his chin.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sA.mp3",
-          "studio_voice_label": "Silver Coin of Alexander Wearing…"
+          "studio_voice_label": "Silver Coin of Alexander Wearing…",
+          "target_stage": 1,
+          "evidential_move": "Decodes Hero Propaganda On Coins",
+          "story_bridge": "Leading unbeaten armies east from Macedon, young Alexander stamped himself wearing Heracles's lion skin across his silver coins."
         },
         {
           "id": "ks2_ancient_greece_l6_src_b",
@@ -5435,7 +5537,10 @@ window.UNIT_DATA = {
           "provenance": "Hellenistic bronze statue of the Horse and Jockey rescued from the sea off Cape Artemision (c. 140 BC, Athens).",
           "text": "Artefact note: Rescued in pieces from an Aegean shipwreck, this hollow bronze sculpture freezes a racehorse with front hooves lifted off the ground while its tiny rider twists back to check rival horses behind.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sB.mp3",
-          "studio_voice_label": "Bronze Statue of the Galloping R…"
+          "studio_voice_label": "Bronze Statue of the Galloping R…",
+          "target_stage": 2,
+          "evidential_move": "Explains Roman Taste For Art",
+          "story_bridge": "Rescued from a shipwreck heading toward Rome after 146 BC, this galloping bronze shows how Romans prized Greek art."
         },
         {
           "id": "ks2_ancient_greece_l6_src_c",
@@ -5456,7 +5561,10 @@ window.UNIT_DATA = {
           "provenance": "18th-century French architectural engraving comparing six classical column capitals, including Greek Dorique, Ionique, and Corinthien designs.",
           "text": "Artefact note: Compare the three rows on this finely shaded architectural chart from top to bottom — starting with the simple top row (Dorique), moving to the middle row (Ionique), and finishing at the tall bottom row (Corinthien).",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sC.mp3",
-          "studio_voice_label": "Architectural Engraving Comparin…"
+          "studio_voice_label": "Architectural Engraving Comparin…",
+          "target_stage": 3,
+          "evidential_move": "Traces Greek Columns Into Today",
+          "story_bridge": "Just like modern museums and town halls today, this chart compares plain Doric, scrolled Ionic, and leafy Corinthian columns."
         }
       ],
       "causal_domino_spine": {

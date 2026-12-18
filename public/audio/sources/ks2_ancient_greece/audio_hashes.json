@@ -64,48 +64,6 @@
       "badge": "Ancient Greek Stone Inscription…",
       "updatedAt": "2026-11-27T00:23:09.999Z"
     },
-    "lesson_2_sA": {
-      "hash": "7444062c1faca7eb",
-      "bytes": 74252,
-      "voiceKey": "female_historian",
-      "badge": "Broken Athenian Pottery Ostrakon…",
-      "updatedAt": "2026-11-27T00:23:10.328Z"
-    },
-    "lesson_2_sB": {
-      "hash": "461827d33ba72e82",
-      "bytes": 71660,
-      "voiceKey": "male_historian",
-      "badge": "Hammered Bronze Corinthian Warri…",
-      "updatedAt": "2026-11-27T00:23:06.047Z"
-    },
-    "lesson_2_sC": {
-      "hash": "7af53d090a0ea53d",
-      "bytes": 73772,
-      "voiceKey": "male_historian",
-      "badge": "Marble Portrait Bust of Athenian…",
-      "updatedAt": "2026-11-27T00:23:05.716Z"
-    },
-    "lesson_3_sA": {
-      "hash": "fedbf8a285a98fcf",
-      "bytes": 75788,
-      "voiceKey": "female_historian",
-      "badge": "Ancient Marble Copy of Athena Pa…",
-      "updatedAt": "2026-11-27T00:23:10.649Z"
-    },
-    "lesson_3_sB": {
-      "hash": "f1402b2049de461d",
-      "bytes": 70988,
-      "voiceKey": "male_historian",
-      "badge": "Black-Figure Clay Jar Showing He…",
-      "updatedAt": "2026-11-27T00:23:06.764Z"
-    },
-    "lesson_3_sC": {
-      "hash": "76fa6d0d13c1f647",
-      "bytes": 77900,
-      "voiceKey": "male_historian",
-      "badge": "Over-Life-Size Bronze Statue of…",
-      "updatedAt": "2026-11-27T00:23:06.385Z"
-    },
     "lesson_6_sA": {
       "hash": "1f5082a2b4cb7ec9",
       "bytes": 67340,
@@ -126,6 +84,48 @@
       "voiceKey": "female_historian",
       "badge": "Diagram Comparing Greek Doric, I…",
       "updatedAt": "2026-11-27T00:23:11.243Z"
+    },
+    "lesson_2_sA": {
+      "hash": "7444062c1faca7eb",
+      "bytes": 74252,
+      "voiceKey": "female_historian",
+      "badge": "Broken Athenian Pottery Ostrakon…",
+      "updatedAt": "2026-11-27T00:23:10.328Z"
+    },
+    "lesson_2_sB": {
+      "hash": "7af53d090a0ea53d",
+      "bytes": 73772,
+      "voiceKey": "male_historian",
+      "badge": "Marble Portrait Bust of Athenian…",
+      "updatedAt": "2026-11-27T00:23:05.716Z"
+    },
+    "lesson_2_sC": {
+      "hash": "461827d33ba72e82",
+      "bytes": 71660,
+      "voiceKey": "male_historian",
+      "badge": "Hammered Bronze Corinthian Warri…",
+      "updatedAt": "2026-11-27T00:23:06.047Z"
+    },
+    "lesson_3_sA": {
+      "hash": "fedbf8a285a98fcf",
+      "bytes": 75788,
+      "voiceKey": "female_historian",
+      "badge": "Ancient Marble Copy of Athena Pa…",
+      "updatedAt": "2026-11-27T00:23:10.649Z"
+    },
+    "lesson_3_sB": {
+      "hash": "76fa6d0d13c1f647",
+      "bytes": 77900,
+      "voiceKey": "male_historian",
+      "badge": "Over-Life-Size Bronze Statue of…",
+      "updatedAt": "2026-11-27T00:23:06.385Z"
+    },
+    "lesson_3_sC": {
+      "hash": "f1402b2049de461d",
+      "bytes": 70988,
+      "voiceKey": "male_historian",
+      "badge": "Black-Figure Clay Jar Showing He…",
+      "updatedAt": "2026-11-27T00:23:06.764Z"
     }
   }
 }
