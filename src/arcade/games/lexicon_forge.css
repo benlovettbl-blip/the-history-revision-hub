@@ -481,6 +481,7 @@
   border: 1px solid var(--lf-border-strong);
   font-size: 0.8rem;
   font-weight: 700;
+  text-transform: none;
   color: var(--lf-muted);
   margin-left: 8px;
 }
