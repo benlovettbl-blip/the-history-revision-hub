@@ -294,72 +294,72 @@
     ]
   },
   "ks2ww2_01": {
-    "hash": "13bc1ced2c47db0f",
+    "hash": "9b837be9b2e93de9",
     "engine": "gemini_studio",
-    "durationSec": 47.44,
+    "durationSec": 53.43,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "fc913688a0f7",
+        "hash": "7793b6558ec8",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "8e21105262a3",
+        "hash": "7a2e61ce86a1",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "bbe7e5b1167a",
+        "hash": "114e5416875b",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "c2220d1598cd",
+        "hash": "6ce28bfee9ca",
         "engine": "gemini_studio"
       }
     },
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "The Royal Crest",
+        "label": "Don’t Leave Home Without It",
         "startSec": 0,
-        "endSec": 13.87,
+        "endSec": 8.37,
         "scale": 2.1,
         "originX": 38,
         "originY": 47,
         "spotlight": null,
-        "text": "Imagine a knock on every single front door in Britain in September 1939. Every family was handed a folded card stamped with the King’s Royal Coat of Arms."
+        "text": "For the first time in British history, forgetting a tiny slip of cardboard at home could get you stopped by a police officer."
       },
       {
         "id": "b2",
-        "label": "National Identity Card",
-        "startSec": 14.62,
-        "endSec": 29.17,
+        "label": "Sixty-Five Thousand Knockers",
+        "startSec": 9.12,
+        "endSec": 28.34,
         "scale": 2,
         "originX": 57,
         "originY": 54,
         "spotlight": null,
-        "text": "Bold letters name it a National Registration Identity Card. Inside sat your name, address, and secret code number — needed for ration books and moving evacuated children safely."
+        "text": "On Friday the twenty-ninth of September, nineteen-thirty-nine, sixty-five thousand local enumerators visited every British doorstep. They checked household forms and handed out buff cardboard cards like this unused press copy — even to brand-new babies."
       },
       {
         "id": "b3",
-        "label": "Always in Your Pocket",
-        "startSec": 29.92,
-        "endSec": 39.39,
+        "label": "Inside Your Coat Pocket",
+        "startSec": 29.09,
+        "endSec": 41.08,
         "scale": 1.9,
         "originX": 74,
         "originY": 72,
         "spotlight": null,
-        "text": "Held between thumb and fingers, this pocket-sized card had to go everywhere — to school, the shops, even the air-raid shelter."
+        "text": "Small enough to slip inside a school satchel or coat pocket, your personal code number unlocked food ration books and helped officials track families moved away from city bombing."
       },
       {
         "id": "b4",
-        "label": "Counted Overnight",
-        "startSec": 40.14,
-        "endSec": 46.94,
+        "label": "A Surprising Post-War Second Life",
+        "startSec": 41.83,
+        "endSec": 52.93,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "In one single night, Britain counted its whole country on paper cards like this."
+        "text": "Peace arrived in nineteen-forty-five, yet people carried these cards until nineteen-fifty-two. Even better, their wartime code numbers helped Britain launch the N.H.S."
       }
     ]
   },
@@ -434,21 +434,21 @@
     ]
   },
   "ks2ww2_03": {
-    "hash": "92cfdfed80a89eb3",
+    "hash": "712b1127b3e047df",
     "engine": "gemini_studio",
-    "durationSec": 41.97,
+    "durationSec": 38.66,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "ace133f8abbe",
+        "hash": "9a84b6869fcf",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "f44892ae4a6d",
+        "hash": "2428d1f7d5dc",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "1a58c63fdbc9",
+        "hash": "fa7d1346f107",
         "engine": "gemini_studio"
       },
       "b4": {
@@ -459,47 +459,36 @@
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "Bucket & Rubber Hose",
+        "label": "Why Call It a “Stirrup”?",
         "startSec": 0,
-        "endSec": 9.01,
-        "scale": 2.15,
-        "originX": 76,
-        "originY": 56,
+        "endSec": 14.64,
+        "scale": 2.25,
+        "originX": 39,
+        "originY": 82,
         "spotlight": null,
-        "text": "Three neighbours, one bucket of water, and thirty feet of tough rubber hose — that was Britain’s secret weapon against Blitz roof fires."
+        "text": "Why on earth did Blitz firefighters call a water pump a stirrup? Check right under this steel workbench: that curved iron foot-loop worked just like a horse’s stirrup, letting you plant your boot firmly inside a bucket so the pump stayed steady."
       },
       {
         "id": "b2",
-        "label": "Tall T-Shaped Handles",
-        "startSec": 9.76,
-        "endSec": 22.31,
-        "scale": 2.05,
-        "originX": 44,
-        "originY": 44,
+        "label": "Everyday Clothes on the Shop Floor",
+        "startSec": 15.39,
+        "endSec": 28.19,
+        "scale": 2.1,
+        "originX": 72,
+        "originY": 54,
         "spotlight": null,
-        "text": "Look along this 1941 factory bench. Women in patterned dresses and thick leather gloves fit coiled hoses onto tall metal T-handles called stirrup pumps."
+        "text": "Notice nobody here wears a military uniform. These workers arrived straight from home in floral frocks, pulling on stiff protective gauntlets to force coiled thirty-foot tubing onto brass fittings."
       },
       {
         "id": "b3",
-        "label": "Women Built the Kit",
-        "startSec": 23.06,
-        "endSec": 35.41,
-        "scale": 1.9,
-        "originX": 60,
-        "originY": 32,
-        "spotlight": null,
-        "text": "With millions of men away fighting, women stepped onto factory lines to build life-saving kit. One person pumped fast while another crawled forward to spray sparks."
-      },
-      {
-        "id": "b4",
-        "label": "Saving Whole Streets",
-        "startSec": 36.16,
-        "endSec": 41.47,
+        "label": "Across a Smoky Attic",
+        "startSec": 28.94,
+        "endSec": 38.16,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "Simple hand pumps like these saved whole streets before fire engines could even arrive."
+        "text": "Pumped hard by hand, that narrow jet could shoot across a smoky loft, turning ordinary street wardens into Britain’s first line of defence during air raids."
       }
     ]
   },
@@ -882,72 +871,72 @@
     ]
   },
   "wng_04": {
-    "hash": "238a6b94e15f6370",
+    "hash": "5d5670583127b390",
     "engine": "gemini_studio",
-    "durationSec": 72.48,
+    "durationSec": 53.93,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "c126df3a6b55",
+        "hash": "4202d0b9161c",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "8cf6a987a416",
+        "hash": "3a70c1540733",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "1211ed6e524d",
+        "hash": "2479e9446075",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "c1cb218e48be",
+        "hash": "ec7fd1c370ca",
         "engine": "gemini_studio"
       }
     },
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "Engraved Gratitude on Steel",
+        "label": "Not an Ancient Tradition",
         "startSec": 0,
-        "endSec": 18.31,
+        "endSec": 12.86,
         "scale": 2.35,
         "originX": 48,
         "originY": 29,
         "spotlight": null,
-        "text": "Trace the crisp German lettering curving round this brushed steel dish: In thanks to the bearer, Berlin nineteen-thirty-six. Three thousand, eight hundred and forty runners carried flames just like this across seven nations from ancient Olympia."
+        "text": "Most people assume the Olympic torch relay is an ancient Greek tradition. It isn’t. It was invented for Berlin in nineteen-thirty-six — in the exact same Ruhr steelworks building Adolf Hitler’s artillery."
       },
       {
         "id": "b2",
-        "label": "Forged by a Weapons Giant",
-        "startSec": 19.06,
-        "endSec": 39.9,
+        "label": "27 cm of Krupp Steel",
+        "startSec": 13.61,
+        "endSec": 28.81,
         "scale": 2.15,
         "originX": 48,
         "originY": 48,
         "spotlight": null,
-        "text": "Now look down the cold, precision-machined shaft and ask which factory built it. Not an athletic outfitter, but Krupp — the Ruhr heavy-industry titan simultaneously forging artillery barrels, submarine hulls, and panzer plate for Hitler’s secret rearmament."
+        "text": "Barely twenty-seven centimetres long and nearly half a kilogram in the hand, this compact cylinder of Nirosta stainless steel was engineered by Friedrich Krupp to keep magnesium flares burning through summer rain across seven countries."
       },
       {
         "id": "b3",
-        "label": "Inventing a Classical Facade",
-        "startSec": 40.65,
-        "endSec": 59.62,
-        "scale": 2.4,
+        "label": "An Engraved Souvenir",
+        "startSec": 29.56,
+        "endSec": 45,
+        "scale": 2.45,
         "originX": 48,
         "originY": 27,
         "spotlight": null,
-        "text": "No earlier modern Games had ever staged a torch relay. Joseph Goebbels and filmmaker Leni Riefenstahl crafted the pageant to drape a dictatorship in Greek dignity, briefly scrubbing anti-Jewish street notices out of sight until foreign visitors went home."
+        "text": "Circle the brushed top dish and read the German engraving: In thanks to the bearer. Nearly four thousand runners kept their torches as prized keepsakes, lending classical prestige to a dictatorship already expanding its police state."
       },
       {
         "id": "b4",
-        "label": "Spectacle That Outlived the Regime",
-        "startSec": 60.37,
-        "endSec": 71.88,
+        "label": "The Ritual That Stayed",
+        "startSec": 45.75,
+        "endSec": 53.33,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "Every Olympic opening still starts with a relay invented in nineteen-thirty-six — proof of how smoothly global theatre can mask state terror."
+        "text": "Every four years, the world still lights that relay flame. Hardly anyone remembers whose factory forged the first one."
       }
     ]
   },
@@ -1099,21 +1088,21 @@
     ]
   },
   "pwb_04": {
-    "hash": "5a18071f324b1d9d",
+    "hash": "09a33b023dec803e",
     "engine": "gemini_studio",
-    "durationSec": 65.33,
+    "durationSec": 45.95,
     "backdropStyle": "parchment_paper",
     "beatHashes": {
       "b1": {
-        "hash": "693dd3e72ec8",
+        "hash": "3774291d9090",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "cc90779af14b",
+        "hash": "a04ed0ec9ec3",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "bf5cfc62249e",
+        "hash": "ad96792ee352",
         "engine": "gemini_studio"
       },
       "b4": {
@@ -1124,47 +1113,36 @@
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "Punched Fare & Stage",
+        "label": "Clack, Rip, One-and-Threepence",
         "startSec": 0,
-        "endSec": 16.18,
+        "endSec": 16.9,
         "scale": 2.3,
         "originX": 33,
         "originY": 50,
         "spotlight": null,
-        "text": "Look closely at the smudged violet figures stamped straight down the middle: one shilling and threepence, stage twenty-six. Conductors cranked a heavy metal box strapped across their chest, tearing off hundreds of slips like this every shift."
+        "text": "Clack — rip. That was the sound of a Bristol bus conductor cranking a metal Setright machine strapped across their chest, punching one shilling and threepence onto thin cream paper. Punched in July nineteen-sixty, this surviving slip shows the exact fare technology passengers later boycotted."
       },
       {
         "id": "b2",
-        "label": "“Subject to Company Regulations”",
-        "startSec": 16.93,
-        "endSec": 34.63,
+        "label": "Printed Rules vs Unwritten Ban",
+        "startSec": 17.65,
+        "endSec": 33.48,
         "scale": 2.3,
         "originX": 64,
         "originY": 82,
         "spotlight": null,
-        "text": "Now read the neat black warning along the foot: Subject to Company Regulations. Behind polite small print stood an unwritten colour bar — blocking Black and Asian residents from working as crews, even while depots ran two hundred staff short."
+        "text": "Along the bottom edge, neat black print warns: Subject to Company Regulations. Yet the rule that sparked Bristol’s nineteen-sixty-three boycott never appeared on paper — an unwritten colour bar blocking Black and Asian workers from bus crews, backed by white union fears over losing overtime."
       },
       {
         "id": "b3",
-        "label": "Four Months of Empty Seats",
-        "startSec": 35.38,
-        "endSec": 53.25,
-        "scale": 2.15,
-        "originX": 50,
-        "originY": 22,
-        "spotlight": null,
-        "text": "In April nineteen-sixty-three, after teenager Guy Bailey’s interview was cancelled once managers learned he was West Indian, Paul Stephenson and local activists launched a city-wide boycott inspired by Montgomery — walking to work until the rule fell that August."
-      },
-      {
-        "id": "b4",
-        "label": "Changing British Law",
-        "startSec": 54,
-        "endSec": 64.83,
+        "label": "Empty Coin Bags",
+        "startSec": 34.23,
+        "endSec": 45.45,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "Days later, Raghbir Singh became Bristol’s first non-white conductor — helping push Parliament towards Britain’s nineteen-sixty-five Race Relations Act."
+        "text": "City bus firms survive on daily small change. For four long months, thousands walked to work and refused to buy a single purple-stamped slip until empty coin bags broke the ban."
       }
     ]
   },

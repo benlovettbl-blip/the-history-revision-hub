@@ -213,45 +213,46 @@
       "unitId": "ks2_ww2",
       "title": "1939 National Registration Identity Card",
       "keyStage": "KS2",
-      "voiceKey": "male_historian",
+      "voiceKey": "ks2_storyteller_female",
       "tone": "standard",
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
-      "styleSuffix": "speaking warmly, clearly, and at an engaging child-friendly pace for 7 to 11 year olds, bringing a 1939 wartime doorstep moment to life",
+      "styleSuffix": "speaking warmly, brightly, and clearly for 7 to 11 year olds as a museum storyteller sharing surprising wartime everyday history",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "The Royal Crest",
+          "label": "Don’t Leave Home Without It",
           "scale": 2.1,
           "originX": 38,
           "originY": 47,
-          "text": "Imagine a knock on every single front door in Britain in September 1939. Every family was handed a folded card stamped with the King’s Royal Coat of Arms."
+          "text": "For the first time in British history, forgetting a tiny slip of cardboard at home could get you stopped by a police officer."
         },
         {
           "id": "b2",
-          "label": "National Identity Card",
+          "label": "Sixty-Five Thousand Knockers",
           "scale": 2.0,
           "originX": 57,
           "originY": 54,
-          "text": "Bold letters name it a National Registration Identity Card. Inside sat your name, address, and secret code number — needed for ration books and moving evacuated children safely."
+          "text": "On Friday the twenty-ninth of September, nineteen-thirty-nine, sixty-five thousand local enumerators visited every British doorstep. They checked household forms and handed out buff cardboard cards like this unused press copy — even to brand-new babies."
         },
         {
           "id": "b3",
-          "label": "Always in Your Pocket",
+          "label": "Inside Your Coat Pocket",
           "scale": 1.9,
           "originX": 74,
           "originY": 72,
-          "text": "Held between thumb and fingers, this pocket-sized card had to go everywhere — to school, the shops, even the air-raid shelter."
+          "text": "Small enough to slip inside a school satchel or coat pocket, your personal code number unlocked food ration books and helped officials track families moved away from city bombing."
         },
         {
           "id": "b4",
-          "label": "Counted Overnight",
+          "label": "A Surprising Post-War Second Life",
           "scale": 1.0,
           "originX": 50,
           "originY": 50,
           "pauseAfterSec": 0.5,
-          "text": "In one single night, Britain counted its whole country on paper cards like this."
+          "text": "Peace arrived in nineteen-forty-five, yet people carried these cards until nineteen-fifty-two. Even better, their wartime code numbers helped Britain launch the N.H.S.",
+          "spokenText": "Peace arrived in nineteen-forty-five, yet people carried these cards until nineteen-fifty-two. Even better, their wartime code numbers helped Britain launch the N H S."
         }
       ]
     },
@@ -307,45 +308,37 @@
       "unitId": "ks2_ww2",
       "title": "Hand-Operated Wartime Stirrup Pump",
       "keyStage": "KS2",
-      "voiceKey": "male_historian",
+      "voiceKey": "rev_male_northern_gb",
       "tone": "standard",
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
-      "styleSuffix": "speaking with brisk, upbeat British storytelling energy for 7 to 11 year olds about wartime teamwork and factory work",
+      "styleSuffix": "speaking warmly and enthusiastically with a friendly Northern English voice for 7 to 11 year olds, explaining clever wartime teamwork and factory craft",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "Bucket & Rubber Hose",
-          "scale": 2.15,
-          "originX": 76,
-          "originY": 56,
-          "text": "Three neighbours, one bucket of water, and thirty feet of tough rubber hose — that was Britain’s secret weapon against Blitz roof fires."
+          "label": "Why Call It a “Stirrup”?",
+          "scale": 2.25,
+          "originX": 39,
+          "originY": 82,
+          "text": "Why on earth did Blitz firefighters call a water pump a stirrup? Check right under this steel workbench: that curved iron foot-loop worked just like a horse’s stirrup, letting you plant your boot firmly inside a bucket so the pump stayed steady."
         },
         {
           "id": "b2",
-          "label": "Tall T-Shaped Handles",
-          "scale": 2.05,
-          "originX": 44,
-          "originY": 44,
-          "text": "Look along this 1941 factory bench. Women in patterned dresses and thick leather gloves fit coiled hoses onto tall metal T-handles called stirrup pumps."
+          "label": "Everyday Clothes on the Shop Floor",
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 54,
+          "text": "Notice nobody here wears a military uniform. These workers arrived straight from home in floral frocks, pulling on stiff protective gauntlets to force coiled thirty-foot tubing onto brass fittings."
         },
         {
           "id": "b3",
-          "label": "Women Built the Kit",
-          "scale": 1.9,
-          "originX": 60,
-          "originY": 32,
-          "text": "With millions of men away fighting, women stepped onto factory lines to build life-saving kit. One person pumped fast while another crawled forward to spray sparks."
-        },
-        {
-          "id": "b4",
-          "label": "Saving Whole Streets",
+          "label": "Across a Smoky Attic",
           "scale": 1.0,
           "originX": 50,
           "originY": 50,
           "pauseAfterSec": 0.5,
-          "text": "Simple hand pumps like these saved whole streets before fire engines could even arrive."
+          "text": "Pumped hard by hand, that narrow jet could shoot across a smoky loft, turning ordinary street wardens into Britain’s first line of defence during air raids."
         }
       ]
     },
@@ -621,45 +614,45 @@
       "unitId": "weimar_nazi_germany",
       "title": "1936 Berlin Olympic Krupp Stainless Steel Torch",
       "keyStage": "GCSE",
-      "voiceKey": "female_historian",
+      "voiceKey": "rev_female_scottish_gb",
       "tone": "standard",
       "backdropStyle": "dark",
       "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
-      "styleSuffix": "speaking with poised, sharp British historian clarity for GCSE students, exposing the chilling contrast between polished Olympic spectacle and Nazi dictatorship",
+      "styleSuffix": "speaking with crisp, incisive Scottish historian clarity for GCSE students, turning a familiar modern Olympic ritual on its head",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "Engraved Gratitude on Steel",
+          "label": "Not an Ancient Tradition",
           "scale": 2.35,
           "originX": 48,
           "originY": 29,
-          "text": "Trace the crisp German lettering curving round this brushed steel dish: In thanks to the bearer, Berlin nineteen-thirty-six. Three thousand, eight hundred and forty runners carried flames just like this across seven nations from ancient Olympia."
+          "text": "Most people assume the Olympic torch relay is an ancient Greek tradition. It isn’t. It was invented for Berlin in nineteen-thirty-six — in the exact same Ruhr steelworks building Adolf Hitler’s artillery."
         },
         {
           "id": "b2",
-          "label": "Forged by a Weapons Giant",
+          "label": "27 cm of Krupp Steel",
           "scale": 2.15,
           "originX": 48,
           "originY": 48,
-          "text": "Now look down the cold, precision-machined shaft and ask which factory built it. Not an athletic outfitter, but Krupp — the Ruhr heavy-industry titan simultaneously forging artillery barrels, submarine hulls, and panzer plate for Hitler’s secret rearmament."
+          "text": "Barely twenty-seven centimetres long and nearly half a kilogram in the hand, this compact cylinder of Nirosta stainless steel was engineered by Friedrich Krupp to keep magnesium flares burning through summer rain across seven countries."
         },
         {
           "id": "b3",
-          "label": "Inventing a Classical Facade",
-          "scale": 2.4,
+          "label": "An Engraved Souvenir",
+          "scale": 2.45,
           "originX": 48,
           "originY": 27,
-          "text": "No earlier modern Games had ever staged a torch relay. Joseph Goebbels and filmmaker Leni Riefenstahl crafted the pageant to drape a dictatorship in Greek dignity, briefly scrubbing anti-Jewish street notices out of sight until foreign visitors went home."
+          "text": "Circle the brushed top dish and read the German engraving: In thanks to the bearer. Nearly four thousand runners kept their torches as prized keepsakes, lending classical prestige to a dictatorship already expanding its police state."
         },
         {
           "id": "b4",
-          "label": "Spectacle That Outlived the Regime",
+          "label": "The Ritual That Stayed",
           "scale": 1.0,
           "originX": 50,
           "originY": 50,
           "pauseAfterSec": 0.6,
-          "text": "Every Olympic opening still starts with a relay invented in nineteen-thirty-six — proof of how smoothly global theatre can mask state terror."
+          "text": "Every four years, the world still lights that relay flame. Hardly anyone remembers whose factory forged the first one."
         }
       ]
     },
@@ -770,45 +763,37 @@
       "unitId": "post_war_britain",
       "title": "Bristol Omnibus Co. Ltd. Setright Bus Ticket",
       "keyStage": "KS3",
-      "voiceKey": "male_historian",
+      "voiceKey": "rev_male_modern_gb",
       "tone": "standard",
       "backdropStyle": "parchment_paper",
       "image": "/images/post_war_britain/museum/pwb_museum_04_bristol_omnibus_ticket_1960.jpg",
-      "styleSuffix": "speaking with lively, engaging British storytelling clarity for 11 to 14 year olds, turning a tiny everyday paper stub into a landmark British civil rights victory",
+      "styleSuffix": "speaking with sharp, grounded modern British energy for 11 to 14 year olds, making the physical sound and daily cash economics of a bus boycott vivid",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "Punched Fare & Stage",
+          "label": "Clack, Rip, One-and-Threepence",
           "scale": 2.3,
           "originX": 33,
           "originY": 50,
-          "text": "Look closely at the smudged violet figures stamped straight down the middle: one shilling and threepence, stage twenty-six. Conductors cranked a heavy metal box strapped across their chest, tearing off hundreds of slips like this every shift."
+          "text": "Clack — rip. That was the sound of a Bristol bus conductor cranking a metal Setright machine strapped across their chest, punching one shilling and threepence onto thin cream paper. Punched in July nineteen-sixty, this surviving slip shows the exact fare technology passengers later boycotted."
         },
         {
           "id": "b2",
-          "label": "“Subject to Company Regulations”",
+          "label": "Printed Rules vs Unwritten Ban",
           "scale": 2.3,
           "originX": 64,
           "originY": 82,
-          "text": "Now read the neat black warning along the foot: Subject to Company Regulations. Behind polite small print stood an unwritten colour bar — blocking Black and Asian residents from working as crews, even while depots ran two hundred staff short."
+          "text": "Along the bottom edge, neat black print warns: Subject to Company Regulations. Yet the rule that sparked Bristol’s nineteen-sixty-three boycott never appeared on paper — an unwritten colour bar blocking Black and Asian workers from bus crews, backed by white union fears over losing overtime."
         },
         {
           "id": "b3",
-          "label": "Four Months of Empty Seats",
-          "scale": 2.15,
-          "originX": 50,
-          "originY": 22,
-          "text": "In April nineteen-sixty-three, after teenager Guy Bailey’s interview was cancelled once managers learned he was West Indian, Paul Stephenson and local activists launched a city-wide boycott inspired by Montgomery — walking to work until the rule fell that August."
-        },
-        {
-          "id": "b4",
-          "label": "Changing British Law",
+          "label": "Empty Coin Bags",
           "scale": 1.0,
           "originX": 50,
           "originY": 50,
           "pauseAfterSec": 0.5,
-          "text": "Days later, Raghbir Singh became Bristol’s first non-white conductor — helping push Parliament towards Britain’s nineteen-sixty-five Race Relations Act."
+          "text": "City bus firms survive on daily small change. For four long months, thousands walked to work and refused to buy a single purple-stamped slip until empty coin bags broke the ban."
         }
       ]
     },

@@ -122,3 +122,28 @@ Following critical audit of the initial 4 Pilot V1 recordings alongside **Smarth
    - Gloss unfamiliar period terms directly inside flow (*"the Oba — Benin’s king"*, *"Persian — the language of India’s old Mughal emperors"*).
    - Anchor lesser-known historical figures with concrete human stake (*"Myrlie Evers, whose husband Medgar had been murdered two months earlier"*).
    - Clarify non-obvious bureaucratic mechanisms plainly (*"Curaçao required no entry visa — a loophole letting trapped Jewish refugees cross Soviet territory"*).
+
+---
+
+## 7. Addendum V3: The Curator Test, Core via Fresh Hinterland, Invisible Senses, 6 Stances & 8-Voice Ensemble
+
+Further synthesis of **Christine Counsell’s Core & Hinterland curriculum theory**, **Jules Prown’s three-stage material-culture protocol** (*Description → Deduction → Speculation*), **Neil MacGregor’s micro-to-macro object biography**, and **Tate Britain / Smithsonian multisensory audio-description studies**, together with cross-checking live scripts against linked HistoryStep lesson prose, establishes five mandatory production standards before Leg 2+:
+
+1. **The Curator Test (100% Archive Fact-Grounding & Specimen Honesty):**
+   - Verify every physical dimension, weight, alloy/material, inscription, and date directly against the holding archive or museum catalogue before scripting — never transpose numbers or invent atmospheric filler (*"families slept..."*, invented habits).
+   - Whenever an image shows an **unused blank specimen** or a **date-adjacent specimen** (e.g., an unused 1939 registration card or a July 1960 bus ticket standing in for the 1963 boycott), state that specimen status aloud plainly.
+   - Whenever makers, owners, or provenance links are unknown, disclose the gap openly.
+
+2. **Counsell’s “Core via Fresh Hinterland” (Zero Lesson-Plot Recaps):**
+   - Never re-narrate the plot summary of the linked lesson. Instead, lock onto **one core historical concept** from that lesson and illuminate or consolidate it through **material hinterland** the lesson prose omits (strictly `< 35%` overlap with the right-hand `wallLabel`).
+
+3. **The Invisible Senses (Multisensory Dual Coding):**
+   - Because pupils on a screen can already see the plate, move beyond eye-only imperatives (*“Look at…”*, *“Trace…”*) to evoke verified **weight, temperature, texture, sound, handling, and bodily posture** that a glass showcase or photograph conceals.
+
+4. **Six Rotated Curatorial Stances + Flexible 3–5 Beat Architecture:**
+   - Rotate systematically across six distinct angles — *The Myth-Buster*, *The Tactile Mechanic*, *The Forensic Scar*, *The Unseen Hands*, *The Contested Afterlife*, and *The Quiet Archival Witness* (`tone: 'solemn'` only).
+   - Size beat count (**3 to 5 beats**) to the object’s density rather than locking every stop into a 4-beat `zoom-in → zoom-out` mould, ending **Beat 1 cleanly on a natural curiosity hook** for teachers using `Pause at beats`, and eliminating repeated `"Look at..."` openings and em-dash Beat-4 clichés.
+
+5. **Eight-Voice British Curator Ensemble + `spokenText` Phonetic Overrides:**
+   - Rotate narrators across all 8 British Studio voices registered in `scripts/studio_voice_registry.mjs` (`male_historian`, `female_historian`, `rev_female_modern_gb`, `rev_male_modern_gb`, `rev_male_northern_gb`, `rev_female_scottish_gb`, `ks2_storyteller_female`, `ks2_storyteller_male`).
+   - Support an optional per-beat `spokenText` field so the visible Transcript keeps scholarly spellings, acronyms, and non-English terms intact while Studio TTS receives clean phonetic phrasing.

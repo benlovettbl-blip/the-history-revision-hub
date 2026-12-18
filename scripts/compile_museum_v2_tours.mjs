@@ -21,7 +21,19 @@ import {
   resolveGeminiApiKey,
   ensureHouseVoiceId,
   HOUSE_VOICES,
+  ALL_STUDIO_VOICES,
 } from './studio_voice_registry.mjs';
+
+const MUSEUM_VOICE_LABELS = {
+  male_historian: 'British Male Historian',
+  female_historian: 'British Female Historian',
+  rev_female_modern_gb: 'Modern British Historian',
+  rev_male_modern_gb: 'Modern British Historian',
+  rev_male_northern_gb: 'Northern English Historian',
+  rev_female_scottish_gb: 'Scottish Historian',
+  ks2_storyteller_female: 'KS2 Storyteller',
+  ks2_storyteller_male: 'KS2 Storyteller',
+};
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -112,7 +124,8 @@ async function synthesizeGeminiBeat(apiKey, voiceId, stylePrompt, text, outMp3Pa
 }
 
 function synthesizeEdgeFallbackBeat(voiceKey, text, outMp3Path, rate = '-5%') {
-  const voiceName = voiceKey === 'female_historian' ? 'en-GB-SoniaNeural' : 'en-GB-RyanNeural';
+  const gender = ALL_STUDIO_VOICES[voiceKey]?.gender || 'male';
+  const voiceName = gender === 'female' ? 'en-GB-SoniaNeural' : 'en-GB-RyanNeural';
   const rawMp3 = `${outMp3Path}.edge.mp3`;
   fs.mkdirSync(path.dirname(outMp3Path), { recursive: true });
   execFileSync(
@@ -208,19 +221,22 @@ async function run() {
   const nextHashes = { ...prevHashes };
 
   const apiKey = resolveGeminiApiKey();
-  let maleVoiceId = null;
-  let femaleVoiceId = null;
+  const voiceIds = new Map();
   let studioQuotaBlocked = !apiKey;
 
-  if (apiKey) {
+  const getVoiceId = async (voiceKey) => {
+    if (studioQuotaBlocked || !apiKey) return null;
+    if (voiceIds.has(voiceKey)) return voiceIds.get(voiceKey);
     try {
-      maleVoiceId = await ensureHouseVoiceId(apiKey, 'male_historian');
-      femaleVoiceId = await ensureHouseVoiceId(apiKey, 'female_historian');
+      const id = await ensureHouseVoiceId(apiKey, voiceKey);
+      voiceIds.set(voiceKey, id);
+      return id;
     } catch (err) {
-      console.warn(`⚠️ Could not initialize Gemini Studio house voices (${err.message}); falling back if needed.`);
+      console.warn(`⚠️ Could not initialize Gemini Studio voice '${voiceKey}' (${err.message}); falling back if needed.`);
       studioQuotaBlocked = true;
+      return null;
     }
-  }
+  };
 
   const compiledMap = {};
   const edgeFallbacks = [];
@@ -230,15 +246,18 @@ async function run() {
     if (!fs.existsSync(imgDisk)) {
       throw new Error(`Missing exhibit image on disk for ${tour.id}: ${imgDisk}`);
     }
-    const fullText = tour.beats.map((b) => b.text).join(' ');
+    const fullText = tour.beats.map((b) => `${b.text || ''} ${b.spokenText || ''}`).join(' ');
     for (const pat of BANNED_SPOKEN_PATTERNS) {
       if (pat.test(fullText)) {
         throw new Error(`[${tour.id}] Evergreen/sanitization violation matching ${pat}`);
       }
     }
 
-    const persona = HOUSE_VOICES[tour.voiceKey];
-    const voiceId = tour.voiceKey === 'female_historian' ? femaleVoiceId : maleVoiceId;
+    const persona = ALL_STUDIO_VOICES[tour.voiceKey] || HOUSE_VOICES[tour.voiceKey];
+    if (!persona) {
+      throw new Error(`[${tour.id}] Unknown voiceKey '${tour.voiceKey}' in studio_voice_registry.mjs`);
+    }
+    const voiceLabel = MUSEUM_VOICE_LABELS[tour.voiceKey] || persona.label;
     const stylePrompt = tour.styleSuffix ? `${persona.style}, ${tour.styleSuffix}` : persona.style;
     const outFinalMp3 = path.join(AUDIO_DIR, `${tour.id}.mp3`);
     const clipCacheDir = path.join(CACHE_DIR, tour.id);
@@ -273,7 +292,7 @@ async function run() {
       compiledMap[tour.id] = {
         audio: `/audio/museum_tours/${tour.id}.mp3?v=${tourDigest.slice(0, 8)}`,
         durationSec: prevMeta.durationSec,
-        voiceLabel: persona.label,
+        voiceLabel,
         engine: prevMeta.engine,
         tone: tour.tone || 'standard',
         backdropStyle: prevMeta.backdropStyle || backdropStyle,
@@ -288,7 +307,7 @@ async function run() {
 
     for (let i = 0; i < tour.beats.length; i++) {
       const beat = tour.beats[i];
-      const spokenText = expandBritishDatesForSpeech(beat.text);
+      const spokenText = expandBritishDatesForSpeech(beat.spokenText || beat.text);
       const clipPath = path.join(clipCacheDir, `${beat.id}.mp3`);
       const beatHash = crypto.createHash('sha256').update(`${tour.voiceKey}|${stylePrompt}|${spokenText}`).digest('hex').slice(0, 12);
       const cachedEngine = nextBeatHashes[beat.id]?.hash === beatHash ? nextBeatHashes[beat.id].engine : null;
@@ -297,6 +316,7 @@ async function run() {
         // reuse verified Gemini beat clip
       } else {
         let beatEngine = null;
+        const voiceId = await getVoiceId(tour.voiceKey);
         if (!studioQuotaBlocked && voiceId) {
           try {
             beatEngine = await synthesizeGeminiBeat(apiKey, voiceId, stylePrompt, spokenText, clipPath);
@@ -360,7 +380,7 @@ async function run() {
     compiledMap[tour.id] = {
       audio: `/audio/museum_tours/${tour.id}.mp3?v=${tourDigest.slice(0, 8)}`,
       durationSec: totalDur,
-      voiceLabel: persona.label,
+      voiceLabel,
       engine: engineUsed,
       tone: tour.tone || 'standard',
       backdropStyle,
@@ -368,7 +388,7 @@ async function run() {
     };
 
     console.log(
-      `✅ [${tour.id}] ${engineUsed} (${persona.label}) · ${totalDur}s across ${compiledBeats.length} beats`
+      `✅ [${tour.id}] ${engineUsed} (${voiceLabel}) · ${totalDur}s across ${compiledBeats.length} beats`
     );
   }
 
@@ -406,12 +426,15 @@ async function run() {
         .filter((w) => w.length >= 4 && !STOP_WORDS.has(w))
     );
   const CLICHE_CLOSING_RE = /^One\s+(?:small|tiny|single|simple|folded|bronze)\b.*\breminds?\s+us\b/i;
+  const LOOK_AT_RE = /^Look\s+(?:at|right|straight|closely)\b/i;
+  const EM_DASH_RE = /\s[—–]\s/;
 
   console.log('\n📋 Museum V2 Audio Close-Look QA Audit:');
   for (const tour of tours) {
     const mp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
     const loud = measureLoudness(mp3Path);
     const spokenFull = tour.beats.map((b) => b.text).join(' ');
+    const firstText = tour.beats[0]?.text || '';
     const lastText = tour.beats[tour.beats.length - 1]?.text || '';
     const flags = [];
 
@@ -426,10 +449,16 @@ async function run() {
         else flags.push(`overlap ${overlapPct}%`);
       }
     }
+    if (LOOK_AT_RE.test(firstText)) {
+      flags.push('⚠️ "Look at..." Beat-1');
+    }
+    if (tour.tone !== 'solemn' && EM_DASH_RE.test(lastText)) {
+      flags.push('⚠️ em-dash closing');
+    }
     if (CLICHE_CLOSING_RE.test(lastText)) {
       flags.push('⚠️ cliché Beat-4 closing');
     }
-    const pre1900Years = spokenFull.match(/\b1[0-8]\d\d\b/g);
+    const pre1900Years = tour.beats.map((b) => b.spokenText || b.text).join(' ').match(/\b1[0-8]\d\d\b/g);
     if (pre1900Years?.length) {
       flags.push(`⚠️ bare pre-1900 year (${pre1900Years.join(', ')})`);
     }
@@ -437,8 +466,9 @@ async function run() {
       flags.push(`⚠️ peak hot (${loud.maxDb} dB)`);
     }
 
+    const vLbl = (MUSEUM_VOICE_LABELS[tour.voiceKey] || tour.voiceKey).padEnd(26);
     console.log(
-      `   ${tour.id.padEnd(13)} ${String(compiledMap[tour.id].durationSec + 's').padEnd(8)} ` +
+      `   ${tour.id.padEnd(13)} ${String(compiledMap[tour.id].durationSec + 's').padEnd(7)} ${tour.beats.length}b  ${vLbl} ` +
         `mean:${String(loud.meanDb ?? '?').padStart(5)}dB max:${String(loud.maxDb ?? '?').padStart(5)}dB  ${flags.join(' · ')}`
     );
   }

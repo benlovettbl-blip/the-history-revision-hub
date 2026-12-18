@@ -205,7 +205,7 @@ export const WEIMAR_NAZI_GERMANY_CURATED = {
     isDocumentaryPhoto: false,
     institutionType: 'museum',
     tone: 'standard',
-    scale: '~72 cm tall · roughly the length of an adult’s arm',
+    scale: '27 cm tall · 450 g · compact brushed stainless steel',
     alt: 'Brushed silver-grey steel cylinder and circular burner dish mounted inside a dark crimson museum case, engraved around the top rim “ALS DANK DEM TRÄGER * ORGANISATIONS-KOMITEE FÜR DIE XI. OLYMPIADE BERLIN 1936 *”.',
     hook: 'Krupp armaments steel disguised as ancient Greek fire for Hitler’s 1936 Olympic stage.',
     journeySummary: 'Berlin 1936 · Olympic Museum, Lausanne',
