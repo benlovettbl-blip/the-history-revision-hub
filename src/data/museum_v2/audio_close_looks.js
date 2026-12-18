@@ -233,5 +233,343 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Ink, thread, and paper — carrying one man, Emil Jakubovič, nine thousand kilometres to safety."
       }
     ]
+  },
+  "ks2ww2_01": {
+    "audio": "/audio/museum_tours/ks2ww2_01.mp3",
+    "durationSec": 46.24,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Royal Crest",
+        "startSec": 0,
+        "endSec": 13.87,
+        "scale": 2.1,
+        "originX": 38,
+        "originY": 47,
+        "spotlight": null,
+        "text": "Imagine a knock on every single front door in Britain in September 1939. Every family was handed a folded card stamped with the King’s Royal Coat of Arms."
+      },
+      {
+        "id": "b2",
+        "label": "National Identity Card",
+        "startSec": 14.22,
+        "endSec": 28.77,
+        "scale": 2,
+        "originX": 57,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Bold letters name it a National Registration Identity Card. Inside sat your name, address, and secret code number — needed for ration books and moving evacuated children safely."
+      },
+      {
+        "id": "b3",
+        "label": "Always in Your Pocket",
+        "startSec": 29.12,
+        "endSec": 38.59,
+        "scale": 1.9,
+        "originX": 74,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Held between thumb and fingers, this pocket-sized card had to go everywhere — to school, the shops, even the air-raid shelter."
+      },
+      {
+        "id": "b4",
+        "label": "Counted Overnight",
+        "startSec": 38.94,
+        "endSec": 45.74,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "In one single night, Britain counted its whole country on paper cards like this."
+      }
+    ]
+  },
+  "ks2ww2_02": {
+    "audio": "/audio/museum_tours/ks2ww2_02.mp3",
+    "durationSec": 43.48,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two Caring Nurses",
+        "startSec": 0,
+        "endSec": 10.66,
+        "scale": 1.85,
+        "originX": 44,
+        "originY": 32,
+        "spotlight": null,
+        "text": "How do you protect a tiny baby too small for an adult gas mask? In 1940, nurses practised with this clever invention."
+      },
+      {
+        "id": "b2",
+        "label": "Padded Hood & Window",
+        "startSec": 11.01,
+        "endSec": 24.05,
+        "scale": 2.15,
+        "originX": 64,
+        "originY": 58,
+        "spotlight": null,
+        "text": "A baby lies snugly in a warm blanket inside a padded canvas hood. That curved clear window let parents smile right in so their baby stayed calm."
+      },
+      {
+        "id": "b3",
+        "label": "Hand-Pumped Fresh Air",
+        "startSec": 24.4,
+        "endSec": 35.04,
+        "scale": 2.2,
+        "originX": 51,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Because tiny lungs could not pull air through a filter, adults squeezed a rubber hand-pump to push clean air gently inside."
+      },
+      {
+        "id": "b4",
+        "label": "Ready, Never Needed",
+        "startSec": 35.39,
+        "endSec": 42.98,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Thankfully, gas bombs never fell on Britain — so this hood tells a story of careful preparation."
+      }
+    ]
+  },
+  "ks2ww2_03": {
+    "audio": "/audio/museum_tours/ks2ww2_03.mp3",
+    "durationSec": 40.77,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Heavy Leather Gloves",
+        "startSec": 0,
+        "endSec": 9.01,
+        "scale": 2.15,
+        "originX": 76,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Three neighbours, one bucket of water, and thirty feet of tough rubber hose — that was Britain’s secret weapon against Blitz roof fires."
+      },
+      {
+        "id": "b2",
+        "label": "Tall T-Shaped Handles",
+        "startSec": 9.36,
+        "endSec": 21.91,
+        "scale": 2.05,
+        "originX": 44,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Look along this 1941 factory bench. Women in patterned dresses and thick leather gloves fit coiled hoses onto tall metal T-handles called stirrup pumps."
+      },
+      {
+        "id": "b3",
+        "label": "Women Built the Kit",
+        "startSec": 22.26,
+        "endSec": 34.61,
+        "scale": 1.9,
+        "originX": 60,
+        "originY": 32,
+        "spotlight": null,
+        "text": "With millions of men away fighting, women stepped onto factory lines to build life-saving kit. One person pumped fast while another crawled forward to spray sparks."
+      },
+      {
+        "id": "b4",
+        "label": "Saving Whole Streets",
+        "startSec": 34.96,
+        "endSec": 40.27,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Simple hand pumps like these saved whole streets before fire engines could even arrive."
+      }
+    ]
+  },
+  "ks2ww2_04": {
+    "audio": "/audio/museum_tours/ks2ww2_04.mp3",
+    "durationSec": 43.36,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Stitched Cloth Ears",
+        "startSec": 0,
+        "endSec": 14.57,
+        "scale": 2,
+        "originX": 43,
+        "originY": 28,
+        "spotlight": null,
+        "text": "December 1943 — and toy-shop shelves across Britain stood almost empty. Factories needed wood and metal for the war, so families got creative with needles and thread."
+      },
+      {
+        "id": "b2",
+        "label": "The Tiny Baby Elephant",
+        "startSec": 14.92,
+        "endSec": 24.52,
+        "scale": 2.2,
+        "originX": 39,
+        "originY": 47,
+        "spotlight": {
+          "xPct": 37.5,
+          "yPct": 47,
+          "rxPct": 9.5,
+          "ryPct": 13,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Tucked right under this grey cloth elephant’s trunk sits a tiny matching baby elephant, stitched from leftover scraps."
+      },
+      {
+        "id": "b3",
+        "label": "Old Curtain Skirt",
+        "startSec": 24.87,
+        "endSec": 35.61,
+        "scale": 1.95,
+        "originX": 56,
+        "originY": 71,
+        "spotlight": null,
+        "text": "Her patterned skirt came from old dress or curtain cloth — part of Britain’s Make-Do and Mend campaign, where nothing useful was ever thrown away."
+      },
+      {
+        "id": "b4",
+        "label": "Handmade Christmas Magic",
+        "startSec": 35.96,
+        "endSec": 42.86,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even in the toughest wartime winter, a few cloth scraps could still make Christmas magic."
+      }
+    ]
+  },
+  "ks2ww2_05": {
+    "audio": "/audio/museum_tours/ks2ww2_05.mp3",
+    "durationSec": 42.29,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Numbers 01 to 26",
+        "startSec": 0,
+        "endSec": 12.51,
+        "scale": 2.15,
+        "originX": 16,
+        "originY": 50,
+        "spotlight": null,
+        "text": "No wider than a drinks coaster, this metal wheel hid Germany’s top wartime secrets. Along the silver edge run twenty-six numbers — one for every letter of the alphabet."
+      },
+      {
+        "id": "b2",
+        "label": "Tangle of Green Wires",
+        "startSec": 12.86,
+        "endSec": 25.24,
+        "scale": 2.3,
+        "originX": 74,
+        "originY": 48,
+        "spotlight": {
+          "xPct": 73.5,
+          "yPct": 47,
+          "rxPct": 6.2,
+          "ryPct": 15.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Inside hides a wild nest of green copper wires. Press one key, and the wheel clicks round — scrambling the same letter into a brand-new code every time."
+      },
+      {
+        "id": "b3",
+        "label": "26 Brass Pins",
+        "startSec": 25.59,
+        "endSec": 34.83,
+        "scale": 2.25,
+        "originX": 85,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Electric signals jumped across these twenty-six gleaming brass pins, creating trillions of possible settings."
+      },
+      {
+        "id": "b4",
+        "label": "Cracked at Bletchley Park",
+        "startSec": 35.18,
+        "endSec": 41.79,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Yet brave codebreakers in Poland and at Bletchley Park still worked out how to beat it."
+      }
+    ]
+  },
+  "ks2ww2_06": {
+    "audio": "/audio/museum_tours/ks2ww2_06.mp3",
+    "durationSec": 48.73,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "We Also Serve",
+        "startSec": 0,
+        "endSec": 13.63,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 72,
+        "spotlight": null,
+        "text": "No general, pilot, or soldier was ever allowed to win this bronze wartime medal. Read the raised words inside the wreath: For Gallantry — We Also Serve."
+      },
+      {
+        "id": "b2",
+        "label": "Three-Stripe Ribbon",
+        "startSec": 13.98,
+        "endSec": 24.92,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Hanging from its green, brown, and pale-blue ribbon, the Dickin Medal was created in 1943 for Britain’s bravest animal heroes."
+      },
+      {
+        "id": "b3",
+        "label": "Pigeons, Dogs & a Cat",
+        "startSec": 25.27,
+        "endSec": 41.51,
+        "scale": 1.9,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Fifty-four animals won it during the war — messenger pigeons flying through storms, rescue dogs sniffing out Blitz survivors under rubble, police horses, and a ship’s cat named Simon."
+      },
+      {
+        "id": "b4",
+        "label": "Unsung Wartime Heroes",
+        "startSec": 41.86,
+        "endSec": 48.23,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "One small bronze medal reminds us that animals helped save lives too."
+      }
+    ]
   }
 };

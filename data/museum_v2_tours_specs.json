@@ -1,5 +1,5 @@
 {
-  "pilotVersion": 3,
+  "pilotVersion": 4,
   "tours": [
     {
       "id": "ks2benin_02",
@@ -205,6 +205,304 @@
           "originY": 50,
           "pauseAfterSec": 1.5,
           "text": "Ink, thread, and paper — carrying one man, Emil Jakubovič, nine thousand kilometres to safety."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_01",
+      "unitId": "ks2_ww2",
+      "title": "1939 National Registration Identity Card",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
+      "styleSuffix": "speaking warmly, clearly, and at an engaging child-friendly pace for 7 to 11 year olds, bringing a 1939 wartime doorstep moment to life",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "The Royal Crest",
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 47,
+          "text": "Imagine a knock on every single front door in Britain in September 1939. Every family was handed a folded card stamped with the King’s Royal Coat of Arms."
+        },
+        {
+          "id": "b2",
+          "label": "National Identity Card",
+          "scale": 2.0,
+          "originX": 57,
+          "originY": 54,
+          "text": "Bold letters name it a National Registration Identity Card. Inside sat your name, address, and secret code number — needed for ration books and moving evacuated children safely."
+        },
+        {
+          "id": "b3",
+          "label": "Always in Your Pocket",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 72,
+          "text": "Held between thumb and fingers, this pocket-sized card had to go everywhere — to school, the shops, even the air-raid shelter."
+        },
+        {
+          "id": "b4",
+          "label": "Counted Overnight",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "In one single night, Britain counted its whole country on paper cards like this."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_02",
+      "unitId": "ks2_ww2",
+      "title": "Baby’s Protective Anti-Gas Helmet",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
+      "styleSuffix": "speaking warmly, calmly, and reassuringly to 7 to 11 year olds as a museum curator explaining clever wartime care",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Caring Nurses",
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 32,
+          "text": "How do you protect a tiny baby too small for an adult gas mask? In 1940, nurses practised with this clever invention."
+        },
+        {
+          "id": "b2",
+          "label": "Padded Hood & Window",
+          "scale": 2.15,
+          "originX": 64,
+          "originY": 58,
+          "text": "A baby lies snugly in a warm blanket inside a padded canvas hood. That curved clear window let parents smile right in so their baby stayed calm."
+        },
+        {
+          "id": "b3",
+          "label": "Hand-Pumped Fresh Air",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 76,
+          "text": "Because tiny lungs could not pull air through a filter, adults squeezed a rubber hand-pump to push clean air gently inside."
+        },
+        {
+          "id": "b4",
+          "label": "Ready, Never Needed",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Thankfully, gas bombs never fell on Britain — so this hood tells a story of careful preparation."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_03",
+      "unitId": "ks2_ww2",
+      "title": "Hand-Operated Wartime Stirrup Pump",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
+      "styleSuffix": "speaking with brisk, upbeat British storytelling energy for 7 to 11 year olds about wartime teamwork and factory work",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Heavy Leather Gloves",
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 56,
+          "text": "Three neighbours, one bucket of water, and thirty feet of tough rubber hose — that was Britain’s secret weapon against Blitz roof fires."
+        },
+        {
+          "id": "b2",
+          "label": "Tall T-Shaped Handles",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 44,
+          "text": "Look along this 1941 factory bench. Women in patterned dresses and thick leather gloves fit coiled hoses onto tall metal T-handles called stirrup pumps."
+        },
+        {
+          "id": "b3",
+          "label": "Women Built the Kit",
+          "scale": 1.9,
+          "originX": 60,
+          "originY": 32,
+          "text": "With millions of men away fighting, women stepped onto factory lines to build life-saving kit. One person pumped fast while another crawled forward to spray sparks."
+        },
+        {
+          "id": "b4",
+          "label": "Saving Whole Streets",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Simple hand pumps like these saved whole streets before fire engines could even arrive."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_04",
+      "unitId": "ks2_ww2",
+      "title": "“Make-Do and Mend” Recycled Christmas Elephant Toy",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg",
+      "styleSuffix": "speaking warmly and fondly to 7 to 11 year olds, sharing a cosy wartime Christmas family story",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Stitched Cloth Ears",
+          "scale": 2.0,
+          "originX": 43,
+          "originY": 28,
+          "text": "December 1943 — and toy-shop shelves across Britain stood almost empty. Factories needed wood and metal for the war, so families got creative with needles and thread."
+        },
+        {
+          "id": "b2",
+          "label": "The Tiny Baby Elephant",
+          "scale": 2.2,
+          "originX": 39,
+          "originY": 47,
+          "spotlight": {
+            "xPct": 37.5,
+            "yPct": 47.0,
+            "rxPct": 9.5,
+            "ryPct": 13.0,
+            "delaySec": 1.0,
+            "holdSec": 3.4
+          },
+          "text": "Tucked right under this grey cloth elephant’s trunk sits a tiny matching baby elephant, stitched from leftover scraps."
+        },
+        {
+          "id": "b3",
+          "label": "Old Curtain Skirt",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 71,
+          "text": "Her patterned skirt came from old dress or curtain cloth — part of Britain’s Make-Do and Mend campaign, where nothing useful was ever thrown away."
+        },
+        {
+          "id": "b4",
+          "label": "Handmade Christmas Magic",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even in the toughest wartime winter, a few cloth scraps could still make Christmas magic."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_05",
+      "unitId": "ks2_ww2",
+      "title": "Exploded Enigma Cipher Rotor Wheel",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg",
+      "styleSuffix": "speaking with crisp, enthusiastic British codebreaker intrigue for 7 to 11 year olds — lively, clear, and exciting",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Numbers 01 to 26",
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 50,
+          "text": "No wider than a drinks coaster, this metal wheel hid Germany’s top wartime secrets. Along the silver edge run twenty-six numbers — one for every letter of the alphabet."
+        },
+        {
+          "id": "b2",
+          "label": "Tangle of Green Wires",
+          "scale": 2.3,
+          "originX": 74,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 73.5,
+            "yPct": 47.0,
+            "rxPct": 6.2,
+            "ryPct": 15.5,
+            "delaySec": 1.0,
+            "holdSec": 3.5
+          },
+          "text": "Inside hides a wild nest of green copper wires. Press one key, and the wheel clicks round — scrambling the same letter into a brand-new code every time."
+        },
+        {
+          "id": "b3",
+          "label": "26 Brass Pins",
+          "scale": 2.25,
+          "originX": 85,
+          "originY": 48,
+          "text": "Electric signals jumped across these twenty-six gleaming brass pins, creating trillions of possible settings."
+        },
+        {
+          "id": "b4",
+          "label": "Cracked at Bletchley Park",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Yet brave codebreakers in Poland and at Bletchley Park still worked out how to beat it."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_06",
+      "unitId": "ks2_ww2",
+      "title": "The PDSA Dickin Medal (“We Also Serve”)",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg",
+      "styleSuffix": "speaking warmly and proudly to 7 to 11 year olds with a playful sense of surprise and admiration",
+      "defaultPauseAfterSec": 0.35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "We Also Serve",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 72,
+          "text": "No general, pilot, or soldier was ever allowed to win this bronze wartime medal. Read the raised words inside the wreath: For Gallantry — We Also Serve."
+        },
+        {
+          "id": "b2",
+          "label": "Three-Stripe Ribbon",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 22,
+          "text": "Hanging from its green, brown, and pale-blue ribbon, the Dickin Medal was created in 1943 for Britain’s bravest animal heroes."
+        },
+        {
+          "id": "b3",
+          "label": "Pigeons, Dogs & a Cat",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 56,
+          "text": "Fifty-four animals won it during the war — messenger pigeons flying through storms, rescue dogs sniffing out Blitz survivors under rubble, police horses, and a ship’s cat named Simon."
+        },
+        {
+          "id": "b4",
+          "label": "Unsung Wartime Heroes",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One small bronze medal reminds us that animals helped save lives too."
         }
       ]
     }
