@@ -571,5 +571,404 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Fifty-four animals earned it — yet how many ordinary pets helped Britain through the blackout without any award?"
       }
     ]
+  },
+  "edmed_04": {
+    "audio": "/audio/museum_tours/edmed_04.mp3?v=e5a8d0cd",
+    "durationSec": 68.96,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Punched Tie-Hole",
+        "startSec": 0,
+        "endSec": 17.34,
+        "scale": 2.3,
+        "originX": 25,
+        "originY": 61,
+        "spotlight": {
+          "xPct": 22.6,
+          "yPct": 63.3,
+          "rxPct": 2,
+          "ryPct": 2.8,
+          "delaySec": 1.1,
+          "holdSec": 3.8
+        },
+        "text": "Start with that small round hole punched near the left margin. In a cramped Regimental Aid Post, an orderly didn’t file this sheet away — they ripped it free, threaded string through the eyelet, and looped it onto a bleeding soldier’s brass button."
+      },
+      {
+        "id": "b2",
+        "label": "Red Border vs Plain Card",
+        "startSec": 18.09,
+        "endSec": 36.16,
+        "scale": 2.2,
+        "originX": 43,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Notice how crimson-edged sheets fan beneath plain white leaves. That bold scarlet frame was triage shorthand — warning stretcher-bearers and Casualty Clearing Station surgeons down the evacuation chain to open this man first."
+      },
+      {
+        "id": "b3",
+        "label": "Four Lines That Prevented Overdose",
+        "startSec": 36.91,
+        "endSec": 55.22,
+        "scale": 2.2,
+        "originX": 60,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Four pencilled blanks travelled with the body: name, regiment, injury, and care already given. If an unconscious private had received painkillers or anti-tetanus serum closer to the trenches, leaving a blank risked a fatal double injection hours later."
+      },
+      {
+        "id": "b4",
+        "label": "Paper Plan vs Flanders Mud",
+        "startSec": 55.97,
+        "endSec": 68.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Every leaf here stays dry, crisp, and unused — preserving the tidy War Office blueprint rather than the sodden tags torn apart in Somme rain."
+      }
+    ]
+  },
+  "eee_04": {
+    "audio": "/audio/museum_tours/eee_04.mp3?v=3e700580",
+    "durationSec": 66.69,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hebrew Name in the Clouds",
+        "startSec": 0,
+        "endSec": 13.72,
+        "scale": 2.55,
+        "originX": 25,
+        "originY": 19,
+        "spotlight": {
+          "xPct": 24.7,
+          "yPct": 19.6,
+          "rxPct": 4.4,
+          "ryPct": 4,
+          "delaySec": 1.1,
+          "holdSec": 4
+        },
+        "text": "Look right at twelve o’clock on the left face: four tiny Hebrew letters glow inside a parting cloud, spelling the sacred name of God as rays strike plunging wooden hulls."
+      },
+      {
+        "id": "b2",
+        "label": "Minting the “Protestant Wind”",
+        "startSec": 14.47,
+        "endSec": 34.86,
+        "scale": 2.35,
+        "originX": 25,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Circling those tossing ships runs Latin from fifteen-eighty-eight: He blew, and they were scattered. Engraver Gerard van Bylaer wasn’t neutrally reporting sea weather — he was stamping Protestant publicity across Europe, claiming heaven itself had shattered Philip the Second’s invasion fleet."
+      },
+      {
+        "id": "b3",
+        "label": "Battered, Not Broken",
+        "startSec": 35.61,
+        "endSec": 52.21,
+        "scale": 2.35,
+        "originX": 75,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Cross to the opposite face, where foaming swells crash against a steep island spire above Maurice of Nassau’s crowned shield. Its Latin motto — battered, not broken — cast Protestant allies as an unshakeable fortress of faith."
+      },
+      {
+        "id": "b4",
+        "label": "What Divine Spin Left Out",
+        "startSec": 52.96,
+        "endSec": 66.09,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Crediting storms made irresistible Tudor and Dutch propaganda — yet it quietly edited out Calais fireships, faster English gunnery, and Spain’s broken link-up with Parma."
+      }
+    ]
+  },
+  "wng_04": {
+    "audio": "/audio/museum_tours/wng_04.mp3?v=238a6b94",
+    "durationSec": 72.48,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Engraved Gratitude on Steel",
+        "startSec": 0,
+        "endSec": 18.31,
+        "scale": 2.35,
+        "originX": 48,
+        "originY": 29,
+        "spotlight": null,
+        "text": "Trace the crisp German lettering curving round this brushed steel dish: In thanks to the bearer, Berlin nineteen-thirty-six. Three thousand, eight hundred and forty runners carried flames just like this across seven nations from ancient Olympia."
+      },
+      {
+        "id": "b2",
+        "label": "Forged by a Weapons Giant",
+        "startSec": 19.06,
+        "endSec": 39.9,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Now look down the cold, precision-machined shaft and ask which factory built it. Not an athletic outfitter, but Krupp — the Ruhr heavy-industry titan simultaneously forging artillery barrels, submarine hulls, and panzer plate for Hitler’s secret rearmament."
+      },
+      {
+        "id": "b3",
+        "label": "Inventing a Classical Facade",
+        "startSec": 40.65,
+        "endSec": 59.62,
+        "scale": 2.4,
+        "originX": 48,
+        "originY": 27,
+        "spotlight": null,
+        "text": "No earlier modern Games had ever staged a torch relay. Joseph Goebbels and filmmaker Leni Riefenstahl crafted the pageant to drape a dictatorship in Greek dignity, briefly scrubbing anti-Jewish street notices out of sight until foreign visitors went home."
+      },
+      {
+        "id": "b4",
+        "label": "Spectacle That Outlived the Regime",
+        "startSec": 60.37,
+        "endSec": 71.88,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Every Olympic opening still starts with a relay invented in nineteen-thirty-six — proof of how smoothly global theatre can mask state terror."
+      }
+    ]
+  },
+  "cw_03": {
+    "audio": "/audio/museum_tours/cw_03.mp3?v=5190b54d",
+    "durationSec": 57.07,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Frayed Tyre-Cord Edges",
+        "startSec": 0,
+        "endSec": 14.52,
+        "scale": 2.4,
+        "originX": 37,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Look right along the scuffed heel of the left sole. Those pale, fuzzy cords poking through dark rubber aren’t cobbler’s thread — they’re the woven nylon inside a salvaged lorry tyre sliced apart by hand."
+      },
+      {
+        "id": "b2",
+        "label": "No Glue, No Nails",
+        "startSec": 15.27,
+        "endSec": 30.66,
+        "scale": 2.25,
+        "originX": 62,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Follow the wide rubber loops tucked straight through slits in the base. Without glue or stitching to rot in monsoon rain, a soldier marching south could yank a loose strap tight or carve a fresh strip beside a campfire."
+      },
+      {
+        "id": "b3",
+        "label": "Three Languages on the Label",
+        "startSec": 31.41,
+        "endSec": 45.15,
+        "scale": 2.35,
+        "originX": 52,
+        "originY": 88,
+        "spotlight": null,
+        "text": "Down below, a white museum card prints the same claim in Vietnamese, French, and English — turning scrap truck rubber into a proud emblem of local endurance against superpower firepower."
+      },
+      {
+        "id": "b4",
+        "label": "What Footwear Cannot Show",
+        "startSec": 45.9,
+        "endSec": 56.57,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Cheap soles beat soggy jungle terrain where heavy leather boots failed — though no quiet glass case conveys the relentless bombing overhead."
+      }
+    ]
+  },
+  "cme_06": {
+    "audio": "/audio/museum_tours/cme_06.mp3?v=e41b4bba",
+    "durationSec": 66.6,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Gold Thread Over Jerusalem",
+        "startSec": 0,
+        "endSec": 13.24,
+        "scale": 2.55,
+        "originX": 46,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Look straight at the chest yoke: bright metallic gold thread builds a miniature Dome of the Rock above emerald arches, anchored by dark Arabic script naming Al-Quds."
+      },
+      {
+        "id": "b2",
+        "label": "Four Forbidden Colours",
+        "startSec": 13.99,
+        "endSec": 34.06,
+        "scale": 2.4,
+        "originX": 46,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Follow the chevrons radiating across the neckline, cuffs, and ankle slits. When nineteen-eighties occupation orders outlawed raising Palestinian banners in public, village seamstresses wove black, white, green, and crimson straight into centuries-old folk needlework."
+      },
+      {
+        "id": "b3",
+        "label": "Vertical Maps & Lettering",
+        "startSec": 34.81,
+        "endSec": 53.93,
+        "scale": 2.6,
+        "originX": 59,
+        "originY": 61,
+        "spotlight": {
+          "xPct": 60.4,
+          "yPct": 60,
+          "rxPct": 4.4,
+          "ryPct": 8.5,
+          "delaySec": 1.1,
+          "holdSec": 4
+        },
+        "text": "Down both skirt panels, stitched silhouettes pair with upright red English and Arabic lettering. Wearing handmade garments to markets or community vigils turned women’s everyday dress into peaceful public solidarity that cameras beamed worldwide."
+      },
+      {
+        "id": "b4",
+        "label": "An Unnamed Seamstress",
+        "startSec": 54.68,
+        "endSec": 66,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "No maker’s name survives on the hem — proof that the First Intifada moved through ordinary kitchens and streets long before diplomats shook hands at Oslo."
+      }
+    ]
+  },
+  "pwb_04": {
+    "audio": "/audio/museum_tours/pwb_04.mp3?v=5a18071f",
+    "durationSec": 65.33,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Punched Fare & Stage",
+        "startSec": 0,
+        "endSec": 16.18,
+        "scale": 2.3,
+        "originX": 33,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Look closely at the smudged violet figures stamped straight down the middle: one shilling and threepence, stage twenty-six. Conductors cranked a heavy metal box strapped across their chest, tearing off hundreds of slips like this every shift."
+      },
+      {
+        "id": "b2",
+        "label": "“Subject to Company Regulations”",
+        "startSec": 16.93,
+        "endSec": 34.63,
+        "scale": 2.3,
+        "originX": 64,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Now read the neat black warning along the foot: Subject to Company Regulations. Behind polite small print stood an unwritten colour bar — blocking Black and Asian residents from working as crews, even while depots ran two hundred staff short."
+      },
+      {
+        "id": "b3",
+        "label": "Four Months of Empty Seats",
+        "startSec": 35.38,
+        "endSec": 53.25,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "In April nineteen-sixty-three, after teenager Guy Bailey’s interview was cancelled once managers learned he was West Indian, Paul Stephenson and local activists launched a city-wide boycott inspired by Montgomery — walking to work until the rule fell that August."
+      },
+      {
+        "id": "b4",
+        "label": "Changing British Law",
+        "startSec": 54,
+        "endSec": 64.83,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Days later, Raghbir Singh became Bristol’s first non-white conductor — helping push Parliament towards Britain’s nineteen-sixty-five Race Relations Act."
+      }
+    ]
+  },
+  "iww2_06": {
+    "audio": "/audio/museum_tours/iww2_06.mp3?v=7b7300e7",
+    "durationSec": 58.98,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "solemn",
+    "backdropStyle": "solemn_dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hiroshima · 8:15 am",
+        "startSec": 0,
+        "endSec": 13.82,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Sixth of August, nineteen-forty-five. Inside a darkened metal frame, two corroded pointers rest just past eight and straight on three — eight-fifteen in the morning."
+      },
+      {
+        "id": "b2",
+        "label": "The Cracked Dial",
+        "startSec": 15.62,
+        "endSec": 34.67,
+        "scale": 2.65,
+        "originX": 50,
+        "originY": 51,
+        "spotlight": null,
+        "text": "Notice the scorched stain spreading across the small seconds circle at six o’clock. At that exact minute, an atomic explosion six hundred metres overhead stopped dozens of clocks across Hiroshima in a flash of heat and blast."
+      },
+      {
+        "id": "b3",
+        "label": "Shaped to a Wrist",
+        "startSec": 36.87,
+        "endSec": 47.77,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 70,
+        "spotlight": null,
+        "text": "Beneath the face, blistered brown leather still holds the curve of an ordinary commuter’s arm — cut short on the way to work or school."
+      },
+      {
+        "id": "b4",
+        "label": "Eight-Fifteen",
+        "startSec": 48.97,
+        "endSec": 57.48,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Official cables recorded tonnage and strategy. This dial records only eight-fifteen."
+      }
+    ]
   }
 };
