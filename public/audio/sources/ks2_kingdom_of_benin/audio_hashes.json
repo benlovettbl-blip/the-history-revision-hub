@@ -8,54 +8,12 @@
       "badge": "Contemporary Igun Street Brass P…",
       "updatedAt": "2026-11-27T14:16:20.151Z"
     },
-    "lesson_2_sA": {
-      "hash": "faced0099e6b5246",
-      "bytes": 67436,
-      "voiceKey": "male_historian",
-      "badge": "Royal Benin Brass Plaque of a Co…",
-      "updatedAt": "2026-11-27T14:16:23.758Z"
-    },
-    "lesson_2_sC": {
-      "hash": "8bc6290437b41ed0",
-      "bytes": 58892,
-      "voiceKey": "male_historian",
-      "badge": "Panoramic Architectural Drawing…",
-      "updatedAt": "2026-11-27T14:16:24.193Z"
-    },
-    "lesson_3_sA": {
-      "hash": "6339a58536d8b7e2",
-      "bytes": 78668,
-      "voiceKey": "male_historian",
-      "badge": "Benin Brass Pillar Plaque of a C…",
-      "updatedAt": "2026-11-27T14:16:25.229Z"
-    },
-    "lesson_3_sC": {
-      "hash": "c5272f58a5602777",
-      "bytes": 67532,
-      "voiceKey": "male_historian",
-      "badge": "Royal Benin Double-Cylinder Carv…",
-      "updatedAt": "2026-11-27T14:16:26.255Z"
-    },
     "lesson_6_sA": {
       "hash": "12d7be085a6b1815",
       "bytes": 75020,
       "voiceKey": "male_historian",
       "badge": "British Expedition Officers Seat…",
       "updatedAt": "2026-11-27T14:16:29.919Z"
-    },
-    "lesson_2_sB": {
-      "hash": "8426729553bf0679",
-      "bytes": 71948,
-      "voiceKey": "female_historian",
-      "badge": "Cast Brass Statue of a Royal Ben…",
-      "updatedAt": "2026-11-27T14:16:31.026Z"
-    },
-    "lesson_3_sB": {
-      "hash": "95a776d900035f11",
-      "bytes": 68684,
-      "voiceKey": "female_historian",
-      "badge": "Lost-Wax Cast Brass Cockerel (Ok…",
-      "updatedAt": "2026-11-27T14:16:31.532Z"
     },
     "lesson_6_sB": {
       "hash": "64320f134b1b7c5b",
@@ -126,6 +84,48 @@
       "voiceKey": "male_historian",
       "badge": "Copperplate Engraving From Olfer…",
       "updatedAt": "2026-11-27T14:16:28.811Z"
+    },
+    "lesson_2_sA": {
+      "hash": "8bc6290437b41ed0",
+      "bytes": 58892,
+      "voiceKey": "male_historian",
+      "badge": "Panoramic Architectural Drawing…",
+      "updatedAt": "2026-11-27T14:16:24.193Z"
+    },
+    "lesson_2_sB": {
+      "hash": "faced0099e6b5246",
+      "bytes": 67436,
+      "voiceKey": "male_historian",
+      "badge": "Royal Benin Brass Plaque of a Co…",
+      "updatedAt": "2026-11-27T14:16:23.758Z"
+    },
+    "lesson_2_sC": {
+      "hash": "8426729553bf0679",
+      "bytes": 71948,
+      "voiceKey": "female_historian",
+      "badge": "Cast Brass Statue of a Royal Ben…",
+      "updatedAt": "2026-11-27T14:16:31.026Z"
+    },
+    "lesson_3_sA": {
+      "hash": "95a776d900035f11",
+      "bytes": 68684,
+      "voiceKey": "female_historian",
+      "badge": "Lost-Wax Cast Brass Cockerel (Ok…",
+      "updatedAt": "2026-11-27T14:16:31.532Z"
+    },
+    "lesson_3_sB": {
+      "hash": "6339a58536d8b7e2",
+      "bytes": 78668,
+      "voiceKey": "male_historian",
+      "badge": "Benin Brass Pillar Plaque of a C…",
+      "updatedAt": "2026-11-27T14:16:25.229Z"
+    },
+    "lesson_3_sC": {
+      "hash": "c5272f58a5602777",
+      "bytes": 67532,
+      "voiceKey": "male_historian",
+      "badge": "Royal Benin Double-Cylinder Carv…",
+      "updatedAt": "2026-11-27T14:16:26.255Z"
     }
   }
 }

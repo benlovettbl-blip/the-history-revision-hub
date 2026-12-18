@@ -64,27 +64,6 @@
       "badge": "Medieval Stone Bridge & Walled H…",
       "updatedAt": "2026-11-27T00:25:34.564Z"
     },
-    "lesson_1_sA": {
-      "hash": "0e141c033f006068",
-      "bytes": 75788,
-      "voiceKey": "male_historian",
-      "badge": "Abbasid Gold Dinar Minted Under…",
-      "updatedAt": "2026-11-27T00:25:32.772Z"
-    },
-    "lesson_1_sB": {
-      "hash": "5a1e2006c55c331a",
-      "bytes": 81068,
-      "voiceKey": "male_historian",
-      "badge": "Bab al-Wastani",
-      "updatedAt": "2026-11-27T00:25:32.481Z"
-    },
-    "lesson_1_sC": {
-      "hash": "ff335b367f8b62dc",
-      "bytes": 83468,
-      "voiceKey": "female_historian",
-      "badge": "Golden Dome and Geometric Tilewo…",
-      "updatedAt": "2026-11-27T00:25:29.378Z"
-    },
     "lesson_3_sA": {
       "hash": "969e19a572a74db8",
       "bytes": 79532,
@@ -126,6 +105,27 @@
       "voiceKey": "male_historian",
       "badge": "Pure Silver Abbasid Dirham Coin…",
       "updatedAt": "2026-11-27T00:25:33.924Z"
+    },
+    "lesson_1_sA": {
+      "hash": "ff335b367f8b62dc",
+      "bytes": 83468,
+      "voiceKey": "female_historian",
+      "badge": "Golden Dome and Geometric Tilewo…",
+      "updatedAt": "2026-11-27T00:25:29.378Z"
+    },
+    "lesson_1_sB": {
+      "hash": "5a1e2006c55c331a",
+      "bytes": 81068,
+      "voiceKey": "male_historian",
+      "badge": "Bab al-Wastani",
+      "updatedAt": "2026-11-27T00:25:32.481Z"
+    },
+    "lesson_1_sC": {
+      "hash": "0e141c033f006068",
+      "bytes": 75788,
+      "voiceKey": "male_historian",
+      "badge": "Abbasid Gold Dinar Minted Under…",
+      "updatedAt": "2026-11-27T00:25:32.772Z"
     }
   }
 }

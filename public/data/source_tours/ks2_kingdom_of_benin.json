@@ -472,7 +472,7 @@
         "question": "Instead of drawing everyone the same real-life height, why did Edo brass-casters change each person’s size on royal plaques?"
       },
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l2_src_a"
+        "ks2_kingdom_of_benin_l2_src_b"
       ],
       "matchImageSubstrings": [
         "benin_oba_attendants_plaque"
@@ -612,7 +612,7 @@
         "question": "Why would Benin’s royal court reserve precious bronze cockerels for Queen Mothers’ altars instead of ordinary palace rooms?"
       },
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l3_src_b"
+        "ks2_kingdom_of_benin_l3_src_a"
       ],
       "matchImageSubstrings": [
         "benin_brass_cockerel_okpa"

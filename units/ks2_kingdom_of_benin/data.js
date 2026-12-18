@@ -255,21 +255,11 @@ window.UNIT_DATA = {
               "provenance": "Freshly harvested Elaeis guineensis oil-palm fruit clusters in Nigeria (Wikimedia Commons, CC BY-SA 4.0).",
               "text": "Artefact note: Four heavy, spiky fruit bunches rest on green grass, packed tightly with hundreds of glossy dark-red and golden-orange palm fruits.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sA.mp3",
-              "studio_voice_label": "Freshly Harvested Bunches of Wes…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "Digging 16,000 Kilometres of Red-Clay Iya",
-          "text": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
-          "image": "/units/ks2_kingdom_of_benin/assets/benin_red_earth_moat_iya.jpg",
-          "image_alt": "Historical 1954 photographs showing the towering overgrown red-earth ramparts of Benin City’s inner Iya earthworks with people walking below",
-          "caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
-          "image_caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Freshly Harvested Bunches of Wes…",
+              "target_stage": 1,
+              "evidential_move": "Links Palm Harvests To Growth",
+              "story_bridge": "Cleared beneath tall rainforest mahogany trees, abundant red oil palms gave Edo families cooking oil, soap, and night lamp fuel."
+            },
             {
               "id": "ks2_kingdom_of_benin_l1_src_b",
               "letter": "B",
@@ -289,9 +279,25 @@ window.UNIT_DATA = {
               "provenance": "Terracotta commemorative head from the brass-casters’ quarter in Benin City, Nigeria (British Museum Room 25, CC0).",
               "text": "Artefact note: Shaped from warm brown-red Benin clay, this calm face wears four thick rings of collar beads around the neck and a tall tiered cap rising to a central point.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sB.mp3",
-              "studio_voice_label": "Sculpted Terracotta Head From Be…"
+              "studio_voice_label": "Sculpted Terracotta Head From Be…",
+              "target_stage": 1,
+              "evidential_move": "Reads Leader Status From Beads",
+              "story_bridge": "Shaped from warm red Edo clay, this calm terracotta head shows the stacked collar beads and tall cap of an early leader."
             }
-          ]
+          ],
+          "pair_bridge": "Rainforest oil-palm harvest vs early clay leader head"
+        },
+        {
+          "act": 2,
+          "title": "Digging 16,000 Kilometres of Red-Clay Iya",
+          "text": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
+          "image": "/units/ks2_kingdom_of_benin/assets/benin_red_earth_moat_iya.jpg",
+          "image_alt": "Historical 1954 photographs showing the towering overgrown red-earth ramparts of Benin City’s inner Iya earthworks with people walking below",
+          "caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
+          "image_caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
+          "isReversed": true,
+          "sources": []
         },
         {
           "act": 3,
@@ -323,7 +329,10 @@ window.UNIT_DATA = {
               "provenance": "Pair of ceremonial iron eben swords forged in Benin City, preserved at MARKK Museum am Rothenbaum, Hamburg (CC BY-SA 4.0).",
               "text": "Artefact note: Two wide, flat iron blades shaped like giant forest leaves hang side by side, each pierced with geometric rows of tiny decorative holes above a round iron loop handle.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sC.mp3",
-              "studio_voice_label": "Pair of Ceremonial Leaf-Shaped I…"
+              "studio_voice_label": "Pair of Ceremonial Leaf-Shaped I…",
+              "target_stage": 3,
+              "evidential_move": "Proves Skilled Early Edo Ironworking",
+              "story_bridge": "Matching stories of skilled Edo ironworkers, chiefs spun flat pierced eben blades during dances rather than carrying them into battle."
             }
           ]
         }
@@ -348,7 +357,10 @@ window.UNIT_DATA = {
           "provenance": "Freshly harvested Elaeis guineensis oil-palm fruit clusters in Nigeria (Wikimedia Commons, CC BY-SA 4.0).",
           "text": "Artefact note: Four heavy, spiky fruit bunches rest on green grass, packed tightly with hundreds of glossy dark-red and golden-orange palm fruits.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sA.mp3",
-          "studio_voice_label": "Freshly Harvested Bunches of Wes…"
+          "studio_voice_label": "Freshly Harvested Bunches of Wes…",
+          "target_stage": 1,
+          "evidential_move": "Links Palm Harvests To Growth",
+          "story_bridge": "Cleared beneath tall rainforest mahogany trees, abundant red oil palms gave Edo families cooking oil, soap, and night lamp fuel."
         },
         {
           "id": "ks2_kingdom_of_benin_l1_src_b",
@@ -369,7 +381,10 @@ window.UNIT_DATA = {
           "provenance": "Terracotta commemorative head from the brass-casters’ quarter in Benin City, Nigeria (British Museum Room 25, CC0).",
           "text": "Artefact note: Shaped from warm brown-red Benin clay, this calm face wears four thick rings of collar beads around the neck and a tall tiered cap rising to a central point.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sB.mp3",
-          "studio_voice_label": "Sculpted Terracotta Head From Be…"
+          "studio_voice_label": "Sculpted Terracotta Head From Be…",
+          "target_stage": 1,
+          "evidential_move": "Reads Leader Status From Beads",
+          "story_bridge": "Shaped from warm red Edo clay, this calm terracotta head shows the stacked collar beads and tall cap of an early leader."
         },
         {
           "id": "ks2_kingdom_of_benin_l1_src_c",
@@ -390,7 +405,10 @@ window.UNIT_DATA = {
           "provenance": "Pair of ceremonial iron eben swords forged in Benin City, preserved at MARKK Museum am Rothenbaum, Hamburg (CC BY-SA 4.0).",
           "text": "Artefact note: Two wide, flat iron blades shaped like giant forest leaves hang side by side, each pierced with geometric rows of tiny decorative holes above a round iron loop handle.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_1_sC.mp3",
-          "studio_voice_label": "Pair of Ceremonial Leaf-Shaped I…"
+          "studio_voice_label": "Pair of Ceremonial Leaf-Shaped I…",
+          "target_stage": 3,
+          "evidential_move": "Proves Skilled Early Edo Ironworking",
+          "story_bridge": "Matching stories of skilled Edo ironworkers, chiefs spun flat pierced eben blades during dances rather than carrying them into battle."
         }
       ],
       "causal_domino_spine": {
@@ -1064,9 +1082,9 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
-          "Source B": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
-          "Source C": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source C prove Benin City was carefully planned by royal architects rather than built at random?"
+          "Source B": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
+          "Source C": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
+          "Source A": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source A prove Benin City was carefully planned by royal architects rather than built at random?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -1086,7 +1104,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources A and B)",
-                "instruction": "Inspect Source A (court leader and attendants plaque) and Source B (brass horn-blower figure) in pairs."
+                "instruction": "Inspect Source B (court leader and attendants plaque) and Source C (brass horn-blower figure) in pairs."
               },
               {
                 "time": "42–50m",
@@ -1105,8 +1123,8 @@ window.UNIT_DATA = {
               },
               {
                 "time": "08–22m",
-                "label": "Act 3 Reading and Source C",
-                "instruction": "Read Act 3 (red coral regalia, brass roof birds, and specialist guilds) and examine Source C (1897 drawing of Benin City’s straight avenues)."
+                "label": "Act 3 Reading and Source A",
+                "instruction": "Read Act 3 (red coral regalia, brass roof birds, and specialist guilds) and examine Source A (1897 drawing of Benin City’s straight avenues)."
               },
               {
                 "time": "22–42m",
@@ -1238,29 +1256,7 @@ window.UNIT_DATA = {
           "caption": "Masterpiece copper-alloy royal head from sacred Ife (12th–15th century) — spiritual neighbour tied to the founding of Benin’s Oba dynasty.",
           "image_caption": "Masterpiece copper-alloy royal head from sacred Ife (12th–15th century) — spiritual neighbour tied to the founding of Benin’s Oba dynasty.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_kingdom_of_benin_l2_src_a",
-              "letter": "A",
-              "source_letter": "A",
-              "type": "artefact",
-              "src": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
-              "image": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
-              "title": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
-              "caption": "Cast brass relief plaque showing a central Benin leader holding a ceremonial eben sword, flanked by shield-bearing guards and attendants.",
-              "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
-              "date": "16th–17th Century",
-              "context": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
-              "source_context": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
-              "question_badge": "Source Inference",
-              "question": "Look at the guards, shields, and tiny horn-blower beside the leader. What do they tell us about royal processions?",
-              "model_answer": "Armed guards carried shields and spears to protect the leader. Musicians blew horns to announce his grand arrival.",
-              "provenance": "Royal Benin cast brass relief plaque of a warrior chief and attendants (Metropolitan Museum of Art, CC BY-SA 2.0).",
-              "text": "Artefact note: Cast in high relief on a rectangular brass plate, a tall central figure raises a leaf-shaped eben sword while two flanking guards hold curved shields and a small horn-blower plays above.",
-              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sA.mp3",
-              "studio_voice_label": "Royal Benin Brass Plaque of a Co…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
@@ -1274,25 +1270,28 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_kingdom_of_benin_l2_src_b",
-              "letter": "B",
-              "source_letter": "B",
-              "type": "artefact",
-              "src": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
-              "image": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
-              "title": "Source B: Cast Brass Statue of a Royal Benin Court Horn-Blower (c. 1550–1680)",
-              "caption": "Free-standing Benin brass figure of a court musician blowing a carved side-blown ivory horn (oko) and wearing a leopard-patterned wrapper.",
-              "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
-              "date": "c. AD 1550–1680",
-              "context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
-              "source_context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
-              "question_badge": "Historical Significance",
-              "question": "Look at Source B. What clues on his clothes and instrument show he served the Oba’s royal court?",
-              "model_answer": "He blows a precious ivory horn and wears a beaded collar. His patterned skirt even shows a spotted royal leopard face.",
-              "provenance": "Benin Kingdom cast brass figure of a court horn player (Metropolitan Museum of Art DT10214, CC0).",
-              "text": "Artefact note: Standing barefoot on muscular legs, a cast brass musician holds a long side-blown horn to his lips while wearing a beaded collar and a patterned skirt showing a spotted leopard face.",
-              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sB.mp3",
-              "studio_voice_label": "Cast Brass Statue of a Royal Ben…"
+              "id": "ks2_kingdom_of_benin_l2_src_a",
+              "letter": "A",
+              "source_letter": "A",
+              "type": "visual",
+              "src": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
+              "title": "Source A: Panoramic Architectural Drawing of Benin City’s Straight Avenues (1897)",
+              "caption": "Historical line illustration published by H. Ling Roth showing a wide, arrow-straight avenue running between rectangular walled Benin compounds.",
+              "author": "Published in H. Ling Roth, Great Benin (Drawn From 1897 Eyewitness Sketches)",
+              "date": "AD 1897 (Recording Ewuare’s Planned Street Grid)",
+              "context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source A prove Benin City was carefully planned by royal architects rather than built at random?",
+              "source_context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source A prove Benin City was carefully planned by royal architects rather than built at random?",
+              "question_badge": "Reliability & Provenance",
+              "question": "This drawing was made in 1897 by a British visitor. What does it show well, and what could a single sketch miss?",
+              "model_answer": "It clearly shows the wide straight avenues and neat walled compounds. However, one sketch cannot show busy daily market life or bright colours.",
+              "provenance": "Architectural panorama of Benin City in H. Ling Roth, Great Benin: Its Customs, Art and Horrors (1903, from 1897 sketch, Public Domain).",
+              "text": "Artefact note: Viewed from above, a broad straight avenue cuts diagonally across dozens of neat rectangular walled courtyards shaded by tall palms and pitched roofs.",
+              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sA.mp3",
+              "studio_voice_label": "Panoramic Architectural Drawing…",
+              "target_stage": 2,
+              "evidential_move": "Checks Visitor Sketch Strengths Carefully",
+              "story_bridge": "Though drawn by a British visitor centuries later, this aerial sketch clearly shows the straight avenues Oba Ewuare laid across Benin City."
             }
           ]
         },
@@ -1308,27 +1307,55 @@ window.UNIT_DATA = {
           "isReversed": false,
           "sources": [
             {
+              "id": "ks2_kingdom_of_benin_l2_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
+              "title": "Source B: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
+              "caption": "Cast brass relief plaque showing a central Benin leader holding a ceremonial eben sword, flanked by shield-bearing guards and attendants.",
+              "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
+              "date": "16th–17th Century",
+              "context": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
+              "source_context": "Notice how the central leader is cast tallest in the middle while shield-bearers and musicians frame him in strict royal order! **Class Discussion:** Why did Edo sculptors cast the most important royal figure largest right in the middle of the plaque?",
+              "question_badge": "Source Inference",
+              "question": "Look at the guards, shields, and tiny horn-blower beside the leader. What do they tell us about royal processions?",
+              "model_answer": "Armed guards carried shields and spears to protect the leader. Musicians blew horns to announce his grand arrival.",
+              "provenance": "Royal Benin cast brass relief plaque of a warrior chief and attendants (Metropolitan Museum of Art, CC BY-SA 2.0).",
+              "text": "Artefact note: Cast in high relief on a rectangular brass plate, a tall central figure raises a leaf-shaped eben sword while two flanking guards hold curved shields and a small horn-blower plays above.",
+              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sB.mp3",
+              "studio_voice_label": "Royal Benin Brass Plaque of a Co…",
+              "target_stage": 3,
+              "evidential_move": "Spots Royal Rank By Size",
+              "story_bridge": "Hung inside Oba Ewuare's grand palace courtyards, this brass plaque shows a tall central leader guarded by shield-bearers and a horn-blower."
+            },
+            {
               "id": "ks2_kingdom_of_benin_l2_src_c",
               "letter": "C",
               "source_letter": "C",
-              "type": "visual",
-              "src": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
-              "image": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
-              "title": "Source C: Panoramic Architectural Drawing of Benin City’s Straight Avenues (1897)",
-              "caption": "Historical line illustration published by H. Ling Roth showing a wide, arrow-straight avenue running between rectangular walled Benin compounds.",
-              "author": "Published in H. Ling Roth, Great Benin (Drawn From 1897 Eyewitness Sketches)",
-              "date": "AD 1897 (Recording Ewuare’s Planned Street Grid)",
-              "context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source C prove Benin City was carefully planned by royal architects rather than built at random?",
-              "source_context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source C prove Benin City was carefully planned by royal architects rather than built at random?",
-              "question_badge": "Reliability & Provenance",
-              "question": "This drawing was made in 1897 by a British visitor. What does it show well, and what could a single sketch miss?",
-              "model_answer": "It clearly shows the wide straight avenues and neat walled compounds. However, one sketch cannot show busy daily market life or bright colours.",
-              "provenance": "Architectural panorama of Benin City in H. Ling Roth, Great Benin: Its Customs, Art and Horrors (1903, from 1897 sketch, Public Domain).",
-              "text": "Artefact note: Viewed from above, a broad straight avenue cuts diagonally across dozens of neat rectangular walled courtyards shaded by tall palms and pitched roofs.",
+              "type": "artefact",
+              "src": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
+              "title": "Source C: Cast Brass Statue of a Royal Benin Court Horn-Blower (c. 1550–1680)",
+              "caption": "Free-standing Benin brass figure of a court musician blowing a carved side-blown ivory horn (oko) and wearing a leopard-patterned wrapper.",
+              "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
+              "date": "c. AD 1550–1680",
+              "context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
+              "source_context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
+              "question_badge": "Historical Significance",
+              "question": "Look at Source C. What clues on his clothes and instrument show he served the Oba’s royal court?",
+              "model_answer": "He blows a precious ivory horn and wears a beaded collar. His patterned skirt even shows a spotted royal leopard face.",
+              "provenance": "Benin Kingdom cast brass figure of a court horn player (Metropolitan Museum of Art DT10214, CC0).",
+              "text": "Artefact note: Standing barefoot on muscular legs, a cast brass musician holds a long side-blown horn to his lips while wearing a beaded collar and a patterned skirt showing a spotted leopard face.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sC.mp3",
-              "studio_voice_label": "Panoramic Architectural Drawing…"
+              "studio_voice_label": "Cast Brass Statue of a Royal Ben…",
+              "target_stage": 3,
+              "evidential_move": "Identifies Court Musician Dress Clues",
+              "story_bridge": "Blowing a side-blown ivory horn with beaded collar and leopard skirt, this cast brass musician served grand processions around the palace."
             }
-          ]
+          ],
+          "pair_bridge": "Multi-figure court plaque vs solo horn-blower figure"
         }
       ],
       "sources": [
@@ -1336,10 +1363,34 @@ window.UNIT_DATA = {
           "id": "ks2_kingdom_of_benin_l2_src_a",
           "letter": "A",
           "source_letter": "A",
+          "type": "visual",
+          "src": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
+          "image": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
+          "title": "Source A: Panoramic Architectural Drawing of Benin City’s Straight Avenues (1897)",
+          "caption": "Historical line illustration published by H. Ling Roth showing a wide, arrow-straight avenue running between rectangular walled Benin compounds.",
+          "author": "Published in H. Ling Roth, Great Benin (Drawn From 1897 Eyewitness Sketches)",
+          "date": "AD 1897 (Recording Ewuare’s Planned Street Grid)",
+          "context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source A prove Benin City was carefully planned by royal architects rather than built at random?",
+          "source_context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source A prove Benin City was carefully planned by royal architects rather than built at random?",
+          "question_badge": "Reliability & Provenance",
+          "question": "This drawing was made in 1897 by a British visitor. What does it show well, and what could a single sketch miss?",
+          "model_answer": "It clearly shows the wide straight avenues and neat walled compounds. However, one sketch cannot show busy daily market life or bright colours.",
+          "provenance": "Architectural panorama of Benin City in H. Ling Roth, Great Benin: Its Customs, Art and Horrors (1903, from 1897 sketch, Public Domain).",
+          "text": "Artefact note: Viewed from above, a broad straight avenue cuts diagonally across dozens of neat rectangular walled courtyards shaded by tall palms and pitched roofs.",
+          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sA.mp3",
+          "studio_voice_label": "Panoramic Architectural Drawing…",
+          "target_stage": 2,
+          "evidential_move": "Checks Visitor Sketch Strengths Carefully",
+          "story_bridge": "Though drawn by a British visitor centuries later, this aerial sketch clearly shows the straight avenues Oba Ewuare laid across Benin City."
+        },
+        {
+          "id": "ks2_kingdom_of_benin_l2_src_b",
+          "letter": "B",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
-          "title": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
+          "title": "Source B: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
           "caption": "Cast brass relief plaque showing a central Benin leader holding a ceremonial eben sword, flanked by shield-bearing guards and attendants.",
           "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
           "date": "16th–17th Century",
@@ -1350,50 +1401,35 @@ window.UNIT_DATA = {
           "model_answer": "Armed guards carried shields and spears to protect the leader. Musicians blew horns to announce his grand arrival.",
           "provenance": "Royal Benin cast brass relief plaque of a warrior chief and attendants (Metropolitan Museum of Art, CC BY-SA 2.0).",
           "text": "Artefact note: Cast in high relief on a rectangular brass plate, a tall central figure raises a leaf-shaped eben sword while two flanking guards hold curved shields and a small horn-blower plays above.",
-          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sA.mp3",
-          "studio_voice_label": "Royal Benin Brass Plaque of a Co…"
+          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sB.mp3",
+          "studio_voice_label": "Royal Benin Brass Plaque of a Co…",
+          "target_stage": 3,
+          "evidential_move": "Spots Royal Rank By Size",
+          "story_bridge": "Hung inside Oba Ewuare's grand palace courtyards, this brass plaque shows a tall central leader guarded by shield-bearers and a horn-blower."
         },
         {
-          "id": "ks2_kingdom_of_benin_l2_src_b",
-          "letter": "B",
-          "source_letter": "B",
+          "id": "ks2_kingdom_of_benin_l2_src_c",
+          "letter": "C",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
-          "title": "Source B: Cast Brass Statue of a Royal Benin Court Horn-Blower (c. 1550–1680)",
+          "title": "Source C: Cast Brass Statue of a Royal Benin Court Horn-Blower (c. 1550–1680)",
           "caption": "Free-standing Benin brass figure of a court musician blowing a carved side-blown ivory horn (oko) and wearing a leopard-patterned wrapper.",
           "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
           "date": "c. AD 1550–1680",
           "context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
           "source_context": "Whenever Oba Ewuare and later kings processed through Benin City, royal musicians blew side-blown ivory horns to announce the Oba’s arrival! **Class Discussion:** How did music, drums, and side-blown horns help unite crowds during grand Benin City processions?",
           "question_badge": "Historical Significance",
-          "question": "Look at Source B. What clues on his clothes and instrument show he served the Oba’s royal court?",
+          "question": "Look at Source C. What clues on his clothes and instrument show he served the Oba’s royal court?",
           "model_answer": "He blows a precious ivory horn and wears a beaded collar. His patterned skirt even shows a spotted royal leopard face.",
           "provenance": "Benin Kingdom cast brass figure of a court horn player (Metropolitan Museum of Art DT10214, CC0).",
           "text": "Artefact note: Standing barefoot on muscular legs, a cast brass musician holds a long side-blown horn to his lips while wearing a beaded collar and a patterned skirt showing a spotted leopard face.",
-          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sB.mp3",
-          "studio_voice_label": "Cast Brass Statue of a Royal Ben…"
-        },
-        {
-          "id": "ks2_kingdom_of_benin_l2_src_c",
-          "letter": "C",
-          "source_letter": "C",
-          "type": "visual",
-          "src": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
-          "image": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
-          "title": "Source C: Panoramic Architectural Drawing of Benin City’s Straight Avenues (1897)",
-          "caption": "Historical line illustration published by H. Ling Roth showing a wide, arrow-straight avenue running between rectangular walled Benin compounds.",
-          "author": "Published in H. Ling Roth, Great Benin (Drawn From 1897 Eyewitness Sketches)",
-          "date": "AD 1897 (Recording Ewuare’s Planned Street Grid)",
-          "context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source C prove Benin City was carefully planned by royal architects rather than built at random?",
-          "source_context": "Look at the wide, straight main road slicing cleanly between neat rectangular family courtyards—planned four centuries earlier under Oba Ewuare! **Class Discussion:** How does Source C prove Benin City was carefully planned by royal architects rather than built at random?",
-          "question_badge": "Reliability & Provenance",
-          "question": "This drawing was made in 1897 by a British visitor. What does it show well, and what could a single sketch miss?",
-          "model_answer": "It clearly shows the wide straight avenues and neat walled compounds. However, one sketch cannot show busy daily market life or bright colours.",
-          "provenance": "Architectural panorama of Benin City in H. Ling Roth, Great Benin: Its Customs, Art and Horrors (1903, from 1897 sketch, Public Domain).",
-          "text": "Artefact note: Viewed from above, a broad straight avenue cuts diagonally across dozens of neat rectangular walled courtyards shaded by tall palms and pitched roofs.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_2_sC.mp3",
-          "studio_voice_label": "Panoramic Architectural Drawing…"
+          "studio_voice_label": "Cast Brass Statue of a Royal Ben…",
+          "target_stage": 3,
+          "evidential_move": "Identifies Court Musician Dress Clues",
+          "story_bridge": "Blowing a side-blown ivory horn with beaded collar and leopard skirt, this cast brass musician served grand processions around the palace."
         }
       ],
       "causal_domino_spine": {
@@ -2064,8 +2100,8 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
-          "Source B": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source B prove Igun Street sculptors were among the finest metalworkers in the world?",
+          "Source B": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
+          "Source A": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source A prove Igun Street sculptors were among the finest metalworkers in the world?",
           "Source C": "Carving two separate moving cylinders out of ONE solid piece of elephant tusk without snapping it took breathtaking patience! **Class Discussion:** Why was carving solid elephant ivory even riskier for an apprentice than shaping soft beeswax?"
         },
         "delivery_plan": {
@@ -2086,7 +2122,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources A and B)",
-                "instruction": "Inspect Source A (court official with tribute box plaque) and Source B (cast brass Queen Mother cockerel) in pairs."
+                "instruction": "Inspect Source B (court official with tribute box plaque) and Source A (cast brass Queen Mother cockerel) in pairs."
               },
               {
                 "time": "42–50m",
@@ -2238,29 +2274,7 @@ window.UNIT_DATA = {
           "caption": "Natural golden beeswax — carved with bone knives by Igun Street artists to form every fine bead and feather before casting.",
           "image_caption": "Natural golden beeswax — carved with bone knives by Igun Street artists to form every fine bead and feather before casting.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_kingdom_of_benin_l3_src_a",
-              "letter": "A",
-              "source_letter": "A",
-              "type": "artefact",
-              "src": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
-              "image": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
-              "title": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
-              "caption": "Sixteenth-century Benin cast brass plaque showing an Edo court page holding a ceremonial box (ekpokin) framed by six solar rosettes and river leaves.",
-              "author": "Royal Igun Street Brass-Casters’ Guild (British Museum Room 25)",
-              "date": "16th Century",
-              "context": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
-              "source_context": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
-              "question_badge": "Source Inference",
-              "question": "Look at the background and what the young official is holding. What clues show he is serving the Oba?",
-              "model_answer": "He carefully carries a round tribute box to present at court. The shining river leaves and round sun rosettes honour the sacred king.",
-              "provenance": "Cast brass palace pillar plaque from Benin City, Nigeria (British Museum Room 25, CC0).",
-              "text": "Artefact note: Against a finely punched background of four-petalled river leaves and six raised circular rosettes stands a court official carrying a round presentation box, with mounting holes visible near the corners.",
-              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sA.mp3",
-              "studio_voice_label": "Benin Brass Pillar Plaque of a C…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
@@ -2274,25 +2288,28 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_kingdom_of_benin_l3_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_kingdom_of_benin_l3_src_a",
+              "letter": "A",
+              "source_letter": "A",
               "type": "artefact",
               "src": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
               "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
-              "title": "Source B: Lost-Wax Cast Brass Cockerel (Okpa) for a Queen Mother’s Altar",
+              "title": "Source A: Lost-Wax Cast Brass Cockerel (Okpa) for a Queen Mother’s Altar",
               "caption": "Eighteenth-century Benin cast brass rooster (okpa) with finely incised tail and wing feathers standing on a braided square base.",
               "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
               "date": "18th Century",
-              "context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source B prove Igun Street sculptors were among the finest metalworkers in the world?",
-              "source_context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source B prove Igun Street sculptors were among the finest metalworkers in the world?",
+              "context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source A prove Igun Street sculptors were among the finest metalworkers in the world?",
+              "source_context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source A prove Igun Street sculptors were among the finest metalworkers in the world?",
               "question_badge": "Author’s Purpose",
               "question": "Why did an artist carve every tiny feather before casting this rooster for a Queen Mother’s altar?",
               "model_answer": "Carving soft beeswax let the artist copy lifelike feathers into solid brass. Such careful beauty showed deep respect on a Queen Mother’s altar.",
               "provenance": "Benin Kingdom cast brass rooster figure, okpa (Metropolitan Museum of Art 50.145.47, CC0).",
               "text": "Artefact note: Standing proudly on a square base edged with braided ribbon patterns, a cast brass cockerel displays hundreds of individually chased neck, wing, and curving tail feathers.",
-              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sB.mp3",
-              "studio_voice_label": "Lost-Wax Cast Brass Cockerel (Ok…"
+              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sA.mp3",
+              "studio_voice_label": "Lost-Wax Cast Brass Cockerel (Ok…",
+              "target_stage": 2,
+              "evidential_move": "Traces Beeswax Detail Into Brass",
+              "story_bridge": "Using the three-step lost-wax method, an Igun Street artist carved every tiny feather into soft beeswax before pouring liquid golden brass."
             }
           ],
           "concept_widget": {
@@ -2333,6 +2350,30 @@ window.UNIT_DATA = {
           "isReversed": false,
           "sources": [
             {
+              "id": "ks2_kingdom_of_benin_l3_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
+              "title": "Source B: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
+              "caption": "Sixteenth-century Benin cast brass plaque showing an Edo court page holding a ceremonial box (ekpokin) framed by six solar rosettes and river leaves.",
+              "author": "Royal Igun Street Brass-Casters’ Guild (British Museum Room 25)",
+              "date": "16th Century",
+              "context": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
+              "source_context": "Spot the small nail holes near the corners where iron nails once fastened this golden brass plaque onto a wooden palace pillar! **Class Discussion:** How did hanging over 900 detailed plaques on palace pillars help teach young princes and visitors Benin’s history?",
+              "question_badge": "Source Inference",
+              "question": "Look at the background and what the young official is holding. What clues show he is serving the Oba?",
+              "model_answer": "He carefully carries a round tribute box to present at court. The shining river leaves and round sun rosettes honour the sacred king.",
+              "provenance": "Cast brass palace pillar plaque from Benin City, Nigeria (British Museum Room 25, CC0).",
+              "text": "Artefact note: Against a finely punched background of four-petalled river leaves and six raised circular rosettes stands a court official carrying a round presentation box, with mounting holes visible near the corners.",
+              "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sB.mp3",
+              "studio_voice_label": "Benin Brass Pillar Plaque of a C…",
+              "target_stage": 3,
+              "evidential_move": "Uses Nail Holes As Clues",
+              "story_bridge": "Look near the corners for the round nail holes that fastened over nine hundred plaques onto wooden pillars inside the palace."
+            },
+            {
               "id": "ks2_kingdom_of_benin_l3_src_c",
               "letter": "C",
               "source_letter": "C",
@@ -2351,9 +2392,13 @@ window.UNIT_DATA = {
               "provenance": "Eighteenth-century Benin double-cylinder carved ivory armlet displayed in Nigeria (Wikimedia Commons, CC BY-SA 4.0).",
               "text": "Artefact note: Displayed inside a museum case, this cylindrical cream-white ivory cuff is pierced with openwork royal figures and tiny hanging loops carved from one solid ivory block.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sC.mp3",
-              "studio_voice_label": "Royal Benin Double-Cylinder Carv…"
+              "studio_voice_label": "Royal Benin Double-Cylinder Carv…",
+              "target_stage": 3,
+              "evidential_move": "Explains Museum Dating Without Signatures",
+              "story_bridge": "Carved from one solid tusk by the royal ivory-carvers' guild, this double-cylinder cuff shows breathtaking skill despite having no signed year."
             }
-          ]
+          ],
+          "pair_bridge": "Nailed brass pillar plaque vs carved ivory armlet"
         }
       ],
       "sources": [
@@ -2362,9 +2407,33 @@ window.UNIT_DATA = {
           "letter": "A",
           "source_letter": "A",
           "type": "artefact",
+          "src": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
+          "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
+          "title": "Source A: Lost-Wax Cast Brass Cockerel (Okpa) for a Queen Mother’s Altar",
+          "caption": "Eighteenth-century Benin cast brass rooster (okpa) with finely incised tail and wing feathers standing on a braided square base.",
+          "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
+          "date": "18th Century",
+          "context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source A prove Igun Street sculptors were among the finest metalworkers in the world?",
+          "source_context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source A prove Igun Street sculptors were among the finest metalworkers in the world?",
+          "question_badge": "Author’s Purpose",
+          "question": "Why did an artist carve every tiny feather before casting this rooster for a Queen Mother’s altar?",
+          "model_answer": "Carving soft beeswax let the artist copy lifelike feathers into solid brass. Such careful beauty showed deep respect on a Queen Mother’s altar.",
+          "provenance": "Benin Kingdom cast brass rooster figure, okpa (Metropolitan Museum of Art 50.145.47, CC0).",
+          "text": "Artefact note: Standing proudly on a square base edged with braided ribbon patterns, a cast brass cockerel displays hundreds of individually chased neck, wing, and curving tail feathers.",
+          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sA.mp3",
+          "studio_voice_label": "Lost-Wax Cast Brass Cockerel (Ok…",
+          "target_stage": 2,
+          "evidential_move": "Traces Beeswax Detail Into Brass",
+          "story_bridge": "Using the three-step lost-wax method, an Igun Street artist carved every tiny feather into soft beeswax before pouring liquid golden brass."
+        },
+        {
+          "id": "ks2_kingdom_of_benin_l3_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "artefact",
           "src": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
-          "title": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
+          "title": "Source B: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
           "caption": "Sixteenth-century Benin cast brass plaque showing an Edo court page holding a ceremonial box (ekpokin) framed by six solar rosettes and river leaves.",
           "author": "Royal Igun Street Brass-Casters’ Guild (British Museum Room 25)",
           "date": "16th Century",
@@ -2375,29 +2444,11 @@ window.UNIT_DATA = {
           "model_answer": "He carefully carries a round tribute box to present at court. The shining river leaves and round sun rosettes honour the sacred king.",
           "provenance": "Cast brass palace pillar plaque from Benin City, Nigeria (British Museum Room 25, CC0).",
           "text": "Artefact note: Against a finely punched background of four-petalled river leaves and six raised circular rosettes stands a court official carrying a round presentation box, with mounting holes visible near the corners.",
-          "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sA.mp3",
-          "studio_voice_label": "Benin Brass Pillar Plaque of a C…"
-        },
-        {
-          "id": "ks2_kingdom_of_benin_l3_src_b",
-          "letter": "B",
-          "source_letter": "B",
-          "type": "artefact",
-          "src": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
-          "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
-          "title": "Source B: Lost-Wax Cast Brass Cockerel (Okpa) for a Queen Mother’s Altar",
-          "caption": "Eighteenth-century Benin cast brass rooster (okpa) with finely incised tail and wing feathers standing on a braided square base.",
-          "author": "Royal Igun Street Brass-Casters’ Guild (Metropolitan Museum)",
-          "date": "18th Century",
-          "context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source B prove Igun Street sculptors were among the finest metalworkers in the world?",
-          "source_context": "Every single overlapping feather and woven base pattern was carved first in soft beeswax before liquid brass was poured! **Class Discussion:** Why does every tiny feather on Source B prove Igun Street sculptors were among the finest metalworkers in the world?",
-          "question_badge": "Author’s Purpose",
-          "question": "Why did an artist carve every tiny feather before casting this rooster for a Queen Mother’s altar?",
-          "model_answer": "Carving soft beeswax let the artist copy lifelike feathers into solid brass. Such careful beauty showed deep respect on a Queen Mother’s altar.",
-          "provenance": "Benin Kingdom cast brass rooster figure, okpa (Metropolitan Museum of Art 50.145.47, CC0).",
-          "text": "Artefact note: Standing proudly on a square base edged with braided ribbon patterns, a cast brass cockerel displays hundreds of individually chased neck, wing, and curving tail feathers.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sB.mp3",
-          "studio_voice_label": "Lost-Wax Cast Brass Cockerel (Ok…"
+          "studio_voice_label": "Benin Brass Pillar Plaque of a C…",
+          "target_stage": 3,
+          "evidential_move": "Uses Nail Holes As Clues",
+          "story_bridge": "Look near the corners for the round nail holes that fastened over nine hundred plaques onto wooden pillars inside the palace."
         },
         {
           "id": "ks2_kingdom_of_benin_l3_src_c",
@@ -2418,7 +2469,10 @@ window.UNIT_DATA = {
           "provenance": "Eighteenth-century Benin double-cylinder carved ivory armlet displayed in Nigeria (Wikimedia Commons, CC BY-SA 4.0).",
           "text": "Artefact note: Displayed inside a museum case, this cylindrical cream-white ivory cuff is pierced with openwork royal figures and tiny hanging loops carved from one solid ivory block.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_3_sC.mp3",
-          "studio_voice_label": "Royal Benin Double-Cylinder Carv…"
+          "studio_voice_label": "Royal Benin Double-Cylinder Carv…",
+          "target_stage": 3,
+          "evidential_move": "Explains Museum Dating Without Signatures",
+          "story_bridge": "Carved from one solid tusk by the royal ivory-carvers' guild, this double-cylinder cuff shows breathtaking skill despite having no signed year."
         }
       ],
       "causal_domino_spine": {
@@ -3291,7 +3345,10 @@ window.UNIT_DATA = {
               "provenance": "Cast brass leopard from the Kingdom of Benin (Museum of Archaeology and Anthropology, Cambridge, CC BY-SA 4.0).",
               "text": "Artefact note: Crouching alertly with wide almond eyes, curled tail, and raised ring-shaped pelt spots, this solid cast brass leopard once stood inside the royal court of Benin.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sA.mp3",
-              "studio_voice_label": "Royal Benin Cast Brass Leopard W…"
+              "studio_voice_label": "Royal Benin Cast Brass Leopard W…",
+              "target_stage": 1,
+              "evidential_move": "Decodes Royal Leopard Power Symbols",
+              "story_bridge": "Praising their king as Leopard of the House, royal artists cast watchful brass leopards to display calm strength beside the Oba."
             }
           ]
         },
@@ -3325,7 +3382,10 @@ window.UNIT_DATA = {
               "provenance": "Queen Mother Pendant Mask: Iyoba, 16th century, Court of Benin (Metropolitan Museum of Art 1978.412.323, CC0).",
               "text": "Artefact note: Carved from creamy elephant ivory with two dark iron-inlaid vertical bars between calm eyes, this royal hip mask features an openwork collar and a tiara of tiny bearded Portuguese heads.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sB.mp3",
-              "studio_voice_label": "Sixteenth-Century Carved Ivory P…"
+              "studio_voice_label": "Sixteenth-Century Carved Ivory P…",
+              "target_stage": 2,
+              "evidential_move": "Spots Trade Clues On Crown",
+              "story_bridge": "Honouring Queen Mother Idia after victory, Oba Esigie wore this pale ivory hip mask crowned with mudfish and tiny bearded Portuguese heads."
             }
           ]
         },
@@ -3359,7 +3419,10 @@ window.UNIT_DATA = {
               "provenance": "Quadrangular cast brass altar bell with relief face (MARKK Museum am Rothenbaum, Hamburg C2306, CC BY-SA 4.0).",
               "text": "Artefact note: Four sloping brass sides flare out from a looped top handle, decorated on the front with a calm relief face and spiral cheek motifs above a hanging iron clapper.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sC.mp3",
-              "studio_voice_label": "Quadrangular Cast Brass Altar Be…"
+              "studio_voice_label": "Quadrangular Cast Brass Altar Be…",
+              "target_stage": 3,
+              "evidential_move": "Links Altar Bells To Prayers",
+              "story_bridge": "Placed on ancestral altars in villages and palaces alike, ringing square brass eroro bells called ancestors to hear family prayers."
             }
           ]
         }
@@ -3384,7 +3447,10 @@ window.UNIT_DATA = {
           "provenance": "Cast brass leopard from the Kingdom of Benin (Museum of Archaeology and Anthropology, Cambridge, CC BY-SA 4.0).",
           "text": "Artefact note: Crouching alertly with wide almond eyes, curled tail, and raised ring-shaped pelt spots, this solid cast brass leopard once stood inside the royal court of Benin.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sA.mp3",
-          "studio_voice_label": "Royal Benin Cast Brass Leopard W…"
+          "studio_voice_label": "Royal Benin Cast Brass Leopard W…",
+          "target_stage": 1,
+          "evidential_move": "Decodes Royal Leopard Power Symbols",
+          "story_bridge": "Praising their king as Leopard of the House, royal artists cast watchful brass leopards to display calm strength beside the Oba."
         },
         {
           "id": "ks2_kingdom_of_benin_l4_src_b",
@@ -3405,7 +3471,10 @@ window.UNIT_DATA = {
           "provenance": "Queen Mother Pendant Mask: Iyoba, 16th century, Court of Benin (Metropolitan Museum of Art 1978.412.323, CC0).",
           "text": "Artefact note: Carved from creamy elephant ivory with two dark iron-inlaid vertical bars between calm eyes, this royal hip mask features an openwork collar and a tiara of tiny bearded Portuguese heads.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sB.mp3",
-          "studio_voice_label": "Sixteenth-Century Carved Ivory P…"
+          "studio_voice_label": "Sixteenth-Century Carved Ivory P…",
+          "target_stage": 2,
+          "evidential_move": "Spots Trade Clues On Crown",
+          "story_bridge": "Honouring Queen Mother Idia after victory, Oba Esigie wore this pale ivory hip mask crowned with mudfish and tiny bearded Portuguese heads."
         },
         {
           "id": "ks2_kingdom_of_benin_l4_src_c",
@@ -3426,7 +3495,10 @@ window.UNIT_DATA = {
           "provenance": "Quadrangular cast brass altar bell with relief face (MARKK Museum am Rothenbaum, Hamburg C2306, CC BY-SA 4.0).",
           "text": "Artefact note: Four sloping brass sides flare out from a looped top handle, decorated on the front with a calm relief face and spiral cheek motifs above a hanging iron clapper.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_4_sC.mp3",
-          "studio_voice_label": "Quadrangular Cast Brass Altar Be…"
+          "studio_voice_label": "Quadrangular Cast Brass Altar Be…",
+          "target_stage": 3,
+          "evidential_move": "Links Altar Bells To Prayers",
+          "story_bridge": "Placed on ancestral altars in villages and palaces alike, ringing square brass eroro bells called ancestors to hear family prayers."
         }
       ],
       "causal_domino_spine": {
@@ -4292,6 +4364,18 @@ window.UNIT_DATA = {
           "caption": "Benin cast brass plaque of a bearded 16th-century Portuguese visitor (MARKK Hamburg) — sculpted through Edo artists’ sharp eyes.",
           "image_caption": "Benin cast brass plaque of a bearded 16th-century Portuguese visitor (MARKK Hamburg) — sculpted through Edo artists’ sharp eyes.",
           "isReversed": false,
+          "sources": []
+        },
+        {
+          "act": 2,
+          "title": "Pepper, Brass Manillas and Cowrie-Shell Money",
+          "text": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
+          "content": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
+          "image": "/units/ks2_kingdom_of_benin/assets/west_african_brass_manillas_ring.jpg",
+          "image_alt": "Archaeological multi-angle photograph with centimetre scale bar showing a curved copper-alloy West African manilla trade bracelet",
+          "caption": "Cast copper-alloy horseshoe manilla bracelet — imported in tens of thousands by ship and melted in Igun Street crucibles to cast Benin plaques!",
+          "image_caption": "Cast copper-alloy horseshoe manilla bracelet — imported in tens of thousands by ship and melted in Igun Street crucibles to cast Benin plaques!",
+          "isReversed": true,
           "sources": [
             {
               "id": "ks2_kingdom_of_benin_l5_src_a",
@@ -4312,21 +4396,11 @@ window.UNIT_DATA = {
               "provenance": "Saltcellar: Portuguese Figures, c. 1525–1600, Edo-Portuguese style, Benin (Metropolitan Museum of Art 1972.63a, b, CC0).",
               "text": "Artefact note: Four standing bearded European figures in feathered hats, pleated tunics, and cross necklaces support a round carved ivory salt bowl on their shoulders.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sA.mp3",
-              "studio_voice_label": "Edo-Portuguese Carved Ivory Salt…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "Pepper, Brass Manillas and Cowrie-Shell Money",
-          "text": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
-          "content": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
-          "image": "/units/ks2_kingdom_of_benin/assets/west_african_brass_manillas_ring.jpg",
-          "image_alt": "Archaeological multi-angle photograph with centimetre scale bar showing a curved copper-alloy West African manilla trade bracelet",
-          "caption": "Cast copper-alloy horseshoe manilla bracelet — imported in tens of thousands by ship and melted in Igun Street crucibles to cast Benin plaques!",
-          "image_caption": "Cast copper-alloy horseshoe manilla bracelet — imported in tens of thousands by ship and melted in Igun Street crucibles to cast Benin plaques!",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Edo-Portuguese Carved Ivory Salt…",
+              "target_stage": 2,
+              "evidential_move": "Spots Edo Views Of Europeans",
+              "story_bridge": "Carved specially for European buyers, this luxury ivory saltcellar shows how closely Edo artists observed Portuguese hats, beards, crosses, and swords."
+            },
             {
               "id": "ks2_kingdom_of_benin_l5_src_b",
               "letter": "B",
@@ -4346,7 +4420,10 @@ window.UNIT_DATA = {
               "provenance": "Plaque: Two Portuguese with Manillas, 16th–17th century, Court of Benin (Metropolitan Museum of Art 1991.17.13, CC0).",
               "text": "Artefact note: Two bearded European men in domed plumed helmets and buttoned tunics stand side by side at the top, gripping ten large curved horseshoe-shaped manilla rings.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sB.mp3",
-              "studio_voice_label": "Benin Brass Plaque of Two Portug…"
+              "studio_voice_label": "Benin Brass Plaque of Two Portug…",
+              "target_stage": 2,
+              "evidential_move": "Traces Trade Rings Into Brass",
+              "story_bridge": "Melted from imported horseshoe-shaped brass manillas, this palace plaque playfully pictures bearded Portuguese merchants gripping the very rings they traded."
             }
           ],
           "concept_widget": {
@@ -4373,7 +4450,8 @@ window.UNIT_DATA = {
             "placement": "stage",
             "outcome": "Fresh brass manillas sparked a golden boom in Benin palace plaques.",
             "prose_hash": "3c4b191b4d33"
-          }
+          },
+          "pair_bridge": "Export ivory saltcellar vs melted manilla trade plaque"
         },
         {
           "act": 3,
@@ -4405,7 +4483,10 @@ window.UNIT_DATA = {
               "provenance": "Copperplate engraving in Olfert Dapper, Naukeurige Beschrijvinge der Afrikaensche Gewesten, Amsterdam, 1668 (Public Domain).",
               "text": "Artefact note: A plumed Benin nobleman with curved sword and horse stands before hundreds of spear-bearing soldiers and riders outside neat city roofs on the horizon.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sC.mp3",
-              "studio_voice_label": "Copperplate Engraving From Olfer…"
+              "studio_voice_label": "Copperplate Engraving From Olfer…",
+              "target_stage": 3,
+              "evidential_move": "Checks Distant Artist Details Carefully",
+              "story_bridge": "While Dapper's 1668 book used real Dutch trader notes on Benin's army, his artist in Holland guessed smaller uniform and horse details."
             }
           ]
         }
@@ -4430,7 +4511,10 @@ window.UNIT_DATA = {
           "provenance": "Saltcellar: Portuguese Figures, c. 1525–1600, Edo-Portuguese style, Benin (Metropolitan Museum of Art 1972.63a, b, CC0).",
           "text": "Artefact note: Four standing bearded European figures in feathered hats, pleated tunics, and cross necklaces support a round carved ivory salt bowl on their shoulders.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sA.mp3",
-          "studio_voice_label": "Edo-Portuguese Carved Ivory Salt…"
+          "studio_voice_label": "Edo-Portuguese Carved Ivory Salt…",
+          "target_stage": 2,
+          "evidential_move": "Spots Edo Views Of Europeans",
+          "story_bridge": "Carved specially for European buyers, this luxury ivory saltcellar shows how closely Edo artists observed Portuguese hats, beards, crosses, and swords."
         },
         {
           "id": "ks2_kingdom_of_benin_l5_src_b",
@@ -4451,7 +4535,10 @@ window.UNIT_DATA = {
           "provenance": "Plaque: Two Portuguese with Manillas, 16th–17th century, Court of Benin (Metropolitan Museum of Art 1991.17.13, CC0).",
           "text": "Artefact note: Two bearded European men in domed plumed helmets and buttoned tunics stand side by side at the top, gripping ten large curved horseshoe-shaped manilla rings.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sB.mp3",
-          "studio_voice_label": "Benin Brass Plaque of Two Portug…"
+          "studio_voice_label": "Benin Brass Plaque of Two Portug…",
+          "target_stage": 2,
+          "evidential_move": "Traces Trade Rings Into Brass",
+          "story_bridge": "Melted from imported horseshoe-shaped brass manillas, this palace plaque playfully pictures bearded Portuguese merchants gripping the very rings they traded."
         },
         {
           "id": "ks2_kingdom_of_benin_l5_src_c",
@@ -4472,7 +4559,10 @@ window.UNIT_DATA = {
           "provenance": "Copperplate engraving in Olfert Dapper, Naukeurige Beschrijvinge der Afrikaensche Gewesten, Amsterdam, 1668 (Public Domain).",
           "text": "Artefact note: A plumed Benin nobleman with curved sword and horse stands before hundreds of spear-bearing soldiers and riders outside neat city roofs on the horizon.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_5_sC.mp3",
-          "studio_voice_label": "Copperplate Engraving From Olfer…"
+          "studio_voice_label": "Copperplate Engraving From Olfer…",
+          "target_stage": 3,
+          "evidential_move": "Checks Distant Artist Details Carefully",
+          "story_bridge": "While Dapper's 1668 book used real Dutch trader notes on Benin's army, his artist in Holland guessed smaller uniform and horse details."
         }
       ],
       "causal_domino_spine": {
@@ -5307,6 +5397,18 @@ window.UNIT_DATA = {
           "caption": "1897 illustration by C. J. Staniland showing British Naval Brigade troops advancing on Benin City during the February 1897 expedition.",
           "image_caption": "1897 illustration by C. J. Staniland showing British Naval Brigade troops advancing on Benin City during the February 1897 expedition.",
           "isReversed": false,
+          "sources": []
+        },
+        {
+          "act": 2,
+          "title": "1897–1900s: Four Thousand Looted Bronzes Sold Around the World",
+          "text": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
+          "content": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
+          "image": "/units/ks2_kingdom_of_benin/assets/horniman_cambridge_benin_bronzes_museum.jpg",
+          "image_alt": "Golden Benin cast brass warrior chief plaque displayed at the Horniman Museum in London",
+          "caption": "Royal Benin brass warrior plaque at London’s Horniman Museum — one of the UK museums that formally returned ownership of its Benin collection to Nigeria in 2022.",
+          "image_caption": "Royal Benin brass warrior plaque at London’s Horniman Museum — one of the UK museums that formally returned ownership of its Benin collection to Nigeria in 2022.",
+          "isReversed": true,
           "sources": [
             {
               "id": "ks2_kingdom_of_benin_l6_src_a",
@@ -5327,21 +5429,11 @@ window.UNIT_DATA = {
               "provenance": "Photograph by Reginald Kerr Granville inside the Oba’s compound, Benin City, 18 February 1897 (Public Domain).",
               "text": "Artefact note: Beneath charred wooden roof beams inside a ridged red-clay palace courtyard sit three British officers in pith helmets and white uniforms behind rows of seized Benin brass plaques and heads.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sA.mp3",
-              "studio_voice_label": "British Expedition Officers Seat…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "1897–1900s: Four Thousand Looted Bronzes Sold Around the World",
-          "text": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
-          "content": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
-          "image": "/units/ks2_kingdom_of_benin/assets/horniman_cambridge_benin_bronzes_museum.jpg",
-          "image_alt": "Golden Benin cast brass warrior chief plaque displayed at the Horniman Museum in London",
-          "caption": "Royal Benin brass warrior plaque at London’s Horniman Museum — one of the UK museums that formally returned ownership of its Benin collection to Nigeria in 2022.",
-          "image_caption": "Royal Benin brass warrior plaque at London’s Horniman Museum — one of the UK museums that formally returned ownership of its Benin collection to Nigeria in 2022.",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "British Expedition Officers Seat…",
+              "target_stage": 2,
+              "evidential_move": "Reads Invaders' Photo For Restitution",
+              "story_bridge": "Taken inside the ruined palace in February 1897, this British officer photograph proves Benin's brass plaques were seized by force."
+            },
             {
               "id": "ks2_kingdom_of_benin_l6_src_b",
               "letter": "B",
@@ -5361,9 +5453,13 @@ window.UNIT_DATA = {
               "provenance": "Eyewitness 1897 photograph of the Oba’s compound during the attack on Benin City (Pitt Rivers Museum, University of Oxford, CC BY-SA 4.0).",
               "text": "Artefact note: On the left stands a soldier in a white tropical pith helmet looking across an open dirt square where dark smoke billows from burning compound roofs.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sB.mp3",
-              "studio_voice_label": "Eyewitness Photograph of Burning…"
+              "studio_voice_label": "Eyewitness Photograph of Burning…",
+              "target_stage": 2,
+              "evidential_move": "Measures Damage From Palace Fire",
+              "story_bridge": "Three days after British troops entered Benin City, thick smoke poured across burning palace roofs, destroying pillars and plaque order."
             }
-          ]
+          ],
+          "pair_bridge": "Seated officers with loot vs burning palace roofs"
         },
         {
           "act": 3,
@@ -5395,7 +5491,10 @@ window.UNIT_DATA = {
               "provenance": "Return of Looted Coral Regalia to Oba Akenzua II, cast brass plaque by Phil Omodamwen, Benin City, 2021 (MARKK Hamburg, CC BY-SA 4.0).",
               "text": "Artefact note: Cast in bright golden brass against four-petalled river leaves and signed \"Phil Omodamwen 021\", Oba Akenzua II stands in full coral necklaces holding returned beaded crowns between two colonial officials.",
               "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sC.mp3",
-              "studio_voice_label": "Contemporary Igun Street Brass P…"
+              "studio_voice_label": "Contemporary Igun Street Brass P…",
+              "target_stage": 3,
+              "evidential_move": "Pairs Ancient Craft With Restitution",
+              "story_bridge": "Cast on Igun Street in 2021 using ancient lost-wax techniques, this gleaming modern plaque celebrates stolen royal crowns returning home."
             }
           ]
         }
@@ -5420,7 +5519,10 @@ window.UNIT_DATA = {
           "provenance": "Photograph by Reginald Kerr Granville inside the Oba’s compound, Benin City, 18 February 1897 (Public Domain).",
           "text": "Artefact note: Beneath charred wooden roof beams inside a ridged red-clay palace courtyard sit three British officers in pith helmets and white uniforms behind rows of seized Benin brass plaques and heads.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sA.mp3",
-          "studio_voice_label": "British Expedition Officers Seat…"
+          "studio_voice_label": "British Expedition Officers Seat…",
+          "target_stage": 2,
+          "evidential_move": "Reads Invaders' Photo For Restitution",
+          "story_bridge": "Taken inside the ruined palace in February 1897, this British officer photograph proves Benin's brass plaques were seized by force."
         },
         {
           "id": "ks2_kingdom_of_benin_l6_src_b",
@@ -5441,7 +5543,10 @@ window.UNIT_DATA = {
           "provenance": "Eyewitness 1897 photograph of the Oba’s compound during the attack on Benin City (Pitt Rivers Museum, University of Oxford, CC BY-SA 4.0).",
           "text": "Artefact note: On the left stands a soldier in a white tropical pith helmet looking across an open dirt square where dark smoke billows from burning compound roofs.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sB.mp3",
-          "studio_voice_label": "Eyewitness Photograph of Burning…"
+          "studio_voice_label": "Eyewitness Photograph of Burning…",
+          "target_stage": 2,
+          "evidential_move": "Measures Damage From Palace Fire",
+          "story_bridge": "Three days after British troops entered Benin City, thick smoke poured across burning palace roofs, destroying pillars and plaque order."
         },
         {
           "id": "ks2_kingdom_of_benin_l6_src_c",
@@ -5462,7 +5567,10 @@ window.UNIT_DATA = {
           "provenance": "Return of Looted Coral Regalia to Oba Akenzua II, cast brass plaque by Phil Omodamwen, Benin City, 2021 (MARKK Hamburg, CC BY-SA 4.0).",
           "text": "Artefact note: Cast in bright golden brass against four-petalled river leaves and signed \"Phil Omodamwen 021\", Oba Akenzua II stands in full coral necklaces holding returned beaded crowns between two colonial officials.",
           "studio_audio": "/audio/sources/ks2_kingdom_of_benin/lesson_6_sC.mp3",
-          "studio_voice_label": "Contemporary Igun Street Brass P…"
+          "studio_voice_label": "Contemporary Igun Street Brass P…",
+          "target_stage": 3,
+          "evidential_move": "Pairs Ancient Craft With Restitution",
+          "story_bridge": "Cast on Igun Street in 2021 using ancient lost-wax techniques, this gleaming modern plaque celebrates stolen royal crowns returning home."
         }
       ],
       "causal_domino_spine": {

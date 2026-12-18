@@ -100,7 +100,7 @@
         {
           "id": "b1",
           "label": "1. Shaped From River Clay",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 24,
           "text": "Before brass became plentiful in Benin, Edo sculptors moulded warm red river clay into royal heads like this pointed crown."
@@ -180,7 +180,7 @@
         {
           "id": "b1",
           "label": "1. The Parrot’s-Beak Crown",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 51,
           "originY": 25,
           "text": "See how that tall woven bead crown curves forward like a parrot’s beak? Only Benin’s Queen Mother wore this style."
@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l2_src_a"
+        "ks2_kingdom_of_benin_l2_src_b"
       ],
       "matchImageSubstrings": [
         "benin_oba_attendants_plaque"
@@ -222,7 +222,7 @@
         {
           "id": "b1",
           "label": "1. Biggest Means Most Important",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 42,
           "text": "Notice how the central war leader towers over everyone else on this brass plaque. Edo artists made the highest-ranking person largest."
@@ -302,7 +302,7 @@
         {
           "id": "b1",
           "label": "1. Lattice Crown of Coral",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 27,
           "text": "Examine the criss-cross coral bead cap on this royal head representing Oba Esigie, Benin’s Golden Age diplomat-king."
@@ -318,7 +318,7 @@
         {
           "id": "b3",
           "label": "3. Trade Fuelled Great Art",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 74,
           "text": "Under Oba Esigie in the 1500s, booming overseas trade brought tons of fresh brass to Benin’s royal workshops."
@@ -330,7 +330,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l3_src_b"
+        "ks2_kingdom_of_benin_l3_src_a"
       ],
       "matchImageSubstrings": [
         "benin_brass_cockerel_okpa"
@@ -400,7 +400,7 @@
         {
           "id": "b3",
           "label": "3. Inside Sacred Ceremonies",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 78,
           "originY": 52,
           "text": "During grand palace festivals, brass leopards stood beside the Oba. What was court and village life like across Benin?"
@@ -424,7 +424,7 @@
         {
           "id": "b1",
           "label": "1. Faces of Master Makers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 52,
           "text": "While brass heads honoured kings, this red-clay head belonged to the family altars of Benin’s own Igun Street brass-casters."
@@ -522,7 +522,7 @@
         {
           "id": "b3",
           "label": "3. Trading on Benin’s Terms",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 46,
           "text": "Inside Benin, the Oba strictly controlled every foreign deal. What goods made European visitors marvel at Benin City?"
@@ -555,7 +555,7 @@
         {
           "id": "b2",
           "label": "2. Guarding Royal Trade",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 56,
           "text": "When British officials demanded control over Benin’s palm-oil and rubber trade, Oba Ovonramwen upheld Edo law and customs."
@@ -637,7 +637,7 @@
         {
           "id": "b2",
           "label": "2. Rising After 1897",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 23,
           "originY": 52,
           "text": "Although British troops burned the old palace in February 1897, Edo kingship and royal traditions were rebuilt and endured."
@@ -669,7 +669,7 @@
         {
           "id": "b1",
           "label": "1. Sacred Coral Regalia",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 55,
           "originY": 26,
           "text": "Meet Oba Ewuare II, the fortieth Oba of Benin, wearing bright red coral necklaces at the annual Igue Festival."
@@ -685,7 +685,7 @@
         {
           "id": "b3",
           "label": "3. Welcoming Treasures Home",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 22,
           "text": "Surrounded by palace chiefs, the Oba leads Edo calls for stolen royal artworks to return to Nigeria."
@@ -713,7 +713,7 @@
         {
           "id": "b1",
           "label": "1. A Burned Palace Roof",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 18,
           "text": "Look up at the bare roof timbers of the Oba’s burned palace on 18 February 1897, during Britain’s invasion."

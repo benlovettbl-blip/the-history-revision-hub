@@ -71,9 +71,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
+          "Source C": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
           "Source B": "Little stone lay near the River Tigris, so Baghdad’s 100,000 builders baked millions of river-clay bricks in hot kilns to raise thick city walls and guarded gates. **Hinge Question:** Why did builders in Baghdad use baked river-clay bricks instead of quarried stone blocks for their city walls and gates?",
-          "Source C": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?"
+          "Source A": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -93,7 +93,7 @@
               {
                 "time": "25–42m",
                 "label": "Architectural Detective Work (Sources A & B)",
-                "instruction": "Inspect Source C (Dome of the Rock, AD 691) in pairs to spot early Islamic craftsmanship."
+                "instruction": "Inspect Source A (Dome of the Rock, AD 691) in pairs to spot early Islamic craftsmanship."
               },
               {
                 "time": "42–50m",
@@ -113,7 +113,7 @@
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources C–D",
-                "instruction": "Read Act 3 (Baghdad’s one million citizens vs Anglo-Saxon Britain c. AD 900) and inspect Source B (Bab al-Wastani gate) and Source A (gold dinar)."
+                "instruction": "Read Act 3 (Baghdad’s one million citizens vs Anglo-Saxon Britain c. AD 900) and inspect Source B (Bab al-Wastani gate) and Source C (gold dinar)."
               },
               {
                 "time": "22–42m",
@@ -239,23 +239,26 @@
               "id": "ks2_early_islamic_baghdad_l1_src_a",
               "letter": "A",
               "source_letter": "A",
-              "type": "artefact",
-              "src": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
-              "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
-              "title": "Source A: Abbasid Gold Dinar Minted Under Harun al-Rashid (AD 787)",
-              "caption": "A pure gold Abbasid dinar coin struck in AD 787 with neat Arabic writing and no ruler’s portrait.",
-              "author": "Abbasid Royal Mint under Caliph Harun al-Rashid",
-              "date": "AD 787",
-              "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
-              "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
-              "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
-              "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
-              "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
+              "type": "architecture",
+              "src": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
+              "image": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
+              "title": "Source A: Golden Dome and Geometric Tilework of the Dome of the Rock (AD 691)",
+              "caption": "Completed in AD 691 in Jerusalem, the Dome of the Rock gleams with a gilded dome and colourful geometric and floral tilework.",
+              "author": "Early Umayyad Architects & Mosaic Craftworkers",
+              "date": "AD 691",
+              "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
+              "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
+              "question_badge": "Source Inference",
+              "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
+              "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
+              "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
+              "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sA.mp3",
-              "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
-              "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription."
+              "studio_voice_label": "Golden Dome and Geometric Tilewo…",
+              "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome.",
+              "target_stage": 1,
+              "evidential_move": "Reads Empire Skill In Tilework",
+              "story_bridge": "Built sixty years before Baghdad as Islam spread wide, this gleaming Jerusalem shrine showcases early Islamic wealth and geometry."
             }
           ]
         },
@@ -290,7 +293,10 @@
               "text": "Artefact note: Millions of pale tan river-clay bricks form this surviving medieval gatehouse in Baghdad. Trace the long arched causeway on the left, the notched rooftop battlements, and the single shadowed doorway ahead.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sB.mp3",
               "studio_voice_label": "Bab al-Wastani",
-              "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway."
+              "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway.",
+              "target_stage": 2,
+              "evidential_move": "Explains River-Clay Brick Gate Defences",
+              "story_bridge": "Baking millions of Tigris river-clay bricks like these, Baghdad's builders raised thick double walls and guarded iron gates."
             }
           ]
         },
@@ -309,23 +315,26 @@
               "id": "ks2_early_islamic_baghdad_l1_src_c",
               "letter": "C",
               "source_letter": "C",
-              "type": "architecture",
-              "src": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
-              "image": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
-              "title": "Source C: Golden Dome and Geometric Tilework of the Dome of the Rock (AD 691)",
-              "caption": "Completed in AD 691 in Jerusalem, the Dome of the Rock gleams with a gilded dome and colourful geometric and floral tilework.",
-              "author": "Early Umayyad Architects & Mosaic Craftworkers",
-              "date": "AD 691",
-              "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
-              "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
-              "question_badge": "Source Inference",
-              "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
-              "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
-              "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
-              "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
+              "type": "artefact",
+              "src": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+              "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+              "title": "Source C: Abbasid Gold Dinar Minted Under Harun al-Rashid (AD 787)",
+              "caption": "A pure gold Abbasid dinar coin struck in AD 787 with neat Arabic writing and no ruler’s portrait.",
+              "author": "Abbasid Royal Mint under Caliph Harun al-Rashid",
+              "date": "AD 787",
+              "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
+              "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
+              "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
+              "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
+              "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sC.mp3",
-              "studio_voice_label": "Golden Dome and Geometric Tilewo…",
-              "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome."
+              "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
+              "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription.",
+              "target_stage": 3,
+              "evidential_move": "Weighs Gold Coin Evidence Limits",
+              "story_bridge": "While small Anglo-Saxon towns used silver pennies, Baghdad's million citizens traded across busy markets with trusted gold dinars like this."
             }
           ],
           "concept_widget": {
@@ -364,23 +373,26 @@
           "id": "ks2_early_islamic_baghdad_l1_src_a",
           "letter": "A",
           "source_letter": "A",
-          "type": "artefact",
-          "src": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
-          "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
-          "title": "Source A: Abbasid Gold Dinar Minted Under Harun al-Rashid (AD 787)",
-          "caption": "A pure gold Abbasid dinar coin struck in AD 787 with neat Arabic writing and no ruler’s portrait.",
-          "author": "Abbasid Royal Mint under Caliph Harun al-Rashid",
-          "date": "AD 787",
-          "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
-          "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
-          "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
-          "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
-          "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
+          "type": "architecture",
+          "src": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
+          "image": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
+          "title": "Source A: Golden Dome and Geometric Tilework of the Dome of the Rock (AD 691)",
+          "caption": "Completed in AD 691 in Jerusalem, the Dome of the Rock gleams with a gilded dome and colourful geometric and floral tilework.",
+          "author": "Early Umayyad Architects & Mosaic Craftworkers",
+          "date": "AD 691",
+          "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
+          "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
+          "question_badge": "Source Inference",
+          "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
+          "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
+          "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
+          "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sA.mp3",
-          "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
-          "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription."
+          "studio_voice_label": "Golden Dome and Geometric Tilewo…",
+          "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome.",
+          "target_stage": 1,
+          "evidential_move": "Reads Empire Skill In Tilework",
+          "story_bridge": "Built sixty years before Baghdad as Islam spread wide, this gleaming Jerusalem shrine showcases early Islamic wealth and geometry."
         },
         {
           "id": "ks2_early_islamic_baghdad_l1_src_b",
@@ -402,29 +414,35 @@
           "text": "Artefact note: Millions of pale tan river-clay bricks form this surviving medieval gatehouse in Baghdad. Trace the long arched causeway on the left, the notched rooftop battlements, and the single shadowed doorway ahead.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sB.mp3",
           "studio_voice_label": "Bab al-Wastani",
-          "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway."
+          "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway.",
+          "target_stage": 2,
+          "evidential_move": "Explains River-Clay Brick Gate Defences",
+          "story_bridge": "Baking millions of Tigris river-clay bricks like these, Baghdad's builders raised thick double walls and guarded iron gates."
         },
         {
           "id": "ks2_early_islamic_baghdad_l1_src_c",
           "letter": "C",
           "source_letter": "C",
-          "type": "architecture",
-          "src": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
-          "image": "/units/ks2_early_islamic_baghdad/assets/dome_of_the_rock_gold_mosaics.jpg",
-          "title": "Source C: Golden Dome and Geometric Tilework of the Dome of the Rock (AD 691)",
-          "caption": "Completed in AD 691 in Jerusalem, the Dome of the Rock gleams with a gilded dome and colourful geometric and floral tilework.",
-          "author": "Early Umayyad Architects & Mosaic Craftworkers",
-          "date": "AD 691",
-          "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
-          "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
-          "question_badge": "Source Inference",
-          "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
-          "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
-          "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
-          "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
+          "type": "artefact",
+          "src": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+          "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+          "title": "Source C: Abbasid Gold Dinar Minted Under Harun al-Rashid (AD 787)",
+          "caption": "A pure gold Abbasid dinar coin struck in AD 787 with neat Arabic writing and no ruler’s portrait.",
+          "author": "Abbasid Royal Mint under Caliph Harun al-Rashid",
+          "date": "AD 787",
+          "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
+          "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
+          "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
+          "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
+          "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sC.mp3",
-          "studio_voice_label": "Golden Dome and Geometric Tilewo…",
-          "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome."
+          "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
+          "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription.",
+          "target_stage": 3,
+          "evidential_move": "Weighs Gold Coin Evidence Limits",
+          "story_bridge": "While small Anglo-Saxon towns used silver pennies, Baghdad's million citizens traded across busy markets with trusted gold dinars like this."
         }
       ],
       "causal_domino_spine": {
@@ -1285,7 +1303,10 @@
               "text": "Artefact note: Five lines of bold black Kufic script stretch across this warm tan sheet made from beaten cloth fibres. Spot the red vowel strokes, round golden verse markers, and two blue-trimmed gold margin ornaments.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sA.mp3",
               "studio_voice_label": "11th-Century Arabic Qur’an Page…",
-              "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments."
+              "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments.",
+              "target_stage": 1,
+              "evidential_move": "Shows Smooth Rag-Paper Craftsmanship",
+              "story_bridge": "Beaten from cotton and linen rags via Samarkand, smooth paper held ink cleanly and fuelled over a hundred Baghdad bookshops."
             }
           ]
         },
@@ -1320,21 +1341,11 @@
               "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
               "studio_voice_label": "Medieval Latin Copy of Hunayn ib…",
-              "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Visionary Women Patrons — Fatima al-Fihri & Queen Zubayda",
-          "text": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
-          "content": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
-          "image": "/units/ks2_early_islamic_baghdad/assets/house_of_wisdom_inventions_ks2.png",
-          "image_alt": "Key Stage 2 illustrated diagram highlighting four Golden Age breakthroughs linked to Baghdad’s House of Wisdom",
-          "caption": "Key Stage 2 summary diagram showing how paper, translation, star observation, and patronage powered Golden Age breakthroughs.",
-          "image_caption": "Key Stage 2 summary diagram showing how paper, translation, star observation, and patronage powered Golden Age breakthroughs.",
-          "isReversed": false,
-          "sources": [
+              "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes.",
+              "target_stage": 2,
+              "evidential_move": "Traces Translated Books Into Europe",
+              "story_bridge": "Inside the House of Wisdom, Christian doctor Hunayn translated Greek medicine into Arabic, which European scholars later copied into Latin."
+            },
             {
               "id": "ks2_early_islamic_baghdad_l2_src_c",
               "letter": "C",
@@ -1355,9 +1366,25 @@
               "text": "Artefact note: Drawn in fine black ink beneath three lines of Arabic writing, a turbaned figure kneels with a sword and raised staff. Notice how bright red dots of different sizes mark his shoulders, belt, and foot.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sC.mp3",
               "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…",
-              "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes."
+              "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes.",
+              "target_stage": 2,
+              "evidential_move": "Shows Scholars Fixed Old Errors",
+              "story_bridge": "Never copying old Greek books blindly, astronomer al-Sufi checked the real night sky himself to correct star positions and sizes."
             }
-          ]
+          ],
+          "pair_bridge": "Translated Greek medical guide vs corrected Arabic star chart"
+        },
+        {
+          "act": 3,
+          "title": "Visionary Women Patrons — Fatima al-Fihri & Queen Zubayda",
+          "text": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
+          "content": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
+          "image": "/units/ks2_early_islamic_baghdad/assets/house_of_wisdom_inventions_ks2.png",
+          "image_alt": "Key Stage 2 illustrated diagram highlighting four Golden Age breakthroughs linked to Baghdad’s House of Wisdom",
+          "caption": "Key Stage 2 summary diagram showing how paper, translation, star observation, and patronage powered Golden Age breakthroughs.",
+          "image_caption": "Key Stage 2 summary diagram showing how paper, translation, star observation, and patronage powered Golden Age breakthroughs.",
+          "isReversed": false,
+          "sources": []
         }
       ],
       "sources": [
@@ -1381,7 +1408,10 @@
           "text": "Artefact note: Five lines of bold black Kufic script stretch across this warm tan sheet made from beaten cloth fibres. Spot the red vowel strokes, round golden verse markers, and two blue-trimmed gold margin ornaments.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sA.mp3",
           "studio_voice_label": "11th-Century Arabic Qur’an Page…",
-          "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments."
+          "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments.",
+          "target_stage": 1,
+          "evidential_move": "Shows Smooth Rag-Paper Craftsmanship",
+          "story_bridge": "Beaten from cotton and linen rags via Samarkand, smooth paper held ink cleanly and fuelled over a hundred Baghdad bookshops."
         },
         {
           "id": "ks2_early_islamic_baghdad_l2_src_b",
@@ -1403,7 +1433,10 @@
           "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
           "studio_voice_label": "Medieval Latin Copy of Hunayn ib…",
-          "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
+          "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes.",
+          "target_stage": 2,
+          "evidential_move": "Traces Translated Books Into Europe",
+          "story_bridge": "Inside the House of Wisdom, Christian doctor Hunayn translated Greek medicine into Arabic, which European scholars later copied into Latin."
         },
         {
           "id": "ks2_early_islamic_baghdad_l2_src_c",
@@ -1425,7 +1458,10 @@
           "text": "Artefact note: Drawn in fine black ink beneath three lines of Arabic writing, a turbaned figure kneels with a sword and raised staff. Notice how bright red dots of different sizes mark his shoulders, belt, and foot.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sC.mp3",
           "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…",
-          "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes."
+          "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes.",
+          "target_stage": 2,
+          "evidential_move": "Shows Scholars Fixed Old Errors",
+          "story_bridge": "Never copying old Greek books blindly, astronomer al-Sufi checked the real night sky himself to correct star positions and sizes."
         }
       ],
       "causal_domino_spine": {
@@ -2290,7 +2326,10 @@
               "text": "Artefact note: Across this open two-page Arabic manuscript, dark ink lines and red headings explain step-by-step number puzzles. Look at the bottom corners, where neat red-ink squares are split into smaller labelled rectangles.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sA.mp3",
               "studio_voice_label": "Arabic Maths Page From Al-Khwari…",
-              "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles."
+              "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles.",
+              "target_stage": 1,
+              "evidential_move": "Decodes Visual Geometric Maths Proofs",
+              "story_bridge": "Using digits 0 to 9 and sifr zero, al-Khwarizmi drew neat labelled squares to teach step-by-step algebra rules."
             }
           ],
           "concept_widget": {
@@ -2350,7 +2389,10 @@
               "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sB.mp3",
               "studio_voice_label": "1224 Baghdad Painting of a Pharm…",
-              "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
+              "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar.",
+              "target_stage": 2,
+              "evidential_move": "Spots Gaps In Pharmacy Paintings",
+              "story_bridge": "Every free bimaristan hospital ran an inspected pharmacy where trained healers crushed herbs and mixed syrups in jars like these."
             }
           ]
         },
@@ -2385,7 +2427,10 @@
               "text": "Artefact note: Six bold black-ink drawings sit directly between lines of Arabic instructions on this medical page. Spot the toothed pincers at the top, the sharp spear-tipped blade, and the curved metal hooks below.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
               "studio_voice_label": "Illustrated Page of Surgical Too…",
-              "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text."
+              "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text.",
+              "target_stage": 3,
+              "evidential_move": "Links Tool Drawings To Surgery",
+              "story_bridge": "Alongside dissolving catgut stitches, surgeon al-Zahrawi drew over two hundred blades, hooks, and pincers so students chose safe tools."
             }
           ]
         }
@@ -2411,7 +2456,10 @@
           "text": "Artefact note: Across this open two-page Arabic manuscript, dark ink lines and red headings explain step-by-step number puzzles. Look at the bottom corners, where neat red-ink squares are split into smaller labelled rectangles.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sA.mp3",
           "studio_voice_label": "Arabic Maths Page From Al-Khwari…",
-          "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles."
+          "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles.",
+          "target_stage": 1,
+          "evidential_move": "Decodes Visual Geometric Maths Proofs",
+          "story_bridge": "Using digits 0 to 9 and sifr zero, al-Khwarizmi drew neat labelled squares to teach step-by-step algebra rules."
         },
         {
           "id": "ks2_early_islamic_baghdad_l3_src_b",
@@ -2433,7 +2481,10 @@
           "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sB.mp3",
           "studio_voice_label": "1224 Baghdad Painting of a Pharm…",
-          "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
+          "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar.",
+          "target_stage": 2,
+          "evidential_move": "Spots Gaps In Pharmacy Paintings",
+          "story_bridge": "Every free bimaristan hospital ran an inspected pharmacy where trained healers crushed herbs and mixed syrups in jars like these."
         },
         {
           "id": "ks2_early_islamic_baghdad_l3_src_c",
@@ -2455,7 +2506,10 @@
           "text": "Artefact note: Six bold black-ink drawings sit directly between lines of Arabic instructions on this medical page. Spot the toothed pincers at the top, the sharp spear-tipped blade, and the curved metal hooks below.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
           "studio_voice_label": "Illustrated Page of Surgical Too…",
-          "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text."
+          "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text.",
+          "target_stage": 3,
+          "evidential_move": "Links Tool Drawings To Surgery",
+          "story_bridge": "Alongside dissolving catgut stitches, surgeon al-Zahrawi drew over two hundred blades, hooks, and pincers so students chose safe tools."
         }
       ],
       "causal_domino_spine": {
@@ -3321,7 +3375,10 @@
               "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sA.mp3",
               "studio_voice_label": "Early Islamic Cut-Glass Perfume…",
-              "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
+              "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base.",
+              "target_stage": 1,
+              "evidential_move": "Judges Damaged Glass Craft Clues",
+              "story_bridge": "Sold in Baghdad's shaded souks and packed on Silk Road camels, fine blown and cut glass flasks travelled far abroad."
             }
           ]
         },
@@ -3356,7 +3413,10 @@
               "text": "Artefact note: Tiny black stitch marks join the brown wooden hull planks of this tall sailing vessel above three swimming fish. Six turbaned travellers peer from arched cabin windows while barefoot sailors haul ropes and check the mast lookout.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sB.mp3",
               "studio_voice_label": "Painted Arab Dhow Ship on the In…",
-              "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain."
+              "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain.",
+              "target_stage": 2,
+              "evidential_move": "Identifies Crew And Merchants Aboard",
+              "story_bridge": "Sailing south from Basra port, stitched wooden dhow ships carried turbaned merchants and sailors across Indian Ocean winds."
             }
           ]
         },
@@ -3391,7 +3451,10 @@
               "text": "Artefact note: Stamped onto a thin round disc of bright silver, three crisp lines of angular Arabic script fill the centre. Double raised rings and tiny border letters frame the coin right to its rim.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
               "studio_voice_label": "Pure Silver Abbasid Dirham Coin…",
-              "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth."
+              "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth.",
+              "target_stage": 3,
+              "evidential_move": "Matches Silver Coins To Jorvik",
+              "story_bridge": "Prized for pure silver weight rather than words, thousands of Abbasid dirham coins travelled up rivers into Viking York."
             }
           ]
         }
@@ -3417,7 +3480,10 @@
           "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sA.mp3",
           "studio_voice_label": "Early Islamic Cut-Glass Perfume…",
-          "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
+          "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base.",
+          "target_stage": 1,
+          "evidential_move": "Judges Damaged Glass Craft Clues",
+          "story_bridge": "Sold in Baghdad's shaded souks and packed on Silk Road camels, fine blown and cut glass flasks travelled far abroad."
         },
         {
           "id": "ks2_early_islamic_baghdad_l4_src_b",
@@ -3439,7 +3505,10 @@
           "text": "Artefact note: Tiny black stitch marks join the brown wooden hull planks of this tall sailing vessel above three swimming fish. Six turbaned travellers peer from arched cabin windows while barefoot sailors haul ropes and check the mast lookout.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sB.mp3",
           "studio_voice_label": "Painted Arab Dhow Ship on the In…",
-          "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain."
+          "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain.",
+          "target_stage": 2,
+          "evidential_move": "Identifies Crew And Merchants Aboard",
+          "story_bridge": "Sailing south from Basra port, stitched wooden dhow ships carried turbaned merchants and sailors across Indian Ocean winds."
         },
         {
           "id": "ks2_early_islamic_baghdad_l4_src_c",
@@ -3461,7 +3530,10 @@
           "text": "Artefact note: Stamped onto a thin round disc of bright silver, three crisp lines of angular Arabic script fill the centre. Double raised rings and tiny border letters frame the coin right to its rim.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
           "studio_voice_label": "Pure Silver Abbasid Dirham Coin…",
-          "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth."
+          "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth.",
+          "target_stage": 3,
+          "evidential_move": "Matches Silver Coins To Jorvik",
+          "story_bridge": "Prized for pure silver weight rather than words, thousands of Abbasid dirham coins travelled up rivers into Viking York."
         }
       ],
       "causal_domino_spine": {
@@ -4310,6 +4382,18 @@
           "caption": "A shaded courtyard house crowned with a tall windcatcher (badgir) tower — ancient natural air-conditioning for scorching summers!",
           "image_caption": "A shaded courtyard house crowned with a tall windcatcher (badgir) tower — ancient natural air-conditioning for scorching summers!",
           "isReversed": false,
+          "sources": []
+        },
+        {
+          "act": 2,
+          "title": "Citrus Orchards, Spiced Kitchens & Geometric Mosque Art",
+          "text": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
+          "content": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
+          "image": "/units/ks2_early_islamic_baghdad/assets/islamic_geometric_star_tilework.jpg",
+          "image_alt": "Intricate green, blue, and gold Islamic eight-pointed geometric star mosaic tilework",
+          "caption": "Dazzling eight-pointed Islamic geometric star mosaic tilework laid out using compasses, rulers, and symmetry.",
+          "image_caption": "Dazzling eight-pointed Islamic geometric star mosaic tilework laid out using compasses, rulers, and symmetry.",
+          "isReversed": true,
           "sources": [
             {
               "id": "ks2_early_islamic_baghdad_l5_src_a",
@@ -4331,21 +4415,11 @@
               "text": "Artefact note: Pieced carefully back together by museum conservators, this round Iraqi clay bowl shines with a smooth creamy-white surface. Bold dark cobalt-blue scallops circle the rim around two lines of blue Arabic script inside.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sA.mp3",
               "studio_voice_label": "9th-Century Cobalt-Blue-on-White…",
-              "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside."
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "Citrus Orchards, Spiced Kitchens & Geometric Mosque Art",
-          "text": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
-          "content": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
-          "image": "/units/ks2_early_islamic_baghdad/assets/islamic_geometric_star_tilework.jpg",
-          "image_alt": "Intricate green, blue, and gold Islamic eight-pointed geometric star mosaic tilework",
-          "caption": "Dazzling eight-pointed Islamic geometric star mosaic tilework laid out using compasses, rulers, and symmetry.",
-          "image_caption": "Dazzling eight-pointed Islamic geometric star mosaic tilework laid out using compasses, rulers, and symmetry.",
-          "isReversed": true,
-          "sources": [
+              "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside.",
+              "target_stage": 2,
+              "evidential_move": "Shows Trade Shaping Glazed Bowls",
+              "story_bridge": "Inspired by white Chinese porcelain, Baghdad potters coated local clay in creamy tin glaze brushed with bright cobalt blue."
+            },
             {
               "id": "ks2_early_islamic_baghdad_l5_src_b",
               "letter": "B",
@@ -4366,9 +4440,13 @@
               "text": "Artefact note: Viewed straight from above, the wide centre of this snowy-white clay bowl holds only one tiny dark dot. Around the sloping sides, tall black Kufic letters stretch inward like spokes on a wheel.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sB.mp3",
               "studio_voice_label": "10th-Century White Bowl Ringed W…",
-              "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot."
+              "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot.",
+              "target_stage": 2,
+              "evidential_move": "Reads Calligraphy On Dinner Dishes",
+              "story_bridge": "Turning everyday tableware into art, master calligraphers ringed snowy-white bowls with tall black Kufic proverbs about wisdom."
             }
-          ]
+          ],
+          "pair_bridge": "Cobalt porcelain imitation vs Kufic proverb bowl"
         },
         {
           "act": 3,
@@ -4401,7 +4479,10 @@
               "text": "Artefact note: Sixteen glossy turquoise pieces face sixteen dark brown pieces in two battle ranks. Notice the V-notched corner pieces, curved central domes, and small ribbed front markers, all moulded from clay with no faces.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sC.mp3",
               "studio_voice_label": "Complete 32-Piece Glazed Ceramic…",
-              "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces."
+              "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces.",
+              "target_stage": 3,
+              "evidential_move": "Spots Missing Board In Chess",
+              "story_bridge": "When cool evening breezes arrived, families played shatranj with smooth non-human clay pieces like these until someone cried checkmate."
             }
           ]
         }
@@ -4427,7 +4508,10 @@
           "text": "Artefact note: Pieced carefully back together by museum conservators, this round Iraqi clay bowl shines with a smooth creamy-white surface. Bold dark cobalt-blue scallops circle the rim around two lines of blue Arabic script inside.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sA.mp3",
           "studio_voice_label": "9th-Century Cobalt-Blue-on-White…",
-          "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside."
+          "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside.",
+          "target_stage": 2,
+          "evidential_move": "Shows Trade Shaping Glazed Bowls",
+          "story_bridge": "Inspired by white Chinese porcelain, Baghdad potters coated local clay in creamy tin glaze brushed with bright cobalt blue."
         },
         {
           "id": "ks2_early_islamic_baghdad_l5_src_b",
@@ -4449,7 +4533,10 @@
           "text": "Artefact note: Viewed straight from above, the wide centre of this snowy-white clay bowl holds only one tiny dark dot. Around the sloping sides, tall black Kufic letters stretch inward like spokes on a wheel.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sB.mp3",
           "studio_voice_label": "10th-Century White Bowl Ringed W…",
-          "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot."
+          "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot.",
+          "target_stage": 2,
+          "evidential_move": "Reads Calligraphy On Dinner Dishes",
+          "story_bridge": "Turning everyday tableware into art, master calligraphers ringed snowy-white bowls with tall black Kufic proverbs about wisdom."
         },
         {
           "id": "ks2_early_islamic_baghdad_l5_src_c",
@@ -4471,7 +4558,10 @@
           "text": "Artefact note: Sixteen glossy turquoise pieces face sixteen dark brown pieces in two battle ranks. Notice the V-notched corner pieces, curved central domes, and small ribbed front markers, all moulded from clay with no faces.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sC.mp3",
           "studio_voice_label": "Complete 32-Piece Glazed Ceramic…",
-          "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces."
+          "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces.",
+          "target_stage": 3,
+          "evidential_move": "Spots Missing Board In Chess",
+          "story_bridge": "When cool evening breezes arrived, families played shatranj with smooth non-human clay pieces like these until someone cried checkmate."
         }
       ],
       "causal_domino_spine": {
@@ -5338,7 +5428,10 @@
               "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
               "studio_voice_label": "Mongol-Era Siege Trebuchet Hurli…",
-              "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
+              "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls.",
+              "target_stage": 1,
+              "evidential_move": "Checks Later Painting Dates Carefully",
+              "story_bridge": "Though painted fifty years after 1258, this siege scene shows how Mongol teams pulled ropes on trebuchets to smash walls."
             }
           ]
         },
@@ -5373,7 +5466,10 @@
               "text": "Artefact note: A high stone-arched bridge crosses the green River Tagus straight into a square crenellated gate tower. Above the river gorge, packed stone buildings and a four-towered fortress crown Toledo's steep rocky hill.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sB.mp3",
               "studio_voice_label": "Medieval Stone Bridge & Walled H…",
-              "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city."
+              "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city.",
+              "target_stage": 2,
+              "evidential_move": "Maps Toledo As Translation Crossroads",
+              "story_bridge": "Even after Baghdad's libraries burned, scholars crossed Toledo's stone bridge in Spain to translate surviving Arabic books into Latin."
             }
           ]
         },
@@ -5408,7 +5504,10 @@
               "text": "Artefact note: On the left page of this open leather-bound Arabic book, bold black circles map the round eyeball and central pupil. Six pink petal-shaped eye muscles carry neat Arabic labels beside curved black nerve lines.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sC.mp3",
               "studio_voice_label": "Medieval Arabic Diagram of the H…",
-              "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines."
+              "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines.",
+              "target_stage": 3,
+              "evidential_move": "Links Eye Maps To Cameras",
+              "story_bridge": "Building on Ibn al-Haytham's pinhole light experiments, accurate Arabic eye diagrams like this paved the way for modern glasses and cameras."
             }
           ]
         }
@@ -5434,7 +5533,10 @@
           "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
           "studio_voice_label": "Mongol-Era Siege Trebuchet Hurli…",
-          "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
+          "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls.",
+          "target_stage": 1,
+          "evidential_move": "Checks Later Painting Dates Carefully",
+          "story_bridge": "Though painted fifty years after 1258, this siege scene shows how Mongol teams pulled ropes on trebuchets to smash walls."
         },
         {
           "id": "ks2_early_islamic_baghdad_l6_src_b",
@@ -5456,7 +5558,10 @@
           "text": "Artefact note: A high stone-arched bridge crosses the green River Tagus straight into a square crenellated gate tower. Above the river gorge, packed stone buildings and a four-towered fortress crown Toledo's steep rocky hill.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sB.mp3",
           "studio_voice_label": "Medieval Stone Bridge & Walled H…",
-          "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city."
+          "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city.",
+          "target_stage": 2,
+          "evidential_move": "Maps Toledo As Translation Crossroads",
+          "story_bridge": "Even after Baghdad's libraries burned, scholars crossed Toledo's stone bridge in Spain to translate surviving Arabic books into Latin."
         },
         {
           "id": "ks2_early_islamic_baghdad_l6_src_c",
@@ -5478,7 +5583,10 @@
           "text": "Artefact note: On the left page of this open leather-bound Arabic book, bold black circles map the round eyeball and central pupil. Six pink petal-shaped eye muscles carry neat Arabic labels beside curved black nerve lines.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sC.mp3",
           "studio_voice_label": "Medieval Arabic Diagram of the H…",
-          "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines."
+          "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines.",
+          "target_stage": 3,
+          "evidential_move": "Links Eye Maps To Cameras",
+          "story_bridge": "Building on Ibn al-Haytham's pinhole light experiments, accurate Arabic eye diagrams like this paved the way for modern glasses and cameras."
         }
       ],
       "causal_domino_spine": {

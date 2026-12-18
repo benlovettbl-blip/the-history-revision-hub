@@ -235,6 +235,18 @@
           "caption": "Key Stage 2 map of Mesoamerica showing the three Maya zones and major city-states across southern Mexico, Guatemala, Belize, Honduras, and El Salvador.",
           "image_caption": "Key Stage 2 map of Mesoamerica showing the three Maya zones and major city-states across southern Mexico, Guatemala, Belize, Honduras, and El Salvador.",
           "isReversed": false,
+          "sources": []
+        },
+        {
+          "act": 2,
+          "title": "c. 1000 BC–AD 600: Cenotes, Stone Reservoirs & Three Sisters Farming",
+          "text": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
+          "content": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
+          "image": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
+          "image_alt": "Deep circular limestone cenote sinkhole with hanging vines and fresh green water in Yucatán",
+          "caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers.",
+          "image_caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers.",
+          "isReversed": true,
           "sources": [
             {
               "id": "ks2_maya_civilisation_l1_src_a",
@@ -255,21 +267,11 @@
               "provenance": "Traditional multi-coloured Mesoamerican maize cobs grown across the Maya region.",
               "text": "Artefact note: Pale papery husks are tied back at the top of these harvested Mesoamerican cobs. Look closely at the tight rows of glossy kernels shining in crimson, purple-black, yellow, and creamy white.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sA.mp3",
-              "studio_voice_label": "Multi-Coloured Mesoamerican Maiz…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "c. 1000 BC–AD 600: Cenotes, Stone Reservoirs & Three Sisters Farming",
-          "text": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
-          "content": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
-          "image": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
-          "image_alt": "Deep circular limestone cenote sinkhole with hanging vines and fresh green water in Yucatán",
-          "caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers.",
-          "image_caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers.",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Multi-Coloured Mesoamerican Maiz…",
+              "target_stage": 2,
+              "evidential_move": "Explains Storing Dried Maize Harvests",
+              "story_bridge": "Growing tall at the heart of Maya farming, dried rainbow maize cobs stored safely for months to feed growing stone cities."
+            },
             {
               "id": "ks2_maya_civilisation_l1_src_b",
               "letter": "B",
@@ -289,7 +291,10 @@
               "provenance": "Botanical diagram of Mesoamerican Three Sisters companion agriculture (maize, climbing beans, and squash).",
               "text": "Artefact note: All three crops share one small earth mound in this botanical ink drawing. Trace the upright maize stalk at the centre, the curling bean vines with pods, and the broad squash leaves hugging the ground.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sB.mp3",
-              "studio_voice_label": "Botanical Diagram of Three Siste…"
+              "studio_voice_label": "Botanical Diagram of Three Siste…",
+              "target_stage": 2,
+              "evidential_move": "Explains How Three Crops Worked",
+              "story_bridge": "Planting maize, beans, and squash in one mound let tall stalks, climbing vines, and broad leaves help each other grow."
             }
           ],
           "concept_widget": {
@@ -316,7 +321,8 @@
               }
             ],
             "prose_hash": "cb17784320e4"
-          }
+          },
+          "pair_bridge": "Harvested maize cobs vs Three Sisters diagram"
         },
         {
           "act": 3,
@@ -348,7 +354,10 @@
               "provenance": "Archival 1913 photograph of a traditional Yucatec Maya thatched family home in Yucatán.",
               "text": "Artefact note: Villagers in light cotton clothes stand beside a stacked limestone yard wall in this 1913 Yucatán photograph. Behind them rises a rounded family home with pale walls, an open doorway, and thick layered palm thatch.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sC.mp3",
-              "studio_voice_label": "Traditional Yucatec Maya Limesto…"
+              "studio_voice_label": "Traditional Yucatec Maya Limesto…",
+              "target_stage": 3,
+              "evidential_move": "Tests 1913 Photo Value Carefully",
+              "story_bridge": "Even though photographed in 1913, this Yucatán family home shows the whitewashed limestone walls and steep palm thatch families built."
             }
           ]
         }
@@ -373,7 +382,10 @@
           "provenance": "Traditional multi-coloured Mesoamerican maize cobs grown across the Maya region.",
           "text": "Artefact note: Pale papery husks are tied back at the top of these harvested Mesoamerican cobs. Look closely at the tight rows of glossy kernels shining in crimson, purple-black, yellow, and creamy white.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sA.mp3",
-          "studio_voice_label": "Multi-Coloured Mesoamerican Maiz…"
+          "studio_voice_label": "Multi-Coloured Mesoamerican Maiz…",
+          "target_stage": 2,
+          "evidential_move": "Explains Storing Dried Maize Harvests",
+          "story_bridge": "Growing tall at the heart of Maya farming, dried rainbow maize cobs stored safely for months to feed growing stone cities."
         },
         {
           "id": "ks2_maya_civilisation_l1_src_b",
@@ -394,7 +406,10 @@
           "provenance": "Botanical diagram of Mesoamerican Three Sisters companion agriculture (maize, climbing beans, and squash).",
           "text": "Artefact note: All three crops share one small earth mound in this botanical ink drawing. Trace the upright maize stalk at the centre, the curling bean vines with pods, and the broad squash leaves hugging the ground.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sB.mp3",
-          "studio_voice_label": "Botanical Diagram of Three Siste…"
+          "studio_voice_label": "Botanical Diagram of Three Siste…",
+          "target_stage": 2,
+          "evidential_move": "Explains How Three Crops Worked",
+          "story_bridge": "Planting maize, beans, and squash in one mound let tall stalks, climbing vines, and broad leaves help each other grow."
         },
         {
           "id": "ks2_maya_civilisation_l1_src_c",
@@ -415,7 +430,10 @@
           "provenance": "Archival 1913 photograph of a traditional Yucatec Maya thatched family home in Yucatán.",
           "text": "Artefact note: Villagers in light cotton clothes stand beside a stacked limestone yard wall in this 1913 Yucatán photograph. Behind them rises a rounded family home with pale walls, an open doorway, and thick layered palm thatch.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_1_sC.mp3",
-          "studio_voice_label": "Traditional Yucatec Maya Limesto…"
+          "studio_voice_label": "Traditional Yucatec Maya Limesto…",
+          "target_stage": 3,
+          "evidential_move": "Tests 1913 Photo Value Carefully",
+          "story_bridge": "Even though photographed in 1913, this Yucatán family home shows the whitewashed limestone walls and steep palm thatch families built."
         }
       ],
       "causal_domino_spine": {
@@ -1292,7 +1310,10 @@
               "provenance": "Carved and painted Classic Maya limestone palace relief depicting an enthroned Ajaw (c. AD 600–800).",
               "text": "Artefact note: Traces of earthy red paint still cling to this carved limestone panel beneath two rows of square glyph blocks. Follow the ruler's profile face, beaded neck collar, woven cuffs, and long curving plumes behind him.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sA.mp3",
-              "studio_voice_label": "Carved and Painted Limestone Rel…"
+              "studio_voice_label": "Carved and Painted Limestone Rel…",
+              "target_stage": 1,
+              "evidential_move": "Reads Power On Painted Stone",
+              "story_bridge": "Painted bright red inside a palace, this carved limestone relief shows a sacred Ajaw ruler wearing royal jade and quetzal plumes."
             }
           ]
         },
@@ -1326,7 +1347,10 @@
               "provenance": "Green jade, shell, and obsidian funerary mask of King Pakal from the Temple of the Inscriptions at Palenque (AD 683).",
               "text": "Artefact note: Mounted as found inside Palenque's royal tomb, interlocking green stone tiles form a life-sized face with white shell eyes. Notice the long tubular earflares, seven-strand bead collar, thick wrist cuffs, and green rings.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sB.mp3",
-              "studio_voice_label": "Green Jade Mosaic Funerary Mask…"
+              "studio_voice_label": "Green Jade Mosaic Funerary Mask…",
+              "target_stage": 2,
+              "evidential_move": "Explains Why Green Jade Mattered",
+              "story_bridge": "Found inside Palenque's hidden pyramid stairway, over two hundred glowing green jade tiles formed this mask over King Pakal's face."
             }
           ]
         },
@@ -1360,7 +1384,10 @@
               "provenance": "Polychrome plaster wall murals inside Room 1, Structure 1, Bonampak, Chiapas, Mexico (c. AD 790).",
               "text": "Artefact note: Painted directly onto smooth plaster inside a dark stone chamber at Bonampak, figures march in profile across a turquoise wall. Spot their tall white headcloths, patterned wraps, and raised pairs of round red shakers.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sC.mp3",
-              "studio_voice_label": "Painted Royal Court Murals at Bo…"
+              "studio_voice_label": "Painted Royal Court Murals at Bo…",
+              "target_stage": 3,
+              "evidential_move": "Spots Rare Court Music Clues",
+              "story_bridge": "Preserved on plastered walls at Bonampak, rare turquoise murals show court musicians shaking red rattles during lively royal palace ceremonies."
             }
           ]
         }
@@ -1385,7 +1412,10 @@
           "provenance": "Carved and painted Classic Maya limestone palace relief depicting an enthroned Ajaw (c. AD 600–800).",
           "text": "Artefact note: Traces of earthy red paint still cling to this carved limestone panel beneath two rows of square glyph blocks. Follow the ruler's profile face, beaded neck collar, woven cuffs, and long curving plumes behind him.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sA.mp3",
-          "studio_voice_label": "Carved and Painted Limestone Rel…"
+          "studio_voice_label": "Carved and Painted Limestone Rel…",
+          "target_stage": 1,
+          "evidential_move": "Reads Power On Painted Stone",
+          "story_bridge": "Painted bright red inside a palace, this carved limestone relief shows a sacred Ajaw ruler wearing royal jade and quetzal plumes."
         },
         {
           "id": "ks2_maya_civilisation_l2_src_b",
@@ -1406,7 +1436,10 @@
           "provenance": "Green jade, shell, and obsidian funerary mask of King Pakal from the Temple of the Inscriptions at Palenque (AD 683).",
           "text": "Artefact note: Mounted as found inside Palenque's royal tomb, interlocking green stone tiles form a life-sized face with white shell eyes. Notice the long tubular earflares, seven-strand bead collar, thick wrist cuffs, and green rings.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sB.mp3",
-          "studio_voice_label": "Green Jade Mosaic Funerary Mask…"
+          "studio_voice_label": "Green Jade Mosaic Funerary Mask…",
+          "target_stage": 2,
+          "evidential_move": "Explains Why Green Jade Mattered",
+          "story_bridge": "Found inside Palenque's hidden pyramid stairway, over two hundred glowing green jade tiles formed this mask over King Pakal's face."
         },
         {
           "id": "ks2_maya_civilisation_l2_src_c",
@@ -1427,7 +1460,10 @@
           "provenance": "Polychrome plaster wall murals inside Room 1, Structure 1, Bonampak, Chiapas, Mexico (c. AD 790).",
           "text": "Artefact note: Painted directly onto smooth plaster inside a dark stone chamber at Bonampak, figures march in profile across a turquoise wall. Spot their tall white headcloths, patterned wraps, and raised pairs of round red shakers.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_2_sC.mp3",
-          "studio_voice_label": "Painted Royal Court Murals at Bo…"
+          "studio_voice_label": "Painted Royal Court Murals at Bo…",
+          "target_stage": 3,
+          "evidential_move": "Spots Rare Court Music Clues",
+          "story_bridge": "Preserved on plastered walls at Bonampak, rare turquoise murals show court musicians shaking red rattles during lively royal palace ceremonies."
         }
       ],
       "causal_domino_spine": {
@@ -2088,8 +2124,8 @@
           }
         ],
         "source_context": {
-          "Source A": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source A?",
-          "Source B": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
+          "Source B": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source B?",
+          "Source A": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
           "Source C": "Opened flat, the Madrid Codex stretches over six metres long, yet its clever accordion folds let a Maya priest tuck the whole almanac under one arm! **Hinge Question:** Why was an accordion-folded bark-paper codex so practical for Maya priests comparing calendar tables?"
         },
         "delivery_plan": {
@@ -2110,12 +2146,12 @@
               {
                 "time": "25–42m",
                 "label": "Scribe & Maths Detective Work (Sources A & B)",
-                "instruction": "Inspect Source A (Dresden Codex numbers) and Source B (Palenque carved glyph blocks), then write ages and dates in Maya dots, bars, and shells!"
+                "instruction": "Inspect Source B (Dresden Codex numbers) and Source A (Palenque carved glyph blocks), then write ages and dates in Maya dots, bars, and shells!"
               },
               {
                 "time": "42–50m",
                 "label": "Class Hinge Check",
-                "instruction": "Discuss the Hinge Question: \"How can you spot ones, fives, and zeros on the painted columns of Source A?\""
+                "instruction": "Discuss the Hinge Question: \"How can you spot ones, fives, and zeros on the painted columns of Source B?\""
               }
             ]
           },
@@ -2269,21 +2305,24 @@
               "letter": "A",
               "source_letter": "A",
               "type": "artefact",
-              "src": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
-              "image": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
-              "title": "Source A: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers",
-              "caption": "An original painted fig-bark page from the Dresden Codex displaying red and black shell-dot-bar base-20 numbers alongside Venus and eclipse tables.",
-              "author": "Maya Scribe-Astronomer (Yucatán)",
-              "date": "c. AD 1200 (Copied from Classic Maya Tables)",
-              "context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source A?",
-              "source_context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source A?",
-              "question_badge": "Source Inference",
-              "question": "Look at the red shell, bars, and dots in the bottom-left corner of Source A. Why did scribes need zero?",
-              "model_answer": "The red shell stood for zero, letting scribes hold empty place values. That helped them count huge sky cycles accurately.",
-              "provenance": "Painted fig-bark page from the Dresden Codex showing Maya base-20 numbers and Venus astronomy tables.",
-              "text": "Artefact note: Red borders divide this tall white-coated bark page into neat counting columns on the left and three painted god scenes on the right. Look right at the bottom-left rows of lines, dots, and red oval sign.",
+              "src": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
+              "image": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
+              "title": "Source A: Twelve Carved Limestone Hieroglyphic Blocks from Palenque",
+              "caption": "Close-up of crisp Classic Maya hieroglyphic blocks from Palenque, paired in neat columns combining whole-word signs and syllable signs.",
+              "author": "Royal Stone Carver of Palenque",
+              "date": "Classic Period (c. AD 650–750)",
+              "context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
+              "source_context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
+              "question_badge": "Historical Significance",
+              "question": "Examine the faces and small loops inside each square block in Source A. Why was this writing system special?",
+              "model_answer": "Maya glyphs mixed whole-word pictures with spoken sound signs. Scribes could spell out any royal name, date, or full sentence.",
+              "provenance": "Carved limestone hieroglyphic panel from Palenque, Mexico (Classic Maya, c. AD 650–750).",
+              "text": "Artefact note: Twelve square limestone blocks sit in neat rows and columns on this carved tablet from Palenque. Inside every square, a larger profile face presses snugly against smaller curved loops, hatched ovals, and tiny dots.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sA.mp3",
-              "studio_voice_label": "Painted Fig-Bark Page from the D…"
+              "studio_voice_label": "Twelve Carved Limestone Hierogly…",
+              "target_stage": 1,
+              "evidential_move": "Shows Word And Sound Glyphs",
+              "story_bridge": "Carved in neat pairs at Palenque, these limestone glyph blocks combine picture words and syllable sounds to spell exact Mayan sentences."
             }
           ]
         },
@@ -2303,21 +2342,24 @@
               "letter": "B",
               "source_letter": "B",
               "type": "artefact",
-              "src": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
-              "image": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
-              "title": "Source B: Twelve Carved Limestone Hieroglyphic Blocks from Palenque",
-              "caption": "Close-up of crisp Classic Maya hieroglyphic blocks from Palenque, paired in neat columns combining whole-word signs and syllable signs.",
-              "author": "Royal Stone Carver of Palenque",
-              "date": "Classic Period (c. AD 650–750)",
-              "context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
-              "source_context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
-              "question_badge": "Historical Significance",
-              "question": "Examine the faces and small loops inside each square block in Source B. Why was this writing system special?",
-              "model_answer": "Maya glyphs mixed whole-word pictures with spoken sound signs. Scribes could spell out any royal name, date, or full sentence.",
-              "provenance": "Carved limestone hieroglyphic panel from Palenque, Mexico (Classic Maya, c. AD 650–750).",
-              "text": "Artefact note: Twelve square limestone blocks sit in neat rows and columns on this carved tablet from Palenque. Inside every square, a larger profile face presses snugly against smaller curved loops, hatched ovals, and tiny dots.",
+              "src": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+              "image": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+              "title": "Source B: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers",
+              "caption": "An original painted fig-bark page from the Dresden Codex displaying red and black shell-dot-bar base-20 numbers alongside Venus and eclipse tables.",
+              "author": "Maya Scribe-Astronomer (Yucatán)",
+              "date": "c. AD 1200 (Copied from Classic Maya Tables)",
+              "context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source B?",
+              "source_context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source B?",
+              "question_badge": "Source Inference",
+              "question": "Look at the red shell, bars, and dots in the bottom-left corner of Source B. Why did scribes need zero?",
+              "model_answer": "The red shell stood for zero, letting scribes hold empty place values. That helped them count huge sky cycles accurately.",
+              "provenance": "Painted fig-bark page from the Dresden Codex showing Maya base-20 numbers and Venus astronomy tables.",
+              "text": "Artefact note: Red borders divide this tall white-coated bark page into neat counting columns on the left and three painted god scenes on the right. Look right at the bottom-left rows of lines, dots, and red oval sign.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sB.mp3",
-              "studio_voice_label": "Twelve Carved Limestone Hierogly…"
+              "studio_voice_label": "Painted Fig-Bark Page from the D…",
+              "target_stage": 2,
+              "evidential_move": "Spots Place-Value Zero On Bark",
+              "story_bridge": "Stacked neatly on coated fig-bark paper, bars, dots, and a red shell zero let Dresden Codex astronomers track sky cycles."
             }
           ]
         },
@@ -2351,7 +2393,10 @@
               "provenance": "Accordion-folded fig-bark pages from the Maya Madrid Codex.",
               "text": "Artefact note: Displayed behind museum glass, this long strip of pale plastered bark paper bends neatly along straight vertical creases. Across four connected panels, black day-sign circles sit between painted figures and coiling turquoise serpents below.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sC.mp3",
-              "studio_voice_label": "Accordion-Folded Fig-Bark Pages…"
+              "studio_voice_label": "Accordion-Folded Fig-Bark Pages…",
+              "target_stage": 3,
+              "evidential_move": "Explains Missing Rainforest Bark Books",
+              "story_bridge": "Folded like an accordion for priests checking calendar days, the Madrid Codex is one of only four surviving Maya bark books."
             }
           ]
         }
@@ -2362,42 +2407,48 @@
           "letter": "A",
           "source_letter": "A",
           "type": "artefact",
-          "src": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
-          "image": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
-          "title": "Source A: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers",
-          "caption": "An original painted fig-bark page from the Dresden Codex displaying red and black shell-dot-bar base-20 numbers alongside Venus and eclipse tables.",
-          "author": "Maya Scribe-Astronomer (Yucatán)",
-          "date": "c. AD 1200 (Copied from Classic Maya Tables)",
-          "context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source A?",
-          "source_context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source A?",
-          "question_badge": "Source Inference",
-          "question": "Look at the red shell, bars, and dots in the bottom-left corner of Source A. Why did scribes need zero?",
-          "model_answer": "The red shell stood for zero, letting scribes hold empty place values. That helped them count huge sky cycles accurately.",
-          "provenance": "Painted fig-bark page from the Dresden Codex showing Maya base-20 numbers and Venus astronomy tables.",
-          "text": "Artefact note: Red borders divide this tall white-coated bark page into neat counting columns on the left and three painted god scenes on the right. Look right at the bottom-left rows of lines, dots, and red oval sign.",
-          "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sA.mp3",
-          "studio_voice_label": "Painted Fig-Bark Page from the D…"
-        },
-        {
-          "id": "ks2_maya_civilisation_l3_src_b",
-          "letter": "B",
-          "source_letter": "B",
-          "type": "artefact",
           "src": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
           "image": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
-          "title": "Source B: Twelve Carved Limestone Hieroglyphic Blocks from Palenque",
+          "title": "Source A: Twelve Carved Limestone Hieroglyphic Blocks from Palenque",
           "caption": "Close-up of crisp Classic Maya hieroglyphic blocks from Palenque, paired in neat columns combining whole-word signs and syllable signs.",
           "author": "Royal Stone Carver of Palenque",
           "date": "Classic Period (c. AD 650–750)",
           "context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
           "source_context": "Maya readers read glyph blocks in paired columns from left to right and top to bottom, sounding out exact Mayan words carved over a thousand years ago. **Hinge Question:** Why did mixing whole-word signs with syllable sound signs let Maya scribes write anything they spoke?",
           "question_badge": "Historical Significance",
-          "question": "Examine the faces and small loops inside each square block in Source B. Why was this writing system special?",
+          "question": "Examine the faces and small loops inside each square block in Source A. Why was this writing system special?",
           "model_answer": "Maya glyphs mixed whole-word pictures with spoken sound signs. Scribes could spell out any royal name, date, or full sentence.",
           "provenance": "Carved limestone hieroglyphic panel from Palenque, Mexico (Classic Maya, c. AD 650–750).",
           "text": "Artefact note: Twelve square limestone blocks sit in neat rows and columns on this carved tablet from Palenque. Inside every square, a larger profile face presses snugly against smaller curved loops, hatched ovals, and tiny dots.",
+          "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sA.mp3",
+          "studio_voice_label": "Twelve Carved Limestone Hierogly…",
+          "target_stage": 1,
+          "evidential_move": "Shows Word And Sound Glyphs",
+          "story_bridge": "Carved in neat pairs at Palenque, these limestone glyph blocks combine picture words and syllable sounds to spell exact Mayan sentences."
+        },
+        {
+          "id": "ks2_maya_civilisation_l3_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "artefact",
+          "src": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+          "image": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+          "title": "Source B: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers",
+          "caption": "An original painted fig-bark page from the Dresden Codex displaying red and black shell-dot-bar base-20 numbers alongside Venus and eclipse tables.",
+          "author": "Maya Scribe-Astronomer (Yucatán)",
+          "date": "c. AD 1200 (Copied from Classic Maya Tables)",
+          "context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source B?",
+          "source_context": "One of just four surviving pre-Spanish Maya bark-paper books, the Dresden Codex predicts solar eclipses and tracks the planet Venus to within two hours over five hundred years! **Hinge Question:** How can you spot ones, fives, and zeros on the painted columns of Source B?",
+          "question_badge": "Source Inference",
+          "question": "Look at the red shell, bars, and dots in the bottom-left corner of Source B. Why did scribes need zero?",
+          "model_answer": "The red shell stood for zero, letting scribes hold empty place values. That helped them count huge sky cycles accurately.",
+          "provenance": "Painted fig-bark page from the Dresden Codex showing Maya base-20 numbers and Venus astronomy tables.",
+          "text": "Artefact note: Red borders divide this tall white-coated bark page into neat counting columns on the left and three painted god scenes on the right. Look right at the bottom-left rows of lines, dots, and red oval sign.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sB.mp3",
-          "studio_voice_label": "Twelve Carved Limestone Hierogly…"
+          "studio_voice_label": "Painted Fig-Bark Page from the D…",
+          "target_stage": 2,
+          "evidential_move": "Spots Place-Value Zero On Bark",
+          "story_bridge": "Stacked neatly on coated fig-bark paper, bars, dots, and a red shell zero let Dresden Codex astronomers track sky cycles."
         },
         {
           "id": "ks2_maya_civilisation_l3_src_c",
@@ -2418,7 +2469,10 @@
           "provenance": "Accordion-folded fig-bark pages from the Maya Madrid Codex.",
           "text": "Artefact note: Displayed behind museum glass, this long strip of pale plastered bark paper bends neatly along straight vertical creases. Across four connected panels, black day-sign circles sit between painted figures and coiling turquoise serpents below.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_3_sC.mp3",
-          "studio_voice_label": "Accordion-Folded Fig-Bark Pages…"
+          "studio_voice_label": "Accordion-Folded Fig-Bark Pages…",
+          "target_stage": 3,
+          "evidential_move": "Explains Missing Rainforest Bark Books",
+          "story_bridge": "Folded like an accordion for priests checking calendar days, the Madrid Codex is one of only four surviving Maya bark books."
         }
       ],
       "causal_domino_spine": {
@@ -3091,8 +3145,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
-          "Source B": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
+          "Source B": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
+          "Source A": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
           "Source C": "Set high up a sheer limestone wall at Chichén Itzá, this carved stone hoop left barely enough space for a heavy rubber ball to pass through. **Hinge Question:** Why was knocking a heavy rubber ball through Source C without using hands or feet almost impossible?"
         },
         "delivery_plan": {
@@ -3113,7 +3167,7 @@
               {
                 "time": "25–42m",
                 "label": "Archaeological Detective Work (Sources A & B)",
-                "instruction": "Inspect Source A (sliced cacao pods) and Source B (carved cacao drinking vase) to compare everyday food with royal feasts."
+                "instruction": "Inspect Source B (sliced cacao pods) and Source A (carved cacao drinking vase) to compare everyday food with royal feasts."
               },
               {
                 "time": "42–50m",
@@ -3272,21 +3326,24 @@
               "letter": "A",
               "source_letter": "A",
               "type": "artefact",
-              "src": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
-              "image": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
-              "title": "Source A: Sliced Ripe Cacao Pods & Valuable Chocolate Beans",
-              "caption": "Ripe Mesoamerican cacao pods sliced open to show sweet white pulp surrounding the prized seeds inside.",
-              "author": "Mesoamerican Cacao Orchard Crop",
-              "date": "Classic Maya Period (c. AD 600–900)",
-              "context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
-              "source_context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
-              "question_badge": "Cause & Consequence",
-              "question": "Look inside the sliced golden pods in Source A. Why did these plump brown seeds become market money?",
-              "model_answer": "Cacao trees grew only in warm lowlands, making dried seeds rare and prized. Traders easily carried and counted them in markets.",
-              "provenance": "Ripe Mesoamerican cacao pods sliced open to show sweet pulp and valuable cacao seeds inside.",
-              "text": "Artefact note: Two thick, ridged golden-orange pods from a tropical cacao tree have been sliced cleanly in half. Inside the tough outer rind, plump brown seeds nestle tightly inside glistening white pulp.",
+              "src": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
+              "image": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
+              "title": "Source A: Classic Maya Cylindrical Cacao Drinking Vessel (c. AD 650–800)",
+              "caption": "A tall carved Maya ceramic beaker designed for pouring bitter, chilli-spiced chocolate from height to whip up thick foam.",
+              "author": "Classic Maya Royal Ceramic Artist",
+              "date": "c. AD 650–800",
+              "context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
+              "source_context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the tall shape and carved lord on Source A. How can scientists check what once filled this clay cup?",
+              "model_answer": "The carving alone cannot prove what was inside. Chemists test tiny dried stains in the clay to find real cacao traces.",
+              "provenance": "Classic Maya carved clay cylindrical cacao-drinking vase (c. AD 650–800).",
+              "text": "Artefact note: Straight, unglazed clay walls rise to a wide open rim on this dark Classic Maya cylinder beaker. Deeply carved lines on the front show a seated lord wearing a sweeping feathered headdress.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sA.mp3",
-              "studio_voice_label": "Sliced Ripe Cacao Pods & Valuabl…"
+              "studio_voice_label": "Classic Maya Cylindrical Cacao D…",
+              "target_stage": 1,
+              "evidential_move": "Tests Clay Stains With Chemistry",
+              "story_bridge": "Matching stories of servers pouring frothy chocolate, scientists tested tiny stains inside tall carved clay vases like this for cacao."
             }
           ]
         },
@@ -3306,21 +3363,24 @@
               "letter": "B",
               "source_letter": "B",
               "type": "artefact",
-              "src": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
-              "image": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
-              "title": "Source B: Classic Maya Cylindrical Cacao Drinking Vessel (c. AD 650–800)",
-              "caption": "A tall carved Maya ceramic beaker designed for pouring bitter, chilli-spiced chocolate from height to whip up thick foam.",
-              "author": "Classic Maya Royal Ceramic Artist",
-              "date": "c. AD 650–800",
-              "context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
-              "source_context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look at the tall shape and carved lord on Source B. How can scientists check what once filled this clay cup?",
-              "model_answer": "The carving alone cannot prove what was inside. Chemists test tiny dried stains in the clay to find real cacao traces.",
-              "provenance": "Classic Maya carved clay cylindrical cacao-drinking vase (c. AD 650–800).",
-              "text": "Artefact note: Straight, unglazed clay walls rise to a wide open rim on this dark Classic Maya cylinder beaker. Deeply carved lines on the front show a seated lord wearing a sweeping feathered headdress.",
+              "src": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
+              "image": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
+              "title": "Source B: Sliced Ripe Cacao Pods & Valuable Chocolate Beans",
+              "caption": "Ripe Mesoamerican cacao pods sliced open to show sweet white pulp surrounding the prized seeds inside.",
+              "author": "Mesoamerican Cacao Orchard Crop",
+              "date": "Classic Maya Period (c. AD 600–900)",
+              "context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
+              "source_context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
+              "question_badge": "Cause & Consequence",
+              "question": "Look inside the sliced golden pods in Source B. Why did these plump brown seeds become market money?",
+              "model_answer": "Cacao trees grew only in warm lowlands, making dried seeds rare and prized. Traders easily carried and counted them in markets.",
+              "provenance": "Ripe Mesoamerican cacao pods sliced open to show sweet pulp and valuable cacao seeds inside.",
+              "text": "Artefact note: Two thick, ridged golden-orange pods from a tropical cacao tree have been sliced cleanly in half. Inside the tough outer rind, plump brown seeds nestle tightly inside glistening white pulp.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sB.mp3",
-              "studio_voice_label": "Classic Maya Cylindrical Cacao D…"
+              "studio_voice_label": "Sliced Ripe Cacao Pods & Valuabl…",
+              "target_stage": 2,
+              "evidential_move": "Explains Why Cacao Became Money",
+              "story_bridge": "Grown only in warm lowland valleys, these rare roasted cacao beans became lightweight cash in bustling Maya market plazas."
             }
           ]
         },
@@ -3354,7 +3414,10 @@
               "provenance": "Archival 1924 photograph showing scale of the carved stone Pok-ta-Pok ring on the Great Ballcourt at Chichén Itzá, Mexico.",
               "text": "Artefact note: Photographed on the ground in 1924 before restoration, two carved feathered serpents twist around this thick limestone goal from Chichén Itzá. Notice how a grown man barely fits his shoulders inside the central opening.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sC.mp3",
-              "studio_voice_label": "Giant Carved Stone Pok-ta-Pok Ri…"
+              "studio_voice_label": "Giant Carved Stone Pok-ta-Pok Ri…",
+              "target_stage": 3,
+              "evidential_move": "Shows High Ring Scoring Difficulty",
+              "story_bridge": "Set high up a sheer ballcourt wall, this narrow serpent-carved hoop shows how hard scoring without hands or feet really was."
             }
           ]
         }
@@ -3365,42 +3428,48 @@
           "letter": "A",
           "source_letter": "A",
           "type": "artefact",
-          "src": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
-          "image": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
-          "title": "Source A: Sliced Ripe Cacao Pods & Valuable Chocolate Beans",
-          "caption": "Ripe Mesoamerican cacao pods sliced open to show sweet white pulp surrounding the prized seeds inside.",
-          "author": "Mesoamerican Cacao Orchard Crop",
-          "date": "Classic Maya Period (c. AD 600–900)",
-          "context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
-          "source_context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
-          "question_badge": "Cause & Consequence",
-          "question": "Look inside the sliced golden pods in Source A. Why did these plump brown seeds become market money?",
-          "model_answer": "Cacao trees grew only in warm lowlands, making dried seeds rare and prized. Traders easily carried and counted them in markets.",
-          "provenance": "Ripe Mesoamerican cacao pods sliced open to show sweet pulp and valuable cacao seeds inside.",
-          "text": "Artefact note: Two thick, ridged golden-orange pods from a tropical cacao tree have been sliced cleanly in half. Inside the tough outer rind, plump brown seeds nestle tightly inside glistening white pulp.",
-          "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sA.mp3",
-          "studio_voice_label": "Sliced Ripe Cacao Pods & Valuabl…"
-        },
-        {
-          "id": "ks2_maya_civilisation_l4_src_b",
-          "letter": "B",
-          "source_letter": "B",
-          "type": "artefact",
           "src": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
           "image": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
-          "title": "Source B: Classic Maya Cylindrical Cacao Drinking Vessel (c. AD 650–800)",
+          "title": "Source A: Classic Maya Cylindrical Cacao Drinking Vessel (c. AD 650–800)",
           "caption": "A tall carved Maya ceramic beaker designed for pouring bitter, chilli-spiced chocolate from height to whip up thick foam.",
           "author": "Classic Maya Royal Ceramic Artist",
           "date": "c. AD 650–800",
           "context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
           "source_context": "Chemists testing dark residues inside tall Maya cylinder vases discovered theobromine — scientific proof they held frothy, chilli-spiced cacao. **Hinge Question:** Why did Maya servers pour liquid cacao from one tall vase into another before serving the king?",
           "question_badge": "Reliability & Provenance",
-          "question": "Look at the tall shape and carved lord on Source B. How can scientists check what once filled this clay cup?",
+          "question": "Look at the tall shape and carved lord on Source A. How can scientists check what once filled this clay cup?",
           "model_answer": "The carving alone cannot prove what was inside. Chemists test tiny dried stains in the clay to find real cacao traces.",
           "provenance": "Classic Maya carved clay cylindrical cacao-drinking vase (c. AD 650–800).",
           "text": "Artefact note: Straight, unglazed clay walls rise to a wide open rim on this dark Classic Maya cylinder beaker. Deeply carved lines on the front show a seated lord wearing a sweeping feathered headdress.",
+          "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sA.mp3",
+          "studio_voice_label": "Classic Maya Cylindrical Cacao D…",
+          "target_stage": 1,
+          "evidential_move": "Tests Clay Stains With Chemistry",
+          "story_bridge": "Matching stories of servers pouring frothy chocolate, scientists tested tiny stains inside tall carved clay vases like this for cacao."
+        },
+        {
+          "id": "ks2_maya_civilisation_l4_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "artefact",
+          "src": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
+          "image": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
+          "title": "Source B: Sliced Ripe Cacao Pods & Valuable Chocolate Beans",
+          "caption": "Ripe Mesoamerican cacao pods sliced open to show sweet white pulp surrounding the prized seeds inside.",
+          "author": "Mesoamerican Cacao Orchard Crop",
+          "date": "Classic Maya Period (c. AD 600–900)",
+          "context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
+          "source_context": "Cacao trees grew only in warm, damp lowlands, making dried cacao beans precious enough to spend as everyday market money and roast into royal drinks. **Hinge Question:** Why could dried cacao beans work so well as money in Maya marketplaces?",
+          "question_badge": "Cause & Consequence",
+          "question": "Look inside the sliced golden pods in Source B. Why did these plump brown seeds become market money?",
+          "model_answer": "Cacao trees grew only in warm lowlands, making dried seeds rare and prized. Traders easily carried and counted them in markets.",
+          "provenance": "Ripe Mesoamerican cacao pods sliced open to show sweet pulp and valuable cacao seeds inside.",
+          "text": "Artefact note: Two thick, ridged golden-orange pods from a tropical cacao tree have been sliced cleanly in half. Inside the tough outer rind, plump brown seeds nestle tightly inside glistening white pulp.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sB.mp3",
-          "studio_voice_label": "Classic Maya Cylindrical Cacao D…"
+          "studio_voice_label": "Sliced Ripe Cacao Pods & Valuabl…",
+          "target_stage": 2,
+          "evidential_move": "Explains Why Cacao Became Money",
+          "story_bridge": "Grown only in warm lowland valleys, these rare roasted cacao beans became lightweight cash in bustling Maya market plazas."
         },
         {
           "id": "ks2_maya_civilisation_l4_src_c",
@@ -3421,7 +3490,10 @@
           "provenance": "Archival 1924 photograph showing scale of the carved stone Pok-ta-Pok ring on the Great Ballcourt at Chichén Itzá, Mexico.",
           "text": "Artefact note: Photographed on the ground in 1924 before restoration, two carved feathered serpents twist around this thick limestone goal from Chichén Itzá. Notice how a grown man barely fits his shoulders inside the central opening.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_4_sC.mp3",
-          "studio_voice_label": "Giant Carved Stone Pok-ta-Pok Ri…"
+          "studio_voice_label": "Giant Carved Stone Pok-ta-Pok Ri…",
+          "target_stage": 3,
+          "evidential_move": "Shows High Ring Scoring Difficulty",
+          "story_bridge": "Set high up a sheer ballcourt wall, this narrow serpent-carved hoop shows how hard scoring without hands or feet really was."
         }
       ],
       "causal_domino_spine": {
@@ -4295,21 +4367,11 @@
               "provenance": "Carved Classic greenstone ceremonial ballgame hip yoke showing the Maize God (c. AD 600–900).",
               "text": "Artefact note: Carved from heavy, polished dark-green stone, this thick horseshoe-shaped waist ring copies the padded hip protectors worn by Maya ballplayers. Look at the top arch and sides to spot carved faces and scrolls.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sA.mp3",
-              "studio_voice_label": "Carved Greenstone Ceremonial Bal…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "El Castillo — A 365-Day Calendar Carved in Stone",
-          "text": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
-          "content": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
-          "image": "/units/ks2_maya_civilisation/assets/chichen_itza_equinox_serpent_shadow.jpg",
-          "image_alt": "Seven sunlit triangles casting a wriggling serpent body shadow down the northern staircase of El Castillo at Chichén Itzá during the equinox",
-          "caption": "Every spring and autumn equinox, afternoon sunlight casts seven triangles down El Castillo’s balustrade like a wriggling serpent!",
-          "image_caption": "Every spring and autumn equinox, afternoon sunlight casts seven triangles down El Castillo’s balustrade like a wriggling serpent!",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Carved Greenstone Ceremonial Bal…",
+              "target_stage": 1,
+              "evidential_move": "Separates Ritual Stone From Play",
+              "story_bridge": "Carved with the Maize God's face, this heavy greenstone yoke was carried in sacred ceremonies echoing the Hero Twins' ballgame victory."
+            },
             {
               "id": "ks2_maya_civilisation_l5_src_b",
               "letter": "B",
@@ -4329,9 +4391,25 @@
               "provenance": "Classic Maya flanged terracotta god-effigy incense burner stand excavated at Palenque, Chiapas (c. AD 650–800).",
               "text": "Artefact note: Flecks of bright turquoise Maya Blue paint still cling to this tall reddish-orange clay stand from Palenque. Out of the front stares a sacred mask with round earspools, open mouth, and stacked headdress.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sB.mp3",
-              "studio_voice_label": "Tall Terracotta God-Effigy Incen…"
+              "studio_voice_label": "Tall Terracotta God-Effigy Incen…",
+              "target_stage": 1,
+              "evidential_move": "Connects Copal Smoke To Prayers",
+              "story_bridge": "Just as priests burned fragrant copal resin for rain god Chaac, this painted clay censer sent sweet smoke rising upward."
             }
-          ]
+          ],
+          "pair_bridge": "Ceremonial Maize God yoke vs copal incense stand"
+        },
+        {
+          "act": 2,
+          "title": "El Castillo — A 365-Day Calendar Carved in Stone",
+          "text": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
+          "content": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
+          "image": "/units/ks2_maya_civilisation/assets/chichen_itza_equinox_serpent_shadow.jpg",
+          "image_alt": "Seven sunlit triangles casting a wriggling serpent body shadow down the northern staircase of El Castillo at Chichén Itzá during the equinox",
+          "caption": "Every spring and autumn equinox, afternoon sunlight casts seven triangles down El Castillo’s balustrade like a wriggling serpent!",
+          "image_caption": "Every spring and autumn equinox, afternoon sunlight casts seven triangles down El Castillo’s balustrade like a wriggling serpent!",
+          "isReversed": true,
+          "sources": []
         },
         {
           "act": 3,
@@ -4363,7 +4441,10 @@
               "provenance": "Classic Maya carved green jade royal chest pendant showing an enthroned Ajaw (c. AD 600–800).",
               "text": "Artefact note: Polished to a bright emerald sheen, this speckled green jade plaque shows a ruler sitting cross-legged on a carved throne. Follow his gaze leftward towards a much smaller seated attendant carved at the bottom corner.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sC.mp3",
-              "studio_voice_label": "Carved Green Jade Royal Chest Pl…"
+              "studio_voice_label": "Carved Green Jade Royal Chest Pl…",
+              "target_stage": 3,
+              "evidential_move": "Notes Gaps In Royal Jade",
+              "story_bridge": "Worn over the king's heart during bright temple festivals, this emerald jade plaque celebrates royal power while omitting ordinary farmers."
             }
           ]
         }
@@ -4388,7 +4469,10 @@
           "provenance": "Carved Classic greenstone ceremonial ballgame hip yoke showing the Maize God (c. AD 600–900).",
           "text": "Artefact note: Carved from heavy, polished dark-green stone, this thick horseshoe-shaped waist ring copies the padded hip protectors worn by Maya ballplayers. Look at the top arch and sides to spot carved faces and scrolls.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sA.mp3",
-          "studio_voice_label": "Carved Greenstone Ceremonial Bal…"
+          "studio_voice_label": "Carved Greenstone Ceremonial Bal…",
+          "target_stage": 1,
+          "evidential_move": "Separates Ritual Stone From Play",
+          "story_bridge": "Carved with the Maize God's face, this heavy greenstone yoke was carried in sacred ceremonies echoing the Hero Twins' ballgame victory."
         },
         {
           "id": "ks2_maya_civilisation_l5_src_b",
@@ -4409,7 +4493,10 @@
           "provenance": "Classic Maya flanged terracotta god-effigy incense burner stand excavated at Palenque, Chiapas (c. AD 650–800).",
           "text": "Artefact note: Flecks of bright turquoise Maya Blue paint still cling to this tall reddish-orange clay stand from Palenque. Out of the front stares a sacred mask with round earspools, open mouth, and stacked headdress.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sB.mp3",
-          "studio_voice_label": "Tall Terracotta God-Effigy Incen…"
+          "studio_voice_label": "Tall Terracotta God-Effigy Incen…",
+          "target_stage": 1,
+          "evidential_move": "Connects Copal Smoke To Prayers",
+          "story_bridge": "Just as priests burned fragrant copal resin for rain god Chaac, this painted clay censer sent sweet smoke rising upward."
         },
         {
           "id": "ks2_maya_civilisation_l5_src_c",
@@ -4430,7 +4517,10 @@
           "provenance": "Classic Maya carved green jade royal chest pendant showing an enthroned Ajaw (c. AD 600–800).",
           "text": "Artefact note: Polished to a bright emerald sheen, this speckled green jade plaque shows a ruler sitting cross-legged on a carved throne. Follow his gaze leftward towards a much smaller seated attendant carved at the bottom corner.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_5_sC.mp3",
-          "studio_voice_label": "Carved Green Jade Royal Chest Pl…"
+          "studio_voice_label": "Carved Green Jade Royal Chest Pl…",
+          "target_stage": 3,
+          "evidential_move": "Notes Gaps In Royal Jade",
+          "story_bridge": "Worn over the king's heart during bright temple festivals, this emerald jade plaque celebrates royal power while omitting ordinary farmers."
         }
       ],
       "causal_domino_spine": {
@@ -5297,21 +5387,11 @@
               "provenance": "Temple I (Temple of the Great Jaguar) on the Great Plaza at Tikal National Park, Petén, Guatemala (c. AD 732).",
               "text": "Artefact note: Nine steep limestone tiers and a narrow central stairway lift Temple I forty-seven metres above Tikal's grassy Great Plaza. Notice the single dark doorway near the summit beneath a tall stone roof crest.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sA.mp3",
-              "studio_voice_label": "Towering Temple Iat Tikal"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "c. AD 950–1520: Rival Warfare & Thriving Northern Sea Cities",
-          "text": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
-          "content": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
-          "image": "/units/ks2_maya_civilisation/assets/tikal_temple_ii_great_plaza.jpg",
-          "image_alt": "Steep limestone staircase and roof comb of Temple II overlooking the grassy Great Plaza at Tikal",
-          "caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
-          "image_caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Towering Temple Iat Tikal",
+              "target_stage": 1,
+              "evidential_move": "Links Plaster Burning To Erosion",
+              "story_bridge": "Coating huge pyramids like Tikal's Temple I in gleaming white plaster forced builders to chop forests, washing rich farm soil away."
+            },
             {
               "id": "ks2_maya_civilisation_l6_src_b",
               "letter": "B",
@@ -5331,9 +5411,25 @@
               "provenance": "Collection of Classic Maya chipped volcanic obsidian blades and ceremonial chipped flint eccentrics (c. AD 600–900).",
               "text": "Artefact note: Mounted across this museum board are dozens of glossy jet-black volcanic glass blades alongside pale chipped flint tools. Compare the straight razor-like strips on the left with the long notched spear blades on the right.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sB.mp3",
-              "studio_voice_label": "Flaked Volcanic Obsidian Blades…"
+              "studio_voice_label": "Flaked Volcanic Obsidian Blades…",
+              "target_stage": 1,
+              "evidential_move": "Tests Stone Clues For Warfare",
+              "story_bridge": "Alongside dry reservoirs and eroded fields, piles of sharp obsidian spearheads show how fierce royal warfare hurt southern Maya cities."
             }
-          ]
+          ],
+          "pair_bridge": "Lime-plaster pyramid vs volcanic obsidian war blades"
+        },
+        {
+          "act": 2,
+          "title": "c. AD 950–1520: Rival Warfare & Thriving Northern Sea Cities",
+          "text": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
+          "content": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
+          "image": "/units/ks2_maya_civilisation/assets/tikal_temple_ii_great_plaza.jpg",
+          "image_alt": "Steep limestone staircase and roof comb of Temple II overlooking the grassy Great Plaza at Tikal",
+          "caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
+          "image_caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
+          "isReversed": true,
+          "sources": []
         },
         {
           "act": 3,
@@ -5365,7 +5461,10 @@
               "provenance": "Contemporary photograph of an Indigenous Maya woman weaving patterned huipil cloth on a traditional backstrap loom in Guatemala.",
               "text": "Artefact note: Kneeling outdoors on a woven reed mat beneath tall trees, a woman leans back against a wooden loom tied by rope to a trunk. Behind her hang long rows of brightly patterned hand-woven cloths.",
               "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sC.mp3",
-              "studio_voice_label": "Living Maya Woman Weaving on a B…"
+              "studio_voice_label": "Living Maya Woman Weaving on a B…",
+              "target_stage": 3,
+              "evidential_move": "Disproves Vanished Maya Myth Today",
+              "story_bridge": "Shattering myths that the Maya vanished, weavers in Guatemala still tie traditional wooden backstrap looms to trees to make colourful huipil cloth."
             }
           ],
           "concept_widget": {
@@ -5416,7 +5515,10 @@
           "provenance": "Temple I (Temple of the Great Jaguar) on the Great Plaza at Tikal National Park, Petén, Guatemala (c. AD 732).",
           "text": "Artefact note: Nine steep limestone tiers and a narrow central stairway lift Temple I forty-seven metres above Tikal's grassy Great Plaza. Notice the single dark doorway near the summit beneath a tall stone roof crest.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sA.mp3",
-          "studio_voice_label": "Towering Temple Iat Tikal"
+          "studio_voice_label": "Towering Temple Iat Tikal",
+          "target_stage": 1,
+          "evidential_move": "Links Plaster Burning To Erosion",
+          "story_bridge": "Coating huge pyramids like Tikal's Temple I in gleaming white plaster forced builders to chop forests, washing rich farm soil away."
         },
         {
           "id": "ks2_maya_civilisation_l6_src_b",
@@ -5437,7 +5539,10 @@
           "provenance": "Collection of Classic Maya chipped volcanic obsidian blades and ceremonial chipped flint eccentrics (c. AD 600–900).",
           "text": "Artefact note: Mounted across this museum board are dozens of glossy jet-black volcanic glass blades alongside pale chipped flint tools. Compare the straight razor-like strips on the left with the long notched spear blades on the right.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sB.mp3",
-          "studio_voice_label": "Flaked Volcanic Obsidian Blades…"
+          "studio_voice_label": "Flaked Volcanic Obsidian Blades…",
+          "target_stage": 1,
+          "evidential_move": "Tests Stone Clues For Warfare",
+          "story_bridge": "Alongside dry reservoirs and eroded fields, piles of sharp obsidian spearheads show how fierce royal warfare hurt southern Maya cities."
         },
         {
           "id": "ks2_maya_civilisation_l6_src_c",
@@ -5458,7 +5563,10 @@
           "provenance": "Contemporary photograph of an Indigenous Maya woman weaving patterned huipil cloth on a traditional backstrap loom in Guatemala.",
           "text": "Artefact note: Kneeling outdoors on a woven reed mat beneath tall trees, a woman leans back against a wooden loom tied by rope to a trunk. Behind her hang long rows of brightly patterned hand-woven cloths.",
           "studio_audio": "/audio/sources/ks2_maya_civilisation/lesson_6_sC.mp3",
-          "studio_voice_label": "Living Maya Woman Weaving on a B…"
+          "studio_voice_label": "Living Maya Woman Weaving on a B…",
+          "target_stage": 3,
+          "evidential_move": "Disproves Vanished Maya Myth Today",
+          "story_bridge": "Shattering myths that the Maya vanished, weavers in Guatemala still tie traditional wooden backstrap looms to trees to make colourful huipil cloth."
         }
       ],
       "causal_domino_spine": {

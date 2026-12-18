@@ -29,54 +29,12 @@
       "badge": "Traditional Yucatec Maya Limesto…",
       "updatedAt": "2026-11-27T00:26:50.094Z"
     },
-    "lesson_3_sA": {
-      "hash": "5db280751b0dbad4",
-      "bytes": 85868,
-      "voiceKey": "male_historian",
-      "badge": "Painted Fig-Bark Page from the D…",
-      "updatedAt": "2026-11-27T00:26:51.002Z"
-    },
-    "lesson_3_sC": {
-      "hash": "10d9d4ae66d2ddb8",
-      "bytes": 88364,
-      "voiceKey": "male_historian",
-      "badge": "Accordion-Folded Fig-Bark Pages…",
-      "updatedAt": "2026-11-27T00:26:51.352Z"
-    },
-    "lesson_4_sA": {
-      "hash": "a3afdd89ad755aac",
-      "bytes": 70508,
-      "voiceKey": "male_historian",
-      "badge": "Sliced Ripe Cacao Pods & Valuabl…",
-      "updatedAt": "2026-11-27T00:26:51.658Z"
-    },
-    "lesson_4_sC": {
-      "hash": "ca689885740604c7",
-      "bytes": 78188,
-      "voiceKey": "male_historian",
-      "badge": "Giant Carved Stone Pok-ta-Pok Ri…",
-      "updatedAt": "2026-11-27T00:26:52.019Z"
-    },
     "lesson_1_sB": {
       "hash": "e16235b74409bfd2",
       "bytes": 76268,
       "voiceKey": "female_historian",
       "badge": "Botanical Diagram of Three Siste…",
       "updatedAt": "2026-11-27T00:27:03.551Z"
-    },
-    "lesson_3_sB": {
-      "hash": "e11dd16415b5bf82",
-      "bytes": 87116,
-      "voiceKey": "female_historian",
-      "badge": "Twelve Carved Limestone Hierogly…",
-      "updatedAt": "2026-11-27T00:27:04.240Z"
-    },
-    "lesson_4_sB": {
-      "hash": "d0cda042cc5af4bb",
-      "bytes": 73676,
-      "voiceKey": "female_historian",
-      "badge": "Classic Maya Cylindrical Cacao D…",
-      "updatedAt": "2026-11-27T00:27:04.566Z"
     },
     "lesson_5_sB": {
       "hash": "4ffde060f340f97a",
@@ -126,6 +84,48 @@
       "voiceKey": "female_historian",
       "badge": "Living Maya Woman Weaving on a B…",
       "updatedAt": "2026-11-27T00:27:05.533Z"
+    },
+    "lesson_3_sA": {
+      "hash": "e11dd16415b5bf82",
+      "bytes": 87116,
+      "voiceKey": "female_historian",
+      "badge": "Twelve Carved Limestone Hierogly…",
+      "updatedAt": "2026-11-27T00:27:04.240Z"
+    },
+    "lesson_3_sB": {
+      "hash": "5db280751b0dbad4",
+      "bytes": 85868,
+      "voiceKey": "male_historian",
+      "badge": "Painted Fig-Bark Page from the D…",
+      "updatedAt": "2026-11-27T00:26:51.002Z"
+    },
+    "lesson_3_sC": {
+      "hash": "10d9d4ae66d2ddb8",
+      "bytes": 88364,
+      "voiceKey": "male_historian",
+      "badge": "Accordion-Folded Fig-Bark Pages…",
+      "updatedAt": "2026-11-27T00:26:51.352Z"
+    },
+    "lesson_4_sA": {
+      "hash": "d0cda042cc5af4bb",
+      "bytes": 73676,
+      "voiceKey": "female_historian",
+      "badge": "Classic Maya Cylindrical Cacao D…",
+      "updatedAt": "2026-11-27T00:27:04.566Z"
+    },
+    "lesson_4_sB": {
+      "hash": "a3afdd89ad755aac",
+      "bytes": 70508,
+      "voiceKey": "male_historian",
+      "badge": "Sliced Ripe Cacao Pods & Valuabl…",
+      "updatedAt": "2026-11-27T00:26:51.658Z"
+    },
+    "lesson_4_sC": {
+      "hash": "ca689885740604c7",
+      "bytes": 78188,
+      "voiceKey": "male_historian",
+      "badge": "Giant Carved Stone Pok-ta-Pok Ri…",
+      "updatedAt": "2026-11-27T00:26:52.019Z"
     }
   }
 }

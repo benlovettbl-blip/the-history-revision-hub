@@ -8,20 +8,6 @@
       "badge": "11th-Century Bayeux Tapestry (1066)",
       "updatedAt": "2026-11-23T23:08:23.714Z"
     },
-    "lesson_4_sB": {
-      "hash": "fc2a44db0205df36",
-      "bytes": 72332,
-      "voiceKey": "male_historian",
-      "badge": "Silver Penny Coin of King Alfred…",
-      "updatedAt": "2026-12-17T17:50:17.281Z"
-    },
-    "lesson_4_sC": {
-      "hash": "52e08a503c5dc76c",
-      "bytes": 150092,
-      "voiceKey": "male_historian",
-      "badge": "Old English Manuscript Page of t…",
-      "updatedAt": "2026-11-23T23:08:32.123Z"
-    },
     "lesson_4_sD": {
       "hash": "9521b3690b8d37f6",
       "bytes": 141548,
@@ -56,13 +42,6 @@
       "voiceKey": "male_historian",
       "badge": "9th-Century Gokstad Oak Longship…",
       "updatedAt": "2026-11-23T23:08:47.038Z"
-    },
-    "lesson_4_sA": {
-      "hash": "4ef880452b142718",
-      "bytes": 180428,
-      "voiceKey": "male_historian",
-      "badge": "The Gold",
-      "updatedAt": "2026-11-23T23:08:48.042Z"
     },
     "lesson_6_sD": {
       "hash": "59e93fcbfdc9e6ad",
@@ -99,27 +78,6 @@
       "badge": "10th-Century Gosforth Stone Cros…",
       "updatedAt": "2026-11-27T00:19:20.396Z"
     },
-    "lesson_1_sA": {
-      "hash": "80cfb93a0e37b208",
-      "bytes": 88556,
-      "voiceKey": "female_historian",
-      "badge": "Gilt-Bronze Anglo-Saxon Saucer B…",
-      "updatedAt": "2026-11-27T00:19:17.203Z"
-    },
-    "lesson_1_sB": {
-      "hash": "7ad2d5427e0d42e1",
-      "bytes": 140012,
-      "voiceKey": "male_historian",
-      "badge": "Reconstructed Anglo-Saxon Villag…",
-      "updatedAt": "2026-11-23T23:08:45.211Z"
-    },
-    "lesson_1_sC": {
-      "hash": "1927cf246ed94c55",
-      "bytes": 84908,
-      "voiceKey": "male_historian",
-      "badge": "Anglo-Saxon Glass Claw Beaker fo…",
-      "updatedAt": "2026-11-27T00:19:18.659Z"
-    },
     "lesson_2_sA": {
       "hash": "fca103a14c7fa864",
       "bytes": 91244,
@@ -140,6 +98,48 @@
       "voiceKey": "male_historian",
       "badge": "Illuminated Carpet Page from the…",
       "updatedAt": "2026-11-27T00:19:19.442Z"
+    },
+    "lesson_1_sA": {
+      "hash": "7ad2d5427e0d42e1",
+      "bytes": 140012,
+      "voiceKey": "male_historian",
+      "badge": "Reconstructed Anglo-Saxon Villag…",
+      "updatedAt": "2026-11-23T23:08:45.211Z"
+    },
+    "lesson_1_sB": {
+      "hash": "80cfb93a0e37b208",
+      "bytes": 88556,
+      "voiceKey": "female_historian",
+      "badge": "Gilt-Bronze Anglo-Saxon Saucer B…",
+      "updatedAt": "2026-11-27T00:19:17.203Z"
+    },
+    "lesson_1_sC": {
+      "hash": "1927cf246ed94c55",
+      "bytes": 84908,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Glass Claw Beaker fo…",
+      "updatedAt": "2026-11-27T00:19:18.659Z"
+    },
+    "lesson_4_sA": {
+      "hash": "52e08a503c5dc76c",
+      "bytes": 150092,
+      "voiceKey": "male_historian",
+      "badge": "Old English Manuscript Page of t…",
+      "updatedAt": "2026-11-23T23:08:32.123Z"
+    },
+    "lesson_4_sB": {
+      "hash": "fc2a44db0205df36",
+      "bytes": 72332,
+      "voiceKey": "male_historian",
+      "badge": "Silver Penny Coin of King Alfred…",
+      "updatedAt": "2026-12-17T17:50:17.281Z"
+    },
+    "lesson_4_sC": {
+      "hash": "4ef880452b142718",
+      "bytes": 180428,
+      "voiceKey": "male_historian",
+      "badge": "The Gold",
+      "updatedAt": "2026-11-23T23:08:48.042Z"
     }
   }
 }
