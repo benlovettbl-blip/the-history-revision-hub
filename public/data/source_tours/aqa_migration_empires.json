@@ -409,7 +409,7 @@
         {
           "id": "b1",
           "label": "1. Observe the Evidence",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.9,
           "originX": 35,
           "originY": 38,
@@ -427,7 +427,7 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 25.0,
+          "startSec": 25,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
@@ -574,7 +574,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_me_l3_source_a"
+        "aqa_me_l3_source_b"
       ],
       "matchImageSubstrings": [
         "l03_s1_richard_i_silver_penny.jpg"
@@ -844,7 +844,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_me_l6_source_a"
+        "aqa_me_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_s1_pocahontas_engraving_1616.jpg"
@@ -1114,7 +1114,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_me_l9_source_a"
+        "aqa_me_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_s1_siraj_ud_daulah.jpg"
@@ -1564,7 +1564,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_me_l14_source_a"
+        "aqa_me_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_s1_claudia_jones_portrait.jpg"
@@ -1654,7 +1654,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_me_l15_source_b"
+        "aqa_me_l15_source_c"
       ],
       "matchImageSubstrings": [
         "l15_s2_margaret_thatcher_portrait.jpg"
@@ -1744,7 +1744,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_me_l16_source_a"
+        "aqa_me_l16_source_b"
       ],
       "matchImageSubstrings": [
         "l16_s1_kindertransport_harwich_1938.jpg"

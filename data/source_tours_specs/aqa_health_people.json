@@ -787,7 +787,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_health_people_l10_source_a"
+        "aqa_health_people_l10_source_c"
       ],
       "matchImageSubstrings": [
         "l10_s1_pasteur_rabies_lab.jpg"

@@ -399,7 +399,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_germany_l1_source_d"
+        "aqa_germany_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_src_d_naval_race_cartoon_1909.jpg"
@@ -494,7 +494,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_germany_l2_source_c"
+        "aqa_germany_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_src_c_compiegne_armistice_1918.jpg"
@@ -779,7 +779,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_germany_l5_source_e"
+        "aqa_germany_l5_source_d"
       ],
       "matchImageSubstrings": [
         "l05_src_d_schleicher_reichstag_1932.jpg"

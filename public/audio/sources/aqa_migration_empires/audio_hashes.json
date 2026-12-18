@@ -386,41 +386,6 @@
       "badge": "Distribution of Famine Relief at…",
       "updatedAt": "2026-12-12T21:49:31.803Z"
     },
-    "lesson_12_sA": {
-      "hash": "48cbb73765ab657a",
-      "bytes": 44876,
-      "voiceKey": "female_historian",
-      "badge": "Railway Navvies Excavating the T…",
-      "updatedAt": "2026-12-12T21:48:48.752Z"
-    },
-    "lesson_12_sB": {
-      "hash": "5a64a6c8bc77ecb2",
-      "bytes": 56876,
-      "voiceKey": "female_historian",
-      "badge": "House of Commons Speech Supporti…",
-      "updatedAt": "2026-12-12T21:48:49.513Z"
-    },
-    "lesson_12_sC": {
-      "hash": "48feec706d7cd25d",
-      "bytes": 44396,
-      "voiceKey": "male_historian",
-      "badge": "The Jewish Soup Kitchen",
-      "updatedAt": "2026-12-12T21:49:33.334Z"
-    },
-    "lesson_12_sD": {
-      "hash": "6bf5de1756ea9c3a",
-      "bytes": 67536,
-      "voiceKey": "male_historian",
-      "badge": "Illustrated London News: Whitech…",
-      "updatedAt": "2026-12-17T15:10:00.614953+00:00"
-    },
-    "lesson_12_sE": {
-      "hash": "793a4da0e6f70590",
-      "bytes": 61100,
-      "voiceKey": "female_historian",
-      "badge": "Nairobi Station on the Uganda Ra…",
-      "updatedAt": "2026-12-12T21:48:50.321Z"
-    },
     "lesson_13_sA": {
       "hash": "d06bfd7fda26607e",
       "bytes": 47564,
@@ -526,6 +491,41 @@
       "badge": "Windrush Square",
       "updatedAt": "2026-12-12T21:50:17.693Z"
     },
+    "lesson_12_sA": {
+      "hash": "48cbb73765ab657a",
+      "bytes": 44876,
+      "voiceKey": "female_historian",
+      "badge": "Railway Navvies Excavating the T…",
+      "updatedAt": "2026-12-12T21:48:48.752Z"
+    },
+    "lesson_12_sB": {
+      "hash": "6bf5de1756ea9c3a",
+      "bytes": 67536,
+      "voiceKey": "male_historian",
+      "badge": "Illustrated London News: Whitech…",
+      "updatedAt": "2026-12-17T15:10:00.614953+00:00"
+    },
+    "lesson_12_sC": {
+      "hash": "5a64a6c8bc77ecb2",
+      "bytes": 56876,
+      "voiceKey": "female_historian",
+      "badge": "House of Commons Speech Supporti…",
+      "updatedAt": "2026-12-12T21:48:49.513Z"
+    },
+    "lesson_12_sD": {
+      "hash": "48feec706d7cd25d",
+      "bytes": 44396,
+      "voiceKey": "male_historian",
+      "badge": "The Jewish Soup Kitchen",
+      "updatedAt": "2026-12-12T21:49:33.334Z"
+    },
+    "lesson_12_sE": {
+      "hash": "793a4da0e6f70590",
+      "bytes": 61100,
+      "voiceKey": "female_historian",
+      "badge": "Nairobi Station on the Uganda Ra…",
+      "updatedAt": "2026-12-12T21:48:50.321Z"
+    },
     "lesson_16_sA": {
       "hash": "f51af682b8ee3478",
       "bytes": 58988,
@@ -534,18 +534,18 @@
       "updatedAt": "2026-12-12T21:50:18.220Z"
     },
     "lesson_16_sB": {
-      "hash": "df8a5324a3fc90ea",
-      "bytes": 40748,
-      "voiceKey": "female_historian",
-      "badge": "European Union and Union Flags O…",
-      "updatedAt": "2026-12-12T21:48:22.256Z"
-    },
-    "lesson_16_sC": {
       "hash": "7a5b2319e3bc4611",
       "bytes": 50828,
       "voiceKey": "female_historian",
       "badge": "Jewish Refugee Children Arriving…",
       "updatedAt": "2026-12-12T21:48:56.751Z"
+    },
+    "lesson_16_sC": {
+      "hash": "df8a5324a3fc90ea",
+      "bytes": 40748,
+      "voiceKey": "female_historian",
+      "badge": "European Union and Union Flags O…",
+      "updatedAt": "2026-12-12T21:48:22.256Z"
     },
     "lesson_16_sD": {
       "hash": "fda397d510fe7dc5",

@@ -8,41 +8,6 @@
       "badge": "Victor Klemperer’s Dresden Diary…",
       "updatedAt": "2026-11-29T23:56:44.899Z"
     },
-    "lesson_2_sD": {
-      "hash": "ce7ca14e4e824269",
-      "bytes": 73196,
-      "voiceKey": "female_historian",
-      "badge": "Marie Juchacz’s Historic Speech…",
-      "updatedAt": "2026-12-12T22:14:06.442Z"
-    },
-    "lesson_1_sA": {
-      "hash": "18dbc7c1ebfbfada",
-      "bytes": 66764,
-      "voiceKey": "female_historian",
-      "badge": "Kaiser Wilhelm II on His \"Place…",
-      "updatedAt": "2026-11-30T00:06:23.843Z"
-    },
-    "lesson_1_sC": {
-      "hash": "14480c3f39a6e91c",
-      "bytes": 74540,
-      "voiceKey": "female_historian",
-      "badge": "August Bebel Addresses the Reich…",
-      "updatedAt": "2026-11-30T00:06:24.275Z"
-    },
-    "lesson_1_sE": {
-      "hash": "24b86d144103fa73",
-      "bytes": 66476,
-      "voiceKey": "male_historian",
-      "badge": "A Berliner Recalls the 1913 Zabe…",
-      "updatedAt": "2026-12-12T22:06:47.822Z"
-    },
-    "lesson_2_sB": {
-      "hash": "f0791a915d0674ca",
-      "bytes": 66860,
-      "voiceKey": "female_historian",
-      "badge": "A Berlin Mother’s Diary During t…",
-      "updatedAt": "2026-11-30T00:06:26.188Z"
-    },
     "lesson_3_sA": {
       "hash": "4371a3f428bbb01c",
       "bytes": 74156,
@@ -71,27 +36,6 @@
       "badge": "A Conservative Critic Attacks Be…",
       "updatedAt": "2026-11-30T00:06:26.516Z"
     },
-    "lesson_5_sA": {
-      "hash": "8a982e3d5404fd28",
-      "bytes": 79244,
-      "voiceKey": "female_historian",
-      "badge": "A British Journalist Describes B…",
-      "updatedAt": "2026-11-30T00:06:26.969Z"
-    },
-    "lesson_5_sC": {
-      "hash": "b7161f347e193753",
-      "bytes": 83468,
-      "voiceKey": "female_historian",
-      "badge": "An Unemployed Ruhr Miner Critici…",
-      "updatedAt": "2026-11-30T00:06:27.808Z"
-    },
-    "lesson_5_sD": {
-      "hash": "25d93704870b0a6c",
-      "bytes": 120428,
-      "voiceKey": "female_historian",
-      "badge": "Reichstag Laws vs Article 48 Pre…",
-      "updatedAt": "2026-11-30T00:06:27.469Z"
-    },
     "lesson_6_sC": {
       "hash": "bd936d65f586ba90",
       "bytes": 81548,
@@ -113,6 +57,62 @@
       "badge": "A Communist Worker’s Leaflet Att…",
       "updatedAt": "2026-11-29T23:56:43.014Z"
     },
+    "lesson_1_sB": {
+      "hash": "14480c3f39a6e91c",
+      "bytes": 74540,
+      "voiceKey": "female_historian",
+      "badge": "August Bebel Addresses the Reich…",
+      "updatedAt": "2026-11-30T00:06:24.275Z"
+    },
+    "lesson_1_sC": {
+      "hash": "18dbc7c1ebfbfada",
+      "bytes": 66764,
+      "voiceKey": "female_historian",
+      "badge": "Kaiser Wilhelm II on His \"Place…",
+      "updatedAt": "2026-11-30T00:06:23.843Z"
+    },
+    "lesson_1_sD": {
+      "hash": "24b86d144103fa73",
+      "bytes": 66476,
+      "voiceKey": "male_historian",
+      "badge": "A Berliner Recalls the 1913 Zabe…",
+      "updatedAt": "2026-12-12T22:06:47.822Z"
+    },
+    "lesson_2_sA": {
+      "hash": "f0791a915d0674ca",
+      "bytes": 66860,
+      "voiceKey": "female_historian",
+      "badge": "A Berlin Mother’s Diary During t…",
+      "updatedAt": "2026-11-30T00:06:26.188Z"
+    },
+    "lesson_2_sE": {
+      "hash": "ce7ca14e4e824269",
+      "bytes": 73196,
+      "voiceKey": "female_historian",
+      "badge": "Marie Juchacz’s Historic Speech…",
+      "updatedAt": "2026-12-12T22:14:06.442Z"
+    },
+    "lesson_5_sA": {
+      "hash": "8a982e3d5404fd28",
+      "bytes": 79244,
+      "voiceKey": "female_historian",
+      "badge": "A British Journalist Describes B…",
+      "updatedAt": "2026-11-30T00:06:26.969Z"
+    },
+    "lesson_5_sB": {
+      "hash": "b7161f347e193753",
+      "bytes": 83468,
+      "voiceKey": "female_historian",
+      "badge": "An Unemployed Ruhr Miner Critici…",
+      "updatedAt": "2026-11-30T00:06:27.808Z"
+    },
+    "lesson_5_sC": {
+      "hash": "25d93704870b0a6c",
+      "bytes": 120428,
+      "voiceKey": "female_historian",
+      "badge": "Reichstag Laws vs Article 48 Pre…",
+      "updatedAt": "2026-11-30T00:06:27.469Z"
+    },
     "lesson_7_sA": {
       "hash": "4b442686057b5fe2",
       "bytes": 167756,
@@ -120,21 +120,21 @@
       "badge": "Reichstag Election Results",
       "updatedAt": "2026-11-30T00:06:28.802Z"
     },
-    "lesson_7_sC": {
+    "lesson_7_sB": {
       "hash": "6ac33e8077a88ce1",
       "bytes": 96908,
       "voiceKey": "female_historian",
       "badge": "Industrialists’ Petition Urging…",
       "updatedAt": "2026-11-30T00:06:13.284Z"
     },
-    "lesson_7_sD": {
+    "lesson_7_sC": {
       "hash": "27aa9b8e9e835109",
       "bytes": 47084,
       "voiceKey": "female_historian",
       "badge": "Franz von Papen’s Infamous Boast…",
       "updatedAt": "2026-11-30T00:06:29.120Z"
     },
-    "lesson_8_sB": {
+    "lesson_8_sC": {
       "hash": "7163c7286a4dac54",
       "bytes": 90764,
       "voiceKey": "male_historian",
@@ -155,7 +155,7 @@
       "badge": "The German Armed Forces Personal…",
       "updatedAt": "2026-11-30T00:06:13.695Z"
     },
-    "lesson_9_sB": {
+    "lesson_9_sA": {
       "hash": "024c58f7b05155ba",
       "bytes": 90860,
       "voiceKey": "male_historian",
@@ -176,7 +176,7 @@
       "badge": "A Hamburg Survivor Recalls the J…",
       "updatedAt": "2026-11-30T00:06:14.551Z"
     },
-    "lesson_10_sC": {
+    "lesson_10_sB": {
       "hash": "d8117d55678c1fdf",
       "bytes": 111212,
       "voiceKey": "male_historian",
@@ -190,7 +190,7 @@
       "badge": "A Former BDM Girl Recalls Her Mi…",
       "updatedAt": "2026-11-30T00:06:14.967Z"
     },
-    "lesson_12_sA": {
+    "lesson_12_sD": {
       "hash": "eb3ac8c35a452ad4",
       "bytes": 90188,
       "voiceKey": "female_historian",

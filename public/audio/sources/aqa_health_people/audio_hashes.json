@@ -99,13 +99,6 @@
       "badge": "Henry Knighton’s Chronicle on th…",
       "updatedAt": "2026-12-02T00:18:26.257Z"
     },
-    "lesson_5_sC": {
-      "hash": "04ed2ad9cc65b09f",
-      "bytes": 120332,
-      "voiceKey": "female_historian",
-      "badge": "Ambroise Paré Recalls Running Ou…",
-      "updatedAt": "2026-12-02T00:18:31.159Z"
-    },
     "lesson_6_sB": {
       "hash": "acab05bfe61dcdc6",
       "bytes": 126572,
@@ -155,20 +148,6 @@
       "badge": "Petition Against the Compulsory…",
       "updatedAt": "2026-12-02T00:18:28.349Z"
     },
-    "lesson_10_sC": {
-      "hash": "9c181ada1788f26e",
-      "bytes": 99116,
-      "voiceKey": "male_historian",
-      "badge": "Dr Henry Bastian Defends Spontan…",
-      "updatedAt": "2026-12-02T00:18:17.717Z"
-    },
-    "lesson_10_sD": {
-      "hash": "6954992c41e02c81",
-      "bytes": 85676,
-      "voiceKey": "male_historian",
-      "badge": "Paul Ehrlich Explains the Concep…",
-      "updatedAt": "2026-12-02T00:18:18.074Z"
-    },
     "lesson_11_sC": {
       "hash": "553fd169c8bb9566",
       "bytes": 104012,
@@ -210,6 +189,27 @@
       "voiceKey": "male_historian",
       "badge": "British Medical Association Lead…",
       "updatedAt": "2026-12-02T00:18:10.955Z"
+    },
+    "lesson_5_sC": {
+      "hash": "04ed2ad9cc65b09f",
+      "bytes": 120332,
+      "voiceKey": "female_historian",
+      "badge": "Ambroise Paré Recalls Running Ou…",
+      "updatedAt": "2026-12-02T00:18:31.159Z"
+    },
+    "lesson_10_sD": {
+      "hash": "9c181ada1788f26e",
+      "bytes": 99116,
+      "voiceKey": "male_historian",
+      "badge": "Dr Henry Bastian Defends Spontan…",
+      "updatedAt": "2026-12-02T00:18:17.717Z"
+    },
+    "lesson_10_sE": {
+      "hash": "6954992c41e02c81",
+      "bytes": 85676,
+      "voiceKey": "male_historian",
+      "badge": "Paul Ehrlich Explains the Concep…",
+      "updatedAt": "2026-12-02T00:18:18.074Z"
     }
   }
 }
