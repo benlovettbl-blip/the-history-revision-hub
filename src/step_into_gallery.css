@@ -1,0 +1,245 @@
+/* HistoryStep: Step Into — Global Showcase Gallery & Full-Viewport Player Overlay */
+
+.hh-si-gallery-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at 18% 8%, rgba(212, 175, 55, 0.08), transparent 44%), #0b111e;
+  color: #f8fafc;
+  padding: 28px clamp(16px, 3vw, 40px) 48px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.hh-si-gallery-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hh-si-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-si-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fde68a;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+}
+
+.hh-si-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.hh-si-sub {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+
+.hh-si-featured-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  background: #0f172a;
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+}
+
+.hh-si-featured-media {
+  position: relative;
+  min-height: 290px;
+  background: #070b14;
+  overflow: hidden;
+}
+
+.hh-si-featured-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hh-si-era-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(10, 16, 29, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.hh-si-featured-body {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hh-si-card-heading {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.55rem;
+  color: #ffffff;
+}
+
+.hh-si-card-sub {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fde68a;
+}
+
+.hh-si-card-copy {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+
+.hh-si-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.hh-si-tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #e2e8f0;
+}
+
+.hh-si-tag.is-exam {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+}
+
+.hh-si-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.hh-si-launch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid #f5c85c;
+  background: linear-gradient(135deg, #d4af37, #b89020);
+  color: #0b111e;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.28);
+}
+
+.hh-si-launch-btn:hover {
+  filter: brightness(1.06);
+}
+
+.hh-si-site-jump-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hh-si-jump-chip {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hh-si-jump-chip:hover {
+  border-color: rgba(212, 175, 55, 0.65);
+  color: #fde68a;
+}
+
+.hh-si-roadmap-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+/* Full-Viewport Overlay Player */
+.hh-si-player-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #0b111e;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.hh-si-player-mount {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hh-si-player-loading {
+  margin: auto;
+  padding: 24px;
+  font-size: 0.95rem;
+  color: #fde68a;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .hh-si-featured-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hh-si-featured-media {
+    min-height: 210px;
+  }
+}

@@ -864,40 +864,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       lesson.title ||
       ''
   );
-  const cameoImageUrl = iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo, unitId) : '';
-  const normOcrBase = (p) =>
-    String(p || '')
-      .split('?')[0]
-      .split('#')[0]
-      .trim()
-      .toLowerCase()
-      .split('/')
-      .pop();
-  const cameoNotBanner = Boolean(
-    cameoImageUrl &&
-      (!resolvedHeroImage ||
-        cameoImageUrl.split('?')[0].toLowerCase() !== resolvedHeroImage.split('?')[0].toLowerCase()),
-  );
-  const safeCameoAlt = esc(iconicVisuals.cameoAlt || lesson.title || '');
-
   const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lid}_banner`);
-  const cameoTour = cameoNotBanner
-    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lid}_cameo`, { unitId, lessonId: lid })
-    : null;
-  const ocrLessonMediaBases = new Set();
-  blocks.forEach((b) => {
-    if (!b) return;
-    if (b.image) ocrLessonMediaBases.add(normOcrBase(b.image));
-    if (Array.isArray(b.images)) b.images.forEach((im) => im && ocrLessonMediaBases.add(normOcrBase(im.src || im.image || im)));
-  });
-  sources.forEach((s) => {
-    if (!s) return;
-    [s.obverse_image, s.image, s.src, s.reverse_image].forEach((im) => {
-      if (im) ocrLessonMediaBases.add(normOcrBase(im));
-    });
-  });
-  const cameoBaseOcr = normOcrBase((cameoTour && cameoTour.image) || cameoImageUrl);
-  const cameoMatchesOcrLessonMedia = Boolean(cameoBaseOcr && ocrLessonMediaBases.has(cameoBaseOcr));
   const flagshipFallbackTour =
     !bannerTour
       ? sources
@@ -913,7 +880,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       : null;
   const primaryHeroTour = bannerTour || flagshipFallbackTour;
   const bannerSolemn = primaryHeroTour ? isSolemnTour(primaryHeroTour, unitId) : false;
-  const cameoSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
 
   const ocrHeroBgStyle = resolvedHeroImage
     ? `background: linear-gradient(90deg, rgba(28, 12, 6, 0.92) 0%, rgba(28, 12, 6, 0.74) 55%, rgba(15, 23, 42, 0.34) 100%), linear-gradient(to top, rgba(15, 23, 42, 0.90) 0%, rgba(28, 12, 6, 0.32) 60%, rgba(15, 23, 42, 0.18) 100%), #1c0c06 url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat;`
@@ -990,13 +956,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           <button type="button" class="ocr-dock-btn" onclick="window.openOcrVaultFromLesson('')">
             <i class="fa-solid fa-scroll"></i> <span>${isDepth ? `Set Sources (${sources.length})` : `Authors`}</span>
           </button>
-          ${
-            cameoTour && !cameoMatchesOcrLessonMedia
-              ? `<button type="button" class="ocr-dock-btn" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" title="${safeCameoAlt} — ${cameoSolemn ? 'Archival Context' : 'Closer Look Audio'}">
-              <i class="fa-solid fa-headphones" style="color:${cameoSolemn ? '#475569' : '#d97706'};"></i> <span>${cameoSolemn ? 'Archival Context' : 'Closer Look'}</span>
-            </button>`
-              : ''
-          }
           ${
             isStaffModeActive()
               ? `<button type="button" class="ocr-dock-btn" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${esc(unitId)}', ${Number(window.currentLessonIndex || 0)})">

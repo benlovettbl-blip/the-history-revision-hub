@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-18T09:36:09.494Z",
+  "updatedAt": "2026-12-18T10:05:38.853Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -200853,6 +200853,48 @@
       "bytes": 195020,
       "mtimeMs": 1797556463785,
       "uploadedAt": "2026-12-18T01:16:43.447Z"
+    },
+    "audio/museum_tours/ks2ww2_03.mp3": {
+      "sha256": "6e1c80ae4de28ebba1decdf04fa849005e999f9655e2bdce31772eea4e737002",
+      "md5": "28600ddf056dd0f6d3e2a16072347562",
+      "bytes": 245180,
+      "mtimeMs": 1797588276849,
+      "uploadedAt": "2026-12-18T10:05:38.703Z"
+    },
+    "audio/museum_tours/ks2ww2_06.mp3": {
+      "sha256": "afcfe1162ba052057ee15ce3399e28ed5b0d54c9cd050602c5368686a199c5d3",
+      "md5": "abefdc9a28476a73f7eba7a4abf39a97",
+      "bytes": 292988,
+      "mtimeMs": 1797588315210,
+      "uploadedAt": "2026-12-18T10:05:38.707Z"
+    },
+    "audio/museum_tours/ks2ww2_02.mp3": {
+      "sha256": "43e0a64a625cc0d7ef49bf0e28813cde16dbc0e2c5bfd20694bb7187dc184fe0",
+      "md5": "56b05926f51b512b3d2d3b6b25cddd80",
+      "bytes": 261452,
+      "mtimeMs": 1797588265607,
+      "uploadedAt": "2026-12-18T10:05:38.720Z"
+    },
+    "audio/museum_tours/ks2ww2_01.mp3": {
+      "sha256": "c63e6ed9fe2af5a12abcbf88ca0bdedd0e4677175f6495fea497aa28dd860c40",
+      "md5": "5716cb88de786ce1eda63263027cb58b",
+      "bytes": 278012,
+      "mtimeMs": 1797588253198,
+      "uploadedAt": "2026-12-18T10:05:38.764Z"
+    },
+    "audio/museum_tours/ks2ww2_04.mp3": {
+      "sha256": "7b17fb74a3c33a95f6133d60e38f886f20300635ad51067f894ac03b383a7f2e",
+      "md5": "8c07c9432abd2cb86abbd5b778e40923",
+      "bytes": 260732,
+      "mtimeMs": 1797588288732,
+      "uploadedAt": "2026-12-18T10:05:38.765Z"
+    },
+    "audio/museum_tours/ks2ww2_05.mp3": {
+      "sha256": "ad991ae0daddc844e0d2aa90f308b08ab53c00a89f445719e91656300785146d",
+      "md5": "40db5ab60340a2ce9b80d98768d15a51",
+      "bytes": 254396,
+      "mtimeMs": 1797588301353,
+      "uploadedAt": "2026-12-18T10:05:38.853Z"
     }
   }
 }

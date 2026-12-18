@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "s05_v1": {
+      "hash": "d57f92d6e9e883e3",
+      "bytes": 52364,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:58:54.121Z"
+    },
+    "s01_b2": {
+      "hash": "f3c371ef721de9dd",
+      "bytes": 42188,
+      "voiceKey": "rev_female_modern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:03.285Z"
+    },
+    "s03_b2": {
+      "hash": "3f51f8986b9378f9",
+      "bytes": 54572,
+      "voiceKey": "rev_female_modern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:03.480Z"
+    },
+    "s01_v2": {
+      "hash": "00138775ac6bd12a",
+      "bytes": 73676,
+      "voiceKey": "ww1_indian_sepoy",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:03.933Z"
+    },
+    "s03_v2": {
+      "hash": "abea5a35db1eba81",
+      "bytes": 108044,
+      "voiceKey": "ww1_british_woman",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:04.684Z"
+    },
+    "s05_v2": {
+      "hash": "20d2a5575045f7fc",
+      "bytes": 98252,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:05.303Z"
+    },
+    "s06_v1": {
+      "hash": "01984d5075e794c2",
+      "bytes": 86828,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:05.551Z"
+    },
+    "s01_v1": {
+      "hash": "2e13c908878db143",
+      "bytes": 78188,
+      "voiceKey": "ww1_german_voice",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:05.894Z"
+    },
+    "s02_v1": {
+      "hash": "37b6c4910584b147",
+      "bytes": 91340,
+      "voiceKey": "ww1_german_voice",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:06.146Z"
+    },
+    "s02_v2": {
+      "hash": "424cee1d2c5f3844",
+      "bytes": 70412,
+      "voiceKey": "ww1_british_officer",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:06.645Z"
+    },
+    "s03_v1": {
+      "hash": "6dee285f2fed2b7a",
+      "bytes": 87212,
+      "voiceKey": "ww1_british_officer",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:06.918Z"
+    },
+    "s04_v1": {
+      "hash": "e377e4b9d42b7083",
+      "bytes": 82220,
+      "voiceKey": "ww1_british_officer",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:07.164Z"
+    },
+    "s04_v2": {
+      "hash": "b63b07250cb06945",
+      "bytes": 61388,
+      "voiceKey": "ww1_british_officer",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T15:59:07.410Z"
+    },
+    "s01_b1": {
+      "hash": "0fe0b7aad1bf86e4",
+      "bytes": 67916,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:06.095Z"
+    },
+    "s01_b3": {
+      "hash": "451c54ec8e3726fd",
+      "bytes": 48332,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:06.306Z"
+    },
+    "s02_b1": {
+      "hash": "c06e3c8df7c8011a",
+      "bytes": 65228,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T20:20:04.065Z"
+    },
+    "s02_b2": {
+      "hash": "1842b94f6ea2487d",
+      "bytes": 58220,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:06.746Z"
+    },
+    "s02_b3": {
+      "hash": "9ba5d467d3d851a5",
+      "bytes": 63020,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:06.950Z"
+    },
+    "s03_b1": {
+      "hash": "d8c4b14609be5fee",
+      "bytes": 70796,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T20:20:04.300Z"
+    },
+    "s03_b3": {
+      "hash": "d82cf35a7c71875b",
+      "bytes": 54668,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:07.309Z"
+    },
+    "s04_b1": {
+      "hash": "22abb115be79e20b",
+      "bytes": 71948,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T20:20:04.507Z"
+    },
+    "s04_b2": {
+      "hash": "1220c2ce0c6b4d46",
+      "bytes": 62540,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:07.725Z"
+    },
+    "s04_b3": {
+      "hash": "f61a66bbe3fd47d5",
+      "bytes": 52748,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:07.938Z"
+    },
+    "s05_b1": {
+      "hash": "c66f78f052780d69",
+      "bytes": 48524,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T20:20:04.716Z"
+    },
+    "s05_b2": {
+      "hash": "08e49837979e58ce",
+      "bytes": 58796,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:08.335Z"
+    },
+    "s05_b3": {
+      "hash": "544b943bfc7c390a",
+      "bytes": 81452,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:08.560Z"
+    },
+    "s06_b1": {
+      "hash": "27db2210982d4829",
+      "bytes": 71756,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T20:20:04.945Z"
+    },
+    "s06_b2": {
+      "hash": "709ae7396fb2cd53",
+      "bytes": 67340,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:08.967Z"
+    },
+    "s06_b3": {
+      "hash": "4d123a2763481487",
+      "bytes": 60428,
+      "voiceKey": "rev_male_northern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:16:09.150Z"
+    },
+    "s06_v2": {
+      "hash": "00934f38ec6b92e7",
+      "bytes": 68588,
+      "voiceKey": "ww1_british_officer",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-17T16:46:46.288Z"
+    }
+  }
+}

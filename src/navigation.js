@@ -2530,8 +2530,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await renderMasterpieceView();
   } else if (viewName === 'step-into') {
-    const { renderStepIntoGalleryView } = await import('./step_into_gallery.js');
-    await renderStepIntoGalleryView(options || {});
+    const { renderStepIntoView } = await import('./step_into_gallery.js');
+    await renderStepIntoView(options || {});
   } else if (viewName === 'reader' || viewName === 'textbook-reader') {
     const unitTarget =
       (param && typeof param === 'string' && param.split(':')[0]) ||

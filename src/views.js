@@ -784,17 +784,19 @@ export function renderDashboard() {
   let pendingGalleryKs2Flag = initialKs2Calm;
 
   const syncGallerySidebarVisibility = (ks2OnlyFlag) => {
-    const navGallery = document.getElementById('nav-masterpiece');
-    if (!navGallery) return;
-    if (ks2OnlyFlag) {
-      navGallery.dataset.hhHiddenByKs2 = '1';
-      navGallery.style.display = 'none';
-    } else {
-      delete navGallery.dataset.hhHiddenByKs2;
-      if (navGallery.dataset.hhHiddenBySchool !== '1') {
-        navGallery.style.display = '';
+    ['nav-masterpiece', 'nav-step-into'].forEach((id) => {
+      const navEl = document.getElementById(id);
+      if (!navEl) return;
+      if (ks2OnlyFlag) {
+        navEl.dataset.hhHiddenByKs2 = '1';
+        navEl.style.display = 'none';
+      } else {
+        delete navEl.dataset.hhHiddenByKs2;
+        if (navEl.dataset.hhHiddenBySchool !== '1') {
+          navEl.style.display = '';
+        }
       }
-    }
+    });
   };
 
   syncGallerySidebarVisibility(initialKs2Calm);

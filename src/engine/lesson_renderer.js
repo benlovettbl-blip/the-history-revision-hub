@@ -900,29 +900,7 @@ export function renderLesson(lesson) {
     .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
     .trim();
   const iconicVisuals = getIconicLessonVisuals(unitId, lesson);
-  const cameoImageUrl =
-    iconicVisuals && iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo) : '';
-  const normMediaBase = (p) =>
-    String(p || '')
-      .split('?')[0]
-      .split('#')[0]
-      .trim()
-      .toLowerCase()
-      .split('/')
-      .pop();
-  const cameoNotBanner = Boolean(
-    cameoImageUrl &&
-      (!resolvedHeroImage ||
-        cameoImageUrl.split('?')[0].toLowerCase() !== resolvedHeroImage.split('?')[0].toLowerCase()),
-  );
-  const cameoTour = cameoNotBanner
-    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${activeLessonId}_cameo`, {
-        unitId,
-        lessonId: activeLessonId,
-      })
-    : null;
   const lessonMasterpieces = getMasterpiecesForLesson(unitId, lesson.id);
-  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
   const formatTourDurationShort = (tour) => {
     const secs = Number(tour && tour.durationSec);
     if (!Number.isFinite(secs) || secs <= 0) return '';
@@ -931,63 +909,6 @@ export function renderLesson(lesson) {
     const s = total % 60;
     return `${m}:${s < 10 ? '0' : ''}${s}`;
   };
-  const cameoDurLabel = formatTourDurationShort(cameoTour);
-  const cameoShortName =
-    cameoTour && cameoTour.shortTitle && String(cameoTour.shortTitle).trim()
-      ? String(cameoTour.shortTitle).trim()
-      : String(
-          (cameoTour && cameoTour.title) ||
-            (iconicVisuals && iconicVisuals.cameoAlt) ||
-            'Closer Look',
-        )
-          .replace(/\s*\([^)]*\)\s*/g, ' ')
-          .replace(/\s+(?:—|–|-)\s+.*$/, '')
-          .replace(/\s*(?:—|:).*$/, '')
-          .replace(/\s{2,}/g, ' ')
-          .trim();
-  const safeCameoAlt = String((iconicVisuals && iconicVisuals.cameoAlt) || cleanLessonHeading).replace(/"/g, '&quot;');
-  const cameoMatchedMp = cameoTour
-    ? findMasterpieceByExactImagePath(cameoTour.image) || findMasterpieceByExactImagePath(cameoImageUrl)
-    : null;
-  const cameoSupersededByMasterpiece = Boolean(
-    cameoMatchedMp && lessonMasterpieces.some((mp) => mp.id === cameoMatchedMp.id),
-  );
-  const lessonMediaBases = new Set();
-  const addMediaBase = (imgPath) => {
-    const b = normMediaBase(imgPath);
-    if (b) lessonMediaBases.add(b);
-  };
-  (Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : []).forEach((b) => {
-    if (!b) return;
-    if (b.image) addMediaBase(b.image);
-    if (Array.isArray(b.images)) b.images.forEach((im) => im && addMediaBase(im.src || im.image || im));
-    if (b.stage_hook_map) addMediaBase(b.stage_hook_map.image || b.stage_hook_map.src || b.stage_hook_map.image_url);
-    if (b.slide_compare) {
-      addMediaBase(b.slide_compare.before?.image || b.slide_compare.before?.src || b.slide_compare.before_image);
-      addMediaBase(b.slide_compare.after?.image || b.slide_compare.after?.src || b.slide_compare.after_image);
-    }
-    if (Array.isArray(b.sources)) {
-      b.sources.forEach((s) => {
-        if (!s) return;
-        addMediaBase(s.image || s.src || s.source || s.obverse_image);
-        addMediaBase(s.perspective_pair?.side_a?.image || s.perspective_pair?.side_a?.src);
-        addMediaBase(s.perspective_pair?.side_b?.image || s.perspective_pair?.side_b?.src);
-      });
-    }
-    if (b.source) {
-      addMediaBase(b.source.image || b.source.src || b.source.source || b.source.obverse_image);
-      addMediaBase(b.source.perspective_pair?.side_a?.image || b.source.perspective_pair?.side_a?.src);
-      addMediaBase(b.source.perspective_pair?.side_b?.image || b.source.perspective_pair?.side_b?.src);
-    }
-  });
-  (Array.isArray(lesson.sources) ? lesson.sources : []).forEach((s) => {
-    if (!s) return;
-    addMediaBase(s.image || s.src || s.source || s.obverse_image);
-    addMediaBase(s.perspective_pair?.side_a?.image || s.perspective_pair?.side_a?.src);
-    addMediaBase(s.perspective_pair?.side_b?.image || s.perspective_pair?.side_b?.src);
-  });
-  const cameoBase = normMediaBase((cameoTour && cameoTour.image) || cameoImageUrl);
-  const cameoMatchesLessonMedia = Boolean(cameoBase && lessonMediaBases.has(cameoBase));
 
   let hasPupilStudyTools = false;
   const resourcesMenuHtml = isTrip
@@ -1060,11 +981,6 @@ export function renderLesson(lesson) {
           );
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
-          );
-        }
-        if (cameoTour && !cameoMatchesLessonMedia && !cameoSupersededByMasterpiece) {
-          studyItems.push(
-            `<button type="button" class="hh-menu-item hh-menu-cameo-item${cameoTourSolemn ? ' is-solemn' : ''}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" title="${safeCameoAlt}"><i class="fa-solid fa-headphones" style="color: ${cameoTourSolemn ? '#475569' : '#d97706'};"></i> <span>${cameoTourSolemn ? 'Archival Context' : 'Closer Look Audio'}: ${cameoShortName}${cameoDurLabel ? ` (${cameoDurLabel})` : ''}</span></button>`,
           );
         }
 

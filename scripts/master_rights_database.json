@@ -103856,7 +103856,7 @@
       "key_stage": "KS3 & GCSE (Fieldwork / Western Front)",
       "exam_board": "Edexcel 1HI0 (Medicine KT5) / AQA 8145 (Conflict WW1) / KS3",
       "total_lessons": 6,
-      "total_sources": 15,
+      "total_sources": 20,
       "sources": [
         {
           "lesson_num": 0,
@@ -103871,6 +103871,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.nationalarchives.gov.uk/",
           "asset_path": "/images/step_into/ypres/ypres_1917_salient_crop.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Salient Overview: Offline Copernicus DEM Topographic Locator",
+          "source_id": "Locator Map",
+          "artifact_title": "Topographic relief locator map of the Ypres Salient (Ypres basin, Yser Canal, Passchendaele & Gheluvelt Ridges)",
+          "date": "2026 (Original GIS cartography from ESA Copernicus DEM GLO-90)",
+          "creator": "HistoryStep Cartography",
+          "repository": "HistoryStep Cartographic Archive / Copernicus Data Space Ecosystem (ESA)",
+          "accession_id": "HistoryStep GIS-LOC-YPRES-01 (ESA Copernicus DEM GLO-90)",
+          "rights_status": "Hub IP Original Cartography + ESA Copernicus DEM (Free & Open Commercial Licence)",
+          "commercial_use_permitted": true,
+          "source_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+          "asset_path": "/images/step_into/ypres/ypres_topo_locator.png"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Salient Overview: Western Front Regional Context Map (Belgium & France)",
+          "source_id": "Regional Map",
+          "artifact_title": "Regional context map of Belgium, Northern France, England, and the English Channel showing Ypres along the 1914-18 Western Front",
+          "date": "2026 (Original GIS cartography from Natural Earth 10m Public Domain)",
+          "creator": "HistoryStep Cartography",
+          "repository": "HistoryStep Cartographic Archive / Natural Earth 10m",
+          "accession_id": "HistoryStep GIS-REG-YPRES-01 (Natural Earth 10m)",
+          "rights_status": "Hub IP Original Cartography + Natural Earth 10m (Public Domain)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/step_into/ypres/ypres_western_front_context.png"
         },
         {
           "lesson_num": 1,
@@ -104067,14 +104095,58 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.iwm.org.uk/collections/item/object/205244586",
           "asset_path": "/images/aerial_trench_ypres.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Site 5: Tyne Cot Cemetery & Langemark Contrast",
+          "source_id": "Cutaway Compare",
+          "artifact_title": "Flat Belgian granite group grave markers under trees at Langemark German War Cemetery, Belgium",
+          "date": "Contemporary photograph",
+          "creator": "Nancy W. Beach",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Langemark_flat_grave_markers.jpg",
+          "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Langemark_flat_grave_markers.jpg",
+          "asset_path": "/images/step_into/ypres/langemark_german_cemetery.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Site 5: Tyne Cot Cemetery (Captured German Pillbox)",
+          "source_id": "Beat 2 Cutaway (Left)",
+          "artifact_title": "Reinforced German concrete pillbox of the Flandern I Stellung surviving among Portland stone Commonwealth headstones inside Tyne Cot Cemetery, Passendale",
+          "date": "Contemporary photograph",
+          "creator": "Hannelore Decoodt (Flanders Heritage / Onroerend Erfgoed)",
+          "repository": "Wikimedia Commons / Flanders Heritage Agency",
+          "accession_id": "Commons: File:Passendale_Tynecotstraat_znr_noordelijke_bunker_-_3860_-_onroerenderfgoed.jpg",
+          "rights_status": "CC BY 4.0 (Creative Commons Attribution 4.0)",
+          "commercial_use_permitted": true,
+          "eyes_first_verified": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Passendale_Tynecotstraat_znr_noordelijke_bunker_-_3860_-_onroerenderfgoed.jpg",
+          "asset_path": "/images/step_into/ypres/tyne_cot_pillbox.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Site 5: Tyne Cot Cemetery (Central Blockhouse Plaque)",
+          "source_id": "Beat 2 Cutaway (Right)",
+          "artifact_title": "Base of the Cross of Sacrifice encasing the central German concrete blockhouse at Tyne Cot Cemetery, with bronze wreath viewing aperture and commemorative inscription ('Captured by the 3rd Australian Division 4th October 1917')",
+          "date": "Contemporary photograph",
+          "creator": "Thomas Quine",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Tyne_Cot_blockhouse_(16655542119).jpg",
+          "rights_status": "CC BY 2.0 (Creative Commons Attribution 2.0 Generic)",
+          "commercial_use_permitted": true,
+          "eyes_first_verified": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tyne_Cot_blockhouse_(16655542119).jpg",
+          "asset_path": "/images/step_into/ypres/tyne_cot_cross_blockhouse.jpg"
         }
       ]
     }
   },
   "total_units": 62,
-  "total_sources": 7445,
+  "total_sources": 7447,
   "total_lessons": 529,
-  "total_registered_sources": 7445,
+  "total_registered_sources": 7447,
   "last_audit": "2026-12-17T16:46:34.404Z",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HistoryStep: Step Into — Ypres Prototype</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/fonts/app-fonts.css" />
+    <link rel="stylesheet" href="/fonts/editorial-fonts.css" />
+    <link rel="stylesheet" href="/src/engine/step_into_engine.css" />
+  </head>
+  <body style="margin:0;background:#0b111e;color:#f8fafc;">
+    <div id="step-into-root" class="si-root">
+      <div style="max-width:680px;margin:48px auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#cbd5e1;">
+        Loading <strong>Step Into: Ypres</strong> prototype&hellip;
+      </div>
+    </div>
+
+    <script type="module">
+      const root = document.getElementById('step-into-root');
+      if (window.location.protocol === 'file:') {
+        root.innerHTML =
+          '<div style="max-width:640px;margin:48px auto;padding:24px;background:#1a2336;border:1px solid #d4af37;border-radius:12px;font-family:Inter,sans-serif;">' +
+          '<h2 style="margin-top:0;color:#f5c85c;">Run via Vite Dev Server</h2>' +
+          '<p>This isolated prototype uses ES modules and JSON data. Start Vite (<code>npm run dev</code>) and open <code>/step_into_ypres_prototype.html</code>.</p>' +
+          '</div>';
+      } else {
+        import('/src/engine/step_into_engine.js')
+          .then(async ({ StepIntoEngine }) => {
+            const res = await fetch('/data/step_into/ypres.json');
+            if (!res.ok) throw new Error(`HTTP ${res.status} loading ypres.json`);
+            const data = await res.json();
+            new StepIntoEngine(root, data);
+          })
+          .catch((err) => {
+            root.innerHTML =
+              '<div style="max-width:640px;margin:48px auto;padding:24px;background:#2a1215;border:1px solid #f87171;border-radius:12px;font-family:Inter,sans-serif;">' +
+              '<h2 style="margin-top:0;color:#fca5a5;">Prototype Load Error</h2>' +
+              '<pre style="white-space:pre-wrap;color:#fecaca;">' +
+              String(err && err.stack ? err.stack : err) +
+              '</pre></div>';
+          });
+      }
+    </script>
+  </body>
+</html>
