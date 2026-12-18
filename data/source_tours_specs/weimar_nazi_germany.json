@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "weimar_l1_source_b"
+        "weimar_l1_source_a"
       ],
       "matchImageSubstrings": [
         "weimar_spartacist_barricades_rolls_1919"
@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l2_source_c"
+        "weimar_l2_source_e"
       ],
       "matchImageSubstrings": [
         "weimar_hyperinflation_note"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l4_source_a"
+        "weimar_l4_source_d"
       ],
       "matchImageSubstrings": [
         "weimar_otto_dix_skat_players_1920"
@@ -574,7 +574,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "weimar_l5_source_b"
+        "weimar_l5_source_e"
       ],
       "matchImageSubstrings": [
         "hitler_munich_1920s"
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l6_source_d"
+        "weimar_l6_source_b"
       ],
       "matchImageSubstrings": [
         "weimar_munich_putsch_marienplatz_1923"
@@ -818,7 +818,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "weimar_l7_source_a"
+        "weimar_l7_source_d"
       ],
       "matchImageSubstrings": [
         "nazi_poster_our_last_hope"
@@ -940,7 +940,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l8_source_a"
+        "weimar_l8_source_e"
       ],
       "matchImageSubstrings": [
         "papen_hitler_cartoon"
@@ -1308,7 +1308,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "weimar_l11_source_a"
+        "weimar_l11_source_b"
       ],
       "matchImageSubstrings": [
         "wng_l11_s1_volksempfaenger_ve301_hires"
@@ -1430,7 +1430,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l12_source_c"
+        "weimar_l12_source_a"
       ],
       "matchImageSubstrings": [
         "reclam_tarnschrift_1935"
@@ -1674,7 +1674,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "weimar_l14_source_a"
+        "weimar_l14_source_b"
       ],
       "matchImageSubstrings": [
         "wng_kt4_l14_s2_bdm_sportfest_1937"
@@ -1796,7 +1796,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "weimar_l15_source_a"
+        "weimar_l15_source_d"
       ],
       "matchImageSubstrings": [
         "kdf_emblem_symbol_1938"

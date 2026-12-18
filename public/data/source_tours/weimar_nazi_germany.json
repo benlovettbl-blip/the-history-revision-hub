@@ -425,7 +425,7 @@
         "question": "What does a street barricade photo reveal about Weimar’s early fragility that election tallies cannot show?"
       },
       "matchSourceIds": [
-        "weimar_l1_source_b"
+        "weimar_l1_source_a"
       ],
       "matchImageSubstrings": [
         "weimar_spartacist_barricades_rolls_1919"
@@ -564,7 +564,7 @@
         "question": "Why did seeing everyday banknotes lose value faster than printers could re-ink them leave lasting political bitterness?"
       },
       "matchSourceIds": [
-        "weimar_l2_source_c"
+        "weimar_l2_source_e"
       ],
       "matchImageSubstrings": [
         "weimar_hyperinflation_note"
@@ -842,7 +842,7 @@
         "question": "Why did modernist art like Dix’s provoke both Weimar conservatives and later Nazi cultural censors?"
       },
       "matchSourceIds": [
-        "weimar_l4_source_a"
+        "weimar_l4_source_d"
       ],
       "matchImageSubstrings": [
         "weimar_otto_dix_skat_players_1920"
@@ -981,7 +981,7 @@
         "question": "Why was this early tavern photograph preserved carefully by Hitler’s personal photographer before the 1923 putsch?"
       },
       "matchSourceIds": [
-        "weimar_l5_source_b"
+        "weimar_l5_source_e"
       ],
       "matchImageSubstrings": [
         "hitler_munich_1920s"
@@ -1120,7 +1120,7 @@
         "question": "What does the quiet reaction of Munich’s street crowd suggest about Nazi support in November 1923?"
       },
       "matchSourceIds": [
-        "weimar_l6_source_d"
+        "weimar_l6_source_b"
       ],
       "matchImageSubstrings": [
         "weimar_munich_putsch_marienplatz_1923"
@@ -1259,7 +1259,7 @@
         "question": "Why did leaving out concrete economic policies make this emotional poster appeal to conflicting groups of voters?"
       },
       "matchSourceIds": [
-        "weimar_l7_source_a"
+        "weimar_l7_source_d"
       ],
       "matchImageSubstrings": [
         "nazi_poster_our_last_hope"
@@ -1398,7 +1398,7 @@
         "question": "How far does a British magazine cartoon capture the fatal miscalculation made by Germany’s conservative elites?"
       },
       "matchSourceIds": [
-        "weimar_l8_source_a"
+        "weimar_l8_source_e"
       ],
       "matchImageSubstrings": [
         "papen_hitler_cartoon"
@@ -1817,7 +1817,7 @@
         "question": "Why must historians treat household radio ownership figures carefully when judging genuine popular belief in Nazism?"
       },
       "matchSourceIds": [
-        "weimar_l11_source_a"
+        "weimar_l11_source_b"
       ],
       "matchImageSubstrings": [
         "wng_l11_s1_volksempfaenger_ve301_hires"
@@ -1956,7 +1956,7 @@
         "question": "What does the extreme disguise of this pamphlet reveal about the real reach of Gestapo surveillance?"
       },
       "matchSourceIds": [
-        "weimar_l12_source_c"
+        "weimar_l12_source_a"
       ],
       "matchImageSubstrings": [
         "reclam_tarnschrift_1935"
@@ -2234,7 +2234,7 @@
         "question": "What hidden boredom or private resentment among German teenagers might a disciplined festival photograph leave out?"
       },
       "matchSourceIds": [
-        "weimar_l14_source_a"
+        "weimar_l14_source_b"
       ],
       "matchImageSubstrings": [
         "wng_kt4_l14_s2_bdm_sportfest_1937"
@@ -2373,7 +2373,7 @@
         "question": "Why was the illusion of worker leisure and fairness just as valuable to the regime as actual holidays?"
       },
       "matchSourceIds": [
-        "weimar_l15_source_a"
+        "weimar_l15_source_d"
       ],
       "matchImageSubstrings": [
         "kdf_emblem_symbol_1938"
