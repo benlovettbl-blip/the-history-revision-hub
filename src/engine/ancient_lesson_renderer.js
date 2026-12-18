@@ -137,31 +137,6 @@ function ensureAncientLessonStyles() {
       position: relative;
       overflow: hidden;
     }
-    .ocr-hero-card.has-ocr-cameo .ocr-hero-body {
-      padding-right: 172px;
-    }
-    .ocr-hero-card .lesson-hero-cameo {
-      z-index: 8;
-    }
-    .ocr-hero-card .lesson-hero-cameo img {
-      max-height: 152px;
-      max-width: 136px;
-      object-fit: cover;
-    }
-    .ocr-hero-card .hrh-mobile-cameo-pill {
-      display: none !important;
-    }
-    @media (max-width: 768px) {
-      .ocr-hero-card .lesson-hero-cameo {
-        display: none !important;
-      }
-      .ocr-hero-card.has-ocr-cameo .ocr-hero-body {
-        padding-right: 0 !important;
-      }
-      .ocr-hero-card .hrh-mobile-cameo-pill {
-        display: inline-flex !important;
-      }
-    }
     .ocr-sticky-dock {
       position: sticky;
       top: 8px;
@@ -866,6 +841,9 @@ export function renderAncientLesson(lesson, unitData, unitId) {
     .slice(0, 6);
 
   const lid = lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`;
+  if (typeof window !== 'undefined') {
+    window.currentLessonId = lid;
+  }
   const iconicVisuals = getIconicLessonVisuals(unitId, lesson) || {};
   const rawBannerPath =
     iconicVisuals.banner ||
@@ -887,17 +865,39 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       ''
   );
   const cameoImageUrl = iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo, unitId) : '';
-  const firstStageImageUrl =
-    blocks[0] && blocks[0].image ? getAssetUrl(blocks[0].image, unitId) : '';
-  const hasHeroCameo = Boolean(
-    cameoImageUrl && cameoImageUrl !== resolvedHeroImage && cameoImageUrl !== firstStageImageUrl
+  const normOcrBase = (p) =>
+    String(p || '')
+      .split('?')[0]
+      .split('#')[0]
+      .trim()
+      .toLowerCase()
+      .split('/')
+      .pop();
+  const cameoNotBanner = Boolean(
+    cameoImageUrl &&
+      (!resolvedHeroImage ||
+        cameoImageUrl.split('?')[0].toLowerCase() !== resolvedHeroImage.split('?')[0].toLowerCase()),
   );
   const safeCameoAlt = esc(iconicVisuals.cameoAlt || lesson.title || '');
 
   const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lid}_banner`);
-  const cameoTour = hasHeroCameo
-    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lid}_cameo`)
+  const cameoTour = cameoNotBanner
+    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lid}_cameo`, { unitId, lessonId: lid })
     : null;
+  const ocrLessonMediaBases = new Set();
+  blocks.forEach((b) => {
+    if (!b) return;
+    if (b.image) ocrLessonMediaBases.add(normOcrBase(b.image));
+    if (Array.isArray(b.images)) b.images.forEach((im) => im && ocrLessonMediaBases.add(normOcrBase(im.src || im.image || im)));
+  });
+  sources.forEach((s) => {
+    if (!s) return;
+    [s.obverse_image, s.image, s.src, s.reverse_image].forEach((im) => {
+      if (im) ocrLessonMediaBases.add(normOcrBase(im));
+    });
+  });
+  const cameoBaseOcr = normOcrBase((cameoTour && cameoTour.image) || cameoImageUrl);
+  const cameoMatchesOcrLessonMedia = Boolean(cameoBaseOcr && ocrLessonMediaBases.has(cameoBaseOcr));
   const flagshipFallbackTour =
     !bannerTour
       ? sources
@@ -919,15 +919,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
     ? `background: linear-gradient(90deg, rgba(28, 12, 6, 0.92) 0%, rgba(28, 12, 6, 0.74) 55%, rgba(15, 23, 42, 0.34) 100%), linear-gradient(to top, rgba(15, 23, 42, 0.90) 0%, rgba(28, 12, 6, 0.32) 60%, rgba(15, 23, 42, 0.18) 100%), #1c0c06 url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat;`
     : '';
 
-  const ocrHeroCameoHtml =
-    hasHeroCameo && cameoTour
-      ? `
-        <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click for Guided Audio Tour" role="button" tabindex="0" style="cursor:pointer;">
-          <img src="${esc(cameoImageUrl)}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" decoding="async" />
-          <span style="position:absolute;bottom:5px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,0.92);color:#fef3c7;border:1px solid #fbbf24;border-radius:999px;padding:2px 8px;font-family:'Inter',sans-serif;font-size:0.65rem;font-weight:800;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(0,0,0,0.55);pointer-events:none;"><i class="fa-solid fa-headphones" style="color:#fbbf24;font-size:0.6rem;"></i> Audio Tour</span>
-        </div>`
-      : '';
-
   const voBindQueue = [];
   const postStage5Organisers = [];
   const lessonSlug = String(lid || `ocr_l_${(window.currentLessonIndex || 0) + 1}`).replace(/[^a-zA-Z0-9_-]/g, '-');
@@ -935,7 +926,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   const html = `
     <div class="ocr-ancient-shell" id="ocr-lesson-root">
       <!-- Classical Hero Header -->
-      <header class="ocr-hero-card${hasHeroCameo && cameoTour ? ' has-ocr-cameo' : ''}" style="${ocrHeroBgStyle}" data-banner-clue="${safeBannerCap}">
+      <header class="ocr-hero-card" style="${ocrHeroBgStyle}" data-banner-clue="${safeBannerCap}">
         <div class="ocr-hero-body" style="position:relative;z-index:4;">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -958,24 +949,12 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             ${esc(lesson.enquiry || lesson.enquiry_question || lesson.title || '')}
           </h1>
           ${
-            primaryHeroTour || cameoTour
+            primaryHeroTour
               ? `<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-                  ${
-                    primaryHeroTour
-                      ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(primaryHeroTour.id)}" style="background:rgba(15,23,42,0.9);color:${bannerSolemn ? '#f1f5f9' : '#fef3c7'};border:1.5px solid ${bannerSolemn ? '#cbd5e1' : '#fbbf24'};border-radius:999px;padding:7px 15px;font-family:'Inter',sans-serif;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,0.45);backdrop-filter:blur(4px);">
-                          <i class="fa-solid fa-headphones" style="color:${bannerSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
-                          <span>${esc(bannerSolemn ? 'Archival Context' : primaryHeroTour.ctaLabel || 'Enter the Scene')}</span>
-                        </button>`
-                      : ''
-                  }
-                  ${
-                    cameoTour
-                      ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" style="background:rgba(15,23,42,0.9);color:${cameoSolemn ? '#f1f5f9' : '#fef3c7'};border:1.5px solid ${cameoSolemn ? '#cbd5e1' : '#fbbf24'};border-radius:999px;padding:7px 13px;font-family:'Inter',sans-serif;font-size:0.79rem;font-weight:800;cursor:pointer;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.45);backdrop-filter:blur(4px);">
-                          <i class="fa-solid fa-user-circle" style="color:${cameoSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
-                          <span>Portrait Clue</span>
-                        </button>`
-                      : ''
-                  }
+                  <button type="button" data-action="open-source-tour" data-tour-id="${esc(primaryHeroTour.id)}" style="background:rgba(15,23,42,0.9);color:${bannerSolemn ? '#f1f5f9' : '#fef3c7'};border:1.5px solid ${bannerSolemn ? '#cbd5e1' : '#fbbf24'};border-radius:999px;padding:7px 15px;font-family:'Inter',sans-serif;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,0.45);backdrop-filter:blur(4px);">
+                    <i class="fa-solid fa-headphones" style="color:${bannerSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
+                    <span>${esc(bannerSolemn ? 'Archival Context' : primaryHeroTour.ctaLabel || 'Enter the Scene')}</span>
+                  </button>
                 </div>`
               : ''
           }
@@ -987,7 +966,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             }
           </div>
         </div>
-        ${ocrHeroCameoHtml}
       </header>
 
       <!-- Sticky 1-Row Classroom Dock -->
@@ -1012,6 +990,13 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           <button type="button" class="ocr-dock-btn" onclick="window.openOcrVaultFromLesson('')">
             <i class="fa-solid fa-scroll"></i> <span>${isDepth ? `Set Sources (${sources.length})` : `Authors`}</span>
           </button>
+          ${
+            cameoTour && !cameoMatchesOcrLessonMedia
+              ? `<button type="button" class="ocr-dock-btn" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" title="${safeCameoAlt} — ${cameoSolemn ? 'Archival Context' : 'Closer Look Audio'}">
+              <i class="fa-solid fa-headphones" style="color:${cameoSolemn ? '#475569' : '#d97706'};"></i> <span>${cameoSolemn ? 'Archival Context' : 'Closer Look'}</span>
+            </button>`
+              : ''
+          }
           ${
             isStaffModeActive()
               ? `<button type="button" class="ocr-dock-btn" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${esc(unitId)}', ${Number(window.currentLessonIndex || 0)})">

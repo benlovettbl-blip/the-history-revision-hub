@@ -93,6 +93,7 @@ import {
   hydrateLessonExtensionSlots,
 } from '../extension_registry.js';
 import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
+import { getStepIntoForLesson } from '../data/step_into_catalog.js';
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -817,6 +818,10 @@ export function renderLesson(lesson) {
   const currentIndex = allUnitLessons.findIndex(
     (l) => l.title === lesson.title || (lesson.id && l.id === lesson.id),
   );
+  const activeLessonId = (lesson && lesson.id) || `lesson_${Math.max(0, currentIndex) + 1}`;
+  if (typeof window !== 'undefined') {
+    window.currentLessonId = activeLessonId;
+  }
   // Guided Reading / Literary Companion is strictly a KS2–KS3 literacy feature (never shown on GCSE units)
   const activeGrList = Array.isArray(activeUnit?.guided_reading) ? activeUnit.guided_reading : [];
   const winGrList = Array.isArray(window.currentUnitData?.guided_reading) ? window.currentUnitData.guided_reading : [];
@@ -890,6 +895,100 @@ export function renderLesson(lesson) {
       ? `<button type="button" class="hh-bar-btn hh-bar-btn-calm no-print${calmActive ? ' is-active' : ''}" onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.hh-bar-btn-calm, .launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });" aria-pressed="${calmActive ? 'true' : 'false'}" title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading"><i class="fa-solid fa-feather-pointed"></i> <span class="hh-bar-lbl-desktop">Calm Read</span><span class="hh-bar-lbl-mobile">Calm</span></button>`
       : '';
 
+  const resolvedHeroImage = getAssetUrl(heroImage);
+  const cleanLessonHeading = (lesson.title || '')
+    .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
+    .trim();
+  const iconicVisuals = getIconicLessonVisuals(unitId, lesson);
+  const cameoImageUrl =
+    iconicVisuals && iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo) : '';
+  const normMediaBase = (p) =>
+    String(p || '')
+      .split('?')[0]
+      .split('#')[0]
+      .trim()
+      .toLowerCase()
+      .split('/')
+      .pop();
+  const cameoNotBanner = Boolean(
+    cameoImageUrl &&
+      (!resolvedHeroImage ||
+        cameoImageUrl.split('?')[0].toLowerCase() !== resolvedHeroImage.split('?')[0].toLowerCase()),
+  );
+  const cameoTour = cameoNotBanner
+    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${activeLessonId}_cameo`, {
+        unitId,
+        lessonId: activeLessonId,
+      })
+    : null;
+  const lessonMasterpieces = getMasterpiecesForLesson(unitId, lesson.id);
+  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
+  const formatTourDurationShort = (tour) => {
+    const secs = Number(tour && tour.durationSec);
+    if (!Number.isFinite(secs) || secs <= 0) return '';
+    const total = Math.round(secs);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return `${m}:${s < 10 ? '0' : ''}${s}`;
+  };
+  const cameoDurLabel = formatTourDurationShort(cameoTour);
+  const cameoShortName =
+    cameoTour && cameoTour.shortTitle && String(cameoTour.shortTitle).trim()
+      ? String(cameoTour.shortTitle).trim()
+      : String(
+          (cameoTour && cameoTour.title) ||
+            (iconicVisuals && iconicVisuals.cameoAlt) ||
+            'Closer Look',
+        )
+          .replace(/\s*\([^)]*\)\s*/g, ' ')
+          .replace(/\s+(?:—|–|-)\s+.*$/, '')
+          .replace(/\s*(?:—|:).*$/, '')
+          .replace(/\s{2,}/g, ' ')
+          .trim();
+  const safeCameoAlt = String((iconicVisuals && iconicVisuals.cameoAlt) || cleanLessonHeading).replace(/"/g, '&quot;');
+  const cameoMatchedMp = cameoTour
+    ? findMasterpieceByExactImagePath(cameoTour.image) || findMasterpieceByExactImagePath(cameoImageUrl)
+    : null;
+  const cameoSupersededByMasterpiece = Boolean(
+    cameoMatchedMp && lessonMasterpieces.some((mp) => mp.id === cameoMatchedMp.id),
+  );
+  const lessonMediaBases = new Set();
+  const addMediaBase = (imgPath) => {
+    const b = normMediaBase(imgPath);
+    if (b) lessonMediaBases.add(b);
+  };
+  (Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : []).forEach((b) => {
+    if (!b) return;
+    if (b.image) addMediaBase(b.image);
+    if (Array.isArray(b.images)) b.images.forEach((im) => im && addMediaBase(im.src || im.image || im));
+    if (b.stage_hook_map) addMediaBase(b.stage_hook_map.image || b.stage_hook_map.src || b.stage_hook_map.image_url);
+    if (b.slide_compare) {
+      addMediaBase(b.slide_compare.before?.image || b.slide_compare.before?.src || b.slide_compare.before_image);
+      addMediaBase(b.slide_compare.after?.image || b.slide_compare.after?.src || b.slide_compare.after_image);
+    }
+    if (Array.isArray(b.sources)) {
+      b.sources.forEach((s) => {
+        if (!s) return;
+        addMediaBase(s.image || s.src || s.source || s.obverse_image);
+        addMediaBase(s.perspective_pair?.side_a?.image || s.perspective_pair?.side_a?.src);
+        addMediaBase(s.perspective_pair?.side_b?.image || s.perspective_pair?.side_b?.src);
+      });
+    }
+    if (b.source) {
+      addMediaBase(b.source.image || b.source.src || b.source.source || b.source.obverse_image);
+      addMediaBase(b.source.perspective_pair?.side_a?.image || b.source.perspective_pair?.side_a?.src);
+      addMediaBase(b.source.perspective_pair?.side_b?.image || b.source.perspective_pair?.side_b?.src);
+    }
+  });
+  (Array.isArray(lesson.sources) ? lesson.sources : []).forEach((s) => {
+    if (!s) return;
+    addMediaBase(s.image || s.src || s.source || s.obverse_image);
+    addMediaBase(s.perspective_pair?.side_a?.image || s.perspective_pair?.side_a?.src);
+    addMediaBase(s.perspective_pair?.side_b?.image || s.perspective_pair?.side_b?.src);
+  });
+  const cameoBase = normMediaBase((cameoTour && cameoTour.image) || cameoImageUrl);
+  const cameoMatchesLessonMedia = Boolean(cameoBase && lessonMediaBases.has(cameoBase));
+
   let hasPupilStudyTools = false;
   const resourcesMenuHtml = isTrip
     ? `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
@@ -961,6 +1060,11 @@ export function renderLesson(lesson) {
           );
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
+          );
+        }
+        if (cameoTour && !cameoMatchesLessonMedia && !cameoSupersededByMasterpiece) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item hh-menu-cameo-item${cameoTourSolemn ? ' is-solemn' : ''}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" title="${safeCameoAlt}"><i class="fa-solid fa-headphones" style="color: ${cameoTourSolemn ? '#475569' : '#d97706'};"></i> <span>${cameoTourSolemn ? 'Archival Context' : 'Closer Look Audio'}: ${cameoShortName}${cameoDurLabel ? ` (${cameoDurLabel})` : ''}</span></button>`,
           );
         }
 
@@ -1042,8 +1146,6 @@ export function renderLesson(lesson) {
   const existingFloatingBtn = document.getElementById('floating-stop-navigator-btn');
   if (existingFloatingBtn) existingFloatingBtn.remove();
 
-  const resolvedHeroImage = getAssetUrl(heroImage);
-
   // Contextual Gallery Launcher Button on Hero Banner (Only shown for authentic historical paintings / artworks)
   let bannerGalleryBtn = '';
   if (resolvedHeroImage) {
@@ -1068,9 +1170,6 @@ export function renderLesson(lesson) {
 
   // Full-Bleed Hero Image (Calibrated Height: 210px for KS2, 192px for Secondary/GCSE panoramic + Split-Hero banners)
   const heroBannerHeight = isKs2 ? '184px' : '174px';
-  const cleanLessonHeading = (lesson.title || '')
-    .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
-    .trim();
 
   const rawBannerCaption =
     (typeof lesson.banner === 'object' && lesson.banner ? lesson.banner.caption : '') ||
@@ -1121,20 +1220,7 @@ export function renderLesson(lesson) {
     ? lessonPrefix
     : `${unitBadgeTitle} &bull; ${heroLessonLabel}`;
 
-  const iconicVisuals = getIconicLessonVisuals(unitId, lesson);
-  const cameoImageUrl =
-    iconicVisuals && iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo) : '';
-  const firstStageImageUrl =
-    lesson.narrative_blocks && lesson.narrative_blocks[0] && lesson.narrative_blocks[0].image
-      ? getAssetUrl(lesson.narrative_blocks[0].image)
-      : '';
-  const hasHeroCameo = Boolean(
-    cameoImageUrl && cameoImageUrl !== resolvedHeroImage && cameoImageUrl !== firstStageImageUrl,
-  );
-
   const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lesson.id}_banner`);
-  const cameoTour = hasHeroCameo ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lesson.id}_cameo`) : null;
-  const lessonMasterpieces = getMasterpiecesForLesson(unitId, lesson.id);
 
   const heroZoomAttrs = bannerTour
     ? ` data-action="open-source-tour" data-tour-id="${bannerTour.id}" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
@@ -1160,39 +1246,15 @@ export function renderLesson(lesson) {
     ? '0.75rem 1.75rem 1.6rem 1.75rem'
     : '0.65rem 1.5rem 1.55rem 1.5rem';
 
-  const safeCameoAlt = String((iconicVisuals && iconicVisuals.cameoAlt) || cleanLessonHeading).replace(/"/g, '&quot;');
-  const heroCameoHtml = hasHeroCameo && cameoTour
-    ? `
-      <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click to Listen" role="button" tabindex="0" style="cursor: pointer;">
-        <img src="${cameoImageUrl}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" decoding="async" />
-        <span style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(15, 23, 42, 0.88); color: #f8fafc; border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 2px 8px; font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 700; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.45); pointer-events: none;"><i class="fas fa-headphones" style="color: #e2e8f0; font-size: 0.6rem;"></i> Listen</span>
-      </div>
-    `
-    : '';
-
   const bannerTourSolemn = bannerTour ? isSolemnTour(bannerTour, unitId) : false;
-  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
-
-  const formatTourDurationShort = (tour) => {
-    const secs = Number(tour && tour.durationSec);
-    if (!Number.isFinite(secs) || secs <= 0) return '';
-    const total = Math.round(secs);
-    const m = Math.floor(total / 60);
-    const s = total % 60;
-    return `${m}:${s < 10 ? '0' : ''}${s}`;
-  };
 
   const bannerMatchedMp = bannerTour
     ? findMasterpieceByExactImagePath(bannerTour.image) || findMasterpieceByExactImagePath(resolvedHeroImage)
-    : null;
-  const cameoMatchedMp = cameoTour
-    ? findMasterpieceByExactImagePath(cameoTour.image) || findMasterpieceByExactImagePath(cameoImageUrl)
     : null;
   const bannerHasOverlap = Boolean(
     bannerMatchedMp && lessonMasterpieces.some((mp) => mp.id === bannerMatchedMp.id),
   );
   const bannerDurLabel = formatTourDurationShort(bannerTour);
-  const cameoDurLabel = formatTourDurationShort(cameoTour);
   const bannerListenLabel = bannerTourSolemn
     ? `Archival Context${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`
     : `Enter the Scene${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`;
@@ -1213,25 +1275,11 @@ export function renderLesson(lesson) {
     ? `
       <div class="lesson-hero-bottom-tools no-print">
         ${bannerListenBtnHtml}
-        ${useSplitHero ? bannerGalleryBtn : hasHeroCameo ? '' : bannerGalleryBtn}
+        ${bannerGalleryBtn}
         ${safeBannerCap ? `<div class="lesson-banner-tooltip" role="tooltip">${safeBannerCap}</div>` : ''}
       </div>
     `
     : '';
-
-  const cameoShortName =
-    cameoTour && cameoTour.shortTitle && String(cameoTour.shortTitle).trim()
-      ? String(cameoTour.shortTitle).trim()
-      : String(
-          (cameoTour && cameoTour.title) ||
-            (iconicVisuals && iconicVisuals.cameoAlt) ||
-            'Portrait Audio',
-        )
-          .replace(/\s*\([^)]*\)\s*/g, ' ')
-          .replace(/\s+(?:—|–|-)\s+.*$/, '')
-          .replace(/\s*(?:—|:).*$/, '')
-          .replace(/\s{2,}/g, ' ')
-          .trim();
 
   const isNarrativeAudioPending = Boolean(lesson.narrative_audio_pending);
   const heroListenLessonPillHtml = !isTrip
@@ -1240,14 +1288,20 @@ export function renderLesson(lesson) {
         <span>Listen to Lesson</span>
       </button>`
     : '';
+  const stepIntoLink = !isKs2 && !isTrip ? getStepIntoForLesson(window.currentUnitId || unitId, lesson?.id) : null;
+  const heroStepIntoPillHtml = stepIntoLink
+    ? `<button type="button" class="lesson-hero-inline-pill hh-hero-stepinto-pill no-print" onclick="event.stopPropagation(); window.hhOpenStepInto && window.hhOpenStepInto('${stepIntoLink.place.id}', { standIdx: ${stepIntoLink.standIdx}, backLabel: 'Back to Lesson' });" title="Launch interactive spatial location tour for this enquiry" style="border-color: rgba(245, 158, 11, 0.55); background: rgba(15, 23, 42, 0.88); color: #fef3c7;">
+        <i class="fa-solid fa-location-dot" aria-hidden="true" style="color: #f59e0b;"></i>
+        <span>${stepIntoLink.label}</span>
+      </button>`
+    : '';
 
   const formatMasterpiecePillMeta = (mp) => {
     const isParallel = mp.kind === 'parallel_witness';
     const isCartoon = mp.kind === 'cartoon';
     const isArtefact = mp.kind === 'artefact';
     const isBannerOverlap = Boolean(bannerMatchedMp && bannerMatchedMp.id === mp.id);
-    const isCameoOverlap = Boolean(cameoMatchedMp && cameoMatchedMp.id === mp.id);
-    const isHeroOverlap = isBannerOverlap || isCameoOverlap;
+    const isHeroOverlap = isBannerOverlap;
     const prefix = isParallel
       ? 'Parallel Witness'
       : isCartoon
@@ -1284,7 +1338,7 @@ export function renderLesson(lesson) {
   };
 
   const splitHeroMasterpiecePillHtml =
-    useSplitHero && (lessonMasterpieces.length > 0 || heroListenLessonPillHtml)
+    useSplitHero && (lessonMasterpieces.length > 0 || heroListenLessonPillHtml || heroStepIntoPillHtml)
       ? (() => {
           const mpBtnsHtml = lessonMasterpieces
             .map((mp) => {
@@ -1300,6 +1354,7 @@ export function renderLesson(lesson) {
           return `
             <div class="lesson-hero-inline-pills no-print">
               ${heroListenLessonPillHtml}
+              ${heroStepIntoPillHtml}
               ${mpBtnsHtml}
             </div>
           `;
@@ -1307,18 +1362,11 @@ export function renderLesson(lesson) {
       : '';
 
   const bannerTourPillHtml =
-    !useSplitHero && (cameoTour || lessonMasterpieces.length > 0 || heroListenLessonPillHtml)
+    !useSplitHero && (lessonMasterpieces.length > 0 || heroListenLessonPillHtml || heroStepIntoPillHtml)
       ? `
       <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
         ${heroListenLessonPillHtml}
-        ${
-          cameoTour
-            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.88); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35);">
-                <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#e2e8f0'};"></i>
-                <span>Portrait Clue${cameoDurLabel ? ` (${cameoDurLabel})` : ''}</span>
-              </button>`
-            : ''
-        }
+        ${heroStepIntoPillHtml}
         ${lessonMasterpieces
           .map((mp) => {
             const { isParallel, isHeroOverlap, mpIcon, mpLabel, mpTitle } = formatMasterpiecePillMeta(mp);
@@ -1360,7 +1408,7 @@ export function renderLesson(lesson) {
       </div>
     `
     : `
-      <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}${hasHeroCameo && cameoTour ? ' has-hero-cameo' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
+      <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
         ${heroBgImgHtml}
         <div style="${heroOverlayStyle}"></div>
         <div class="lesson-hero-content" style="position: relative; z-index: 4; display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; padding: ${heroContentPadding}; box-sizing: border-box; pointer-events: none;">
@@ -1372,7 +1420,6 @@ export function renderLesson(lesson) {
           ${bannerTourPillHtml}
           ${inlineHeroDeskLocatorHtml}
         </div>
-        ${heroCameoHtml}
         ${bannerInspectHtml}
       </div>
     `;
@@ -1566,7 +1613,11 @@ export function renderLesson(lesson) {
             ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(source.studio_voice_label).replace(/</g, '&lt;')}</span>`
             : '';
 
-        const drawerTourMatch = getSourceTourForAsset(sourceImgUrl, source?.id);
+        const rawDrawerTourLookup = getSourceTourForAsset(sourceImgUrl, source?.id);
+        const drawerTourMatch =
+          rawDrawerTourLookup && !(rawDrawerTourLookup.mode === 'cameo_intro' && matchedVoicedMp)
+            ? rawDrawerTourLookup
+            : null;
         const drawerTourSummaryPill = matchedVoicedMp
           ? `<button type="button" class="no-print" data-action="open-masterpiece" data-source-id="${matchedVoicedMp.id}" onclick="event.preventDefault();" style="font-size: 0.67rem; font-weight: 800; color: #fef3c7; background: #0f172a; border: 1px solid rgba(251,191,36,0.65); padding: 2px 9px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; cursor: pointer;"><i class="fa-solid ${matchedVoicedMp.kind === 'cartoon' ? 'fa-newspaper' : matchedVoicedMp.kind === 'artefact' ? 'fa-landmark' : 'fa-palette'}" style="color: #fbbf24; font-size: 0.62rem;"></i> Two-Voice Story (${matchedVoicedMp.duration})</button>`
           : drawerTourMatch
@@ -1617,7 +1668,11 @@ export function renderLesson(lesson) {
               ${
                 sourceImgUrl
                   ? (() => {
-                      const sourceTour = getSourceTourForAsset(sourceImgUrl, source?.id);
+                      const rawSourceTourLookup = getSourceTourForAsset(sourceImgUrl, source?.id);
+                      const sourceTour =
+                        rawSourceTourLookup && !(rawSourceTourLookup.mode === 'cameo_intro' && matchedVoicedMp)
+                          ? rawSourceTourLookup
+                          : null;
                       const imgAction = sourceTour ? 'open-source-tour' : 'open-modal';
                       const tourAttr = sourceTour ? `data-tour-id="${sourceTour.id}"` : '';
                       const tourOverlay = '';
@@ -4413,70 +4468,6 @@ export function renderLesson(lesson) {
       return keys;
     };
 
-    let cameoTargetBlockIdx = -1;
-    if (useSplitHero && hasHeroCameo && cameoTour && Array.isArray(lesson.narrative_blocks)) {
-      const NON_PROSE_TYPES = new Set([
-        'interactive_hotspot_map',
-        'causal_diagram',
-        'interactive_map',
-        'photo_slider',
-        'flip_card_gallery',
-      ]);
-      const proseBlockIndices = [];
-      lesson.narrative_blocks.forEach((b, idx) => {
-        if (!b || NON_PROSE_TYPES.has(b.type)) return;
-        const rawText = String(b.text || b.content || '');
-        if (/^\[Key (?:Individual|Organisation|Organization):/i.test(rawText.trim())) return;
-        proseBlockIndices.push(idx);
-      });
-
-      const explicitStage = Number(cameoTour && cameoTour.targetStage);
-      if (Number.isInteger(explicitStage) && explicitStage >= 1 && proseBlockIndices.length > 0) {
-        cameoTargetBlockIdx =
-          proseBlockIndices[Math.min(explicitStage, proseBlockIndices.length) - 1];
-      }
-
-      if (cameoTargetBlockIdx === -1 && proseBlockIndices.length > 0) {
-        const STOP_WORDS = new Set([
-          'the', 'and', 'for', 'with', 'from', 'that', 'this', 'into', 'over', 'after', 'before',
-          'portrait', 'photograph', 'photo', 'painting', 'engraving', 'statue', 'bust', 'plate',
-          'drawing', 'sketch', 'image', 'scene', 'view', 'audio', 'story', 'king', 'queen', 'lord',
-          'lady', 'general', 'emperor', 'president', 'prime', 'minister', 'doctor', 'saint',
-        ]);
-        const normPhrase = String(cameoShortName || '').toLowerCase().trim();
-        const beatText = Array.isArray(cameoTour.beats)
-          ? cameoTour.beats.map((bt) => (bt && bt.subtitle ? bt.subtitle : '')).join(' ')
-          : '';
-        const rawTokens = `${cameoShortName || ''} ${(cameoTour && cameoTour.title) || ''} ${(iconicVisuals && iconicVisuals.cameoAlt) || ''} ${beatText}`
-          .toLowerCase()
-          .replace(/[^a-z0-9\s'-]/g, ' ')
-          .split(/\s+/)
-          .filter((w) => w.length >= 4 && !STOP_WORDS.has(w));
-        const uniqueTokens = Array.from(new Set(rawTokens));
-
-        let bestScore = 0;
-        proseBlockIndices.forEach((idx) => {
-          const b = lesson.narrative_blocks[idx];
-          const rawText = String(b.text || b.content || '');
-          const hay = `${b.title || ''} ${b.heading || ''} ${rawText}`.toLowerCase();
-          let score = 0;
-          if (normPhrase.length >= 4 && hay.includes(normPhrase)) {
-            score += 10;
-          }
-          uniqueTokens.forEach((tok) => {
-            if (hay.includes(tok)) score += 2;
-          });
-          if (score > 0 && score >= bestScore) {
-            bestScore = score;
-            cameoTargetBlockIdx = idx;
-          }
-        });
-        if (cameoTargetBlockIdx === -1) {
-          cameoTargetBlockIdx = proseBlockIndices[0];
-        }
-      }
-    }
-
     const postStage5Organisers = [];
     lesson.narrative_blocks.forEach((block, index) => {
       if (block.type === 'interactive_hotspot_map') {
@@ -5610,7 +5601,11 @@ export function renderLesson(lesson) {
               </div>
             `;
           } else {
-            const rawSourceTour = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
+            const rawSourceTourLookup = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
+            const rawSourceTour =
+              rawSourceTourLookup && !(rawSourceTourLookup.mode === 'cameo_intro' && matchedExamMp)
+                ? rawSourceTourLookup
+                : null;
             const rawImgAction = rawSourceTour ? 'open-source-tour' : 'open-modal';
             const rawTourAttr = rawSourceTour ? `data-tour-id="${rawSourceTour.id}"` : '';
             const rawTourOverlay = '';
@@ -5700,7 +5695,13 @@ export function renderLesson(lesson) {
               ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(rawSource.studio_voice_label).replace(/</g, '&lt;')}</span>`
               : '';
 
-          const rawDrawerTourMatch = getSourceTourForAsset(rawSource?.image || rawSource?.src || '', rawSource?.id);
+          const rawDrawerMp = findMasterpieceByImagePath(rawSource?.image || rawSource?.src || '');
+          const drawerMatchedMp = rawDrawerMp && (!isKs2 || rawDrawerMp.ks2Safe) ? rawDrawerMp : null;
+          const rawDrawerTourLookup = getSourceTourForAsset(rawSource?.image || rawSource?.src || '', rawSource?.id);
+          const rawDrawerTourMatch =
+            rawDrawerTourLookup && !(rawDrawerTourLookup.mode === 'cameo_intro' && drawerMatchedMp)
+              ? rawDrawerTourLookup
+              : null;
           const rawDrawerTourPill = rawDrawerTourMatch
             ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
             : '';
@@ -5714,12 +5715,14 @@ export function renderLesson(lesson) {
           return `
             <details class="cme-source-drawer medicine-source-drawer eee-source-drawer weimar-source-drawer usa-source-drawer cold-war-source-drawer gcse-source-drawer archival-drawer gcse-source-container archival-source-box${hasPerspectivePair ? ' has-perspective-pair' : ''}" ${bCardIdAttr}${studioSrcAudioAttr} style="margin: 5px 0 0 0; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
               <summary style="padding: 5px 12px; min-height: 32px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f1f5f9; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
-                <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: wrap;">
-                  <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${drawerPillLabel}</span>
-                  <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
-                  ${rawSource.evidential_move ? `<span class="hh-evidential-move-pill">${escHtmlSafe(rawSource.evidential_move)}</span>` : ''}
-                  ${rawDrawerTourPill}
-                  ${rawDrawerFuntleyPill}
+                <div class="hh-source-summary-left" style="display: flex; align-items: flex-start; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: nowrap;">
+                  <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0; margin-top: 2px;">${drawerPillLabel}</span>
+                  <div class="hh-source-summary-body" style="display: flex; align-items: center; flex-wrap: wrap; gap: 3px 8px; flex: 1; min-width: 0;">
+                    <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
+                    ${rawSource.evidential_move ? `<span class="hh-evidential-move-pill">${escHtmlSafe(rawSource.evidential_move)}</span>` : ''}
+                    ${rawDrawerTourPill}
+                    ${rawDrawerFuntleyPill}
+                  </div>
                 </div>
                 <div style="display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;">
                   ${studioSrcVoicePill}
@@ -6131,18 +6134,6 @@ export function renderLesson(lesson) {
       const chunkFrameStyle = isHeaderUnified
         ? `display: flex; flex-direction: column; margin-bottom: 0; padding: 18px 22px; background: ${bg}; border: 0; border-radius: 0; box-shadow: none; min-width: 0;`
         : `display: flex; flex-direction: column; margin-bottom: ${hasSideMedia ? '0' : '6px'}; padding: 14px 18px; background: ${bg}; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #3b82f6; box-shadow: 0 2px 5px rgba(0,0,0,0.04); flex: ${hasHookOrSlideCol ? '1 1 46%' : '1 1 58%'}; min-width: 0;`;
-      const cameoBlockCalloutHtml =
-        index === cameoTargetBlockIdx && cameoTour
-          ? `
-            <div class="narrative-cameo-callout no-print">
-              <button type="button" class="narrative-cameo-chip${cameoTourSolemn ? ' is-solemn' : ''}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" title="${safeCameoAlt} — ${cameoTourSolemn ? 'Listen to Archival Context' : 'Listen to Portrait Audio'}">
-                <img class="narrative-cameo-avatar" src="${cameoImageUrl}" alt="" aria-hidden="true" decoding="async" />
-                <i class="fas fa-headphones" aria-hidden="true"></i>
-                <span class="narrative-cameo-label">${cameoTourSolemn ? 'Archival Context' : 'Closer Look Audio'}: <strong>${cameoShortName}</strong></span>
-              </button>
-            </div>
-          `
-          : '';
       const matchedBlockExt =
         cachedLessonExts.length > 0 ? matchExtensionForBlock(cachedLessonExts, block) : null;
       let inlineExtCalloutHtml = '';
@@ -6154,11 +6145,20 @@ export function renderLesson(lesson) {
             </div>
           `;
       }
+      const proseParagraphCount = !hasSideMedia
+        ? (styledContent.match(/<p(?:\s|>)/gi) || []).length
+        : 0;
+      const proseColClass = hasSideMedia
+        ? ''
+        : proseParagraphCount === 2
+          ? ' is-two-col-editorial'
+          : proseParagraphCount >= 3
+            ? ' is-multi-col-editorial'
+            : ' is-single-col-editorial';
       const narrativeChunkHtml = `
               <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="${chunkFrameStyle} transition: background-color 0.25s ease, box-shadow 0.25s ease;">
                 ${isHeaderUnified ? stageEyebrowHtml : headerBlockHtml}
-                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 60ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
-                ${cameoBlockCalloutHtml}
+                <div class="narrative-text${proseColClass}" style="width: 100%; line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
                 ${inlineExtCalloutHtml}
               </div>
       `;
@@ -6238,7 +6238,17 @@ export function renderLesson(lesson) {
           const plateMaxImgHeight = isSvgPlate ? '360px' : '305px';
           const dualHookId = `dual-map-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
           const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
-          const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+          const rawPlateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+          const plateMatchedMp = findMasterpieceByExactImagePath(effectiveImage);
+          const plateTour =
+            rawPlateTour &&
+            !(
+              rawPlateTour.mode === 'cameo_intro' &&
+              plateMatchedMp &&
+              lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
+            )
+              ? rawPlateTour
+              : null;
           const defaultToPlate = block.default_visual_mode === 'plate';
           const dualPlateStyle = isHeaderUnified
             ? 'width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0; text-align: center;'
@@ -6338,7 +6348,17 @@ export function renderLesson(lesson) {
           : ` style="display: flex; gap: 18px; align-items: flex-start; margin-bottom: 6px; ${isReversed ? 'flex-direction: row-reverse;' : ''}"`;
 
         const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
-        const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+        const rawPlateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+        const plateMatchedMp = findMasterpieceByExactImagePath(effectiveImage);
+        const plateTour =
+          rawPlateTour &&
+          !(
+            rawPlateTour.mode === 'cameo_intro' &&
+            plateMatchedMp &&
+            lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
+          )
+            ? rawPlateTour
+            : null;
         const visualPlateHtml = `
           <div class="${plateClass}" style="${legacyPlateInlineStyle}">
             <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">

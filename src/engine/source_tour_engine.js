@@ -190,10 +190,20 @@ export function preloadUnitSourceTours(unitId) {
   return promise;
 }
 
+function extractTourImageBasename(p = '') {
+  return String(p || '')
+    .split('?')[0]
+    .split('#')[0]
+    .trim()
+    .toLowerCase()
+    .split('/')
+    .pop();
+}
+
 /**
  * Finds a registered Guided Documentary Tour for a given source image URL or ID.
  */
-export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
+export function getSourceTourForAsset(imageUrl = '', sourceId = '', opts = {}) {
   const normUrl = String(imageUrl || '').toLowerCase();
   const normId = String(sourceId || '').toLowerCase();
   const allTours = Object.values(SOURCE_TOUR_REGISTRY);
@@ -221,7 +231,9 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
 
   // Pass 2: Image substring fallback for in-lesson sources (and explicit Layer 2 fallback tours)
   if (normUrl) {
-    const activeUnit = typeof window !== 'undefined' ? String(window.currentUnitId || '').trim() : '';
+    const activeUnit = String(
+      opts?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '',
+    ).trim();
     const orderedTours = activeUnit
       ? [
           ...allTours.filter((t) => t.unitId === activeUnit),
@@ -247,45 +259,94 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
         return tour;
       }
     }
+
+    // Pass 3: Active-lesson exact-image Cameo fallback — attaches an existing cameo_intro recording
+    // directly to the matching Layer 2 plate or Layer 3 source ONLY within the active lesson.
+    const activeLessonId = String(
+      opts?.lessonId || (typeof window !== 'undefined' ? window.currentLessonId : '') || '',
+    ).trim();
+    const normBase = extractTourImageBasename(normUrl);
+    if (activeUnit && activeLessonId && normBase) {
+      const expectedCameoSlotId = `${activeUnit}_${activeLessonId}_cameo`.toLowerCase();
+      for (const tour of orderedTours) {
+        if (!tour || tour.mode !== 'cameo_intro') continue;
+        if (tour.unitId && tour.unitId !== activeUnit) continue;
+        const belongsToActiveLesson = tour.matchSourceIds?.some(
+          (id) => String(id || '').toLowerCase() === expectedCameoSlotId,
+        );
+        if (!belongsToActiveLesson) continue;
+        if (extractTourImageBasename(tour.image) === normBase) {
+          return tour;
+        }
+      }
+    }
   }
   return null;
 }
 
+function matchesWholePersonName(haystack, needle) {
+  if (!haystack || !needle) return false;
+  const escRx = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:^|[^a-z0-9])${escRx}(?=$|[^a-z0-9])`, 'i').test(haystack);
+}
+
+function isGroupSceneCameo(tour) {
+  const titleText = String(tour?.shortTitle || tour?.title || '').trim();
+  if (!titleText) return false;
+  return /\b(?:[A-Z][a-z]+(?:\s+[A-Z]\.?)?\s+[A-Z][a-z]+)\s*(?:,|&|\band\b|\bwith\b)\s*(?:Premier|President|General|Minister|Chancellor|King|Queen|Dr\.?|Mr\.?)?\s*[A-Z][a-z]+/.test(
+    titleText,
+  ) || /,\s*[A-Z][a-z]+\s+[A-Z][a-z]+,?\s+and\s+[A-Z][a-z]+/.test(titleText);
+}
+
 /**
  * Finds a recorded cameo_intro Guided Source Tour matching a Key Individual
- * (by portrait image path or canonical name / alias within the active unit).
+ * (by portrait image path or canonical name / alias within the active unit,
+ * preferring dedicated single-person portraits and the active lesson).
  */
-export function getCameoTourForPerson(person, unitId = '') {
+export function getCameoTourForPerson(person, unitId = '', lessonId = '') {
   if (!person || typeof person !== 'object') return null;
   const activeUnit = String(
     unitId || person.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '',
   ).trim();
+  const activeLessonId = String(
+    lessonId || (typeof window !== 'undefined' ? window.currentLessonId : '') || '',
+  ).trim();
+  const expectedCameoSlotId =
+    activeUnit && activeLessonId ? `${activeUnit}_${activeLessonId}_cameo`.toLowerCase() : '';
+  const isCurrentLessonCameo = (tour) =>
+    Boolean(
+      expectedCameoSlotId &&
+        tour?.matchSourceIds?.some((id) => String(id || '').toLowerCase() === expectedCameoSlotId),
+    );
+
   const rawImg = String(person.image_url || person.image || '').trim().toLowerCase();
   const candidates = Object.values(SOURCE_TOUR_REGISTRY).filter(
     (t) => t && t.mode === 'cameo_intro' && (!activeUnit || !t.unitId || t.unitId === activeUnit),
   );
   if (!candidates.length) return null;
 
-  // Pass 1: Direct portrait image substring match
+  // Pass 1: Direct portrait image substring / basename match
   if (rawImg && rawImg !== '/') {
-    const imgBasename = rawImg.split('/').pop().replace(/\?.*$/, '');
-    for (const tour of candidates) {
+    const imgBasename = extractTourImageBasename(rawImg);
+    const imgMatches = candidates.filter((tour) => {
       if (
         tour.matchImageSubstrings?.some((sub) => {
           const s = String(sub || '').toLowerCase();
           return s && (rawImg.includes(s) || (imgBasename && imgBasename.includes(s)));
         })
       ) {
-        return tour;
+        return true;
       }
-      const tourImg = String(tour.image || '').toLowerCase();
-      if (tourImg && imgBasename && tourImg.includes(imgBasename)) {
-        return tour;
-      }
+      const tourBase = extractTourImageBasename(tour.image);
+      return Boolean(tourBase && imgBasename && (tourBase === imgBasename || tourBase.includes(imgBasename)));
+    });
+    if (imgMatches.length > 0) {
+      imgMatches.sort((a, b) => Number(isCurrentLessonCameo(b)) - Number(isCurrentLessonCameo(a)));
+      return imgMatches[0];
     }
   }
 
-  // Pass 2: Name / alias match against tour shortTitle or title
+  // Pass 2: Whole-name / alias match against tour shortTitle or title (safe against "William I" vs "William II")
   const rawNames = [
     person.name,
     ...(Array.isArray(person.aliases) ? person.aliases : []),
@@ -299,11 +360,17 @@ export function getCameoTourForPerson(person, unitId = '') {
     .filter((n) => n.length >= 4);
 
   if (rawNames.length) {
-    for (const tour of candidates) {
-      const hay = `${tour.shortTitle || ''} ${tour.title || ''}`.toLowerCase();
-      if (rawNames.some((n) => hay.includes(n))) {
-        return tour;
-      }
+    const nameMatches = candidates.filter((tour) => {
+      const hay = `${tour.shortTitle || ''} ${tour.title || ''}`;
+      return rawNames.some((n) => matchesWholePersonName(hay, n));
+    });
+    if (nameMatches.length > 0) {
+      nameMatches.sort((a, b) => {
+        const groupDiff = Number(isGroupSceneCameo(a)) - Number(isGroupSceneCameo(b));
+        if (groupDiff !== 0) return groupDiff;
+        return Number(isCurrentLessonCameo(b)) - Number(isCurrentLessonCameo(a));
+      });
+      return nameMatches[0];
     }
   }
 
