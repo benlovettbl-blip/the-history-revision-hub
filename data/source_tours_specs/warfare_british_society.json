@@ -298,7 +298,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "wb_l4_source_c"
+        "wb_l4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_agincourt_archers"
@@ -713,7 +713,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "wb_l9_source_b"
+        "wb_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_a_maxim_machine_gun"
@@ -795,7 +795,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "wb_l10_source_c"
+        "wb_l10_source_b"
       ],
       "matchImageSubstrings": [
         "l10_src_a_boer_war_khaki"
@@ -1046,7 +1046,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "wb_l13_source_a"
+        "wb_l13_source_c"
       ],
       "matchImageSubstrings": [
         "l13_src_a_nuclear_test"
@@ -1128,7 +1128,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "wb_l14_source_c"
+        "wb_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_src_a_conscientious_objector"
@@ -1213,7 +1213,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "wb_l15_source_a"
+        "wb_l15_source_c"
       ],
       "matchImageSubstrings": [
         "l15_src_a_somme_trench_mud"

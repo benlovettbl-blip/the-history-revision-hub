@@ -685,7 +685,7 @@
         "question": "How might a late fifteenth-century chronicler’s perspective shape what he emphasised or simplified about Agincourt?"
       },
       "matchSourceIds": [
-        "wb_l4_source_c"
+        "wb_l4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_agincourt_archers"
@@ -1150,7 +1150,7 @@
         "question": "Why did nineteenth-century generals take decades to grasp how this diagram made traditional tactics obsolete?"
       },
       "matchSourceIds": [
-        "wb_l9_source_b"
+        "wb_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_src_a_maxim_machine_gun"
@@ -1243,7 +1243,7 @@
         "question": "How did mobile press cameras start changing what British voters expected to see from distant wars?"
       },
       "matchSourceIds": [
-        "wb_l10_source_c"
+        "wb_l10_source_b"
       ],
       "matchImageSubstrings": [
         "l10_src_a_boer_war_khaki"
@@ -1522,7 +1522,7 @@
         "question": "Why did a secret test photograph soon become a psychological warning aimed far beyond Japan?"
       },
       "matchSourceIds": [
-        "wb_l13_source_a"
+        "wb_l13_source_c"
       ],
       "matchImageSubstrings": [
         "l13_src_a_nuclear_test"
@@ -1615,7 +1615,7 @@
         "question": "What does an official camp photograph hide about the social stigma and prison treatment objectors faced?"
       },
       "matchSourceIds": [
-        "wb_l14_source_c"
+        "wb_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_src_a_conscientious_objector"
@@ -1710,7 +1710,7 @@
         "question": "Why might official Western Front photographs showing sheer endurance still obscure the true scale of losses?"
       },
       "matchSourceIds": [
-        "wb_l15_source_a"
+        "wb_l15_source_c"
       ],
       "matchImageSubstrings": [
         "l15_src_a_somme_trench_mud"
